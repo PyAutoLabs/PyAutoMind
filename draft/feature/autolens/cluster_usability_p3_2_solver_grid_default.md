@@ -10,17 +10,16 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: formalised
+Status: deferred
 Consequence: judge
 Witness: every `al.PointSolver.for_grid` call in `autolens_workspace/scripts/cluster/` uses the adopted starting grid, and a check run on the Simple, Pandora (Abell 2744) and MACS J0416 datasets (whichever are on disk) reports, per family, that every observed image has a predicted image within 3x its positional uncertainty at the fitted or true model; the PR states the per-solve cost at the old and the new grid
 Review-minutes: 20
-Unattended: ready
+Unattended: never
 Lane: local-dev
 Epic: cluster-usability
 Phase: 3.2
 Filed: 2026-11-26
-Issued: 2026-11-28
-Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/704
+Paused: 2026-11-28 by the human until the PointSolver research and oracle runs finish; branch feature/cluster-solver-grid-default (WIP 97e4567c) and issue autolens_workspace#704 stay open. See parked.md.
 
 ## Why
 

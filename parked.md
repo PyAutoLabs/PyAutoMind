@@ -24,6 +24,19 @@ write the dated `complete/<YYYY>/<MM>/<slug>.md` record instead.
 
 <!-- toc:end -->
 
+## cluster-solver-grid-default
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/704
+- issued: 2026-11-28
+- repos (UNCLAIMED while paused): autolens_workspace
+- prompt: draft/feature/autolens/cluster_usability_p3_2_solver_grid_default.md
+- epic: cluster-usability
+- branch: feature/cluster-solver-grid-default (pushed, WIP commit 97e4567c, no PR): scripts/cluster/solver_grid_check.py plus 0.1″ starting grids in start_here, modeling, likelihood_function and both lenstool/modeling solvers
+- decision: human 2026-11-28 chose 0.1″ everywhere (no coarser scale complete on Simple, Pandora, MACS J0416, SMACS 0723); evidence in Science scratch cluster_solver_grid_2026-11-28/README.md
+- open: realistic-cost runs at 0.1″ unfinished (likelihood_function.py printed nothing within 20 min with full data and JAX, probably stuck simulating Simple first; inconclusive); solver_grid_check.py full-data run 253 s, reports 0.25″ on Simple. lenstool refit solves inside every likelihood, so 0.1″ makes it very slow.
+- coordination: the human's PointSolver research and oracle runs (`draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md` / another task) may change these grids; resume after them, rebasing onto any solver changes
+- tier: judge — merge mode: human /prm
+- status: PAUSED 2026-11-28 (HUMAN: "pause the work ... return to this once [the solver oracle runs are] done"; claim released, worktree removed, branch kept). Re-run start_dev to resume.
+
 ## single-source-density-design
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1500 (open — the parked design hub)
 - prompt: draft/bug/priors/12_single_source_density_refactor.md

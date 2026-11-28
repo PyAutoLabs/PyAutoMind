@@ -1,18 +1,4 @@
 
-## cluster-solver-grid-default
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/704
-- issued: 2026-11-28
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: workspace-dev
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-solver-grid-default
-- repos:
-  - autolens_workspace: feature/cluster-solver-grid-default
-- prompt: active/cluster_usability_p3_2_solver_grid_default.md
-- epic: cluster-usability
-- note: human chose 2026-11-28 a quick Pandora source-plane fit as its reference model
-- tier: judge — merge mode: human /prm
-- conflict-override: human-approved 2026-11-28 for trial maintenance shift 2026-11-28-pm — autolens_workspace shared with maint_docstrings_autolens_workspace_scripts_imaging_features_pixel, maint_docstrings_autolens_workspace_scripts_point_source_features, maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d (docstring text only in imaging/features/pixelization/delaunay.py and point_source/features/fluxes.py, time_delays.py; this task edits scripts/cluster/* only — no overlap).
-
 ## autonomous-orchestrators-p4c
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/574
 - issued: 2026-11-04
