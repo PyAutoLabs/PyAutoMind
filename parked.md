@@ -10,6 +10,7 @@ write the dated `complete/<YYYY>/<MM>/<slug>.md` record instead.
 
 **Contents**
 
+- [cluster-solver-grid-default](#cluster-solver-grid-default)
 - [single-source-density-design](#single-source-density-design)
 - [prior-message-collapse-design](#prior-message-collapse-design)
 - [fixed-light-numba-s7](#fixed-light-numba-s7)
