@@ -45,3 +45,14 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autogalaxy_workspace:scripts/interferometer/features/linear_light_profiles/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/288 (merge 96f48eba7739c4d86ea3e32dfb311dc4a4286932, head 169a09c1bf0e41225b78b036fe47a2dc5c3cb271)
+- Issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/287 (closed)
+- Change: the two `$\chi^2$` lines (34, 57) in the module docstring of `scripts/interferometer/features/linear_light_profiles/likelihood_function.py` now write `$\\chi^2$`. Docstring only; runtime output unchanged.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` detector on the file reads main `warned 1 silent 0` → head `warned 0 silent 0`; `python3 -W error` compile is clean. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (diff two docstring lines; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Revert: `git -C autogalaxy_workspace revert -m 1 96f48eba7739c4d86ea3e32dfb311dc4a4286932`
