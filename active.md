@@ -2,8 +2,8 @@
 ## mass-profile-centres
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769
 - issued: 2026-11-28
-- session: claude-code remote, https://claude.ai/code/session_016nhQ8QFSEcKBxaxu8Gu4W5
-- location: cloud session clone (/home/user/pyautogalaxy, ephemeral; no task worktree)
+- session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
+- worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres
 - status: library-dev
 - prompt: active/pyautogalaxy_mass_profile_centres_deflections_ar.md
 - phase: 1 of 3 done — audit posted (PyAutoGalaxy#769 comment 7247141999), witness on feature/mass-profile-centres (242 pass / 83 strict xfail); HOLD: human to agree centre convention + Sersic CSE split before phase 2
