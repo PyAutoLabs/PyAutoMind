@@ -1518,7 +1518,7 @@ Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_poin
 
 </details>
 
-<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/time_delays.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/708">issue #708</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/time_delays.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/708">issue #708</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/709">autolens_workspace#709</a></summary>
 
 ```
 Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d.md
