@@ -43,8 +43,9 @@ _LIVE · 0 in progress_
 10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (0 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
+**Questions** (1 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
 
+- Q46 — autolens_workspace is held by your chat task cluster-solver-grid-default (#704, edits scripts/cluster/* only). Can this one-docstring fix to fluxes.py share the repo now? (https://github.com/PyAutoLabs/autolens_workspace/issues/706, today)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 2 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 2 days)
 - Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 2 days)
