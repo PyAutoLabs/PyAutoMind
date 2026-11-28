@@ -45,3 +45,14 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autolens_workspace:scripts/imaging/features/advanced/potential_correction/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm2)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/716 (merge 83b83ea92a88a42638a01ac6b72b2caabb451813, head 37c1a3361f8ebfecf45660fb8cb5d81af5827485)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/712 (closed)
+- Change: the module docstring of `scripts/imaging/features/advanced/potential_correction/likelihood_function.py` is now `r"""` (its `$\delta\psi$` and `$D_\psi$` made `\d`/`\p` invalid escapes). Docstring only; its value is unchanged (`ast.get_docstring` identical on main and head).
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` detector on the file reads main `warned 1 silent 0` → head `warned 0 silent 0`; the head compiles under `python3 -W error`. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (one-character docstring prefix; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Revert: `git -C autolens_workspace revert -m 1 83b83ea92a88a42638a01ac6b72b2caabb451813`

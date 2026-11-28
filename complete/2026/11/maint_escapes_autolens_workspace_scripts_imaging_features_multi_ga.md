@@ -45,3 +45,15 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autolens_workspace:scripts/imaging/features/multi_gaussian_expansion/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm2)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/714 (merge a074c29c6e79193fa99ac8808bd8dacc7fcb8e87, head 2fd761840dd253b9abda171ddcb70fea33be76bc)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/711 (closed)
+- Change: line 35 of the module docstring of `scripts/imaging/features/multi_gaussian_expansion/likelihood_function.py` now reads `$\\chi^2$` (it read `$\chi^2$`, where `\c` is an invalid escape). The Python string value is unchanged.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` detector on the file reads main `warned 1 silent 0` → head `warned 0 silent 0`. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN at merge (one docstring line; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- **Post-merge finding (close-out session):** the notebook converter copies docstring source text verbatim, so the next notebook regeneration puts `$\\chi^2$` into the notebook markdown, which MathJax renders as a line break followed by "chi". The review should have caught this before the merge. Sibling #715 used `r"""`, which keeps the notebook intact. Follow-up: `draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md`. The human should judge whether the glance shadow row stays `merged-unchanged`.
+- Revert: `git -C autolens_workspace revert -m 1 a074c29c6e79193fa99ac8808bd8dacc7fcb8e87`

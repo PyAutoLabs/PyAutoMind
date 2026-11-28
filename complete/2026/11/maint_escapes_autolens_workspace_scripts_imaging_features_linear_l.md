@@ -45,3 +45,14 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autolens_workspace:scripts/imaging/features/linear_light_profiles/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm2)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/715 (merge 9c31e2f12d94fbab42c9bfe4459cb2c06544045a, head 43c01c9ec0b45d806f26aaa719f6563017dde4a0)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/710 (closed)
+- Change: the module docstring of `scripts/imaging/features/linear_light_profiles/likelihood_function.py` is now `r"""` (its `$\chi^2$` on line 35 made `\c` an invalid escape). Docstring only; source text and notebook markdown unchanged.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` detector on the file reads main `warned 1 silent 0` → head `warned 0 silent 0`; every backslash-bearing string literal in the file is raw. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (one-character docstring prefix; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Revert: `git -C autolens_workspace revert -m 1 9c31e2f12d94fbab42c9bfe4459cb2c06544045a`
