@@ -1525,7 +1525,7 @@ Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_poin
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/advanced/pote</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/712">issue #712</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/advanced/pote</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/712">issue #712</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/716">autolens_workspace#716</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md
@@ -1533,7 +1533,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/linear_light_</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/710">issue #710</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/linear_light_</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/710">issue #710</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/715">autolens_workspace#715</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md
@@ -1541,7 +1541,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/multi_gaussia</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/711">issue #711</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/multi_gaussia</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/711">issue #711</a> — issued 2026-11-28 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/714">autolens_workspace#714</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md
@@ -1549,7 +1549,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/pixelization/</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/713">issue #713</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/pixelization/</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/713">issue #713</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/717">autolens_workspace#717</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md
