@@ -107,8 +107,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm2 (736b4a1d-87ea-41ea-b393-63f56f54b0d2)
-- status: in-progress
+- status: pr-open
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-docstrings-al-point-source-fluxes
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/718
 - prompt: active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
 - note: shares autolens_workspace with cluster-solver-grid-default (#704) under the human-approved conflict override (Q46); no file overlap.
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
