@@ -1517,7 +1517,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/706">issue #706</a> — issued 2026-11-28 — awaiting-input</summary>
+<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/706">issue #706</a> — issued 2026-11-28 — in-progress</summary>
 
 ```
 Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
