@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2460 records across 11 buckets.
+2461 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -338,6 +338,7 @@ markers; everything below GENERATED is rebuilt.
 - [magnification-maps-image-plane](2026/11/magnification-maps-image-plane.md)
 - [magnification-maps-source-plane](2026/11/magnification-maps-source-plane.md)
 - [magnification-maps-uncertainty](2026/11/magnification-maps-uncertainty.md)
+- [maint_ci_pyautomemory_dashboard](2026/11/maint_ci_pyautomemory_dashboard.md)
 - [maintenance-brief](2026/11/maintenance-brief.md)
 - [maintenance-brief-excludes-restarts](2026/11/maintenance-brief-excludes-restarts.md)
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
