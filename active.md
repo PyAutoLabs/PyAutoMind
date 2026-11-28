@@ -118,8 +118,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/710
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm2 (77528d30)
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-imaging-llp
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/715
 - prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 - repos:
@@ -129,7 +130,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/711
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm2 (b9acd709-9d33-41c2-b141-657a6571eab7)
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/714
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-imaging-mge
 - repos:
   - autolens_workspace: feature/maint-escapes-al-imaging-mge
@@ -140,8 +142,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/712
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm2 (77f3cbb5-6f3f-4765-a05c-f87e5b0bd33a)
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-imaging-potcorr
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/716
 - prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 - repos:
@@ -151,8 +154,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/713
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm2 (c65412a1-b3ad-4368-bf6c-3393d692bf10)
-- status: workspace-dev
+- status: pr-open
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-imaging-pixelization
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/717
 - repos:
   - autolens_workspace: feature/maint-escapes-al-imaging-pixelization
 - prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md
