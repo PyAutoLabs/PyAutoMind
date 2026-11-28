@@ -116,16 +116,6 @@ the ruling on the prompt.
 - asked: 2026-11-27T23:49Z
 - worker: readiness pass
 
-### Q46. maint_docstrings_autolens_workspace_scripts_point_source_features — autolens_workspace is held by your chat task cluster-solver-grid-defa…
-- task: active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
-- kind: question
-- ask: autolens_workspace is held by your chat task cluster-solver-grid-default (#704, edits scripts/cluster/* only). Can this one-docstring fix to fluxes.py share the repo now?
-- options: (a) Allow sharing: next shift ships the glance PR beside #704 · (b) Wait until #704 merges and releases the claim · (c) Drop: retire the draft
-- shift: 2026-11-28-pm
-- asked: 2026-11-28T15:13Z
-- worker: 7eeefe0f
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -562,6 +552,19 @@ the ruling on the prompt.
 - worker: readiness pass
 - answered: 2026-11-27T11:00Z by Jammy2211 (chat)
 - answer: (a) gate cleared: sparse_terms_nufft_origin_and_mask_compatibility shipped 2026-11-27 (PyAutoArray#721), so its PyAutoArray claim is released. Recorded at /prm; the needs-slicing ruling Q38 stays open.
+
+### Q46. maint_docstrings_autolens_workspace_scripts_point_source_features — autolens_workspace is held by your chat task cluster-solver-grid-defa…
+- task: active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
+- kind: question
+- ask: autolens_workspace is held by your chat task cluster-solver-grid-default (#704, edits scripts/cluster/* only). Can this one-docstring fix to fluxes.py share the repo now?
+- options: (a) Allow sharing: next shift ships the glance PR beside #704 · (b) Wait until #704 merges and releases the claim · (c) Drop: retire the draft
+- shift: 2026-11-28-pm
+- asked: 2026-11-28T15:13Z
+- worker: 7eeefe0f
+- answered: 2026-11-28T16:35Z by Jammy2211 (chat)
+- answer: 1, share the repo: the human-approved conflict-override already covers this task; the worker guard ignoring overrides is a bug, filed.
+- answer-comment: https://github.com/PyAutoLabs/autolens_workspace/issues/706#issuecomment-7242356011
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

@@ -46,3 +46,6 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: docstrings:autolens_workspace:scripts/point_source/features/fluxes.py:adjacent-docstrings -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Answers from the human
+- Q46 (2026-11-28, shift 2026-11-28-pm question on autolens_workspace#706): 1, share the repo: the human-approved conflict-override already covers this task; the worker guard ignoring overrides is a bug, filed. https://github.com/PyAutoLabs/autolens_workspace/issues/706#issuecomment-7242356011

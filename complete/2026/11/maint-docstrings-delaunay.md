@@ -1,3 +1,15 @@
+Merged autolens_workspace#707 (human /prm, 2026-11-28), from trial maintenance shift 2026-11-28-pm.
+
+`scripts/imaging/features/pixelization/delaunay.py` no longer has adjacent top-level docstrings. 4 pairs were merged into 3 blocks, and two commented-out `mapper.pix_*_for_sub_slim_index` lines now name the attributes in the prose. Text only, +3/−12.
+
+Decision taken (accepted at /prm): the targeted smoke timed out at the 300 s cap under machine load (about 33 on 12 cores from other sessions' science runs), so the worker re-ran it with a 900 s cap, and it passed in 621.9 s.
+
+Independent review CLEAN; Heart GREEN; CI 8/8. The witness (the key gone from a fresh hygiene ledger day) is checked by the next ledger run.
+
+Source-key: docstrings:autolens_workspace:scripts/imaging/features/pixelization/delaunay.py:adjacent-docstrings
+
+## Original prompt
+
 # Maintenance: adjacent docstrings in autolens_workspace/scripts/imaging/features/pixelization/delaunay.p
 
 Type: maintenance

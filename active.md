@@ -92,18 +92,6 @@
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
 
-## maint-docstrings-delaunay
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/705
-- issued: 2026-11-28
-- session: shift worker 2026-11-28-pm (2b2d9632-0d17-4616-851b-6f6235f9842e)
-- status: pr-open (decision-taken: smoke cap raised to 900s under load; /prm)
-- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-docstrings-delaunay
-- repos:
-  - autolens_workspace: feature/maint-docstrings-delaunay
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/707
-- prompt: active/maint_docstrings_autolens_workspace_scripts_imaging_features_pixel.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
-
 ## maint-docstrings-al-point-source-fluxes
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
 - issued: 2026-11-28
