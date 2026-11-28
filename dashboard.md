@@ -1483,7 +1483,7 @@ Use the start-dev skill. active/autonomous_orchestrators_p4c_pilot_run.md
 
 </details>
 
-<details><summary>📋 <a href="active/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> — issued 2026-11-28</summary>
+<details><summary>📋 <a href="active/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/722">issue #722</a> — issued 2026-11-28 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/delaunaynn_barycentric_fallback_for_failed_rows.md
