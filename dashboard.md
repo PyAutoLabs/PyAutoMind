@@ -1491,7 +1491,7 @@ Use the start-dev skill. active/autonomous_orchestrators_p4c_pilot_run.md
 
 </details>
 
-<details><summary>📋 <a href="active/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/722">issue #722</a> — issued 2026-11-28 — library-dev</summary>
+<details><summary>📋 <a href="active/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/722">issue #722</a> — issued 2026-11-28 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/723">PyAutoArray#723</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/delaunaynn_barycentric_fallback_for_failed_rows.md
@@ -3439,6 +3439,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#723](https://github.com/PyAutoLabs/PyAutoArray/pull/723) — `active/delaunaynn_barycentric_fallback_for_failed_rows.md`
 - [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoArray#717](https://github.com/PyAutoLabs/PyAutoArray/pull/717) — `complete/2026/11/adapt-mesh-weighting-library.md`
 - [PyAutoArray#720](https://github.com/PyAutoLabs/PyAutoArray/pull/720) — `complete/2026/11/convolver-blurring-image-warning.md`
