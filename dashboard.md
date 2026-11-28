@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 290 |
+| [Backlog](#backlog) | 291 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -647,7 +647,7 @@ Use the start-dev skill. draft/maintenance/autolens/point_source_cpu_campaign_ow
 </details>
 
 <details>
-<summary><b>Cluster PointSolver — robustness and performance</b> — 3 queued prompt(s), in order</summary>
+<summary><b>Cluster PointSolver — robustness and performance</b> — 4 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster PointSolver — robustness and performance</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md</code> — Phase 1 (cluster-scale robust settings, autolens_profiling#436 → #438 <code>c8c9abb3</code>) MERGED 2026-10-22, record…</summary>
 
@@ -677,6 +677,14 @@ Use the start-dev skill. draft/feature/autolens_workspace/cluster_point_solver_v
 
 ```
 Use the start-dev skill. draft/research/autolens/point_solver_root_refinement.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md">Cluster PointSolver: find the setup that recovers every image on all four…</a> — autolens_profiling · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md
 ```
 
 </details>
@@ -1622,7 +1630,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 230 · ral 27 · wsl-data 20 · local-dev 15 · gpu 1
+Lanes: any 230 · ral 27 · wsl-data 20 · local-dev 16 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3258,7 +3266,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-120 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+121 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3303,7 +3311,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
 - `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
 - `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`
-- _… and 80 more_
+- _… and 81 more_
 
 </details>
 
