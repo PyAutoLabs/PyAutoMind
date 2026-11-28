@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 296 |
+| [Backlog](#backlog) | 297 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1670,7 +1670,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
+Lanes: any 233 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2078,7 +2078,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2196,6 +2196,14 @@ Use the start-dev skill. draft/bug/autolens_workspace/start_here_multistart_comp
 
 ```
 Use the start-dev skill. draft/bug/autofit/visualization_warmup_swallowed_exception.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/pyautogalaxy_mass_profile_centres_deflections_ar.md"><code>@PyAutoGalaxy</code> mass profile centres: deflections are NaN, jump or lose precision…</a> — autogalaxy · large · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/pyautogalaxy_mass_profile_centres_deflections_ar.md
 ```
 
 </details>
