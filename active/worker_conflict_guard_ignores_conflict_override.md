@@ -9,6 +9,7 @@ Autonomy: supervised
 Priority: high
 Status: draft
 Filed: 2026-11-28
+Issued: 2026-11-28
 Epic: autonomous-orchestrators
 Consequence: judge
 Witness: a test that fails on the base commit: with an `active.md` claim whose `conflict-override:` (or `coordination:`) line names task T, `worktree_check_conflict T <repo>` in `bin/worktree.sh` exits 0 (with a line naming the override), while any task the line does not name still conflicts; the batch planner and the shell guard agree on the same fixture

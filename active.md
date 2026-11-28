@@ -102,3 +102,15 @@
 - note: no repo claim, branch or worktree yet. autolens_workspace held by cluster-solver-grid-default (#704, human chat; edits scripts/cluster/* only, no file overlap). Fix is one text edit: merge the two trailing docstrings at fluxes.py lines 271-282.
 - next: on "allow sharing" (or once #704 releases the claim) branch feature/maint-docstrings-al-point-source-fluxes from the plan in the issue body
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## worker-guard-honours-override
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/751
+- issued: 2026-11-28
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5; Opus 5.5 worker at medium effort)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/worker-guard-honours-override
+- repos:
+  - PyAutoBrain: feature/worker-guard-honours-override
+- prompt: active/worker_conflict_guard_ignores_conflict_override.md
+- epic: autonomous-orchestrators (found in trial maintenance shift 2026-11-28-pm, Q46)
+- tier: judge — merge mode: human /prm
