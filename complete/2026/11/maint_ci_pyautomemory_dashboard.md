@@ -49,3 +49,13 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: ci:PyAutoMemory:Dashboard -->
 <!-- filed 2026-11-27 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm)
+
+- Status: complete (verdict, no code change)
+- verdict: https://github.com/PyAutoLabs/PyAutoMemory/issues/155
+- Premise check: unknown (nothing checkable resolved). The re-check still showed the key red, so the task went ahead.
+- Cause: a transient GitHub Pages race. `deploy-pages` saw 0 artifacts about 100 ms after `upload-pages-artifact` finalised `github-pages`. 6 of the last 60 Dashboard runs failed, all with this error.
+- Action: re-ran the failed job of run 45989561499. Attempt 2 passed.
+- Witness: a fresh local Heart tick at 2026-11-28T15:07:32Z reads `ci_status:PyAutoMemory/workflows/Dashboard` as green (summary `success`).
+- Follow-up (the human decides): a retry around `deploy-pages` in `.github/workflows/knowledge_board.yml` is `judge` tier, so it is not done here.
