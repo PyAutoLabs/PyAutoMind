@@ -13,6 +13,8 @@ Witness: a PyAutoArray test builds a DelaunayNN mesh with crowded vertices whose
 Review-minutes: 25
 Unattended: ready
 Lane: wsl-data
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/722
+Issued: 2026-11-28
 
 Filed at the human's request on 2026-11-28, from the science project
 `slacs_bells_subhalo_grid` (`~/Science/Science/active/slacs_bells_subhalo_grid`, Cortex key
