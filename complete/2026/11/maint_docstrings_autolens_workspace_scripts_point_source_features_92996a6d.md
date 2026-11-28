@@ -45,3 +45,14 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: docstrings:autolens_workspace:scripts/point_source/features/time_delays.py:adjacent-docstrings -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-28, shift 2026-11-28-pm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/709 (merge 1dcd598f73d4d757ee0cd47225c4966fe147886c, head 65de10334e8701ea569c6add7922ac527410ac9e)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/708 (closed)
+- Change: the one-line "Checkout `autolens_workspace/*/guides/results`" note after `search.fit` in `scripts/point_source/features/time_delays.py` now shares a docstring with the `__Related Geometric Guide__` text that follows it (−2 lines: a closing and an opening `"""`). No wording changed.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_docstrings.findings_in_source` on the file reads main 1 finding (313→317) → head 0; a full `_hygiene_docstrings.py --root <task bundle> --json-row` scan is complete (0 parse errors, nothing unscanned) and the time_delays key is absent. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (diff two docstring delimiters; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Revert: `git -C autolens_workspace revert -m 1 1dcd598f73d4d757ee0cd47225c4966fe147886c`
