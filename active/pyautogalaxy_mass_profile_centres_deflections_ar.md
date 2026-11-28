@@ -13,6 +13,7 @@ Witness: a test parametrised over every mass profile class asserts that `deflect
 Review-minutes: 25
 Unattended: ready
 Lane: any
+Issued: 2026-11-28
 
 ## Original request (verbatim)
 

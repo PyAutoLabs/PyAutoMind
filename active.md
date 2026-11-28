@@ -1,4 +1,16 @@
 
+## mass-profile-centres
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769
+- issued: 2026-11-28
+- session: claude-code remote, https://claude.ai/code/session_016nhQ8QFSEcKBxaxu8Gu4W5
+- location: cloud session clone (/home/user/pyautogalaxy, ephemeral; no task worktree)
+- status: library-dev
+- prompt: active/pyautogalaxy_mass_profile_centres_deflections_ar.md
+- phase: 1 of 3 (audit only, no source changes; human hold on centre convention before phase 2)
+- repos:
+  - PyAutoGalaxy: feature/mass-profile-centres
+- tier: judge — merge mode: human /prm
+
 ## delaunaynn-barycentric-fallback
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/722
 - issued: 2026-11-28
