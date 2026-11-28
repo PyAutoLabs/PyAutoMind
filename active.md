@@ -103,3 +103,14 @@
 - status: awaiting-input
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+
+## same-model-closeout-ruling
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/753
+- issued: 2026-11-28
+- session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/same-model-closeout-ruling
+- prompt: active/same_model_closeout_ruling_and_escapes_fix.md
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/same-model-closeout-ruling
