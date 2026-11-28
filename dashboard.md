@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 15 |
+| [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 294 |
+| [Backlog](#backlog) | 295 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1517,34 +1517,10 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/706">issue #706</a> — issued 2026-11-28 — in-progress</summary>
+<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/706">issue #706</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/718">autolens_workspace#718</a></summary>
 
 ```
 Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/advanced/pote</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/712">issue #712</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/716">autolens_workspace#716</a></summary>
-
-```
-Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/linear_light_</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/710">issue #710</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/715">autolens_workspace#715</a></summary>
-
-```
-Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/multi_gaussia</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/711">issue #711</a> — issued 2026-11-28 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/714">autolens_workspace#714</a></summary>
-
-```
-Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md
 ```
 
 </details>
@@ -1688,7 +1664,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 231 · ral 27 · wsl-data 21 · local-dev 17 · gpu 1
+Lanes: any 231 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2706,7 +2682,7 @@ Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_cal
 </details>
 
 <details>
-<summary><b>maintenance</b> — 19</summary>
+<summary><b>maintenance</b> — 20</summary>
 
 <details><summary>📋 <a href="draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> — workspaces · small · supervised · high</summary>
 
@@ -2728,6 +2704,14 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 ```
 Use the start-dev skill. draft/maintenance/workspaces/issue_templates_route_bugs_to_hub.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw instead of doubled backslash</a> — autolens_workspace · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md
 ```
 
 </details>
@@ -3235,23 +3219,21 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-28 | issued | <a href="active/maint_docstrings_autolens_workspace_scripts_point_source_features.md">Maintenance: adjacent docstrings in…</a> |
 | 2026-11-28 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md">Maintenance: LaTeX eaten by string escapes in…</a> |
-| 2026-11-28 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md">Maintenance: LaTeX eaten by string escapes in…</a> |
-| 2026-11-28 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md">Maintenance: LaTeX eaten by string escapes in…</a> |
-| 2026-11-28 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md">Maintenance: LaTeX eaten by string escapes in…</a> |
 | 2026-11-28 | issued | <a href="active/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/autonerves/maint_ci_pyautonerves_nerves_board.md">Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board…</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/autolens_workspace_test/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the…</a> |
+| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
+| 2026-11-26 | issued | <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
-| 2026-11-26 | issued | <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs…</a> |
 | 2026-11-26 | issued | <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
@@ -3260,13 +3242,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
+| 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
+| 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
-| 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
@@ -3275,13 +3257,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
+| 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
+| 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
-| 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
@@ -3290,13 +3272,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-06 | filed | <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run…</a> |
 | 2026-11-05 | filed | <a href="draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md">autofit: Samples.with_paths / without_paths break on factor-graph…</a> |
 | 2026-11-05 | filed | <a href="draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md">Write <code>compile_repeats</code> from autolens_profiling's jax_compile tooling…</a> |
+| 2026-11-05 | filed | <a href="draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md">Sibson serial kernel (the one every Nautilus worker runs since #677)…</a> |
+| 2026-11-04 | issued | <a href="active/autonomous_orchestrators_p4c_pilot_run.md">Autonomous orchestrators phase 4c: run the Dev orchestrator pilot…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-05 | filed | <a href="draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md">Sibson serial kernel (the one every Nautilus worker runs since #677)…</a> |
-| 2026-11-04 | issued | <a href="active/autonomous_orchestrators_p4c_pilot_run.md">Autonomous orchestrators phase 4c: run the Dev orchestrator pilot…</a> |
 | 2026-11-02 | filed | <a href="draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md">Unexplained autodiff-vs-FD gaps in the phase-6 gradient records…</a> |
 | 2026-11-02 | filed | <a href="draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md">Imaging sparse-operator path gives a very different log L from dense…</a> |
 | 2026-10-30 | filed | <a href="draft/research/libraries/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
@@ -3305,6 +3287,8 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-10-23 | filed | <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred…</a> |
 | 2026-10-22 | filed | <a href="planned.md#point-plots-yaml-keys-assistant">point-plots-yaml-keys-assistant</a> |
 | 2026-10-21 | filed | <a href="planned.md#interferometer-primary-beam-persistence-mirror">interferometer-primary-beam-persistence-mirror</a> |
+| 2026-10-21 | filed | <a href="draft/docs/autolens_profiling/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
+| 2026-10-21 | filed | <a href="draft/research/autolens_profiling/matrix_free_interferometer_phase5.md">Matrix-free interferometer inversion, phase 5b: profiling note…</a> |
 
 </details>
 
