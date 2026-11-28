@@ -1563,7 +1563,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 
 </details>
 
-<details><summary>📋 <a href="active/worker_conflict_guard_ignores_conflict_override.md">The worker's claim guard ignores a human-approved conflict-override</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/751">issue #751</a> — issued 2026-11-28 — library-dev</summary>
+<details><summary>📋 <a href="active/worker_conflict_guard_ignores_conflict_override.md">The worker's claim guard ignores a human-approved conflict-override</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/751">issue #751</a> — issued 2026-11-28 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/752">PyAutoBrain#752</a></summary>
 
 ```
 Use the start-dev skill. active/worker_conflict_guard_ignores_conflict_override.md
