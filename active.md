@@ -109,10 +109,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/749
 - issued: 2026-11-28
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5; Opus 5.5 worker at medium effort)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/750
 - worktree: /home/jammy/Code/PyAutoLabs-wt/homeostasis-board-readable
 - repos:
   - PyAutoBrain: feature/homeostasis-board-readable
 - prompt: active/homeostasis_board_readable.md
 - epic: autonomous-orchestrators (Phase 14; human feedback on #748)
 - tier: judge — merge mode: human /prm
+- next: human /prm PyAutoBrain#750 (judge). 2 review rounds, the last CLEAN. Also fixes the CI time bomb in test_batch_maintenance_brief.py (fixed review-at).
