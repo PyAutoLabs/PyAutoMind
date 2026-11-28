@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 294 |
+| [Backlog](#backlog) | 295 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1654,7 +1654,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 231 · ral 27 · wsl-data 21 · local-dev 17 · gpu 1
+Lanes: any 231 · ral 27 · wsl-data 22 · local-dev 17 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2062,7 +2062,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2276,6 +2276,14 @@ Use the start-dev skill. draft/bug/health_fixes/ci_timing_execution_coverage.md
 
 ```
 Use the start-dev skill. draft/bug/priors/15_transformed_message_logpdf_jacobian.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/delaunaynn_barycentric_fallback_for_failed_rows.md">DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU</a> — autoarray · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/delaunaynn_barycentric_fallback_for_failed_rows.md
 ```
 
 </details>
