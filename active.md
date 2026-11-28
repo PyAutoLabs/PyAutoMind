@@ -11,21 +11,6 @@
   - PyAutoGalaxy: feature/mass-profile-centres
 - tier: judge — merge mode: human /prm
 
-## delaunaynn-barycentric-fallback
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/722
-- issued: 2026-11-28
-- session: claude-code desktop (session ID unavailable)
-- status: library-shipped, workspace-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/723
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/377
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/723
-- prompt: active/delaunaynn_barycentric_fallback_for_failed_rows.md
-- worktree: ~/Code/PyAutoLabs-wt/delaunaynn-barycentric-fallback
-- repos:
-  - PyAutoArray: feature/delaunaynn-barycentric-fallback
-  - autolens_workspace_test: feature/delaunaynn-barycentric-fallback
-- tier: supervised — merge mode: human /prm
-
 ## autonomous-orchestrators-p4c
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/574
 - issued: 2026-11-04

@@ -16,6 +16,10 @@ Review-minutes: 3
 Unattended: needs-slicing
 Lane: wsl-data
 
+> Partly answered 2026-11-28 by `complete/2026/11/delaunaynn-barycentric-fallback.md` (PyAutoArray#722,
+> merged): question 2 (per-row barycentric fallback replaces NaN), question 5 (SuperLU guard) and the
+> SIGSEGV cause. Questions 3 (early exit) and 4 (what the sampler sees) remain open.
+
 Filed at the human's request on 2026-11-28, from the science project `cowls_diana_v2`
 (`~/Science/Science/active/cowls_diana_v2`, Cortex key `cowls_diana_v2`), RAL job 417195.
 This is an investigation: it ends in a recommendation, and any change to @PyAutoArray follows as

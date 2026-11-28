@@ -1,3 +1,21 @@
+## delaunaynn-barycentric-fallback
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/722
+- completed: 2026-11-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/723
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/377
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/723
+
+- `log_det_sparse_spd_from` raises `LinAlgError` on NaN/inf before SuperLU, which occasionally segfaulted on NaN `AdaptSplit` matrices and killed Nautilus workers on RAL (jobs 417110, 417112, 417100, 417195).
+- Failed Sibson rows (cavity cap, neighbour cap, degenerate) take the barycentric weights of their own simplex instead of NaN, identically on the NumPy reference, numba prange + serial builds and JAX (jit/vmap, finite gradients); rows inside the caps bit-for-bit unchanged. Reverses the deliberate NaN choice of PyAutoArray#629.
+- numba vs JAX parity tests added (max |dw| 4.1e-15); numba parity runs on both builds. Full suite 2720 passed.
+- Research, signed off by the human: 0 failed rows over 603 good-model evaluations (3 completed `mass_total[1]` fits — SLACS slacs0008-0004, simulated pl_eff_0, COWLS COSJ100140+020632; HilbertSNR, max 15 cavity / 17 neighbours of 32), evidence bit-for-bit equal to main. At 599 prior draws (Overlay) 67% had failed rows; 394/399 now finite. HilbertSNR prior draws reach the caps often (111/150). Note: Science/scratch/slacs_bells_segv_20261128/research/RESULTS.md.
+- Trap: numba vs reference is bit-for-bit, but JAX vs numba only ~1 ulp (XLA reorders); pin non-failed rows by digests computed on main, not by a large-cap oracle (argsort length changes summation order).
+- Left open from draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md: questions 3 (early exit) and 4 (what the sampler sees); questions 2 and 5 and the SIGSEGV cause are answered here.
+- Found in passing: likelihood at bad prior draws depends on earlier evaluations in the same worker (state/cache leak, up to 1e-4 relative; ~1e-14 at good models) — flagged for its own task.
+- Human step outstanding: pinned RAL base /mnt/ral/jnightin/PyAuto_wt/sdssj0946-v2 needs this commit before the crashed jobs are resubmitted.
+
+## Original prompt
+
 # DelaunayNN: barycentric fallback for failed rows; no NaN into SuperLU
 
 Type: bug

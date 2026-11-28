@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2470 records across 11 buckets.
+2471 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -210,6 +210,7 @@ markers; everything below GENERATED is rebuilt.
 - [dataset-model-free-grid-offset-pytree-roundtrip](2026/11/dataset-model-free-grid-offset-pytree-roundtrip.md)
 - [delaunay-interpolated-plot](2026/11/delaunay-interpolated-plot.md)
 - [delaunay-smoke-300s-cap](2026/11/delaunay-smoke-300s-cap.md) — Already resolved; nothing was committed. Under the smoke profile `scripts/imaging/features/pixelization/delaun…
+- [delaunaynn-barycentric-fallback](2026/11/delaunaynn-barycentric-fallback.md)
 - [deliverable-block-wave-575](2026/11/deliverable-block-wave-575.md)
 - [dev-metrics-boards](2026/11/dev-metrics-boards.md)
 - [digest-review-table](2026/11/digest-review-table.md) — PyAutoBrain#719. The shift digest opens with a numbered `### Review table` (after the closed-early line and in…
