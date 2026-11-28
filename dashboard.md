@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 291 |
+| [Backlog](#backlog) | 292 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1649,7 +1649,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 230 · ral 27 · wsl-data 20 · local-dev 17 · gpu 1
+Lanes: any 230 · ral 27 · wsl-data 21 · local-dev 17 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2430,7 +2430,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 28</summary>
+<summary><b>research</b> — 29</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2580,6 +2580,14 @@ Use the start-dev skill. draft/research/libraries/plus_y_north_at_fits_load.md
 
 ```
 Use the start-dev skill. draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md">DelaunayNN: is a NaN likelihood the right response to failed natural-neighbour rows?</a> — autoarray · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md
 ```
 
 </details>
