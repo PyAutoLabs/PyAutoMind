@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 3
 Lane: local-dev
 Unattended: ready
+Issued: 2026-11-28
 Verified: 2026-11-28 50bb34be (autolens_workspace)
 Source-key: docstrings:autolens_workspace:scripts/point_source/features/fluxes.py:adjacent-docstrings
 

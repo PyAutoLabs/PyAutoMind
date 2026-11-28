@@ -127,3 +127,14 @@
   - autolens_workspace: feature/maint-docstrings-delaunay
 - prompt: active/maint_docstrings_autolens_workspace_scripts_imaging_features_pixel.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
+
+## maint-docstrings-al-point-source-fluxes
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm (7eeefe0f-1863-404e-9be4-8fa273c3850b)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/autolens_workspace/issues/706#issuecomment-7241268868
+- prompt: active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
+- note: no repo claim, branch or worktree yet. autolens_workspace held by cluster-solver-grid-default (#704, human chat; edits scripts/cluster/* only, no file overlap). Fix is one text edit: merge the two trailing docstrings at fluxes.py lines 271-282.
+- next: on "allow sharing" (or once #704 releases the claim) branch feature/maint-docstrings-al-point-source-fluxes from the plan in the issue body
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
