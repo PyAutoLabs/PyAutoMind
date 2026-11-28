@@ -110,8 +110,9 @@
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/287
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm (2e1bb1a7-65bb-4f83-9c7b-11c50c8997ed)
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-ag-interferometer-llp
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/288
 - prompt: active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 - repos:
