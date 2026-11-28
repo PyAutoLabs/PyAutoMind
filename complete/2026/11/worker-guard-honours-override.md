@@ -1,3 +1,16 @@
+Merged PyAutoBrain#752 (human /prm, 2026-11-28).
+
+The worker's claim guard (`worktree_check_conflict`, `bin/worktree.sh`) now honours a human-approved `conflict-override:`/`coordination:` line, using the planner's own rule. Found in trial maintenance shift 2026-11-28-pm: Q46 parked despite the human's override.
+
+- **One rule:** the claim parsing and `coordinated_for` moved byte for byte to a new `agents/conductors/batch/_claims.py`, which `_orchestrator` re-exports. The shell calls it through `python3 -I`.
+- **Names:** the guard matches by the given name, the `--prompt <path>` stem, or the stem of the requester's own row `prompt:` line. Matching is whole token, with `-` and `_` alike. start_dev, start_library and start_workspace pass `--prompt`.
+- **Fail-safe:** if the helper fails, the claim conflicts. A malformed call (no repo, or a bad or missing `--prompt`) exits 2, never "no conflict".
+- **Scope:** an override frees every repo in the holder's `repos:` block, as the planner always did. This is now documented.
+
+Real case reproduced as freed. 40 targeted tests; full suite 2899 passed. Independent Opus review over 3 rounds: one major fixed (the short slug never matched). Heart dev-ship GREEN.
+
+## Original prompt
+
 # The worker's claim guard ignores a human-approved conflict-override
 
 Type: bug
