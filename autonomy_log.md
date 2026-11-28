@@ -862,15 +862,14 @@ restores the different-model requirement. Rows are written by the watcher
 through the one Mind writer; by hand, `lifecycle.py shadow-row --stage2 --brief
 <slot> --actor unattended-watcher …`.
 
-**Different-model requirement restored 2026-11-28** (human, chat, answering "Does #714's
-shadow row stay merged-unchanged?" with "2"): row autolens_workspace#714 (2026-11-28-pm2)
-is amended to `merged-after-substantive-change`, so under the 2026-11-04 amendment the
-stage-2 adversary leg must again be a different model from the author. A same-model
-close-out session no longer counts as the leg. The watcher does not yet know this
-(`CLOSEOUT_MODEL = WORKER_MODEL` in Brain `agents/conductors/batch/_orchestrator.py`):
-see `draft/feature/pyautobrain/watcher_honours_restored_different_model_adversary.md`. Until it
-ships, an unattended merge would not meet the rule, so a live brief's merge-cap above 0
-needs the human's explicit decision.
+**Same-model adversary kept by ruling 2026-11-28** (PyAutoBrain/AUTONOMY.md "Same-model
+adversary kept — 2026-11-28", PyAutoBrain#753/#754): row autolens_workspace#714
+(2026-11-28-pm2) is amended to `merged-after-substantive-change` and counts as not clean
+(11 of 12 rows clean), but the human ruled "opus 5.5 close out same model is ok", so the
+different-model requirement is not restored for it. The fresh Opus close-out stays the leg;
+the miss is fixed at its cause (close-out checklist notebook-render check; escapes tasks
+prefer `r"""`). A later `reverted` row still demotes `glance`; a further amended row needs a
+fresh ruling.
 
 **Merge actor and read by human — from 2026-11-12** (`PyAutoBrain/AUTONOMY.md`
 "Merge actor and random audit — 2026-11-12"), as in the stage-1 table: the

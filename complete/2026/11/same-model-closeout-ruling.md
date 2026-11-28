@@ -1,3 +1,16 @@
+## Outcome (2026-11-28, merged by human /prm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/PyAutoBrain/pull/754 (merge a6cf09c93860123989ae4850223faa519539fda5, head e342cad513)
+- Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/753 (closed)
+- Ruling recorded: `AUTONOMY.md` "Same-model adversary kept — 2026-11-28". Stage-2 row autolens_workspace#714 stays `merged-after-substantive-change`, but the human ruled the fresh Opus 5.5 close-out remains the adversary leg ("opus 5.5 close out same model is ok"). The revert condition is waived for that row only; a later `reverted` row still demotes `glance`, and a further amended row needs a fresh ruling. Stage 2: 12 rows, 11 clean.
+- Cause fixed: `closeout_template.md` step 2 checks how changed docstring or markdown text renders in the generated notebook; `HYGIENE_ACTION["escapes"]` in `_maintain.py` makes docstrings raw (`r"""`) and gives the notebook reason. Test pinned in `tests/test_maintain_sources.py`.
+- Mind: the stage-2 note in `autonomy_log.md` now reads "kept by ruling" and no longer gates merge-cap.
+- Validation: Brain suite 2897 passed locally (4 `test_prompt_budget` cases deselected: old local Node, pre-existing on main); CI green on the PR; Heart dev-ship GREEN (PyAutoBrain).
+- Superseded scope (dropped by the human): a watcher that switches the close-out to a different model while a stage-2 row is amended.
+
+## Original prompt
+
 # Same-model close-out kept by ruling after the #714 amendment; fix the #714 miss at its cause
 
 Type: feature

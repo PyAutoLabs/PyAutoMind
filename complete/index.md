@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2471 records across 11 buckets.
+2472 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -442,6 +442,7 @@ markers; everything below GENERATED is rebuilt.
 - [root-default-test-env-leak](2026/11/root-default-test-env-leak.md) — fixed in commit 748f8c0bb (this PR). The module's autouse `forget_the_resolver` fixture now deletes `PYAUTO_RO…
 - [rtd-organism-currency](2026/11/rtd-organism-currency.md) — already shipped, closed as a stale draft. PyAutoBrain 1aa2ed4 (#563) renamed `docs/organs/build` to `organs/ha…
 - [rtd-tutorials-consolidated](2026/11/rtd-tutorials-consolidated.md)
+- [same-model-closeout-ruling](2026/11/same-model-closeout-ruling.md) — 2026-11-28, merged by human /prm
 - [scientist-minimal-starter](2026/11/scientist-minimal-starter.md) — already shipped — Mind#502 / PR #503, record `complete/2026/10/scientist-starter-acceptance.md`; slices PyAuto…
 - [search-seed-reproducibility](2026/11/search-seed-reproducibility.md) — already shipped — PyAutoFit#1686 (5bf057f2, 2026-10-14; search-ext A4b), record `complete/2026/10/search-ext-a…
 - [sed-waveband-search-cap](2026/11/sed-waveband-search-cap.md)
