@@ -15,7 +15,7 @@ Review-minutes: 3
 Lane: local-dev
 Unattended: ready
 Issued: 2026-11-28
-Verified: 2026-11-28 50bb34be (autolens_workspace)
+Verified: 2026-11-28 929992ef (autolens_workspace)
 Source-key: docstrings:autolens_workspace:scripts/point_source/features/fluxes.py:adjacent-docstrings
 
 **Re-check first.** Filed from the `hygiene:docstrings` source (published hygiene ledger, day 2026-11-28, 14.9 h old). Before any work, re-read the hygiene ledger (`batch maintain --dry-run --sources hygiene`): if the key is absent from the latest day and that mode is complete, close this draft as already fixed and stop; if the mode reads partial, check the file by hand before any edit.
