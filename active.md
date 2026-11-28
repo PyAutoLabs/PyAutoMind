@@ -119,9 +119,10 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/708
 - issued: 2026-11-28
 - session: shift worker 2026-11-28-pm (e683965a-03b2-4e80-bb6d-19386d8d65ed)
-- status: workspace-dev
+- status: pr-open
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-docstrings-time-delays
 - repos:
   - autolens_workspace: feature/maint-docstrings-time-delays
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/709
 - prompt: active/maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
