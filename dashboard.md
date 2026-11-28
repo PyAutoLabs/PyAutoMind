@@ -1483,7 +1483,7 @@ Use the start-dev skill. active/group_subhalo_sensitivity.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_board_readable.md">Make the Homeostasis board readable: context, grouping, plain statuses</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/749">issue #749</a> — issued 2026-11-28 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_board_readable.md">Make the Homeostasis board readable: context, grouping, plain statuses</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/749">issue #749</a> — issued 2026-11-28 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/750">PyAutoBrain#750</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_board_readable.md
