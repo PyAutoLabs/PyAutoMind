@@ -118,10 +118,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/751
 - issued: 2026-11-28
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5; Opus 5.5 worker at medium effort)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/752
 - worktree: /home/jammy/Code/PyAutoLabs-wt/worker-guard-honours-override
 - repos:
   - PyAutoBrain: feature/worker-guard-honours-override
 - prompt: active/worker_conflict_guard_ignores_conflict_override.md
 - epic: autonomous-orchestrators (found in trial maintenance shift 2026-11-28-pm, Q46)
 - tier: judge — merge mode: human /prm
+- next: human /prm PyAutoBrain#752 (judge). Reproduced: the real short-slug case is now freed; 3 review rounds.
