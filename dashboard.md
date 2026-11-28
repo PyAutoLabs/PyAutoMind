@@ -58,7 +58,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-11-28-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 3 running, 1 finished, 1 refusal reasons · tokens 401116 of 5000000 (cache-read 8127504) · review-at 2026-11-28T16:59Z (as of 2026-11-28T15:13:00Z) · [shift issue #612](https://github.com/PyAutoLabs/PyAutoMind/issues/612#issuecomment-7241163741)
+Live: LIVE · 2 running, 2 finished, 1 refusal reasons · tokens 418774 of 5000000 (cache-read 9106142) · review-at 2026-11-28T16:59Z (as of 2026-11-28T15:14:33Z) · [shift issue #612](https://github.com/PyAutoLabs/PyAutoMind/issues/612#issuecomment-7241163741)
 
 _(nothing to review yet)_
 
@@ -1518,7 +1518,7 @@ Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_poin
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md">Maintenance: LaTeX eaten by string escapes in autogalaxy_workspace/scripts/interferometer/features/line</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/287">issue #287</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md">Maintenance: LaTeX eaten by string escapes in autogalaxy_workspace/scripts/interferometer/features/line</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/287">issue #287</a> — issued 2026-11-28 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/288">autogalaxy_workspace#288</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md
