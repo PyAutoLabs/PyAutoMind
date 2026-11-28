@@ -62,15 +62,24 @@ do not copy them out of the project.
 - **Cost.** A NaN evaluation took 10.6 s on average against 17.0 s for a finite one (4 workers on
   a loaded laptop; a normal evaluation is about 1.3 s on RAL), so a rejected point still pays for
   most of the likelihood.
-- **Context, cause not established.** RAL task 417195_5 died with a Nautilus worker SIGSEGV about
-  450 calls into this search (`autofit.exc.SearchException`, exit code -11), after the same workers
-  had run `light[1]` for six hours. The sister lens COSJ100140+020632 completed the same search.
-  SciPy's SuperLU (`log_det_sparse_spd_from`, `inversion_util.py`) handled 1200 synthetic NaN
-  matrices cleanly on the same SciPy 1.17.1, and a local scan had not reproduced the crash when
-  this was filed. Whether NaN inputs to native code are involved is unknown.
+- **A NaN matrix has killed a worker inside SuperLU (added 2026-11-28, after filing).** The full
+  local scan of 1500 seeded prior draws (919 NaN, 341 finite, 239 `FitException`) lost one worker:
+  exit code -6, glibc `free(): invalid pointer`, and the faulthandler stack ends in
+  `scipy.sparse.linalg.splu` called by `inversion_util.log_det_sparse_spd_from`
+  (`inversion_util.py:951`) from `log_det_regularization_matrix_term`. The matrix it was given has
+  13194 NaN entries (1279 x 1279). It is intermittent: the same parameter vector in a fresh process
+  is rejected cleanly ("Factor is exactly singular"), as are 1800 repeat calls on the saved matrix
+  and 1200 synthetic NaN matrices. SciPy 1.17.1, numba 0.68.1 and NumPy 2.5.4 on both the laptop and
+  RAL.
+- **Not established.** RAL task 417195_5 died with a Nautilus worker SIGSEGV (exit code -11, no
+  stack) about 450 calls into this search, after the same workers had run `light[1]` for six
+  hours; the sister lens COSJ100140+020632 completed the same search. That is consistent with the
+  local death but not shown to be the same failure. Nor is it known whether the bad pointer is
+  SuperLU's own or the trace of an earlier out-of-bounds write elsewhere.
 
-Scripts and outputs: `~/Science/Science/scratch/cowls_diana_v2_segv_417195/` (`nan_probe.py`
-prints the counts above; `segv_scan.py` is the prior-draw scan; `splu_nan.py` the SuperLU test).
+Scripts and outputs: `~/Science/Science/scratch/cowls_diana_v2_segv_417195/` (`README.md`
+lists them: `nan_probe.py` prints the counts above, `segv_scan.py` is the prior-draw scan with the
+crash stack and vector, `crash_vector_regularization_matrix.npy` the matrix SuperLU was given).
 
 ## Questions to answer
 
