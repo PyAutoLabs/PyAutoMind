@@ -46,3 +46,4 @@ The target metric is verified merges (plus accepted drafts and packets) per
 | 2026-11-26-pm | live | 45 | ? | 6 | 3 | 0 | ? | 0 | 0 | 2025671 | 0 |
 | 2026-11-26-pm2 | live | 30 | ? | 0 | 0 | 0 | ? | 0 | 0 | 935250 | 0 |
 | 2026-11-27-pm | shadow | 45 | ? | ? | 0 | 0 | ? | 0 | 0 | 0 | 0 |
+| 2026-11-28-pm | live | 45 | ? | 2 | 2 | 0 | ? | 0 | 0 | 759063 | 0 |
