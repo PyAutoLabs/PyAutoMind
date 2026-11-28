@@ -116,6 +116,16 @@ the ruling on the prompt.
 - asked: 2026-11-27T23:49Z
 - worker: readiness pass
 
+### Q46. maint_docstrings_autolens_workspace_scripts_point_source_features — autolens_workspace is held by your chat task cluster-solver-grid-defa…
+- task: active/maint_docstrings_autolens_workspace_scripts_point_source_features.md
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706
+- kind: question
+- ask: autolens_workspace is held by your chat task cluster-solver-grid-default (#704, edits scripts/cluster/* only). Can this one-docstring fix to fluxes.py share the repo now?
+- options: (a) Allow sharing: next shift ships the glance PR beside #704 · (b) Wait until #704 merges and releases the claim · (c) Drop: retire the draft
+- shift: 2026-11-28-pm
+- asked: 2026-11-28T15:13Z
+- worker: 7eeefe0f
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
