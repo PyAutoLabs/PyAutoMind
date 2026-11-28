@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-11-28T15:11:16Z",
+  "headline": "RED \u2014 23 picks \u00b7 13 in flight",
+  "updated": "2026-11-28T15:12:24Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -24,6 +24,12 @@
       "text": "The imaging `features/advanced/subhalo/sensitivity` example needs improving and padding out before \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/702",
       "prompt": "Use the start-dev skill. active/group_subhalo_sensitivity.md"
+    },
+    {
+      "severity": "red",
+      "text": "Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py \u2014 awaiting-input",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/706",
+      "prompt": "Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_point_source_features.md"
     },
     {
       "severity": "red",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#761 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#765 \u2014 remove-r6-sweep-pins",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765",
       "prompt": null
     }
   ]
