@@ -105,3 +105,14 @@
 - status: awaiting-input
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+
+## maint-escapes-ag-interferometer-llp
+- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/287
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm (2e1bb1a7-65bb-4f83-9c7b-11c50c8997ed)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-ag-interferometer-llp
+- prompt: active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - autogalaxy_workspace: feature/maint-escapes-ag-interferometer-llp
