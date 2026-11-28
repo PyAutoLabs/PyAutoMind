@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 3
 Lane: local-dev
 Unattended: ready
+Verified: 2026-11-28 929992ef (autolens_workspace)
 Source-key: escapes:autolens_workspace:scripts/imaging/features/advanced/potential_correction/likelihood_function.py:latex-escapes
 
 **Re-check first.** Filed from the `hygiene:escapes` source (published hygiene ledger, day 2026-11-28, 20.3 h old). Before any work, re-read the hygiene ledger (`batch maintain --dry-run --sources hygiene`): if the key is absent from the latest day and that mode is complete, close this draft as already fixed and stop; if the mode reads partial, check the file by hand before any edit.
