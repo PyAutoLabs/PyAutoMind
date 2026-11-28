@@ -113,3 +113,48 @@
 - note: no repo claim, branch or worktree yet. autolens_workspace held by cluster-solver-grid-default (#704, human chat; edits scripts/cluster/* only, no file overlap). Fix is one text edit: merge the two trailing docstrings at fluxes.py lines 271-282.
 - next: on "allow sharing" (or once #704 releases the claim) branch feature/maint-docstrings-al-point-source-fluxes from the plan in the issue body
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## maint-escapes-al-imaging-llp
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/710
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm2 (77528d30)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-imaging-llp
+- prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-imaging-llp
+
+## maint-escapes-al-imaging-mge
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/711
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm2 (b9acd709-9d33-41c2-b141-657a6571eab7)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-imaging-mge
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-imaging-mge
+- prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## maint-escapes-al-imaging-potcorr
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/712
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm2 (77f3cbb5-6f3f-4765-a05c-f87e5b0bd33a)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-imaging-potcorr
+- prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-imaging-potcorr
+
+## maint-escapes-al-imaging-pixelization
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/713
+- issued: 2026-11-28
+- session: shift worker 2026-11-28-pm2 (c65412a1-b3ad-4368-bf6c-3393d692bf10)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-imaging-pixelization
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-imaging-pixelization
+- prompt: active/maint_escapes_autolens_workspace_scripts_imaging_features_pixeliza.md
+- coordination: shares autolens_workspace with the shift 2026-11-28-pm2 siblings maint_escapes_autolens_workspace_scripts_imaging_features_advanced, maint_escapes_autolens_workspace_scripts_imaging_features_linear_l and maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga (one file each, no overlap)
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
