@@ -6,7 +6,7 @@
 - location: cloud session clone (/home/user/pyautogalaxy, ephemeral; no task worktree)
 - status: library-dev
 - prompt: active/pyautogalaxy_mass_profile_centres_deflections_ar.md
-- phase: 1 of 3 (audit only, no source changes; human hold on centre convention before phase 2)
+- phase: 1 of 3 done — audit posted (PyAutoGalaxy#769 comment 7247141999), witness on feature/mass-profile-centres (242 pass / 83 strict xfail); HOLD: human to agree centre convention + Sersic CSE split before phase 2
 - repos:
   - PyAutoGalaxy: feature/mass-profile-centres
 - tier: judge — merge mode: human /prm
