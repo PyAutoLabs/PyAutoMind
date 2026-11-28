@@ -644,7 +644,7 @@ close-out since PyAutoBrain#364) stays listed below and is named as uncounted.
 Its protocol, power calculation and pre-registered rule are in
 `complete/2026/09/prm-shadow-row-notify-tier.md` (under `## Original prompt`).
 
-Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 82; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
+Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 84; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 
 **Re-marked 2026-11-12 (human ruling on the M1.4 recount, programme session):** 30 rows of the 2026-10-02 → 11-03 window whose completion records say the merge was a human-typed `/prm` now carry merge actor `human-/prm` and are left out of the count (AUTONOMY.md "Ledger accuracy"; "Merge actor and random audit — 2026-11-12"). The recount named 31; `fixed-model-json` (PyAutoFit#1708) stays counted under the 2026-11-04 ruling that names it. Recount: `python3 scripts/lifecycle.py shadow-recount -v`.
 
@@ -841,6 +841,8 @@ week, never a hand-picked one.
 | 2026-11-27 | a_compound_prior_model_reloaded_from_model (PyAutoFit#1810) | glance | tests test_prior_order 8 passed (5 fail reverted), covering modules 1380 passed / smoke import check latent_variables.py PASS / review independent Opus CLEAN / heart GREEN / witness reload keeps order (paths, identifier, instance_from_vector equal) | merged-unchanged | 1 | human-/prm (mergedBy Jammy2211) |  |
 | 2026-11-27 | jit_cache_not_hit_modeling_visualization (autolens_workspace_test#376) | glance | tests n/a (witness is the test) / smoke import check delaunay.py PASS / review independent Opus CLEAN x2 / heart GREEN / witness cold probe rectangular 18.2x, delaunay 23.3x, both scripts exit 0 | merged-unchanged | 1 | human-/prm (mergedBy Jammy2211) |  |
 | 2026-11-28 | maint-docstrings-delaunay (autolens_workspace#707) | glance | scanner 4 pairs → [] on ec71d1e8, py_compile OK / targeted smoke delaunay.py TIMEOUT 315s at 300s cap (load 33/12 cores), PASS 621.9s at 900s cap / review CLEAN / heart GREEN / witness scanner proxy (ledger day pending) | merged-unchanged | 1 | human-/prm (mergedBy Jammy2211) |  |
+| 2026-11-28 | maint-escapes-al-imaging-pixelization (autolens_workspace#717) | glance | tests n/a (workspace) / smoke import check imaging/modeling.py PASS / review independent CLEAN / heart STALE (acked in brief) / witness _hygiene_escapes warned 1->0 silent 1->0, -W error compile clean | merged-unchanged | 1 | human-/prm (mergedBy Jammy2211) |  |
+| 2026-11-28 | maint-docstrings-al-point-source-fluxes (autolens_workspace#718) | glance | tests n/a (workspace) / smoke import check imaging/modeling.py PASS / review independent CLEAN / heart STALE (acked in brief) / witness proxy AST adjacent docstrings 1->0, file parses | merged-unchanged | 1 | human-/prm (mergedBy Jammy2211) |  |
 
 ## Unattended `glance` sub-window (stage 2) — opened 2026-11-04
 

@@ -1,3 +1,17 @@
+## Outcome (2026-11-28, shift 2026-11-28-pm2, merged by human /prm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/718 (merge e5a5ac6c2f7b1779923290f654b9b5386ea210a4, head 4078b7f5d0)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/706 (closed)
+- Change: in `scripts/point_source/features/fluxes.py` the trailing results-pointer docstring and the `__Related Geometric Guide__` docstring are merged into one block (2 lines deleted, prose unchanged), matching the `time_delays.py` sibling.
+- History: parked in shift 2026-11-28-pm on Q46 (autolens_workspace held by cluster-solver-grid-default); the human answered "share the repo"; the worker guard ignored the override (fixed in PyAutoBrain#752); resumed in 2026-11-28-pm2.
+- Witness (pre-merge proxy, worker): AST scan of adjacent docstrings main 1 → head 0, file parses. The ledger form follows on the next hygiene run.
+- Gate: tests n/a (workspace) / smoke import check imaging/modeling.py PASS / review independent CLEAN / Heart STALE, acknowledged in the brief / CI GREEN 8/8.
+- Not merged unattended: the shift's merge-cap 3 was reached; merged by the human's /prm, unchanged (one worker commit).
+- Revert: `git -C autolens_workspace revert -m 1 e5a5ac6c2f7b1779923290f654b9b5386ea210a4`
+
+## Original prompt
+
 # Maintenance: adjacent docstrings in autolens_workspace/scripts/point_source/features/fluxes.py
 
 Type: maintenance

@@ -1,3 +1,16 @@
+## Outcome (2026-11-28, shift 2026-11-28-pm2, merged by human /prm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/717 (merge 348b4882d5d694d4789d566c126701692b741bb1, head cff76a51ac)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/713 (closed)
+- Change: the module docstring of `scripts/imaging/features/pixelization/likelihood_function.py` is now `r"""`, so its LaTeX (`\theta`, `\chi`, `\lambda`, `\rm`) survives Python's escape handling and the notebook converter output is byte-identical. One line, docstring only.
+- Witness (pre-merge, worker): `_hygiene_escapes` main warned 1 silent 1 → head warned 0 silent 0; `-W error` compile clean. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: tests n/a (workspace) / smoke import check imaging/modeling.py PASS / review independent CLEAN / Heart STALE, acknowledged in the brief / CI GREEN 8/8.
+- Not merged unattended: the shift's merge-cap 3 was reached; merged by the human's /prm, unchanged (one worker commit).
+- Revert: `git -C autolens_workspace revert -m 1 348b4882d5d694d4789d566c126701692b741bb1`
+
+## Original prompt
+
 # Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/imaging/features/pixelization/
 
 Type: maintenance

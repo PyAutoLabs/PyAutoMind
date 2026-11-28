@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2468 records across 11 buckets.
+2470 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -338,7 +338,9 @@ markers; everything below GENERATED is rebuilt.
 - [magnification-maps-image-plane](2026/11/magnification-maps-image-plane.md)
 - [magnification-maps-source-plane](2026/11/magnification-maps-source-plane.md)
 - [magnification-maps-uncertainty](2026/11/magnification-maps-uncertainty.md)
+- [maint-docstrings-al-point-source-fluxes](2026/11/maint-docstrings-al-point-source-fluxes.md) — 2026-11-28, shift 2026-11-28-pm2, merged by human /prm
 - [maint-docstrings-delaunay](2026/11/maint-docstrings-delaunay.md)
+- [maint-escapes-al-imaging-pixelization](2026/11/maint-escapes-al-imaging-pixelization.md) — 2026-11-28, shift 2026-11-28-pm2, merged by human /prm
 - [maint_ci_pyautomemory_dashboard](2026/11/maint_ci_pyautomemory_dashboard.md)
 - [maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d](2026/11/maint_docstrings_autolens_workspace_scripts_point_source_features_92996a6d.md)
 - [maint_escapes_autogalaxy_workspace_scripts_interferometer_features](2026/11/maint_escapes_autogalaxy_workspace_scripts_interferometer_features.md)
