@@ -15,15 +15,15 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/722
 - issued: 2026-11-28
 - session: claude-code desktop (session ID unavailable)
-- status: workspace-dev
+- status: library-shipped, workspace-shipped, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/723
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/377
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/723
 - prompt: active/delaunaynn_barycentric_fallback_for_failed_rows.md
 - worktree: ~/Code/PyAutoLabs-wt/delaunaynn-barycentric-fallback
 - repos:
   - PyAutoArray: feature/delaunaynn-barycentric-fallback
   - autolens_workspace_test: feature/delaunaynn-barycentric-fallback
-- note: workspace follow-up = autolens_workspace_test scripts/misc/jax_assertions/delaunay_nn_caps.py:277 asserts cap-16 NaN rows; must assert finite fallback instead (fails on the branch; delaunay_nn.py passes)
 - tier: supervised — merge mode: human /prm
 
 ## autonomous-orchestrators-p4c
