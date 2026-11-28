@@ -1555,7 +1555,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/same_model_closeout_ruling_and_escapes_fix.md">Same-model close-out kept by ruling after the #714 amendment; fix the #714…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/753">issue #753</a> — issued 2026-11-28 — library-dev</summary>
+<details><summary>📋 <a href="active/same_model_closeout_ruling_and_escapes_fix.md">Same-model close-out kept by ruling after the #714 amendment; fix the #714…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/753">issue #753</a> — issued 2026-11-28 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/754">PyAutoBrain#754</a></summary>
 
 ```
 Use the start-dev skill. active/same_model_closeout_ruling_and_escapes_fix.md
