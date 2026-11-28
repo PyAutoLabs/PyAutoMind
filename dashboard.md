@@ -1502,7 +1502,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_imaging_features_pixel.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/imaging/features/pixelization/delaunay.p</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/705">issue #705</a> — issued 2026-11-28 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_docstrings_autolens_workspace_scripts_imaging_features_pixel.md">Maintenance: adjacent docstrings in autolens_workspace/scripts/imaging/features/pixelization/delaunay.p</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/705">issue #705</a> — issued 2026-11-28 — pr-open (decision-taken: smoke cap raised to 900s under load; /prm) — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/707">autolens_workspace#707</a></summary>
 
 ```
 Use the start-dev skill. active/maint_docstrings_autolens_workspace_scripts_imaging_features_pixel.md
