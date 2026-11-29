@@ -162,7 +162,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (M5a human /prm; M5b pending on PyAutoBrain after M6)
+- library-pr: https://github.com/PyAutoLabs/PyAutoDNA/pull/10
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoDNA: claude/maintenance-scope-round-2-2lh8mu
