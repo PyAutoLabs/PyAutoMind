@@ -16,21 +16,6 @@
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/903
 
-## autonomous-orchestrators-p4c
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/574
-- issued: 2026-11-04
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session
-- status: library-shipped, awaiting-merge (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29)
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/755
-- closeout-body: write-up drafted 2026-11-29 (pilot.md ? cells filled); lifecycle close after #755 merges
-- worktree: ~/Code/PyAutoLabs-wt/autonomous-orchestrators-p4c
-- repos:
-  - PyAutoBrain: feature/autonomous-orchestrators-p4c
-- prompt: active/autonomous_orchestrators_p4c_pilot_run.md
-- epic: autonomous-orchestrators (phase 4c of 4a–4c)
-- pre-check: open shadow tick on system python3.10, minimal env — 6 notify proposals, 0 spawns (2026-11-04)
-- tier: judge — merge mode: human /prm
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12
