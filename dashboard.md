@@ -1643,7 +1643,7 @@ Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m7a_unit_warnings_capture.md">Maintenance M7a: capture warnings in the library unit runs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/385">issue #385</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m7a_unit_warnings_capture.md">Maintenance M7a: capture warnings in the library unit runs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/385">issue #385</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/386">PyAutoHeart#386</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m7a_unit_warnings_capture.md
