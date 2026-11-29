@@ -62,3 +62,4 @@ minute for a live row. `batch calibrate` reports forecast against actual.
 The `?` cells were filled at the 4c close-out on 2026-11-29 (PyAutoBrain#574): `review-minutes-actual` from each record's `- review-minutes-actual:` line in `batches/<slot>.md`; `overrules` as 0, by the human's ruling "0 unless recorded" (no batch record records an overrule); and the shadow `merges` of 2026-11-13-am (8) and 2026-11-27-pm (1) from a GitHub search of PRs the human merged in the org inside each shift window, counted 2026-11-29.
 
 The 2026-11-24-am `tokens` cell was corrected on 2026-11-29 from `unmeasured` to 856496 (689002 measured + 167494 from Codex session `ed9c0813`, which the watcher marked unmeasured while it was still running; read again after PyAutoBrain#760). `pilot.jsonl` carries the same correction.
+| 2026-11-29-pm | live | 45 | 11 | ? | - | 3 | 3 | 0 | ? | 0 | 0 | 931933 | 0 |
