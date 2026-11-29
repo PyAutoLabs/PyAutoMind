@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2487 records across 11 buckets.
+2489 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -418,6 +418,7 @@ markers; everything below GENERATED is rebuilt.
 - [parked-claim-not-a-claim](2026/11/parked-claim-not-a-claim.md)
 - [parked-hold-grace](2026/11/parked-hold-grace.md)
 - [phase-7a-parity-gates-plan](2026/11/phase-7a-parity-gates-plan.md)
+- [piemass-e0-exact](2026/11/piemass-e0-exact.md)
 - [pilot-minutes-forecast-and-dev-time](2026/11/pilot-minutes-forecast-and-dev-time.md) — 2026-11-29, merged by human /prm
 - [plot-grid-small-datasets-indexes](2026/11/plot-grid-small-datasets-indexes.md)
 - [plot-rst-missing-exports](2026/11/plot-rst-missing-exports.md)
@@ -462,6 +463,7 @@ markers; everything below GENERATED is rebuilt.
 - [sed-waveband-search-cap](2026/11/sed-waveband-search-cap.md)
 - [seed-samplers-byte-stable](2026/11/seed-samplers-byte-stable.md) — Seeded every search in the autofit_visualization gallery producers (seed=1 on DynestyStatic, Emcee, Zeus, LBFG…
 - [sensitivity-slam-source-pixelized-mappervalued](2026/11/sensitivity-slam-source-pixelized-mappervalued.md)
+- [sersic-cse-qr](2026/11/sersic-cse-qr.md)
 - [sersic-products-read-sed-output-dir](2026/11/sersic-products-read-sed-output-dir.md) — already shipped — euclid_strong_lens_modeling_pipeline 126167b00 (2026-10-05) "catalogue: read Sersic fits fro…
 - [session-start-hook-copies-regen](2026/11/session-start-hook-copies-regen.md) — shipped, closed. The 2026-09-29 sweep PRs landed. On HEAD of all 27 swept repos, `.claude/hooks/session-start.…
 - [shift-defaults-4-workers-5m](2026/11/shift-defaults-4-workers-5m.md)

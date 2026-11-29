@@ -1,3 +1,17 @@
+## sersic-cse-qr
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/776
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779
+
+- **Root cause:** NumPy solved the CSE amplitude least-squares with `scipy.linalg.lstsq` (gelsd/SVD). On the ill-conditioned 80×50 matrix (cond 1e16–6e17), it truncated small singular values and returned a rank-deficient fit (rank 41–44/50), dropping the core components. Central κ was 37× too high for n = 0.6, so NumPy Sersic deflections were 5.8× off at 1e-4″ and ~1e-3 off at 1″. JAX (QR since #727) was right.
+- **Fix (PyAutoGalaxy#779):** both backends use `xp.linalg.qr` + `solve_triangular`; JAX is unchanged. NumPy now matches JAX and a 40-digit mpmath reference (≤ 4e-5 at 1e-3″, ≤ 1e-6 beyond). Affected: Sersic, Exponential, DevVaucouleurs, SersicGradient (± Sph), plus the NFW CSE methods (their analytic default deflections are unchanged).
+- **Lesson:** at cond ~1e17 even two QR implementations (LAPACK vs XLA) differ by ~1e-6 in amplitudes. Test the fitted κ and the amplitude difference relative to the largest amplitude, not rtol 1e-10.
+- **Validation:** 19 new tests (11 fail on main); `test_autogalaxy` and `test_autolens` pass; smoke 59/59; independent mpmath check.
+- **Out of scope:** n = 0.6 beyond r_max = 3.4″ (~1.7% at 10″) and n ≥ 2.5 at r ≤ 1e-4″, both shared by the two backends.
+
+## Original prompt
+
 # Sersic-family CSE deflections disagree between NumPy and JAX near the centre
 
 Type: bug
