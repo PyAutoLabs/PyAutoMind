@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m2b_census_fresh_pass_glance.md">Maintenance M2b: a fresh structured pass makes a parked SLOW row glance</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/778">issue #778</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m2b_census_fresh_pass_glance.md">Maintenance M2b: a fresh structured pass makes a parked SLOW row glance</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/778">issue #778</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/779">PyAutoBrain#779</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m2b_census_fresh_pass_glance.md
