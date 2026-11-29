@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2493 records across 11 buckets.
+2494 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -433,6 +433,7 @@ markers; everything below GENERATED is rebuilt.
 - [premise-lane-checks](2026/11/premise-lane-checks.md)
 - [procedure-lines-trim](2026/11/procedure-lines-trim.md) — PR is the tracking surface
 - [profiles-declare-once-s0-pin](2026/11/profiles-declare-once-s0-pin.md) — Added `test_autogalaxy/profiles/test_profile_identity.py` and the golden file `test_autogalaxy/profiles/files/…
+- [profiles-declare-once-s1-derive](2026/11/profiles-declare-once-s1-derive.md) — Added the private derivation helper `autogalaxy/profiles/_derive.py` (`derived_init_from`, `Derivation`) and `…
 - [prompt-sync-detached-push](2026/11/prompt-sync-detached-push.md)
 - [prompt-sync-explicit-paths](2026/11/prompt-sync-explicit-paths.md)
 - [pseudo-det-rebaseline](2026/11/pseudo-det-rebaseline.md)
