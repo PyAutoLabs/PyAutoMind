@@ -132,14 +132,15 @@
 - issued: 2026-11-29
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s0-pin
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s0_pin.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
-- commit: PyAutoGalaxy 8112bcf8 on feature/profiles-declare-once-s0-pin (pushed; no PR yet)
+- commit: PyAutoGalaxy 8112bcf8 on feature/profiles-declare-once-s0-pin (pushed)
 - validation: test_profile_identity.py 185 passed (1.6s); full test_autogalaxy 2413 passed, 11 skipped (3m30s, autofit/autoarray/autonerves 2026.11.29.1 + numba); snapshot matches the intake baseline (184 names, 146 identifiers) apart from stricter fields; mutation checks (linear prior sigma, lp.Sersic default, lmp.Sersic base order, lmp_mapping_dict entry) all fail the test
 - note: linear `Sph` classes map to the elliptical standard parent today (lp_linear.SersicSph → lp.Sersic); pinned as is
-- parked: 2026-11-29 /ship_library stopped at the dev-ship gate — Heart readiness --dev --repos PyAutoGalaxy = STALE, sole reason "PyAutoLens: CI status unavailable" (session cannot read PyAutoLens Actions; attaching PyAutoLens was denied). PyAutoGalaxy main CI green at 800806ef (Tests 46291858933, Docs 46291858847); published Heart feed GREEN 18:01Z. No PR opened.
-- next: re-run /ship_library from a surface that can read PyAutoLens CI (or with PyAutoLens attached), open the PR closing PyAutoGalaxy#783 with pending-release, then human /prm; after merge file slice 1 under the epic
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784
+- next: human /prm on PyAutoGalaxy#784 (dev-ship gate GREEN 2026-11-29 19:25Z; workspace impact none, test-only); after merge file slice 1 under the epic
 - tier: judge — merge mode: human /prm
