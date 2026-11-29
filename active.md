@@ -39,9 +39,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/767
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-out-of-tier-findings
 - prompt: active/maintenance_brief_silently_drops_out_of_tier_findings.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/768
+- witness: passed 2026-11-29 on a live preview (29 read = 0 filed + 4 skipped + 25 out of tier)
 - repos:
   - PyAutoBrain: feature/maintenance-out-of-tier-findings
 - epic: autonomous-orchestrators
