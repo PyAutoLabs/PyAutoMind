@@ -106,9 +106,9 @@ Slices, in build order:
 1. `complete/2026/11/maintenance-judge-tasks-may-start.md` (merged, PyAutoBrain#771)
 2. `complete/2026/11/maintenance-filing-housekeeping.md` (merged, PyAutoBrain#773)
 3. `complete/2026/11/maintenance-absolute-timing-budgets.md` (merged, PyAutoHeart#379)
-4. `active/maintenance_m3b_slow_and_orphan_timing_findings.md` (building, PyAutoBrain#774; Heart main-only rows landed first, PyAutoHeart#382)
-5. `draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md`
-6. `draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md`
+4. `complete/2026/11/maintenance-slow-timing-findings.md` (merged, PyAutoBrain#775; Heart main-only rows first, PyAutoHeart#382)
+5. `active/maintenance_m4_key_easy_hygiene_modes.md` (building, PyAutoBrain#776)
+6. `active/maintenance_m2_remeasure_parked_scripts.md` (Heart half building, PyAutoHeart#383; Brain half `draft/feature/pyautobrain/maintenance_m2b_census_fresh_pass_glance.md` after M4)
 7. `draft/feature/pyautodna/maintenance_m5_dependency_cap_drift_findings.md`
 8. `draft/feature/pyautobrain/maintenance_m6_stale_api_docs_findings.md`
 9. `active/maintenance_m7_cli_noise_findings_plan.md` (plan approved 2026-11-29, PyAutoHeart#380; build slices `maintenance_m7a`–`m7d` filed as drafts)

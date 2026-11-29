@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 12 |
+| [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1013,7 +1013,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 49 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 48 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1071,10 +1071,10 @@ Use the start-dev skill. draft/feature/pyautobrain/golden_parity_s7_notify_doctr
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md">Maintenance M4: key the config, crlf, artifacts and tokens hygiene modes</a> — pyautobrain · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_m2b_census_fresh_pass_glance.md">Maintenance M2b: a fresh structured pass makes a parked SLOW row glance</a> — pyautobrain · small · supervised · normal</summary>
 
 ```
-Use the start-dev skill. draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md
+Use the start-dev skill. draft/feature/pyautobrain/maintenance_m2b_census_fresh_pass_glance.md
 ```
 
 </details>
@@ -1139,14 +1139,6 @@ Use the start-dev skill. draft/feature/pyautoheart/golden_parity_s4_heart_family
 
 ```
 Use the start-dev skill. draft/feature/pyautoheart/golden_parity_s5_profiling_drift_reads_parity_json.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md">Maintenance M2: parked scripts are re-measured</a> — pyautoheart · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md
 ```
 
 </details>
@@ -1664,10 +1656,18 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/774">issue #774</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/775">PyAutoBrain#775</a></summary>
+<details><summary>📋 <a href="active/maintenance_m2_remeasure_parked_scripts.md">Maintenance M2: parked scripts are re-measured</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/383">issue #383</a> — issued 2026-11-29 — library-dev</summary>
 
 ```
-Use the start-dev skill. active/maintenance_m3b_slow_and_orphan_timing_findings.md
+Use the start-dev skill. active/maintenance_m2_remeasure_parked_scripts.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/maintenance_m4_key_easy_hygiene_modes.md">Maintenance M4: key the config, crlf, artifacts and tokens hygiene modes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/776">issue #776</a> — issued 2026-11-29 — library-dev</summary>
+
+```
+Use the start-dev skill. active/maintenance_m4_key_easy_hygiene_modes.md
 ```
 
 </details>
@@ -1811,7 +1811,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 233 · local-dev 32 · ral 28 · wsl-data 21 · gpu 1
+Lanes: any 233 · local-dev 31 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3376,19 +3376,20 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-11-29 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md">Maintenance: LaTeX eaten by string escapes in…</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> |
-| 2026-11-29 | issued | <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> |
+| 2026-11-29 | issued | <a href="active/maintenance_m4_key_easy_hygiene_modes.md">Maintenance M4: key the config, crlf, artifacts and tokens hygiene…</a> |
+| 2026-11-29 | issued | <a href="active/maintenance_m2_remeasure_parked_scripts.md">Maintenance M2: parked scripts are re-measured</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/autonerves/maint_ci_pyautonerves_nerves_board.md">Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board…</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/autolens_workspace_test/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the…</a> |
-| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | issued | <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs…</a> |
 | 2026-11-26 | issued | <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
@@ -3398,12 +3399,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
-| 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 | 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
@@ -3413,12 +3414,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
-| 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
 | 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
@@ -3428,12 +3429,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-06 | filed | <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run…</a> |
 | 2026-11-05 | filed | <a href="draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md">autofit: Samples.with_paths / without_paths break on factor-graph…</a> |
 | 2026-11-05 | filed | <a href="draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md">Write <code>compile_repeats</code> from autolens_profiling's jax_compile tooling…</a> |
-| 2026-11-05 | filed | <a href="draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md">Sibson serial kernel (the one every Nautilus worker runs since #677)…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-05 | filed | <a href="draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md">Sibson serial kernel (the one every Nautilus worker runs since #677)…</a> |
 | 2026-11-02 | filed | <a href="draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md">Unexplained autodiff-vs-FD gaps in the phase-6 gradient records…</a> |
 | 2026-11-02 | filed | <a href="draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md">Imaging sparse-operator path gives a very different log L from dense…</a> |
 | 2026-10-30 | filed | <a href="draft/research/libraries/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
@@ -3443,7 +3444,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-10-22 | filed | <a href="planned.md#point-plots-yaml-keys-assistant">point-plots-yaml-keys-assistant</a> |
 | 2026-10-21 | filed | <a href="planned.md#interferometer-primary-beam-persistence-mirror">interferometer-primary-beam-persistence-mirror</a> |
 | 2026-10-21 | filed | <a href="draft/docs/autolens_profiling/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
-| 2026-10-21 | filed | <a href="draft/research/autolens_profiling/matrix_free_interferometer_phase5.md">Matrix-free interferometer inversion, phase 5b: profiling note…</a> |
 
 </details>
 

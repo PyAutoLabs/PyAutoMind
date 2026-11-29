@@ -1,3 +1,31 @@
+Merged PyAutoBrain#775 on 2026-11-29 (human `/prm`). Slice M3b of the maintenance scope review (PyAutoBrain#769); issue PyAutoBrain#774. PyAutoHeart#382 (timing rows from `main` only) merged first.
+
+The timing source counted Heart-flagged regressions only, so slow-but-stable tests, gates, scripts and imports never became findings. Now it reads Heart's absolute budgets (M3a `performance.over_budget`). Brain reads only Heart's flags (decision 4).
+
+Now:
+- **New keys,** all `judge` (decision 5), from Heart's stable row ids and full names, with Python legs folded:
+  - `slow:unit:<repo>:<test file>`, one per file, top 10 tests in the evidence;
+  - `slow:gate:<repo>:<workflow>`;
+  - `slow:script:<repo>:<entry>`;
+  - `timing:import:<repo>:<pkg>`, which also takes `slowed_imports` and red/yellow `import_time` regressions.
+- **Orphan families:** red/yellow per-row `script_timing` / `workspace_testmode_timing` rows map to `timing:script:`. On the cloud board today only grey coverage rows exist.
+- **One draft per target:** a regression on an over-budget target folds into its `slow:` finding. `fold_needles` makes an existing regression draft skip the `slow:` key. Failures (`smoke:`, `ci:`) never fold.
+- **Honest closing (M8):** `read_carries` keeps `slow:` and `timing:import:` drafts of a budget-incomplete repo open, and every `slow:` draft on a pre-M3a board.
+- **Release workflows:** release-execution workflows are never findings.
+- **Action text:** speed is proven by CI on the PR head against Heart's baseline (`Before → after:`); laptop numbers are advisory; never raise a budget here.
+- **Summaries** show Heart's leave threshold when a row is listed by hysteresis.
+
+Evidence:
+- **Tests:** 23 M3b tests, which fail on base `f801819` and on the pre-fix commit. Suite: 3067 passed, 3 skipped. CI 2/2 GREEN at `cd764a0`; merged as `3a56272`.
+- **Live dry run,** twice: the same 37 new keys (27 `slow:unit`, 6 `slow:gate`, 1 `slow:script`, 3 `timing:import`).
+- **Review:** an independent Opus review found FINDINGS. The three should-fixes were incomplete-repo imports, a fragile `Carried` set subclass, and two drafts per target. All were fixed in `cd764a0`; the re-review was CLEAN.
+
+Still open:
+- **Witness, live half:** a live maintenance shift opens at least one speed-up PR whose body carries before and after CI timings. The human launches it.
+- **Residual nits:** a pre-M3a board after a Heart rollback does not carry over-budget-only import drafts. Whole-token matching treats spaces in workflow names as boundaries, which predates this slice.
+
+## Original prompt
+
 # Maintenance M3b: slow and orphan timing rows become findings
 
 Type: feature

@@ -17,7 +17,7 @@ Witness: the hygiene ledger lists stale caps with keys; the same day gives the s
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md (M4 first)
+Blocked-by: active/maintenance_m4_key_easy_hygiene_modes.md (M4 first, PyAutoBrain#776)
 
 Slice M5 of the maintenance scope review (phase 14). The plan is `Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved by the human 2026-11-29 and copied into PyAutoBrain#769. Read its sections 1 (row 7), 2, 3 and 7. Build after M4.
 
