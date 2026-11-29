@@ -13,6 +13,7 @@ Witness: a test comparing NumPy, JAX and a reference for SersicSph/Exponential/D
 Review-minutes: 25
 Unattended: ready
 Lane: any
+Issued: 2026-11-29
 
 # Sersic-family CSE deflections disagree between NumPy and JAX near the centre
 

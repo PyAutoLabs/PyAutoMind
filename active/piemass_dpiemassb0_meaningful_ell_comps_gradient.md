@@ -14,6 +14,7 @@ Witness: a test that `jax.grad` of summed deflections w.r.t. `ell_comps` at e = 
 Review-minutes: 14
 Unattended: needs-slicing
 Lane: any
+Issued: 2026-11-29
 
 # PIEMass / dPIEMassB0: meaningful ell_comps gradient below the 1e-5 ellipticity clip
 

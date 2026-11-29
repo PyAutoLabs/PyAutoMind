@@ -13,6 +13,7 @@ Witness: `test_centre_behaviour.py` JAX value and gradient cases pass for all si
 Review-minutes: 25
 Unattended: ready
 Lane: any
+Issued: 2026-11-29
 
 # Make the six JAX-untraceable mass profiles traceable
 
