@@ -57,7 +57,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-11-29-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 4 finished, 1 refusal reasons · tokens 704473 of 5000000 (close-outs 46774; cache-read 18604083) · review-at 2026-11-29T18:00Z (as of 2026-11-29T11:53:23Z) · [shift issue #614](https://github.com/PyAutoLabs/PyAutoMind/issues/614#issuecomment-7255346267)
+Live: LIVE · 5 finished, 1 refusal reasons · tokens 848081 of 5000000 (close-outs 159497; cache-read 21952197) · review-at 2026-11-29T18:00Z (as of 2026-11-29T11:59:23Z) · [shift issue #614](https://github.com/PyAutoLabs/PyAutoMind/issues/614#issuecomment-7255346267)
 
 _(nothing to review yet)_
 
