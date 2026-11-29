@@ -137,4 +137,8 @@
   - PyAutoGalaxy: feature/profiles-declare-once-s0-pin
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s0_pin.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
+- commit: PyAutoGalaxy 8112bcf8 on feature/profiles-declare-once-s0-pin (pushed; no PR yet)
+- validation: test_profile_identity.py 185 passed (1.6s); full test_autogalaxy 2413 passed, 11 skipped (3m30s, autofit/autoarray/autonerves 2026.11.29.1 + numba); snapshot matches the intake baseline (184 names, 146 identifiers) apart from stricter fields; mutation checks (linear prior sigma, lp.Sersic default, lmp.Sersic base order, lmp_mapping_dict entry) all fail the test
+- note: linear `Sph` classes map to the elliptical standard parent today (lp_linear.SersicSph → lp.Sersic); pinned as is
+- next: /ship_library (PR closing PyAutoGalaxy#783), then human /prm; after merge file slice 1 under the epic
 - tier: judge — merge mode: human /prm
