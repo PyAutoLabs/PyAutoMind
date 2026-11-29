@@ -35,6 +35,18 @@
   - PyAutoGalaxy: feature/jax-trace-mass-profiles
 - tier: judge — merge mode: human /prm (effective level supervised)
 
+## maintenance-out-of-tier-findings
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/767
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-out-of-tier-findings
+- prompt: active/maintenance_brief_silently_drops_out_of_tier_findings.md
+- repos:
+  - PyAutoBrain: feature/maintenance-out-of-tier-findings
+- epic: autonomous-orchestrators
+- tier: glance — merge mode: auto-merge on green if the Witness passes (effective level supervised); this run stops at PR-open for the human's /prm
+
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

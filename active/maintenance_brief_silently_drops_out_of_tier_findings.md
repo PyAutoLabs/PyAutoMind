@@ -16,6 +16,8 @@ Witness: a maintenance `brief --new` run on a fixture board holding `judge`-floo
 Review-minutes: 5
 Lane: local-dev
 Unattended: ready
+Issued: 2026-11-29
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/767
 
 ## What happened
 
