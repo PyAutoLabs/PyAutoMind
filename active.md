@@ -119,11 +119,16 @@
 - issued: 2026-11-29
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s2-lmp
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s2_light_and_mass_profiles.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
+- commit: PyAutoGalaxy ea7cdd71 on feature/profiles-declare-once-s2-lmp
+- validation: identity golden unchanged; numeric compare 0 (NumPy+JAX) vs baseline on 8ec186e5; test_derive 74 passed; full test_autogalaxy 2487 passed, 11 skipped; PyAutoLens 1161 passed against branch; public-names CLEAN; Heart dev-ship GREEN
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788
+- next: auto-merge on green (glance, Witness passed) via /prm, then file slice 3 (Sph and fixed-parameter constructors in light/standard and mass/)
 - tier: glance — merge mode: auto-merge on green if the Witness passes
 
 ## maintenance-census-fresh-pass

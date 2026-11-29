@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-11-29T21:56:20Z",
+  "updated": "2026-11-29T22:01:18Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Profiles declare-once, slice 2: light and mass profiles \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788",
+      "prompt": "Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s2_light_and_mass_profiles.md"
     },
     {
       "severity": "yellow",
@@ -118,14 +124,8 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#781 \u2014 jax-trace-mass-profiles",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#788 \u2014 Profiles declare-once, slice 2: light and mass profiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788",
       "prompt": null
     }
   ]
