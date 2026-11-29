@@ -13,6 +13,7 @@ Witness: `test_autogalaxy/profiles/mass/test_centre_behaviour.py` has no strict 
 Review-minutes: 20
 Unattended: ready
 Lane: any
+Issued: 2026-11-29
 
 - Status: split out of `mass-profile-centres-p3` at close-out. PR 1 shipped in
   `complete/2026/11/mass-profile-centres-p3.md` (PyAutoGalaxy#772, PyAutoLens#904; issue
