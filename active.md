@@ -81,3 +81,14 @@
 - status: awaiting-input
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+
+## defer-answered-generated-in-dev-shift
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/762
+- issued: 2026-11-29
+- session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/defer-answered-generated-in-dev-shift
+- prompt: active/defer_answered_generated_in_dev_shift.md
+- tier: glance — merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/defer-answered-generated-in-dev-shift
