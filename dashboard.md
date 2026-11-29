@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 298 |
+| [Backlog](#backlog) | 303 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1013,7 +1013,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 34 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 39 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1127,6 +1127,14 @@ Use the start-dev skill. draft/bug/pyautobrain/shadow_shift_m1_exit_findings.md
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/pyautobrain/shift_tokens_unmeasured_2026_11_24_am.md">Shift 2026-11-24-am token count reads unmeasured: find why</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/shift_tokens_unmeasured_2026_11_24_am.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/pyautobrain/shift_watcher_followups_after_state_gaps.md">Shift watcher: follow-ups found while closing the four state-machine gaps</a> — pyautobrain · small · supervised · medium</summary>
 
 ```
@@ -1207,10 +1215,26 @@ Use the start-dev skill. draft/feature/pyautobrain/premise_check_followups.md
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautobrain/rebase_planned_review_minutes_on_actuals.md">Re-base planned review minutes on the pilot's actual minutes…</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/rebase_planned_review_minutes_on_actuals.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/pyautobrain/release_window_after_rehearsed_shas.md">Release window after rehearsed SHAs: retire the laptop freeze flag, and start…</a> — pyautobrain · small · supervised · medium</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/release_window_after_rehearsed_shas.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shadow_baseline_logs_human_dev_time.md">Shadow baselines log the human's development time, so work per review-minute compares…</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shadow_baseline_logs_human_dev_time.md
 ```
 
 </details>
@@ -1287,10 +1311,26 @@ Use the start-dev skill. draft/maintenance/pyautomind/prompt_sync_explicit_paths
 
 </details>
 
+<details><summary>📋 <a href="draft/refactor/pyautobrain/retire_gate_open_574_in_maintenance_briefs.md">Retire or rename the gate-open: PyAutoBrain#574 line in live maintenance briefs</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/pyautobrain/retire_gate_open_574_in_maintenance_briefs.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/research/pyautobrain/ecosystem_review_for_autonomous_runs.md">Deep review: the orchestrator so far, and the whole PyAutoScientist ecosystem, ahead…</a> — pyautobrain · large · human-required · high</summary>
 
 ```
 Use the start-dev skill. draft/research/pyautobrain/ecosystem_review_for_autonomous_runs.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md">Check claude attach, the desktop-app session list and Projects at the next…</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md
 ```
 
 </details>
@@ -1654,7 +1694,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
+Lanes: any 239 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
 
 <a id="human-review"></a>
 <details>
