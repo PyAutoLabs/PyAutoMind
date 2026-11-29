@@ -104,11 +104,11 @@ The orchestrator only did cosmetic work, for three reasons. A `judge` task could
 
 Slices, in build order:
 1. `complete/2026/11/maintenance-judge-tasks-may-start.md` (merged, PyAutoBrain#771)
-2. `draft/feature/pyautobrain/maintenance_m8_filing_housekeeping.md`
+2. `complete/2026/11/maintenance-filing-housekeeping.md` (merged, PyAutoBrain#773)
 3. `complete/2026/11/maintenance-absolute-timing-budgets.md` (merged, PyAutoHeart#379)
 4. `draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md`
 5. `draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md`
 6. `draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md`
 7. `draft/feature/pyautodna/maintenance_m5_dependency_cap_drift_findings.md`
 8. `draft/feature/pyautobrain/maintenance_m6_stale_api_docs_findings.md`
-9. `draft/feature/pyautoheart/maintenance_m7_cli_noise_findings_plan.md`
+9. `active/maintenance_m7_cli_noise_findings_plan.md` (plan approved 2026-11-29, PyAutoHeart#380; build slices `maintenance_m7a`–`m7d` filed as drafts)
