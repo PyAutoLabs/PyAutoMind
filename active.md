@@ -10,20 +10,6 @@
   - PyAutoGalaxy: feature/mass-profile-centres-p3b
 - tier: judge — merge mode: human /prm (effective level supervised)
 
-## maintenance-board-delta-digest
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/764
-- issued: 2026-11-29
-- session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
-- status: library-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/maintenance-board-delta-digest
-- prompt: active/maintenance_p14_4_board_delta_digest.md
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/766
-- repos:
-  - PyAutoBrain: feature/maintenance-board-delta-digest
-- epic: autonomous-orchestrators
-- tier: judge — merge mode: human /prm (effective level supervised)
-- next: witness = the next live maintenance shift, bigger than the last; the human sets its merge-cap and gives review-at. Its brief names draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md for the human's checks.
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

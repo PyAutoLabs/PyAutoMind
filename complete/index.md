@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2480 records across 11 buckets.
+2481 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -350,6 +350,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint_escapes_autolens_workspace_scripts_imaging_features_advanced](2026/11/maint_escapes_autolens_workspace_scripts_imaging_features_advanced.md)
 - [maint_escapes_autolens_workspace_scripts_imaging_features_linear_l](2026/11/maint_escapes_autolens_workspace_scripts_imaging_features_linear_l.md)
 - [maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga](2026/11/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md)
+- [maintenance-board-delta-digest](2026/11/maintenance-board-delta-digest.md)
 - [maintenance-brief](2026/11/maintenance-brief.md)
 - [maintenance-brief-excludes-restarts](2026/11/maintenance-brief-excludes-restarts.md)
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
