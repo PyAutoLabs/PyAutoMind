@@ -16,7 +16,7 @@ Witness: two daily `heart-health.yml` ticks list the same noise keys (bar genuin
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md (M7a first; M7b rows join when it lands)
+Blocked-by: active/maintenance_m7a_unit_warnings_capture.md (M7a first; M7b rows join when it lands)
 
 Build slice M7c of the CLI-noise plan, PyAutoHeart#380 (approved by the human 2026-11-29). Read "Slice M7c" there first.
 

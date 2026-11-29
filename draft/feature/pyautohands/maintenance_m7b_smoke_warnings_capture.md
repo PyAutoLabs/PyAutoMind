@@ -17,7 +17,7 @@ Witness: a smoke run on a workspace PR uploads `test-results/cli_noise.json` (sc
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md (the `cli_noise/1` schema and normaliser)
+Blocked-by: active/maintenance_m7a_unit_warnings_capture.md (the `cli_noise/1` schema and normaliser)
 
 Build slice M7b of the CLI-noise plan, PyAutoHeart#380 (approved by the human 2026-11-29). Read "Slice M7b" there first.
 

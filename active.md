@@ -127,3 +127,29 @@
 - summary: |
     Brain half of M2 (plan approved 2026-11-29 with "do that fresh pass"). Heart half merged as PyAutoHeart#384.
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-unit-warnings-capture
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/385
+- issued: 2026-11-29
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m7a_unit_warnings_capture.md
+- summary: |
+    M7a of the CLI-noise plan (PyAutoHeart#380). Plan approved 2026-11-29.
+- tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-dependency-cap-drift
+- issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
+- issued: 2026-11-29
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoDNA: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m5_dependency_cap_drift_findings.md
+- summary: |
+    Slice M5. Plan approved 2026-11-29 (exemption seed and library/organ scope approved). M5a (DNA caps.json) building; M5b (Brain hygiene deps reads it) follows M6 in the Brain queue.
+- tier: judge — effective level: supervised; merge mode: human /prm
