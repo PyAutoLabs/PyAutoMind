@@ -14,9 +14,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/764
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-board-delta-digest
 - prompt: active/maintenance_p14_4_board_delta_digest.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/766
 - repos:
   - PyAutoBrain: feature/maintenance-board-delta-digest
 - epic: autonomous-orchestrators
