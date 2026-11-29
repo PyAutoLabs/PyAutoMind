@@ -1483,7 +1483,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/autonomous_orchestrators_p4c_pilot_run.md">Autonomous orchestrators phase 4c: run the Dev orchestrator pilot…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/574">issue #574</a> — issued 2026-11-04 — library-dev (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29)</summary>
+<details><summary>📋 <a href="active/autonomous_orchestrators_p4c_pilot_run.md">Autonomous orchestrators phase 4c: run the Dev orchestrator pilot…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/574">issue #574</a> — issued 2026-11-04 — library-shipped, awaiting-merge (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/755">PyAutoBrain#755</a></summary>
 
 ```
 Use the start-dev skill. active/autonomous_orchestrators_p4c_pilot_run.md
