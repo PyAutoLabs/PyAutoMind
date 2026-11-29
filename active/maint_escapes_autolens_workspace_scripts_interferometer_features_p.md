@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 2
 Lane: local-dev
 Unattended: ready
+Issued: 2026-11-29
 Verified: 2026-11-29 0e66025d (autolens_workspace)
 Source-key: escapes:autolens_workspace:scripts/interferometer/features/pixelization/likelihood_function.py:latex-escapes
 

@@ -92,3 +92,45 @@
 - status: awaiting-input
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+
+## maint-escapes-al-interf-potcorr
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/720
+- issued: 2026-11-29
+- session: shift worker 2026-11-29-pm (c8fb86e6-d1d9-46d9-a601-1bbed32afcfd)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-interf-potcorr
+- prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-interf-potcorr
+
+## maint-escapes-al-interferometer-mge
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/719
+- issued: 2026-11-29
+- session: shift worker 2026-11-29-pm (e5653c79-b201-4525-b418-e4e56d66330f)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-interferometer-mge
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-interferometer-mge
+- prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md
+- coordination: shares autolens_workspace with the shift 2026-11-29-pm siblings maint_escapes_autolens_workspace_scripts_interferometer_features_a, maint_escapes_autolens_workspace_scripts_interferometer_features_l and maint_escapes_autolens_workspace_scripts_interferometer_features_p (one file each, no overlap)
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+## maint-escapes-interferometer-pixelization
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/721
+- issued: 2026-11-29
+- session: shift worker 2026-11-29-pm (9ae1d7fb-2eb7-450b-ae55-b0c5b43ff9c2)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-interferometer-pixelization
+- repos:
+  - autolens_workspace: feature/maint-escapes-interferometer-pixelization
+- prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md
+- coordination: shift 2026-11-29-pm runs maint_escapes_autolens_workspace_scripts_interferometer_features_{a,l,m,p} in parallel on autolens_workspace; each edits one disjoint likelihood_function.py on its own branch
+- tier: glance — effective level: supervised; merge mode: auto-merge on green if the Witness passes after a merge slot
+## maint-escapes-al-interferometer-llp
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/722
+- prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_l.md
+- session: shift worker 2026-11-29-pm (7e867d62-66e4-4841-a950-376891a6ece3)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-interferometer-llp
+- repos:
+  - autolens_workspace: feature/maint-escapes-al-interferometer-llp
