@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` (merged in slice 0,
 Review-minutes: 8
 Lane: any
 Filed: 2026-11-29
+Issued: 2026-11-29
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/785
 
 Slice 1 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`. Read its part A, "What must not change", "Exceptions" and "Decisions" first. The design is closed: class statements with keywords, read by `__init_subclass__` on `GeometryProfile`; parameter documentation derived from the parents.
 
