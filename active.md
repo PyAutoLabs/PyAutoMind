@@ -134,5 +134,6 @@
 - session: shift worker 2026-11-29-pm (7e867d62-66e4-4841-a950-376891a6ece3)
 - status: workspace-dev
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-interferometer-llp
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/725
 - repos:
   - autolens_workspace: feature/maint-escapes-al-interferometer-llp
