@@ -132,9 +132,14 @@
 - issued: 2026-11-29
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s1-derive
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s1_derive_light_variants.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
+- commit: PyAutoGalaxy 61c87ff6 on feature/profiles-declare-once-s1-derive
+- validation: identity 185/185 golden unchanged; numeric compare 0 (NumPy+JAX, same keys) vs baseline on 78cff709; test_derive.py 44 passed; full test_autogalaxy 2457 passed, 11 skipped; PyAutoLens test_autolens 1161 passed against branch; public-names CLEAN (helper private in profiles/_derive.py); Heart dev-ship GREEN
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/786
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/786
+- next: auto-merge on green (glance, Witness passed) via /prm, then file slice 2 (light-and-mass profiles; remove lmp_mapping_dict)
 - tier: glance — merge mode: auto-merge on green if the Witness passes
