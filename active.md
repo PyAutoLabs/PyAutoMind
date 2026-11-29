@@ -104,3 +104,25 @@
 - summary: |
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
+
+## maintenance-filing-housekeeping
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/772
+- issued: 2026-11-29
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m8_filing_housekeeping.md
+- summary: |
+    Slice M8 of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29 with the 24 h re-file grace, the Witness revised to today's 2 stale generated drafts, re-sized medium.
+- tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-cli-noise-plan
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/380
+- issued: 2026-11-29
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: research — plan approved by the human 2026-11-29; build slices M7a–M7d filed as drafts; awaiting human close
+- prompt: active/maintenance_m7_cli_noise_findings_plan.md
+- note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
+- tier: judge — effective level: supervised; merge mode: human /prm
