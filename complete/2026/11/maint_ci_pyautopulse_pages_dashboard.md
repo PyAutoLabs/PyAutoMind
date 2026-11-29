@@ -49,3 +49,13 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: ci:PyAutoPulse:Pages Dashboard -->
 <!-- filed 2026-11-28 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-29, shift 2026-11-29-pm)
+
+- Status: complete (verdict, no code change)
+- verdict: https://github.com/PyAutoLabs/PyAutoPulse/issues/98
+- Premise check: unknown (nothing checkable resolved). The re-check (`batch maintain --dry-run --sources monitoring`) still showed the key red, so the task went ahead.
+- Cause: the transient deploy-pages artifact race (PyAutoMemory#155). `upload-pages-artifact` succeeded, then `deploy-pages` saw 0 artifacts. 6 of the last 30 Pages Dashboard runs failed this way. The same error hits Insight, Nerves, Hands and Memory.
+- Action: `gh run rerun --failed` failed with "Multiple artifacts named github-pages" because the single-job workflow re-uploads. A `workflow_dispatch` on main `f416e85` (run 46259557111) passed.
+- Witness: a fresh local Heart tick at 2026-11-29T11:55:44Z reads `ci_status:PyAutoPulse/workflows/Pages Dashboard` as green (run 46259557111, success, on_head).
+- Durable fix: `draft/bug/pyautomemory/pages_dashboard_deploy_artifact_race_retry.md` (judge). Note queued: widen to Nerves and Hands, and retry inside the job.
