@@ -135,11 +135,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/774
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/775
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
 - prompt: active/maintenance_m3b_slow_and_orphan_timing_findings.md
+- next: /prm PyAutoBrain#775 once CI is green; then M4 (PyAutoBrain) and M2 (Heart, after M3b) start; Witness live half = a live maintenance shift opens a speed-up PR with before/after CI timings
 - summary: |
     Slice M3b of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29. PyAutoHeart#382 (main-only timing rows) merged first.
 - tier: judge — effective level: supervised; merge mode: human /prm
