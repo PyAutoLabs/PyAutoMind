@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2477 records across 11 buckets.
+2478 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -209,6 +209,7 @@ markers; everything below GENERATED is rebuilt.
 - [data_temp_write_paths_not_ignored](2026/11/data_temp_write_paths_not_ignored.md)
 - [database-dataset-fits](2026/11/database-dataset-fits.md)
 - [dataset-model-free-grid-offset-pytree-roundtrip](2026/11/dataset-model-free-grid-offset-pytree-roundtrip.md)
+- [defer-answered-generated-in-dev-shift](2026/11/defer-answered-generated-in-dev-shift.md) — 2026-11-29, merged by human /prm
 - [delaunay-interpolated-plot](2026/11/delaunay-interpolated-plot.md)
 - [delaunay-smoke-300s-cap](2026/11/delaunay-smoke-300s-cap.md) — Already resolved; nothing was committed. Under the smoke profile `scripts/imaging/features/pixelization/delaun…
 - [delaunaynn-barycentric-fallback](2026/11/delaunaynn-barycentric-fallback.md)
