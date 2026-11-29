@@ -131,11 +131,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/383
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/384
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
 - prompt: active/maintenance_m2_remeasure_parked_scripts.md
+- next: /prm PyAutoHeart#384 once CI is green; Witness live half = a manual dispatch of no-run-retime.yml after merge, then the next daily census shows the four fields on the 6 rows; Brain half M2b after M4
 - summary: |
     Slice M2 of the maintenance scope review. Plan approved 2026-11-29 (with the fresh-pass override). Heart half: weekly no-run-retime workflow + census join. Brain half filed as draft/feature/pyautobrain/maintenance_m2b_census_fresh_pass_glance.md, after M4.
 - tier: judge — effective level: supervised; merge mode: human /prm
