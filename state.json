@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 15 in flight",
-  "updated": "2026-11-29T22:22:59Z",
+  "updated": "2026-11-29T22:30:25Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Maintenance M2b: a fresh structured pass makes a parked SLOW row glance \u2014 library-shipped, awaiting-merge (human /prm)",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/779",
       "prompt": "Use the start-dev skill. active/maintenance_m2b_census_fresh_pass_glance.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Profiles declare-once, slice 3: Sph and fixed-parameter constructors \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790",
+      "prompt": "Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s3_sph_and_fixed_parameter.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
       "prompt": null
     }
   ]
