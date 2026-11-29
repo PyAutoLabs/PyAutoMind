@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-11-29T09:46:23Z",
+  "updated": "2026-11-29T10:05:25Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,18 @@
       "text": "`@PyAutoGalaxy` mass profile centres: deflections are NaN, jump or lose precision\u2026 \u2014 library-shipped (phase 2), awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770",
       "prompt": "Use the start-dev skill. active/pyautogalaxy_mass_profile_centres_deflections_ar.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Re-base planned review minutes on the pilot's actual minutes\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/759",
+      "prompt": "Use the start-dev skill. active/rebase_planned_review_minutes_on_actuals.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Shift 2026-11-24-am token count reads unmeasured: find why \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/760",
+      "prompt": "Use the start-dev skill. active/shift_tokens_unmeasured_2026_11_24_am.md"
     },
     {
       "severity": "yellow",
@@ -114,18 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#770 \u2014 `@PyAutoGalaxy` mass profile centres: deflections are NaN, jump or lose precision\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
       "prompt": null
     }
   ]

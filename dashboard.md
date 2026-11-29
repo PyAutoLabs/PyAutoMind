@@ -1555,7 +1555,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/rebase_planned_review_minutes_on_actuals.md">Re-base planned review minutes on the pilot's actual minutes…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/758">issue #758</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/rebase_planned_review_minutes_on_actuals.md">Re-base planned review minutes on the pilot's actual minutes…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/758">issue #758</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/759">PyAutoBrain#759</a></summary>
 
 ```
 Use the start-dev skill. active/rebase_planned_review_minutes_on_actuals.md
@@ -1571,7 +1571,7 @@ Use the start-dev skill. active/retire_gate_open_574_in_maintenance_briefs.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_tokens_unmeasured_2026_11_24_am.md">Shift 2026-11-24-am token count reads unmeasured: find why</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/756">issue #756</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_tokens_unmeasured_2026_11_24_am.md">Shift 2026-11-24-am token count reads unmeasured: find why</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/756">issue #756</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/760">PyAutoBrain#760</a></summary>
 
 ```
 Use the start-dev skill. active/shift_tokens_unmeasured_2026_11_24_am.md
