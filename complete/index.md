@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2474 records across 11 buckets.
+2477 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -408,6 +408,7 @@ markers; everything below GENERATED is rebuilt.
 - [organism-map-compact](2026/11/organism-map-compact.md) — PR is the tracking surface
 - [parked-claim-not-a-claim](2026/11/parked-claim-not-a-claim.md)
 - [parked-hold-grace](2026/11/parked-hold-grace.md)
+- [pilot-minutes-forecast-and-dev-time](2026/11/pilot-minutes-forecast-and-dev-time.md) — 2026-11-29, merged by human /prm
 - [plot-grid-small-datasets-indexes](2026/11/plot-grid-small-datasets-indexes.md)
 - [plot-rst-missing-exports](2026/11/plot-rst-missing-exports.md)
 - [plot-utils-critical-curves-docstrings](2026/11/plot-utils-critical-curves-docstrings.md)
@@ -441,6 +442,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-library-p4-package](2026/11/results-library-p4-package.md) — phase 4; ledger draft/feature/autofit/results_library_epic.md
 - [results-library-p5a-assistant](2026/11/results-library-p5a-assistant.md) — shipped al_build_results_library skill, operations wiki, hpc/sync results index/check and index-only pulls, Wi…
 - [results-library-p5b-cortex](2026/11/results-library-p5b-cortex.md) — phase 5b; ledger draft/feature/autofit/results_library_epic.md
+- [retire-gate-open-574](2026/11/retire-gate-open-574.md) — 2026-11-29, merged by human /prm
 - [root-default-test-env-leak](2026/11/root-default-test-env-leak.md) — fixed in commit 748f8c0bb (this PR). The module's autouse `forget_the_resolver` fixture now deletes `PYAUTO_RO…
 - [rtd-organism-currency](2026/11/rtd-organism-currency.md) — already shipped, closed as a stale draft. PyAutoBrain 1aa2ed4 (#563) renamed `docs/organs/build` to `organs/ha…
 - [rtd-tutorials-consolidated](2026/11/rtd-tutorials-consolidated.md)
@@ -469,6 +471,7 @@ markers; everything below GENERATED is rebuilt.
 - [shift-speed-watcher-latency](2026/11/shift-speed-watcher-latency.md)
 - [shift-speed-worker-chat-loop](2026/11/shift-speed-worker-chat-loop.md) — M3.7a
 - [shift-throughput-carryover](2026/11/shift-throughput-carryover.md)
+- [shift-tokens-unmeasured-codex](2026/11/shift-tokens-unmeasured-codex.md) — 2026-11-29, merged by human /prm
 - [shift-watcher-state-gaps](2026/11/shift-watcher-state-gaps.md)
 - [sibson-internal-edge-continuity](2026/11/sibson-internal-edge-continuity.md) — - The Watson per-triangle decomposition formed a circle through the query and every cavity-triangle edge, incl…
 - [simple-cluster-profiling](2026/11/simple-cluster-profiling.md) — Simple now uses the reviewed gallery's velocity-dispersion dPIE model and its five-plus-two observed catalogue…
