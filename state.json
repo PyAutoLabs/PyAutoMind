@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 15 in flight",
-  "updated": "2026-11-29T22:30:25Z",
+  "updated": "2026-11-29T22:33:59Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Maintenance M2b: a fresh structured pass makes a parked SLOW row glance \u2014 library-shipped, awaiting-merge (human /prm)",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/779",
       "prompt": "Use the start-dev skill. active/maintenance_m2b_census_fresh_pass_glance.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Maintenance M5: dependency-cap drift as a finding \u2014 library-shipped, awaiting-merge (M5a human /prm; M5b pending on PyAutoBrain after M6)",
+      "url": "https://github.com/PyAutoLabs/PyAutoDNA/pull/10",
+      "prompt": "Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
       "prompt": null
     }
   ]

@@ -1627,7 +1627,7 @@ Use the start-dev skill. active/maintenance_m2b_census_fresh_pass_glance.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-shipped, awaiting-merge (M5a human /prm; M5b pending on PyAutoBrain after M6) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoDNA/pull/10">PyAutoDNA#10</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md
