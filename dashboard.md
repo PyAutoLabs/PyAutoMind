@@ -1515,7 +1515,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/mass_profile_centres_phase3.md"><code>@PyAutoGalaxy</code> mass profile centres, phase 3: the remaining profiles at r =…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771">issue #771</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/mass_profile_centres_phase3.md"><code>@PyAutoGalaxy</code> mass profile centres, phase 3: the remaining profiles at r =…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771">issue #771</a> — issued 2026-11-29 — library-shipped (PR 1 of 2), awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772">PyAutoGalaxy#772</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/904">PyAutoLens#904</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/mass_profile_centres_phase3.md
@@ -3446,6 +3446,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#772](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772) — `active/mass_profile_centres_phase3.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3454,6 +3455,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#904](https://github.com/PyAutoLabs/PyAutoLens/pull/904) — `active/mass_profile_centres_phase3.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
