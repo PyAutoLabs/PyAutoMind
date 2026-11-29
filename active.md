@@ -126,32 +126,15 @@
 - epic: pyautogalaxy-profiles-declare-each-profile-once
 - tier: glance — merge mode: auto-merge on green if the Witness passes
 
-## maintenance-key-hygiene-modes
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/776
+## maintenance-census-fresh-pass
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/778
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/777
+- status: library-dev
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/maintenance_m4_key_easy_hygiene_modes.md
-- next: /prm PyAutoBrain#777 once CI is green; then M2b (Brain), M5 and M6 unblock; Witness live half = next daily Brain Board ledger line drops the four modes from unkeyed
+- prompt: active/maintenance_m2b_census_fresh_pass_glance.md
 - summary: |
-    Slice M4 of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29: config/crlf/artifacts/tokens keyed; tokens laptop/cloud agree by measuring organ-repo files only; unkeyed modes listed with counts in the brief.
-- tier: judge — effective level: supervised; merge mode: human /prm
-
-## maintenance-remeasure-parked-scripts
-- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/383
-- issued: 2026-11-29
-- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/384
-- location: cloud session checkout (no ~/Code worktree)
-- repos:
-  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/maintenance_m2_remeasure_parked_scripts.md
-- next: /prm PyAutoHeart#384 once CI is green; Witness live half = a manual dispatch of no-run-retime.yml after merge, then the next daily census shows the four fields on the 6 rows; Brain half M2b after M4
-- summary: |
-    Slice M2 of the maintenance scope review. Plan approved 2026-11-29 (with the fresh-pass override). Heart half: weekly no-run-retime workflow + census join. Brain half filed as draft/feature/pyautobrain/maintenance_m2b_census_fresh_pass_glance.md, after M4.
+    Brain half of M2 (plan approved 2026-11-29 with "do that fresh pass"). Heart half merged as PyAutoHeart#384.
 - tier: judge — effective level: supervised; merge mode: human /prm

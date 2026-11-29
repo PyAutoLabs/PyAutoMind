@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2497 records across 11 buckets.
+2499 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -364,8 +364,10 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
 - [maintenance-hygiene-timing-sources](2026/11/maintenance-hygiene-timing-sources.md)
 - [maintenance-judge-tasks-may-start](2026/11/maintenance-judge-tasks-may-start.md)
+- [maintenance-key-hygiene-modes](2026/11/maintenance-key-hygiene-modes.md)
 - [maintenance-out-of-tier-findings](2026/11/maintenance-out-of-tier-findings.md)
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
+- [maintenance-remeasure-parked-scripts](2026/11/maintenance-remeasure-parked-scripts.md)
 - [maintenance-slow-timing-findings](2026/11/maintenance-slow-timing-findings.md)
 - [mass-profile-centres](2026/11/mass-profile-centres.md)
 - [mass-profile-centres-p3](2026/11/mass-profile-centres-p3.md)

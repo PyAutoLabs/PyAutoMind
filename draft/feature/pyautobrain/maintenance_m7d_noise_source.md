@@ -16,7 +16,7 @@ Witness: `batch maintain --dry-run --sources noise` lists `noise:` keys from the
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md (the board block); also after M4 in the PyAutoBrain queue (one Brain slice at a time)
+Blocked-by: draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md (the board block)
 
 Build slice M7d of the CLI-noise plan, PyAutoHeart#380 (approved by the human 2026-11-29). Read "Slice M7d" there first.
 

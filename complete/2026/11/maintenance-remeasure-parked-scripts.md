@@ -1,3 +1,30 @@
+Merged PyAutoHeart#384 on 2026-11-29 (human `/prm`). This is the Heart half of slice M2 of the maintenance scope review (PyAutoBrain#769); issue PyAutoHeart#383. The Brain half is M2b (PyAutoBrain#778).
+
+A parked SLOW no-run row could not reach `glance`. Heart published no structured proof that a script passes under its cap, and "unmeasured" was a regex guess. Now:
+
+- **Weekly `no-run-retime.yml`** (Sundays 02:17 UTC, plus manual dispatch; one leg; read-only):
+  - It re-runs each eligible SLOW row once under the 300 s cap with the smoke profile (PyAutoHands `run_python.py --list`).
+  - An import check fails the job on a broken environment.
+  - The artifact uploads only when a dataset exists.
+  - Committed result files are discarded first.
+- **Census join** (main-only artifacts, at most 14 days old): adds `cap_s`, `seconds`, `passed`, `measured_at`, `status` (passed/timeout/failed), `exit_code`, `env_profile` and `run_url`; `measured` comes from data.
+- **Skips:** `retime: "skipped (<why>)"` marks:
+  - release-cap, kill (OOM/SIGKILL/exit 137/143) and hours-long rows;
+  - an entry matching more than one script;
+  - a script not on disk.
+- **Errors:** a fetch error is recorded and surfaces as a grey monitoring finding.
+
+Evidence:
+- **Tests:** 64 new or changed, failing on base `6f82c0b` or on the commit before their fix. Suite: 1663 passed. CI 2/2 GREEN at `a53de87`; merged as `432d8e0`.
+- **Eligibility on today's live rows:** 6 of 13 SLOW rows are re-timed, all autolens_workspace_test at the 300 s cap. The other 7 are skipped with reasons. The estimated cost is about 35–40 CI minutes a week.
+- **Review:** an independent Opus review found FINDINGS (an environment failure looked like "still slow", plus four nits). They were fixed; the re-review was CLEAN, and its optional nits were folded in.
+
+Still open:
+- **Witness, live half:** a manual dispatch of `no-run-retime.yml` (or the first Sunday run), then the next daily census, shows the four fields on the 6 rows. The workflow has not run yet.
+- **Brain half:** M2b (PyAutoBrain#778) lets a fresh pass make the row `glance`.
+
+## Original prompt
+
 # Maintenance M2: parked scripts are re-measured
 
 Type: feature

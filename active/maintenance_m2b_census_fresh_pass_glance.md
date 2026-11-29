@@ -9,6 +9,7 @@ Autonomy: supervised
 Priority: normal
 Status: draft
 Filed: 2026-11-29
+Issued: 2026-11-29
 Epic: autonomous-orchestrators
 Phase: 14
 Consequence: judge
@@ -16,7 +17,6 @@ Witness: a census row with a fresh structured pass (`passed`, `seconds <= cap_s 
 Review-minutes: 10
 Lane: local-dev
 Unattended: ready
-Blocked-by: active/maintenance_m4_key_easy_hygiene_modes.md (one PyAutoBrain slice at a time; M4 first, PyAutoBrain#776)
 
 The Brain half of M2 (PyAutoHeart#383; plan approved by the human 2026-11-29, including "do that fresh pass"). The Heart half publishes `cap_s`, `seconds`, `passed`, `measured_at` and `env_profile` on census rows from a weekly retime.
 
