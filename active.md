@@ -103,7 +103,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/756
 - issued: 2026-11-29
 - session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/760
 - worktree: ~/Code/PyAutoLabs-wt/shift-tokens-unmeasured-codex
 - prompt: active/shift_tokens_unmeasured_2026_11_24_am.md
 - tier: glance — merge mode: human /prm (session-approved plan; no auto-merge stated)
@@ -127,7 +128,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/758
 - issued: 2026-11-29
 - session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/759
 - worktree: ~/Code/PyAutoLabs-wt/pilot-minutes-forecast-and-dev-time
 - prompt: active/rebase_planned_review_minutes_on_actuals.md
 - tier: judge — merge mode: human /prm
