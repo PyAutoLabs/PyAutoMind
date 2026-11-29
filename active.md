@@ -116,3 +116,29 @@
 - summary: |
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
+
+## maintenance-judge-tasks-may-start
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/770
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), maintenance scope review slice builder (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-judge-tasks-may-start
+- repos:
+  - PyAutoBrain: feature/maintenance-judge-tasks-may-start
+- prompt: active/maintenance_m1_judge_tasks_may_start.md
+- epic: autonomous-orchestrators
+- note: slice M1 of maintenance-scope-review (PyAutoBrain#769); unblocks M8 and M3b
+- tier: judge — merge mode: human /prm (effective level supervised)
+
+## maintenance-absolute-timing-budgets
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/378
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), maintenance scope review slice builder (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-absolute-timing-budgets
+- repos:
+  - PyAutoHeart: feature/maintenance-absolute-timing-budgets
+- prompt: active/maintenance_m3a_absolute_timing_budgets.md
+- epic: autonomous-orchestrators
+- note: slice M3a of maintenance-scope-review (PyAutoBrain#769); unblocks M3b and M7
+- tier: judge — merge mode: human /prm (effective level supervised)
