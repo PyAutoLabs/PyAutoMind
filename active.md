@@ -116,7 +116,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/757
 - issued: 2026-11-29
 - session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/761
 - worktree: ~/Code/PyAutoLabs-wt/retire-gate-open-574
 - prompt: active/retire_gate_open_574_in_maintenance_briefs.md
 - tier: judge — merge mode: human /prm
