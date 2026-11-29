@@ -45,3 +45,14 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autolens_workspace:scripts/interferometer/features/multi_gaussian_expansion/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-11-29 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-11-29, shift 2026-11-29-pm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autolens_workspace/pull/724 (merge d6c4ccdc0b07f6f296ecebb2451da5470bb7e83f, head ef33abf0abc83acaebcef1308d7b68771b57e49b)
+- Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/719 (closed)
+- Change: seven docstrings in `scripts/interferometer/features/multi_gaussian_expansion/likelihood_function.py` are now `r"""` with single backslashes (the module docstring's `$\chi^2$` was an invalid `\c` escape; six later docstrings had doubled backslashes that showed verbatim in the generated notebook). Parsed AST identical before and after, so runtime output is unchanged; the notebook picks up the single backslashes on its next regeneration.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` detector on the file reads main `warned 1 silent 0` → head `warned 0 silent 0`; `-W error` compile fails on main (`invalid escape sequence '\c'`) and passes on head. The ledger form (key absent from a fresh complete hygiene day) follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (docstrings only, AST identical; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Revert: `git -C autolens_workspace revert -m 1 d6c4ccdc0b07f6f296ecebb2451da5470bb7e83f`
