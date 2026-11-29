@@ -94,6 +94,21 @@ The plan, with survey data, is in `Science/scratch/phase14_maintenance_plan_2026
 <li>`gate-open:` is retired, and generated drafts are dipped only by maintenance shifts (#761);</li>
 <li>a dev shift defers answered generated prompts to the next maintenance shift (#763).</li>
 </ul> |
-| 14.4 | **merged 2026-11-29** (PyAutoBrain#766; record `complete/2026/11/maintenance-board-delta-digest.md`). The witness ran on shift 2026-11-29-pm: deltas were written and agree with the boards, but neither board had republished since the shift. It is finished by a `--refresh` after the 2026-11-30 ledger and timings lines. |
+| 14.4 | **merged 2026-11-29** (PyAutoBrain#766; record `complete/2026/11/maintenance-board-delta-digest.md`). The witness ran on shift 2026-11-29-pm: deltas were written and agree with the boards, but neither board had republished since the shift. No hand-run is needed: the next maintenance `brief --new` refreshes earlier shifts' deltas as a backstop (AUTONOMY "Board deltas"), so it closes on the first maintenance brief after the 2026-11-30 ledger and timings lines. |
 | 14.5 | **merged 2026-11-27** (PyAutoBrain#740; record `complete/2026/11/maintenance-hygiene-timing-sources.md`) |
 | 14.6 | **plan approved 2026-11-29** (PyAutoBrain#765; record `complete/2026/11/phase-7a-parity-gates-plan.md`). Build slices S1–S8 are filed as `golden_parity_s*` drafts. |
+
+## Scope review 2026-11-29
+
+The orchestrator only did cosmetic work, for three reasons. A `judge` task could be named but never start, because the writer stamps it `Unattended: never` and the pool gate turns away anything not `ready`. Nothing in census or timing could earn `glance`, because Heart publishes no pass evidence for parked rows and timing is always `judge`. Whole kinds of upkeep never became a finding: slow-but-stable tests and gates, the unkeyed hygiene modes, and three timing families with no adapter. The plan (`Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved 2026-11-29 with all eight decisions as recommended) is in https://github.com/PyAutoLabs/PyAutoBrain/issues/769.
+
+Slices, in build order:
+1. `draft/feature/pyautobrain/maintenance_m1_judge_tasks_may_start.md`
+2. `draft/feature/pyautobrain/maintenance_m8_filing_housekeeping.md`
+3. `draft/feature/pyautoheart/maintenance_m3a_absolute_timing_budgets.md`
+4. `draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md`
+5. `draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md`
+6. `draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md`
+7. `draft/feature/pyautodna/maintenance_m5_dependency_cap_drift_findings.md`
+8. `draft/feature/pyautobrain/maintenance_m6_stale_api_docs_findings.md`
+9. `draft/feature/pyautoheart/maintenance_m7_cli_noise_findings_plan.md`

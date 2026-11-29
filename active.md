@@ -106,3 +106,13 @@
 - prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md
 - coordination: shift 2026-11-29-pm runs maint_escapes_autolens_workspace_scripts_interferometer_features_{a,l,m,p} in parallel on autolens_workspace; each edits one disjoint likelihood_function.py on its own branch
 - tier: glance — effective level: supervised; merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## maintenance-scope-review
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/769
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab)
+- status: research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close
+- prompt: active/fable_review_maintenance_orchestrator_scope.md
+- summary: |
+    Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
+- tier: judge — merge mode: human /prm (effective level supervised)

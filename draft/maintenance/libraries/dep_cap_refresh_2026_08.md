@@ -13,12 +13,14 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
-Consequence: glance
+Consequence: judge
 Witness: scipy, scikit-learn, xxhash and corner caps sit at the named versions in the three pyprojects; `astunparse` and `gprof2dot` are gone from PyAutoFit with a grep proving no reference; the `pynufft` dev pin is aligned with the optional extra; the astropy 8 decision is recorded (bumped with a passing FITS/units/coords test run, or held with the reason); the three test suites pass on the refreshed caps.
 Review-minutes: 3
 Unattended: ready
 Lane: any
 Filed: 2026-08-06 (backfilled from git)
+
+Re-tiered to judge 2026-11-29 (human decision 5 of the maintenance scope review, https://github.com/PyAutoLabs/PyAutoBrain/issues/769): dependency caps are judge.
 
 Filed 2026-08-06 from a full `/dep_audit` (38 capped/pinned specifiers across
 8 pyprojects vs PyPI latest; no cross-repo conflicts — every duplicated
