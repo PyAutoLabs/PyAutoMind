@@ -1707,7 +1707,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/timing_rows_read_any_branch.md">Heart timing rows come from the newest artifact on any branch</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/381">issue #381</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/timing_rows_read_any_branch.md">Heart timing rows come from the newest artifact on any branch</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/381">issue #381</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm; merge before M3b) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/382">PyAutoHeart#382</a></summary>
 
 ```
 Use the start-dev skill. active/timing_rows_read_any_branch.md
