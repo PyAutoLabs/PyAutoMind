@@ -1,21 +1,4 @@
 
-## mass-profile-centres
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769
-- issued: 2026-11-28
-- session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres
-- status: library-shipped (phase 2), awaiting-merge
-- prompt: active/pyautogalaxy_mass_profile_centres_deflections_ar.md
-- phase: 2 of 3 shipped (PyAutoGalaxy#770 + PyAutoLens#903 fixture), awaiting human /prm; phase 3 (rest of audit A–C, psi(0) finite, point-mass guard at r=0, NumPy-only docstrings, Chameleon psi_from softening, ell_comps grad at e=0) remains: on a partial merge /prm records phase 2 and re-files phase 3
-- repos:
-  - PyAutoGalaxy: feature/mass-profile-centres
-  - PyAutoLens: feature/mass-profile-centres
-- tier: judge — merge mode: human /prm
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/903
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/903
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

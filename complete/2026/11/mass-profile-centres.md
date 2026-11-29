@@ -1,3 +1,30 @@
+## mass-profile-centres
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/903
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/903
+- scope recorded: phases 1–2 of 3. Phase 3 was re-filed as `draft/bug/autogalaxy/mass_profile_centres_phase3.md`.
+
+- **Phase 1 (audit):** `centre_audit.py` and the parametrised witness `test_centre_behaviour.py` cover all 65 `ag.mp` profiles: finite at r = 0, finite and non-zero at 1e-12″ to 1e-3″, and `jax.grad` w.r.t. the centre, in both NumPy and JAX. It started at 242 passed / 83 strict xfail. The findings are in #769 comment 7247141999.
+- **Human rulings** (#769 comment 7247810690):
+  - α(0) = 0 for cored and singular profiles; no clamps; double-`where` for finite gradients; κ = +inf allowed, ψ(0) finite.
+  - Point mass: guard only at r = 0.
+  - JAX-untraceable profiles are documented as NumPy-only here, and made traceable in a follow-up.
+  - The Sersic CSE mismatch is split out.
+  - Phase 2 also takes in cNFW, elliptical NFW and the NFWTruncated gradient.
+- **Phase 2 (PyAutoGalaxy#770):**
+  - Fixed: cored dPIE Sph (`1/(√(R²+a²)+a)` form), NFWSph and its variants (`nfw_h_over_x_from`, the cut-off removed), elliptical NFW (the HK24 `capital_F_from` small-χ branch fixes the inf; e = 0 goes through the spherical form), elliptical Isothermal (no `+1e-16` false core), cNFWSph (stable small-θ F, clamps removed), and the NFWTruncatedSph object-path gradient (`SphProfile._safe_radial_grid_from`).
+  - The witness is now 280 passed / 45 xfail, plus 22 mpmath accuracy tests.
+  - Values that moved: a pixel exactly on a cNFWSph centre goes from 0.0215 to 0, and from NaN to 0 for cored dPIE Sph; up to 1e-4 relative within ~1e-6 r_s of a centre; round-off elsewhere.
+- **Trap (PyAutoLens#903):** `test__positions_likelihood_from__mass_centre_radial_distance_min` had its source exactly on the lens mirror axis. The point solver's image count then depended on round-off, and a 5e-13 Isothermal change made it find 1 image and fall back to the (1, 1) placeholder. The fix moves the source to (0, 0.01). If a positions test flips after a round-off-level library change, check the fixture for symmetry first.
+- **Validation:** `test_autogalaxy` 1996 passed; `test_autolens` 1183 passed. Targeted smoke: autolens 41/41, autolens_test 28/28, euclid 5/5. CI green; Heart dev-ship gate GREEN.
+- **Follow-ups filed:** `draft/bug/autogalaxy/sersic_family_cse_deflections_disagree_between_n.md` and `draft/bug/autogalaxy/make_the_six_jax_untraceable_mass_profiles.md`.
+- **Session note:** the task was started by mistake in a cloud session and resumed locally (`claude --resume 2e178117-4431-464d-9817-017634962bbe`). Fetching only the branch name left FETCH_HEAD and no tracking ref, so `worktree_create` branched from main; this was corrected with a reset to `origin/feature/mass-profile-centres`.
+
+## Original prompt
+
 # `@PyAutoGalaxy` mass profile centres: deflections are NaN, jump or lose precision…
 
 Type: bug
