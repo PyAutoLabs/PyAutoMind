@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-11-29T19:21:30Z",
+  "updated": "2026-11-29T19:26:44Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Maintenance M8: filing housekeeping \u2014 library-shipped, awaiting-merge (human /prm)",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/773",
       "prompt": "Use the start-dev skill. active/maintenance_m8_filing_housekeeping.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Profiles declare-once, slice 0: pin profile class identity with a golden test \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784",
+      "prompt": "Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s0_pin.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
       "prompt": null
     }
   ]
