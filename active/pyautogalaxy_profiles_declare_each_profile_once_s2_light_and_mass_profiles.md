@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` passes with the gol
 Review-minutes: 5
 Lane: any
 Filed: 2026-11-29
+Issued: 2026-11-29
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/787
 
 Slice 2 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`. Slice 1 (PyAutoGalaxy#786, record `complete/2026/11/profiles-declare-once-s1-derive.md`) added the derivation helper `autogalaxy/profiles/_derive.py`. Its `init_from=` and `signature_from=` keywords exist for this slice and are tested on toy classes.
 

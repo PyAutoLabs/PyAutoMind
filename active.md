@@ -126,3 +126,15 @@
 - prompt: active/maintenance_m7_cli_noise_findings_plan.md
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## profiles-declare-once-s2-lmp
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/787
+- issued: 2026-11-29
+- session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
+- location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
+- status: library-dev
+- repos:
+  - PyAutoGalaxy: feature/profiles-declare-once-s2-lmp
+- prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s2_light_and_mass_profiles.md
+- epic: pyautogalaxy-profiles-declare-each-profile-once
+- tier: glance — merge mode: auto-merge on green if the Witness passes
