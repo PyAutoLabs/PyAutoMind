@@ -1,17 +1,4 @@
 
-## mass-profile-centres-p3b
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/774
-- issued: 2026-11-29
-- session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- status: library-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres-p3b
-- prompt: active/mass_profile_centres_phase3_pr2.md
-- repos:
-  - PyAutoGalaxy: feature/mass-profile-centres-p3b
-- tier: judge — merge mode: human /prm (effective level supervised)
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

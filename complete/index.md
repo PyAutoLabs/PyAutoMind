@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2485 records across 11 buckets.
+2486 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -362,6 +362,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
 - [mass-profile-centres](2026/11/mass-profile-centres.md)
 - [mass-profile-centres-p3](2026/11/mass-profile-centres-p3.md)
+- [mass-profile-centres-p3b](2026/11/mass-profile-centres-p3b.md)
 - [matern-vendor-bessel-kve](2026/11/matern-vendor-bessel-kve.md) — - Vendored tfp's `bessel_kve` K-branch (Temme series z<=2, Steed continued fraction z>2, forward recurrence, O…
 - [memory-catch-up-discovery](2026/11/memory-catch-up-discovery.md) — PR is the tracking surface
 - [merge-actor-audit](2026/11/merge-actor-audit.md)

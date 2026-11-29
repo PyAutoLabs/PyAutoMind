@@ -24,7 +24,7 @@ What to do: route each deflection (and convergence/potential where they share co
 
 Leads from the phase 3 survey (PyAutoGalaxy#771): `KaplinghatCoredNFWSph` and `YangSIDMSph` already have a JAX `radial_deflection_from` path (kaplinghat.py ~L305, yang24.py ~L218) that `deflections_yx_2d_from` does not use; it carries `max(r, 1e-8)` / `max(.., 1e-6)` clamps and a cut-off to remove when wired in. `PowerLawCore`/`IsothermalCore` loop over `scipy.integrate.quad` (power_law_core.py ~L162-179); fixed Gauss-Legendre in `xp` (as `mge.py` does) is the likely route. `SMBHBinary` (it only lacked `xp` passthrough) and `dPIEPotentialSph` became traceable in PyAutoGalaxy#772, so four families remain: `IsothermalCore`, `PowerLawCore`, `KaplinghatCoredNFW*`, `YangSIDM*`.
 
-Depends on `draft/bug/autogalaxy/mass_profile_centres_phase3_pr2.md` landing first. Phases 1–2 (`complete/2026/11/mass-profile-centres.md`, PyAutoGalaxy#770) and phase 3 PR 1 (`complete/2026/11/mass-profile-centres-p3.md`, PyAutoGalaxy#772) shipped the centre convention, the witness test and the SMBHBinary/dPIEPotentialSph traceability. PR 2 adds the NumPy-only notes and JAX witness skips that this task removes.
+Ready to start: the centre work has landed (`complete/2026/11/mass-profile-centres.md`, `-p3.md`, `-p3b.md`; PyAutoGalaxy#770, #772, #775). It shipped the centre convention, the witness test, and the NumPy-only docstrings plus JAX witness skips for these four families. This task removes those notes and turns the skips back into passing JAX cases.
 
 Witness: `test_centre_behaviour.py` JAX value and gradient cases pass for all six families; NumPy vs JAX agree to a stated tolerance over r = 1e-12" ... 10 scale radii.
 

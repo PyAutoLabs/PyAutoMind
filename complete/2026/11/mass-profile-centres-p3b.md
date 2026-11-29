@@ -1,3 +1,27 @@
+## mass-profile-centres-p3b
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/774
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
+
+- **Last PR of the mass-profile centre work** (#769/#770 → #771/#772 + PyAutoLens#903/#904 → #774/#775). The witness `test_centre_behaviour.py` has an empty KNOWN_FAILURES (27 → 0). The NumPy-only profiles (IsothermalCore, PowerLawCore, KaplinghatCoredNFW*, YangSIDM*) skip their JAX cases with a reason pointing to the traceability draft.
+- **Fixes:**
+  - NFWSph ψ uses a `log1p(−x²/(2(1+s)))·ln(x²/(2(1+s)))` / `ln²(x/2)+arctan²` form, with `xp` passed through (main was NaN at 0 and wrong by 1e9× near 1e-6 r_s from cancellation).
+  - dPIEMass `_pi05` is cancellation-free (≤ 8e-15 vs mpmath, 1e-12″–1e4″; NumPy's complex `log1p` and JAX's complex sinh/cosh lose precision near 0, so they are built from real functions).
+  - The PowerLawCore ψ integrand is written via expm1/log1p.
+  - dPIEPotential κ(0) = 3.0 (finite).
+  - Kaplinghat/Yang use α = κ(0)·r below 1e-6 × the core scale. The plan's "π κ(0) r" was wrong; α/r → mean κ → κ(0).
+  - `ell_comps` at e = 0 is nudged for NFW, PIEMass, dPIEMassB0 and dPIEPotential.
+- **Values:** deflections are bit-identical to main; ψ and κ move only at the centre (NaN → finite) or at main's own error points; under JAX with traced e = (0,0), NFW moves ≤ 4e-9 (the nudge). No existing expected value changed.
+- **Validation:** `test_autogalaxy` 2170 passed / 16 skipped; `test_autolens` 1184 passed (no companion needed); targeted smoke 15/15; independent mpmath NFWSph ψ check ≤ 1.5e-16 from r = 0 to 10 r_s. CI green; Heart dev-ship gate GREEN.
+- **Known limitations, documented:**
+  - PIEMass/dPIEMassB0 keep the 1e-5 ellipticity clip, so their `ell_comps` gradient below it is finite but meaningless. Follow-up: `draft/bug/autogalaxy/piemass_dpiemassb0_meaningful_ell_comps_gradient.md`.
+  - Elliptical NFW is not differentiable at exactly e = 0.
+  - PowerLawBroken's `ell_comps` can't be traced (axis ratio computed in `__init__`).
+- **Trap:** the shared Mind checkout held a running shift's uncommitted batch file, so `prompt_sync_push` refused. Mind writes went through a temp worktree on origin/main (see [syncPushSweeps]).
+
+## Original prompt
+
 # `@PyAutoGalaxy` mass profile centres, phase 3 PR 2: dark profiles, ψ(0) and ellipticity gradients
 
 Type: bug
