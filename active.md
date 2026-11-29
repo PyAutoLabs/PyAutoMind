@@ -15,7 +15,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/574
 - issued: 2026-11-04
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session
-- status: library-dev (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29)
+- status: library-shipped, awaiting-merge (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/755
+- closeout-body: write-up drafted 2026-11-29 (pilot.md ? cells filled); lifecycle close after #755 merges
 - worktree: ~/Code/PyAutoLabs-wt/autonomous-orchestrators-p4c
 - repos:
   - PyAutoBrain: feature/autonomous-orchestrators-p4c
