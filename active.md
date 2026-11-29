@@ -121,7 +121,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/721
 - issued: 2026-11-29
 - session: shift worker 2026-11-29-pm (9ae1d7fb-2eb7-450b-ae55-b0c5b43ff9c2)
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/726
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-interferometer-pixelization
 - repos:
   - autolens_workspace: feature/maint-escapes-interferometer-pixelization
