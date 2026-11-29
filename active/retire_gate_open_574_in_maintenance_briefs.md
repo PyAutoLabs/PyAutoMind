@@ -7,7 +7,8 @@ Repos:
 Difficulty: small
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
+Issued: 2026-11-29
 Filed: 2026-11-29
 Epic: autonomous-orchestrators
 Consequence: judge

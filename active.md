@@ -98,3 +98,39 @@
 - status: awaiting-input
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+
+## shift-tokens-unmeasured-codex
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/756
+- issued: 2026-11-29
+- session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-tokens-unmeasured-codex
+- prompt: active/shift_tokens_unmeasured_2026_11_24_am.md
+- tier: glance — merge mode: human /prm (session-approved plan; no auto-merge stated)
+- coordination: shares PyAutoBrain with retire-gate-open-574, pilot-minutes-forecast-and-dev-time (same session, approved together 2026-11-29; separate files except small hunks in _orchestrator.py/_batch.py/AGENTS.md, rebased at ship)
+- repos:
+  - PyAutoBrain: feature/shift-tokens-unmeasured-codex
+
+## retire-gate-open-574
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/757
+- issued: 2026-11-29
+- session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/retire-gate-open-574
+- prompt: active/retire_gate_open_574_in_maintenance_briefs.md
+- tier: judge — merge mode: human /prm
+- coordination: shares PyAutoBrain with shift-tokens-unmeasured-codex, pilot-minutes-forecast-and-dev-time (same session, approved together 2026-11-29; separate files except small hunks in _orchestrator.py/_batch.py/AGENTS.md, rebased at ship)
+- repos:
+  - PyAutoBrain: feature/retire-gate-open-574
+
+## pilot-minutes-forecast-and-dev-time
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/758
+- issued: 2026-11-29
+- session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/pilot-minutes-forecast-and-dev-time
+- prompt: active/rebase_planned_review_minutes_on_actuals.md
+- tier: judge — merge mode: human /prm
+- coordination: shares PyAutoBrain with shift-tokens-unmeasured-codex, retire-gate-open-574 (same session, approved together 2026-11-29; separate files except small hunks in _orchestrator.py/_batch.py/AGENTS.md, rebased at ship)
+- repos:
+  - PyAutoBrain: feature/pilot-minutes-forecast-and-dev-time
