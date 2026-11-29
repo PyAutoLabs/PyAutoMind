@@ -3,25 +3,29 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/776
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/sersic-cse-qr
 - prompt: active/sersic_family_cse_deflections_disagree_between_n.md
 - coordination: shares PyAutoGalaxy with piemass-e0-exact, jax-trace-mass-profiles (human-approved parallel run 2026-11-29; different files, merge order sersic-cse-qr → piemass-e0-exact → jax-trace-mass-profiles, later PRs rebase)
 - repos:
   - PyAutoGalaxy: feature/sersic-cse-qr
 - tier: judge — merge mode: human /prm (effective level supervised)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779
 
 ## piemass-e0-exact
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/777
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/piemass-e0-exact
 - prompt: active/piemass_dpiemassb0_meaningful_ell_comps_gradient.md
 - coordination: shares PyAutoGalaxy with sersic-cse-qr, jax-trace-mass-profiles (human-approved parallel run 2026-11-29; different files, merge order sersic-cse-qr → piemass-e0-exact → jax-trace-mass-profiles, later PRs rebase)
 - repos:
   - PyAutoGalaxy: feature/piemass-e0-exact
 - tier: judge — merge mode: human /prm (effective level supervised)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780
 
 ## jax-trace-mass-profiles
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/778
