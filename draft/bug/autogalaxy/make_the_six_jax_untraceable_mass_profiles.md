@@ -22,6 +22,8 @@ Follow-up to PyAutoGalaxy#769 (mass-profile-centres). The phase 1 audit (#769 co
 
 What to do: route each deflection (and convergence/potential where they share code) through the xp dispatch so it runs under JAX, replacing scipy special functions/quadrature with JAX-compatible equivalents. Values must match the NumPy path; `jax.grad` with respect to the centre and parameters must be finite, including at r = 0 (double-where, per the #769 convention). Remove the NumPy-only docstring notes that phase 3 adds, and flip the corresponding strict xfails in `test_autogalaxy/profiles/mass/test_centre_behaviour.py`.
 
+Leads from the phase 3 survey (PyAutoGalaxy#771): `KaplinghatCoredNFWSph` and `YangSIDMSph` already have a JAX `radial_deflection_from` path (kaplinghat.py ~L305, yang24.py ~L218) that `deflections_yx_2d_from` does not use; it carries `max(r, 1e-8)` / `max(.., 1e-6)` clamps and a cut-off to remove when wired in. `PowerLawCore`/`IsothermalCore` loop over `scipy.integrate.quad` (power_law_core.py ~L162-179); fixed Gauss-Legendre in `xp` (as `mge.py` does) is the likely route. `SMBHBinary` is fixed in PyAutoGalaxy#771 (it only lacked `xp` passthrough), so five profiles remain.
+
 Depends on mass-profile-centres phase 3 (`draft/bug/autogalaxy/mass_profile_centres_phase3.md`) landing first: phases 1–2 shipped (`complete/2026/11/mass-profile-centres.md`, PyAutoGalaxy#770) with the centre convention and the witness test; phase 3 adds the NumPy-only notes this task removes.
 
 Witness: `test_centre_behaviour.py` JAX value and gradient cases pass for all six families; NumPy vs JAX agree to a stated tolerance over r = 1e-12" ... 10 scale radii.
