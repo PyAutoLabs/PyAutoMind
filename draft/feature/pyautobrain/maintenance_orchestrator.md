@@ -96,4 +96,4 @@ The plan, with survey data, is in `Science/scratch/phase14_maintenance_plan_2026
 </ul> |
 | 14.4 | **issued 2026-11-29** (PyAutoBrain#764; `active/maintenance_p14_4_board_delta_digest.md`) |
 | 14.5 | **merged 2026-11-27** (PyAutoBrain#740; record `complete/2026/11/maintenance-hygiene-timing-sources.md`) |
-| 14.6 | **issued 2026-11-29** (PyAutoBrain#765; `active/phase_7a_invariance_and_parity_gates_plan.md`, planning only) |
+| 14.6 | **plan approved 2026-11-29** (PyAutoBrain#765; record `complete/2026/11/phase-7a-parity-gates-plan.md`). Build slices S1–S8 are filed as `golden_parity_s*` drafts. |
