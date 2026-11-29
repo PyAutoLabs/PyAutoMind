@@ -118,11 +118,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/776
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/777
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
 - prompt: active/maintenance_m4_key_easy_hygiene_modes.md
+- next: /prm PyAutoBrain#777 once CI is green; then M2b (Brain), M5 and M6 unblock; Witness live half = next daily Brain Board ledger line drops the four modes from unkeyed
 - summary: |
     Slice M4 of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29: config/crlf/artifacts/tokens keyed; tokens laptop/cloud agree by measuring organ-repo files only; unkeyed modes listed with counts in the brief.
 - tier: judge — effective level: supervised; merge mode: human /prm
