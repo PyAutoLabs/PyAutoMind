@@ -1,3 +1,23 @@
+Merged PyAutoBrain#768 on 2026-11-29 (in-turn, on the human's "Merge when green").
+
+A maintenance `brief --new` used to drop every finding outside its tiers without a line: `maintenance_lane` passed `only=in_tiers` to the writer, and the writer skips those keys silently. A `tiers: glance` brief therefore hid all census and timing (`judge`) work. Shift 2026-11-29-pm read 48 findings and accounted for only 6.
+
+Now:
+- `maintenance_lane` lists the out-of-tier findings under `### Out of tier (N)` with their reason.
+- A preview lists each in-tier finding as skipped ("preview: would be offered to the writer").
+- Filed + skipped + out of tier equals the header's "N finding(s) read".
+- `_maintain_write` is unchanged, so the keep-Heart-green lane is unaffected.
+
+Evidence:
+- **Witness, live preview 2026-11-29:** 29 read = 0 filed + 4 skipped + 25 out of tier (20 census, 5 timing).
+- **Tests:** the new parametrized test covers written, preview and cap-reached runs; a control against the old code fails. Suite 2961 passed; CI 2/2 GREEN.
+- **Review:** an independent Opus review found two gaps (the preview still hid in-tier findings; the test never checked the sum). Both were fixed, and the second round was CLEAN.
+- **Heart:** dev-ship GREEN.
+
+Follow-on: the Fable scope review (`draft/research/pyautobrain/fable_review_maintenance_orchestrator_scope.md`) decides how those 25 findings become shift work.
+
+## Original prompt
+
 # Maintenance brief silently drops findings outside its tiers
 
 Type: bug

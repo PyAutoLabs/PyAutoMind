@@ -50,7 +50,7 @@ This review works out what stops that today and plans the change. It also review
   | hygiene:escapes | glance | 2 |
   | monitoring | glance | 2 |
 
-  With `--maintenance-tiers glance`, the default, every census and timing finding is excluded. The brief also drops them without a line saying so: bug `draft/bug/pyautobrain/maintenance_brief_silently_drops_out_of_tier_findings.md`.
+  With `--maintenance-tiers glance`, the default, every census and timing finding is excluded. The brief used to drop them without a line saying so. That is fixed (PyAutoBrain#768, record `complete/2026/11/maintenance-out-of-tier-findings.md`): they are now listed under `### Out of tier (N)`. A live preview on 2026-11-29 showed 25 of them (20 census, 5 timing).
 - **The hygiene ledger keys only 5 modes:** docstrings, escapes, extras, optdeps and refs. Slow tests and imports, CLI noise, dependency caps and stale API docs are unkeyed (the ledger counts 5 unkeyed modes), so they never become findings.
 
 ## What the review must settle
@@ -78,7 +78,7 @@ This review works out what stops that today and plans the change. It also review
    - sizing calibration: 1-line fixes are sized "large".
 5. **Design review of 14.0–14.5:** what works and what to keep; what is fragile or over-built; and how it reuses the dev orchestrator (watcher, briefs, digest, gates). Include the 14.4 board deltas: their witness is pending a `--refresh` after the 2026-11-30 ledger and timings lines, and Heart's latest timings line is 2026-11-26.
 6. **Out of scope stays out:** experiments and new capability (phase 15), phase 7b, and releases.
-7. **The sliced build plan:** each slice with a `Witness:`, a tier, Review-minutes and its dependencies, in the order that gets a shift doing real speed work soonest. The bug above is slice zero, unless the review folds it in.
+7. **The sliced build plan:** each slice with a `Witness:`, a tier, Review-minutes and its dependencies, in the order that gets a shift doing real speed work soonest. The silent-drop bug is already fixed (PyAutoBrain#768).
 
 ## Read first
 
