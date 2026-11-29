@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-11-29T19:57:26Z",
+  "updated": "2026-11-29T20:02:57Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Profiles declare-once, slice 0: pin profile class identity with a golden test \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784",
       "prompt": "Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s0_pin.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Heart timing rows come from the newest artifact on any branch \u2014 library-shipped, awaiting-merge (human /prm; merge before M3b)",
-      "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/382",
-      "prompt": "Use the start-dev skill. active/timing_rows_read_any_branch.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#784 \u2014 Profiles declare-once, slice 0: pin profile class identity with a golden test",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784",
       "prompt": null
     }
   ]

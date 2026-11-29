@@ -132,16 +132,15 @@
 - next: human /prm on PyAutoGalaxy#784 (dev-ship gate GREEN 2026-11-29 19:25Z; workspace impact none, test-only); after merge file slice 1 under the epic
 - tier: judge — merge mode: human /prm
 
-## heart-timing-rows-main-only
-- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/381
+## maintenance-slow-timing-findings
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/774
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm; merge before M3b)
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/382
+- status: library-dev
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
-  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/timing_rows_read_any_branch.md
+  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m3b_slow_and_orphan_timing_findings.md
 - summary: |
-    Filed from the M3a record; lands before M3b. Plan approved 2026-11-29: select_artifacts and previous_*_rows read main-branch runs only; no fallback to another branch.
+    Slice M3b of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29. PyAutoHeart#382 (main-only timing rows) merged first.
 - tier: judge — effective level: supervised; merge mode: human /prm

@@ -1,3 +1,26 @@
+Merged PyAutoHeart#382 on 2026-11-29 (human `/prm`). Issue PyAutoHeart#381. Filed from the M3a record (`complete/2026/11/maintenance-absolute-timing-budgets.md`, "Still open") and landed before M3b.
+
+Heart's timing rows came from the newest artifact on any branch: PR legs, feature branches and `release/*`. The committed record held about 700 `main` lines plus dozens of non-main lines in each of `timings/unit` and `timings/scripts`. Those rows fed M3a's over-budget set, which M3b turns into Brain findings.
+
+Now:
+- **Selection.** `smoke_timings.select_artifacts`, shared with unit timings, takes the newest non-expired artifact per leg among `main` runs only. A fork PR from a branch named `main` (`head_repository_id` ≠ `repository_id`) is not `main`.
+- **Baselines and history.** `previous_script_rows`, `previous_unit_rows` (windowed and legacy) and `import_history` skip non-`main` lines, as `unit_history` did. A line with no `head_branch` is skipped.
+- **No silent fallback.** A leg with no `main` artifact in the listing window gives no row and a sidecar `notes` line. The note is carried into the `state/` rollups keyed by repo; it is not on the board and is not a monitoring finding.
+- **The record stays append-only.** `timings/README.md` gains the doctrine.
+
+Evidence:
+- **Tests:** 11 new tests fail on base `b9d6e11`. Suite: 1596 passed. CI 2/2 GREEN at `82f76db`; merged as `15b0279`.
+- **Replay** of `timings/` 11-27 → 11-29: the over-budget set goes 69 → 73, 75 → 79 and 81 → 90.
+  - Every row that leaves got its over-budget state from a non-main leg.
+  - The rows that join are `main` rows that release or PR legs had displaced.
+- **Review:** an independent Opus review found FINDINGS. The should-fix was the fork `main` branch; it was fixed, and the re-review was CLEAN. The reviewer confirmed on a live listing that `workflow_run` carries both repository ids.
+
+Still open:
+- **Witness, live half:** the next daily `heart-health.yml` tick builds the over-budget set from `main` legs only.
+- **Not measured:** the `per_page=100` listing window. If the "no main run" note appears, add a `?name=` filter per leg.
+
+## Original prompt
+
 # Heart timing rows come from the newest artifact on any branch
 
 Type: bug

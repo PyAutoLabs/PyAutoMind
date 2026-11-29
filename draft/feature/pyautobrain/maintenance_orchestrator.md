@@ -106,7 +106,7 @@ Slices, in build order:
 1. `complete/2026/11/maintenance-judge-tasks-may-start.md` (merged, PyAutoBrain#771)
 2. `complete/2026/11/maintenance-filing-housekeeping.md` (merged, PyAutoBrain#773)
 3. `complete/2026/11/maintenance-absolute-timing-budgets.md` (merged, PyAutoHeart#379)
-4. `draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md`
+4. `active/maintenance_m3b_slow_and_orphan_timing_findings.md` (building, PyAutoBrain#774; Heart main-only rows landed first, PyAutoHeart#382)
 5. `draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md`
 6. `draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md`
 7. `draft/feature/pyautodna/maintenance_m5_dependency_cap_drift_findings.md`

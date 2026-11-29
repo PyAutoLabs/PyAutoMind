@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1013,7 +1013,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 50 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 49 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1067,14 +1067,6 @@ Use the start-dev skill. draft/feature/pyautobrain/golden_parity_s6_maintenance_
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/golden_parity_s7_notify_doctrine_and_checker.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> — pyautobrain · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md
 ```
 
 </details>
@@ -1659,6 +1651,14 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
+<details><summary>📋 <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/774">issue #774</a> — issued 2026-11-29 — library-dev</summary>
+
+```
+Use the start-dev skill. active/maintenance_m3b_slow_and_orphan_timing_findings.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/380">issue #380</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; build slices M7a–M7d filed as drafts; awaiting human close</summary>
 
 ```
@@ -1703,14 +1703,6 @@ Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_
 
 ```
 Use the start-dev skill. active/pyautolens_ii_case_studies.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/timing_rows_read_any_branch.md">Heart timing rows come from the newest artifact on any branch</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/381">issue #381</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm; merge before M3b) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/382">PyAutoHeart#382</a></summary>
-
-```
-Use the start-dev skill. active/timing_rows_read_any_branch.md
 ```
 
 </details>
@@ -1814,7 +1806,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · local-dev 33 · ral 28 · wsl-data 21 · gpu 1
+Lanes: any 232 · local-dev 32 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3380,7 +3372,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-29 | issued | <a href="active/pyautogalaxy_profiles_declare_each_profile_once_s0_pin.md">Profiles declare-once, slice 0: pin profile class identity with a…</a> |
 | 2026-11-29 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md">Maintenance: LaTeX eaten by string escapes in…</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> |
-| 2026-11-29 | issued | <a href="active/timing_rows_read_any_branch.md">Heart timing rows come from the newest artifact on any branch</a> |
+| 2026-11-29 | issued | <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |

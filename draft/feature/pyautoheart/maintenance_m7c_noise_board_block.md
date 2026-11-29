@@ -22,7 +22,7 @@ Build slice M7c of the CLI-noise plan, PyAutoHeart#380 (approved by the human 20
 
 ## What
 
-- `heart/checks/cli_noise.py` reads the `cli_noise.json` files from the zips `unit_timings.sh` / smoke timings already download (no second artifact listing). **`main` runs only** (the rule in `draft/bug/pyautoheart/timing_rows_read_any_branch.md`). It merges legs, writes `state/cli_noise.json` and appends `timings/noise/<repo>.jsonl`.
+- `heart/checks/cli_noise.py` reads the `cli_noise.json` files from the zips `unit_timings.sh` / smoke timings already download (no second artifact listing). **`main` runs only** (reuse `select_artifacts`' main-only default from PyAutoHeart#382; record `complete/2026/11/heart-timing-rows-main-only.md`). It merges legs, writes `state/cli_noise.json` and appends `timings/noise/<repo>.jsonl`.
 - `dashboard.py`: a `noise` block (`rows`, `observed_at`, `coverage: {repos_read, repos_missing}`), modelled on M3a's `_budget_block`. It is not a Section and `monitoring.walk` skips it, so it never becomes a monitoring finding. Plus an HTML panel. Rows carry `origin: first_party|third_party`.
 
 ## Not in this slice
