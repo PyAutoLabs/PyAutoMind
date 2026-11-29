@@ -1491,7 +1491,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/defer_answered_generated_in_dev_shift.md">A dev shift defers an answered generated prompt to the next maintenance…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/762">issue #762</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/defer_answered_generated_in_dev_shift.md">A dev shift defers an answered generated prompt to the next maintenance…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/762">issue #762</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/763">PyAutoBrain#763</a></summary>
 
 ```
 Use the start-dev skill. active/defer_answered_generated_in_dev_shift.md
