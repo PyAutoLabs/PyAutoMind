@@ -1,4 +1,16 @@
 
+## mass-profile-centres-p3
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres-p3
+- prompt: active/mass_profile_centres_phase3.md
+- phase: PR 1 of 2 in progress (total/sheet/point profiles); PR 2 = dark profiles, psi(0), ell_comps e=0, NumPy-only docstrings
+- repos:
+  - PyAutoGalaxy: feature/mass-profile-centres-p3
+- tier: judge — merge mode: human /prm (effective level supervised)
+
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

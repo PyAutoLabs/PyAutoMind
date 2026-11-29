@@ -13,6 +13,7 @@ Witness: every remaining strict xfail in `test_autogalaxy/profiles/mass/test_cen
 Review-minutes: 25
 Unattended: ready
 Lane: any
+Issued: 2026-11-29
 
 - Status: split out of `mass-profile-centres` at close-out. Phases 1–2 shipped in
   `complete/2026/11/mass-profile-centres.md` (PyAutoGalaxy#770, PyAutoLens#903; issue
