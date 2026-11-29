@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 305 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1579,7 +1579,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/mass_profile_centres_phase3_pr2.md"><code>@PyAutoGalaxy</code> mass profile centres, phase 3 PR 2: dark profiles, ψ(0)…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/774">issue #774</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/mass_profile_centres_phase3_pr2.md"><code>@PyAutoGalaxy</code> mass profile centres, phase 3 PR 2: dark profiles, ψ(0)…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/774">issue #774</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775">PyAutoGalaxy#775</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/mass_profile_centres_phase3_pr2.md
@@ -1710,7 +1710,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 233 · ral 28 · local-dev 24 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 24 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2118,7 +2118,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 48</summary>
+<summary><b>bug</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2460,6 +2460,14 @@ Use the start-dev skill. draft/bug/autoarray/reconstruction_noise_map_truncated_
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/gnfw_mge_potential_gradient_drifts_for_steep_slopes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/piemass_dpiemassb0_meaningful_ell_comps_gradient.md">PIEMass / dPIEMassB0: meaningful ell_comps gradient below the 1e-5 ellipticity clip</a> — autogalaxy · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/piemass_dpiemassb0_meaningful_ell_comps_gradient.md
 ```
 
 </details>
@@ -3502,6 +3510,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#775](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775) — `active/mass_profile_centres_phase3_pr2.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
