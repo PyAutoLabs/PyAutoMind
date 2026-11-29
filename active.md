@@ -97,7 +97,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/720
 - issued: 2026-11-29
 - session: shift worker 2026-11-29-pm (c8fb86e6-d1d9-46d9-a601-1bbed32afcfd)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/723
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-al-interf-potcorr
 - prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
@@ -108,8 +109,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/719
 - issued: 2026-11-29
 - session: shift worker 2026-11-29-pm (e5653c79-b201-4525-b418-e4e56d66330f)
-- status: workspace-dev
+- status: pr-open
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-escapes-al-interferometer-mge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/724
 - repos:
   - autolens_workspace: feature/maint-escapes-al-interferometer-mge
 - prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md
