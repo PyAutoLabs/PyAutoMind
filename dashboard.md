@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 311 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -61,7 +61,7 @@ _(last shift 2026-11-29-pm — closed, nothing to review · [shift issue #614](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 17
+**Highest priority** (filed as `high`) — showing 12 of 18
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -1774,7 +1774,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 231 · local-dev 32 · ral 28 · wsl-data 21 · gpu 1
+Lanes: any 232 · local-dev 32 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3154,7 +3154,15 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 11</summary>
+<summary><b>refactor</b> — 12</summary>
+
+<details><summary>📋 <a href="draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md">PyAutoGalaxy profiles: declare each profile once, derive its variants</a> — autogalaxy · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
