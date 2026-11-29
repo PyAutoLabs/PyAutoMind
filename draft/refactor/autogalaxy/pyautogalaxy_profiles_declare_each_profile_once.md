@@ -200,12 +200,14 @@ Not sliced here: the 17,600 lines of profile tests repeat the same pattern per v
 5. `mp.PIEMass`, `mp.NFWMCRScatterLudlow` and `mp.gNFWVirialMassgNFWConcSph` have no prior config, so `af.Model(cls)` cannot give them default priors.
 6. Under JAX on an irregular grid, 31 of the 733 evaluations in the numeric snapshot raise today (for example `potential_2d_from` of the stellar Sérsic family and of `dPIEPotential`, `convergence_2d_from` of `gNFW`). The snapshot records them as absent, so it will report if one starts or stops working.
 
-## Decisions for the maintainer
+## Decisions (ruled by the maintainer, 2026-11-29)
 
-1. **The surface of mechanism A.** Recommended: class statements with keywords, as shown. Runtime tools (`inspect`, Jupyter `?`, Sphinx, PyAutoFit) see the exact signature. A static analyser sees the class and its bases and infers the constructor of the first base, so an IDE still offers `intensity` on a linear profile. Alternatives: factory calls (`Sersic = linear(lp.Sersic)`; less to read, invisible to static tools), or generated source files checked in (exact for static tools, no reduction in lines).
-2. **Derived parameter docs.** Accept that a variant's parameter documentation is assembled from its parents instead of written per class.
-3. **Part F.** Delete the 101 identical variant prior entries in the library; whether workspace copies follow is a separate task.
-4. **The items under "Found on the way".** Default: keep each as it is in this task.
+The maintainer accepted the plan and its four recommendations as written. They are closed: do not reopen them in the implementing session.
+
+1. **The surface of mechanism A: class statements with keywords**, as shown in part A. Runtime tools (`inspect`, Jupyter `?`, Sphinx, PyAutoFit) see the exact signature. A static analyser sees the class and its bases and infers the constructor of the first base, so an IDE still offers `intensity` on a linear profile; that is accepted. Considered and not chosen: factory calls (`Sersic = linear(lp.Sersic)`; less to read, invisible to static tools) and generated source files checked in (exact for static tools, no reduction in lines).
+2. **Derived parameter docs.** A variant's parameter documentation is assembled from its parents instead of written per class.
+3. **Part F.** The 101 identical variant prior entries are deleted in the library. Workspace copies are a separate task, not filed.
+4. **The items under "Found on the way"** are each kept as they are in this task. None has been filed as a bug.
 
 ## Evidence
 
