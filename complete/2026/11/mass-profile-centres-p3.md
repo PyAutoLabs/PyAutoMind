@@ -1,3 +1,30 @@
+## mass-profile-centres-p3
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/904
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/904
+- scope recorded: PR 1 of 2 (#771 plan steps 1–9, 14–15). PR 2 was re-filed as `draft/bug/autogalaxy/mass_profile_centres_phase3_pr2.md`.
+
+- **PR 1 (PyAutoGalaxy#772):** exact centre behaviour for the total, sheet and point profiles, using the #769 convention and #770's safe-radius helpers.
+  - PowerLawSph, elliptical PowerLaw/PowerLawIntermediate (the `+1e-16` floor gave α(0) = (0.50, 0.81)).
+  - PowerLawBroken(Sph): elliptical NaN for r ≤ 1e-5″ came from `u^n` overflow × boolean mask in complex64 series. Fixed with `xp.where`, complex128 and a safe z.
+  - PowerLawCoreSph/IsothermalCoreSph: an expm1/log1p form of α/r; `jax.grad` = −κ(0).
+  - IsothermalSph (arctan2(0,0) gave α(0) = (0, 2E)), PowerLawMultipole, MassSheet, ExternalPotential (Cartesian).
+  - PointMass/SMBH: `+1e-20` removed, guard only at r = 0, ψ(0) = 0 by convention.
+  - SMBHBinary: was missing `xp` passthrough; now JAX-traceable.
+  - dPIEPotential(Sph): closed-form α/R; the Sph form is now JAX-traceable.
+  - `isothermal.psi_from` (Chameleon): centre-only guard.
+  - The witness gained `psi_centre_np` and 26 mpmath-pinned tests; xfails went from 45 to 27.
+- **PyAutoLens#904:** three tests evaluated a default IsothermalSph exactly at its centre (the 7x7 mask's central pixel, and a time-delay position at (0, 0)). They were re-pinned: −22600.8 → −18307.3, −41.87 → −40.02, and model-image pixel 4 −0.50/2.00 → −1.50/3.00 (the sum is unchanged). That PR had to merge with or after #772.
+- **Trap:** the canonical PyAutoLens checkout was 2 commits behind origin (missing #903), so one test looked like it "also fails on main". Fast-forward canonical checkouts before using them as the "main" comparison.
+- **Validation:** `test_autogalaxy` 2112 passed / 27 xfailed with no existing expected value changed; `test_autolens` 1184 passed. Targeted smoke: autolens 14/14, autolens_test 10/10 (incl. smbh.py), euclid 2/2. CI green; Heart dev-ship gate GREEN.
+- **Edge case of the point-mass ruling:** in the default SMBHBinary, one black hole sits 6e-17″ from a 101×101 pixel (sin π round-off), which now gets the true 1/r deflection (4.4e14; the softening gave 164).
+- **Gotcha:** the system `gh` on this laptop needs a git cwd even with `--repo` (`could not determine base repo`), and lacks `pr checks --json`. Run gh from a checkout and use `pr view --json statusCheckRollup`.
+
+## Original prompt
+
 # `@PyAutoGalaxy` mass profile centres, phase 3: the remaining profiles at r = 0
 
 Type: bug
