@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 10 in flight",
-  "updated": "2026-11-29T00:22:41Z",
+  "updated": "2026-11-29T01:14:27Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Autonomous orchestrators phase 4c: run the Dev orchestrator pilot\u2026 \u2014 library-shipped, awaiting-merge (close-out: M3 stage-2 ruling + pilot write-up, 2026-11-29)",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/755",
       "prompt": "Use the start-dev skill. active/autonomous_orchestrators_p4c_pilot_run.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "`@PyAutoGalaxy` mass profile centres: deflections are NaN, jump or lose precision\u2026 \u2014 library-shipped (phase 2), awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770",
+      "prompt": "Use the start-dev skill. active/pyautogalaxy_mass_profile_centres_deflections_ar.md"
     },
     {
       "severity": "yellow",
@@ -118,14 +124,8 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#760 \u2014 likelihood-lifecycle-r6-default-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#770 \u2014 `@PyAutoGalaxy` mass profile centres: deflections are NaN, jump or lose precision\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770",
       "prompt": null
     }
   ]

@@ -1579,7 +1579,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pyautogalaxy_mass_profile_centres_deflections_ar.md"><code>@PyAutoGalaxy</code> mass profile centres: deflections are NaN, jump or lose precision…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769">issue #769</a> — issued 2026-11-28 — library-dev</summary>
+<details><summary>📋 <a href="active/pyautogalaxy_mass_profile_centres_deflections_ar.md"><code>@PyAutoGalaxy</code> mass profile centres: deflections are NaN, jump or lose precision…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/769">issue #769</a> — issued 2026-11-28 — library-shipped (phase 2), awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770">PyAutoGalaxy#770</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/903">PyAutoLens#903</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/pyautogalaxy_mass_profile_centres_deflections_ar.md
@@ -3486,6 +3486,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#770](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770) — `active/pyautogalaxy_mass_profile_centres_deflections_ar.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3493,6 +3494,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#903](https://github.com/PyAutoLabs/PyAutoLens/pull/903) — `active/pyautogalaxy_mass_profile_centres_deflections_ar.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
