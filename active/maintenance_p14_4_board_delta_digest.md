@@ -16,9 +16,10 @@ Witness: a live maintenance shift whose digest `## Board deltas` section (findin
 Review-minutes: 10
 Lane: local-dev
 Unattended: never
-Blocked-by: PyAutoBrain#574
+Issued: 2026-11-29
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/764
 
-Slice 14.4 of `draft/feature/pyautobrain/maintenance_orchestrator.md`. Depends on 14.3. The witness needs a live maintenance shift, so it follows the M3 gate.
+Slice 14.4 of `draft/feature/pyautobrain/maintenance_orchestrator.md`. Depends on 14.3. The witness needs a live maintenance shift. The M3 gate it waited on (PyAutoBrain#574) closed 2026-11-29 with the stage-2 unattended `glance` grant (#755).
 
 ## What
 

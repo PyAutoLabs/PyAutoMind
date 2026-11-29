@@ -1,4 +1,27 @@
 
+## maintenance-board-delta-digest
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/764
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-board-delta-digest
+- prompt: active/maintenance_p14_4_board_delta_digest.md
+- repos:
+  - PyAutoBrain: feature/maintenance-board-delta-digest
+- epic: autonomous-orchestrators
+- tier: judge — merge mode: human /prm (effective level supervised)
+- next: witness = the next live maintenance shift, bigger than the last; the human sets its merge-cap and gives review-at. Its brief names draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md for the human's checks.
+
+## phase-7a-parity-gates-plan
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/765
+- issued: 2026-11-29
+- session: claude-code local (desktop Code tab), session ac24e905-02cf-416c-8232-0d02b9df136e
+- status: issued
+- prompt: active/phase_7a_invariance_and_parity_gates_plan.md
+- note: planning only, so no repo claim, branch or worktree. The plan goes to Science/scratch/phase_7a_plan_2026-11-29/. Build slices are filed as drafts only after the human approves it.
+- epic: autonomous-orchestrators
+- tier: judge — merge mode: human /prm (effective level supervised)
+
 ## mass-profile-centres-p3
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771
 - issued: 2026-11-29

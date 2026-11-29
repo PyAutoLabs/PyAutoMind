@@ -20,7 +20,7 @@ Unattended: needs-slicing
 
 ## Why
 
-Sliced 2026-11-27 (below). Only the live maintenance shifts (14.3 live, 14.4) wait for the M3 gate, PyAutoBrain#574; 14.0–14.2, 14.5 and 14.6 may be built before it (human decision 1).
+Sliced 2026-11-27 (below). 14.0–14.2, 14.5 and 14.6 were cleared to build before the M3 gate (human decision 1). The gate, PyAutoBrain#574, is now cleared: the stage-2 unattended `glance` grant was ruled 2026-11-29 (AUTONOMY "Stage-2 unattended `glance` granted — 2026-11-29", #755). Live maintenance shifts (14.3 live, 14.4) no longer wait on it.
 
 The Dev orchestrator works a queue the human writes. Much of the organism's important work
 is already reported by its boards and never queued: Heart reasons, hygiene findings, slow
@@ -88,7 +88,12 @@ The plan, with survey data, is in `Science/scratch/phase14_maintenance_plan_2026
 | 14.0 | **merged 2026-11-27** (PyAutoBrain#736; record `complete/2026/11/hygiene-ledger.md`) |
 | 14.1 | **merged 2026-11-27** (PyAutoBrain#732; record `complete/2026/11/maintenance-finding-adapters.md`) |
 | 14.2 | **merged 2026-11-27** (PyAutoBrain#734; record `complete/2026/11/maintenance-prompt-writer.md`) |
-| 14.3 | **code merged 2026-11-27** (PyAutoBrain#738; record `complete/2026/11/maintenance-brief.md`). The shadow run on origin is pending the human's go-ahead; the live run waits for the M3 gate. |
-| 14.4 | `draft/feature/pyautobrain/maintenance_p14_4_board_delta_digest.md` |
+| 14.3 | **code merged 2026-11-27** (PyAutoBrain#738; record `complete/2026/11/maintenance-brief.md`). The shadow run on origin is pending the human's go-ahead. Live runs no longer wait for the gate:
+<ul>
+<li>M3 stage-2 `glance` was granted 2026-11-29 (#755);</li>
+<li>`gate-open:` is retired, and generated drafts are dipped only by maintenance shifts (#761);</li>
+<li>a dev shift defers answered generated prompts to the next maintenance shift (#763).</li>
+</ul> |
+| 14.4 | **issued 2026-11-29** (PyAutoBrain#764; `active/maintenance_p14_4_board_delta_digest.md`) |
 | 14.5 | **merged 2026-11-27** (PyAutoBrain#740; record `complete/2026/11/maintenance-hygiene-timing-sources.md`) |
-| 14.6 | `draft/research/pyautobrain/phase_7a_invariance_and_parity_gates_plan.md` (planning only) |
+| 14.6 | **issued 2026-11-29** (PyAutoBrain#765; `active/phase_7a_invariance_and_parity_gates_plan.md`, planning only) |
