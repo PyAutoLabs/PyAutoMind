@@ -109,11 +109,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/772
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/773
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
 - prompt: active/maintenance_m8_filing_housekeeping.md
+- next: /prm PyAutoBrain#773 once CI is green; Witness live half = the next maintenance run with --file and --home closes the stale generated drafts ≥ 24 h after their absence is recorded
 - summary: |
     Slice M8 of the maintenance scope review (PyAutoBrain#769). Plan approved 2026-11-29 with the 24 h re-file grace, the Witness revised to today's 2 stale generated drafts, re-sized medium.
 - tier: judge — effective level: supervised; merge mode: human /prm
