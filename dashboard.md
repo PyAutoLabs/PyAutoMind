@@ -57,7 +57,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-11-29-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 1 refusal reasons · tokens 0 of 5000000 (4 session(s) unmeasured) · review-at 2026-11-29T18:00Z (as of 2026-11-29T11:46:23Z) · [shift issue #614](https://github.com/PyAutoLabs/PyAutoMind/issues/614#issuecomment-7255346267)
+Live: LIVE · 4 running, 1 finished, 1 refusal reasons · tokens 565599 of 5000000 (cache-read 14650184; 1 session(s) unmeasured) · review-at 2026-11-29T18:00Z (as of 2026-11-29T11:51:23Z) · [shift issue #614](https://github.com/PyAutoLabs/PyAutoMind/issues/614#issuecomment-7255346267)
 
 _(nothing to review yet)_
 
@@ -1565,7 +1565,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/advanc</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/720">issue #720</a> — issued 2026-11-29 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/advanc</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/720">issue #720</a> — issued 2026-11-29 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/723">autolens_workspace#723</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md
@@ -1573,7 +1573,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_l.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/linear</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/722">issue #722</a> — issued 2026-11-29 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_l.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/linear</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/722">issue #722</a> — issued 2026-11-29 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/725">autolens_workspace#725</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_l.md
@@ -1581,7 +1581,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/multi_</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/719">issue #719</a> — issued 2026-11-29 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md">Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/multi_</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/719">issue #719</a> — issued 2026-11-29 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/724">autolens_workspace#724</a></summary>
 
 ```
 Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md
