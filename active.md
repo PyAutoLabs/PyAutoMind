@@ -26,14 +26,18 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/771
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- status: library-dev
+- status: library-shipped (PR 1 of 2), awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres-p3
 - prompt: active/mass_profile_centres_phase3.md
-- phase: PR 1 of 2 in progress (total/sheet/point profiles); PR 2 = dark profiles, psi(0), ell_comps e=0, NumPy-only docstrings
+- phase: PR 1 of 2 shipped (PyAutoGalaxy#772 + PyAutoLens#904 re-pins; Lens merges with/after Galaxy), awaiting human /prm; PR 2 remains (Kaplinghat/Yang small r, psi(0) NFWSph/dPIEMass/PowerLawCore, dPIEPotential kappa(0) NaN, ell_comps e=0 grads, NumPy-only docstrings): on a partial merge /prm records PR 1 and re-files PR 2
 - repos:
   - PyAutoGalaxy: feature/mass-profile-centres-p3
   - PyAutoLens: feature/mass-profile-centres-p3
 - tier: judge — merge mode: human /prm (effective level supervised)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/904
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/904
 
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
