@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m1_judge_tasks_may_start.md">Maintenance M1: judge maintenance tasks may start</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/770">issue #770</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m1_judge_tasks_may_start.md">Maintenance M1: judge maintenance tasks may start</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/770">issue #770</a> — issued 2026-11-29 — library-shipped, awaiting-merge (judge: human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/771">PyAutoBrain#771</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m1_judge_tasks_may_start.md
@@ -1643,7 +1643,7 @@ Use the start-dev skill. active/maintenance_m1_judge_tasks_may_start.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m3a_absolute_timing_budgets.md">Maintenance M3a: Heart flags rows over an absolute timing budget</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/378">issue #378</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m3a_absolute_timing_budgets.md">Maintenance M3a: Heart flags rows over an absolute timing budget</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/378">issue #378</a> — issued 2026-11-29 — library-shipped, awaiting-merge (judge: human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/379">PyAutoHeart#379</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m3a_absolute_timing_budgets.md
