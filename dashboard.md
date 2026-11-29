@@ -1563,7 +1563,7 @@ Use the start-dev skill. active/rebase_planned_review_minutes_on_actuals.md
 
 </details>
 
-<details><summary>📋 <a href="active/retire_gate_open_574_in_maintenance_briefs.md">Retire or rename the gate-open: PyAutoBrain#574 line in live maintenance briefs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/757">issue #757</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/retire_gate_open_574_in_maintenance_briefs.md">Retire or rename the gate-open: PyAutoBrain#574 line in live maintenance briefs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/757">issue #757</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/761">PyAutoBrain#761</a></summary>
 
 ```
 Use the start-dev skill. active/retire_gate_open_574_in_maintenance_briefs.md
