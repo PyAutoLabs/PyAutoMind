@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2478 records across 11 buckets.
+2479 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -409,6 +409,7 @@ markers; everything below GENERATED is rebuilt.
 - [organism-map-compact](2026/11/organism-map-compact.md) — PR is the tracking surface
 - [parked-claim-not-a-claim](2026/11/parked-claim-not-a-claim.md)
 - [parked-hold-grace](2026/11/parked-hold-grace.md)
+- [phase-7a-parity-gates-plan](2026/11/phase-7a-parity-gates-plan.md)
 - [pilot-minutes-forecast-and-dev-time](2026/11/pilot-minutes-forecast-and-dev-time.md) — 2026-11-29, merged by human /prm
 - [plot-grid-small-datasets-indexes](2026/11/plot-grid-small-datasets-indexes.md)
 - [plot-rst-missing-exports](2026/11/plot-rst-missing-exports.md)
