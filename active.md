@@ -126,7 +126,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/770
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), maintenance scope review slice builder (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge (judge: human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/771
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-judge-tasks-may-start
 - repos:
   - PyAutoBrain: feature/maintenance-judge-tasks-may-start
@@ -139,7 +140,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/378
 - issued: 2026-11-29
 - session: claude-code local (desktop Code tab), maintenance scope review slice builder (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge (judge: human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/379
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-absolute-timing-budgets
 - repos:
   - PyAutoHeart: feature/maintenance-absolute-timing-budgets
