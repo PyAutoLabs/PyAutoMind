@@ -1611,7 +1611,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/piemass_dpiemassb0_meaningful_ell_comps_gradient.md">PIEMass / dPIEMassB0: meaningful ell_comps gradient below the 1e-5 ellipticity clip</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/777">issue #777</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/piemass_dpiemassb0_meaningful_ell_comps_gradient.md">PIEMass / dPIEMassB0: meaningful ell_comps gradient below the 1e-5 ellipticity clip</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/777">issue #777</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780">PyAutoGalaxy#780</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/piemass_dpiemassb0_meaningful_ell_comps_gradient.md
@@ -1627,7 +1627,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/sersic_family_cse_deflections_disagree_between_n.md">Sersic-family CSE deflections disagree between NumPy and JAX near the centre</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/776">issue #776</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/sersic_family_cse_deflections_disagree_between_n.md">Sersic-family CSE deflections disagree between NumPy and JAX near the centre</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/776">issue #776</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779">PyAutoGalaxy#779</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/sersic_family_cse_deflections_disagree_between_n.md
@@ -3510,6 +3510,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#780](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780) — `active/piemass_dpiemassb0_meaningful_ell_comps_gradient.md`
+- [PyAutoGalaxy#779](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779) — `active/sersic_family_cse_deflections_disagree_between_n.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
