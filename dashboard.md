@@ -1675,7 +1675,7 @@ Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m8_filing_housekeeping.md">Maintenance M8: filing housekeeping</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/772">issue #772</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m8_filing_housekeeping.md">Maintenance M8: filing housekeeping</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/772">issue #772</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/773">PyAutoBrain#773</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m8_filing_housekeeping.md
