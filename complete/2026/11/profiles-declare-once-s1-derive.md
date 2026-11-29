@@ -1,3 +1,16 @@
+## profiles-declare-once-s1-derive
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/785
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/786
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/786
+- epic: pyautogalaxy-profiles-declare-each-profile-once (slice 1 of 8)
+- summary: Added the private derivation helper `autogalaxy/profiles/_derive.py` (`derived_init_from`, `Derivation`) and `GeometryProfile.__init_subclass__`. It takes the keywords `fixed=`, `defaults=`, `init_from=`, `signature_from=` and `after_init=` on a class statement and compiles a real `__init__` from the parents' signatures; the docstring is the class summary plus the parents' parameter entries (the docs use `autoclass_content = "init"`), and the record is kept on `__derivation__`. Rewrote `light/linear` and `light/snr` as one declaration per class: the variant files went from 1312 to 369 lines (−622 net including the helper). `standard_lp_parent` now walks the MRO to the first non-linear light profile; `lmp_mapping_dict` stays until slice 2. Merged as 8ec186e5.
+- witness: identity test 185/185 with the golden file unchanged; numeric_snapshot compare 0 on NumPy and JAX (same keys, baseline taken on 78cff709); test_derive.py 44 passed; full suite 2457 passed; PyAutoLens test_autolens 1161 passed against the branch; CI 3.12, 3.13, nojax and docs-build green.
+- traps: black 26.x restyles unrelated lines (multi-line strings, a long dict literal), so revert any hunk you didn't write. `public-names` counts a new non-underscore module as public API, so the helper lives in `_derive.py`. `__derivation__` is inherited by undeclared subclasses (the `linear_operated` ones), so read it with `cls.__dict__`. Exceptions kept: `defaults={"radius_break": 0.01}` on the linear and SNR SersicCore; `fixed={"intensity": 0.1}` on lp_snr.ExponentialSph; `ShapeletPolarSph` hand-written because of its unused `phi`.
+- notes: The keywords `init_from` and `signature_from` are implemented and tested on toy classes, ready for slice 2's light-and-mass profiles.
+
+## Original prompt
+
 # Profiles declare-once, slice 1: the derivation helper and the light variants
 
 Type: refactor
