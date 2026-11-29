@@ -1664,7 +1664,7 @@ Use the start-dev skill. active/maintenance_m2_remeasure_parked_scripts.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m4_key_easy_hygiene_modes.md">Maintenance M4: key the config, crlf, artifacts and tokens hygiene modes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/776">issue #776</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m4_key_easy_hygiene_modes.md">Maintenance M4: key the config, crlf, artifacts and tokens hygiene modes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/776">issue #776</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/777">PyAutoBrain#777</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m4_key_easy_hygiene_modes.md
