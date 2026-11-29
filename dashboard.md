@@ -1563,7 +1563,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_p14_4_board_delta_digest.md">Phase 14.4 Board-delta digest for maintenance shifts</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/764">issue #764</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_p14_4_board_delta_digest.md">Phase 14.4 Board-delta digest for maintenance shifts</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/764">issue #764</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/766">PyAutoBrain#766</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_p14_4_board_delta_digest.md
