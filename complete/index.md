@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2489 records across 11 buckets.
+2490 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -285,6 +285,7 @@ markers; everything below GENERATED is rebuilt.
 - [jax-0121-step0-structured](2026/11/jax-0121-step0-structured.md)
 - [jax-floor-0-12](2026/11/jax-floor-0-12.md)
 - [jax-joss-benchmark-repo](2026/11/jax-joss-benchmark-repo.md) — already shipped — PyAutoLabs/autolens_jax_joss: 9c66b020 (birth, 10 benchmark scripts), 64204f69 (A100 sweep o…
+- [jax-trace-mass-profiles](2026/11/jax-trace-mass-profiles.md)
 - [jax-version-policy](2026/11/jax-version-policy.md)
 - [jax_grad_of_sersic_stellar_mass_deflections](2026/11/jax_grad_of_sersic_stellar_mass_deflections.md)
 - [jit-cache-not-hit-modeling-visualization](2026/11/jit-cache-not-hit-modeling-visualization.md)

@@ -1,21 +1,4 @@
 
-## jax-trace-mass-profiles
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/778
-- issued: 2026-11-29
-- session: claude-code local (desktop Code tab), claude --resume 2e178117-4431-464d-9817-017634962bbe
-- status: library-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/jax-trace-mass-profiles
-- prompt: active/make_the_six_jax_untraceable_mass_profiles.md
-- coordination: parallel run with sersic-cse-qr (#779) and piemass-e0-exact (#780) ended 2026-11-29, both merged
-- repos:
-  - PyAutoGalaxy: feature/jax-trace-mass-profiles (+ feature/jax-trace-mass-profiles-p2, stacked)
-- tier: judge — merge mode: human /prm (effective level supervised)
-- phase: PR 1 (#781, PowerLawCore/IsothermalCore) and PR 2 (#782, Kaplinghat/Yang, stacked on #781) shipped; merge #781 then #782
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

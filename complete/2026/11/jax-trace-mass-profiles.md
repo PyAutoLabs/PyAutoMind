@@ -1,3 +1,27 @@
+## jax-trace-mass-profiles
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/778
+- completed: 2026-11-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
+
+- **Outcome:** no mass profile is NumPy-only any more. The witness `NUMPY_ONLY` set is deleted.
+- **PR 1 (#781), PowerLawCore / IsothermalCore:** the quad loops are replaced by `_quadrature_integrals_from`, a two-panel Gauss-Legendre rule (split at u = 0.25; 40 + 24 nodes). The inner panel absorbs the (s²+u r²)^(−(γ−1)/2) weight by an expm1/log1p change of variable; the outer panel grades nodes towards u = 1 on the q² scale.
+  - Accuracy vs mpmath over 4,320 points: deflection ≤ 1.2e-12, potential ≤ 1.4e-10.
+  - NumPy is ~200–600× faster.
+  - Movement from main is main's own quad error (up to 6.3e-4 at 15.8″).
+- **PR 2 (#782), Kaplinghat / Yang (+ MCR):** NFW analytic plus one Gauss-Legendre integral of the compact excess density per quantity (4 × 32 nodes; r = r_c sinh v inside R, r = R cosh t outside).
+  - Constructors: brentq → log-space bisection (`lax.fori_loop`) plus one implicit-function Newton step via `jax.jvp`. The Lane-Emden lookup is a log-index (980 ms → 77 ms in JAX).
+  - Accuracy: Yang ~1e-12; Kaplinghat ~2e-8 typical, 5.3e-7 worst (the interpolated-table floor).
+  - Speed: 10³–10⁵× faster.
+- **Value change (#782):** the old line-of-sight truncation (z_max = max(500 r_s, 50 r_core)) is removed. Three references move by ~2e-6 (YANG_KAPPA_0, YANG_QUAD, KAPLINGHAT_KAPPA_0); MCR variants move up to 8e-4 within 3.5″; very large radii move a lot, where main was wrong. With the truncation restored, the difference is within main's quad tolerances.
+- **Process:** run in parallel with sersic-cse-qr (#779) and piemass-e0-exact (#780) under a human-approved `coordination:` override. PR 1 and PR 2 were committed locally, rebased onto main after those merged (no conflicts), and shipped as stacked PRs (#782 contained #781's commit).
+- **Validation:** `test_autogalaxy` 2244 passed / 4 skipped; `test_autolens` 1184 passed. Targeted smoke found only 1 curated script, so `autolens_workspace_test/scripts/misc/mass/dark.py` was run directly (21 PASS). Independent checks: PowerLawCore ≤ 1e-15 vs mpmath; Yang κ ≤ 3e-11 and Kaplinghat ≤ 1.7e-7 vs an untruncated mpmath projection; α equals ∫κ to ≤ 2e-8.
+- **Follow-up:** the comment in `autolens_workspace_test/scripts/misc/mass/dark.py` that Kaplinghat "uses nested numerical projection" is stale.
+
+## Original prompt
+
 # Make the six JAX-untraceable mass profiles traceable
 
 Type: bug
