@@ -14,7 +14,13 @@ Full suite 2958 passed. The independent Opus review took 3 rounds:
 Heart dev-ship GREEN.
 
 Still open:
-- **The witness:** the next live maintenance shift, bigger than the last. The human sets its merge-cap and review-at. Its brief names `draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md` for the human's attach, desktop-list and Projects checks. Its `## Board deltas` must agree with the Heart and Brain boards read after it.
+- **The witness, partly run.**
+  - The shift was `batches/2026-11-29-pm.md` (PyAutoMind#614). It launched 11:34Z and closed early at 12:05Z: 3 unattended merges (autolens_workspace#723–#725), #726 left for `/prm`, and a verdict posted on PyAutoPulse#98.
+  - `batch deltas` ran at 12:12Z and wrote `## Board deltas`: every source unchanged, CI minutes pending.
+  - That agrees with the boards read independently afterwards, but only trivially. Heart's `board.json` was last published at 11:26Z, before the shift. The 2026-11-29 hygiene ledger day still lists the 4 interferometer escapes keys the shift fixed. Heart's latest `timings/gates.jsonl` line is dated 2026-11-26.
+  - **To finish the witness:** once the 2026-11-30 hygiene ledger day and a newer timings line are published, run `bin/pyauto-brain batch deltas batches/2026-11-29-pm.md --home ~/Code/PyAutoLabs-wt/.orchestrator --refresh`. Escapes should drop from 5 to 2, or to 1 if #726 is merged, and CI minutes should be present. Check both against the boards.
+  - **Watch:** if Heart's daily timings line stays stuck at 2026-11-26, CI minutes stay pending for good. That would be a Heart timings-collection issue.
+- **First-shift checks** (`draft/research/pyautobrain/first_shift_checks_attach_desktop_projects.md`): not done. The shift ended before the human could attach to a live worker. Carry them to the next live shift.
 
 ## Original prompt
 

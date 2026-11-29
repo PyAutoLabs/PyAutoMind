@@ -94,6 +94,6 @@ The plan, with survey data, is in `Science/scratch/phase14_maintenance_plan_2026
 <li>`gate-open:` is retired, and generated drafts are dipped only by maintenance shifts (#761);</li>
 <li>a dev shift defers answered generated prompts to the next maintenance shift (#763).</li>
 </ul> |
-| 14.4 | **merged 2026-11-29** (PyAutoBrain#766; record `complete/2026/11/maintenance-board-delta-digest.md`). The witness, the next live maintenance shift, is still open. |
+| 14.4 | **merged 2026-11-29** (PyAutoBrain#766; record `complete/2026/11/maintenance-board-delta-digest.md`). The witness ran on shift 2026-11-29-pm: deltas were written and agree with the boards, but neither board had republished since the shift. It is finished by a `--refresh` after the 2026-11-30 ledger and timings lines. |
 | 14.5 | **merged 2026-11-27** (PyAutoBrain#740; record `complete/2026/11/maintenance-hygiene-timing-sources.md`) |
 | 14.6 | **plan approved 2026-11-29** (PyAutoBrain#765; record `complete/2026/11/phase-7a-parity-gates-plan.md`). Build slices S1–S8 are filed as `golden_parity_s*` drafts. |
