@@ -1579,7 +1579,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_brief_silently_drops_out_of_tier_findings.md">Maintenance brief silently drops findings outside its tiers</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/767">issue #767</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_brief_silently_drops_out_of_tier_findings.md">Maintenance brief silently drops findings outside its tiers</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/767">issue #767</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/768">PyAutoBrain#768</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_brief_silently_drops_out_of_tier_findings.md

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-11-29T14:52:54Z",
+  "updated": "2026-11-29T15:17:47Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Maintenance brief silently drops findings outside its tiers \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/768",
+      "prompt": "Use the start-dev skill. active/maintenance_brief_silently_drops_out_of_tier_findings.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#760 \u2014 likelihood-lifecycle-r6-default-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760",
       "prompt": null
     }
   ]
