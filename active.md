@@ -32,6 +32,7 @@
 - phase: PR 1 of 2 in progress (total/sheet/point profiles); PR 2 = dark profiles, psi(0), ell_comps e=0, NumPy-only docstrings
 - repos:
   - PyAutoGalaxy: feature/mass-profile-centres-p3
+  - PyAutoLens: feature/mass-profile-centres-p3
 - tier: judge — merge mode: human /prm (effective level supervised)
 
 ## pyautolens-ii-case-studies
