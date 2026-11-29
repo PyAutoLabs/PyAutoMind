@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 9 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 306 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1013,7 +1013,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 41 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 43 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1051,6 +1051,14 @@ Use the start-dev skill. draft/maintenance/ci/pyautofit_ci_speedup.md
 
 ```
 Use the start-dev skill. draft/maintenance/pyautobrain/shift_worker_cost_tests_smoke_and_path.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/maintenance_brief_silently_drops_out_of_tier_findings.md">Maintenance brief silently drops findings outside its tiers</a> — pyautobrain · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/maintenance_brief_silently_drops_out_of_tier_findings.md
 ```
 
 </details>
@@ -1115,6 +1123,14 @@ Use the start-dev skill. draft/feature/pyautomind/close_out_carries_source_key_i
 
 ```
 Use the start-dev skill. draft/research/autolens_profiling/golden_parity_s8_tier_c_mixed_gpu_ral.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautobrain/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/research/pyautobrain/fable_review_maintenance_orchestrator_scope.md
 ```
 
 </details>
@@ -1702,7 +1718,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · ral 28 · local-dev 24 · wsl-data 21 · gpu 1
+Lanes: any 235 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
