@@ -98,7 +98,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/762
 - issued: 2026-11-29
 - session: Claude Code desktop, session 035e4e53-0a18-48a7-ba0e-5e5457c88b06
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/763
+- ruling: 2026-11-29 human "Maintenance takes generated" — a maintenance shift resumes an answered generated prompt unnamed (extends #741)
 - worktree: ~/Code/PyAutoLabs-wt/defer-answered-generated-in-dev-shift
 - prompt: active/defer_answered_generated_in_dev_shift.md
 - tier: glance — merge mode: human /prm
