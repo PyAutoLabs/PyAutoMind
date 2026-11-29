@@ -6,7 +6,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/mass-profile-centres
 - status: library-dev
 - prompt: active/pyautogalaxy_mass_profile_centres_deflections_ar.md
-- phase: 1 of 3 done — audit posted (PyAutoGalaxy#769 comment 7247141999), witness on feature/mass-profile-centres (242 pass / 83 strict xfail); HOLD: human to agree centre convention + Sersic CSE split before phase 2
+- phase: 2 of 3 in progress — hold lifted 2026-11-28 (rulings: PyAutoGalaxy#769 comment 7247810690); phase 2 = cored dPIE B0/Sph, NFWSph(+MCR), Isothermal, NFW h(x), cNFW, elliptical NFW, NFWTruncated gradient
 - repos:
   - PyAutoGalaxy: feature/mass-profile-centres
 - tier: judge — merge mode: human /prm
