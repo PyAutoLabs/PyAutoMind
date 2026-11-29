@@ -1651,7 +1651,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/774">issue #774</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m3b_slow_and_orphan_timing_findings.md">Maintenance M3b: slow and orphan timing rows become findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/774">issue #774</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/775">PyAutoBrain#775</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m3b_slow_and_orphan_timing_findings.md
