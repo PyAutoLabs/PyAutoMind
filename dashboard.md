@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 296 |
+| [Backlog](#backlog) | 298 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1654,7 +1654,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
+Lanes: any 234 · ral 27 · wsl-data 21 · local-dev 18 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2062,7 +2062,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2276,6 +2276,22 @@ Use the start-dev skill. draft/bug/health_fixes/ci_timing_execution_coverage.md
 
 ```
 Use the start-dev skill. draft/bug/priors/15_transformed_message_logpdf_jacobian.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/make_the_six_jax_untraceable_mass_profiles.md">Make the six JAX-untraceable mass profiles traceable</a> — autogalaxy · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/make_the_six_jax_untraceable_mass_profiles.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/sersic_family_cse_deflections_disagree_between_n.md">Sersic-family CSE deflections disagree between NumPy and JAX near the centre</a> — autogalaxy · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/sersic_family_cse_deflections_disagree_between_n.md
 ```
 
 </details>
