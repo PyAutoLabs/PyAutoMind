@@ -1656,7 +1656,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m2_remeasure_parked_scripts.md">Maintenance M2: parked scripts are re-measured</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/383">issue #383</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m2_remeasure_parked_scripts.md">Maintenance M2: parked scripts are re-measured</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/383">issue #383</a> — issued 2026-11-29 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/384">PyAutoHeart#384</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m2_remeasure_parked_scripts.md
