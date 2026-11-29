@@ -16,7 +16,6 @@ Witness: the 3 stale `maint_*` drafts are closed with a reason; a deleted prompt
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautobrain/maintenance_m1_judge_tasks_may_start.md (M1 first)
 
 Slice M8 of the maintenance scope review (phase 14). The plan is `Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved by the human 2026-11-29 and copied into PyAutoBrain#769. Read its sections 1 (rows 10 and 13), 5 and 7. Build after M1.
 

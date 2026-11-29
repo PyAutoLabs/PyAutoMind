@@ -16,7 +16,6 @@ Witness: `batch maintain --dry-run` lists slow findings with stable keys; a live
 Review-minutes: 15
 Lane: local-dev
 Unattended: ready
-Blocked-by: draft/feature/pyautobrain/maintenance_m1_judge_tasks_may_start.md, draft/feature/pyautoheart/maintenance_m3a_absolute_timing_budgets.md (M1 and M3a first)
 
 Slice M3b of the maintenance scope review (phase 14). The plan is `Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved by the human 2026-11-29 and copied into PyAutoBrain#769. Read its "short answer" (reason 3), sections 1 (rows 3b and 5), 2, 3 and 7. Build after M1 and M3a.
 

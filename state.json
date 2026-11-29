@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-11-29T17:51:22Z",
+  "headline": "RED \u2014 23 picks \u00b7 10 in flight",
+  "updated": "2026-11-29T17:54:22Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,18 +49,6 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance M1: judge maintenance tasks may start \u2014 library-shipped, awaiting-merge (judge: human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/771",
-      "prompt": "Use the start-dev skill. active/maintenance_m1_judge_tasks_may_start.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance M3a: Heart flags rows over an absolute timing budget \u2014 library-shipped, awaiting-merge (judge: human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/379",
-      "prompt": "Use the start-dev skill. active/maintenance_m3a_absolute_timing_budgets.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +114,18 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#781 \u2014 jax-trace-mass-profiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781",
       "prompt": null
     }
   ]

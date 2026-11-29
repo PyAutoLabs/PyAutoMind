@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2490 records across 11 buckets.
+2492 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -355,11 +355,13 @@ markers; everything below GENERATED is rebuilt.
 - [maint_escapes_autolens_workspace_scripts_interferometer_features_a](2026/11/maint_escapes_autolens_workspace_scripts_interferometer_features_a.md)
 - [maint_escapes_autolens_workspace_scripts_interferometer_features_l](2026/11/maint_escapes_autolens_workspace_scripts_interferometer_features_l.md)
 - [maint_escapes_autolens_workspace_scripts_interferometer_features_m](2026/11/maint_escapes_autolens_workspace_scripts_interferometer_features_m.md)
+- [maintenance-absolute-timing-budgets](2026/11/maintenance-absolute-timing-budgets.md)
 - [maintenance-board-delta-digest](2026/11/maintenance-board-delta-digest.md)
 - [maintenance-brief](2026/11/maintenance-brief.md)
 - [maintenance-brief-excludes-restarts](2026/11/maintenance-brief-excludes-restarts.md)
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
 - [maintenance-hygiene-timing-sources](2026/11/maintenance-hygiene-timing-sources.md)
+- [maintenance-judge-tasks-may-start](2026/11/maintenance-judge-tasks-may-start.md)
 - [maintenance-out-of-tier-findings](2026/11/maintenance-out-of-tier-findings.md)
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
 - [mass-profile-centres](2026/11/mass-profile-centres.md)

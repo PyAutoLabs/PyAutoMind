@@ -1,3 +1,30 @@
+Merged PyAutoBrain#771 on 2026-11-29 (human `/prm`). Slice M1 of the maintenance scope review (PyAutoBrain#769); issue PyAutoBrain#770.
+
+A maintenance shift could name a `judge` census or timing task but never start it: the writer stamped every `judge` finding `Unattended: never`, and the planner's pool gate rejects anything not `ready`. Now `judge` maintenance tasks start and stop at an open PR for `/prm`. `Unattended:` again means "fits one run"; `Consequence:` alone decides who merges. The merge gates are unchanged (the close-out still refuses anything outside `glance`/`notify`).
+
+Now:
+- The writer keeps `never` only for rows `needs_ral_reason` flags: OOM, SIGKILL, killed, exit 137, a release cap or run of 1800 s or more (s, sec, seconds, min ≥ 30), or an hours-long run. The brief lists those under `### Needs RAL or a human`.
+- Per-tier caps `glance 5, judge 3`, round-robin by source inside a tier, in the writer and `pick_generated`. A bare `cap: N` still parses and sets every tier. The keep-Heart-green lane keeps a total cap of 3.
+- Generated prompts are sized from the finding, not the boilerplate.
+- Timing and census action text: speed evidence is CI on the PR head against Heart's baseline, with a `Before → after:` line in the PR body.
+- A maintenance digest gains a `### For /prm` block (before from the finding, after from the PR body).
+- `batch maintain --regrade [--write]` re-grades existing generated `judge` drafts stamped `never`.
+- AUTONOMY.md section "`judge` maintenance tasks may start — 2026-11-29". Live maintenance launches drop `--maintenance-tiers glance` and use `merge-cap: 5`.
+
+Evidence:
+- **Tests:** suite 3005 passed, 1 skipped; the new tests fail on base `ac47f5f`. CI 2/2 GREEN at `05c7cf7`.
+- **Review:** an independent Opus review found FINDINGS. Its two should-fix items (green-lane cap had become per tier; `needs_ral_reason` missed `seconds`/`min`/a bare timeout/exit 137) and two nits were fixed.
+- **Heart:** dev-ship GREEN.
+- **CI:** the first run failed the tenant firewall (real repo names in new tests); fixed with neutral names.
+
+Still open:
+- **Witness, live half:** a live maintenance shift (`--live`, `merge-cap: 5`, no tier flag) starts at least 2 `judge` census or timing tasks, each ending as an open PR under "For /prm", none merging unattended. The human launches it.
+- **Regrade:** run `bin/pyauto-brain batch maintain --regrade --mind <mind-worktree>`, then the same command with `--write`. It turns the three generated `judge` drafts from `never` to `ready`.
+
+Unblocks M8 and M3b (with M3a).
+
+## Original prompt
+
 # Maintenance M1: judge maintenance tasks may start
 
 Type: feature

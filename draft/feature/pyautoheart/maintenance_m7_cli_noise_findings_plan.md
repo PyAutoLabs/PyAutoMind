@@ -16,7 +16,6 @@ Witness: a written plan for CLI-noise findings, approved by the human; its build
 Review-minutes: 20
 Lane: local-dev
 Unattended: needs-slicing
-Blocked-by: draft/feature/pyautoheart/maintenance_m3a_absolute_timing_budgets.md (M3a first)
 
 Slice M7 of the maintenance scope review (phase 14). The plan is `Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved by the human 2026-11-29 and copied into PyAutoBrain#769. Read its sections 1 (row 7), 3 and 7. Start after M3a.
 

@@ -103,9 +103,9 @@ The plan, with survey data, is in `Science/scratch/phase14_maintenance_plan_2026
 The orchestrator only did cosmetic work, for three reasons. A `judge` task could be named but never start, because the writer stamps it `Unattended: never` and the pool gate turns away anything not `ready`. Nothing in census or timing could earn `glance`, because Heart publishes no pass evidence for parked rows and timing is always `judge`. Whole kinds of upkeep never became a finding: slow-but-stable tests and gates, the unkeyed hygiene modes, and three timing families with no adapter. The plan (`Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md`, approved 2026-11-29 with all eight decisions as recommended) is in https://github.com/PyAutoLabs/PyAutoBrain/issues/769.
 
 Slices, in build order:
-1. `draft/feature/pyautobrain/maintenance_m1_judge_tasks_may_start.md`
+1. `complete/2026/11/maintenance-judge-tasks-may-start.md` (merged, PyAutoBrain#771)
 2. `draft/feature/pyautobrain/maintenance_m8_filing_housekeeping.md`
-3. `draft/feature/pyautoheart/maintenance_m3a_absolute_timing_budgets.md`
+3. `complete/2026/11/maintenance-absolute-timing-budgets.md` (merged, PyAutoHeart#379)
 4. `draft/feature/pyautobrain/maintenance_m3b_slow_and_orphan_timing_findings.md`
 5. `draft/feature/pyautobrain/maintenance_m4_key_easy_hygiene_modes.md`
 6. `draft/feature/pyautoheart/maintenance_m2_remeasure_parked_scripts.md`
