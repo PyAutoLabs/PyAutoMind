@@ -1651,7 +1651,7 @@ Use the start-dev skill. active/maintenance_m3a_absolute_timing_budgets.md
 
 </details>
 
-<details><summary>📋 <a href="active/make_the_six_jax_untraceable_mass_profiles.md">Make the six JAX-untraceable mass profiles traceable</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/778">issue #778</a> — issued 2026-11-29 — library-dev</summary>
+<details><summary>📋 <a href="active/make_the_six_jax_untraceable_mass_profiles.md">Make the six JAX-untraceable mass profiles traceable</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/778">issue #778</a> — issued 2026-11-29 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781">PyAutoGalaxy#781</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782">PyAutoGalaxy#782</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/make_the_six_jax_untraceable_mass_profiles.md
@@ -3566,6 +3566,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `active/make_the_six_jax_untraceable_mass_profiles.md`
+- [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `active/make_the_six_jax_untraceable_mass_profiles.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
