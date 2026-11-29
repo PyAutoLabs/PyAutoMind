@@ -30,7 +30,7 @@ Measured on PyAutoGalaxy main 800806ef (2026-11-29), `autogalaxy/profiles/`: 22,
 | Lines inside `__init__` methods (signature, copied parameter docs, pass-through) | 6,130 |
 | Docstring lines | 9,154 |
 | `light/linear` + `light/snr` + `light_and_mass_profiles.py` + `light_linear_and_mass_profiles.py` | 3,462 lines, 67 of their 70 classes are `__init__` only |
-| Prior configs for the linear, operated and linear-operated variants | 1,312 lines; 101 of 107 entries are exact copies of the parent class's entry |
+| Prior configs for the linear, operated and linear-operated variants | 1,312 lines; of the 107 entries that have a parent entry, 101 are exact copies of it |
 | `MGEDecomposer(mass_profile=self)` built inside a method | 13 times in 5 files, with 11 hand-written log-spaced sigma grids |
 | Tests under `test_autogalaxy/profiles` | 17,600 lines |
 
@@ -42,7 +42,7 @@ The repetition has five sources.
 4. **The same radial function written in the light and the stellar mass package.** The Sérsic profile is written in `light/standard/sersic.py`, and three times in `mass/stellar/sersic.py` (`image_2d_via_radii_from`, `convergence_func` through it, and inline in `decompose_convergence_via_cse`); `sersic_constant` twice; the cored Sérsic three times; Gaussian and Chameleon twice each.
 5. **Decomposition boilerplate.** CSE is a mixin (`mass/abstract/cse.py`) for which each profile writes three wrappers. MGE is a helper object (`mass/abstract/mge.py`) that each method builds again, after rebuilding its own sigma grid and restating `three_D` and `ellipticity_convention`.
 
-Derivability was measured, not assumed. Of 165 variant-to-parent relationships checked, 156 have a constructor signature that follows exactly from the parent's (same names, order, defaults and annotations); the other 9 differ only in a default value or are listed under "Exceptions" below.
+Derivability was measured, not assumed. Of 179 variant-to-parent relationships checked, 168 have a constructor signature that follows exactly from the parent's (same names, order, defaults and annotations); the other 11 differ only in a default value or are listed under "Exceptions" below.
 
 ## What must not change
 
@@ -137,11 +137,11 @@ Today a profile says how it is decomposed by repeating code. It should say it on
 
 This removes the 13 constructions and 11 sigma grids (`cnfw.py` 6, `gnfw.py` 3, `dual_pseudo_isothermal_potential.py` 2, `sersic.py` 1, `sersic_core.py` 1), the three wrappers in `nfw.py`, `sersic.py` and `sersic_gradient.py`, and the `super(MassProfileCSE, self).__init__()` calls. It also gives one switch per profile between the engines, and a place to add a decomposition to a profile that has none.
 
-Hazards: every grid, count and flag is copied exactly per profile and quantity; the decorator stack each public method ends up with is unchanged (today the profile method and the decomposer method are both decorated); `gNFW` has its own inner-mass correction on top of the MGE (`gnfw.py:66-145`) which stays as it is. The numeric witness covers all of it.
+Hazards: every grid, count and flag is copied exactly per profile and quantity; the decorator stack each public method ends up with is unchanged (today the profile method and the decomposer method are both decorated); `gNFW` has its own inner-mass correction on top of the MGE (in `gnfw.py`, around `_mge_sigmas_from`) which stays as it is. The numeric witness covers all of it.
 
 ### D. A dark matter profile is a shape and a parameterisation
 
-`mass/dark/` has nine shapes (`gNFW`, `gNFWSph`, `NFW`, `NFWSph`, `NFWTruncatedSph`, `cNFW`, `cNFWSph`, `KaplinghatCoredNFWSph`, `YangSIDMSph`) in native parameters (`kappa_s`, `scale_radius`, ...) and 15 classes that are a shape under another parameterisation: mass at 200 with the Duffy or Ludlow relation, with or without scatter; virial mass and concentration. Each of the 15 hand-writes "store my inputs, call a conversion function, pass native parameters to the shape", and the conversion functions each recompute the critical surface density and kpc per arcsec (`mcr_util.py`, `nfw_virial_mass_conc.py`, `gnfw_virial_mass_conc.py`, `gnfw_virial_mass_gnfw_conc.py`, `kaplinghat_mcr.py`, `yang24_mcr.py`).
+`mass/dark/` has nine shapes (`gNFW`, `gNFWSph`, `NFW`, `NFWSph`, `NFWTruncatedSph`, `cNFW`, `cNFWSph`, `KaplinghatCoredNFWSph`, `YangSIDMSph`) in native parameters (`kappa_s`, `scale_radius`, ...) and 18 classes that are a shape under another parameterisation: mass at 200 with the Duffy or Ludlow relation, with or without scatter; virial mass and concentration. Each of the 18 hand-writes "store my inputs, call a conversion function, pass native parameters to the shape", and the conversion functions each recompute the critical surface density and kpc per arcsec (`mcr_util.py`, `nfw_virial_mass_conc.py`, `gnfw_virial_mass_conc.py`, `gnfw_virial_mass_gnfw_conc.py`, `kaplinghat_mcr.py`, `yang24_mcr.py`).
 
 Make the pattern explicit:
 
