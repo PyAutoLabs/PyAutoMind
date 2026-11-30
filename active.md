@@ -147,7 +147,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/387
 - issued: 2026-11-30
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/388
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
