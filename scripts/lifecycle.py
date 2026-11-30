@@ -2553,12 +2553,17 @@ def cmd_record(args) -> int:
 
     dest = complete_bucket(date) / f"{safe_name(args.slug)}.md"
     # A completion record is the one file here that is not regenerable: never
-    # replace one from a --from-file body (`close` refuses earlier, by slug).
-    if dest.exists():
+    # replace one from a --from-file body. The slug is the identity, not the
+    # bucket — a record filed under another month means the task is closed
+    # out (the same check `close` makes first).
+    want = safe_name(args.slug)
+    existing = [p for _, s, p in _all_records() if safe_name(s) == want]
+    if existing or dest.exists():
+        where = existing[0] if existing else dest
         print(
-            f"lifecycle record: {dest.relative_to(ROOT)} already exists — "
-            f"refusing to overwrite a completion record; edit it by hand, or "
-            f"pass the right slug",
+            f"lifecycle record: a record for {want!r} already exists "
+            f"({_rel(ROOT, where)}) — refusing to overwrite a completion "
+            f"record; edit it by hand, or pass the right slug",
             file=sys.stderr,
         )
         return 1
@@ -2580,6 +2585,16 @@ def cmd_record(args) -> int:
                 file=sys.stderr,
             )
             return 1
+    # The registry rows pointing at the folded prompt go with it: resolving
+    # draft/ and registry `prompt:` paths means a planned.md / parked.md row
+    # may name the file this removes, and `check` reports a dangling `prompt:`
+    # as drift. `close` prunes these itself (it prints each), so only the CLI
+    # path does it here; read them now, while the prompt still resolves.
+    from_close = getattr(args, "prompt_path", None) is not None
+    registries = (
+        close_registries(ROOT, args.slug, prompt)
+        if prompt is not None and not from_close else []
+    )
     if prompt is not None:
         body += "\n## Original prompt\n\n" + prompt.read_text(errors="replace")
 
@@ -2592,6 +2607,10 @@ def cmd_record(args) -> int:
     }
     if slug_in_active_md:
         print(f"active.md: will remove section for {safe_name(args.slug)!r}")
+    for reg, heading in registries:
+        if reg == "active.md" and safe_name(heading) == want:
+            continue
+        print(f"{reg}: will remove section {safe_name(heading)!r} (points at the folded prompt)")
     if not args.apply:
         print("(dry run; pass --apply)")
         return 0
@@ -2642,6 +2661,10 @@ def cmd_record(args) -> int:
     if _prune_ledger_section(ACTIVE_MD, args.slug):
         _stage(ACTIVE_MD)
         print(f"active.md: removed shipped section {safe_name(args.slug)!r}")
+    for reg, heading in registries:
+        if _prune_ledger_section(ROOT / reg, heading):
+            _stage(ROOT / reg)
+            print(f"{reg}: removed section {safe_name(heading)!r}")
     return 0
 
 

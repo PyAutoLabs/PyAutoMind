@@ -160,3 +160,45 @@ def test_neither_verb_overwrites_an_existing_record(verb, tmp_path, monkeypatch,
     assert "already exists" in capsys.readouterr().err
     assert rec.read_bytes() == keep
     assert (root / DRAFT_REL).exists()                     # nothing else moved
+
+
+def test_record_drops_a_planned_row_pointing_at_the_folded_prompt(
+        tmp_path, monkeypatch, capsys):
+    """`record` resolves a draft prompt a planned.md row names; removing the
+    prompt without the row would leave a dangling `prompt:` that `check`
+    reports as drift."""
+    root = _mind(tmp_path, KEYED, where="draft")
+    (root / "planned.md").write_text(
+        "# Planned\n\n"
+        "## sprocket-lint\n"
+        f"- prompt: {DRAFT_REL}\n"
+        "\n"
+        "## widget-alignment\n"
+        "- prompt: draft/maintenance/flywheel/widget_alignment.md\n"
+    )
+    (root / "draft/maintenance/flywheel/widget_alignment.md").write_text("# W\n")
+    _at(monkeypatch, root)
+    assert _record(root) == 0
+    out = capsys.readouterr().out
+    assert "planned.md: removed section 'sprocket-lint'" in out
+    planned = (root / "planned.md").read_text()
+    assert "sprocket-lint" not in planned
+    assert "widget-alignment" in planned                  # bystander kept
+    assert generated_keys((root / RECORD).read_text()) == {KEY}
+    assert lifecycle.cmd_check(SimpleNamespace(paths=[], base=None)) == 0
+
+
+def test_record_refuses_a_second_record_under_another_month(tmp_path,
+                                                            monkeypatch, capsys):
+    """The slug is the identity, not the bucket — the same check `close` makes."""
+    root = _mind(tmp_path, KEYED, where="draft")
+    old = root / "complete" / "2026" / "08" / f"{SLUG}.md"
+    old.parent.mkdir(parents=True)
+    old.write_text(f"## {SLUG}\n- completed: 2026-08-02\n")
+    keep = old.read_bytes()
+    _at(monkeypatch, root)
+    assert _record(root, NAME) == 1
+    assert "2026/08" in capsys.readouterr().err
+    assert not (root / RECORD).exists()
+    assert old.read_bytes() == keep
+    assert (root / DRAFT_REL).exists()
