@@ -141,7 +141,8 @@
 ## maint-no-run-imaging-viz-jit
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/378
 - session: shift worker 2026-11-30-pm (0fb8d601-ab7c-4605-9ce1-321e40d6cfea)
-- status: workspace-dev
+- status: pr-open
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/379
 - worktree: ~/Code/PyAutoLabs-wt/maint-no-run-imaging-viz-jit
 - prompt: active/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md
 - heart-ack:
