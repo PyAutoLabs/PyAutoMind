@@ -1030,11 +1030,14 @@ Dry run by default: it prints the record path, the prompt it will remove, every
 registry entry it will drop, the shadow row it would append, and the references
 it found — and writes nothing. `--apply` does it.
 
-- **The prompt resolves anywhere it can be.** `record --prompt` resolves under
-  `active/` only and no-ops in silence when it misses; `close` looks in
+- **The prompt resolves anywhere it can be.** `close` (and `record`) looks in
   `active/`, in the registries' own `prompt:` paths and in `draft/` (a task may
-  ship straight off a draft, which `record` cannot fold at all). `--prompt`
-  takes a repo-relative path or a bare filename.
+  ship straight off a draft). `--prompt` takes a repo-relative path or a bare
+  filename, and `record --prompt` refuses when it finds nothing rather than
+  writing a record without its fold — the fold carries a generated prompt's
+  `Source-key:` header and `maint-key` mark, which Brain's Homeostasis board
+  reads to show the task done (PyAutoMind#615). Neither verb overwrites an
+  existing record.
 - **It drops the `parked.md` / `planned.md` pointer too**, which `record` does
   not — only `active.md` was ever pruned.
 - **The shadow row is never inferred.** Only `--tier glance` feeds the window
