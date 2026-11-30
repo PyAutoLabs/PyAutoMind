@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` passes with the gol
 Review-minutes: 14
 Lane: any
 Filed: 2026-11-30
+Issued: 2026-11-30
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/793
 
 Slice 5 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`, part C. Read part C and its hazards first.
 
@@ -47,9 +49,10 @@ Slice 5 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_decl
 6. **Remove the `super(MassProfileCSE, self).__init__()` calls** after checking what they reach (nothing but `object.__init__` / `StellarProfile`).
 7. **`MGEDecomposer` and `MassProfileCSE` keep their names and methods.** `MGEDecomposer(mass_profile=...)` still works for direct users.
 
-## Decision needed (human)
+## Decision (ruled by the human, 2026-11-30)
 
 D2. The stellar Sersic's `convergence_2d_via_cse_from` does not pass `xp` to the engine, so on JAX it decomposes with NumPy; NFW's passes it. Writing the wrapper once means choosing one:
+**Ruled: (a) pass `xp`.**
 - **(a) pass `xp`** (NFW's behaviour): NumPy is unchanged; the Sersic CSE convergence becomes JAX-traceable.
 - **(b) keep the Sersic's behaviour**, with a per-class override.
 
