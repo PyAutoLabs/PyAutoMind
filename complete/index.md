@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2495 records across 11 buckets.
+2496 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -435,6 +435,7 @@ markers; everything below GENERATED is rebuilt.
 - [profiles-declare-once-s0-pin](2026/11/profiles-declare-once-s0-pin.md) — Added `test_autogalaxy/profiles/test_profile_identity.py` and the golden file `test_autogalaxy/profiles/files/…
 - [profiles-declare-once-s1-derive](2026/11/profiles-declare-once-s1-derive.md) — Added the private derivation helper `autogalaxy/profiles/_derive.py` (`derived_init_from`, `Derivation`) and `…
 - [profiles-declare-once-s2-lmp](2026/11/profiles-declare-once-s2-lmp.md) — `light_and_mass_profiles.py` and `light_linear_and_mass_profiles.py` are now one declaration per class (1407 →…
+- [profiles-declare-once-s3-fixed](2026/11/profiles-declare-once-s3-fixed.md) — 40 fixed-parameter classes in `light/standard` and `mass/` (Sph `ell_comps`; `sersic_index`; `slope=2.0`; `cor…
 - [prompt-sync-detached-push](2026/11/prompt-sync-detached-push.md)
 - [prompt-sync-explicit-paths](2026/11/prompt-sync-explicit-paths.md)
 - [pseudo-det-rebaseline](2026/11/pseudo-det-rebaseline.md)
