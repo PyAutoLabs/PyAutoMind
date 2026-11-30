@@ -100,3 +100,15 @@
 - prompt: active/maintenance_m7_cli_noise_findings_plan.md
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## profile-tests-parametrise-s2-mass-total
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/802
+- issued: 2026-11-30
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/profile-tests-parametrise-s2-mass-total
+- repos:
+  - PyAutoGalaxy: feature/profile-tests-parametrise-s2-mass-total
+- prompt: active/profile_tests_parametrise_s2_mass_total.md
+- epic: pyautogalaxy-profile-tests-parametrise (slice 2 of 7)
+- tier: judge — merge mode: human /prm
