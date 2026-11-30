@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1013,7 +1013,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 44 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 43 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1115,14 +1115,6 @@ Use the start-dev skill. draft/feature/pyautoheart/golden_parity_s4_heart_family
 
 ```
 Use the start-dev skill. draft/feature/pyautoheart/golden_parity_s5_profiling_drift_reads_parity_json.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md">Maintenance M7c: aggregate CLI noise and publish a board block</a> — pyautoheart · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md
 ```
 
 </details>
@@ -1611,18 +1603,10 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b on PyAutoBrain after M6) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoDNA/pull/10">PyAutoDNA#10</a></summary>
+<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b building, PyAutoBrain#782) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoDNA/pull/10">PyAutoDNA#10</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maintenance_m6_stale_api_docs_findings.md">Maintenance M6: stale API docs as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/780">issue #780</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/781">PyAutoBrain#781</a></summary>
-
-```
-Use the start-dev skill. active/maintenance_m6_stale_api_docs_findings.md
 ```
 
 </details>
@@ -1631,6 +1615,14 @@ Use the start-dev skill. active/maintenance_m6_stale_api_docs_findings.md
 
 ```
 Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/maintenance_m7c_noise_board_block.md">Maintenance M7c: aggregate CLI noise and publish a board block</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/387">issue #387</a> — issued 2026-11-30 — library-dev</summary>
+
+```
+Use the start-dev skill. active/maintenance_m7c_noise_board_block.md
 ```
 
 </details>
@@ -1766,7 +1758,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 232 · ral 28 · local-dev 26 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3329,7 +3321,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-30 | issued | <a href="active/maintenance_m6_stale_api_docs_findings.md">Maintenance M6: stale API docs as a finding</a> |
+| 2026-11-30 | issued | <a href="active/maintenance_m7c_noise_board_block.md">Maintenance M7c: aggregate CLI noise and publish a board block</a> |
 | 2026-11-29 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md">Maintenance: LaTeX eaten by string escapes in…</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> |

@@ -110,5 +110,5 @@ Slices, in build order:
 5. `complete/2026/11/maintenance-key-hygiene-modes.md` (merged, PyAutoBrain#777)
 6. `complete/2026/11/maintenance-remeasure-parked-scripts.md` (Heart half merged, PyAutoHeart#384); Brain half `complete/2026/11/maintenance-census-fresh-pass.md` (merged, PyAutoBrain#779)
 7. `active/maintenance_m5_dependency_cap_drift_findings.md`
-8. `active/maintenance_m6_stale_api_docs_findings.md` (building, PyAutoBrain#780)
+8. `complete/2026/11/maintenance-stale-api-docs.md` (merged, PyAutoBrain#781)
 9. `active/maintenance_m7_cli_noise_findings_plan.md` (plan approved 2026-11-29, PyAutoHeart#380; build slices `maintenance_m7a`–`m7d` filed as drafts)

@@ -118,26 +118,26 @@
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b on PyAutoBrain after M6)
+- status: library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b building, PyAutoBrain#782)
 - library-pr: https://github.com/PyAutoLabs/PyAutoDNA/pull/10 (merged)
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
-  - PyAutoDNA: claude/maintenance-scope-round-2-2lh8mu
+  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
 - prompt: active/maintenance_m5_dependency_cap_drift_findings.md
+- m5b-issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/782
 - summary: |
     Slice M5. Plan approved 2026-11-29 (exemption seed and library/organ scope approved). M5a (DNA caps.json) building; M5b (Brain hygiene deps reads it) follows M6 in the Brain queue.
 - tier: judge — effective level: supervised; merge mode: human /prm
 
-## maintenance-stale-api-docs
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/780
+## maintenance-noise-board-block
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/387
 - issued: 2026-11-30
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/781
+- status: library-dev
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
-  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/maintenance_m6_stale_api_docs_findings.md
+  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m7c_noise_board_block.md
 - summary: |
-    Slice M6. Plan approved 2026-11-29: AST check of docs/api/*.rst entries, keyed docs: findings, tracked-files-only scan (laptop/cloud agree), glance while diff is docs/ only.
+    M7c of the CLI-noise plan (PyAutoHeart#380). Plan approved 2026-11-30.
 - tier: judge — effective level: supervised; merge mode: human /prm
