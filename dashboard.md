@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m7c_noise_board_block.md">Maintenance M7c: aggregate CLI noise and publish a board block</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/387">issue #387</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m7c_noise_board_block.md">Maintenance M7c: aggregate CLI noise and publish a board block</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/387">issue #387</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/388">PyAutoHeart#388</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m7c_noise_board_block.md
