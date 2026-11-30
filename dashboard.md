@@ -1552,7 +1552,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/close_out_carries_source_key_into_record.md">Close-out carries a generated prompt's Source-key into its completion record</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/615">issue #615</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/close_out_carries_source_key_into_record.md">Close-out carries a generated prompt's Source-key into its completion record</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/615">issue #615</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/616">PyAutoMind#616</a></summary>
 
 ```
 Use the start-dev skill. active/close_out_carries_source_key_into_record.md
