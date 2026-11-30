@@ -1,3 +1,16 @@
+## profiles-declare-once-s3-fixed
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/789
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
+- epic: pyautogalaxy-profiles-declare-each-profile-once (slice 3 of 8)
+- summary: 40 fixed-parameter classes in `light/standard` and `mass/` (Sph `ell_comps`; `sersic_index`; `slope=2.0`; `core_radius=0.0`; `scatter_sigma=0.0`) are now class-statement derivations, keeping their methods and class docstrings (net −921 lines in those packages). Declared defaults: `radius_break=0.01` on lp.SersicCoreSph and lp.ExponentialCore; `ra=0.1`, `b0=1.0` on mp.dPIEMassB0Sph. `_derive` now yields one `Parameters` section when a class docstring has its own (the class's entries are preferred and `References` is kept after it). Parameter docs were added to the four scatter MCR parents and PowerLawBroken. Merged as ae21baef.
+- witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on 6779e480); full suite 2528 passed; PyAutoLens 1161 passed against the branch; CI 3.12, 3.13, nojax and docs-build green.
+- traps: the conversion was scripted by syntax tree (scratchpad tools/convert_s3.py). Appending constructor summaries to rich class docstrings put them after References, so the original class docstrings were restored where the summary only repeated them. A multi-line docstring written by a script needs every line indented, or cleandoc stops finding the Parameters section. Not pure pass-throughs but equivalent: MoffatSph and ShapeletPolarSph (parent default ell_comps), the cored Sersic Sph classes (redundant re-assignments), cNFWSph and the dPIE Sph classes (attributes set after a defaulted parent call). Kept hand-written: lp.Sersic, lp.PointSource and MassProfile (their docs are the parameter source), NFW (CSE mixin; slice 5), and the MCR parameterisations (slice 6).
+- notes: Done on the human's "do next phase or slice" without a separate plan hold; the plan is in the prompt and in issue #789. GitHub MCP was retired mid-session; merge and close-out ran on `gh api` REST.
+
+## Original prompt
+
 # Profiles declare-once, slice 3: Sph and fixed-parameter constructors
 
 Type: refactor

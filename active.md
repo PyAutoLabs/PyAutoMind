@@ -114,23 +114,6 @@
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
 
-## profiles-declare-once-s3-fixed
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/789
-- issued: 2026-11-29
-- session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
-- location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-shipped, awaiting-merge
-- repos:
-  - PyAutoGalaxy: feature/profiles-declare-once-s3-fixed
-- prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s3_sph_and_fixed_parameter.md
-- epic: pyautogalaxy-profiles-declare-each-profile-once
-- commit: PyAutoGalaxy e1ad3f56 on feature/profiles-declare-once-s3-fixed
-- validation: identity golden unchanged; numeric compare 0 (NumPy+JAX) vs baseline on 6779e480; test_derive passed (one Parameters section per derived class); full test_autogalaxy 2528 passed, 11 skipped; PyAutoLens 1161 passed against branch; public-names CLEAN; Heart dev-ship GREEN
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
-- next: auto-merge on green (glance, Witness passed) via /prm, then slice 4 (radial functions; judge tier)
-- tier: glance — merge mode: auto-merge on green if the Witness passes
-
 ## maintenance-dependency-cap-drift
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
