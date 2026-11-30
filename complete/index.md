@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2504 records across 11 buckets.
+2506 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -361,11 +361,13 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-brief](2026/11/maintenance-brief.md)
 - [maintenance-brief-excludes-restarts](2026/11/maintenance-brief-excludes-restarts.md)
 - [maintenance-census-fresh-pass](2026/11/maintenance-census-fresh-pass.md)
+- [maintenance-dependency-cap-drift](2026/11/maintenance-dependency-cap-drift.md)
 - [maintenance-filing-housekeeping](2026/11/maintenance-filing-housekeeping.md)
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
 - [maintenance-hygiene-timing-sources](2026/11/maintenance-hygiene-timing-sources.md)
 - [maintenance-judge-tasks-may-start](2026/11/maintenance-judge-tasks-may-start.md)
 - [maintenance-key-hygiene-modes](2026/11/maintenance-key-hygiene-modes.md)
+- [maintenance-noise-board-block](2026/11/maintenance-noise-board-block.md)
 - [maintenance-out-of-tier-findings](2026/11/maintenance-out-of-tier-findings.md)
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
 - [maintenance-remeasure-parked-scripts](2026/11/maintenance-remeasure-parked-scripts.md)
