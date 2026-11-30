@@ -117,7 +117,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800
 - issued: 2026-11-30
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/801
 - worktree: ~/Code/PyAutoLabs-wt/profile-tests-parametrise-s1-light
 - repos:
   - PyAutoGalaxy: feature/profile-tests-parametrise-s1-light
