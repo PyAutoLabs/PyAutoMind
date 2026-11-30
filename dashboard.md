@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1726,7 +1726,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
+Lanes: any 235 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3130,7 +3130,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 11</summary>
+<summary><b>refactor</b> — 12</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
@@ -3176,6 +3176,14 @@ Use the start-dev skill. draft/refactor/autolens/one_construction_path_for_plane
 
 ```
 Use the start-dev skill. draft/refactor/pyautofit/remove_eden_packaging_tooling.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md">PyAutoGalaxy profile tests: parametrise the per-variant repetition without losing a check</a> — autogalaxy · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md
 ```
 
 </details>

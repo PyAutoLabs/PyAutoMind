@@ -1,0 +1,98 @@
+# PyAutoGalaxy profile tests: parametrise the per-variant repetition without losing a check
+
+Type: refactor
+Target: PyAutoGalaxy
+Repos:
+- PyAutoGalaxy
+Difficulty: too-large
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: per slice, `check_ledger.py compare` reports 0 comparison, plain-assert and (class, method, input) call atoms lost and 0 tolerances loosened between the start commit and the branch; per-module test counts before and after; full test_autogalaxy suite passes; test_profile_identity.py and files/profile_identity.json byte-identical.
+Review-minutes: 14
+Unattended: needs-slicing
+Lane: any
+
+## Request (human, 2026-11-30)
+
+"Next task: parametrise the profile tests. `test_autogalaxy/profiles` is about 18,000 lines, and much of it repeats one test per light/mass/linear/SNR/Sph variant. The epic deliberately left it alone while the tests were its safety net. Now the source is stable. Plan it as slices that are safe to land one at a time: one test package per slice (for example light/standard, light/linear and snr, mass/stellar, mass/dark, mass/total, the light-and-mass profiles). The rule for every slice: no assertion is lost or weakened. Every expected value that exists today is still checked, against the same tolerance or a tighter one. The identity golden test stays unchanged as the guard. Give a per-slice witness, for example: the set of (class, method, input, expected value) checks before and after, extracted mechanically, is equal or a superset; the per-module test counts; the full suite passes."
+
+Context: the profiles-declare-once epic (`complete/archive/epics/pyautogalaxy_profiles_declare_each_profile_once.md`, records `complete/2026/11/profiles-declare-once-s{0..7}-*.md`) finished on PyAutoGalaxy main c56da9ae (PR #799). Its ledger said: "the 17,600 lines of profile tests repeat the same pattern per variant and could be parametrised, but tests are the witness for this work and should not move while it is in progress." That condition is now met.
+
+## What is there now
+
+Measured at PyAutoGalaxy main c56da9ae (2026-11-30): 18,013 lines in 91 files, 1,796 collected tests (1,792 pass, 4 skip, 4 min 46 s locally).
+
+| Package | Lines | Test functions | In a repeated shape* | Collapse to |
+|---|---|---|---|---|
+| light/standard | 984 | 59 | 18 | 7 |
+| light/linear | 750 | 31 | 0 | 0 |
+| light/shapelets | 133 | 12 | 4 | 2 |
+| mass/total | 2,315 | 135 | 52 | 22 |
+| mass/stellar | 2,167 | 98 | 40 | 18 |
+| mass/dark | 4,362 | 186 | 36 | 14 |
+| mass/abstract | 1,622 | 66 | 23 | 8 |
+| mass/point, sheets, input | 821 | 62 | 14 | 3 |
+| mass/*.py (centre, scaling, rotate) | 1,834 | 67 | 5 | 2 |
+| top level (lmp, geometry, basis, ...) | 2,459 | 137 | 7 | 3 |
+
+*Same test body once numeric constants and the `ag.lp.*`/`ag.mp.*`/`ag.lmp.*` class are blanked. That is a lower bound: tests that also differ in tolerance or which element they index are near-repeats this count misses. There are also exact duplicates (for example `mass/stellar/test_exponential.py` `config_1` and `config_2` are identical; also in `test_isothermal.py`, `test_isothermal_cored.py`, `test_power_law.py`, `mass/abstract/test_mge.py`, `test_model_constraint.py`).
+
+Two things the measurement shows that the request assumed otherwise:
+
+- `light/linear` has no per-variant repetition. There are no per-variant test files for `lp_linear`, `lp_snr`, `lp_operated` or `lmp_linear`; their tests exercise the linear mechanism itself. `light/test_snr.py` is two tests.
+- `mass/test_centre_accuracy.py` (1,339 lines) and `test_centre_behaviour.py` are already parametrised (34 of 42 and 7 of 7 functions). They are left alone.
+
+Assertion styles in use: `pytest.approx` (about 1,000 calls), `np.testing.assert_allclose` (25), `np.testing.assert_array_almost_equal` (8), `np.allclose` (4), `np.array_equal` (7), `np.testing.assert_array_equal` (1), and plain `assert` on shapes, types, booleans and exact values.
+
+## What must not change
+
+1. **No check is lost or weakened.** Every comparison the suite makes today is still made after the slice, on the same computed value, against the same expected value, with the same or a tighter tolerance.
+2. **`test_profile_identity.py` and `files/profile_identity.json` are byte-identical.** `test_derive.py` is not touched either (it tests the derivation mechanism, not a variant).
+3. **No library source changes.** `autogalaxy/` is untouched; a slice that finds a library bug files it, it does not fix it.
+4. **Each slice passes the full `test_autogalaxy` suite** and the PyAutoLens unit tests are not affected (test-only change; confirm nothing imports from `test_autogalaxy/profiles`).
+
+## The witness
+
+A pytest plugin, `check_ledger.py`, kept beside this prompt in `draft/refactor/autogalaxy/profiles_tests_parametrise_evidence/` (not committed to PyAutoGalaxy), loaded with `-p check_ledger`. It writes three ledgers for one run of a test directory:
+
+1. **Comparison ledger.** It wraps `pytest.approx` (`__eq__` sees the actual value), `np.testing.assert_allclose`, `assert_array_almost_equal`, `assert_array_equal`, `np.allclose`, `np.isclose` and `np.array_equal`. Each comparison is split into per-element atoms `(actual, expected, rel, abs)`, with `actual` rounded to 12 significant digits. The computed value identifies the class, method and input that produced it, so regrouping (two scalar asserts becoming one array assert, a function becoming a parametrised case) produces the same atoms. Tolerance is read from the resolved approx object, so positional `rel` and default `abs` are compared as they actually apply.
+2. **Plain-assert ledger.** `pytest_assertion_pass` (run with `-o enable_assertion_pass_hook=true`) records the value line of each passing plain `assert` (for example `(3,) == (3,)`, `True`).
+3. **Call ledger.** Every public `*_from` method of every profile class in `ag.lp`, `lp_linear`, `lp_operated`, `lp_linear_operated`, `lp_snr`, `lp_basis`, `mp`, `lmp`, `lmp_linear` and `ps` is wrapped to record `(class path, method, instance __dict__, input fingerprint)`. This is the (class, method, input) set the request names. Recording skips JAX tracers.
+
+`check_ledger.py compare before/ after/` passes when, for each ledger, every atom before is present after (a superset), and every comparison atom after carries a tolerance no looser than before. It prints the per-module test counts before and after, the number of exact-duplicate atoms collapsed, and every atom lost or loosened (any one fails the slice).
+
+Controls, run once when the plugin is written and recorded in the evidence README:
+
+- two runs on unchanged main give identical ledgers;
+- the suite's pass/skip outcome is the same with the plugin on and off;
+- negative control: on a scratch copy, deleting one assertion and loosening one tolerance are each reported by `compare`.
+
+Each slice's PR carries: the `compare` output (0 lost, 0 loosened), the per-module test counts before and after, the full-suite result, `git diff --stat` showing only the slice's test files, and the identity golden file unchanged. Before is taken from the slice's start commit and after from the branch, against the same installed library (check `autogalaxy.__file__`).
+
+## Slices
+
+One PyAutoGalaxy PR each. They touch different files and can land in any order after slice 0.
+
+0. **The witness.** Write `check_ledger.py`, run the three controls, take the full-suite baseline at the start commit. No PyAutoGalaxy PR.
+1. **Light**: `light/standard`, `light/shapelets`, `light/linear`, `light/test_snr.py`, `light/test_decorators.py` (about 1,990 lines, 110 functions). Pilot slice: it settles the parametrisation style the others copy.
+2. **Mass total**: `mass/total` (2,315 lines, 135 functions; the most repetition).
+3. **Mass stellar**: `mass/stellar` (2,167 lines, 98 functions).
+4. **Mass dark, NFW family**: `test_nfw.py`, `test_nfw_truncated*.py`, `test_nfw_mcr.py`, `test_nfw_scatter.py`, `test_nfw_virial_mass_conc.py` (about 2,400 lines).
+5. **Mass dark, the rest**: `test_abstract.py`, `test_gnfw*.py`, `test_cnfw.py`, `test_kaplinghat.py`, `test_yang24.py`, `test_ludlow16.py` (about 1,970 lines).
+6. **Mass abstract, point, sheets and input**, plus `mass/test_scaling_relations.py` and `test_transform_rotate_back.py` (about 2,720 lines).
+7. **Top level**: `test_light_and_mass_profiles.py` and the other top-level modules except `test_profile_identity.py` and `test_derive.py`. Low measured repetition; this slice only goes ahead if the slice-0 baseline shows enough to justify it.
+
+## Style
+
+- One test module per source module stays (`mass/stellar/test_exponential.py` keeps its own file); repetition inside a module becomes `pytest.mark.parametrize` tables of `pytest.param(..., id=...)`, with readable ids naming the class and configuration.
+- An exact duplicate test is dropped. The ledgers are sets, so it stays at 0 lost; the PR lists each one dropped.
+- A shared helper is added only where several modules in the same slice would otherwise repeat it, inside that test package.
+- `black` 26 restyles unrelated lines (epic trap); since whole test files are rewritten this matters less, but keep each diff to the slice's files.
+
+## Not in this task
+
+Library source; `test_profile_identity.py`, `files/profile_identity.json`, `test_derive.py`; the already-parametrised centre tests; adding new checks beyond what is needed to keep a value checked; tests outside `test_autogalaxy/profiles`.
+
+<!-- formalised by the Intake (Conception) Agent on 2026-11-30 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/fe610eb1-ab5b-4cfb-a11e-3298ad317609/scratchpad/intake_raw.md -->
