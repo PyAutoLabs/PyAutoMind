@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2514 records across 11 buckets.
+2515 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -454,6 +454,7 @@ markers; everything below GENERATED is rebuilt.
 - [profiles-declare-once-s4-radial](2026/11/profiles-declare-once-s4-radial.md) — New `autogalaxy/profiles/radial.py` with `sersic`, `sersic_constant`, `sersic_core`, `sersic_core_intensity_pr…
 - [profiles-declare-once-s5-mge-cse](2026/11/profiles-declare-once-s5-mge-cse.md) — MGE: `MGESpec` and `MassProfile.mge_spec(quantity)`, with engine methods (`deflections_2d_via_mge_from` public…
 - [profiles-declare-once-s6-dark](2026/11/profiles-declare-once-s6-dark.md) — `mcr_util.lensing_units_from(redshift_object, redshift_source, cosmology=None, xp=np)` returns the critical de…
+- [profiles-declare-once-s7-sum-priors](2026/11/profiles-declare-once-s7-sum-priors.md) — `autogalaxy/profiles/mass/abstract/profile_sum.py` (`deflections_yx_2d_sum_from` through `deflections_memo`, `…
 - [prompt-sync-detached-push](2026/11/prompt-sync-detached-push.md)
 - [prompt-sync-explicit-paths](2026/11/prompt-sync-explicit-paths.md)
 - [pseudo-det-rebaseline](2026/11/pseudo-det-rebaseline.md)

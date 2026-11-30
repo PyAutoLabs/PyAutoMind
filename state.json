@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-11-30T14:26:43Z",
+  "headline": "RED \u2014 23 picks \u00b7 11 in flight",
+  "updated": "2026-11-30T16:49:53Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Profiles declare-once, slice 7: one sum over a list of mass profiles\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799",
-      "prompt": "Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md"
     },
     {
       "severity": "yellow",
@@ -124,8 +118,14 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#799 \u2014 Profiles declare-once, slice 7: one sum over a list of mass profiles\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#781 \u2014 jax-trace-mass-profiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781",
       "prompt": null
     }
   ]

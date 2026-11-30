@@ -650,6 +650,7 @@ Its protocol, power calculation and pre-registered rule are in
 `complete/2026/09/prm-shadow-row-notify-tier.md` (under `## Original prompt`).
 
 Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 92; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
+Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 91; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 
 **Re-marked 2026-11-12 (human ruling on the M1.4 recount, programme session):** 30 rows of the 2026-10-02 → 11-03 window whose completion records say the merge was a human-typed `/prm` now carry merge actor `human-/prm` and are left out of the count (AUTONOMY.md "Ledger accuracy"; "Merge actor and random audit — 2026-11-12"). The recount named 31; `fixed-model-json` (PyAutoFit#1708) stays counted under the 2026-11-04 ruling that names it. Recount: `python3 scripts/lifecycle.py shadow-recount -v`.
 
@@ -856,6 +857,7 @@ week, never a hand-picked one.
 | 2026-11-30 | profiles-declare-once-s3-fixed (PyAutoGalaxy#790) | glance | witness PASS on e1ad3f56 (identity golden unchanged; numeric compare 0 NumPy+JAX)/tests full suite 2528 passed + PyAutoLens 1161 passed/smoke not run (no workspace impact, API unchanged)/review none independent (author self-check; public-names CLEAN)/heart green/ci GREEN (only skip: Refresh the Heart feed, not a test leg) | merged-unchanged | 1 | human-/prm |  |
 | 2026-11-30 | close-out-carries-source-key (PyAutoMind#615 / PR#616) | glance | tests/review | merged-unchanged | 1 | human-/prm |  |
 | 2026-11-30 | maintenance-writer-stem-collision (PyAutoBrain#787) | glance | tests/review | merged-unchanged | 1 | human-/prm |  |
+| 2026-11-30 | profiles-declare-once-s7-sum-priors (PyAutoGalaxy#799) | glance | witness PASS on b80606f4 (identity golden unchanged; 2846 prior resolutions identical; numeric 0)/tests full suite 2537 passed + PyAutoLens 1161 passed/smoke not run (no workspace impact, API additive)/review none independent (author self-check; public-names: profile_sum added, intended)/heart green/ci GREEN (only skip: Refresh the Heart feed, not a test leg) | merged-unchanged | 1 | human-/prm |  |
 
 ## Unattended `glance` sub-window (stage 2) — opened 2026-11-04
 

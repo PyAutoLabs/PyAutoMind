@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 12 |
+| [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 306 |
+| [Backlog](#backlog) | 307 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1464,7 +1464,7 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 </details>
 
-<details><summary>📋 <b>PyAutoGalaxy profiles — declare each profile once and derive its variants (linear, operated, SNR, Sph, light-and-mass), one radial function per shape, one MGE/CSE interface, dark-matter parameterisations, with class paths, signatures, priors and model identifiers unchanged</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md</code> — IN PROGRESS — slice 0 (pin) DONE 2026-11-29 (PyAutoGalaxy#784 merged 78cff709; complete/2026/11/profiles-declare-once-s0-pin.md)…</summary>
+<details><summary>📋 <b>PyAutoGalaxy profiles — declare each profile once and derive its variants (linear, operated, SNR, Sph, light-and-mass), one radial function per shape, one MGE/CSE interface, dark-matter parameterisations, with class paths, signatures, priors and model identifiers unchanged</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md</code> — COMPLETE 2026-11-30 — all eight slices merged in PyAutoGalaxy: s0 pin #784, s1 derivation helper + light variants #786, s2…</summary>
 
 ```
 Continue the 'PyAutoGalaxy profiles — declare each profile once and derive its variants (linear, operated, SNR, Sph, light-and-mass), one radial function per shape, one MGE/CSE interface, dark-matter parameterisations, with class paths, signatures, priors and model identifiers unchanged' epic. Its canonical state lives in draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: eight slices from the ledger's `## Slices`, one PyAutoGalaxy PR each, in order: 0 pin (identity golden test) → 1 derivation helper + light variants → 2 light-and-mass profiles → 3 Sph/fixed-parameter constructors → 4 radial functions → 5 MGE/CSE interface → 6 dark-matter parameterisations + units helper → 7 sum over a profile list + prior-config de-duplication. Each slice's child prompt (`Epic:`/`Phase:` header) is filed when the one before it merges, with the baselines retaken at that commit. Tiers: 0 judge; 1–3 and 7 glance; 4–6 judge. `batch slice` refused the 8-way cut (2–4 children cap) and misread tiers 4–6, so children are written by hand. Slices 4–5 land before stars-gnfw-lens-model-in-the-mass slice 1; slice 6 immediately before its slices 1 and 3. Design and the four 2026-11-29 decisions are closed.
@@ -1619,14 +1619,6 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md">Profiles declare-once, slice 7: one sum over a list of mass profiles…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798">issue #798</a> — issued 2026-11-30 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799">PyAutoGalaxy#799</a> — ⏳ pending release: PyAutoGalaxy</summary>
-
-```
-Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147">issue #147</a> — issued 2026-11-12 — workspace-dev</summary>
 
 ```
@@ -1734,7 +1726,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 233 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2768,7 +2760,7 @@ Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_cal
 </details>
 
 <details>
-<summary><b>maintenance</b> — 20</summary>
+<summary><b>maintenance</b> — 21</summary>
 
 <details><summary>📋 <a href="draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> — workspaces · small · supervised · high</summary>
 
@@ -2870,6 +2862,14 @@ Use the start-dev skill. draft/maintenance/euclid/remove_simulator_poisson_round
 
 ```
 Use the start-dev skill. draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve identically without them</a> — workspaces · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md
 ```
 
 </details>
@@ -3315,7 +3315,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
-| 2026-11-30 | issued | <a href="active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md">Profiles declare-once, slice 7: one sum over a list of mass profiles…</a> |
+| 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 | 2026-11-29 | issued | <a href="active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md">Maintenance: LaTeX eaten by string escapes in…</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
@@ -3534,7 +3534,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#799](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799) — `active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
@@ -3551,6 +3550,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#792](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792) — `complete/2026/11/profiles-declare-once-s4-radial.md`
 - [PyAutoGalaxy#794](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794) — `complete/2026/11/profiles-declare-once-s5-mge-cse.md`
 - [PyAutoGalaxy#797](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797) — `complete/2026/11/profiles-declare-once-s6-dark.md`
+- [PyAutoGalaxy#799](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799) — `complete/2026/11/profiles-declare-once-s7-sum-priors.md`
 - [PyAutoGalaxy#765](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765) — `complete/2026/11/remove-r6-sweep-pins.md`
 - [PyAutoGalaxy#779](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779) — `complete/2026/11/sersic-cse-qr.md`
 
