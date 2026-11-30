@@ -131,7 +131,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b building, PyAutoBrain#782)
+- status: library-shipped, awaiting-merge (M5a merged PyAutoDNA#10 as 7432d73; M5b PR PyAutoBrain#783 awaiting human /prm)
+- m5b-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/783
 - library-pr: https://github.com/PyAutoLabs/PyAutoDNA/pull/10 (merged)
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
