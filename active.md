@@ -114,6 +114,19 @@
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
 
+## profiles-declare-once-s4-radial
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791
+- issued: 2026-11-30
+- session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
+- location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
+- status: library-dev
+- repos:
+  - PyAutoGalaxy: feature/profiles-declare-once-s4-radial
+- prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md
+- epic: pyautogalaxy-profiles-declare-each-profile-once
+- decision: D1 ruled 2026-11-30 — keep exact (numeric witness 0)
+- tier: judge — merge mode: human /prm
+
 ## maintenance-dependency-cap-drift
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
