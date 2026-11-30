@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 305 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -647,7 +647,7 @@ Use the start-dev skill. draft/maintenance/autolens/point_source_cpu_campaign_ow
 </details>
 
 <details>
-<summary><b>Cluster PointSolver — robustness and performance</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Cluster PointSolver — robustness and performance</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster PointSolver — robustness and performance</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md</code> — Phase 1 (cluster-scale robust settings, autolens_profiling#436 → #438 <code>c8c9abb3</code>) MERGED 2026-10-22, record…</summary>
 
@@ -661,6 +661,14 @@ Continue the 'Cluster PointSolver — robustness and performance' epic. Its cano
 
 ```
 Use the start-dev skill. draft/bug/autolens/point_solver_error_bisect_health.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md">PointSolver.for_grid does not search the outer half-pixel rim of the grid along…</a> — autolens · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md
 ```
 
 </details>
@@ -1726,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
+Lanes: any 233 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
