@@ -1,3 +1,15 @@
+## profiles-declare-once-s6-dark
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/796
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797
+- epic: pyautogalaxy-profiles-declare-each-profile-once (slice 6 of 8)
+- summary: `mcr_util.lensing_units_from(redshift_object, redshift_source, cosmology=None, xp=np)` returns the critical density, critical surface density and kpc per arcsec, and replaces the hand-written trio in mcr_util (Duffy, ludlow16_cosmology), the three virial-mass conversions and nfw_truncated (two methods). `GeometryProfile.__init_subclass__(native_from=...)` (`_derive.parameterised_init_from`): a pure function converts physical parameters to the shape's native ones. The signature is the shape's centre (and ell_comps) plus the function's parameters; the constructor stores the parameters the shape does not take, in declared order, then calls the shape. D3 (human): the eight uniform classes (NFWMCRDuffySph, NFWMCRLudlow, NFWMCRScatterLudlow(Sph), cNFWMCRScatterLudlow(Sph), gNFWMCRLudlow, NFWTruncatedMCRScatterLudlowSph) declare one; NFWTruncatedMCRDuffySph, the virial-mass classes, Kaplinghat and Yang keep their constructors. Merged as 69da7745.
+- witness: identity golden unchanged; main-vs-branch sweep of 21 dark classes (defaults and swept parameters): identical repr and `__dict__` keys, order, types and values, cosmology outputs and bit-identical lensing quantities on NumPy and JAX; numeric compare 0; full suite 2537 passed; PyAutoLens 1161 passed; CI green.
+- traps: `GeometryProfile.__repr__` prints `__dict__` in insertion order and `__eq__` compares `__dict__`, so a generated constructor must reproduce the order of attribute assignment. Pickled bytes of an equal `__dict__` can differ by memo back-references to shared default objects; compare unpickled contents. A parameterised class cannot gain a base class (it would change the MRO and so the priors and identifiers), hence a class keyword.
+
+## Original prompt
+
 # Profiles declare-once, slice 6: dark-matter parameterisations and the lensing-units helper
 
 Type: refactor
