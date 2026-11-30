@@ -1,3 +1,18 @@
+Merged autolens_workspace_test#379 on 2026-11-30 (human `/prm`), closing autolens_workspace_test#378. It ran in live maintenance shift 2026-11-30-pm (PyAutoMind#617) as a generated `judge` task (Source-key `no_run:autolens_workspace_test/imaging/visualization/modeling_visualization_jit`), regraded `Unattended: ready` by the M1 one-off.
+
+The SLOW entry for `imaging/visualization/modeling_visualization_jit` is removed from `config/build/no_run.yaml`, so the script is back in smoke coverage. A dated comment records the evidence.
+
+Evidence:
+- **CI retime:** run 46481541845 on `main`@3bb2d32, 5 repeats per leg, 300s cap. The cold run took 199.5s on 3.12 and 215.3s on 3.13; repeats took about 5s. Every leg passed 5/5.
+- **Smoke:** targeted (import check `imaging/jax_likelihood/delaunay.py`) PASS.
+- **Review:** an independent review was CLEAN.
+- **CI on the PR:** GREEN, 3/3 checks, at `017eff55`. Merged as `3dcc9c3ef`.
+- **Decision taken (flagged):** un-parked on one cold sample per leg, leaving ~85s (28%) of headroom. If it flakes, re-parking it is a one-line change. A loaded-laptop failure of the script's absolute `warm_dt < 0.1` assertion is left alone; it takes 26 ms on CI.
+
+Witness: the entry is gone from `no_run.yaml` (merged), and the script passed under the smoke cap on both legs (the retime run). The next census read should drop the key.
+
+## Original prompt
+
 # Maintenance: SLOW since 2026-07-30: re-measured: times out at the 300s cap; JIT + full visualization pi
 
 Type: maintenance
