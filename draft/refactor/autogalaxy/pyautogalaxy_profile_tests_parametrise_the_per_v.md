@@ -96,3 +96,13 @@ One PyAutoGalaxy PR each. They touch different files and can land in any order a
 Library source; `test_profile_identity.py`, `files/profile_identity.json`, `test_derive.py`; the already-parametrised centre tests; adding new checks beyond what is needed to keep a value checked; tests outside `test_autogalaxy/profiles`.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-11-30 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/fe610eb1-ab5b-4cfb-a11e-3298ad317609/scratchpad/intake_raw.md -->
+
+## Decisions (ruled by the maintainer, 2026-11-30)
+
+The maintainer approved this plan as written ("ok i approve of it and whatnot"), including the style choices under "Style": one test module per source module stays, repetition becomes `pytest.param` tables with readable ids, exact duplicates are dropped and listed in each PR, and slice 7 goes ahead only if the slice-0 baseline justifies it. Tier and merge mode: effective level supervised; merge mode human /prm for every slice PR.
+
+How the epic runs: this file is the ledger. Slice 0 (the witness) produces evidence only, in `draft/refactor/autogalaxy/profiles_tests_parametrise_evidence/`, with no PyAutoGalaxy issue or PR. Slices 1 to 7 each get a child prompt (`Epic: pyautogalaxy-profile-tests-parametrise`, `Phase: <n>`) and a PyAutoGalaxy issue and PR. A child's "before" ledger is taken at the commit the slice starts from.
+
+## Progress
+
+- 2026-11-30: plan approved; epic registered; slice 0 started.
