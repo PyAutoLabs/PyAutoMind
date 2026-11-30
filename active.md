@@ -113,3 +113,42 @@
 - prompt: active/maintenance_m7_cli_noise_findings_plan.md
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-noise-source
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/784
+- issued: 2026-11-30
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m7d_noise_source.md
+- summary: |
+    M7d of the CLI-noise plan (PyAutoHeart#380). Plan approved 2026-11-30.
+- tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-smoke-warnings-capture
+- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/344
+- issued: 2026-11-30
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoHands: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m7b_smoke_warnings_capture.md
+- summary: |
+    M7b of the CLI-noise plan, in the human-authorised auto batch of 2026-11-30.
+- tier: judge — effective level: supervised; merge mode: human /prm
+
+## close-out-carries-source-key
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/615
+- issued: 2026-11-30
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session, detached Mind worktree (branch pushed as claude/maintenance-scope-round-2-2lh8mu)
+- repos:
+  - PyAutoMind: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/close_out_carries_source_key_into_record.md
+- summary: |
+    Auto batch of 2026-11-30. Declared glance; held for human /prm in this batch.
+- tier: glance — effective level: supervised; merge mode: human /prm (held)
