@@ -1,3 +1,18 @@
+Merged PyAutoBrain#787 on 2026-11-30 (human `/prm`), closing PyAutoBrain#785. It ran in the auto batch of 2026-11-30, declared glance and held for human `/prm`.
+
+The maintenance writer never reuses a finished prompt's filename (`draft_name`, `stem_taken` in `_maintain_write.py`).
+- **Name choice:** it tries `maint_<slug>.md`, then `maint_<slug>_<sha1(key)[:8]>.md`, then `_<h>_2`, `_3`, and so on, taking the first free name.
+- **What counts as taken:** any `complete/**` record of that name, whoever owns it (this covers a re-filed key's own old record and a repeated hashed name). Also a `draft/**` or `active/` prompt owned by another key or by none, read with `generated_keys`.
+- **Limit:** after `NAME_TRIES` (100) the finding is refused; the writer never loops.
+- **Docs:** `skills/prm/reference.md` and `skills/prm/closeout.md` describe PyAutoMind#616's `lifecycle.py record` resolution. The fold check tests the path `+folds` printed.
+
+Evidence:
+- **Tests:** 10 tests in `tests/test_maintain_stem_collision.py`, 8 failing on base. Full suite 3241 passed.
+- **CI:** the first run's 3.12 leg hit a race in an existing test, `test_stop_cleans_descendants_when_leader_exits`, which read the pid file on existence alone. It is fixed in `5b9598b`, which waits for the pid. CI 2/2 green at `5b9598b`; merged as `ae94374`.
+- **Review:** an independent Opus review found two naming gaps (a re-filed own key and a repeated hashed name) and two docs issues. All are fixed.
+
+## Original prompt
+
 # Maintenance writer reuses a finished prompt's filename, so its close-out would overwrite that record
 
 Type: bug
