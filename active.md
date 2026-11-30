@@ -82,19 +82,6 @@
 - question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
 
-## maint-escapes-interferometer-pixelization
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/721
-- issued: 2026-11-29
-- session: shift worker 2026-11-29-pm (9ae1d7fb-2eb7-450b-ae55-b0c5b43ff9c2)
-- status: workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/726
-- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-interferometer-pixelization
-- repos:
-  - autolens_workspace: feature/maint-escapes-interferometer-pixelization
-- prompt: active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md
-- coordination: shift 2026-11-29-pm runs maint_escapes_autolens_workspace_scripts_interferometer_features_{a,l,m,p} in parallel on autolens_workspace; each edits one disjoint likelihood_function.py on its own branch
-- tier: glance — effective level: supervised; merge mode: auto-merge on green if the Witness passes after a merge slot
-
 ## maintenance-scope-review
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/769
 - issued: 2026-11-29

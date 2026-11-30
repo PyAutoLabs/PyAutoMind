@@ -1,3 +1,19 @@
+Merged autolens_workspace#726 on 2026-11-30 (human `/prm`), closing autolens_workspace#721. It ran in maintenance shift 2026-11-29-pm as a generated `glance` task. The close-out was never reached in that shift, so it waited for the human's `/prm`.
+
+The docstrings in `scripts/interferometer/features/pixelization/likelihood_function.py` are now raw strings (`r"""`). Their LaTeX is no longer eaten by string escapes.
+
+Evidence:
+- **Tests:** none apply (a docstring-only workspace edit). `py_compile` OK.
+- **Scanner:** `_hygiene_escapes` on the file read warned 1, silent 1 on main and warned 0, silent 0 on the branch.
+- **Smoke:** targeted import check of `imaging/modeling.py` PASS.
+- **Review:** an independent Opus 5.5 review was CLEAN. Heart was GREEN at the door.
+- **CI:** GREEN, 8/8 checks, mergeable clean, at `62e19445`. Merged as `58bba19e9`.
+
+Still open:
+- **Witness:** the key is absent from a fresh hygiene ledger day whose mode is complete. This closes on the next published ledger day.
+
+## Original prompt
+
 # Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli
 
 Type: maintenance
