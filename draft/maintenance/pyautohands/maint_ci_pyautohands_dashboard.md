@@ -13,7 +13,7 @@ Consequence: judge
 Witness: the key is absent, or green, on a fresh Heart board read
 Review-minutes: 20
 Lane: any
-Unattended: never
+Unattended: ready
 Source-key: ci:PyAutoHands:Dashboard
 
 **Re-check first.** Filed from the `monitoring` source (published board, 0.0 h old). Before any work, re-read the Heart board (`batch maintain --dry-run --sources monitoring`): if the key is absent or green, close this draft as already fixed and stop.

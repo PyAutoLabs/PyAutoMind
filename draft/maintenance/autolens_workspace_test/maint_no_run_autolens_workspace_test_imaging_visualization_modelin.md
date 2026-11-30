@@ -13,7 +13,7 @@ Consequence: judge
 Witness: the entry is gone from the repo's no_run.yaml and the script passes under the smoke cap
 Review-minutes: 20
 Lane: local-dev
-Unattended: never
+Unattended: ready
 Source-key: no_run:autolens_workspace_test/imaging/visualization/modeling_visualization_jit
 
 **Re-check first.** Filed from the `census` source (board census rows, 0.0 h old). Before any work, re-read the no-run census (`batch maintain --dry-run --sources census`) and the repo's `no_run.yaml`: if the entry is gone, close this draft as already fixed and stop.
