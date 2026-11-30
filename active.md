@@ -113,3 +113,14 @@
 - prompt: active/maintenance_m7_cli_noise_findings_plan.md
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## pull-all-main-nested
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/788
+- issued: 2026-11-30
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/pull-all-main-nested
+- repos:
+  - PyAutoBrain: feature/pull-all-main-nested
+- prompt: active/pull_all_main_nested_repos.md
+- tier: glance — merge mode: human /prm
