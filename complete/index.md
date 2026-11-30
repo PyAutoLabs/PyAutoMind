@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2519 records across 11 buckets.
+2520 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -450,6 +450,7 @@ markers; everything below GENERATED is rebuilt.
 - [premise-lane-checks](2026/11/premise-lane-checks.md)
 - [procedure-lines-trim](2026/11/procedure-lines-trim.md) — PR is the tracking surface
 - [profile-tests-parametrise-s1-light](2026/11/profile-tests-parametrise-s1-light.md) — `test_autogalaxy/profiles/light/` parametrised in the compact one-line-row style (maintainer ruling 2026-11-30…
+- [profile-tests-parametrise-s2-mass-total](2026/11/profile-tests-parametrise-s2-mass-total.md) — `test_autogalaxy/profiles/mass/total/` parametrised in compact one-line rows: 2,315 → 1,747 lines, 135 → 68 fu…
 - [profiles-declare-once-s0-pin](2026/11/profiles-declare-once-s0-pin.md) — Added `test_autogalaxy/profiles/test_profile_identity.py` and the golden file `test_autogalaxy/profiles/files/…
 - [profiles-declare-once-s1-derive](2026/11/profiles-declare-once-s1-derive.md) — Added the private derivation helper `autogalaxy/profiles/_derive.py` (`derived_init_from`, `Derivation`) and `…
 - [profiles-declare-once-s2-lmp](2026/11/profiles-declare-once-s2-lmp.md) — `light_and_mass_profiles.py` and `light_linear_and_mass_profiles.py` are now one declaration per class (1407 →…

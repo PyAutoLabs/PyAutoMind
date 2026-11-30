@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/802
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/803
+- epic: pyautogalaxy-profile-tests-parametrise (slice 2 of 7)
+- summary: `test_autogalaxy/profiles/mass/total/` parametrised in compact one-line rows: 2,315 → 1,747 lines, 135 → 68 functions, 160 → 157 collected. Three AST-identical duplicates removed (`test_isothermal.py::…_isothermal_ell_config_2`, `test_isothermal_cored.py::…_isothermal_core_sph_config_2`, `test_power_law.py::…_power_law_sph_config_3`). Paired component asserts kept separate with their own tolerances; grids unchanged; elliptical-vs-spherical checks became one table per module over the method name; the four Isothermal shear-as-multiple-of-convergence tests became one table with factor columns. `test_power_law_intermediate.py` (already parametrised), xp/spy/JAX, convergence_func and lenstool/model tests left as they were. Test-only.
+- witness: check_ledger v2, before at e4f70a84 vs cc2b22e7: comparisons 19,807, plain asserts 438, calls 4,668 atoms on both sides, 0 lost / 0 loosened / 0 new; multiset drops (4 comparisons, 3 calls) equal the three removed duplicates; full test_autogalaxy 2550 passed, 4 skipped; identity golden unchanged; Heart GREEN.
+- traps: a test whose local objects appear in a plain-assert repr (the SpyXp xp-forwarding test) must keep its name, or its plain atom shows as lost. Two cases with the same profile and point but differently written expected values (`0.49029 * 1.33333` vs `(1.0 / 0.75) * 0.49029`) are not duplicates.
+
+## Original prompt
+
 # Profile tests parametrise, slice 2: mass/total
 
 Type: refactor
