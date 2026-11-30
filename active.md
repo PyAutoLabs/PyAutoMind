@@ -137,3 +137,15 @@
 - prompt: active/profile_tests_parametrise_s1_light.md
 - epic: pyautogalaxy-profile-tests-parametrise (slice 1 of 7)
 - tier: judge — merge mode: human /prm
+
+## maint-no-run-imaging-viz-jit
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/378
+- session: shift worker 2026-11-30-pm (0fb8d601-ab7c-4605-9ce1-321e40d6cfea)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-no-run-imaging-viz-jit
+- prompt: active/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md
+- heart-ack:
+  - Human acknowledgement for this shift, 2026-11-30: "Acknowledge" (STALE, score 85, local readiness read 2026-11-30)
+  - release validation incomplete: no rehearsal for current source
+- repos:
+  - autolens_workspace_test: feature/maint-no-run-imaging-viz-jit
