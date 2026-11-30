@@ -1,0 +1,5 @@
+plain rc=0 wall=301s 1792 passed, 4 skipped, 10 warnings in 274.07s (0:04:34)
+run1 rc=0 wall=267s 1792 passed, 4 skipped, 10 warnings in 239.91s (0:03:59)
+run2 rc=0 wall=262s 1792 passed, 4 skipped, 10 warnings in 233.54s (0:03:53)
+final1 rc=0 wall=352s 1792 passed, 4 skipped, 10 warnings in 338.62s (0:05:38)
+final2 rc=0 wall=367s 1792 passed, 4 skipped, 10 warnings in 357.94s (0:05:57)

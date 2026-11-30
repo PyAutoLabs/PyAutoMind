@@ -1,0 +1,25 @@
+before: negctl/ledger_base
+after:  negctl/ledger_neg2
+
+== comparisons: atoms before 71 (multiset 157, 86 exact duplicates collapsed), after 71 (multiset 157, 86 collapsed)
+   lost 0, loosened 8, tightened (ok) 0, new after 8
+   LOOSENED ['assert_allclose', '-0.765251433254', '-0.765251433266', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '-0.768775249742', '-0.768775250249', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '-1.23133854681', '-1.23133854699', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '0.323149738261', '0.323149738257', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '0.42217321605', '0.422173216239', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '0.562819127471', '0.562819127476', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '1.02503366632', '1.02503366606', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+   LOOSENED ['assert_allclose', '1.11022302463e-16', '-4.51472192964e-13', '0.001', '1e-06', 'eq_nan=True', 'True'] -> after tolerances [('0.001', '1e-05', 'eq_nan=True')]   [before: test_isothermal.py::test__shear_yx_2d_from__matches_via_hessian]
+
+== plain_asserts: atoms before 2 (multiset 3, 1 exact duplicates collapsed), after 2 (multiset 3, 1 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== calls: atoms before 54 (multiset 57, 3 exact duplicates collapsed), after 54 (multiset 57, 3 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== per-module tests (collected/passed/skipped/failed) before -> after
+   test_isothermal.py: 27/27/0/0 -> 27/27/0/0
+   TOTAL: collected 27 -> 27, passed 27 -> 27, skipped 0 -> 0, failed 0 -> 0
+
+RESULT: FAIL

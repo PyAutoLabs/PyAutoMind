@@ -1,0 +1,20 @@
+before: negctl/ledger_base
+after:  negctl/ledger_neg
+
+== comparisons: atoms before 71 (multiset 157, 86 exact duplicates collapsed), after 70 (multiset 156, 86 collapsed)
+   lost 1, loosened 1, tightened (ok) 0, new after 1
+   LOST ['approx', '1.06214822166', '1.06214', '0.0001', '1e-12', 'True']   [before: test_isothermal.py::test__deflections_yx_2d_from__isothermal_sph_config_2]
+   LOOSENED ['approx', '1.23435838596', '1.23435', '0.001', '1e-12', 'True'] -> after tolerances [('0.01', '1e-12')]   [before: test_isothermal.py::test__potential_2d_from__isothermal_sph]
+
+== plain_asserts: atoms before 2 (multiset 3, 1 exact duplicates collapsed), after 1 (multiset 2, 1 collapsed)
+   lost 1, loosened 0, tightened (ok) 0, new after 0
+   LOST ['[<test_isothermal.test__convergence_2d_from__forwards_xp_to_convergence_func.<locals>.SpyXp object>] == [<test_isothermal.test__convergence_2d_from__forwards_xp_to_convergence_func.<locals>.SpyXp object>]']   [before: test_isothermal.py::test__convergence_2d_from__forwards_xp_to_convergence_func]
+
+== calls: atoms before 54 (multiset 57, 3 exact duplicates collapsed), after 54 (multiset 57, 3 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== per-module tests (collected/passed/skipped/failed) before -> after
+   test_isothermal.py: 27/27/0/0 -> 27/27/0/0
+   TOTAL: collected 27 -> 27, passed 27 -> 27, skipped 0 -> 0, failed 0 -> 0
+
+RESULT: FAIL

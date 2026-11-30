@@ -1,0 +1,17 @@
+before: negctl/ledger_base
+after:  negctl/ledger_regroup
+
+== comparisons: atoms before 71 (multiset 157, 86 exact duplicates collapsed), after 71 (multiset 159, 88 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== plain_asserts: atoms before 2 (multiset 3, 1 exact duplicates collapsed), after 2 (multiset 3, 1 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== calls: atoms before 54 (multiset 57, 3 exact duplicates collapsed), after 54 (multiset 56, 2 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== per-module tests (collected/passed/skipped/failed) before -> after
+   test_isothermal.py: 27/27/0/0 -> 26/26/0/0   *
+   TOTAL: collected 27 -> 26, passed 27 -> 26, skipped 0 -> 0, failed 0 -> 0
+
+RESULT: PASS (0 lost, 0 loosened)

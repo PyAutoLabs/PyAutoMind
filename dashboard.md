@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 309 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1498,11 +1498,24 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 </details>
 
-<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slice 0 (witness check_ledger.py + controls) in progress 2026-11-30</summary>
+<details>
+<summary><b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — 1 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slice 0 done 2026-11-30 (witness + controls); slice 1 light filed</summary>
 
 ```
 Continue the 'PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard' epic. Its canonical state lives in draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: eight slices from the ledger's `## Slices`: 0 witness (Mind evidence only, no PR) → 1 light → 2 mass/total → 3 mass/stellar → 4 mass/dark NFW family → 5 mass/dark rest → 6 mass abstract/point/sheets/input → 7 top level (only if the baseline justifies it). Slices 1–7 touch disjoint files and can land in any order after 0; each is one PyAutoGalaxy PR, human /prm. Witness per slice: `check_ledger.py compare` 0 lost / 0 loosened, per-module counts, full suite, identity golden byte-identical. Follows epic pyautogalaxy-profiles-declare-each-profile-once (complete/archive/epics/).
 ```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autogalaxy/profile_tests_parametrise_s1_light.md">Profile tests parametrise, slice 1: light</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autogalaxy/profile_tests_parametrise_s1_light.md
+```
+
+</details>
 
 </details>
 
@@ -1768,7 +1781,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 28 · ral 28 · wsl-data 21 · gpu 1
+Lanes: any 237 · local-dev 28 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
