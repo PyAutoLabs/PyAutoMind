@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` passes with the gol
 Review-minutes: 12
 Lane: any
 Filed: 2026-11-30
+Issued: 2026-11-30
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/796
 
 Slice 6 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`, part D. It is the pattern the stars epic's new dark-matter parameterisations use (`draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md`, `..._s3_physical_units_profiles.md`: the gNFW by aperture mass and by M200).
 
@@ -39,9 +41,10 @@ Slice 6 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_decl
 1. **The units helper.** Add `lensing_units_from(redshift_object, redshift_source, cosmology=None, xp=np)` in `mass/dark/mcr_util.py`, or a small `mass/dark/units.py`. It returns the critical density, the critical surface density (solar masses per kpc²) and kpc per arcsec, with today's calls and `xp` handling. Every site above uses it, and `ludlow16_cosmology` becomes a thin wrapper. Tell the cosmology-module task about it.
 2. **The parameterisation pattern** (scope: decision D3). A parameterised class declares its shape, its own parameters and one pure function, `native_from(**parameters) -> dict`. A shared constructor stores the inputs in declaration order, calls the function and calls the shape.
 
-## Decision needed (human)
+## Decision (ruled by the human, 2026-11-30)
 
 D3. Scope of the parameterisation pattern:
+**Ruled: (a).**
 - **(a) the eight uniform classes**, plus the units helper everywhere. The irregular ones keep their constructors, using the helper, and are documented as exceptions.
 - **(b) all parameterised classes**, with per-class options for stored attributes, their order and extra derived attributes.
 - **(c) the units helper only.** Define the pattern later, with the stars epic's new gNFW parameterisations as its first users.
