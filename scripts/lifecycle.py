@@ -32,8 +32,8 @@ Subcommands
         (which folds the prompt, refreshes the index and prunes active.md),
         plus the parked.md/planned.md pointer, plus the tier-`glance` shadow
         row, plus the sweep for references the merge falsified (printed, never
-        rewritten). Dry run by default. Unlike `record --prompt` it resolves a
-        draft/ prompt too, and it stages nothing. It does NOT render the
+        rewritten). Dry run by default. Like `record` it resolves a draft/
+        prompt too, and it stages nothing. It does NOT render the
         dashboard — `main` heals the render — and it refuses when the record
         already exists or the slug names no prompt.
 
@@ -2552,21 +2552,49 @@ def cmd_record(args) -> int:
         return 1
 
     dest = complete_bucket(date) / f"{safe_name(args.slug)}.md"
+    # A completion record is the one file here that is not regenerable: never
+    # replace one from a --from-file body. The slug is the identity, not the
+    # bucket — a record filed under another month means the task is closed
+    # out (the same check `close` makes first).
+    want = safe_name(args.slug)
+    existing = [p for _, s, p in _all_records() if safe_name(s) == want]
+    if existing or dest.exists():
+        where = existing[0] if existing else dest
+        print(
+            f"lifecycle record: a record for {want!r} already exists "
+            f"({_rel(ROOT, where)}) — refusing to overwrite a completion "
+            f"record; edit it by hand, or pass the right slug",
+            file=sys.stderr,
+        )
+        return 1
     body = src.read_text(errors="replace").rstrip() + "\n"
     # fold the original prompt. `close` hands the resolved file over as
-    # `prompt_path` (it serves draft/ prompts too, which --prompt cannot reach);
-    # the CLI keeps its own active/-only resolution: explicit --prompt bare
-    # filename, else a guess from the slug.
+    # `prompt_path`; the CLI resolves it the way `close` does — active/, a
+    # registry `prompt:`, and draft/ — because a task may ship straight off a
+    # draft. The old active/-only lookup missed a draft prompt in silence, and
+    # the record lost the prompt's `Source-key:` header and `maint-key` mark,
+    # so Brain's Homeostasis board never read the task as done (PyAutoMind#615).
     prompt = getattr(args, "prompt_path", None)
     if prompt is None:
-        if args.prompt:
-            p = ACTIVE_DIR / args.prompt
-            if p.exists():
-                prompt = p
-        if prompt is None:
-            guess = ACTIVE_DIR / f"{safe_name(args.slug).replace('-', '_')}.md"
-            if guess.exists():
-                prompt = guess
+        prompt, _how = close_prompt(ROOT, args.slug, args.prompt)
+        if prompt is None and args.prompt:
+            print(
+                f"lifecycle record: --prompt {args.prompt!r} found nothing in "
+                f"active/ or draft/ — refusing to write a record without its "
+                f"prompt (drop --prompt to record without one)",
+                file=sys.stderr,
+            )
+            return 1
+    # The registry rows pointing at the folded prompt go with it: resolving
+    # draft/ and registry `prompt:` paths means a planned.md / parked.md row
+    # may name the file this removes, and `check` reports a dangling `prompt:`
+    # as drift. `close` prunes these itself (it prints each), so only the CLI
+    # path does it here; read them now, while the prompt still resolves.
+    from_close = getattr(args, "prompt_path", None) is not None
+    registries = (
+        close_registries(ROOT, args.slug, prompt)
+        if prompt is not None and not from_close else []
+    )
     if prompt is not None:
         body += "\n## Original prompt\n\n" + prompt.read_text(errors="replace")
 
@@ -2579,6 +2607,10 @@ def cmd_record(args) -> int:
     }
     if slug_in_active_md:
         print(f"active.md: will remove section for {safe_name(args.slug)!r}")
+    for reg, heading in registries:
+        if reg == "active.md" and safe_name(heading) == want:
+            continue
+        print(f"{reg}: will remove section {safe_name(heading)!r} (points at the folded prompt)")
     if not args.apply:
         print("(dry run; pass --apply)")
         return 0
@@ -2629,6 +2661,10 @@ def cmd_record(args) -> int:
     if _prune_ledger_section(ACTIVE_MD, args.slug):
         _stage(ACTIVE_MD)
         print(f"active.md: removed shipped section {safe_name(args.slug)!r}")
+    for reg, heading in registries:
+        if _prune_ledger_section(ROOT / reg, heading):
+            _stage(ROOT / reg)
+            print(f"{reg}: removed section {safe_name(heading)!r}")
     return 0
 
 
@@ -3966,11 +4002,12 @@ def close_prompt(
 ) -> "tuple[Path | None, str]":
     """(the task's prompt file, how it was found), else (None, "").
 
-    `record --prompt` resolves under active/ ONLY and no-ops in silence when it
-    misses — the documented trap that leaves a record with no `## Original
-    prompt` and an orphan behind. This looks everywhere the task can actually
-    be: active/, the registries' own `prompt:` paths, and draft/ (a task may
-    ship straight off a draft, which `record` cannot fold at all)."""
+    `record --prompt` once resolved under active/ ONLY and no-oped in silence
+    when it missed — the trap that left a record with no `## Original prompt`
+    (and so no `Source-key:` / `maint-key` mark, PyAutoMind#615) and an orphan
+    behind. This looks everywhere the task can actually be: active/, the
+    registries' own `prompt:` paths, and draft/ (a task may ship straight off a
+    draft). `close` and `record` both resolve through it."""
     if explicit:
         for cand in (root / explicit, root / "active" / explicit):
             if cand.is_file():
@@ -4402,7 +4439,11 @@ def main() -> int:
         dest="from_file",
         help="path to the rich completion body drafted by the ship skill",
     )
-    r.add_argument("--prompt", help="active/ prompt filename to fold + remove")
+    r.add_argument(
+        "--prompt",
+        help="the prompt to fold + remove: a repo-relative path or a bare "
+        "filename, in active/ or draft/ (default: found from the slug)",
+    )
     r.add_argument("--apply", action="store_true")
     r.set_defaults(func=cmd_record)
 
@@ -4423,8 +4464,8 @@ def main() -> int:
     cl.add_argument(
         "--prompt",
         help="the prompt file, when the slug does not name it: a "
-        "repo-relative path OR a bare filename (unlike "
-        "`record --prompt`, draft/ prompts resolve too)",
+        "repo-relative path OR a bare filename (draft/ prompts resolve "
+        "too)",
     )
     cl.add_argument(
         "--issue",
