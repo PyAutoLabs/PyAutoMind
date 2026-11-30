@@ -1,3 +1,16 @@
+## profiles-declare-once-s4-radial
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
+- epic: pyautogalaxy-profiles-declare-each-profile-once (slice 4 of 8)
+- summary: New `autogalaxy/profiles/radial.py` with `sersic`, `sersic_constant`, `sersic_core`, `sersic_core_intensity_prime`, `gaussian` and `chameleon`. The light/standard and mass/stellar Sersic, SersicMultipole, SersicGradient, SersicCore, Gaussian and Chameleon profiles call them, multiplying by their amplitude in today's order. The stellar Sersic exposes `convergence_amplitude()` (M × I), used by its CSE path and SersicGradient's CSE and MGE functions. Decision D1 (human, keep exact): the cored-Sersic mass `convergence_func` and the stellar Sersic `convergence_func` are kept as written, with comments. Removed the unreachable light `AbstractSersic.image_2d_via_radii_from`. Merged as 8c61dac4.
+- witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on ae21baef); main-vs-branch sweep of 336 arrays bit-identical (8 Sersic indices, with and without ellipticity, Gaussian and Chameleon variants); full suite 2528 passed; PyAutoLens 1161 passed; CI green.
+- traps: `a ** s` and `np.power(a, s)` were checked bit-identical (fast paths at s = 0.5, 1 and 2) for 13 indices at 200,000 radii on NumPy and JAX before merging the light and mass forms. A docstring containing `\Upsilon` must be raw (`\U` is a unicode escape). Inserting an import after "the last `from autogalaxy` line" lands inside a parenthesised import. A main-vs-branch comparison through PYTHONPATH works because PYTHONPATH precedes the editable install; check `autogalaxy.__file__`.
+- bugs filed: draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md; draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md
+
+## Original prompt
+
 # Profiles declare-once, slice 4: radial functions written once
 
 Type: refactor
