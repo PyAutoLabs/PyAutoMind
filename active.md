@@ -125,3 +125,15 @@
   - PyAutoBrain: feature/pull-all-main-nested
 - prompt: active/pull_all_main_nested_repos.md
 - tier: glance — merge mode: human /prm
+
+## profile-tests-parametrise-s1-light
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800
+- issued: 2026-11-30
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/profile-tests-parametrise-s1-light
+- repos:
+  - PyAutoGalaxy: feature/profile-tests-parametrise-s1-light
+- prompt: active/profile_tests_parametrise_s1_light.md
+- epic: pyautogalaxy-profile-tests-parametrise (slice 1 of 7)
+- tier: judge — merge mode: human /prm

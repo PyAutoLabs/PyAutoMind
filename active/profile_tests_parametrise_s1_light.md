@@ -12,6 +12,8 @@ Epic: pyautogalaxy-profile-tests-parametrise
 Phase: 1
 Witness: `check_ledger.py compare <start-commit ledger> <branch ledger>` reports 0 comparison, plain-assert and call atoms lost and 0 tolerances loosened; per-module test counts for `test_autogalaxy/profiles/light/` before and after; full `test_autogalaxy` suite passes; `git diff --stat` shows only files under `test_autogalaxy/profiles/light/`; `test_profile_identity.py` and `files/profile_identity.json` byte-identical.
 Lane: any
+Issued: 2026-11-30
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800
 
 Slice 1 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md`. Read its "What must not change", "The witness" and "Style" sections first; the plan and style were approved on 2026-11-30 and are closed. This slice changes no source under `autogalaxy/` and no test outside `test_autogalaxy/profiles/light/`.
 
