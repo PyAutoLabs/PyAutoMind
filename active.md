@@ -144,7 +144,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/615
 - issued: 2026-11-30
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/616
 - location: cloud session, detached Mind worktree (branch pushed as claude/maintenance-scope-round-2-2lh8mu)
 - repos:
   - PyAutoMind: claude/maintenance-scope-round-2-2lh8mu
