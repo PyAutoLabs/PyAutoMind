@@ -1616,7 +1616,7 @@ Use the start-dev skill. active/maintenance_m7b_smoke_warnings_capture.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m7d_noise_source.md">Maintenance M7d: a Brain <code>noise</code> source for CLI-noise findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/784">issue #784</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m7d_noise_source.md">Maintenance M7d: a Brain <code>noise</code> source for CLI-noise findings</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/784">issue #784</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/786">PyAutoBrain#786</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m7d_noise_source.md
