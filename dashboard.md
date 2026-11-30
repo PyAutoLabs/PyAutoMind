@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 313 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1742,7 +1742,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 236 · local-dev 32 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1793,7 +1793,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 44</summary>
+<summary><b>feature</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1887,6 +1887,14 @@ Use the start-dev skill. draft/feature/autolens/positionslh_should_warn_when_the
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/brain_board_follow_ups.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/watcher_closes_a_shift_early_while_a.md">Watcher closes a shift early while a named task waits only…</a> — pyautobrain · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/watcher_closes_a_shift_early_while_a.md
 ```
 
 </details>
@@ -2015,6 +2023,14 @@ Use the start-dev skill. draft/feature/autolens_workspace/oversampled_psf_datase
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/workspace_examples_simulate_cdm_subhalos_and_lin.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_noise_source_files_judge_drafts_for.md">Maintenance noise source files judge drafts for intentional log lines</a> — pyautobrain · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/maintenance_noise_source_files_judge_drafts_for.md
 ```
 
 </details>
@@ -2150,7 +2166,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 48</summary>
+<summary><b>bug</b> — 50</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2292,6 +2308,14 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 ```
 Use the start-dev skill. draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/maintenance_brief_names_a_task_whose_repo.md">Maintenance brief names a task whose repo is claimed, so it never…</a> — pyautobrain · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/maintenance_brief_names_a_task_whose_repo.md
 ```
 
 </details>
@@ -2456,6 +2480,14 @@ Use the start-dev skill. draft/bug/autolens/deflections_simulator_no_psf_padding
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/pyautobrain/ci_verdict_reports_green_on_an_already.md">ci-verdict reports GREEN on an already-merged PR</a> — pyautobrain · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/ci_verdict_reports_green_on_an_already.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> — pyautoheart · small · supervised · low</summary>
 
 ```
@@ -2539,7 +2571,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 29</summary>
+<summary><b>research</b> — 30</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2753,6 +2785,14 @@ Use the start-dev skill. draft/research/autoarray/primary_beam_matern_coefficien
 
 ```
 Use the start-dev skill. draft/research/graphical_ep/transformed_message_declares_support.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautobrain/every_maintenance_launch_needs_a_heart_ack.md">Every maintenance launch needs a heart-ack for the same STALE release reason</a> — pyautobrain · medium · safe · low</summary>
+
+```
+Use the start-dev skill. draft/research/pyautobrain/every_maintenance_launch_needs_a_heart_ack.md
 ```
 
 </details>
