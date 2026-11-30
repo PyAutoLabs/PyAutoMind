@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` passes with the gol
 Review-minutes: 5
 Lane: any
 Filed: 2026-11-30
+Issued: 2026-11-30
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798
 
 Slice 7, the last, of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`: parts E and F. The human asked for it directly after slice 6 merged ("Prm and continue"), so the plan below was filed with the work.
 
