@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md">Profiles declare-once, slice 4: radial functions written once</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791">issue #791</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md">Profiles declare-once, slice 4: radial functions written once</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791">issue #791</a> — issued 2026-11-30 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792">PyAutoGalaxy#792</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md
@@ -3534,6 +3534,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#792](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792) — `active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
