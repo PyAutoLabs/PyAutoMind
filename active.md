@@ -132,10 +132,16 @@
 - issued: 2026-11-30
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s4-radial
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s4_radial_functions.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
 - decision: D1 ruled 2026-11-30 — keep exact (numeric witness 0)
+- commit: PyAutoGalaxy e67174e4 on feature/profiles-declare-once-s4-radial
+- validation: identity golden unchanged; numeric compare 0 (NumPy+JAX) vs baseline on ae21baef; main-vs-branch sweep 336 arrays bit-identical; full test_autogalaxy 2528 passed, 11 skipped; PyAutoLens 1161 passed against branch; Heart dev-ship GREEN; public-names: radial.* added (intended)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
+- found: lp.Sersic().elliptical_effective_radius NameError (xp undefined); mp.SersicGradient.decompose_convergence_via_mge calls a missing _decompose_convergence_via_mge — not fixed (behaviour-changing)
+- next: human /prm on #792 (judge), then slice 5 (MGE/CSE interface, judge)
 - tier: judge — merge mode: human /prm
