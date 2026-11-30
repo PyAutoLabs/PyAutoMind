@@ -1603,7 +1603,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b building, PyAutoBrain#782) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoDNA/pull/10">PyAutoDNA#10</a></summary>
+<details><summary>📋 <a href="active/maintenance_m5_dependency_cap_drift_findings.md">Maintenance M5: dependency-cap drift as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoDNA/issues/9">issue #9</a> — issued 2026-11-29 — library-shipped, awaiting-merge (M5a merged PyAutoDNA#10 as 7432d73; M5b PR PyAutoBrain#783 awaiting human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoDNA/pull/10">PyAutoDNA#10</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md
