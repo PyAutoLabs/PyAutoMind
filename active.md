@@ -132,10 +132,15 @@
 - issued: 2026-11-30
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s5-mge-cse
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s5_mge_and_cse_interface.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
 - decision: D2 ruled 2026-11-30 — pass xp (CSE convergence wrapper)
+- commit: PyAutoGalaxy c6fd7cc5 on feature/profiles-declare-once-s5-mge-cse
+- validation: identity golden unchanged; numeric compare 0 (NumPy+JAX) vs baseline on 8c61dac4; main-vs-branch MGE/CSE sweep 512 common entries bit-identical except 20 JAX Sersic-family CSE convergences (D2, <=7.6e-12 rel); full test_autogalaxy 2529 passed; PyAutoLens 1161 passed; Heart dev-ship GREEN; public-names: MGESpec, CSESpec added (intended)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794
+- next: human /prm on #794 (judge), then slice 6 (dark-matter parameterisations + units helper, judge)
 - tier: judge — merge mode: human /prm
