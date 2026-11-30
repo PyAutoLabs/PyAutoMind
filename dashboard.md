@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m6_stale_api_docs_findings.md">Maintenance M6: stale API docs as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/780">issue #780</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m6_stale_api_docs_findings.md">Maintenance M6: stale API docs as a finding</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/780">issue #780</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/781">PyAutoBrain#781</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m6_stale_api_docs_findings.md
