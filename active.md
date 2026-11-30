@@ -119,9 +119,14 @@
 - issued: 2026-11-30
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s7-sum-priors
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s7_profile_sum_and_prior_dedup.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
+- commit: PyAutoGalaxy b80606f4 on feature/profiles-declare-once-s7-sum-priors
+- validation: identity golden unchanged; 2846 prior resolutions identical (raw, incl. width_modifier/limits); numeric compare 0; full test_autogalaxy 2537 passed; PyAutoLens 1161 passed; Heart dev-ship GREEN; public-names: profile_sum.* added (intended)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799
+- next: human /prm on the PR; then the epic is complete (retire with status COMPLETE)
 - tier: glance — merge mode: human /prm (plan filed with the work, not pre-approved)
