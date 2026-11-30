@@ -118,7 +118,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/784
 - issued: 2026-11-30
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/786
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
