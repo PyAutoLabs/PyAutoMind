@@ -1613,7 +1613,7 @@ Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interfe
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the 300s cap; JIT…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/378">issue #378</a> — issued 2026-11-27 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the 300s cap; JIT…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/378">issue #378</a> — issued 2026-11-27 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/379">autolens_workspace_test#379</a></summary>
 
 ```
 Use the start-dev skill. active/maint_no_run_autolens_workspace_test_imaging_visualization_modelin.md
