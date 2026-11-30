@@ -1,3 +1,25 @@
+Merged PyAutoBrain#779 on 2026-11-30 (human `/prm`). This is the Brain half of slice M2 of the maintenance scope review (PyAutoBrain#769); issue PyAutoBrain#778. The Heart half is PyAutoHeart#384 (record `complete/2026/11/maintenance-remeasure-parked-scripts.md`).
+
+A parked SLOW census row could not reach `glance`. `_census_tier` forced `judge` whenever the reason said "times out", and an older path glanced rows with no dated measurement.
+
+Now `_census_tier` is **glance if and only if** the row is SLOW and `_fresh_pass(row, now)` holds:
+- `passed`;
+- `status` is `passed` when present;
+- `seconds` or `measured_s` and `cap_s` are numeric;
+- `seconds <= cap_s < 1800`;
+- `measured_at` is timezone-aware, at most 14 days old, at most 1 day in the future, and on a later day than the marker date.
+
+Anything else is `judge`, and NEEDS_FIX is never `glance`. `needs_ral_reason` still reads the reason, so a killed script is never one unattended run. The draft action removes the `no_run.yaml` line only, citing the row's `run_url`, and the PR's own smoke run must pass where it runs the script.
+
+Evidence:
+- **Tests:** suite 3126 passed. CI 2/2 GREEN at `a91b494`; merged as `dbbd0aa`.
+- **Review:** an independent Opus review found FINDINGS. The should-fix: the old path glanced neutral-reason rows with stale or undated evidence. It was fixed; the re-review was CLEAN, and its nits were done.
+
+Still open:
+- **Witness, live half:** after a dispatch of PyAutoHeart `no-run-retime.yml` (or the first Sunday run) and the next daily census, a row that now passes comes out `glance` in `batch maintain --dry-run`.
+
+## Original prompt
+
 # Maintenance M2b: a fresh structured pass makes a parked SLOW row glance
 
 Type: feature

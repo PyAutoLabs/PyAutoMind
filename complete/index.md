@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2500 records across 11 buckets.
+2502 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -360,6 +360,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-board-delta-digest](2026/11/maintenance-board-delta-digest.md)
 - [maintenance-brief](2026/11/maintenance-brief.md)
 - [maintenance-brief-excludes-restarts](2026/11/maintenance-brief-excludes-restarts.md)
+- [maintenance-census-fresh-pass](2026/11/maintenance-census-fresh-pass.md)
 - [maintenance-filing-housekeeping](2026/11/maintenance-filing-housekeeping.md)
 - [maintenance-finding-adapters](2026/11/maintenance-finding-adapters.md)
 - [maintenance-hygiene-timing-sources](2026/11/maintenance-hygiene-timing-sources.md)
@@ -369,6 +370,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
 - [maintenance-remeasure-parked-scripts](2026/11/maintenance-remeasure-parked-scripts.md)
 - [maintenance-slow-timing-findings](2026/11/maintenance-slow-timing-findings.md)
+- [maintenance-unit-warnings-capture](2026/11/maintenance-unit-warnings-capture.md)
 - [mass-profile-centres](2026/11/mass-profile-centres.md)
 - [mass-profile-centres-p3](2026/11/mass-profile-centres-p3.md)
 - [mass-profile-centres-p3b](2026/11/mass-profile-centres-p3b.md)

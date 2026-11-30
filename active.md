@@ -131,40 +131,12 @@
 - next: auto-merge on green (glance, Witness passed) via /prm, then slice 4 (radial functions; judge tier)
 - tier: glance — merge mode: auto-merge on green if the Witness passes
 
-## maintenance-census-fresh-pass
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/778
-- issued: 2026-11-29
-- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/779
-- location: cloud session checkout (no ~/Code worktree)
-- repos:
-  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/maintenance_m2b_census_fresh_pass_glance.md
-- summary: |
-    Brain half of M2 (plan approved 2026-11-29 with "do that fresh pass"). Heart half merged as PyAutoHeart#384.
-- tier: judge — effective level: supervised; merge mode: human /prm
-
-## maintenance-unit-warnings-capture
-- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/385
-- issued: 2026-11-29
-- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/386
-- location: cloud session checkout (no ~/Code worktree)
-- repos:
-  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
-- prompt: active/maintenance_m7a_unit_warnings_capture.md
-- summary: |
-    M7a of the CLI-noise plan (PyAutoHeart#380). Plan approved 2026-11-29.
-- tier: judge — effective level: supervised; merge mode: human /prm
-
 ## maintenance-dependency-cap-drift
 - issue: https://github.com/PyAutoLabs/PyAutoDNA/issues/9
 - issued: 2026-11-29
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-shipped, awaiting-merge (M5a human /prm; M5b pending on PyAutoBrain after M6)
-- library-pr: https://github.com/PyAutoLabs/PyAutoDNA/pull/10
+- status: library-dev (M5a merged PyAutoDNA#10 as 7432d73 on 2026-11-30; M5b on PyAutoBrain after M6)
+- library-pr: https://github.com/PyAutoLabs/PyAutoDNA/pull/10 (merged)
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoDNA: claude/maintenance-scope-round-2-2lh8mu

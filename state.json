@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 15 in flight",
-  "updated": "2026-11-29T23:35:44Z",
+  "headline": "RED \u2014 23 picks \u00b7 13 in flight",
+  "updated": "2026-11-30T08:45:05Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,24 +49,6 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance M2b: a fresh structured pass makes a parked SLOW row glance \u2014 library-shipped, awaiting-merge (human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/779",
-      "prompt": "Use the start-dev skill. active/maintenance_m2b_census_fresh_pass_glance.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance M5: dependency-cap drift as a finding \u2014 library-shipped, awaiting-merge (M5a human /prm; M5b pending on PyAutoBrain after M6)",
-      "url": "https://github.com/PyAutoLabs/PyAutoDNA/pull/10",
-      "prompt": "Use the start-dev skill. active/maintenance_m5_dependency_cap_drift_findings.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance M7a: capture warnings in the library unit runs \u2014 library-shipped, awaiting-merge (human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/386",
-      "prompt": "Use the start-dev skill. active/maintenance_m7a_unit_warnings_capture.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +108,24 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#790 \u2014 Profiles declare-once, slice 3: Sph and fixed-parameter constructors",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790",
       "prompt": null
     }
   ]
