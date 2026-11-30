@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 14 |
@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -55,11 +55,9 @@ _LIVE · 0 in progress_
 - Q44 — `blas_thread_oversubscription_multiprocess_searches` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 3 days)
 - Q45 — `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 3 days)
 
-**Shift** (2026-11-30-pm — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 1 finished · tokens 172876 of 5000000 (cache-read 3695273) · review-at 2026-11-30T20:00Z (as of 2026-11-30T18:21:46Z) · [shift issue #617](https://github.com/PyAutoLabs/PyAutoMind/issues/617#issuecomment-7287460131)
-
-_(nothing to review yet)_
+_(last shift 2026-11-30-pm — closed, nothing to review · [shift issue #617](https://github.com/PyAutoLabs/PyAutoMind/issues/617))_
 
 ## Start here
 
