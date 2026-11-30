@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pull_all_main_nested_repos.md">pull_all_main.sh misses repos nested in family folders</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/788">issue #788</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/pull_all_main_nested_repos.md">pull_all_main.sh misses repos nested in family folders</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/788">issue #788</a> — issued 2026-11-30 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/789">PyAutoBrain#789</a></summary>
 
 ```
 Use the start-dev skill. active/pull_all_main_nested_repos.md

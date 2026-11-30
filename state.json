@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-11-30T17:20:17Z",
+  "updated": "2026-11-30T17:30:07Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Maintenance: LaTeX eaten by string escapes in autolens_workspace/scripts/interferometer/features/pixeli \u2014 workspace-shipped, awaiting-merge (glance: close-out runs the Witness and merges on green)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/726",
       "prompt": "Use the start-dev skill. active/maint_escapes_autolens_workspace_scripts_interferometer_features_p.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "pull_all_main.sh misses repos nested in family folders \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/789",
+      "prompt": "Use the start-dev skill. active/pull_all_main_nested_repos.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#781 \u2014 jax-trace-mass-profiles",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781",
       "prompt": null
     }
   ]
