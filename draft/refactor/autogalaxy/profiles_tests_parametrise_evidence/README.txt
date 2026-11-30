@@ -145,4 +145,22 @@ check_ledger.py, e.g.:
   GALAXY=<slice worktree>           LEDGERS=<scratch dir> ./run_full.sh after plugin
   python check_ledger.py compare <scratch dir>/before <scratch dir>/after
 
-The c56da9ae baseline is kept on the laptop at Science/scratch/profile_tests_parametrise/baseline_c56da9ae/.
+The c56da9ae baseline is kept on the laptop at Science/scratch/profile_tests_parametrise/baseline_c56da9ae_v2/.
+
+Version 2 (2026-11-30, after slice 1's first witness run)
+--------------------------------------------------------
+Three changes, LEDGER_VERSION = 2 (written to meta.json; compare refuses ledgers of different
+versions, exit 2):
+1. Fresh assertion rewriting. pytest caches rewritten test modules as .pyc keyed only on source
+   mtime/size, not on enable_assertion_pass_hook, so a module last imported by a plain run never
+   called pytest_assertion_pass. v1 ledgers were therefore incomplete in a checkout-dependent way
+   (v2 records 34 more comparison passes and 1 more plain atom on the same code). With the ledger
+   on, the plugin now reads and writes no rewritten .pyc.
+2. The test checkout's rootdir is replaced by <ROOT> in plain atoms (the plot tests assert on
+   absolute output paths, which differ between the canonical checkout and a task worktree).
+3. time.time()-like values (10 integer digits plus decimals) become <epoch>, so the timing assert
+   in mass/stellar/test_gaussian.py is stable.
+Controls re-run with v2 at c56da9ae: two full runs (PYTHONHASHSEED 1 and 2), canonical checkout,
+compare both ways 0 lost / 0 new on all ledgers; 1792 passed / 4 skipped (controls/v2/). The
+negative control ran on v1; v2 changes only plain-assert normalisation and adds the version check.
+Baseline atoms (v2): comparisons 19,807 (multiset 45,504), plain asserts 438 (1,938), calls 4,668 (5,372).

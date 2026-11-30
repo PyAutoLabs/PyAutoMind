@@ -1,0 +1,100 @@
+before: <ledgers>/before2
+after:  <ledgers>/before1
+
+== comparisons: atoms before 19807 (multiset 45504, 25697 exact duplicates collapsed), after 19807 (multiset 45504, 25697 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== plain_asserts: atoms before 438 (multiset 1938, 1500 exact duplicates collapsed), after 438 (multiset 1938, 1500 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== calls: atoms before 4668 (multiset 5372, 704 exact duplicates collapsed), after 4668 (multiset 5372, 704 collapsed)
+   lost 0, loosened 0, tightened (ok) 0, new after 0
+
+== per-module tests (collected/passed/skipped/failed) before -> after
+   test_autogalaxy/profiles/light/linear/test_abstract.py: 21/21/0/0 -> 21/21/0/0
+   test_autogalaxy/profiles/light/linear/test_gaussian_multipole.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/light/linear/test_sersic_multipole.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/light/shapelets/test_cartesian.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/light/shapelets/test_exponential.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/light/shapelets/test_polar.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/light/standard/test_abstract.py: 8/8/0/0 -> 8/8/0/0
+   test_autogalaxy/profiles/light/standard/test_chameleon.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/light/standard/test_dev_vaucouleurs.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/light/standard/test_eff.py: 6/6/0/0 -> 6/6/0/0
+   test_autogalaxy/profiles/light/standard/test_exponential.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/light/standard/test_gaussian.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/light/standard/test_gaussian_multipole.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/light/standard/test_moffat.py: 3/3/0/0 -> 3/3/0/0
+   test_autogalaxy/profiles/light/standard/test_point_source.py: 6/6/0/0 -> 6/6/0/0
+   test_autogalaxy/profiles/light/standard/test_sersic.py: 8/8/0/0 -> 8/8/0/0
+   test_autogalaxy/profiles/light/standard/test_sersic_core.py: 3/3/0/0 -> 3/3/0/0
+   test_autogalaxy/profiles/light/standard/test_sersic_multipole.py: 7/7/0/0 -> 7/7/0/0
+   test_autogalaxy/profiles/light/test_decorators.py: 6/6/0/0 -> 6/6/0/0
+   test_autogalaxy/profiles/light/test_snr.py: 2/2/0/0 -> 2/2/0/0
+   test_autogalaxy/profiles/mass/abstract/test_abstract.py: 20/20/0/0 -> 20/20/0/0
+   test_autogalaxy/profiles/mass/abstract/test_deflections_memo.py: 19/19/0/0 -> 19/19/0/0
+   test_autogalaxy/profiles/mass/abstract/test_mge.py: 28/28/0/0 -> 28/28/0/0
+   test_autogalaxy/profiles/mass/abstract/test_vmapped_deflections.py: 7/7/0/0 -> 7/7/0/0
+   test_autogalaxy/profiles/mass/dark/test_abstract.py: 26/26/0/0 -> 26/26/0/0
+   test_autogalaxy/profiles/mass/dark/test_cnfw.py: 3/3/0/0 -> 3/3/0/0
+   test_autogalaxy/profiles/mass/dark/test_gnfw.py: 33/33/0/0 -> 33/33/0/0
+   test_autogalaxy/profiles/mass/dark/test_gnfw_virial_mass_conc.py: 54/54/0/0 -> 54/54/0/0
+   test_autogalaxy/profiles/mass/dark/test_kaplinghat.py: 18/18/0/0 -> 18/18/0/0
+   test_autogalaxy/profiles/mass/dark/test_ludlow16.py: 10/10/0/0 -> 10/10/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw.py: 30/30/0/0 -> 30/30/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_mcr.py: 12/12/0/0 -> 12/12/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_scatter.py: 8/8/0/0 -> 8/8/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_truncated.py: 51/51/0/0 -> 51/51/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_truncated_mcr.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_truncated_mcr_scatter.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_truncated_scale_radius.py: 9/9/0/0 -> 9/9/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_truncated_small_radius.py: 10/10/0/0 -> 10/10/0/0
+   test_autogalaxy/profiles/mass/dark/test_nfw_virial_mass_conc.py: 2/2/0/0 -> 2/2/0/0
+   test_autogalaxy/profiles/mass/dark/test_yang24.py: 18/18/0/0 -> 18/18/0/0
+   test_autogalaxy/profiles/mass/input/test_gaussian_random_field.py: 3/3/0/0 -> 3/3/0/0
+   test_autogalaxy/profiles/mass/input/test_input_deflections.py: 3/3/0/0 -> 3/3/0/0
+   test_autogalaxy/profiles/mass/input/test_input_potential.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/mass/point/test_point.py: 6/6/0/0 -> 6/6/0/0
+   test_autogalaxy/profiles/mass/point/test_smbh.py: 1/1/0/0 -> 1/1/0/0
+   test_autogalaxy/profiles/mass/point/test_smbh_binary.py: 13/13/0/0 -> 13/13/0/0
+   test_autogalaxy/profiles/mass/sheets/test_external_potential.py: 14/14/0/0 -> 14/14/0/0
+   test_autogalaxy/profiles/mass/sheets/test_external_shear.py: 8/8/0/0 -> 8/8/0/0
+   test_autogalaxy/profiles/mass/sheets/test_mass_sheet.py: 9/9/0/0 -> 9/9/0/0
+   test_autogalaxy/profiles/mass/stellar/test_chameleon.py: 15/15/0/0 -> 15/15/0/0
+   test_autogalaxy/profiles/mass/stellar/test_dev_vaucouleurs.py: 10/10/0/0 -> 10/10/0/0
+   test_autogalaxy/profiles/mass/stellar/test_exponential.py: 10/10/0/0 -> 10/10/0/0
+   test_autogalaxy/profiles/mass/stellar/test_gaussian.py: 23/23/0/0 -> 23/23/0/0
+   test_autogalaxy/profiles/mass/stellar/test_gaussian_gradient.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/mass/stellar/test_sersic.py: 16/16/0/0 -> 16/16/0/0
+   test_autogalaxy/profiles/mass/stellar/test_sersic_core.py: 7/7/0/0 -> 7/7/0/0
+   test_autogalaxy/profiles/mass/stellar/test_sersic_cse_accuracy.py: 19/19/0/0 -> 19/19/0/0
+   test_autogalaxy/profiles/mass/stellar/test_sersic_gradient.py: 18/18/0/0 -> 18/18/0/0
+   test_autogalaxy/profiles/mass/test_centre_accuracy.py: 81/81/0/0 -> 81/81/0/0
+   test_autogalaxy/profiles/mass/test_centre_behaviour.py: 415/411/4/0 -> 415/411/4/0
+   test_autogalaxy/profiles/mass/test_scaling_relations.py: 6/6/0/0 -> 6/6/0/0
+   test_autogalaxy/profiles/mass/test_transform_rotate_back.py: 12/12/0/0 -> 12/12/0/0
+   test_autogalaxy/profiles/mass/total/test_dual_pseudo_isothermal_mass.py: 24/24/0/0 -> 24/24/0/0
+   test_autogalaxy/profiles/mass/total/test_dual_pseudo_isothermal_potential.py: 11/11/0/0 -> 11/11/0/0
+   test_autogalaxy/profiles/mass/total/test_isothermal.py: 27/27/0/0 -> 27/27/0/0
+   test_autogalaxy/profiles/mass/total/test_isothermal_cored.py: 19/19/0/0 -> 19/19/0/0
+   test_autogalaxy/profiles/mass/total/test_power_law.py: 19/19/0/0 -> 19/19/0/0
+   test_autogalaxy/profiles/mass/total/test_power_law_broken.py: 15/15/0/0 -> 15/15/0/0
+   test_autogalaxy/profiles/mass/total/test_power_law_cored.py: 27/27/0/0 -> 27/27/0/0
+   test_autogalaxy/profiles/mass/total/test_power_law_intermediate.py: 5/5/0/0 -> 5/5/0/0
+   test_autogalaxy/profiles/mass/total/test_power_law_multipole.py: 13/13/0/0 -> 13/13/0/0
+   test_autogalaxy/profiles/plot/test_basis_plotters.py: 1/1/0/0 -> 1/1/0/0
+   test_autogalaxy/profiles/plot/test_light_profile_plotters.py: 1/1/0/0 -> 1/1/0/0
+   test_autogalaxy/profiles/plot/test_mass_profile_plotters.py: 1/1/0/0 -> 1/1/0/0
+   test_autogalaxy/profiles/test_basis.py: 17/17/0/0 -> 17/17/0/0
+   test_autogalaxy/profiles/test_derive.py: 124/124/0/0 -> 124/124/0/0
+   test_autogalaxy/profiles/test_dict.py: 2/2/0/0 -> 2/2/0/0
+   test_autogalaxy/profiles/test_geometry_profiles.py: 19/19/0/0 -> 19/19/0/0
+   test_autogalaxy/profiles/test_light_and_mass_profiles.py: 27/27/0/0 -> 27/27/0/0
+   test_autogalaxy/profiles/test_model_constraint.py: 22/22/0/0 -> 22/22/0/0
+   test_autogalaxy/profiles/test_model_figure_semantics.py: 12/12/0/0 -> 12/12/0/0
+   test_autogalaxy/profiles/test_point_sources.py: 4/4/0/0 -> 4/4/0/0
+   test_autogalaxy/profiles/test_profile_identity.py: 185/185/0/0 -> 185/185/0/0
+   test_autogalaxy/profiles/test_validate.py: 41/41/0/0 -> 41/41/0/0
+   TOTAL: collected 1796 -> 1796, passed 1792 -> 1792, skipped 4 -> 4, failed 0 -> 0
+
+RESULT: PASS (0 lost, 0 loosened)

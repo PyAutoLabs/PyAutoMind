@@ -419,6 +419,10 @@ _FLOAT = re.compile(r"(?<![\w.])[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?(?![
 _NUMPY_FN = re.compile(r"<function (allclose|isclose|array_equal|assert_allclose|assert_array_equal|assert_array_almost_equal)\b")
 
 
+LEDGER_VERSION = 2  # bump whenever an atom's normalisation changes; compare refuses a mix
+_ROOT = {"path": None}  # the test checkout's rootdir, replaced by <ROOT> in plain atoms
+_EPOCH = re.compile(r"^[-+]?\d{10}\.\d+$")  # time.time() values: masked so timing asserts are stable
+
 _TRUNC_ADDR = re.compile(r"(?<=\.\.\.)[0-9a-fA-F]{6,}(?=>)")
 
 
@@ -430,6 +434,8 @@ def _norm_text(s):
         t = m.group(0)
         if re.fullmatch(r"[-+]?\d+", t):
             return t
+        if _EPOCH.match(t):
+            return "<epoch>"
         try:
             return _fmt_scalar(float(t))
         except Exception:
@@ -622,6 +628,13 @@ def pytest_configure(config):
     if not out:
         return
     config._check_ledger_dir = out
+    _ROOT["path"] = str(config.rootpath)
+    # pytest caches rewritten test modules as .pyc keyed on source mtime/size only, not on
+    # enable_assertion_pass_hook, so a module last imported by a plain run would never call
+    # pytest_assertion_pass. Read and write no rewritten .pyc while the ledger is on.
+    import _pytest.assertion.rewrite as _rw
+    _rw._read_pyc = lambda *a, **k: None
+    _rw._write_pyc = lambda *a, **k: True
     import numpy
     import _pytest
     roots = [numpy, _pytest]
@@ -692,6 +705,8 @@ def pytest_assertion_pass(item, lineno, orig, expl):
     if not _ENABLED["on"]:
         return
     try:
+        if _ROOT["path"]:
+            expl = expl.replace(_ROOT["path"], "<ROOT>")
         atom, why = _plain_atom(expl)
         if atom is None:
             _UNRECORDABLE["plain_" + (why or "empty")] += 1
@@ -723,7 +738,7 @@ def pytest_unconfigure(config):
         "per_module": {m: dict(c) for m, c in sorted(per_module.items())},
         "outcomes": dict(sorted(_TESTS["outcomes"].items())),
     })
-    meta = {"unrecordable": dict(_UNRECORDABLE), "wrapped_methods": _WRAPPED["n"],
+    meta = {"ledger_version": LEDGER_VERSION, "unrecordable": dict(_UNRECORDABLE), "wrapped_methods": _WRAPPED["n"],
             "python": sys.version.split()[0], "args": list(config.args)}
     for m in ["numpy", "jax", "pytest", "autogalaxy", "autoarray"]:
         mod = sys.modules.get(m)
@@ -782,6 +797,16 @@ def _split(atom):
 def compare(before, after, max_show=200):
     failed = False
     print(f"before: {before}\nafter:  {after}\n")
+    vers = []
+    for d in (before, after):
+        try:
+            with open(os.path.join(d, "meta.json")) as f:
+                vers.append(json.load(f).get("ledger_version", 1))
+        except OSError:
+            vers.append(None)
+    if vers[0] != vers[1] or vers[0] != LEDGER_VERSION:
+        print(f"RESULT: REFUSED - ledger versions before={vers[0]} after={vers[1]}, tool={LEDGER_VERSION}; retake both with this check_ledger.py")
+        return 2
     for k in ["comparisons", "plain_asserts", "calls"]:
         b, a = _load(before, k), _load(after, k)
         nb_mult = sum(n for n, _ in b.values())
