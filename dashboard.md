@@ -1608,7 +1608,7 @@ Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_m7b_smoke_warnings_capture.md">Maintenance M7b: capture warnings in the workspace smoke runs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/344">issue #344</a> — issued 2026-11-30 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_m7b_smoke_warnings_capture.md">Maintenance M7b: capture warnings in the workspace smoke runs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/344">issue #344</a> — issued 2026-11-30 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/345">PyAutoHands#345</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_m7b_smoke_warnings_capture.md
