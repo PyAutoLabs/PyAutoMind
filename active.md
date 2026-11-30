@@ -131,7 +131,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/344
 - issued: 2026-11-30
 - session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/345
 - location: cloud session checkout (no ~/Code worktree)
 - repos:
   - PyAutoHands: claude/maintenance-scope-round-2-2lh8mu
@@ -153,3 +154,16 @@
 - summary: |
     Auto batch of 2026-11-30. Declared glance; held for human /prm in this batch.
 - tier: glance — effective level: supervised; merge mode: human /prm (held)
+
+## heart-noise-followups
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/389
+- issued: 2026-11-30
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/390
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoHeart: claude/maintenance-scope-round-2-2lh8mu
+- summary: |
+    Auto batch 2026-11-30: cli_noise_clean reads the board noise block; workspace discard steps drop committed cli_noise.json / retime_skips.json. No prompt file (issue-only follow-up).
+- tier: judge — effective level: supervised; merge mode: human /prm
