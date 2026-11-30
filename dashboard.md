@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 27 |
+| [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -61,7 +61,7 @@ _(last shift 2026-11-29-pm — closed, nothing to review · [shift issue #614](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
+**Highest priority** (filed as `high`) — showing 12 of 17
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -1464,14 +1464,6 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 </details>
 
-<details><summary>📋 <b>PyAutoGalaxy profiles — declare each profile once and derive its variants (linear, operated, SNR, Sph, light-and-mass), one radial function per shape, one MGE/CSE interface, dark-matter parameterisations, with class paths, signatures, priors and model identifiers unchanged</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md</code> — COMPLETE 2026-11-30 — all eight slices merged in PyAutoGalaxy: s0 pin #784, s1 derivation helper + light variants #786, s2…</summary>
-
-```
-Continue the 'PyAutoGalaxy profiles — declare each profile once and derive its variants (linear, operated, SNR, Sph, light-and-mass), one radial function per shape, one MGE/CSE interface, dark-matter parameterisations, with class paths, signatures, priors and model identifiers unchanged' epic. Its canonical state lives in draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: eight slices from the ledger's `## Slices`, one PyAutoGalaxy PR each, in order: 0 pin (identity golden test) → 1 derivation helper + light variants → 2 light-and-mass profiles → 3 Sph/fixed-parameter constructors → 4 radial functions → 5 MGE/CSE interface → 6 dark-matter parameterisations + units helper → 7 sum over a profile list + prior-config de-duplication. Each slice's child prompt (`Epic:`/`Phase:` header) is filed when the one before it merges, with the baselines retaken at that commit. Tiers: 0 judge; 1–3 and 7 glance; 4–6 judge. `batch slice` refused the 8-way cut (2–4 children cap) and misread tiers 4–6, so children are written by hand. Slices 4–5 land before stars-gnfw-lens-model-in-the-mass slice 1; slice 6 immediately before its slices 1 and 3. Design and the four 2026-11-29 decisions are closed.
-```
-
-</details>
-
 <details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
@@ -1726,7 +1718,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
+Lanes: any 233 · ral 28 · local-dev 25 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3130,15 +3122,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 12</summary>
-
-<details><summary>📋 <a href="draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md">PyAutoGalaxy profiles: declare each profile once, derive its variants</a> — autogalaxy · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md
-```
-
-</details>
+<summary><b>refactor</b> — 11</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
