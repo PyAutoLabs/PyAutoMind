@@ -119,10 +119,15 @@
 - issued: 2026-11-30
 - session: Claude Code remote (https://claude.ai/code/session_016nhQ8MKv32GLaxLF2aste1)
 - location: remote session clone /home/user/PyAutoGalaxy (no task worktree)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - repos:
   - PyAutoGalaxy: feature/profiles-declare-once-s6-dark
 - prompt: active/pyautogalaxy_profiles_declare_each_profile_once_s6_dark_matter_parameterisations.md
 - epic: pyautogalaxy-profiles-declare-each-profile-once
 - decision: D3 ruled 2026-11-30 — pattern for the 8 uniform MCR classes + units helper everywhere
+- commit: PyAutoGalaxy 07141bf6 on feature/profiles-declare-once-s6-dark
+- validation: identity golden unchanged; main-vs-branch sweep of 21 dark classes: identical repr/__dict__ (keys, order, types, values), cosmology outputs and bit-identical lensing quantities NumPy+JAX; numeric compare 0; full test_autogalaxy 2537 passed; PyAutoLens 1161 passed; Heart dev-ship GREEN; public-names: mcr_util.lensing_units_from added (intended)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797
+- next: human /prm on the PR (judge), then slice 7 (sum over a profile list + prior-config de-duplication, glance)
 - tier: judge — merge mode: human /prm
