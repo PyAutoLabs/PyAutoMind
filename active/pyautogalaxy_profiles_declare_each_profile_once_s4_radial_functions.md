@@ -15,6 +15,8 @@ Witness: `test_autogalaxy/profiles/test_profile_identity.py` passes with the gol
 Review-minutes: 14
 Lane: any
 Filed: 2026-11-30
+Issued: 2026-11-30
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791
 
 Slice 4 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_declare_each_profile_once.md`, part B. Read part B and "How the planned work fits → New ways to do stars" first.
 
@@ -44,13 +46,13 @@ Slice 4 of the epic ledger `draft/refactor/autogalaxy/pyautogalaxy_profiles_decl
 4. Delete the unused duplicate on `AbstractSersic` if nothing calls it (check PyAutoLens and the workspaces by search first).
 5. Run the numeric witness before and after; report the line counts.
 
-## Decision needed (human)
+## Decision (ruled by the human, 2026-11-30)
 
 D1. **Call sites that cannot be both shared and exact:**
 - the cored-Sérsic mass `convergence_func`, which is a different algebraic form of the same profile;
 - the stellar Sérsic and gradient `convergence_func`, where `M * (I * f)` differs from the CSE path's `(M * I) * f`.
 
-Choose either:
+**Ruled: (a) keep them exact.**
 - **(a) keep them exact.** They stay as written, with a comment pointing to the shared function. A third copy of the cored form remains, and the amplitude is "one method" only for the CSE path.
 - **(b) unify them** onto the shared function and the single amplitude, stating the measured differences (expected ≤ a few ulp) in the PR.
 
