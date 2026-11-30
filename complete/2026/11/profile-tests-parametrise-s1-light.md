@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/801
+- epic: pyautogalaxy-profile-tests-parametrise (slice 1 of 7)
+- summary: `test_autogalaxy/profiles/light/` parametrised in the compact one-line-row style (maintainer ruling 2026-11-30): a table is a list of plain tuples, one case per line, a `# column, ...` comment and readable `ids=[...]`; tables with a row over 88 characters sit inside `# fmt: off` / `# fmt: on`. 110 → 75 test functions, 2,007 → 1,797 lines, 115 collected tests unchanged in all 20 modules. `light/linear/`, `sersic_core`, the multipole modules and `point_source` left unchanged on purpose. No exact duplicates found. Test-only; merged as e4f70a84.
+- witness: check_ledger v2 (evidence folder) before at c56da9ae vs cea58000: comparisons 19,807, plain asserts 438, calls 4,668 atoms on both sides, 0 lost / 0 loosened / 0 new; collected/passed/skipped 1796/1792/4 both sides; full test_autogalaxy 2553 passed, 4 skipped; identity golden unchanged; Heart GREEN; CI 3.12, 3.13, nojax green.
+- traps: black spreads each `pytest.param(...)` over six lines, which ate the first pass's saving (2,007 → 1,966); compact rows fixed it. check_ledger v1 missed plain asserts in modules pytest had cached as .pyc from a plain run (the cache ignores enable_assertion_pass_hook); v2 forces fresh rewriting, maps the checkout root to <ROOT> and masks epoch timestamps. Points kept as the same grids: evaluating a point inside a bigger grid can move the 12th digit and show as lost.
+
+## Original prompt
+
 # Profile tests parametrise, slice 1: light
 
 Type: refactor

@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/788
+- completed: 2026-11-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/789
+- summary: `bin/pull_all_main.sh` only acted on `$PYAUTO_ROOT/*/.git`, so on the developer box (repos under organs/, galaxy/, lens/, ...) it found almost nothing. It now iterates `agents/_repo_paths.py list --declared` (new: body-map repos that are checked out, manifest order; every checkout plus a stderr warning when repos.yaml is absent), keeps its safety behaviour (dataset/ noise discarded, dirty repos skipped, main/master, --ff-only, never reset or clean) and ends with skipped / failed / not-in-the-body-map lines. `bin/_repo_paths.sh` gains `pyauto_repo_list_declared`. Merged as 6b96aacb.
+- witness: tests/test_repo_paths.py 24 passed (3 new: same declared set flat and grouped; undeclared and missing checkouts left out; no manifest falls back with a warning); full Brain suite 3247 passed, 1 skipped; end-to-end on throwaway flat and grouped workspaces (behind repo fast-forwarded, dirty repo skipped, undeclared scratch clone left on its feature branch); real laptop run visited 51/51 body-map repos, skipped the dirty shared PyAutoMind, reported .github, lens/COWLS_COSMOS_Web_Lens_Survey and tmp/pyautofit-budget-cleanup as left alone. Heart GREEN; CI pytest 3.12 and 3.13 green.
+- traps: the shared Mind checkout is often dirty, so the script skips it; pull it by hand once it is clean.
+
+## Original prompt
+
 # pull_all_main.sh misses repos nested in family folders
 
 Type: bug

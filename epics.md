@@ -150,5 +150,5 @@ epic, never picked standalone.
 ## pyautogalaxy-profile-tests-parametrise
 - title: PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard
 - ledger: draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md
-- status: slice 1 light PR PyAutoGalaxy#801 open (awaiting /prm) 2026-11-30; slice 0 witness done
+- status: slices 0-1 done 2026-11-30 (light merged PyAutoGalaxy#801); slice 2 mass/total next
 - notes: eight slices from the ledger's `## Slices`: 0 witness (Mind evidence only, no PR) → 1 light → 2 mass/total → 3 mass/stellar → 4 mass/dark NFW family → 5 mass/dark rest → 6 mass abstract/point/sheets/input → 7 top level (only if the baseline justifies it). Slices 1–7 touch disjoint files and can land in any order after 0; each is one PyAutoGalaxy PR, human /prm. Witness per slice: `check_ledger.py compare` 0 lost / 0 loosened, per-module counts, full suite, identity golden byte-identical. Follows epic pyautogalaxy-profiles-declare-each-profile-once (complete/archive/epics/).

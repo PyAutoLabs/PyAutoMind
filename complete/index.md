@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2517 records across 11 buckets.
+2519 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -449,6 +449,7 @@ markers; everything below GENERATED is rebuilt.
 - [pr504-sibling-guards](2026/11/pr504-sibling-guards.md)
 - [premise-lane-checks](2026/11/premise-lane-checks.md)
 - [procedure-lines-trim](2026/11/procedure-lines-trim.md) — PR is the tracking surface
+- [profile-tests-parametrise-s1-light](2026/11/profile-tests-parametrise-s1-light.md) — `test_autogalaxy/profiles/light/` parametrised in the compact one-line-row style (maintainer ruling 2026-11-30…
 - [profiles-declare-once-s0-pin](2026/11/profiles-declare-once-s0-pin.md) — Added `test_autogalaxy/profiles/test_profile_identity.py` and the golden file `test_autogalaxy/profiles/files/…
 - [profiles-declare-once-s1-derive](2026/11/profiles-declare-once-s1-derive.md) — Added the private derivation helper `autogalaxy/profiles/_derive.py` (`derived_init_from`, `Derivation`) and `…
 - [profiles-declare-once-s2-lmp](2026/11/profiles-declare-once-s2-lmp.md) — `light_and_mass_profiles.py` and `light_linear_and_mass_profiles.py` are now one declaration per class (1407 →…
@@ -460,6 +461,7 @@ markers; everything below GENERATED is rebuilt.
 - [prompt-sync-detached-push](2026/11/prompt-sync-detached-push.md)
 - [prompt-sync-explicit-paths](2026/11/prompt-sync-explicit-paths.md)
 - [pseudo-det-rebaseline](2026/11/pseudo-det-rebaseline.md)
+- [pull-all-main-nested](2026/11/pull-all-main-nested.md) — `bin/pull_all_main.sh` only acted on `$PYAUTO_ROOT/*/.git`, so on the developer box (repos under organs/, gala…
 - [pulse-xla-pointers-to-dna](2026/11/pulse-xla-pointers-to-dna.md)
 - [queue-by-chat](2026/11/queue-by-chat.md)
 - [queued-epics-drive-shifts](2026/11/queued-epics-drive-shifts.md)
