@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2507 records across 11 buckets.
+2511 records across 11 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -161,6 +161,7 @@ markers; everything below GENERATED is rebuilt.
 - [canonical-key-todo-sweep](2026/11/canonical-key-todo-sweep.md)
 - [chapter2-continuation](2026/11/chapter2-continuation.md) — All continuation scope merged: Tutorials 5 and 6, optional speed and runnable model_centred prior passing, sum…
 - [ci-verdict](2026/11/ci-verdict.md)
+- [close-out-carries-source-key](2026/11/close-out-carries-source-key.md)
 - [close-out-guard](2026/11/close-out-guard.md)
 - [cloud-validation-rehearsal-clock-skew](2026/11/cloud-validation-rehearsal-clock-skew.md)
 - [cluster-family-fit-figures](2026/11/cluster-family-fit-figures.md)
@@ -253,6 +254,7 @@ markers; everything below GENERATED is rebuilt.
 - [heart-dev-scope](2026/11/heart-dev-scope.md)
 - [heart-green-lane](2026/11/heart-green-lane.md)
 - [heart-health-rerun-stale-push](2026/11/heart-health-rerun-stale-push.md)
+- [heart-noise-followups](2026/11/heart-noise-followups.md)
 - [heart-report-only-red-no-ack](2026/11/heart-report-only-red-no-ack.md)
 - [heart-timing-rows-main-only](2026/11/heart-timing-rows-main-only.md)
 - [help-docstrings-history](2026/11/help-docstrings-history.md)
@@ -368,10 +370,12 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-judge-tasks-may-start](2026/11/maintenance-judge-tasks-may-start.md)
 - [maintenance-key-hygiene-modes](2026/11/maintenance-key-hygiene-modes.md)
 - [maintenance-noise-board-block](2026/11/maintenance-noise-board-block.md)
+- [maintenance-noise-source](2026/11/maintenance-noise-source.md)
 - [maintenance-out-of-tier-findings](2026/11/maintenance-out-of-tier-findings.md)
 - [maintenance-prompt-writer](2026/11/maintenance-prompt-writer.md)
 - [maintenance-remeasure-parked-scripts](2026/11/maintenance-remeasure-parked-scripts.md)
 - [maintenance-slow-timing-findings](2026/11/maintenance-slow-timing-findings.md)
+- [maintenance-smoke-warnings-capture](2026/11/maintenance-smoke-warnings-capture.md)
 - [maintenance-stale-api-docs](2026/11/maintenance-stale-api-docs.md)
 - [maintenance-unit-warnings-capture](2026/11/maintenance-unit-warnings-capture.md)
 - [mass-profile-centres](2026/11/mass-profile-centres.md)
