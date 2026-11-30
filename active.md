@@ -118,8 +118,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/788
 - issued: 2026-11-30
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/pull-all-main-nested
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/789
 - repos:
   - PyAutoBrain: feature/pull-all-main-nested
 - prompt: active/pull_all_main_nested_repos.md
