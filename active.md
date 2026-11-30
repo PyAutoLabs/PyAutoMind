@@ -144,3 +144,16 @@
 - summary: |
     Slice M5. Plan approved 2026-11-29 (exemption seed and library/organ scope approved). M5a (DNA caps.json) building; M5b (Brain hygiene deps reads it) follows M6 in the Brain queue.
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## maintenance-stale-api-docs
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/780
+- issued: 2026-11-30
+- session: claude-code remote (claude.ai/code session_016nhQ8P9CQaW7Hy1BGZEhwk)
+- status: library-dev
+- location: cloud session checkout (no ~/Code worktree)
+- repos:
+  - PyAutoBrain: claude/maintenance-scope-round-2-2lh8mu
+- prompt: active/maintenance_m6_stale_api_docs_findings.md
+- summary: |
+    Slice M6. Plan approved 2026-11-29: AST check of docs/api/*.rst entries, keyed docs: findings, tracked-files-only scan (laptop/cloud agree), glance while diff is docs/ only.
+- tier: judge — effective level: supervised; merge mode: human /prm
