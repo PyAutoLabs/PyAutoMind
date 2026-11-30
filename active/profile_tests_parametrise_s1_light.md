@@ -27,16 +27,18 @@ Measured repetition: in `light/standard`, 18 functions share one of 7 shapes onc
 
 ## Style (from the ledger, made concrete)
 
-Per module, the single-point image checks become one table:
+Per module, the single-point image checks become one table of compact one-line rows (maintainer ruling 2026-11-30, replacing `pytest.param`):
 
 ```python
+# kwargs, point, expected, rel
 @pytest.mark.parametrize(
     "kwargs, point, expected, rel",
     [
-        pytest.param(dict(intensity=1.0, sigma=1.0), (0.0, 1.0), 0.60653, 1e-2, id="sigma_1"),
-        pytest.param(dict(intensity=2.0, sigma=1.0), (0.0, 1.0), 2.0 * 0.60653, 1e-2, id="intensity_2_scales_linearly"),
+        (dict(intensity=1.0, sigma=1.0), (0.0, 1.0), 0.60653, 1e-2),
+        (dict(intensity=2.0, sigma=1.0), (0.0, 1.0), 2.0 * 0.60653, 1e-2),
         ...
     ],
+    ids=["sigma_1", "intensity_2_scales_linearly", ...],
 )
 def test__image_2d_from(kwargs, point, expected, rel):
     lp = ag.lp.Gaussian(centre=(0.0, 0.0), ell_comps=(0.0, 0.0), **kwargs)
@@ -44,6 +46,7 @@ def test__image_2d_from(kwargs, point, expected, rel):
     assert image == pytest.approx(expected, rel)
 ```
 
+- One case per line. If any row of a table is over 88 characters, wrap the table in `# fmt: off` / `# fmt: on` so black cannot spread it (black is not enforced in CI).
 - Keep each expected value and tolerance exactly as written today (`2.0 * 0.60653` stays an expression, not a pre-computed literal, so the reader sees the scaling claim).
 - Keep one module per source module; ids name the configuration.
 - Tests that are about one behaviour (decorators, the linear mechanism, SNR) stay as plain functions unless two or more are the same shape.
