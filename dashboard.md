@@ -3629,6 +3629,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#790](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790) — `complete/2026/11/profiles-declare-once-s3-fixed.md`
 - [PyAutoGalaxy#792](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792) — `complete/2026/11/profiles-declare-once-s4-radial.md`
 - [PyAutoGalaxy#794](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794) — `complete/2026/11/profiles-declare-once-s5-mge-cse.md`
+- [PyAutoGalaxy#797](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797) — `complete/2026/11/profiles-declare-once-s6-dark.md`
 - [PyAutoGalaxy#765](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765) — `complete/2026/11/remove-r6-sweep-pins.md`
 - [PyAutoGalaxy#779](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779) — `complete/2026/11/sersic-cse-qr.md`
 
