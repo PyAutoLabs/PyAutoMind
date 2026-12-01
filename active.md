@@ -105,7 +105,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/806
 - issued: 2026-12-01
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/807
 - worktree: ~/Code/PyAutoLabs-wt/profile-tests-parametrise-s4-mass-dark-nfw
 - repos:
   - PyAutoGalaxy: feature/profile-tests-parametrise-s4-mass-dark-nfw
