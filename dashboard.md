@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_tests_parametrise_s6_mass_abstract_point_sheets_input.md">Profile tests parametrise, slice 6: mass abstract, point, sheets, input</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/812">issue #812</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/profile_tests_parametrise_s6_mass_abstract_point_sheets_input.md">Profile tests parametrise, slice 6: mass abstract, point, sheets, input</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/812">issue #812</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/813">PyAutoGalaxy#813</a></summary>
 
 ```
 Use the start-dev skill. active/profile_tests_parametrise_s6_mass_abstract_point_sheets_input.md
