@@ -105,7 +105,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810
 - issued: 2026-12-01
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/811
 - worktree: ~/Code/PyAutoLabs-wt/coord-func-f-approx-fix
 - repos:
   - PyAutoGalaxy: feature/coord-func-f-approx-fix
