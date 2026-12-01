@@ -1488,7 +1488,7 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 </details>
 
-<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slices 0-2 done 2026-11-30 (light #801, mass/total #803 merged); slice 3 mass/stellar in progress (PyAutoGalaxy#804)</summary>
+<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slices 0-2 done 2026-11-30 (light #801, mass/total #803 merged); slice 3 mass/stellar PR PyAutoGalaxy#805 open (awaiting /prm)</summary>
 
 ```
 Continue the 'PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard' epic. Its canonical state lives in draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: eight slices from the ledger's `## Slices`: 0 witness (Mind evidence only, no PR) → 1 light → 2 mass/total → 3 mass/stellar → 4 mass/dark NFW family → 5 mass/dark rest → 6 mass abstract/point/sheets/input → 7 top level (only if the baseline justifies it). Slices 1–7 touch disjoint files and can land in any order after 0; each is one PyAutoGalaxy PR, human /prm. Witness per slice: `check_ledger.py compare` 0 lost / 0 loosened, per-module counts, full suite, identity golden byte-identical. Follows epic pyautogalaxy-profiles-declare-each-profile-once (complete/archive/epics/).
@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_tests_parametrise_s3_mass_stellar.md">Profile tests parametrise, slice 3: mass/stellar</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/804">issue #804</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/profile_tests_parametrise_s3_mass_stellar.md">Profile tests parametrise, slice 3: mass/stellar</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/804">issue #804</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/805">PyAutoGalaxy#805</a></summary>
 
 ```
 Use the start-dev skill. active/profile_tests_parametrise_s3_mass_stellar.md
