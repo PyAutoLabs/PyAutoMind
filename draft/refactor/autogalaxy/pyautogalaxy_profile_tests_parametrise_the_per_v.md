@@ -121,3 +121,23 @@ How the epic runs: this file is the ledger. Slice 0 (the witness) produces evide
 - 2026-12-01: the coord_func_f assert slice 5 found is fixed (PyAutoGalaxy#811, 520e1e54; record `complete/2026/12/coord-func-f-approx-fix.md`). Future slices' before ledgers start from main after it, so that assert's atoms are the corrected ones.
 - 2026-12-01: slice 6 (mass abstract/point/sheets/input) opened as PyAutoGalaxy#813 (ed231c9a): 15 modules 2,724 → 2,116 lines, 146 → 91 functions, 154 → 153 collected (one AST-identical duplicate in test_mge.py removed); seven modules changed, eight left (mechanism, single, class-based or no repetition); check_ledger v2 before at 520e1e54 vs branch 0 lost / 0 loosened / 0 new; full test_autogalaxy 2547 passed, 4 skipped; Heart GREEN; no bugs spotted. Awaiting human /prm.
 - 2026-12-01: slice 6 merged (PyAutoGalaxy#813, 5e532c7a); record `complete/2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md`. Running total after slices 1–6: about 2,320 lines and 252 functions removed from test_autogalaxy/profiles, every check kept (plus the separate coord_func_f fix #811). Next: decide slice 7 (top level) from its measured repetition.
+- 2026-12-01: **slice 7 not done (maintainer ruling, 2026-12-01: "Close the epic").** Measured at 5e532c7a: the eight top-level modules (2,046 lines, 121 functions) have only 5 functions in repeated shapes (2 tables) and 1 exact duplicate, all in `test_model_constraint.py` — about 30 lines, not worth a PR. **Epic COMPLETE.**
+
+## Outcome (2026-12-01)
+
+`test_autogalaxy/profiles` went from 18,013 to 15,691 lines (−2,322) and about 250 fewer test functions, with every check kept: `check_ledger.py` v2 reported 0 comparison, plain-assert and call atoms lost and 0 tolerances loosened on every slice, and each slice's start commit compared with the c56da9ae baseline stayed clean end to end. Ten exact duplicate tests were removed (collected 1,796 → 1,790).
+
+| Slice | Scope | PR | Lines | Functions |
+|---|---|---|---|---|
+| 0 | witness `check_ledger.py` (v1, then v2) + controls | — (Mind evidence) | | |
+| 1 | light | PyAutoGalaxy#801 | 2,007 → 1,797 | 110 → 75 |
+| 2 | mass/total | #803 | 2,315 → 1,747 | 135 → 68 |
+| 3 | mass/stellar | #805 | 2,167 → 1,703 | 98 → 56 |
+| 4 | mass/dark NFW family | #807 | 2,424 → 2,124 | 107 → 73 |
+| 5 | mass/dark rest | #809 | 1,938 → 1,766 | 79 → 60 |
+| 6 | mass abstract/point/sheets/input | #813 | 2,724 → 2,116 | 146 → 91 |
+| 7 | top level | not done (too little repetition) | | |
+
+Found on the way and fixed outside the epic: the `coord_func_f` assert with a 187% relative tolerance (PyAutoGalaxy#811; record `complete/2026/12/coord-func-f-approx-fix.md`).
+
+Lessons, kept in the slice records: compact one-line rows (black spreads `pytest.param`); pytest's rewritten-.pyc cache ignores `enable_assertion_pass_hook` (check_ledger v2 forces fresh rewriting); keep grids, paired asserts, assertion style and repr-visible test names unchanged; workers run tests in the foreground with progress lines (a resumed worker stalled for hours on a background run lost to a session restart); a bug found inside a slice is filed separately, never fixed in it.
