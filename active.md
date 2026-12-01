@@ -117,7 +117,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
 - issued: 2026-12-01
 - session: claude-code local (desktop Code tab), session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/793
 - worktree: ~/Code/PyAutoLabs-wt/maint-shift-rough-edges
 - repos:
   - PyAutoBrain: feature/maint-shift-rough-edges
@@ -131,7 +132,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/791
 - issued: 2026-12-01
 - session: claude-code local (desktop Code tab), session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/792
 - worktree: ~/Code/PyAutoLabs-wt/noise-expected-messages
 - repos:
   - PyAutoBrain: feature/noise-expected-messages
