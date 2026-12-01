@@ -108,7 +108,7 @@
 - status: library-dev
 - worktree: ~/Code/PyAutoLabs-wt/coord-func-f-approx-fix
 - repos:
-  - PyAutoGalaxy: feature/fix-coord-func-f-approx
+  - PyAutoGalaxy: feature/coord-func-f-approx-fix
 - prompt: active/coord_func_f_near_vacuous_approx_assert.md
 - unblocked: 2026-12-01 — profile-tests-parametrise-s5-mass-dark-rest merged (PyAutoGalaxy#809)
 - tier: judge — merge mode: human /prm
