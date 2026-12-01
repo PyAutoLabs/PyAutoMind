@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_brief_names_a_task_whose_repo.md">Maintenance brief names a task whose repo is claimed, so it never…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/790">issue #790</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_brief_names_a_task_whose_repo.md">Maintenance brief names a task whose repo is claimed, so it never…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/790">issue #790</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/793">PyAutoBrain#793</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_brief_names_a_task_whose_repo.md
@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/maintenance_m7_cli_noise_findings_plan.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_noise_source_files_judge_drafts_for.md">Maintenance noise source files judge drafts for intentional log lines</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/791">issue #791</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_noise_source_files_judge_drafts_for.md">Maintenance noise source files judge drafts for intentional log lines</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/791">issue #791</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/792">PyAutoBrain#792</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_noise_source_files_judge_drafts_for.md
