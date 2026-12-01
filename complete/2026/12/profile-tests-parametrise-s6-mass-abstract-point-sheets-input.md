@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/812
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/813
+- epic: pyautogalaxy-profile-tests-parametrise (slice 6 of 7)
+- summary: `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_rotate_back) parametrised in compact one-line rows: 15 modules, 2,724 → 2,116 lines, 146 → 91 functions, 154 → 153 collected. One AST-identical duplicate removed (`abstract/test_mge.py::test__exponential_convergence_2d_via_mge_from__mass_to_light_1`). Changed: test_mge (28 → 7), test_abstract (15 → 9), test_point (6 → 1), test_smbh_binary (13 → 4), test_external_potential (14 → 8), test_external_shear (8 → 5), test_mass_sheet (9 → 4). Unchanged on purpose: deflections_memo, vmapped_deflections (mechanism tests), smbh (single), input ×3 (no repeated shape), scaling_relations, transform_rotate_back (class-based). A per-row tolerance column keeps `abs=` vs rel rows exact in test_mass_sheet. Test-only.
+- witness: check_ledger v2, before at 520e1e54 vs ed231c9a: 0 lost / 0 loosened / 0 new on comparisons (19,807), plain asserts (438) and calls (4,668); multiset drops equal the removed duplicate; full test_autogalaxy 2547 passed, 4 skipped; identity golden unchanged; Heart GREEN; no bugs spotted.
+- traps: when rows of one table carry different tolerance kinds (abs vs rel), pass a `dict(abs=…)` / `dict(rel=…)` column into `approx(**tol)` rather than unifying them. Files already not black-clean at main are not reformatted beyond the slice's lines.
+
+## Original prompt
+
 # Profile tests parametrise, slice 6: mass abstract, point, sheets, input
 
 Type: refactor
