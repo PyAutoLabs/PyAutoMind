@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/804
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/805
+- epic: pyautogalaxy-profile-tests-parametrise (slice 3 of 7)
+- summary: `test_autogalaxy/profiles/mass/stellar/` parametrised in compact one-line rows: 2,167 → 1,703 lines, 98 → 56 functions, 122 → 120 collected. Two AST-identical duplicates removed from `test_exponential.py` (`test__deflections_2d_via_cse_from__config_2`, `test__convergence_2d_from__exponential_config_5`). Per-configuration CSE-deflection and convergence tests became tables; Sph/elliptical pairs and elliptical-vs-spherical checks became small tables over class or method name; 11 tables inside `# fmt: off`. `test_sersic_cse_accuracy.py` and `test_gaussian_gradient.py` unchanged. Test-only.
+- witness: check_ledger v2, before at bfa6621f vs 7babbfe5: comparisons 19,807, plain asserts 438, calls 4,668 atoms on both sides, 0 lost / 0 loosened / 0 new; multiset drops (5 comparisons, 2 calls) equal the two removed duplicates; bfa6621f vs the c56da9ae baseline also 0 lost (slices 1–2 end to end); full test_autogalaxy 2548 passed, 4 skipped; identity golden unchanged; Heart GREEN.
+- traps: a resumed worker waited ~4 h on a background test run that an overnight session restart had killed (no pytest process, no progress lines); check the process list and progress file early, stop the worker and finish the witness from the worktree. Scratchpad ledgers do not survive a session restart; keep the cross-slice baseline in Science/scratch.
+
+## Original prompt
+
 # Profile tests parametrise, slice 3: mass/stellar
 
 Type: refactor
