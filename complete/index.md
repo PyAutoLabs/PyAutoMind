@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2527 records across 12 buckets.
+2528 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -127,6 +127,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint-shift-watcher-prm-wait](2026/12/maint-shift-watcher-prm-wait.md) — Shipped as item 2 of maint-shift-rough-edges (commit 764be41). A named task held only by another task's claim …
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [profile-tests-parametrise-s3-mass-stellar](2026/12/profile-tests-parametrise-s3-mass-stellar.md) — `test_autogalaxy/profiles/mass/stellar/` parametrised in compact one-line rows: 2,167 → 1,703 lines, 98 → 56 f…
+- [profile-tests-parametrise-s4-mass-dark-nfw](2026/12/profile-tests-parametrise-s4-mass-dark-nfw.md) — the nine NFW-family modules of `test_autogalaxy/profiles/mass/dark/` (`test_nfw*.py`) parametrised in compact …
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 
 ## 2026/11

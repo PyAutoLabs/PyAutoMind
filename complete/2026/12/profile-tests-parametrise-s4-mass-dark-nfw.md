@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/806
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/807
+- epic: pyautogalaxy-profile-tests-parametrise (slice 4 of 7)
+- summary: the nine NFW-family modules of `test_autogalaxy/profiles/mass/dark/` (`test_nfw*.py`) parametrised in compact one-line rows: 2,424 → 2,124 lines, 107 → 73 functions, 131 collected unchanged (no duplicates in this family). Changed: `test_nfw.py` (30 → 12 functions), `test_nfw_truncated.py` (35 → 25), `test_nfw_scatter.py` (8 → 3), `test_nfw_truncated_mcr_scatter.py` (3 → 2). Unchanged on purpose: `test_nfw_mcr.py`, `test_nfw_truncated_mcr.py` (each test a different class and asserts), `test_nfw_truncated_scale_radius.py`, `test_nfw_truncated_small_radius.py` (already parametrised; JAX/float32 single-behaviour tests), `test_nfw_virial_mass_conc.py`. Rows inline `factor * value` expressions in the original order of operations, with the derivation kept as a comment. Test-only.
+- witness: check_ledger v2, before at 0d427c06 vs 2543df5f: comparisons 19,807, plain asserts 438, calls 4,668 atoms on both sides, 0 lost / 0 loosened / 0 new; 0d427c06 vs the c56da9ae baseline also 0 lost (slices 1–3 end to end); full test_autogalaxy 2548 passed, 4 skipped; identity golden unchanged; Heart GREEN.
+- traps: loops that would change the collected count if turned into parametrize (e.g. `mass_ratio_…_various_concentrations`) stay loops. A fresh worktree's first compile raises SyntaxWarnings from untouched library docstrings, so the warning count rises; that is not a test change.
+
+## Original prompt
+
 # Profile tests parametrise, slice 4: mass/dark, NFW family
 
 Type: refactor
