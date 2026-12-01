@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/811
+- summary: `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `pytest.approx(1.52069, 1.86967, 1.0e-4)`, i.e. expected 1.52069 for both elements at rel 1.86967 (187%), a near-vacuous check. It now asserts `approx([1.52069, 1.86967], 1.0e-4)`; true values [1.52069199, 1.86967572]. One line. Found by profile-tests parametrisation slice 5 (#809), whose rule forbids changing checks.
+- witness: control — a 14%-wrong second value passes the old assert and fails the new one; module 26 passed; full test_autogalaxy 2548 passed, 4 skipped; check_ledger v2 before at 2aeee26e vs 1a1ca05a reports exactly the intended change (1 lost: element 2 vs the wrong expected value; 1 tightened: element 1, rel 1.87 → 1e-4; 2 new: both elements at the right expected values, rel 1e-4; plain asserts and calls unchanged); Heart GREEN after a tick.
+- survey: no other `approx` with three positional numbers or a non-power-of-ten value in the tolerance slot across the test suites of PyAutoGalaxy, PyAutoLens, PyAutoArray, PyAutoFit and PyAutoCTI (1e-1 tolerances found are deliberate).
+
+## Original prompt
+
 # coord_func_f test asserts with a 187% tolerance
 
 Type: bug
