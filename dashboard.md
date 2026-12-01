@@ -1651,7 +1651,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/search_warning_raised_with_an_empty_message.md">SearchWarning raised with an empty message beside the multiprocessing hint</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1816">issue #1816</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/search_warning_raised_with_an_empty_message.md">SearchWarning raised with an empty message beside the multiprocessing hint</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1816">issue #1816</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1817">PyAutoFit#1817</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/search_warning_raised_with_an_empty_message.md
@@ -3561,6 +3561,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1817](https://github.com/PyAutoLabs/PyAutoFit/pull/1817) — `active/search_warning_raised_with_an_empty_message.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
