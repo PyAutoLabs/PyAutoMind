@@ -12,8 +12,8 @@
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 11 |
-| [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 309 |
+| [Planned](#planned) | 10 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1488,7 +1488,7 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 </details>
 
-<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slices 0-4 done 2026-12-01 (light #801, mass/total #803, mass/stellar #805, mass/dark NFW #807 merged); slice 5 mass/dark rest PR…</summary>
+<details><summary>📋 <b>PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard</b> — ledger: <code>draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md</code> — slices 0-5 done 2026-12-01 (light #801, mass/total #803, mass/stellar #805, mass/dark #807 #809 merged); slice 6 mass…</summary>
 
 ```
 Continue the 'PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard' epic. Its canonical state lives in draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: eight slices from the ledger's `## Slices`: 0 witness (Mind evidence only, no PR) → 1 light → 2 mass/total → 3 mass/stellar → 4 mass/dark NFW family → 5 mass/dark rest → 6 mass abstract/point/sheets/input → 7 top level (only if the baseline justifies it). Slices 1–7 touch disjoint files and can land in any order after 0; each is one PyAutoGalaxy PR, human /prm. Witness per slice: `check_ledger.py compare` 0 lost / 0 loosened, per-module counts, full suite, identity golden byte-identical. Follows epic pyautogalaxy-profiles-declare-each-profile-once (complete/archive/epics/).
@@ -1571,6 +1571,14 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/coord_func_f_near_vacuous_approx_assert.md">coord_func_f test asserts with a 187% tolerance</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810">issue #810</a> — issued 2026-12-01 — library-dev</summary>
+
+```
+Use the start-dev skill. active/coord_func_f_near_vacuous_approx_assert.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -1635,14 +1643,6 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_tests_parametrise_s5_mass_dark_rest.md">Profile tests parametrise, slice 5: mass/dark, the rest</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/808">issue #808</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/809">PyAutoGalaxy#809</a></summary>
-
-```
-Use the start-dev skill. active/profile_tests_parametrise_s5_mass_dark_rest.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147">issue #147</a> — issued 2026-11-12 — workspace-dev</summary>
 
 ```
@@ -1664,15 +1664,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>11</b> task(s)</summary>
-
-<details><summary>📋 <b>coord-func-f-approx-fix</b> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810">issue #810</a> — planned 2026-12-01</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/coord_func_f_near_vacuous_approx_assert.md
-```
-
-</details>
+<summary><b>10</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -1758,7 +1750,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 236 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2166,7 +2158,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 49</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2420,14 +2412,6 @@ Use the start-dev skill. draft/bug/priors/14_replace_transform_stack_with_biject
 
 ```
 Use the start-dev skill. draft/bug/priors/z_features.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/coord_func_f_near_vacuous_approx_assert.md">coord_func_f test asserts with a 187% tolerance</a> — autogalaxy · trivial · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/coord_func_f_near_vacuous_approx_assert.md
 ```
 
 </details>
@@ -3353,8 +3337,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-01 | planned | <a href="planned.md#coord-func-f-approx-fix">coord-func-f-approx-fix</a> |
-| 2026-12-01 | issued | <a href="active/profile_tests_parametrise_s5_mass_dark_rest.md">Profile tests parametrise, slice 5: mass/dark, the rest</a> |
+| 2026-12-01 | issued | <a href="active/coord_func_f_near_vacuous_approx_assert.md">coord_func_f test asserts with a 187% tolerance</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
@@ -3363,12 +3346,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 | 2026-11-29 | issued | <a href="active/maintenance_m7_cli_noise_findings_plan.md">Maintenance M7: CLI noise as a finding (plan first)</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
+| 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/autonerves/maint_ci_pyautonerves_nerves_board.md">Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board…</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
@@ -3378,12 +3361,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
@@ -3393,12 +3376,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
+| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
@@ -3408,12 +3391,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> |
+| 2026-11-06 | filed | <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-06 | filed | <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the…</a> |
 | 2026-11-06 | filed | <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run…</a> |
 | 2026-11-05 | filed | <a href="draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md">autofit: Samples.with_paths / without_paths break on factor-graph…</a> |
 | 2026-11-05 | filed | <a href="draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md">Write <code>compile_repeats</code> from autolens_profiling's jax_compile tooling…</a> |
@@ -3423,6 +3406,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-10-30 | filed | <a href="draft/research/libraries/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
 | 2026-10-26 | filed | <a href="draft/refactor/autogalaxy_assistant/trim_ag_skills_for_colab_cap.md">Trim autogalaxy_assistant skills toward their autolens size</a> |
 | 2026-10-25 | filed | <a href="draft/bug/health_fixes/ci_timing_execution_coverage.md">CI timing must compare equivalent executed job coverage</a> |
+| 2026-10-23 | filed | <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred…</a> |
 
 </details>
 

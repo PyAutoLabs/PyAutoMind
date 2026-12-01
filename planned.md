@@ -2,7 +2,6 @@
 
 **Contents**
 
-- [coord-func-f-approx-fix](#coord-func-f-approx-fix)
 - [issue-templates-route-bugs-to-hub](#issue-templates-route-bugs-to-hub)
 - [hpc-keep-off-home-phase-b](#hpc-keep-off-home-phase-b)
 - [isothermal-ell-sph-oversampling-at-the-cusp](#isothermal-ell-sph-oversampling-at-the-cusp)
@@ -15,16 +14,6 @@
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
 
 <!-- toc:end -->
-
-## coord-func-f-approx-fix
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810
-- planned: 2026-12-01
-- classification: library
-- suggested-branch: feature/fix-coord-func-f-approx
-- blocked-by: profile-tests-parametrise-s5-mass-dark-rest (using PyAutoGalaxy; PR #809 rewrites the same file)
-- prompt: draft/bug/autogalaxy/coord_func_f_near_vacuous_approx_assert.md
-- affected-repos:
-  - PyAutoGalaxy
 
 ## issue-templates-route-bugs-to-hub
 - status: ready — all blocking claims released 2026-11-18

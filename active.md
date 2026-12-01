@@ -101,15 +101,14 @@
 - note: plan only, no repo claim/worktree. Slices: draft/feature/pyautoheart/maintenance_m7a_unit_warnings_capture.md, draft/feature/pyautohands/maintenance_m7b_smoke_warnings_capture.md, draft/feature/pyautoheart/maintenance_m7c_noise_board_block.md, draft/feature/pyautobrain/maintenance_m7d_noise_source.md
 - tier: judge — effective level: supervised; merge mode: human /prm
 
-## profile-tests-parametrise-s5-mass-dark-rest
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/808
+## coord-func-f-approx-fix
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810
 - issued: 2026-12-01
 - session: Claude Code desktop (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/809
-- worktree: ~/Code/PyAutoLabs-wt/profile-tests-parametrise-s5-mass-dark-rest
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/coord-func-f-approx-fix
 - repos:
-  - PyAutoGalaxy: feature/profile-tests-parametrise-s5-mass-dark-rest
-- prompt: active/profile_tests_parametrise_s5_mass_dark_rest.md
-- epic: pyautogalaxy-profile-tests-parametrise (slice 5 of 7)
+  - PyAutoGalaxy: feature/fix-coord-func-f-approx
+- prompt: active/coord_func_f_near_vacuous_approx_assert.md
+- unblocked: 2026-12-01 — profile-tests-parametrise-s5-mass-dark-rest merged (PyAutoGalaxy#809)
 - tier: judge — merge mode: human /prm

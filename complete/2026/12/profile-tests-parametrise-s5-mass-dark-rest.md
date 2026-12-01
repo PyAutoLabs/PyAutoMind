@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/808
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/809
+- epic: pyautogalaxy-profile-tests-parametrise (slice 5 of 7)
+- summary: the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_conc.py`, `test_kaplinghat.py`, `test_ludlow16.py`, `test_yang24.py`) parametrised in compact one-line rows: 1,938 → 1,766 lines, 79 → 60 functions, 162 collected unchanged. Changed: `test_abstract.py` (26 → 9 functions: coord_func, rho-at-scale-radius, delta-concentration and real-cosmology tables) and `test_gnfw.py` (13 → 11). Unchanged on purpose: cnfw (distinct tests), gnfw_virial_mass_conc and ludlow16 (already parametrised), kaplinghat and yang24 (single-behaviour/JAX; their `@requires_jax` vmapped pairs stay plain under the style rule). Test-only.
+- witness: check_ledger v2, before at 3eb44e09 vs 4f313e9c: 0 lost / 0 loosened / 0 new on comparisons (19,807), plain asserts (438) and calls (4,668); 3eb44e09 vs the c56da9ae baseline also 0 lost (slices 1–4 end to end); full test_autogalaxy 2548 passed, 4 skipped; Heart GREEN.
+- follow-up filed: `coord_func_f` (r < 1) asserts `pytest.approx(1.52069, 1.86967, 1.0e-4)`, a near-vacuous 187% tolerance; fixed separately as coord-func-f-approx-fix (PyAutoGalaxy#810, `draft/bug/autogalaxy/coord_func_f_near_vacuous_approx_assert.md`).
+
+## Original prompt
+
 # Profile tests parametrise, slice 5: mass/dark, the rest
 
 Type: refactor

@@ -11,6 +11,7 @@ Consequence: judge
 Witness: `test_autogalaxy/profiles/mass/dark/test_abstract.py` coord_func_f (r < 1) asserts `pytest.approx([1.52069, 1.86967], 1.0e-4)` and passes (true values [1.52069199, 1.86967572], relative errors 1.3e-6 and 3.1e-6); full `test_autogalaxy` passes; check_ledger v2 compare shows only this assert's atoms changing (first element tightened, second element's old atom with expected 1.52069 replaced by expected 1.86967 at rel 1e-4).
 Lane: any
 Filed: 2026-12-01
+Issued: 2026-12-01
 Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810
 
 ## Request (human, 2026-12-01)
