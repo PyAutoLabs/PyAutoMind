@@ -8,6 +8,7 @@ Difficulty: small
 Autonomy: safe
 Priority: normal
 Status: formalised
+Issued: 2026-12-01
 Consequence: judge
 Witness: A watcher replay with one named task blocked by a green awaiting-merge claim keeps the shift open and names the PR in the status comment. Releasing the claim starts the task on the next tick. Tests fail on base.
 Review-minutes: 9

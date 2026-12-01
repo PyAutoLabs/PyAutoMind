@@ -8,6 +8,7 @@ Difficulty: small
 Autonomy: safe
 Priority: normal
 Status: formalised
+Issued: 2026-12-01
 Consequence: judge
 Witness: A replay of the 2026-11-30-pm brief against that `active.md` passes over the config task with "repo autolens_workspace claimed by maint-escapes-interferometer-pixelization" and names the next eligible judge prompt in its place. A test fails on base.
 Review-minutes: 9

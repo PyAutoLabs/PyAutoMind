@@ -8,6 +8,7 @@ Difficulty: small
 Autonomy: safe
 Priority: low
 Status: formalised
+Issued: 2026-12-01
 Consequence: judge
 Witness: `ci-verdict` on a merged PR prints MERGED with its own exit code. A test with a merged-PR fixture fails on base.
 Review-minutes: 9

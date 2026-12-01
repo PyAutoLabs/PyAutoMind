@@ -9,6 +9,7 @@ Difficulty: medium
 Autonomy: safe
 Priority: low
 Status: formalised
+Issued: 2026-12-01
 Consequence: judge
 Witness: A recorded ruling. If (a) or (b), `brief --check` accepts a maintenance brief with no `heart-ack:` when this is the only STALE reason, and still refuses on any other reason.
 Review-minutes: 9

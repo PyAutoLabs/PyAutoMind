@@ -112,3 +112,30 @@
 - prompt: active/profile_tests_parametrise_s3_mass_stellar.md
 - epic: pyautogalaxy-profile-tests-parametrise (slice 3 of 7)
 - tier: judge — merge mode: human /prm
+
+## maint-shift-rough-edges
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
+- issued: 2026-12-01
+- session: claude-code local (desktop Code tab), session ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/maint-shift-rough-edges
+- repos:
+  - PyAutoBrain: feature/maint-shift-rough-edges
+- prompt: active/maintenance_brief_names_a_task_whose_repo.md
+- prompts: active/maintenance_brief_names_a_task_whose_repo.md, active/watcher_closes_a_shift_early_while_a.md, active/ci_verdict_reports_green_on_an_already.md, active/every_maintenance_launch_needs_a_heart_ack.md
+- coordination: human approved 2026-12-01 sharing PyAutoBrain with noise-expected-messages (different files: _batch/_orchestrator/ci_verdict vs _maintain noise source)
+- note: human ruled (a) on every_maintenance_launch_needs_a_heart_ack 2026-12-01 — maintenance shifts leave the "no rehearsal for current source" STALE reason out of leg 4; built in this PR
+- tier: judge — effective level: supervised; merge mode: human /prm
+
+## noise-expected-messages
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/791
+- issued: 2026-12-01
+- session: claude-code local (desktop Code tab), session ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/noise-expected-messages
+- repos:
+  - PyAutoBrain: feature/noise-expected-messages
+- prompt: active/maintenance_noise_source_files_judge_drafts_for.md
+- coordination: human approved 2026-12-01 sharing PyAutoBrain with maint-shift-rough-edges (different files)
+- note: human ruled the expected-message list lives in Brain's _maintain noise source (not Heart); one PR, no split
+- tier: judge — effective level: supervised; merge mode: human /prm

@@ -9,6 +9,7 @@ Difficulty: large
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Issued: 2026-12-01
 Consequence: judge
 Witness: On the live board, `batch maintain --dry-run --sources noise` no longer lists the TEST MODE and multiprocessing-hint keys, and reports them as "expected: N". The remaining keys are unchanged.
 Review-minutes: 14
