@@ -1571,7 +1571,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/coord_func_f_near_vacuous_approx_assert.md">coord_func_f test asserts with a 187% tolerance</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810">issue #810</a> — issued 2026-12-01 — library-dev</summary>
+<details><summary>📋 <a href="active/coord_func_f_near_vacuous_approx_assert.md">coord_func_f test asserts with a 187% tolerance</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/810">issue #810</a> — issued 2026-12-01 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/811">PyAutoGalaxy#811</a></summary>
 
 ```
 Use the start-dev skill. active/coord_func_f_near_vacuous_approx_assert.md
