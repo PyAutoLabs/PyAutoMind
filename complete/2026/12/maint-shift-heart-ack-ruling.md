@@ -1,3 +1,13 @@
+## maint-shift-heart-ack-ruling
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/793
+- decision: the human ruled (a) on 2026-12-01. Maintenance shifts leave the STALE reason "release validation incomplete: no rehearsal for current source" out of leg 4, because their tasks never touch the release path.
+- summary: Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief --check` passes without `heart-ack:` when that exact reason, on a fresh read of 6 h or less, is the only one. It is listed as not judged. Any other reason still needs `heart-ack:`, and non-maintenance briefs are unchanged. The ruling is recorded in AUTONOMY.md after the 2026-11-27 leg-4 rulings.
+- see: complete/2026/12/maint-shift-rough-edges.md
+
+## Original prompt
+
 # Every maintenance launch needs a heart-ack for the same STALE release reason
 
 Type: research

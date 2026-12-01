@@ -1,3 +1,13 @@
+## maint-shift-watcher-prm-wait
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/793
+- summary: Shipped as item 2 of maint-shift-rough-edges (commit 764be41). A named task held only by another task's claim whose PRs all read HEALTHY counts as startable, so the shift does not close early. The status comment says "waiting on your /prm of <repo>#<n> to start <task>". A claim with no PR, or with a red, pending or merged PR, is still final.
+- decision: the human approved on 2026-12-01 an amendment to AUTONOMY.md's "watcher's network surface" (60fe57b): gh pr checks on another claim's PRs, and a Mind refetch on the parked-question cadence while a /prm wait is open.
+- see: complete/2026/12/maint-shift-rough-edges.md
+
+## Original prompt
+
 # Watcher closes a shift early while a named task waits only on a claim held by a green PR
 
 Type: feature

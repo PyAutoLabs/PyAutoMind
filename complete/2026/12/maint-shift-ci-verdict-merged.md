@@ -1,3 +1,12 @@
+## maint-shift-ci-verdict-merged
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/793
+- summary: Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sha>, <when>, by <who>)` with exit 3, never GREEN, and `--until` returns at once. `/prm` (prm.md, mcp.md, reference.md) and the close-out template skip the merge, check that no other session holds the close-out, then close out. `public-names` passes an already-merged PR, and `_digest.health_word` maps MERGED to its own word.
+- see: complete/2026/12/maint-shift-rough-edges.md
+
+## Original prompt
+
 # ci-verdict reports GREEN on an already-merged PR
 
 Type: bug

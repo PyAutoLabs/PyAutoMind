@@ -1,3 +1,14 @@
+## maint-shift-rough-edges
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/790
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/793
+- summary: Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. (1, 8855dc3) The maintenance brief passes over a generated prompt whose declared repo is claimed in active.md, before the cap, so the next eligible prompt is named; `brief --check` warns. (2, 764be41) Watcher /prm wait: maint-shift-watcher-prm-wait. (3, b66610c) ci-verdict MERGED: maint-shift-ci-verdict-merged. (4, b50f5b6) Heart-ack ruling (a): maint-shift-heart-ack-ruling.
+- decision: item 1 takes the prompt's repos from `grade()["declared_repos"]` (the watcher's claim gate), not ruling (c)'s `_prompt_repos`, which also counts repos named in the body and would pass over tasks the watcher would start.
+- traps: the tenant firewall refuses real owner and repo names in Brain organ code, tests included. Replays of real active.md claims must use ExampleOrg / demo_workspace, plus a fixture that adds the placeholders to `_sizing.KNOWN_REPOS` (5aa5a41).
+- related: complete/2026/12/noise-expected-messages.md (draft 3 of the same intake batch, PyAutoBrain#792)
+
+## Original prompt
+
 # Maintenance brief names a task whose repo is claimed, so it never starts
 
 Type: bug
