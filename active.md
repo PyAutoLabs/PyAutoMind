@@ -117,7 +117,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1816
 - issued: 2026-12-01
 - session: claude-code local (desktop Code tab), session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1817
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1817
 - worktree: ~/Code/PyAutoLabs-wt/search-warning-empty-message
 - repos:
   - PyAutoFit: feature/search-warning-empty-message
