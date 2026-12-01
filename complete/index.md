@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2525 records across 12 buckets.
+2526 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -126,6 +126,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint-shift-rough-edges](2026/12/maint-shift-rough-edges.md) — Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. …
 - [maint-shift-watcher-prm-wait](2026/12/maint-shift-watcher-prm-wait.md) — Shipped as item 2 of maint-shift-rough-edges (commit 764be41). A named task held only by another task's claim …
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
+- [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 
 ## 2026/11
 

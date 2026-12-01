@@ -77,3 +77,5 @@ Branch: `feature/blas-thread-oversubscription`, worktree `~/Code/PyAutoLabs-wt/b
 Known claim: PyAutoFit is claimed by parked task vmap-jit-recompiles-per-nautilus-batch-length
 (PyAutoFit#1811, awaiting-input, no branch). Science projects (cowls_diana_v2,
 slacs_bells_subhalo_grid) already pin all five variables to 1 in their submit scripts.
+
+> **Update 2026-12-01 (PyAutoFit#1817, complete/2026/12/search-warning-empty-message.md):** the empty `SearchWarning("")` at runtime.py:114 is gone. The human ruled to drop it rather than give it a message, and the multiprocessing hint stays a `logger.warning`. The step above that fixes the empty SearchWarning is done that way. If this task wants a real warning (not only a log line) for the oversubscription case, raise one with the full message; do not restore the empty one.
