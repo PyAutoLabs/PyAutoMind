@@ -1,3 +1,14 @@
+## noise-expected-messages
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/791
+- completed: 2026-12-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/792
+- summary: The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The reviewed list is `agents/conductors/batch/noise_expected.yaml` (warncls, module, anchored msg regex, why, added), seeded with the two TEST MODE lines and the multiprocessing hint. On the live board: 40 findings before, 29 after, "expected: 11".
+- decision: the human ruled on 2026-12-01 that the list lives in Brain's `_maintain` noise source, not in Heart's `cli_noise` aggregation. Heart's board is unchanged. One PR, no split.
+- traps: Heart normalises numbers to `<n>`, so the patterns accept `(?:<n>|\d+)`. A malformed list makes the noise read UNREAD (nothing filed or closed, exit 3).
+- follow-up: the empty-message `SearchWarning` from `autofit.non_linear.search.runtime` (4 repos) is not seeded. It may be the warning-channel twin of the multiprocessing hint; adding it is one entry with `msg: '^$'` if the human rules it expected.
+
+## Original prompt
+
 # Maintenance noise source files judge drafts for intentional log lines
 
 Type: feature
