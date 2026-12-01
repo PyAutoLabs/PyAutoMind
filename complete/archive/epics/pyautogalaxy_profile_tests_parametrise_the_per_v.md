@@ -141,3 +141,11 @@ How the epic runs: this file is the ledger. Slice 0 (the witness) produces evide
 Found on the way and fixed outside the epic: the `coord_func_f` assert with a 187% relative tolerance (PyAutoGalaxy#811; record `complete/2026/12/coord-func-f-approx-fix.md`).
 
 Lessons, kept in the slice records: compact one-line rows (black spreads `pytest.param`); pytest's rewritten-.pyc cache ignores `enable_assertion_pass_hook` (check_ledger v2 forces fresh rewriting); keep grids, paired asserts, assertion style and repr-visible test names unchanged; workers run tests in the foreground with progress lines (a resumed worker stalled for hours on a background run lost to a session restart); a bug found inside a slice is filed separately, never fixed in it.
+
+## Retired from epics.md (2026-12-01)
+
+## pyautogalaxy-profile-tests-parametrise
+- title: PyAutoGalaxy profile tests — parametrise the per-variant repetition in test_autogalaxy/profiles (~18,000 lines) without losing or loosening a single check, one test package per slice, with the identity golden test unchanged as the guard
+- ledger: draft/refactor/autogalaxy/pyautogalaxy_profile_tests_parametrise_the_per_v.md
+- status: COMPLETE 2026-12-01 — slices 0-6 merged in PyAutoGalaxy (#801 light, #803 mass/total, #805 mass/stellar, #807 mass/dark NFW, #809 mass/dark rest, #813 mass abstract/point/sheets/input); slice 7 not done (too little repetition, maintainer ruling); test_autogalaxy/profiles 18,013 → 15,691 lines, every check kept (check_ledger v2 0 lost / 0 loosened each slice); coord_func_f assert bug found and fixed separately (#811); records complete/2026/1{1,2}/profile-tests-parametrise-s{1..6}-*.md
+- notes: eight slices from the ledger's `## Slices`: 0 witness (Mind evidence only, no PR) → 1 light → 2 mass/total → 3 mass/stellar → 4 mass/dark NFW family → 5 mass/dark rest → 6 mass abstract/point/sheets/input → 7 top level (only if the baseline justifies it). Slices 1–7 touch disjoint files and can land in any order after 0; each is one PyAutoGalaxy PR, human /prm. Witness per slice: `check_ledger.py compare` 0 lost / 0 loosened, per-module counts, full suite, identity golden byte-identical. Follows epic pyautogalaxy-profiles-declare-each-profile-once (complete/archive/epics/).
