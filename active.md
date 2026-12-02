@@ -108,7 +108,7 @@
 ## multi-galaxy-hard-n40
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/540
 - issued: 2026-12-02
-- status: library-shipped, workspace-pending
+- status: workspace-dev
 - library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/99
 - prompt: active/multi_galaxy_hard_n40_cell.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-n40
