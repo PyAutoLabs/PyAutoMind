@@ -64,3 +64,11 @@ Decisions (human, 2026-12-02):
 
 Previous comparison (N=15 HST MGE, A100, `Science/development/galilean_ns/STATUS.md`): Nautilus n_live 500
 10.6 min / 104.6k calls; af.NSS 32.8 min / 669k; GalileanNS 77.4 min / ~3.7M gradient calls. All recover truth.
+
+## Decision (human, 2026-12-02): add a CPU Nautilus leg to phase 3
+
+Phase 3 runs on the A100 like the N=15 comparison (Nautilus n_live 150 + 500, af.NSS n_live 500; GalileanNS
+in phase 4), plus one extra leg: **Nautilus n_live 500 on a `ral` CPU node** (`--partition=ral` only, 8 cores,
+one process per core, NUMBA/JAX threads pinned to 1 per worker), recorded in autolens_inference next to the A100
+runs, so Insight shows the GPU-free production route. Compare it against the A100 runs as node throughput.
+Gradient samplers (af.NSS, GalileanNS) stay A100-only.
