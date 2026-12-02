@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-02T09:27:13Z",
+  "updated": "2026-12-02T09:31:00Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Restore missing gitignore rules: test-results/ in the autocti workspaces, output/\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145",
       "prompt": "Use the start-dev skill. active/gitignore_output_and_test_results.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "heart-health auto-closer closes any open Heart issue whose body mentions heart-health \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoHeart/issues/392",
+      "prompt": "Use the start-dev skill. active/heart_health_autoclose_matches_issue_bodies.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1817 \u2014 search-warning-empty-message",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1817",
       "prompt": null
     }
   ]

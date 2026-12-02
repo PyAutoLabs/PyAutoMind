@@ -1603,7 +1603,7 @@ Use the start-dev skill. active/group_subhalo_sensitivity.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_health_autoclose_matches_issue_bodies.md">heart-health auto-closer closes any open Heart issue whose body mentions heart-health</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/392">issue #392</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_health_autoclose_matches_issue_bodies.md">heart-health auto-closer closes any open Heart issue whose body mentions heart-health</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/392">issue #392</a> — issued 2026-12-02 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/heart_health_autoclose_matches_issue_bodies.md
