@@ -1574,7 +1574,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/elliptical_dpie_and_elliptical_nfw_deflections_r.md">Elliptical dPIE and elliptical NFW deflections return NaN or 0 at isolated…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819">issue #819</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/elliptical_dpie_and_elliptical_nfw_deflections_r.md">Elliptical dPIE and elliptical NFW deflections return NaN or 0 at isolated…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819">issue #819</a> — issued 2026-12-02 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820">PyAutoGalaxy#820</a></summary>
 
 ```
 Use the start-dev skill. active/elliptical_dpie_and_elliptical_nfw_deflections_r.md
