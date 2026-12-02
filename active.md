@@ -108,7 +108,8 @@
 ## multi-galaxy-hard-n40
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/540
 - issued: 2026-12-02
-- status: library-dev
+- status: library-shipped, workspace-pending
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/99
 - prompt: active/multi_galaxy_hard_n40_cell.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-n40
 - repos:
@@ -117,5 +118,5 @@
   - autolens_inference: feature/multi-galaxy-hard-n40
   - PyAutoInsight: feature/multi-galaxy-hard-n40
 - coordination: autolens_inference shared with nautilus-ring-latent-placement (human override 2026-12-02); this task adds new multi_galaxy_hard files only
-- next: phase 1 PyAutoPulse (profiling-summary@3 DATASET_TYPES += multi_galaxy_hard) via /start_library; then phase 2 autolens_profiling cell + RAL legs; phase 3 autolens_inference samplers; phase 4 GalileanNS results + Insight ingest
+- next: phase 1 shipped (PyAutoPulse#99, awaiting human /prm); next phase 2 autolens_profiling cell + RAL legs; phase 3 autolens_inference samplers; phase 4 GalileanNS results + Insight ingest
 - tier: judge — merge mode: human /prm
