@@ -1612,7 +1612,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/830">issue #830</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/nfw_custom_jvp_second_order_compile_regression.md
