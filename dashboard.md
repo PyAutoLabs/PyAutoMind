@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 11 |
+| [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -62,7 +62,7 @@ _(last shift 2026-11-30-pm — closed, nothing to review · [shift issue #617](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
+**Highest priority** (filed as `high`) — showing 12 of 17
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -100,14 +100,6 @@ Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stal
 
 ```
 Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — autogalaxy · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md
 ```
 
 </details>
@@ -156,6 +148,14 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 ```
 Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md">Investigate Euclid Einstein-radius latent uncertainty collapse</a> — autofit · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md
 ```
 
 </details>
@@ -1612,6 +1612,14 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
+<details><summary>📋 <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/nfw_custom_jvp_second_order_compile_regression.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/824">issue #824</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
@@ -1735,7 +1743,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 235 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2143,7 +2151,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 49</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2157,14 +2165,6 @@ Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_su
 
 ```
 Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — autogalaxy · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md
 ```
 
 </details>
@@ -3322,7 +3322,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients…</a> |
+| 2026-12-02 | issued | <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients…</a> |
 | 2026-12-02 | issued | <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> |
 | 2026-12-02 | issued | <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
@@ -3468,7 +3468,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-49 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+48 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3499,7 +3499,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/aggregator_reload_drops_sparse_operator.md — unknown theme keyword(s): sparse-operator, aggregator`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
 - `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md — unknown theme keyword(s): jax, mass-profiles`
-- `draft/bug/autogalaxy/nfw_custom_jvp_second_order_compile_regression.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
 - `draft/bug/autolens_workspace/start_here_multistart_compile_time.md — unknown theme keyword(s): jax, compile-time, first-contact`
