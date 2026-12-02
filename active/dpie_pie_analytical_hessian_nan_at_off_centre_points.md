@@ -19,6 +19,7 @@ Unattended: never
 Epic: cluster-pointsolver-speed
 Related: PyAutoGalaxy#819 (deflections at the same points; `complete/2026/12/elliptical-singular-deflections.md`)
 Filed: 2026-12-02
+Issued: 2026-12-02
 Lane: any
 
 ## What is wrong

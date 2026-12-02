@@ -1,4 +1,56 @@
 
+## dpie-hessian-off-centre
+- issue: pending (body under review)
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/dpie-hessian-off-centre
+- repos:
+  - PyAutoGalaxy: feature/dpie-hessian-off-centre
+- prompt: active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with nfw-shear-foci, power-law-broken-ell-comps-jax, chameleon-precision, power-law-broken-high-ellipticity (no shared files)
+- next: closed-form Hessian from the #820 arctan form; witness vs mpmath and jacfwd
+- tier: supervised — merge mode: human /prm
+
+## nfw-shear-foci
+- issue: pending (body under review)
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/nfw-shear-foci
+- repos:
+  - PyAutoGalaxy: feature/nfw-shear-foci
+- prompt: active/nfw_elliptical_analytic_shear_wrong_at_foci.md
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, power-law-broken-ell-comps-jax, chameleon-precision, power-law-broken-high-ellipticity (no shared files)
+- next: shear from the Keeton Jacobian for xi < 2, HK24 beyond; witness at the foci
+- tier: supervised — merge mode: human /prm
+
+## power-law-broken-ell-comps-jax
+- issue: pending (body under review)
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/power-law-broken-ell-comps-jax
+- repos:
+  - PyAutoGalaxy: feature/power-law-broken-ell-comps-jax
+- prompt: active/power_law_broken_ell_comps_not_traceable_under_jax.md
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, nfw-shear-foci, chameleon-precision, power-law-broken-high-ellipticity (no shared files)
+- next: xp-aware einstein_radius_elliptical/nu/kB; stacked on feature/power-law-broken-high-ellipticity (#822)
+- tier: supervised — merge mode: human /prm
+
+## chameleon-precision
+- issue: pending (body under review)
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/chameleon-precision
+- repos:
+  - PyAutoGalaxy: feature/chameleon-precision
+- prompt: active/chameleon_far_field_precision_and_circular_clamp.md
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, nfw-shear-foci, power-law-broken-ell-comps-jax, power-law-broken-high-ellipticity (no shared files)
+- next: reuse #820 PIE helpers; drop the 0.99999 clamp
+- tier: supervised — merge mode: human /prm
+
 ## power-law-broken-high-ellipticity
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821
 - issued: 2026-12-02
@@ -11,6 +63,7 @@
   - PyAutoGalaxy: feature/power-law-broken-high-ellipticity
 - prompt: active/power_law_broken_deflections_wrong_at_high_ellipticity.md
 - next: human /prm on PyAutoGalaxy#822 (judge tier). Then queue #13/#14 (dPIE Hessian, NFW shear) can start.
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, nfw-shear-foci, power-law-broken-ell-comps-jax, chameleon-precision (no shared files)
 - tier: supervised — merge mode: human /prm
 
 ## pyautolens-ii-case-studies
