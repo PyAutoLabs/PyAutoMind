@@ -91,3 +91,14 @@
 - summary: |
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
+
+## objfunclist-regularization-default
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/817
+- issued: 2026-12-02
+- session: claude-code desktop (local, /health review session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/objfunclist-regularization-default
+- prompt: active/objfunclist_regularization_default_typo.md
+- repos:
+  - PyAutoGalaxy: feature/objfunclist-regularization-default
+- tier: judge — effective level: supervised; merge mode: human /prm
