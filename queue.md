@@ -144,6 +144,16 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md
 - note: follow-up of PyAutoGalaxy#819; start after #819 merges (reuses its NFW Jacobian)
 
+## 15. PowerLawBroken cannot take traced ell_comps under JAX (axis ratio computed with NumPy in __init__)
+- kind: prompt
+- ref: draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md
+- note: found during PyAutoGalaxy#821; start after #822 merges (same file)
+
+## 16. Chameleon deflections lose precision far from the centre and are biased by the q clamp when circular
+- kind: prompt
+- ref: draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md
+- note: found by the #819 elliptical scan; reuse #820's PIE helpers
+
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
