@@ -1571,7 +1571,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti workspaces, output/…</a> — <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145">issue #145</a> — issued 2026-12-02 — workspace-dev</summary>
+<details><summary>📋 <a href="active/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti workspaces, output/…</a> — <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145">issue #145</a> — issued 2026-12-02 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/gitignore_output_and_test_results.md
