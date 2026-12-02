@@ -1,3 +1,18 @@
+`Chameleon` deflections lost relative precision with radius (main's error was up to 7e-10 at |ell_comps| 0.9, and 3.3e-9 far out). The 0.99999 q clamp also biased circular profiles by 3e-7 to 5e-6. Fixed in PyAutoGalaxy#829:
+
+- The deflections reuse the #820 cancellation-free unit-PIE helpers, with the far minor-axis arctanh denominator formed without cancellation.
+- The potential uses the same e-over-e series.
+- The clamp is removed.
+- The worst error against 50-digit mpmath is 3.2e-15, including exactly circular.
+
+Validation: PyAutoGalaxy 2699 passed.
+
+Left: the `lmp.ChameleonSph` light profile keeps its own clamp (2.8e-7 bias); a zero-core potential is NaN (already the case before).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829
+
+## Original prompt
+
 # Chameleon deflections lose precision far from the centre and are biased by the q clamp when circular
 
 Type: bug

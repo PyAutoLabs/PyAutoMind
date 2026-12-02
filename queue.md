@@ -129,35 +129,31 @@ phase is `local-dev` by construction.
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
-## 12. PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)
-- kind: prompt
-- ref: draft/bug/autogalaxy/power_law_broken_deflections_wrong_at_high_ellipticity.md
-- note: found by the #819 elliptical scan; independent of #819, can start once PyAutoGalaxy is free
-
-## 13. Elliptical dPIE / PIE analytical Hessian is NaN or wrong at the off-centre minor-axis points
-- kind: prompt
-- ref: draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
-- note: follow-up of PyAutoGalaxy#819; start after #819 merges (builds on its arctan form)
-
 ## 14. Elliptical NFW analytic shear is wrong next to the focal points
 - kind: prompt
 - ref: draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md
 - note: follow-up of PyAutoGalaxy#819; start after #819 merges (reuses its NFW Jacobian)
 
-## 15. PowerLawBroken cannot take traced ell_comps under JAX (axis ratio computed with NumPy in __init__)
-- kind: prompt
-- ref: draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md
-- note: found during PyAutoGalaxy#821; start after #822 merges (same file)
-
-## 16. Chameleon deflections lose precision far from the centre and are biased by the q clamp when circular
-- kind: prompt
-- ref: draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md
-- note: found by the #819 elliptical scan; reuse #820's PIE helpers
-
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Chameleon deflections lose precision far from the centre and are biased by the q clamp when circular
+- shipped-as: complete/2026/12/chameleon-precision.md (2026-12-02)
+- note: found by the #819 elliptical scan; reuse #820's PIE helpers — retired by `lifecycle.py close`
+
+### PowerLawBroken cannot take traced ell_comps under JAX (axis ratio computed with NumPy in __init__)
+- shipped-as: complete/2026/12/power-law-broken-ell-comps-jax.md (2026-12-02)
+- note: found during PyAutoGalaxy#821; start after #822 merges (same file) — retired by `lifecycle.py close`
+
+### Elliptical dPIE / PIE analytical Hessian is NaN or wrong at the off-centre minor-axis points
+- shipped-as: complete/2026/12/dpie-hessian-off-centre.md (2026-12-02)
+- note: follow-up of PyAutoGalaxy#819; start after #819 merges (builds on its arctan form) — retired by `lifecycle.py close`
+
+### PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)
+- shipped-as: complete/2026/12/power-law-broken-high-ellipticity.md (2026-12-02)
+- note: found by the #819 elliptical scan; independent of #819, can start once PyAutoGalaxy is free — retired by `lifecycle.py close`
 
 ### SED chain waveband fit can spin forever in Nautilus exploration (343381_8 nir_y, 40k calls, plateau) — cap the search so one band cannot block a tile's whole chain
 - shipped-as: complete/2026/11/sed-waveband-search-cap.md (2026-11-24)

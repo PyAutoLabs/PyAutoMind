@@ -1,3 +1,17 @@
+`PowerLawBroken` deflections were wrong once |ell_comps| went above about 0.3: 1e-5 relative at 0.4, 0.63 at 0.5, and a sign flip by 0.6. The cause was the eq. 26 series 2F1(1, 2-t; 2-t/2; u), truncated at 20 terms; it diverges once q < 1/3. Fixed in PyAutoGalaxy#822:
+
+- Every series now goes through the Pfaff transformation, which converges wherever Re u <= 1/2, as always here.
+- `max_terms` is now 200 (it was 20).
+- The JAX path is a rolled `fori_loop`, with a `custom_jvp` that sums the derivative in the same loop.
+
+Accuracy is about 6e-14 relative down to q = 0.1 (|ell_comps| 0.818), checked against Keeton-integral references; main was off by 7e11 at 0.8. The 150-term version gave 5e-11 at q = 0.1, so the human chose 200.
+
+Validation: PyAutoGalaxy 2710 passed; smoke 5/5 workspaces passed. CI ran after the 2026-12-02 GitHub Actions outage, once the PR was closed and reopened to re-trigger it.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822
+
+## Original prompt
+
 # PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)
 
 Type: bug

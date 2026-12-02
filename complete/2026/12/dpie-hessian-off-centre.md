@@ -1,3 +1,17 @@
+The elliptical dPIE/PIE analytical Hessian (`_mdci05`, Lenstool port of Kassiola & Kovner Eq. 4.1.4) was NaN at the minor-axis points y' = 2 c sqrt(eps), and wrong next to them (-629.8 at 1e-9 from the point). Fixed in PyAutoGalaxy#827:
+
+- **New Hessian:** the closed-form derivatives of the #820 arctan form, built from sums of non-negative terms, so there is no 0/0 and no 1/sqrt(eps). The dPIE difference is formed without far-field cancellation.
+- **Accuracy:** 1.2e-15 against mpmath, and within 3.4e-15 of `jacfwd` of the deflections.
+- **Behaviour changes:** the 1e-5 ellipticity floor is removed for the Hessian, so the default ell (0, 0) changes by about 1e-5, toward the correct value. A zero-core centre now returns inf, so magnification there is 0.
+
+Validation: PyAutoGalaxy 2711 passed. The workspace smoke ran on main after the merge (see the session ledger).
+
+Found, not fixed: the `dPIEMassB0Sph` Hessian cancels near the centre; `analytical_magnification_2d_from` raises on `Grid2DIrregular`.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827
+
+## Original prompt
+
 # Elliptical dPIE / PIE analytical Hessian is NaN or wrong at the off-centre minor-axis points
 
 Type: bug

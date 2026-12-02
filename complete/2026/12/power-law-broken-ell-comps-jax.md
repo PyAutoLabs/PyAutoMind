@@ -1,3 +1,16 @@
+`PowerLawBroken.__init__` computed `einstein_radius_elliptical`, `nu` and `kB` with NumPy, so `ell_comps` could not be traced under JAX. Fixed in PyAutoGalaxy#828 (stacked on #822):
+
+- These are now computed xp-aware where they are used, and are still readable as backend-inferring properties.
+- NumPy values are bit-identical: 0 differences in 422 comparisons.
+- The `test_centre_behaviour` skip is removed.
+- With traced parameters, jit matches NumPy to 1e-15. The gradient matches finite differences and is finite at (0, 0).
+
+Validation: PyAutoGalaxy 2714 passed.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/828
+
+## Original prompt
+
 # PowerLawBroken cannot take traced ell_comps under JAX (axis ratio computed with NumPy in __init__)
 
 Type: bug
