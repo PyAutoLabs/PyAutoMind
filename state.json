@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-02T21:40:38Z",
+  "updated": "2026-12-02T22:21:39Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "severity": "yellow",
-      "text": "NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile\u2026 \u2014 library-dev (phase 2); phase 1 shipped, awaiting-merge",
+      "text": "NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile\u2026 \u2014 library-shipped, awaiting-merge (phase 1 #832, phase 2 #833)",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832",
       "prompt": "Use the start-dev skill. active/nfw_custom_jvp_second_order_compile_regression.md"
     },

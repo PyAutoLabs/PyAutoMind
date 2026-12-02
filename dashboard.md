@@ -1612,7 +1612,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/830">issue #830</a> — issued 2026-12-02 — library-dev (phase 2); phase 1 shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832">PyAutoGalaxy#832</a> — ⏳ pending release: PyAutoGalaxy</summary>
+<details><summary>📋 <a href="active/nfw_custom_jvp_second_order_compile_regression.md">NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/830">issue #830</a> — issued 2026-12-02 — library-shipped, awaiting-merge (phase 1 #832, phase 2 #833) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832">PyAutoGalaxy#832</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833">PyAutoGalaxy#833</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/nfw_custom_jvp_second_order_compile_regression.md
@@ -3545,6 +3545,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoGalaxy**
 
 - [PyAutoGalaxy#832](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832) — `active/nfw_custom_jvp_second_order_compile_regression.md`
+- [PyAutoGalaxy#833](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833) — `active/nfw_custom_jvp_second_order_compile_regression.md`
 - [PyAutoGalaxy#831](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/831) — `active/nfw_elliptical_analytic_shear_wrong_at_foci.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
