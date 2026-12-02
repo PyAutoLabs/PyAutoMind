@@ -1560,7 +1560,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/826">issue #826</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/chameleon_far_field_precision_and_circular_clamp.md
@@ -1568,7 +1568,7 @@ Use the start-dev skill. active/chameleon_far_field_precision_and_circular_clamp
 
 </details>
 
-<details><summary>📋 <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/823">issue #823</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
@@ -1632,7 +1632,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/824">issue #824</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/nfw_elliptical_analytic_shear_wrong_at_foci.md
@@ -1656,7 +1656,7 @@ Use the start-dev skill. active/power_law_broken_deflections_wrong_at_high_ellip
 
 </details>
 
-<details><summary>📋 <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/825">issue #825</a> — issued 2026-12-02 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/power_law_broken_ell_comps_not_traceable_under_jax.md
