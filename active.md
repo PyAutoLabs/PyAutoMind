@@ -3,12 +3,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822
 - worktree: /home/jammy/Code/PyAutoLabs-wt/power-law-broken-high-ellipticity
 - repos:
   - PyAutoGalaxy: feature/power-law-broken-high-ellipticity
 - prompt: active/power_law_broken_deflections_wrong_at_high_ellipticity.md
-- next: Pfaff-transformed hyp2f1 series (150 terms); Keeton-integral witness tests to |ell_comps| 0.8; dense-grid regression
+- next: human /prm on PyAutoGalaxy#822 (judge tier). Then queue #13/#14 (dPIE Hessian, NFW shear) can start.
 - tier: supervised — merge mode: human /prm
 
 ## pyautolens-ii-case-studies
