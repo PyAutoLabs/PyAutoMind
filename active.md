@@ -1,6 +1,6 @@
 
 ## nfw-jvp-second-order
-- issue: pending (body under review)
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/830
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
 - status: library-dev
