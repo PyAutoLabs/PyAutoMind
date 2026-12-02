@@ -108,3 +108,14 @@
   - https://github.com/PyAutoLabs/autocti_workspace/pull/51
   - https://github.com/PyAutoLabs/autocti_workspace_test/pull/29
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## audit-signature-cache-id-reuse
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/202
+- issued: 2026-12-02
+- session: claude-code desktop (local, /health review session)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/audit-signature-cache-id-reuse
+- prompt: active/audit_signature_cache_id_reuse.md
+- repos:
+  - autolens_assistant: feature/audit-signature-cache-id-reuse
+- tier: judge — effective level: supervised; merge mode: human /prm
