@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: high
 Status: formalised
 Filed: 2026-12-02
+Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/autolens_assistant/issues/202
 Consequence: judge
 Review-minutes: 15
 Unattended: no
