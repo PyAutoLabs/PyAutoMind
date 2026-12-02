@@ -121,3 +121,14 @@
 - prs:
   - https://github.com/PyAutoLabs/autolens_assistant/pull/203
 - tier: judge — effective level: supervised; merge mode: human /prm
+
+## heart-health-autoclose-title-match
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/392
+- issued: 2026-12-02
+- session: claude-code desktop (local, /health review session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/heart-health-autoclose-title-match
+- prompt: active/heart_health_autoclose_matches_issue_bodies.md
+- repos:
+  - PyAutoHeart: feature/heart-health-autoclose-title-match
+- tier: judge — effective level: supervised; merge mode: human /prm
