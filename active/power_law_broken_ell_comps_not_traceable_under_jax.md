@@ -18,6 +18,7 @@ Unattended: never
 Related: PyAutoGalaxy#821 / #822 (PowerLawBroken high-ellipticity fix, where this was found)
 Filed: 2026-12-02
 Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/825
 Lane: any
 
 ## What is wrong

@@ -17,6 +17,7 @@ Unattended: never
 Related: PyAutoGalaxy#819 / #820 (the same fix for the elliptical dPIE), found by the 2026-12-02 elliptical-profile scan
 Filed: 2026-12-02
 Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/826
 Lane: any
 
 ## What is wrong

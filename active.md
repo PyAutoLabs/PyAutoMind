@@ -1,6 +1,6 @@
 
 ## dpie-hessian-off-centre
-- issue: pending (body under review)
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/823
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
 - status: library-dev
@@ -13,7 +13,7 @@
 - tier: supervised — merge mode: human /prm
 
 ## nfw-shear-foci
-- issue: pending (body under review)
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/824
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
 - status: library-dev
@@ -26,7 +26,7 @@
 - tier: supervised — merge mode: human /prm
 
 ## power-law-broken-ell-comps-jax
-- issue: pending (body under review)
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/825
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
 - status: library-dev
@@ -39,7 +39,7 @@
 - tier: supervised — merge mode: human /prm
 
 ## chameleon-precision
-- issue: pending (body under review)
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/826
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
 - status: library-dev
