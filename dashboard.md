@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 9 |
+| [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 307 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1619,6 +1619,14 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
+<details><summary>📋 <a href="active/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the Union[...]…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815">issue #815</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/profile_identity_golden_python314_union_repr.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147">issue #147</a> — issued 2026-11-12 — workspace-dev</summary>
 
 ```
@@ -1726,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 235 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2134,7 +2142,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 49</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2188,14 +2196,6 @@ Use the start-dev skill. draft/bug/autofit/array_in_collection_dropped_on_model_
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the Union[...]…</a> — autogalaxy · small · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/profile_identity_golden_python314_union_repr.md
 ```
 
 </details>
@@ -3313,7 +3313,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the…</a> |
+| 2026-12-02 | issued | <a href="active/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
