@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 10 |
+| [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1603,6 +1603,14 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
+<details><summary>📋 <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/540">issue #540</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/multi_galaxy_hard_n40_cell.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/76">issue #76</a> — issued 2026-11-25 — workspace-dev</summary>
 
 ```
@@ -1726,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 235 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1777,7 +1785,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 45</summary>
+<summary><b>feature</b> — 44</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1839,14 +1847,6 @@ Use the start-dev skill. draft/feature/autofit/prior_exit_sampler_coverage.md
 
 ```
 Use the start-dev skill. draft/feature/autolens/coolest_pixel_grid_export.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens_profiling/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> — autolens_profiling · medium · medium</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_profiling/multi_galaxy_hard_n40_cell.md
 ```
 
 </details>
@@ -3314,7 +3314,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-02 | issued | <a href="active/elliptical_dpie_and_elliptical_nfw_deflections_r.md">Elliptical dPIE and elliptical NFW deflections return NaN or 0 at…</a> |
-| 2026-12-02 | filed | <a href="draft/feature/autolens_profiling/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> |
+| 2026-12-02 | issued | <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
@@ -3410,7 +3410,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-122 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+121 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3426,7 +3426,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens/source_cluster_arc.md`
 - `draft/feature/autolens_profiling/delaunay_nn_numba_optimal_remeasure_after_677.md`
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
-- `draft/feature/autolens_profiling/multi_galaxy_hard_n40_cell.md`
 - `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
 - `draft/feature/autolens_workspace/pointsolver_grid_extent_per_package.md`
 - `draft/feature/cortex/output_summary.md`
@@ -3455,7 +3454,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/rectangular_adaptive_zeroed_ring_guard_row_mismatch.md`
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
 - `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
-- _… and 82 more_
+- `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`
+- _… and 81 more_
 
 </details>
 
