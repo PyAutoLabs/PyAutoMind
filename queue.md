@@ -129,6 +129,21 @@ phase is `local-dev` by construction.
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
+## 12. PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)
+- kind: prompt
+- ref: draft/bug/autogalaxy/power_law_broken_deflections_wrong_at_high_ellipticity.md
+- note: found by the #819 elliptical scan; independent of #819, can start once PyAutoGalaxy is free
+
+## 13. Elliptical dPIE / PIE analytical Hessian is NaN or wrong at the off-centre minor-axis points
+- kind: prompt
+- ref: draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
+- note: follow-up of PyAutoGalaxy#819; start after #819 merges (builds on its arctan form)
+
+## 14. Elliptical NFW analytic shear is wrong next to the focal points
+- kind: prompt
+- ref: draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md
+- note: follow-up of PyAutoGalaxy#819; start after #819 merges (reuses its NFW Jacobian)
+
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
