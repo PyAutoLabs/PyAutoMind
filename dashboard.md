@@ -1563,7 +1563,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/202">issue #202</a> — issued 2026-12-02 — workspace-dev</summary>
+<details><summary>📋 <a href="active/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/202">issue #202</a> — issued 2026-12-02 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/audit_signature_cache_id_reuse.md
