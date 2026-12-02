@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 11 |
+| [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 11 |
@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_11 queued · 0 questions_
+_14 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -42,6 +42,9 @@ _11 queued · 0 questions_
 9. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
 10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+12. [PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)](draft/bug/autogalaxy/power_law_broken_deflections_wrong_at_high_ellipticity.md)
+13. [Elliptical dPIE / PIE analytical Hessian is NaN or wrong at the off-centre minor-axis points](draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md)
+14. [Elliptical NFW analytic shear is wrong next to the focal points](draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md)
 
 **Questions** (0 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
 
