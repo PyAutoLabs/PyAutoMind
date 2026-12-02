@@ -3,15 +3,17 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/830
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
-- status: library-dev (phase 2); phase 1 shipped, awaiting-merge
+- status: library-shipped, awaiting-merge (phase 1 #832, phase 2 #833)
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833
 - worktree: /home/jammy/Code/PyAutoLabs-wt/nfw-jvp-second-order
 - repos:
   - PyAutoGalaxy: feature/nfw-jvp-second-order, feature/nfw-jvp-second-order-p2 (stacked on #832 + #831)
 - prompt: active/nfw_custom_jvp_second_order_compile_regression.md
 - coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with nfw-shear-foci (shares nfw_elliptical_util.py, disjoint functions)
-- next: phase 2 (kernel F series trim, unroll=True in focus-fit quadrature) toward <=2x pre-#820; merge order #831, #832, then phase 2. Blocks release.
+- next: human /prm in order #831, #832, #833 (judge tier). Blocks release until merged.
 - tier: supervised — merge mode: human /prm
 
 ## nfw-shear-foci
