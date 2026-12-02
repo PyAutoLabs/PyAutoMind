@@ -72,3 +72,12 @@ in phase 4), plus one extra leg: **Nautilus n_live 500 on a `ral` CPU node** (`-
 one process per core, NUMBA/JAX threads pinned to 1 per worker), recorded in autolens_inference next to the A100
 runs, so Insight shows the GPU-free production route. Compare it against the A100 runs as node throughput.
 Gradient samplers (af.NSS, GalileanNS) stay A100-only.
+
+## Decision (human, 2026-12-02): realistic priors for the phase 3/4 sampler runs
+
+The sampler model in autolens_inference uses realistic priors, not the profiling cell's narrow truth priors:
+library defaults for every parameter (as the N=15 `searches_minimal/_setup.py` model), except each lens's light
+and mass centre, which get a GaussianPrior sigma 0.1" on the observed galaxy position (prevents label switching
+between the three lenses). Still N=40, same dataset. The profiling cell keeps its narrow priors (they only set
+the timed likelihood point). Phase 3 runs on the A100 are standard Nautilus (n_live 150 + 500) and af.NSS 500;
+no ring/GPU-feed Nautilus (human, 2026-12-02).
