@@ -16,13 +16,15 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/824
 - issued: 2026-12-02
 - session: claude-code desktop (WSL), Opus 5.5
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/831
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/831
 - worktree: /home/jammy/Code/PyAutoLabs-wt/nfw-shear-foci
 - repos:
   - PyAutoGalaxy: feature/nfw-shear-foci
 - prompt: active/nfw_elliptical_analytic_shear_wrong_at_foci.md
 - coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, power-law-broken-ell-comps-jax, chameleon-precision, power-law-broken-high-ellipticity (no shared files); also nfw-jvp-second-order (shares nfw_elliptical_util.py, disjoint functions)
-- next: shear from the Keeton Jacobian for xi < 2, HK24 beyond; witness at the foci
+- next: human /prm on PyAutoGalaxy#831 (judge tier; new public names). JAX shear via the #820 custom_jvp revisit after #830.
 - tier: supervised — merge mode: human /prm
 
 ## pyautolens-ii-case-studies
