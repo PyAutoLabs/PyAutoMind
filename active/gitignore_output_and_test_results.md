@@ -11,6 +11,8 @@ Autonomy: supervised
 Priority: low
 Status: formalised
 Filed: 2026-12-02
+Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145
 Consequence: judge
 Review-minutes: 5
 Unattended: no
