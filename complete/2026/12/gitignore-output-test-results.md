@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145
+- completed: 2026-12-02
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/146
+- workspace-pr: https://github.com/PyAutoLabs/autocti_workspace/pull/51
+- workspace-pr: https://github.com/PyAutoLabs/autocti_workspace_test/pull/29
+- summary: Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had swapped it for `output_old/`) and added `test-results/` (the run_smoke.py report dir) to autocti_workspace and autocti_workspace_test, matching the other workspaces. These untracked dirs were showing as dirty canonical checkouts in Heart's worktree-drift check. The stray files themselves were moved to Science/scratch/health_cleanup_2026-12-02/. `.gitignore` only.
+- witness: `git check-ignore -v` names the new rules; `git ls-files output test-results` empty in each repo; diffs touch only `.gitignore`. Heart dev gate GREEN; CI green (smoke legs skipped by path filter).
+
+## Original prompt
+
 # Restore missing gitignore rules: test-results/ in the autocti workspaces, output/ in the Euclid pipeline
 
 Type: bug

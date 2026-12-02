@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/392
+- completed: 2026-12-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/393
+- summary: heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'` / `'"[url-check]"'`. GitHub search drops the brackets and searches bodies, so a green run closed any open issue mentioning the name (plan issue Heart#380 on 2026-11-30, which turned Mind's Registry Reconcile red). Both the open/update and close steps of both workflows now search `in:title` and keep titles starting with the exact prefix (`-L 100`). Workflow files only.
+- witness: read-only dry run of the edited commands on the live tracker: heart-health → #391 only, url-check → #10 only; at state all the heart-health selector excludes #380 and #368 (the old url-check search also matched #261, #20, #39, #53, #151). YAML parses. Workflow-reading tests 164 passed; the 4 test_health_writeback.py failures are identical on main (`python: command not found` on the laptop). Heart dev gate GREEN; CI green (pytest 3.12, 3.13).
+- traps: `gh issue list --search '"[x]"'` is a free-text search, not a title match; filter on `.title | startswith(...)` in jq.
+
+## Original prompt
+
 # heart-health auto-closer closes any open Heart issue whose body mentions heart-health
 
 Type: bug

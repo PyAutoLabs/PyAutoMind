@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/202
+- completed: 2026-12-02
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/203
+- summary: The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound method for each classmethod lookup, freed straight after, and CPython reuses the id, so one method got another's signature. The release wiki-currency check then reported valid calls as unexpected keyword arguments, a different call each release (#199 SamplesNest.from_table, #200 Mask2D.circular, #201 Imaging.from_fits). The cache is now keyed by the callable itself (holds the object, so its id stays taken; equal bound methods share an entry); unhashable callables or an odd `__eq__` compute without caching. #199–#201 closed as false positives. #197 (autocti-stack report, no call-argument failure) left open for a separate look.
+- witness: new test_audit_signature_cache.py fails on main (B.circular got A.from_fits's signature, 5/5) and passes; test_api_gate + new tests 44 passed; `audit_skill_apis.py --scope all` 0 missing, 0 call-argument mismatches over 3 runs. The 9 test_forward_model_consistency.py errors are identical on main (they need autolens==2026.9.27.2 pinned). CI green (boundary, colab-contexts, wiki-currency).
+- traps: never key a cache by id() of an object you do not keep alive. Running test_api_gate with PYAUTO_SKIP_API_GATE=1 exported makes its hook tests fail (the hook allows everything).
+
+## Original prompt
+
 # API audit reports false call-argument mismatches: signature cache keyed by id() of transient bound methods
 
 Type: bug
