@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/objfunclist_regularization_default_typo.md">LightProfileLinearObjFuncList: <code>regularization=Optional[...]</code> default should be <code>None</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/817">issue #817</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/objfunclist_regularization_default_typo.md">LightProfileLinearObjFuncList: <code>regularization=Optional[...]</code> default should be <code>None</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/817">issue #817</a> — issued 2026-12-02 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/818">PyAutoGalaxy#818</a></summary>
 
 ```
 Use the start-dev skill. active/objfunclist_regularization_default_typo.md
