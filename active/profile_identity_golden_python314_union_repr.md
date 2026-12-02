@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: medium
 Status: formalised
 Filed: 2026-12-02
+Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815
 Consequence: judge
 Review-minutes: 15
 Unattended: no
