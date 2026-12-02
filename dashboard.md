@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 16 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 11 |
+| [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 310 |
+| [Backlog](#backlog) | 306 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -668,28 +668,12 @@ Use the start-dev skill. draft/maintenance/autolens/point_source_cpu_campaign_ow
 </details>
 
 <details>
-<summary><b>Cluster PointSolver — robustness and performance</b> — 8 queued prompt(s), in order</summary>
+<summary><b>Cluster PointSolver — robustness and performance</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster PointSolver — robustness and performance</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md</code> — Phase 1 (cluster-scale robust settings, autolens_profiling#436 → #438 <code>c8c9abb3</code>) MERGED 2026-10-22, record…</summary>
 
 ```
 Continue the 'Cluster PointSolver — robustness and performance' epic. Its canonical state lives in https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Stable epic identifier retained. autolens_profiling owns campaign evidence and robust-settings/cost guidance; autolens_workspace_test owns bounded numerical regressions in required PR smoke or scheduled/release CI. Failing cases may be timed diagnostically but cannot underpin accepted speed/settings claims. Reconcile old profiling coverage with completed single-source campaigns; no duplication. Previous repo wiki/campaigns/cluster_pointsolver.md is the speed-only survey; reconcile it at first implementation, with this Mind contract authoritative for the expanded plan. Issue ONE bounded task at a time, no bulk queue.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — autogalaxy · medium · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> — autogalaxy · medium · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md
 ```
 
 </details>
@@ -1576,6 +1560,22 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/chameleon_far_field_precision_and_circular_clamp.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -1632,6 +1632,14 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
+<details><summary>📋 <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/nfw_elliptical_analytic_shear_wrong_at_foci.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — awaiting-input</summary>
 
 ```
@@ -1644,6 +1652,14 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 ```
 Use the start-dev skill. active/power_law_broken_deflections_wrong_at_high_ellipticity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — issued 2026-12-02 — library-dev</summary>
+
+```
+Use the start-dev skill. active/power_law_broken_ell_comps_not_traceable_under_jax.md
 ```
 
 </details>
@@ -1755,7 +1771,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2163,7 +2179,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 50</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -2217,14 +2233,6 @@ Use the start-dev skill. draft/bug/autofit/array_in_collection_dropped_on_model_
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — autogalaxy · small · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md
 ```
 
 </details>
@@ -2449,14 +2457,6 @@ Use the start-dev skill. draft/bug/autoarray/sub_slim_indexes_for_pix_index_padd
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/aggregator_reload_drops_sparse_operator.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — autogalaxy · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md
 ```
 
 </details>
@@ -3351,20 +3351,22 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-02 | issued | <a href="active/power_law_broken_deflections_wrong_at_high_ellipticity.md">PowerLawBroken deflections are wrong for \|ell_comps\| above about 0.4…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are…</a> |
+| 2026-12-02 | issued | <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> |
+| 2026-12-02 | issued | <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> |
+| 2026-12-02 | issued | <a href="active/nfw_elliptical_analytic_shear_wrong_at_foci.md">Elliptical NFW analytic shear is wrong next to the focal points</a> |
+| 2026-12-02 | issued | <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are…</a> |
 | 2026-12-02 | issued | <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/autolens_workspace/maint_config_autolens_workspace_config_general_yaml_output_fit_dil.md">Maintenance: library config key <code>output.fit_dill</code> is absent from…</a> |
-| 2026-11-30 | filed | <a href="draft/maintenance/autofit/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md">Maintenance: [over budget] 1 unit test in…</a> |
-| 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-30 | filed | <a href="draft/maintenance/autofit/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md">Maintenance: [over budget] 1 unit test in…</a> |
+| 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
@@ -3373,13 +3375,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | issued | <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs…</a> |
 | 2026-11-26 | issued | <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and…</a> |
-| 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
-| 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
@@ -3388,13 +3390,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 | 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
-| 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
-| 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
+| 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 | 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
@@ -3403,13 +3405,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
 | 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
-| 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
-| 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
+| 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> |
 | 2026-11-06 | filed | <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the…</a> |
 | 2026-11-06 | filed | <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run…</a> |
@@ -3418,8 +3420,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-05 | filed | <a href="draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md">Sibson serial kernel (the one every Nautilus worker runs since #677)…</a> |
 | 2026-11-02 | filed | <a href="draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md">Unexplained autodiff-vs-FD gaps in the phase-6 gradient records…</a> |
 | 2026-11-02 | filed | <a href="draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md">Imaging sparse-operator path gives a very different log L from dense…</a> |
-| 2026-10-30 | filed | <a href="draft/research/libraries/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
-| 2026-10-26 | filed | <a href="draft/refactor/autogalaxy_assistant/trim_ag_skills_for_colab_cap.md">Trim autogalaxy_assistant skills toward their autolens size</a> |
 
 </details>
 
@@ -3496,7 +3496,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-52 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+48 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3525,12 +3525,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
 - `draft/bug/autogalaxy/aggregator_reload_drops_sparse_operator.md — unknown theme keyword(s): sparse-operator, aggregator`
-- `draft/bug/autogalaxy/chameleon_far_field_precision_and_circular_clamp.md — unknown theme keyword(s): mass-profiles`
-- `draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
 - `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md — unknown theme keyword(s): jax, mass-profiles`
-- `draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md — unknown theme keyword(s): mass-profiles`
-- `draft/bug/autogalaxy/power_law_broken_ell_comps_not_traceable_under_jax.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
 - `draft/bug/autolens_workspace/start_here_multistart_compile_time.md — unknown theme keyword(s): jax, compile-time, first-contact`
