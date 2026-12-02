@@ -1,3 +1,10 @@
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/380
+- completed: 2026-12-02
+- summary: Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build slices M7a–M7d. All four were built and merged on 2026-11-30 and have their own completion records: maintenance-unit-warnings-capture (M7a), maintenance-smoke-warnings-capture (M7b, PyAutoHands#345), maintenance-noise-board-block (M7c, PyAutoHeart#390) and maintenance-noise-source (M7d, PyAutoBrain#786).
+- closure: Heart#380 was closed on 2026-11-30 by the heart-health workflow's auto-closer, not by the human. Its search `"[heart-health]"` also matches issue bodies, and this plan's body mentions `heart-health.yml`. That mis-close made Mind's Registry Reconcile red (closed issue still listed as pending). The human chose to close the plan out here rather than reopen the issue on 2026-12-02, in the /health review. The auto-closer bug is filed as draft/bug/pyautoheart/heart_health_autoclose_matches_issue_bodies.md.
+
+## Original prompt
+
 # Maintenance M7: CLI noise as a finding (plan first)
 
 Type: feature
