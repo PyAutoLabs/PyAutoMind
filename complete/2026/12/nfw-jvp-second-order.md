@@ -1,3 +1,17 @@
+#820's NFW `custom_jvp` built its focus Taylor coefficients by nested `jax.jacfwd`, so any second-order derivative was very slow. The gradient (incl. ell_comps) of a magnification sum took 109 s to compile and 27 ms to run, against 5.0 s / 1.8 ms before #820. It blocked the release. Found while fixing the NFW shear (#824). Fixed in two phases:
+
+- **Phase 1, PyAutoGalaxy#832:** a least-squares quartic fit of the quadrature at 29 nodes replaces the Taylor model (more accurate: 4e-15 vs 5e-12), plus symbolic zeros. Brought it to 16 s / 5.8 ms.
+- **Phase 2, PyAutoGalaxy#833:** the stable kernel shares its geometry between branches, N_SER goes 26 -> 18 (proven bound), there is power-of-2 scaling, and the focus-fit quadrature is unrolled. Brought it to 7.5 s / 2.1 ms.
+
+Values are within 3.3e-15 of #820, with the same accuracy against mpmath. A jaxpr-size guard test (< 7000 equations) prevents a relapse. The remaining gap, kappa_s-only run time at 2.5–2.9x pre-#820, is drafted as `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md`.
+
+Validation: PyAutoGalaxy 2798 passed; PyAutoLens point 359 passed. #833 was merged after main (#831) was merged into it to clear GitHub's conflict flag.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833
+
+## Original prompt
+
 # NFW custom_jvp (PyAutoGalaxy#820) makes second-order JAX gradients 20x slower to compile and 15x slower to run
 
 Type: bug

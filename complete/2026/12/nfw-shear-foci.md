@@ -1,3 +1,15 @@
+`NFW.shear_yx_2d_from` (the HK24 closed form) was 0/0 at the foci: gamma_1 = -56 where kappa = 0.17, and wrong next to them. Main's 1e-6 clip also broke the minor axis at small radius (0.168 vs 0.0344 at q = 0.2). Fixed in PyAutoGalaxy#831:
+
+- **NumPy:** HK24 on unclipped coordinates, with the Keeton Jacobian quadrature only where HK24 was measured worse than 1e-11 (within 0.08 r_s of a focus, |xi - 1| < 1e-3, r < 1e-2 r_s). About 2x main.
+- **JAX:** quadrature for xi < 2, HK24 beyond. 73–96x main, compile in seconds. A faster route through the #820 `custom_jvp` was dropped until #830 was fixed.
+- **Accuracy:** worst 1.1e-12 against mpmath.
+
+Validation: PyAutoGalaxy 2724 passed.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/831
+
+## Original prompt
+
 # Elliptical NFW analytic shear is wrong next to the focal points
 
 Type: bug

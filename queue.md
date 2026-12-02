@@ -129,15 +129,14 @@ phase is `local-dev` by construction.
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
-## 14. Elliptical NFW analytic shear is wrong next to the focal points
-- kind: prompt
-- ref: draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md
-- note: follow-up of PyAutoGalaxy#819; start after #819 merges (reuses its NFW Jacobian)
-
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Elliptical NFW analytic shear is wrong next to the focal points
+- shipped-as: complete/2026/12/nfw-shear-foci.md (2026-12-02)
+- note: follow-up of PyAutoGalaxy#819; start after #819 merges (reuses its NFW Jacobian) — retired by `lifecycle.py close`
 
 ### Chameleon deflections lose precision far from the centre and are biased by the q clamp when circular
 - shipped-as: complete/2026/12/chameleon-precision.md (2026-12-02)
