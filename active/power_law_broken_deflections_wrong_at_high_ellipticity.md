@@ -16,6 +16,8 @@ Review-minutes: 15
 Unattended: never
 Related: PyAutoGalaxy#819 (found while searching elliptical profiles for removable singularities)
 Filed: 2026-12-02
+Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821
 Lane: any
 
 ## What is wrong

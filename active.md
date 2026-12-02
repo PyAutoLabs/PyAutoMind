@@ -1,4 +1,16 @@
 
+## power-law-broken-high-ellipticity
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/power-law-broken-high-ellipticity
+- repos:
+  - PyAutoGalaxy: feature/power-law-broken-high-ellipticity
+- prompt: active/power_law_broken_deflections_wrong_at_high_ellipticity.md
+- next: Pfaff-transformed hyp2f1 series (150 terms); Keeton-integral witness tests to |ell_comps| 0.8; dense-grid regression
+- tier: supervised — merge mode: human /prm
+
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12
