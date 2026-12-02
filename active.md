@@ -119,5 +119,5 @@
   - autolens_inference: feature/multi-galaxy-hard-n40
   - PyAutoInsight: feature/multi-galaxy-hard-n40
 - coordination: autolens_inference shared with nautilus-ring-latent-placement (human override 2026-12-02); this task adds new multi_galaxy_hard files only
-- next: phase 1 shipped (PyAutoPulse#99, awaiting human /prm); next phase 2 autolens_profiling cell + RAL legs; phase 3 autolens_inference samplers; phase 4 GalileanNS results + Insight ingest
+- next: phase 2 RAL legs submitted 2026-12-02 from RAL worktree profiling/autolens_profiling_wt/multi-galaxy-hard-n40 @ f27ac3a0 (pin PyAuto_2026.12.1.1): CPU array 419755 (ral), A100 419756 (gpu). On completion: hpc/sync pull (task-worktree sync.conf), copy output/mgh_p2/results into results/, drop NOT_YET_MEASURED entry, build_catalogue --validate-with ../PyAutoPulse + build_dashboard, replace WALL_GUESS_S, /ship_workspace (after PyAutoPulse#99 merged), Pulse ingest. Then phase 3 (autolens_inference) and phase 4 (GalileanNS + Insight).
 - tier: judge — merge mode: human /prm
