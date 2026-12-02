@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 10 |
+| [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 310 |
+| [Backlog](#backlog) | 309 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -61,15 +61,7 @@ _(last shift 2026-11-30-pm — closed, nothing to review · [shift issue #617](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
-
-<details><summary>📋 <a href="draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — autolens_assistant · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 17
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -155,6 +147,14 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 ```
 Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md">Investigate Euclid Einstein-radius latent uncertainty collapse</a> — autofit · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md
 ```
 
 </details>
@@ -1563,6 +1563,14 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — issued 2026-12-02</summary>
+
+```
+Use the start-dev skill. active/audit_signature_cache_id_reuse.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -1734,7 +1742,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 237 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2142,15 +2150,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 51</summary>
-
-<details><summary>📋 <a href="draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — autolens_assistant · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md
-```
-
-</details>
+<summary><b>bug</b> — 50</summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
@@ -3340,7 +3340,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-02 | filed | <a href="draft/bug/pyautoheart/heart_health_autoclose_matches_issue_bodies.md">heart-health auto-closer closes any open Heart issue whose body…</a> |
 | 2026-12-02 | issued | <a href="active/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache…</a> |
+| 2026-12-02 | issued | <a href="active/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
