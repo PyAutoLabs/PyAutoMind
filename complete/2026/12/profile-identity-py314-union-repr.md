@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815
+- completed: 2026-12-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/816
+- summary: `test_profile_identity.py` recorded `str(inspect.signature(cls))`; Python 3.14 prints `Union[A, B]` as `A | B` and `Optional[X]` as `X | None`, so the golden file (written on 3.12/3.13) failed on 3.14 for the four profiles with unions in their signatures (lp_basis.Basis, lp_linear.LightProfileLinearObjFuncList, mp.InputDeflections, mp.InputPotential; PyAutoHands Python Version Matrix run 46424517429). The recorded signature now goes through `_pep604`, a bracket-aware, recursive rewrite into the 3.14 form; golden regenerated (4 signature lines, nothing else). Test-only, so no release obligation.
+- witness: regenerated golden signatures equal the 3.14 CI output byte for byte; new tests pin the 4 CI string pairs (verified identical to the log) and nested/NoneType cases; identity module 190 passed on 3.12 and 3.13; full test_autogalaxy 2552 passed on 3.13; CI green. Not run on a local 3.14 stack (none installed) — the weekly matrix confirms.
+- follow-up: `LightProfileLinearObjFuncList.__init__` has `regularization=Optional[AbstractRegularization]` (`=` for `:`), so its default is a typing object; offered as a separate task (changes that class's identity).
+- traps: an identity/golden test that stores printed annotations is Python-version dependent; normalise the printed form before comparing.
+
+## Original prompt
+
 # Profile identity test fails on Python 3.14: golden file stores the Union[...] signature repr
 
 Type: bug
