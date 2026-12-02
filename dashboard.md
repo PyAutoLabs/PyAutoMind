@@ -1638,7 +1638,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/power_law_broken_deflections_wrong_at_high_ellipticity.md">PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821">issue #821</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/power_law_broken_deflections_wrong_at_high_ellipticity.md">PowerLawBroken deflections are wrong for |ell_comps| above about 0.4 (truncated hypergeometric series)</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821">issue #821</a> — issued 2026-12-02 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822">PyAutoGalaxy#822</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/power_law_broken_deflections_wrong_at_high_ellipticity.md
@@ -3556,6 +3556,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#822](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822) — `active/power_law_broken_deflections_wrong_at_high_ellipticity.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
