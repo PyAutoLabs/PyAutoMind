@@ -1560,7 +1560,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/826">issue #826</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/chameleon_far_field_precision_and_circular_clamp.md">Chameleon deflections lose precision far from the centre and are biased…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/826">issue #826</a> — issued 2026-12-02 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829">PyAutoGalaxy#829</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/chameleon_far_field_precision_and_circular_clamp.md
@@ -1568,7 +1568,7 @@ Use the start-dev skill. active/chameleon_far_field_precision_and_circular_clamp
 
 </details>
 
-<details><summary>📋 <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/823">issue #823</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md">Elliptical dPIE / PIE analytical Hessian is NaN or wrong…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/823">issue #823</a> — issued 2026-12-02 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827">PyAutoGalaxy#827</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md
@@ -1656,7 +1656,7 @@ Use the start-dev skill. active/power_law_broken_deflections_wrong_at_high_ellip
 
 </details>
 
-<details><summary>📋 <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/825">issue #825</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/power_law_broken_ell_comps_not_traceable_under_jax.md">PowerLawBroken cannot take traced ell_comps under JAX…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/825">issue #825</a> — issued 2026-12-02 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/828">PyAutoGalaxy#828</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/power_law_broken_ell_comps_not_traceable_under_jax.md
@@ -3572,7 +3572,10 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#829](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829) — `active/chameleon_far_field_precision_and_circular_clamp.md`
+- [PyAutoGalaxy#827](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827) — `active/dpie_pie_analytical_hessian_nan_at_off_centre_points.md`
 - [PyAutoGalaxy#822](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822) — `active/power_law_broken_deflections_wrong_at_high_ellipticity.md`
+- [PyAutoGalaxy#828](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/828) — `active/power_law_broken_ell_comps_not_traceable_under_jax.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
