@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 9 |
+| [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 311 |
+| [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1571,6 +1571,14 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
+<details><summary>📋 <a href="active/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti workspaces, output/…</a> — issued 2026-12-02</summary>
+
+```
+Use the start-dev skill. active/gitignore_output_and_test_results.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/703">issue #703</a> — issued 2026-11-26 — awaiting-input</summary>
 
 ```
@@ -1726,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 239 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 238 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2134,7 +2142,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 52</summary>
+<summary><b>bug</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache keyed by id()…</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -2460,14 +2468,6 @@ Use the start-dev skill. draft/bug/autogalaxy/sersic_gradient_decompose_converge
 
 ```
 Use the start-dev skill. draft/bug/autolens/deflections_simulator_no_psf_padding.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/euclid_strong_lens_modeling_pipeline/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti workspaces, output/…</a> — euclid_strong_lens_modeling_pipeline · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/euclid_strong_lens_modeling_pipeline/gitignore_output_and_test_results.md
 ```
 
 </details>
@@ -3338,7 +3338,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-02 | filed | <a href="draft/bug/pyautoheart/heart_health_autoclose_matches_issue_bodies.md">heart-health auto-closer closes any open Heart issue whose body…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/euclid_strong_lens_modeling_pipeline/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti…</a> |
+| 2026-12-02 | issued | <a href="active/gitignore_output_and_test_results.md">Restore missing gitignore rules: test-results/ in the autocti…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autolens_assistant/audit_signature_cache_id_reuse.md">API audit reports false call-argument mismatches: signature cache…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
