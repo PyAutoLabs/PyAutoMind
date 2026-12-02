@@ -1,0 +1,28 @@
+# lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp, biasing its deflections
+
+Type: bug
+Target: PyAutoGalaxy
+Repos:
+- PyAutoGalaxy
+Themes:
+- mass-profiles
+- light-profiles
+Difficulty: small
+Autonomy: supervised
+Priority: low
+Status: draft
+Consequence: judge
+Witness: `lmp.Chameleon` / `lmp.ChameleonSph` deflections at ell_comps = 0 match the exact circular limit to 1e-14 relative (as `mp.ChameleonSph` does after #829), and the light profile is exactly circular at ell_comps = 0; any change to light images is reported (expected ~5e-6 at q = 1).
+Review-minutes: 10
+Unattended: never
+Related: PyAutoGalaxy#829 (mass Chameleon clamp removed)
+Filed: 2026-12-02
+Lane: any
+
+## What is wrong
+
+#829 removed the 0.99999 axis-ratio clamp from the mass `Chameleon`, which only existed because its old deflection formula divided by sqrt(1 - q^2). The light profile `lp.Chameleon` (`autogalaxy/profiles/light/standard/chameleon.py:48`) keeps its own clamp. In the light+mass `lmp.Chameleon`, `lp.Chameleon` comes first in the MRO, so `lmp.ChameleonSph` deflections are still off by 2.8e-7 from exactly circular. They are consistent with the clamped light and convergence, but not exact.
+
+## Fix to consider
+
+Check whether the light formula needs the clamp at all (the #820 / #829 small-e series make q = 1 exact). If not, remove it. Removing it changes light images at q = 1 by about 5e-6, so report that.
