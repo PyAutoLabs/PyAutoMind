@@ -1,17 +1,4 @@
 
-## elliptical-singular-deflections
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819
-- issued: 2026-12-02
-- session: claude-code desktop (WSL), Opus 5.5
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820
-- worktree: /home/jammy/Code/PyAutoLabs-wt/elliptical-singular-deflections
-- repos:
-  - PyAutoGalaxy: feature/elliptical-singular-deflections
-- prompt: active/elliptical_dpie_and_elliptical_nfw_deflections_r.md
-- next: human /prm on PyAutoGalaxy#820 (judge tier; new public names in nfw_elliptical_util). Queued follow-ups #12-14 unblock once PyAutoGalaxy is free.
-- tier: supervised — merge mode: human /prm
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

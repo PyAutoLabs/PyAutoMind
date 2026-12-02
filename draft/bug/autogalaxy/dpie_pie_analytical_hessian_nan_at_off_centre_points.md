@@ -17,7 +17,7 @@ Witness: for `dPIEMassB0`, `dPIEMass` and `PIEMass`, `analytical_hessian_2d_from
 Review-minutes: 15
 Unattended: never
 Epic: cluster-pointsolver-speed
-Related: PyAutoGalaxy#819 (deflections at the same points; `active/elliptical_dpie_and_elliptical_nfw_deflections_r.md`)
+Related: PyAutoGalaxy#819 (deflections at the same points; `complete/2026/12/elliptical-singular-deflections.md`)
 Filed: 2026-12-02
 Lane: any
 

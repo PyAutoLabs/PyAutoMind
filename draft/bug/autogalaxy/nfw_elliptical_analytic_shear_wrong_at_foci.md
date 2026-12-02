@@ -17,7 +17,7 @@ Witness: for elliptical `NFW` (and `NFWMCRLudlow`, `NFWMCRScatterLudlow`), `shea
 Review-minutes: 15
 Unattended: never
 Epic: cluster-pointsolver-speed
-Related: PyAutoGalaxy#819 (deflections at the same points; `active/elliptical_dpie_and_elliptical_nfw_deflections_r.md`)
+Related: PyAutoGalaxy#819 (deflections at the same points; `complete/2026/12/elliptical-singular-deflections.md`)
 Filed: 2026-12-02
 Lane: any
 

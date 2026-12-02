@@ -1,3 +1,22 @@
+Elliptical dPIE/PIE and elliptical NFW deflections were 0/0 at isolated off-centre points, returning NaN, 0 or values wrong by up to the size of the deflection. For the dPIE/PIE these are on the minor axis at y' = 2 c sqrt(eps) (c = ra, rs) and at a zero-core centre; for the NFW they are the foci (+-e r_s, 0). Fixed in PyAutoGalaxy#820:
+
+- **dPIE/PIE:** Keeton (2001) arctan/arctanh form, with dPIE = K[PIE(ra) - PIE(rs)] subtracted through difference identities.
+- **NFW:** a cancellation-free HK24 kernel (`nfw_elliptical_util`).
+- **NFW derivative under JAX:** a `custom_jvp` that uses a focus-anchored Taylor Jacobian from Keeton's integrals near the foci and autodiff elsewhere.
+
+Results:
+
+- **Witness:** values within 1.6e-15 arcsec of mpmath and `jacfwd` within 1.7e-12 relative, at the points and at offsets 1e-12 to 1e-3, for q from 0.2 to 0.99, on NumPy and JAX. The limits are 1e-10 and 1e-8.
+- **Elsewhere:** dense-grid changes of 6e-15 to 9e-12 relative. That is the old code's own round-off: at each worst point the new value is within 8e-16 of mpmath.
+- **Cost:** NFW `jacfwd` takes 3.7x main (down from 64x with the first quadrature version); JAX deflections take 3.6x main.
+- **Tests:** PyAutoGalaxy 2684 passed; PyAutoLens point 359 passed. Smoke: 4 of 5 workspaces passed. The fifth hit one timeout under contention; the script passes alone in 283 s and uses no changed code.
+
+Follow-ups queued: `draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md`, `draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md`, `draft/bug/autogalaxy/power_law_broken_deflections_wrong_at_high_ellipticity.md` (found by the elliptical-profile scan).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820
+
+## Original prompt
+
 # Elliptical dPIE and elliptical NFW deflections return NaN or 0 at isolated off-centre points
 
 Type: bug
