@@ -91,3 +91,14 @@
 - summary: |
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
+
+## profile-identity-py314-union-repr
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815
+- issued: 2026-12-02
+- session: claude-code desktop (local, /health review session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/profile-identity-py314-union-repr
+- prompt: active/profile_identity_golden_python314_union_repr.md
+- repos:
+  - PyAutoGalaxy: feature/profile-identity-py314-union-repr
+- tier: judge — effective level: supervised; merge mode: human /prm
