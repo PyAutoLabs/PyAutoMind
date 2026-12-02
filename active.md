@@ -1,4 +1,17 @@
 
+## nfw-jvp-second-order
+- issue: pending (body under review)
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/nfw-jvp-second-order
+- repos:
+  - PyAutoGalaxy: feature/nfw-jvp-second-order
+- prompt: active/nfw_custom_jvp_second_order_compile_regression.md
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with nfw-shear-foci (shares nfw_elliptical_util.py, disjoint functions)
+- next: cut second-order compile/run cost of nfw_frame_jax back to pre-#820; blocks the next PyAutoGalaxy release
+- tier: supervised — merge mode: human /prm
+
 ## nfw-shear-foci
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/824
 - issued: 2026-12-02
@@ -8,7 +21,7 @@
 - repos:
   - PyAutoGalaxy: feature/nfw-shear-foci
 - prompt: active/nfw_elliptical_analytic_shear_wrong_at_foci.md
-- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, power-law-broken-ell-comps-jax, chameleon-precision, power-law-broken-high-ellipticity (no shared files)
+- coordination: human approved 2026-12-02 parallel PyAutoGalaxy work with dpie-hessian-off-centre, power-law-broken-ell-comps-jax, chameleon-precision, power-law-broken-high-ellipticity (no shared files); also nfw-jvp-second-order (shares nfw_elliptical_util.py, disjoint functions)
 - next: shear from the Keeton Jacobian for xi < 2, HK24 beyond; witness at the foci
 - tier: supervised — merge mode: human /prm
 

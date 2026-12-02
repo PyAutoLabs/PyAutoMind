@@ -19,6 +19,7 @@ Review-minutes: 15
 Unattended: never
 Related: PyAutoGalaxy#819 / #820 (merged 2026-12-02, pending release), #824 (NFW shear, where this was found)
 Filed: 2026-12-02
+Issued: 2026-12-02
 Lane: any
 
 ## Blocks the next PyAutoGalaxy release
