@@ -96,11 +96,15 @@
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/145
 - issued: 2026-12-02
 - session: claude-code desktop (local, /health review session)
-- status: workspace-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/gitignore-output-test-results
 - prompt: active/gitignore_output_and_test_results.md
 - repos:
   - euclid_strong_lens_modeling_pipeline: feature/gitignore-output-test-results
   - autocti_workspace: feature/gitignore-output-test-results
   - autocti_workspace_test: feature/gitignore-output-test-results
+- prs:
+  - https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/146
+  - https://github.com/PyAutoLabs/autocti_workspace/pull/51
+  - https://github.com/PyAutoLabs/autocti_workspace_test/pull/29
 - tier: judge — effective level: supervised; merge mode: human /prm
