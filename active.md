@@ -1,4 +1,16 @@
 
+## elliptical-singular-deflections
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819
+- issued: 2026-12-02
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/elliptical-singular-deflections
+- repos:
+  - PyAutoGalaxy: feature/elliptical-singular-deflections
+- prompt: active/elliptical_dpie_and_elliptical_nfw_deflections_r.md
+- next: implement dPIE/PIE arctan form + NFW stable kernel and custom_jvp; witness tests; dense-grid regression report
+- tier: supervised — merge mode: human /prm
+
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12

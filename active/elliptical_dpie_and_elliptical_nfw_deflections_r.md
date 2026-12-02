@@ -19,6 +19,8 @@ Unattended: never
 Epic: cluster-pointsolver-speed
 Related: PyAutoGalaxy #769, #771, #774, #775 (mass-profile centres, merged 2026-11-29; records `complete/2026/11/mass-profile-centres.md`, `mass-profile-centres-p3.md`, `mass-profile-centres-p3b.md`), `draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md`, `draft/feature/autolens_profiling/point_solver_evidence_move_the_point_solver.md`
 Filed: 2026-11-30
+Issued: 2026-12-02
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819
 Lane: any
 
 ## What is wrong
