@@ -113,9 +113,11 @@
 - issue: https://github.com/PyAutoLabs/autolens_assistant/issues/202
 - issued: 2026-12-02
 - session: claude-code desktop (local, /health review session)
-- status: workspace-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/audit-signature-cache-id-reuse
 - prompt: active/audit_signature_cache_id_reuse.md
 - repos:
   - autolens_assistant: feature/audit-signature-cache-id-reuse
+- prs:
+  - https://github.com/PyAutoLabs/autolens_assistant/pull/203
 - tier: judge — effective level: supervised; merge mode: human /prm
