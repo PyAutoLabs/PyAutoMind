@@ -1619,7 +1619,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the Union[...]…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815">issue #815</a> — issued 2026-12-02 — library-dev</summary>
+<details><summary>📋 <a href="active/profile_identity_golden_python314_union_repr.md">Profile identity test fails on Python 3.14: golden file stores the Union[...]…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/815">issue #815</a> — issued 2026-12-02 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/816">PyAutoGalaxy#816</a></summary>
 
 ```
 Use the start-dev skill. active/profile_identity_golden_python314_union_repr.md
