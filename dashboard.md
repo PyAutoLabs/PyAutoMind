@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/point_solver_evidence_move_the_point_solver.md">Point solver evidence: move the point_solver_robust harness and results into autolens_profiling</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/542">issue #542</a> — issued 2026-12-03 — workspace-dev</summary>
+<details><summary>📋 <a href="active/point_solver_evidence_move_the_point_solver.md">Point solver evidence: move the point_solver_robust harness and results into autolens_profiling</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/542">issue #542</a> — issued 2026-12-03 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/543">autolens_profiling#543</a></summary>
 
 ```
 Use the start-dev skill. active/point_solver_evidence_move_the_point_solver.md
