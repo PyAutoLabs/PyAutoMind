@@ -141,3 +141,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/maint-config-fit-dill
 - repos:
   - autolens_workspace: feature/maint-config-fit-dill
+
+## nuts-diagnostics-jit
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1820
+- issued: 2026-12-03
+- session: shift worker 2026-12-03-pm (013c29a0-b797-454a-ba74-efc454980d9e)
+- status: library-dev
+- prompt: active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md
+- worktree: ~/Code/PyAutoLabs-wt/nuts-diagnostics-jit
+- repos:
+  - PyAutoFit: feature/nuts-diagnostics-jit
+- tier: supervised — merge mode: human /prm
