@@ -19,6 +19,8 @@ Unattended: never
 Epic: cluster-pointsolver-speed
 Related: `draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md` (the research this evidence answers), autolens_workspace#704, PyAutoPulse `tasks/cluster_pointsolver_speed.md` (the entry that will cite this evidence)
 Filed: 2026-11-30
+Issued: 2026-12-03
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/542
 Lane: local-dev
 
 ## Why

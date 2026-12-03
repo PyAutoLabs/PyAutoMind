@@ -1,4 +1,17 @@
 
+## point-solver-evidence
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/542
+- issued: 2026-12-03
+- session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/point-solver-evidence
+- repos:
+  - autolens_profiling: feature/point-solver-evidence
+- prompt: active/point_solver_evidence_move_the_point_solver.md
+- coordination: autolens_profiling shared with multi-galaxy-hard-n40 (human 2026-12-03: "Yes, share it"; override recorded on that entry)
+- epic: cluster-pointsolver-speed (phase 1 of 2: evidence; then the PyAutoPulse Knowledge block)
+- tier: judge — merge mode: human /prm
+
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
 - issued: 2026-12-03
