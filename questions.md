@@ -116,6 +116,10 @@ the ruling on the prompt.
 - asked: 2026-11-27T23:49Z
 - worker: readiness pass
 
+## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
+
+## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
+
 ### Q47. maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an — multi_analysis_jax scrape needs ~1300s on CI vs the 300s cap (and has…
 - task: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/380
@@ -125,10 +129,8 @@ the ruling on the prompt.
 - shift: 2026-12-03-pm
 - asked: 2026-12-03T13:35Z
 - worker: 82ea7d39
-
-## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
-
-## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
+- answered: 2026-12-03T17:40Z by Jammy2211 (chat)
+- answer: none of A–D: run the scrape scripts under PYAUTO_TEST_MODE=2 in smoke after fixing the scrape path, two PyAutoGalaxy aggregator reload bugs and two script bugs; rename dropping _jax. Started via start_dev in chat (pilot: Science/scratch/scrape_test_mode_2026-12-03/).
 
 ### Q3. dataset_model_free_grid_offset_pytree_roundtrip — PyAutoFit is claimed by ep-projected-model-shared-prior (#1773). No f…
 - task: active/dataset_model_free_grid_offset_pytree_roundtrip.md

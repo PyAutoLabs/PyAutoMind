@@ -3,8 +3,9 @@
 Type: maintenance
 Target: autolens_workspace_test
 Repos:
+- PyAutoGalaxy
 - autolens_workspace_test
-Difficulty: small
+Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: draft
@@ -13,7 +14,7 @@ Consequence: judge
 Witness: the entry is gone from the repo's no_run.yaml and the script passes under the smoke cap
 Review-minutes: 9
 Lane: local-dev
-Unattended: ready
+Unattended: never
 Issued: 2026-12-03
 Verified: 2026-12-03 3dcc9c3e (autolens_workspace_test)
 Source-key: no_run:autolens_workspace_test/misc/database/scrape/multi_analysis_jax
@@ -46,3 +47,13 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: no_run:autolens_workspace_test/misc/database/scrape/multi_analysis_jax -->
 <!-- filed 2026-12-03 by the maintenance writer (PyAutoBrain#733) -->
+
+## Scope update (2026-12-03, human in chat): run the scrape scripts under test mode
+
+Q47 answered in chat: none of A–D. The four `misc/database/scrape/*_jax` scripts go back into smoke under `PYAUTO_TEST_MODE=2`. Human: "these tests are important so having them run via this fix is worthwhile"; drop the `_jax` suffix ("no longer novel"). Laptop pilot: `Science/scratch/scrape_test_mode_2026-12-03/README.md` (multi_analysis 12.9 s, slam_multi_one_by_one 10.6 s under the smoke profile + script fixes).
+
+Library first (PyAutoGalaxy; PyAutoFit only if bug 2 lives there, and then ask: it is claimed by nuts-diagnostics-jit):
+1. `autogalaxy/aggregator/agg_util.py::adapt_images_from` reads `adapt_image_plane_mesh_grids` unguarded; rectangular adapt meshes do not write it, so reload raises `TypeError` on `None[1:]`. Guard it as the writer (`galaxy/plot/adapt_plots.py::fits_adapt_images`) does.
+2. Aggregator reload returns a rectangular mesh's fixed int `shape` as floats (`16.0`), failing in `adaptive_rectangular_node_centres_from`. `model.json`/`tracer.json` store ints; it fails under test mode 1 too, so it is not caused by the fake samples. Root-cause it, then fix it with a reload unit test.
+
+Then workspace (autolens_workspace_test): scrape path via `al.with_test_mode_segment(Path("output"))` in all four scripts; `multi_analysis` `grid_offset.grid_offset_1` → `grid_offset[1]`; `slam_multi_one_by_one` drop the `point=...lens.point` line; rename the four scripts dropping `_jax` (update references); remove the `misc/database/scrape/` override in `config/build/profile_smoke.yaml` (check `general.py` and `scaling_relation.py` still pass); remove the four SLOW lines from `config/build/no_run.yaml`; CI re-time from the branch with `Before → after:` in the PR body. Closes the sibling maintenance keys `no_run:…/slam_general_jax`, `…/slam_multi_one_by_one_jax`, `…/slam_pix_jax` as well.
