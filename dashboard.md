@@ -1587,7 +1587,7 @@ Use the start-dev skill. active/maint_config_autolens_workspace_config_general_y
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/835">issue #835</a> — issued 2026-12-03 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1822">PyAutoFit#1822</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/836">PyAutoGalaxy#836</a></summary>
+<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/835">issue #835</a> — issued 2026-12-03 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1822">PyAutoFit#1822</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/836">PyAutoGalaxy#836</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/381">autolens_workspace_test#381</a></summary>
 
 ```
 Use the start-dev skill. active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-03T19:05:15Z",
+  "updated": "2026-12-03T19:12:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "severity": "yellow",
-      "text": "Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap\u2026 \u2014 library-shipped, workspace-pending",
+      "text": "Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1822",
       "prompt": "Use the start-dev skill. active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md"
     },
