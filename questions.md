@@ -116,6 +116,16 @@ the ruling on the prompt.
 - asked: 2026-11-27T23:49Z
 - worker: readiness pass
 
+### Q47. maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an — multi_analysis_jax scrape needs ~1300s on CI vs the 300s cap (and has…
+- task: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/380
+- kind: question
+- ask: multi_analysis_jax scrape needs ~1300s on CI vs the 300s cap (and has a latent grid_offset crash). How should it be handled?
+- options: (a) A: cut search budgets ~10x, keep 5 stages, fix crash, un-park if CI retime fits · (b) B: drop pixelization stages, fix crash, un-park · (c) C: keep parked (release-only), fix crash, record measured reason · (d) D: retire the script if slam_*_jax siblings cover it
+- shift: 2026-12-03-pm
+- asked: 2026-12-03T13:35Z
+- worker: 82ea7d39
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->

@@ -14,6 +14,7 @@ Witness: the entry is gone from the repo's no_run.yaml and the script passes und
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Issued: 2026-12-03
 Verified: 2026-12-03 3dcc9c3e (autolens_workspace_test)
 Source-key: no_run:autolens_workspace_test/misc/database/scrape/multi_analysis_jax
 

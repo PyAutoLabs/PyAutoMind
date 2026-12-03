@@ -142,3 +142,14 @@
 - repos:
   - PyAutoFit: feature/nuts-diagnostics-jit
 - tier: supervised — merge mode: human /prm
+
+## maint-no-run-scrape-multi-analysis-jax
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/380
+- issued: 2026-12-03
+- session: shift worker 2026-12-03-pm (82ea7d39-fa1f-4088-9092-4f2ff1a1d1e3)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/autolens_workspace_test/issues/380
+- prompt: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
+- note: no repo claim, branch or worktree yet. CI retime 47112314690: SLOW confirmed (~1200-1340 s cumulative vs 300 s cap; every stage 65-300 s), plus latent crash at line 665 (grid_offset is a tuple on an instance; use [1]). Options A cut budgets / B drop pix stages / C keep parked + fix / D retire; the same answer likely covers the slam_*_jax siblings
+- next: next shift resumes on the human's pick — branch feature/maint-no-run-scrape-multi-analysis-jax, re-time from the branch
+- tier: supervised — merge mode: human /prm
