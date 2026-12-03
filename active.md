@@ -149,7 +149,9 @@
 - workspace-issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/380
 - issued: 2026-12-03
 - session: Claude Code desktop chat (Opus 5.5), 2026-12-03; was shift worker 2026-12-03-pm (82ea7d39-fa1f-4088-9092-4f2ff1a1d1e3), slug maint-no-run-scrape-multi-analysis-jax
-- status: library-dev
+- status: library-shipped, workspace-pending
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1822
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/836
 - worktree: ~/Code/PyAutoLabs-wt/scrape-scripts-test-mode
 - repos:
   - PyAutoGalaxy: feature/scrape-scripts-test-mode
@@ -158,6 +160,6 @@
 - coordination: PyAutoFit shared with nuts-diagnostics-jit (human override 2026-12-03); this task changes autofit/database/model only
 - prompt: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
 - note: Q47 answered in chat — run the four scrape scripts under PYAUTO_TEST_MODE=2 in smoke. Library first (PyAutoGalaxy#835: adapt mesh-grid None guard + float mesh shape on aggregator reload), then workspace (#380: scrape path, grid_offset, point line, drop _jax, profile_smoke override, no_run). Pilot: Science/scratch/scrape_test_mode_2026-12-03/. PyAutoFit only if bug 2 lives there (claimed by nuts-diagnostics-jit; ask first).
-- next: bug 1 committed in PyAutoGalaxy (0223103c); bug 2 root cause PyAutoFit autofit/database/model/instance.py:96 (Value stored as sa.Float) — fix with a stored value type + migration step, then /ship_library (PyAutoFit + PyAutoGalaxy)
+- next: workspace phase (autolens_workspace_test#380) in progress on feature/scrape-scripts-test-mode; human /prm the library PRs (PyAutoFit#1822 then PyAutoGalaxy#836), then ship_workspace
 - tier: supervised — merge mode: human /prm
 
