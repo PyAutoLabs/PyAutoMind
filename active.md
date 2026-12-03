@@ -173,12 +173,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/85
 - issued: 2026-12-03
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, workspace-pending
 - worktree: ~/Code/PyAutoLabs-wt/noise-empirical-calibration
 - repos:
   - PyAutoReduce: feature/noise-empirical-calibration
 - prompt: active/the_hst_noise_map_applies_casertano_r.md
-- next: implement estimator + dial, tests, validate three modes on reduce_hst_f814w lenses, ship_library
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/86
+- heart: STALE at ship (PyAutoReduce not polled); human go-ahead 2026-12-03
+- next: James /prm #86; then /start_workspace for autoreduce_workspace guides (noise_maps.py, hst_wfc3_ir/step_by_step.py, keck_nirc2/start_here.py)
 - tier: judge — merge mode: human /prm
 
 ## worktree-activate-derive-libs
