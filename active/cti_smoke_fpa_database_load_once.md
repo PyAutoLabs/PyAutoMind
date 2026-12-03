@@ -13,6 +13,8 @@ Witness: `scripts/plot/fpa/imaging_ci/database.py` builds the full-dataset list 
 Review-minutes: 3
 Lane: any
 Filed: 2026-12-03
+Issued: 2026-12-03
+Issue: https://github.com/PyAutoLabs/autocti_workspace/issues/52
 
 Request (verbatim, from the /health session 2026-12-03):
 

@@ -1,4 +1,15 @@
 
+## cti-smoke-fpa-database-load-once
+- issue: https://github.com/PyAutoLabs/autocti_workspace/issues/52
+- issued: 2026-12-03
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cti-smoke-fpa-database-load-once
+- repos:
+  - autocti_workspace: feature/cti-smoke-fpa-database-load-once
+- prompt: active/cti_smoke_fpa_database_load_once.md
+- next: baseline-time the fpa group from a fresh clone, then load-once edit of scripts/plot/fpa/imaging_ci/database.py, re-measure, /ship_workspace
+- tier: safe — merge mode: auto-merge on green if the Witness passes
+
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
