@@ -143,3 +143,16 @@
   - PyAutoFit: feature/nuts-diagnostics-jit
 - conflict-override: scrape-scripts-test-mode (human 2026-12-03, in chat): PyAutoFit autofit/database/model only (int values stored as Float, PyAutoGalaxy#835 bug 2); no file overlap with the BlackJAX diagnostics change
 - tier: supervised — merge mode: human /prm
+
+## env-test-mode-token
+- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/346
+- issued: 2026-12-03
+- session: Claude Code desktop chat (Opus 5.5), 2026-12-03
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/env-test-mode-token
+- repos:
+  - PyAutoHands: feature/env-test-mode-token
+  - autolens_workspace_test: feature/env-test-mode-token
+- prompt: active/let_workspace_scripts_declare_test_mode_in.md
+- next: PyAutoHands token + validator + tests (ship first), then the six scrape-script declarations and the release override removal in autolens_workspace_test
+- tier: supervised — merge mode: human /prm

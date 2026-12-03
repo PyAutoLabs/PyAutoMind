@@ -9,6 +9,7 @@ Difficulty: small
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Issued: 2026-12-03
 Consequence: judge
 Witness: the `misc/database/scrape/` override is gone from `profile_release.yaml`; the six scrape scripts declare the token; the profile validator passes; and the six run at test mode 2 under both the smoke and release profiles (runner logs show the resolved env).
 Review-minutes: 9
