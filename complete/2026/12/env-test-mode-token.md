@@ -1,3 +1,17 @@
+Workspace scripts can now declare test mode themselves: `ENV: test_mode` in the `__Env__` section sets `PYAUTO_TEST_MODE=2`, `PYAUTO_SMALL_DATASETS=1` and `PYAUTO_FAST_PLOTS=1` in every profile. It replaced the last release-profile override in autolens_workspace_test.
+
+## What shipped
+- **PyAutoHands#347**: `ENV_SETTING_TOKENS` in `autohands/env_config.py`, separate from the releasing table (allowlist guard unchanged). Setting tokens apply before releasing tokens, so `test_mode full_datasets` is test mode at full resolution. `test_mode` with `real_search`/`real_output` raises. Validator: round-trip check for set values; `--strict-declarations` warns on an override whose `set:` equals a setting token's values. Docs §10. 673 tests pass (4 local-only `test_tombstone` sdist failures, same on main); control fails 6 new tests. A follow-up commit reworded a comment that named a workspace (PyAutoMind tenant firewall).
+- **autolens_workspace_test#382**: six `misc/database/scrape/` scripts declare `test_mode` (`scaling_relation.py`: `test_mode full_datasets`); `profile_release.yaml` override removed. Resolved env identical before/after under both profiles; strict validator 0/0; six pass under both profiles.
+
+Net run-rule exceptions: 1 removed, 0 added.
+
+## Follow-ups (not filed)
+- Promote the set-override warning to an error now that no workspace carries a matching override.
+- Inventory remaining run exceptions across workspaces (`no_run` tags, profile overrides such as autolens_workspace `interferometer/features/datacube/delaunay`, in-script forced test modes, smoke demotions).
+
+## Original prompt
+
 # Let workspace scripts declare test mode in their `__Env__` section
 
 Type: feature
