@@ -180,3 +180,15 @@
 - prompt: active/the_hst_noise_map_applies_casertano_r.md
 - next: implement estimator + dial, tests, validate three modes on reduce_hst_f814w lenses, ship_library
 - tier: judge — merge mode: human /prm
+
+## worktree-activate-derive-libs
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/794
+- issued: 2026-12-03
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/worktree-activate-derive-libs
+- repos:
+  - PyAutoBrain: feature/worktree-activate-derive-libs
+- prompt: active/worktree_activate_misses_reduce_library.md
+- next: derive bundle PYTHONPATH from repos.yaml package:, tests, ship_library
+- tier: judge — merge mode: human /prm
