@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-03T13:37:07Z",
+  "updated": "2026-12-03T17:50:08Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -24,12 +24,6 @@
       "text": "The imaging `features/advanced/subhalo/sensitivity` example needs improving and padding out before \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/702",
       "prompt": "Use the start-dev skill. active/group_subhalo_sensitivity.md"
-    },
-    {
-      "severity": "red",
-      "text": "Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/380",
-      "prompt": "Use the start-dev skill. active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md"
     },
     {
       "severity": "red",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#781 \u2014 jax-trace-mass-profiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781",
       "prompt": null
     }
   ]

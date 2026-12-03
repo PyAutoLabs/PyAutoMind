@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_11 queued · 1 question_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -43,9 +43,8 @@ _11 queued · 1 question_
 10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (1 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
 
-- Q47 — multi_analysis_jax scrape needs ~1300s on CI vs the 300s cap (and has a latent grid_offset crash). How should it be handled? (https://github.com/PyAutoLabs/autolens_workspace_test/issues/380, today)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 7 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 7 days)
 - Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 7 days)
@@ -1588,7 +1587,7 @@ Use the start-dev skill. active/maint_config_autolens_workspace_config_general_y
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/380">issue #380</a> — issued 2026-12-03 — awaiting-input</summary>
+<details><summary>📋 <a href="active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md">Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/835">issue #835</a> — issued 2026-12-03 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
