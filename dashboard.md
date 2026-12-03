@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 314 |
+| [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1750,7 +1750,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 240 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 240 · local-dev 29 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1801,7 +1801,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 44</summary>
+<summary><b>feature</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1903,6 +1903,14 @@ Use the start-dev skill. draft/feature/pyautobrain/brain_board_follow_ups.md
 
 ```
 Use the start-dev skill. draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautohands/promote_the_validate_env_profiles_py_strict.md">Promote the validate_env_profiles.py --strict-declarations set-override WARNING to an ERROR. PyAutoHands#347 (2026-12-03) added…</a> — pyautohands · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautohands/promote_the_validate_env_profiles_py_strict.md
 ```
 
 </details>
@@ -2595,7 +2603,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 30</summary>
+<summary><b>research</b> — 31</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2713,6 +2721,14 @@ Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_d
 
 ```
 Use the start-dev skill. draft/research/libraries/intel_macos_support_policy.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md">Inventory every workspace run exception and propose which can be retired</a> — pyautohands · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md
 ```
 
 </details>
