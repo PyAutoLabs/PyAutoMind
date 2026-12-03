@@ -137,6 +137,7 @@
 - session: shift worker 2026-12-03-pm (013c29a0-b797-454a-ba74-efc454980d9e)
 - status: library-dev
 - prompt: active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1821
 - worktree: ~/Code/PyAutoLabs-wt/nuts-diagnostics-jit
 - repos:
   - PyAutoFit: feature/nuts-diagnostics-jit
