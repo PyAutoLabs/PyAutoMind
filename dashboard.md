@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 320 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 78
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1734,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 240 · local-dev 29 · ral 28 · wsl-data 21 · gpu 1
+Lanes: any 240 · local-dev 29 · ral 28 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2150,7 +2150,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 54</summary>
+<summary><b>bug</b> — 58</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2308,6 +2308,22 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 ```
 Use the start-dev skill. draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/local_weight_deficit_cannot_see_detector_column.md"><code>local_weight_deficit</code> cannot see detector-column stripes on a north-up mosaic</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/local_weight_deficit_cannot_see_detector_column.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/record_the_calibration_state_and_exposure_facts.md
 ```
 
 </details>
@@ -2548,6 +2564,22 @@ Use the start-dev skill. draft/bug/autogalaxy/gnfw_mge_potential_gradient_drifts
 
 ```
 Use the start-dev skill. draft/bug/pyautolens/point_source_json_datasets_record_no_regime.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/subtract_a_local_background_from_epsf_star.md">Subtract a local background from ePSF star stamps; fix the PSF diagnostics</a> — autoreduce · small · supervised · high (blocks every route a / b psf comparison)</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/subtract_a_local_background_from_epsf_star.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/the_hst_noise_map_applies_casertano_r.md">The HST noise map applies Casertano R on top of an IVM…</a> — autoreduce · medium · supervised · high (scales every chi-squared and evidence difference)</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/the_hst_noise_map_applies_casertano_r.md
 ```
 
 </details>
