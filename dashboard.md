@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 10 |
+| [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 312 |
+| [Backlog](#backlog) | 311 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1555,6 +1555,14 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/cti_smoke_fpa_database_load_once.md">Speed up the autocti_workspace FPA database smoke script by loading each result…</a> — <a href="https://github.com/PyAutoLabs/autocti_workspace/issues/52">issue #52</a> — issued 2026-12-03 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/cti_smoke_fpa_database_load_once.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -1726,7 +1734,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 240 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 239 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2800,7 +2808,7 @@ Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_cal
 </details>
 
 <details>
-<summary><b>maintenance</b> — 22</summary>
+<summary><b>maintenance</b> — 21</summary>
 
 <details><summary>📋 <a href="draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> — workspaces · small · supervised · high</summary>
 
@@ -2886,14 +2894,6 @@ Use the start-dev skill. draft/maintenance/workspaces/pynufft_removal_downstream
 
 ```
 Use the start-dev skill. draft/maintenance/autoarray/small_datasets_followups_after_8c.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autocti/cti_smoke_fpa_database_load_once.md">Speed up the autocti_workspace FPA database smoke script by loading each result…</a> — autocti · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autocti/cti_smoke_fpa_database_load_once.md
 ```
 
 </details>
@@ -3353,7 +3353,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-03 | filed | <a href="draft/maintenance/autocti/cti_smoke_fpa_database_load_once.md">Speed up the autocti_workspace FPA database smoke script by loading…</a> |
+| 2026-12-03 | issued | <a href="active/cti_smoke_fpa_database_load_once.md">Speed up the autocti_workspace FPA database smoke script by loading…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
