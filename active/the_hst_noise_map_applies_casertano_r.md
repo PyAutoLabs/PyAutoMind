@@ -10,6 +10,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: high (scales every chi-squared and evidence difference)
 Status: formalised
+Issued: 2026-12-03
 Consequence: judge
 Witness: with noise_calibration="empirical", blank-sky noise map / sigma_5 = 1.00 within 3% on the three SLACS reductions, and "ivm_times_r" reproduces the Session 1 default maps exactly
 Review-minutes: 2
