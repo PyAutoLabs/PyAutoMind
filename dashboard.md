@@ -1595,7 +1595,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/540">issue #540</a> — issued 2026-12-02 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/99">PyAutoPulse#99</a></summary>
+<details><summary>📋 <a href="active/multi_galaxy_hard_n40_cell.md">Add a multi_galaxy "hard" MGE cell at N=40…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/540">issue #540</a> — issued 2026-12-02 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/99">PyAutoPulse#99</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/541">autolens_profiling#541</a></summary>
 
 ```
 Use the start-dev skill. active/multi_galaxy_hard_n40_cell.md
