@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Issued: 2026-12-03
 Verified: 2026-12-03 e41c2cd9 (autolens_workspace)
 Source-key: config:autolens_workspace:config/general.yaml:output.fit_dill
 

@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 2
 Lane: local-dev
 Unattended: ready
+Issued: 2026-12-03
 Verified: 2026-12-03 1149ed59 (autogalaxy_workspace)
 Source-key: escapes:autogalaxy_workspace:scripts/interferometer/features/multi_gaussian_expansion/likelihood_function.py:latex-escapes
 
