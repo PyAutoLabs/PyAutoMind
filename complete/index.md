@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2545 records across 12 buckets.
+2547 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -133,6 +133,8 @@ markers; everything below GENERATED is rebuilt.
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…
 - [maint-shift-rough-edges](2026/12/maint-shift-rough-edges.md) — Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. …
 - [maint-shift-watcher-prm-wait](2026/12/maint-shift-watcher-prm-wait.md) — Shipped as item 2 of maint-shift-rough-edges (commit 764be41). A named task held only by another task's claim …
+- [maint_ci_pyautoinsight_pages_dashboard](2026/12/maint_ci_pyautoinsight_pages_dashboard.md)
+- [maint_ci_pyautonerves_nerves_board](2026/12/maint_ci_pyautonerves_nerves_board.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
 - [nfw-shear-foci](2026/12/nfw-shear-foci.md)
