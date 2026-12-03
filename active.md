@@ -1,4 +1,15 @@
 
+## witt-wynne-b-norm-sky-pa
+- issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
+- issued: 2026-12-02
+- status: awaiting-review
+- worktree: none (pushed to origin; local removed 2026-12-03)
+- repos:
+  - euclid_strong_lens_modeling_pipeline: feature/witt-wynne-b-norm-sky-pa (PR https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/147)
+  - ECLIPSE_lens_catalogue: feature/witt-wynne-frame-note (PR https://github.com/PyAutoLabs/ECLIPSE_lens_catalogue/pull/14)
+- next: human /prm; merge ECLIPSE#14 together with euclid#147 (or once regenerated Witt-Wynne files are uploaded). Recreate a worktree from the remote branches if more edits are needed.
+- tier: judge — merge mode: human /prm
+
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12
