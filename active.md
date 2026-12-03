@@ -161,11 +161,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/346
 - issued: 2026-12-03
 - session: Claude Code desktop chat (Opus 5.5), 2026-12-03
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/347
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/382
 - worktree: ~/Code/PyAutoLabs-wt/env-test-mode-token
 - repos:
   - PyAutoHands: feature/env-test-mode-token
   - autolens_workspace_test: feature/env-test-mode-token
 - prompt: active/let_workspace_scripts_declare_test_mode_in.md
-- next: PyAutoHands token + validator + tests (ship first), then the six scrape-script declarations and the release override removal in autolens_workspace_test
+- next: human /prm PyAutoHands#347, then autolens_workspace_test#382 (library-first; old Hands rejects ENV: test_mode). After both merge, the --strict-declarations set-override warning can become an error.
 - tier: supervised — merge mode: human /prm

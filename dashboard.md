@@ -1587,7 +1587,7 @@ Use the start-dev skill. active/intake_apply_crashes_on_memory_citations_when.md
 
 </details>
 
-<details><summary>📋 <a href="active/let_workspace_scripts_declare_test_mode_in.md">Let workspace scripts declare test mode in their <code>__Env__</code> section</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/346">issue #346</a> — issued 2026-12-03 — library-dev</summary>
+<details><summary>📋 <a href="active/let_workspace_scripts_declare_test_mode_in.md">Let workspace scripts declare test mode in their <code>__Env__</code> section</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/346">issue #346</a> — issued 2026-12-03 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/347">PyAutoHands#347</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/382">autolens_workspace_test#382</a></summary>
 
 ```
 Use the start-dev skill. active/let_workspace_scripts_declare_test_mode_in.md
