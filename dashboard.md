@@ -57,7 +57,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-03-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 2 finished · tokens 534638 of 5000000 (cache-read 15472038) · review-at 2026-12-03T15:00Z (as of 2026-12-03T13:13:56Z) · [shift issue #618](https://github.com/PyAutoLabs/PyAutoMind/issues/618#issuecomment-7379307732)
+Live: LIVE · 1 running, 3 finished · tokens 735549 of 5000000 (close-outs 86030; cache-read 22701062) · review-at 2026-12-03T15:00Z (as of 2026-12-03T13:31:08Z) · [shift issue #618](https://github.com/PyAutoLabs/PyAutoMind/issues/618#issuecomment-7379307732)
 
 _(nothing to review yet)_
 
@@ -1597,7 +1597,7 @@ Use the start-dev skill. active/maint_config_autolens_workspace_config_general_y
 
 </details>
 
-<details><summary>📋 <a href="active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md">Maintenance: [over budget] 1 unit test in <code>test_autofit/non_linear/search/test_conformance_backend.py</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1820">issue #1820</a> — issued 2026-12-03 — library-dev</summary>
+<details><summary>📋 <a href="active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md">Maintenance: [over budget] 1 unit test in <code>test_autofit/non_linear/search/test_conformance_backend.py</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1820">issue #1820</a> — issued 2026-12-03 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1821">PyAutoFit#1821</a></summary>
 
 ```
 Use the start-dev skill. active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md
