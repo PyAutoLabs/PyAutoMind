@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 314 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -159,7 +159,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 73
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1742,7 +1742,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 239 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 239 · local-dev 28 · ral 28 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1793,7 +1793,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 44</summary>
+<summary><b>feature</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1895,6 +1895,14 @@ Use the start-dev skill. draft/feature/pyautobrain/brain_board_follow_ups.md
 
 ```
 Use the start-dev skill. draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautohands/let_workspace_scripts_declare_test_mode_in.md">Let workspace scripts declare test mode in their <code>__Env__</code> section</a> — pyautohands · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautohands/let_workspace_scripts_declare_test_mode_in.md
 ```
 
 </details>
