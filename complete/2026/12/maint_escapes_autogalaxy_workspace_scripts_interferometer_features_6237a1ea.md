@@ -46,3 +46,15 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: escapes:autogalaxy_workspace:scripts/interferometer/features/multi_gaussian_expansion/likelihood_function.py:latex-escapes -->
 <!-- filed 2026-12-03 by the maintenance writer (PyAutoBrain#733) -->
+
+## Outcome (2026-12-03, shift 2026-12-03-pm)
+
+- Status: complete (merged)
+- PR: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/290 (merge 924120d35fc965e3f655ba0c94d1691a1f0e4353, head edc8d21fc874c706d4c25597cf4b4f3a34f710a6)
+- Issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/289 (closed)
+- Change: the module docstring of `scripts/interferometer/features/multi_gaussian_expansion/likelihood_function.py` is now raw (`r"""`); `$\chi^2$` (two places) carried the invalid escape `\c`. The module docstring holds no other backslash, so its value is unchanged and the generated notebook markdown is unchanged.
+- Witness (close-out session, on the PR head): Brain's `_hygiene_escapes` scan over the task root reads mode `clean` (8 repos, 0 parse errors, nothing unscanned) with the key absent; the file reads main `warned 1 silent 0` → head `warned 0 silent 0`. The ledger form follows on the next hygiene run.
+- Gate: witness pass / review CLEAN (one-line `r"""` prefix; public-names CLEAN) / Heart green / CI GREEN 8/8.
+- Merged by the independent close-out session (claude-opus-5-5) with `--match-head-commit`.
+- Follow-up not done here (noted by the worker): later narrative docstrings in this file double their backslashes, so the notebook may show `\\`. That is a separate rendering fix.
+- Revert: `git -C autogalaxy_workspace revert -m 1 924120d35fc965e3f655ba0c94d1691a1f0e4353`

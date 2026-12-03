@@ -121,17 +121,6 @@
 - next: phase 1 PyAutoPulse#99 MERGED 2026-12-03 (443e33a2). Phase 2 MERGED: autolens_profiling#541 (b9bb627f, 2026-12-03); Pulse ingested it (197c6de, receipt ok). Phase 3 submitted 2026-12-03 09:30 UTC from RAL worktree inference/autolens_inference_wt/multi-galaxy-hard-n40 @ 1108b6b (campaign mgh40_phase3): 419780_0/1 Nautilus A100 live150/500, 419782 af.NSS A100, 419783 Nautilus ral CPU. Interim 12-03: 419780_0 (Nautilus live150) COMPLETED in a WRONG MODE (max log L -479,010 vs +26,338 at truth; Einstein radii ~5-6" vs 0.5-1.0"); live500 GPU/CPU look stuck the same; human decision 12-03: let all finish, decide the prior/rerun question afterwards. On completion: hpc/sync pull (PROJECT_NAME=autolens_inference_wt/multi-galaxy-hard-n40), export + Insight validate, /ship_workspace autolens_inference. Then phase 4 (GalileanNS A100 + Insight).
 - tier: judge — merge mode: human /prm
 
-## maint-escapes-ag-interferometer-mge
-- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/289
-- issued: 2026-12-03
-- session: shift worker 2026-12-03-pm (0680ed31-f068-4d9f-b1d1-bba7cc09dbca)
-- status: awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/maint-escapes-ag-interferometer-mge
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/290
-- prompt: active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md
-- repos:
-  - autogalaxy_workspace: feature/maint-escapes-ag-interferometer-mge
-
 ## maint-config-fit-dill
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/727
 - issued: 2026-12-03
