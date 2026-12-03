@@ -134,29 +134,6 @@
 - next: phase 1 PyAutoPulse#99 MERGED 2026-12-03 (443e33a2). Phase 2 MERGED: autolens_profiling#541 (b9bb627f, 2026-12-03); Pulse ingested it (197c6de, receipt ok). Phase 3 submitted 2026-12-03 09:30 UTC from RAL worktree inference/autolens_inference_wt/multi-galaxy-hard-n40 @ 1108b6b (campaign mgh40_phase3): 419780_0/1 Nautilus A100 live150/500, 419782 af.NSS A100, 419783 Nautilus ral CPU. Interim 12-03: 419780_0 (Nautilus live150) COMPLETED in a WRONG MODE (max log L -479,010 vs +26,338 at truth; Einstein radii ~5-6" vs 0.5-1.0"); live500 GPU/CPU look stuck the same; human decision 12-03: let all finish, decide the prior/rerun question afterwards. On completion: hpc/sync pull (PROJECT_NAME=autolens_inference_wt/multi-galaxy-hard-n40), export + Insight validate, /ship_workspace autolens_inference. 419782 af.NSS COMPLETED in the TRUE mode (max log L 26,349, log Z 26,103.7, 1.82M evals, 3.6 h). Phase 4 SUBMITTED 12-03 14:07: GalileanNS RAL job 419786 (A100, 40 h; Science/development/galilean_ns/galilean_ns_mgh40.py, hpc/sync push-submit; ~22.6 s/iteration, est. ~16 h). On completion: hpc/sync pull output from that folder, commit only its summary JSON to autolens_inference, Insight.
 - tier: judge — merge mode: human /prm
 
-## maint-config-fit-dill
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/727
-- issued: 2026-12-03
-- session: shift worker 2026-12-03-pm (10a9981a-d921-417b-af73-a546cc04f3c7)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/728
-- worktree: ~/Code/PyAutoLabs-wt/maint-config-fit-dill
-- repos:
-  - autolens_workspace: feature/maint-config-fit-dill
-
-## nuts-diagnostics-jit
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1820
-- issued: 2026-12-03
-- session: shift worker 2026-12-03-pm (013c29a0-b797-454a-ba74-efc454980d9e)
-- status: library-dev
-- prompt: active/maint_slow_unit_pyautofit_test_autofit_non_linear_search_test_conf.md
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1821
-- worktree: ~/Code/PyAutoLabs-wt/nuts-diagnostics-jit
-- repos:
-  - PyAutoFit: feature/nuts-diagnostics-jit
-- conflict-override: scrape-scripts-test-mode (human 2026-12-03, in chat): PyAutoFit autofit/database/model only (int values stored as Float, PyAutoGalaxy#835 bug 2); no file overlap with the BlackJAX diagnostics change
-- tier: supervised — merge mode: human /prm
-
 ## interferometer-dirty-map-noise
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/724
 - issued: 2026-12-03

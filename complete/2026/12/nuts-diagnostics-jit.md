@@ -1,3 +1,13 @@
+Shift 2026-12-03-pm maintenance task: `test_conformance_backend.py::test_backend_runs_in_reduced_test_mode[BlackJAXNUTS]` was over Heart's 5 s unit budget (7.89 s py3.13, 6.78 s py3.12). The time was eager post-fit BlackJAX diagnostics, not sampling.
+
+## What shipped
+- **PyAutoFit#1821** (merged 2026-12-03 by human /prm): the diagnostics (`effective_sample_size`, `ess_bulk`, `ess_tail`, `rhat`) run under `jax.jit`, cached per estimator set (`_jitted_estimators`), so each shape compiles once per process. Sampler, test and budget unchanged. Laptop 18.07 s → 7.45 s (advisory).
+
+## Witness (pending)
+Post-merge CI unit timings back under 0.8 × budget on Heart's board.
+
+## Original prompt
+
 # Maintenance: [over budget] 1 unit test in `test_autofit/non_linear/search/test_conformance_backend.py` 
 
 Type: maintenance

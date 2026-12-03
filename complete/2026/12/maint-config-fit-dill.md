@@ -1,3 +1,13 @@
+Shift 2026-12-03-pm maintenance task: hygiene config finding `config:autolens_workspace:config/general.yaml:output.fit_dill` (a library config key missing downstream).
+
+## What shipped
+- **autolens_workspace#728** (merged 2026-12-03 by human /prm): `output.fit_dill: false` added first under `output:` in `config/general.yaml`, mirroring PyAutoLens's default. No library reads the key, so no behaviour change. Hygiene config check clean on the branch.
+
+## Follow-up (not filed)
+The key is dead in every library; removing it from PyAutoLens and then the workspace is the cleaner fix.
+
+## Original prompt
+
 # Maintenance: library config key `output.fit_dill` is absent from autolens_workspace/config/general.yaml
 
 Type: maintenance
