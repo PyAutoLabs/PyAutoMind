@@ -1,3 +1,11 @@
+Task-bundle `activate.sh` no longer hardcodes its library list. `bin/worktree.sh` dropped `PYAUTO_LIBS` (which had missed PyAutoReduce, so `import autoreduce` in a PyAutoReduce worktree resolved to the canonical checkout through the venv's editable install). The bundle PYTHONPATH now lists every repos.yaml entry declaring a `package:`, in manifest order, by flat bundle name: `_repo_paths.py packages` / `pyauto_repo_packages` / `worktree_package_repos`, the same source the workspace-root `activate.sh` reads. Generation fails loudly when no package is declared.
+
+Evidence: hermetic tests (7 fail on old main, pass after); Brain suite 3277 passed locally, CI green on 3.12 and 3.13; regenerated `noise-empirical-calibration` activate script resolved `autoreduce` to the worktree; tenant firewall clean.
+
+Follow-ups not done: existing bundles keep their old `activate.sh` until regenerated; the `PyAutoBrain/bin/worktree.sh` FIREWALL_ALLOWLIST entry can drop the library names; bundle `activate.sh` lacks the root's `organs/PyAutoHeart` entry.
+
+## Original prompt
+
 # Task-bundle `activate.sh` leaves PyAutoReduce off PYTHONPATH, so worktree tests run main's autoreduce
 
 Type: bug

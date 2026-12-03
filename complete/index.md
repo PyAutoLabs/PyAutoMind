@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2552 records across 12 buckets.
+2553 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -153,6 +153,7 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 
 ## 2026/11
 
