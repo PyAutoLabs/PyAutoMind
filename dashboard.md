@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 10 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 311 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1726,7 +1726,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 239 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
+Lanes: any 240 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2800,7 +2800,7 @@ Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_cal
 </details>
 
 <details>
-<summary><b>maintenance</b> — 21</summary>
+<summary><b>maintenance</b> — 22</summary>
 
 <details><summary>📋 <a href="draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> — workspaces · small · supervised · high</summary>
 
@@ -2822,6 +2822,14 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 ```
 Use the start-dev skill. draft/maintenance/workspaces/issue_templates_route_bugs_to_hub.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/autocti/speed_up_autocti_smoke_and_release_runs.md">Speed up autocti smoke and release runs, including PYAUTO_SMALL_DATASETS support</a> — autocti · too-large · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/maintenance/autocti/speed_up_autocti_smoke_and_release_runs.md
 ```
 
 </details>
