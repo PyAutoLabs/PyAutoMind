@@ -125,8 +125,9 @@
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/289
 - issued: 2026-12-03
 - session: shift worker 2026-12-03-pm (0680ed31-f068-4d9f-b1d1-bba7cc09dbca)
-- status: workspace-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/maint-escapes-ag-interferometer-mge
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/290
 - prompt: active/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md
 - repos:
   - autogalaxy_workspace: feature/maint-escapes-ag-interferometer-mge
@@ -135,7 +136,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/727
 - issued: 2026-12-03
 - session: shift worker 2026-12-03-pm (10a9981a-d921-417b-af73-a546cc04f3c7)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/728
 - worktree: ~/Code/PyAutoLabs-wt/maint-config-fit-dill
 - repos:
   - autolens_workspace: feature/maint-config-fit-dill
