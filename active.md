@@ -189,10 +189,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/794
 - issued: 2026-12-03
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/795
 - worktree: ~/Code/PyAutoLabs-wt/worktree-activate-derive-libs
 - repos:
   - PyAutoBrain: feature/worktree-activate-derive-libs
 - prompt: active/worktree_activate_misses_reduce_library.md
-- next: derive bundle PYTHONPATH from repos.yaml package:, tests, ship_library
+- next: human /prm on PyAutoBrain#795 (judge); after merge regenerate existing bundles' activate.sh (noise-empirical-calibration first)
 - tier: judge — merge mode: human /prm
