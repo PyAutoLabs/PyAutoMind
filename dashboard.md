@@ -1651,7 +1651,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/the_hst_noise_map_applies_casertano_r.md">The HST noise map applies Casertano R on top of an IVM…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/85">issue #85</a> — issued 2026-12-03 — library-dev</summary>
+<details><summary>📋 <a href="active/the_hst_noise_map_applies_casertano_r.md">The HST noise map applies Casertano R on top of an IVM…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/85">issue #85</a> — issued 2026-12-03 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/86">PyAutoReduce#86</a></summary>
 
 ```
 Use the start-dev skill. active/the_hst_noise_map_applies_casertano_r.md
