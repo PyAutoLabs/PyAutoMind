@@ -64,3 +64,4 @@ The `?` cells were filled at the 4c close-out on 2026-11-29 (PyAutoBrain#574): `
 The 2026-11-24-am `tokens` cell was corrected on 2026-11-29 from `unmeasured` to 856496 (689002 measured + 167494 from Codex session `ed9c0813`, which the watcher marked unmeasured while it was still running; read again after PyAutoBrain#760). `pilot.jsonl` carries the same correction.
 | 2026-11-29-pm | live | 45 | 11 | ? | - | 3 | 3 | 0 | ? | 0 | 0 | 931933 | 0 |
 | 2026-11-30-pm | live | 45 | 20 | ? | - | 0 | 0 | 0 | ? | 0 | 0 | 172876 | 0 |
+| 2026-12-03-pm | live | 45 | 29 | ? | - | 1 | 1 | 0 | ? | 0 | 0 | 774389 | 0 |
