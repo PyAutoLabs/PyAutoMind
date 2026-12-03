@@ -141,6 +141,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/nuts-diagnostics-jit
 - repos:
   - PyAutoFit: feature/nuts-diagnostics-jit
+- conflict-override: scrape-scripts-test-mode (human 2026-12-03, in chat): PyAutoFit autofit/database/model only (int values stored as Float, PyAutoGalaxy#835 bug 2); no file overlap with the BlackJAX diagnostics change
 - tier: supervised — merge mode: human /prm
 
 ## scrape-scripts-test-mode
@@ -153,8 +154,10 @@
 - repos:
   - PyAutoGalaxy: feature/scrape-scripts-test-mode
   - autolens_workspace_test: feature/scrape-scripts-test-mode
+  - PyAutoFit: feature/scrape-scripts-test-mode
+- coordination: PyAutoFit shared with nuts-diagnostics-jit (human override 2026-12-03); this task changes autofit/database/model only
 - prompt: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md
 - note: Q47 answered in chat — run the four scrape scripts under PYAUTO_TEST_MODE=2 in smoke. Library first (PyAutoGalaxy#835: adapt mesh-grid None guard + float mesh shape on aggregator reload), then workspace (#380: scrape path, grid_offset, point line, drop _jax, profile_smoke override, no_run). Pilot: Science/scratch/scrape_test_mode_2026-12-03/. PyAutoFit only if bug 2 lives there (claimed by nuts-diagnostics-jit; ask first).
-- next: Opus worker implements PyAutoGalaxy#835, then /ship_library
+- next: bug 1 committed in PyAutoGalaxy (0223103c); bug 2 root cause PyAutoFit autofit/database/model/instance.py:96 (Value stored as sa.Float) — fix with a stored value type + migration step, then /ship_library (PyAutoFit + PyAutoGalaxy)
 - tier: supervised — merge mode: human /prm
 
