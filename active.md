@@ -1,19 +1,4 @@
 
-## point-solver-evidence
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/542
-- issued: 2026-12-03
-- session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: awaiting-review
-- worktree: ~/Code/PyAutoLabs-wt/point-solver-evidence
-- repos:
-  - autolens_profiling: feature/point-solver-evidence
-- prompt: active/point_solver_evidence_move_the_point_solver.md
-- coordination: autolens_profiling shared with multi-galaxy-hard-n40 (human 2026-12-03: "Yes, share it"; override recorded on that entry)
-- epic: cluster-pointsolver-speed (phase 1 of 2: evidence; then the PyAutoPulse Knowledge block)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/543 (opened 2026-12-03)
-- next: human /prm; then phase 2 (PyAutoPulse Knowledge block citing the merged commit); CPU timing (RAL 419805) as a follow-up PR
-- tier: judge — merge mode: human /prm
-
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
 - issued: 2026-12-03
@@ -140,7 +125,6 @@
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/541 (MERGED 2026-12-03)
 - prompt: active/multi_galaxy_hard_n40_cell.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-n40
-- conflict-override: point-solver-evidence / point_solver_evidence_move_the_point_solver (human 2026-12-03: "Yes, share it"): the point-solver evidence move adds new files under autolens_profiling scripts/cluster/, truth files and results/notes/; multi-galaxy-hard-n40's autolens_profiling PR #541 is merged and its remaining steps are RAL runs and autolens_inference
 - repos:
   - PyAutoPulse: feature/multi-galaxy-hard-n40
   - autolens_profiling: feature/multi-galaxy-hard-n40

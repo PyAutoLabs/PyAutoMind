@@ -1,3 +1,20 @@
+Phase 1 of the point-solver evidence move (epic cluster-pointsolver-speed): the certified point solver's research evidence from the science project point_solver_robust, now in autolens_profiling.
+
+## What shipped
+- **autolens_profiling#543** (merged 2026-12-03 by human /prm, merge commit b2edc8e6). It adds:
+  - the harness, `scripts/cluster/image_plane/point_solver/`, with one-offs under `archive/`;
+  - the results, `results/cluster/image_plane/point_solver/`: truth and frozen sources, summaries, the ral1 SUMMARY with A100 timing and the kernel-vs-library check, external-code scores, README and REVISIONS;
+  - the project archive under `archive/2026/12/point_solver_robust/`;
+  - a regenerated dashboard.
+- Witness: all sets load with sources frozen to the committed truth. The frozen setting gives 0 lost and 0 silent losses on the five tuning sets.
+
+## Remaining (not in this record)
+- Phase 2: the PyAutoPulse Knowledge block citing b2edc8e6. Draft in `point_solver_robust/wiki/project/pulse_writeup_draft.md`.
+- The one-node CPU timing with external codes (RAL 419805), as a follow-up PR once it runs.
+- The library port is a separate task (certified-point-solver, PyAutoLens#909).
+
+## Original prompt
+
 # Point solver evidence: move the point_solver_robust harness and results into autolens_profiling
 
 Type: feature

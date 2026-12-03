@@ -17,7 +17,7 @@ Witness: images planted uniformly over the FULL extent of the grid passed to `Po
 Review-minutes: 15
 Unattended: never
 Epic: cluster-pointsolver-speed
-Related: `draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md`, `draft/feature/autolens_profiling/point_solver_evidence_move_the_point_solver.md`
+Related: `draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md`, `complete/2026/12/point-solver-evidence.md`
 Filed: 2026-11-30
 Lane: any
 

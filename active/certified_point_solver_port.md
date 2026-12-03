@@ -18,7 +18,7 @@ Witness: in a clean PyAutoLens checkout, `al.CertifiedPointSolver` on the commit
 Review-minutes: 45
 Unattended: never
 Epic: cluster-pointsolver-speed
-Related: `draft/feature/autolens_profiling/point_solver_evidence_move_the_point_solver.md` (the evidence this port cites), `draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md`, PyAutoPulse `tasks/cluster_pointsolver_speed.md`
+Related: `complete/2026/12/point-solver-evidence.md` (the evidence this port cites), `draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md`, PyAutoPulse `tasks/cluster_pointsolver_speed.md`
 Filed: 2026-12-03
 Issued: 2026-12-03
 Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
