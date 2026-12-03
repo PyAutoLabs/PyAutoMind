@@ -156,3 +156,13 @@
   - PyAutoFit: feature/nuts-diagnostics-jit
 - conflict-override: scrape-scripts-test-mode (human 2026-12-03, in chat): PyAutoFit autofit/database/model only (int values stored as Float, PyAutoGalaxy#835 bug 2); no file overlap with the BlackJAX diagnostics change
 - tier: supervised — merge mode: human /prm
+
+## interferometer-dirty-map-noise
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/724
+- issued: 2026-12-03
+- user-facing: true
+- community: https://github.com/PyAutoLabs/.github/discussions/47
+- status: filed
+- prompt: active/interferometer_dirty_maps_noise_units.md
+- repos: PyAutoArray (primary), PyAutoGalaxy, PyAutoLens; suggested branch feature/interferometer-dirty-map-noise
+- next: /start_dev to plan and claim; reply to @HRSAstro in discussions/47 links this issue; companion draft draft/research/autoarray/interferometer_uv_sign_convention.md (blocked on reporter answers + human frame decision)
