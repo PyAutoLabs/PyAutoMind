@@ -1,3 +1,28 @@
+Shipped in PyAutoLabs/autocti_workspace#53 (merge `2e322f1`, 2026-12-03), closing autocti_workspace#52.
+Tier glance, tiered in-turn merge on CI GREEN (7/7) per the approved plan.
+
+What changed: `scripts/plot/fpa/imaging_ci/database.py` loads the full-dataset list and the max-likelihood
+fit list once each (were four times each), and its Classic Aggregator section now wraps the
+`ClassicAggregator` it builds. It previously wrapped the sqlite `agg`, so the legacy path never ran.
+AGENTS.md carries a dated timing note.
+
+Measured (laptop, Python 3.13), old vs new back to back on the same output:
+- profile_smoke: 89.9 -> 82.6 s (about -8 %)
+- profile_release: 89.8 -> 67.9 / 77.6 s (about -20 %)
+
+The gain is smaller than the plan's estimate. The output set of 8 PNGs is identical. Local full smoke
+passed 44/44.
+
+Origin: /health diagnosis of ci_timing:autocti_workspace/Smoke Tests (2026-12-03). The gate's 11-05
+jump is the intentional #43 expansion; later creep is runner-speed noise.
+
+Follow-ups, not filed here:
+- The masked-dataset load (about 26 s) is the next speed-up target.
+- Release `plot/fpa/imaging_ci/fit.py` hit the 300 s cap once on the laptop.
+- AGENTS.md's "Five scripts that currently fail" list wrongly includes `plot/fpa/imaging_ci/database.py`.
+
+## Original prompt
+
 # Speed up the autocti_workspace FPA database smoke script by loading each result list once
 
 Type: maintenance

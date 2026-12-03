@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2544 records across 12 buckets.
+2545 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -124,6 +124,7 @@ markers; everything below GENERATED is rebuilt.
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
+- [cti-smoke-fpa-database-load-once](2026/12/cti-smoke-fpa-database-load-once.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
