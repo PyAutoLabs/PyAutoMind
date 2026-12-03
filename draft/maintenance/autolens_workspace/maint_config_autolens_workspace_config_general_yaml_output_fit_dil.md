@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Verified: 2026-12-03 e41c2cd9 (autolens_workspace)
 Source-key: config:autolens_workspace:config/general.yaml:output.fit_dill
 
 **Re-check first.** Filed from the `hygiene:config` source (published hygiene ledger, day 2026-11-30, 17.7 h old). Before any work, re-read the hygiene ledger (`batch maintain --dry-run --sources hygiene`): if the key is absent from the latest day and that mode is complete, close this draft as already fixed and stop; if the mode reads partial, check the file by hand before any edit.

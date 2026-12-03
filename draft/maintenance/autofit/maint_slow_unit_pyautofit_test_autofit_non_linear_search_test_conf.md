@@ -14,6 +14,7 @@ Witness: the key is gone from a fresh Heart board read: post-merge CI runs have 
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Verified: 2026-12-03 edc49e8c (PyAutoFit)
 Source-key: slow:unit:PyAutoFit:test_autofit/non_linear/search/test_conformance_backend.py
 
 **Re-check first.** Filed from the `timing` source (published board, 0.8 h old). Before any work, re-read the Heart board (`batch maintain --dry-run --sources timing`): if the key is gone (Heart has it back under 0.8 × its budget and no longer flags it slowed), close this draft as already fixed and stop. Then confirm where the time goes on CI runs (Heart's `run_url` rows), never on one laptop run, before changing anything.
