@@ -1667,7 +1667,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 
 </details>
 
-<details><summary>📋 <a href="active/worktree_activate_misses_reduce_library.md">Task-bundle <code>activate.sh</code> leaves PyAutoReduce off PYTHONPATH, so worktree tests run main's autoreduce</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/794">issue #794</a> — issued 2026-12-03 — library-dev</summary>
+<details><summary>📋 <a href="active/worktree_activate_misses_reduce_library.md">Task-bundle <code>activate.sh</code> leaves PyAutoReduce off PYTHONPATH, so worktree tests run main's autoreduce</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/794">issue #794</a> — issued 2026-12-03 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/795">PyAutoBrain#795</a></summary>
 
 ```
 Use the start-dev skill. active/worktree_activate_misses_reduce_library.md
