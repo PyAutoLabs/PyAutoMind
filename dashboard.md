@@ -13,7 +13,7 @@
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 320 |
+| [Backlog](#backlog) | 321 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -655,12 +655,20 @@ Use the start-dev skill. draft/maintenance/autolens/point_source_cpu_campaign_ow
 </details>
 
 <details>
-<summary><b>Cluster PointSolver — robustness and performance</b> — 6 queued prompt(s), in order</summary>
+<summary><b>Cluster PointSolver — robustness and performance</b> — 7 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster PointSolver — robustness and performance</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md</code> — Phase 1 (cluster-scale robust settings, autolens_profiling#436 → #438 <code>c8c9abb3</code>) MERGED 2026-10-22, record…</summary>
 
 ```
 Continue the 'Cluster PointSolver — robustness and performance' epic. Its canonical state lives in https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Stable epic identifier retained. autolens_profiling owns campaign evidence and robust-settings/cost guidance; autolens_workspace_test owns bounded numerical regressions in required PR smoke or scheduled/release CI. Failing cases may be timed diagnostically but cannot underpin accepted speed/settings claims. Reconcile old profiling coverage with completed single-source campaigns; no duplication. Previous repo wiki/campaigns/cluster_pointsolver.md is the speed-only survey; reconcile it at first implementation, with this Mind contract authoritative for the expanded plan. Issue ONE bounded task at a time, no bulk queue.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/nfw_convergence_shear_centre_clip.md">Elliptical NFW convergence and shear are frozen within 1e-6 r_s…</a> — autogalaxy · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/nfw_convergence_shear_centre_clip.md
 ```
 
 </details>
@@ -1734,7 +1742,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 240 · local-dev 29 · ral 28 · wsl-data 25 · gpu 1
+Lanes: any 241 · local-dev 29 · ral 28 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3571,7 +3579,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-54 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+55 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3605,6 +3613,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
 - `draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md — unknown theme keyword(s): mass-profiles, light-profiles`
 - `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md — unknown theme keyword(s): jax, mass-profiles`
+- `draft/bug/autogalaxy/nfw_convergence_shear_centre_clip.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
