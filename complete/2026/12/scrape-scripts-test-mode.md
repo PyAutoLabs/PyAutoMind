@@ -1,3 +1,18 @@
+The database scrape scripts in autolens_workspace_test run again, in smoke and release, under test mode (`PYAUTO_TEST_MODE=2`, fake samples) instead of a real search. Four had been parked in `no_run.yaml` as SLOW since 2026-07-30, which hid two library bugs.
+
+## What shipped
+- **PyAutoFit#1822**: `autofit/database/model/instance.py` `Value` gains a `value_type` column, so int and bool values reload as their own types. Rectangular mesh `shape` came back as floats (16.0), which broke `FitImagingAgg`. Migration step `ALTER TABLE value ADD COLUMN value_type VARCHAR`. 4 tests.
+- **PyAutoGalaxy#836**: `aggregator/agg_util.py` `adapt_images_from` guards a missing `adapt_image_plane_mesh_grids` file (rectangular adapt meshes don't write it), matching the writer. 2 tests.
+- **autolens_workspace_test#381**: scrape path via `al.with_test_mode_segment`; `grid_offset[1]` and the stray `point=` fixed; the four `_jax` scripts renamed (human: the suffix is no longer novel); 4 `no_run.yaml` SLOW entries and the smoke scrape override removed; all six scripts on `smoke_tests.txt`; one `profile_release.yaml` override (test mode 2, small datasets, fast plots) by human ruling 2026-12-03.
+
+Net run-rule exceptions: 5 removed, 1 added. Scripts run 17–50 s each.
+
+## Follow-ups
+- `draft/feature/pyautohands/let_workspace_scripts_declare_test_mode_in.md`: an `__Env__` test-mode token that retires the release override (now unblocked).
+- Assessment of test mode for the whole `_test` release leg: Science/scratch/release_test_mode_assessment_2026-12-03/REPORT.md (no wall-clock gain; not adopted).
+
+## Original prompt
+
 # Maintenance: SLOW since 2026-07-30: re-measured: times out at the real 300s cap (full search, no test m
 
 Type: maintenance

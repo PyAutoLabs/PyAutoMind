@@ -9,7 +9,6 @@ Difficulty: small
 Autonomy: supervised
 Priority: normal
 Status: formalised
-Blocked-by: active/maint_no_run_autolens_workspace_test_misc_database_scrape_multi_an.md (task scrape-scripts-test-mode: its autolens_workspace_test PR adds the release override this replaces, and must merge first)
 Consequence: judge
 Witness: the `misc/database/scrape/` override is gone from `profile_release.yaml`; the six scrape scripts declare the token; the profile validator passes; and the six run at test mode 2 under both the smoke and release profiles (runner logs show the resolved env).
 Review-minutes: 9
@@ -27,7 +26,7 @@ Add a declaration token to the `__Env__` header section that workspace scripts a
 - It keeps Heart's `docs/release_validation.md` default (test mode 0 for `*_workspace_test`). Only scripts that declare the token deviate, and they say so in their own header.
 - The resolver, the profile validator and the docs on `__Env__` tokens need updating.
 
-**Order:** start after the autolens_workspace_test PR from task `scrape-scripts-test-mode` (branch `feature/scrape-scripts-test-mode`) merges, since it adds the override this replaces.
+**Order:** unblocked 2026-12-03: the override this replaces merged in autolens_workspace_test#381 (record `complete/2026/12/scrape-scripts-test-mode.md`).
 
 **First consumer:** autolens_workspace_test's `config/build/profile_release.yaml` has a `misc/database/scrape/` path override setting test mode 2, small datasets and fast plots. It was added 2026-12-03 by human ruling, in the scrape-scripts-test-mode task (autolens_workspace_test#380), as the first deliberate exception to the test-mode-0 rule. Replace it with per-script declarations in the six `misc/database/scrape/*.py` scripts, so no profile override remains. Smoke behaviour must be unchanged.
 
