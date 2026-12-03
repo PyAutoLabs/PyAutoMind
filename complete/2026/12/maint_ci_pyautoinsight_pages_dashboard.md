@@ -1,3 +1,7 @@
+Closed by the maintenance writer on 2026-12-03: ci:PyAutoInsight:Pages Dashboard absent from monitoring since 2026-11-30T17:39Z (fresh reads; no fix recorded).
+
+## Original prompt
+
 # Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure
 
 Type: maintenance
