@@ -1,0 +1,67 @@
+# Residual sky pedestal enters the HST noise map's source Poisson term
+
+Type: bug
+Target: PyAutoReduce
+Repos:
+- PyAutoReduce
+Themes:
+- reduce
+Difficulty: small
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: glance
+Witness: on the three SLACS reductions (noise_calibration="empirical"), blank-sky full noise map / sigma_5 is within 1% of the background term alone (0.990 today), i.e. the source term adds no more than 1% on blank sky
+Review-minutes: 2
+Unattended: ready
+Lane: wsl-data
+
+# Residual sky pedestal enters the HST noise map's source Poisson term
+
+Drafted and filed through `/intake` by the Session 2 agent (Opus 5.5, reduce_hst_f814w),
+2026-12-03, on James's instruction.
+
+Type: bug
+Target: pyautoreduce
+Repos:
+- PyAutoReduce
+Themes:
+- reduce
+Difficulty: small
+Priority: normal
+Autonomy: supervised
+Lane: wsl-data
+Witness: on the three SLACS reductions (noise_calibration="empirical"), blank-sky full noise map / sigma_5 is within 1% of the background term alone (0.990 today), i.e. the source term adds no more than 1% on blank sky
+
+## Defect
+
+The HST noise map's source term is `max(sci, 0) / t` (`autoreduce/noise/rms.py`,
+`noise_map_from`). The AstroDrizzle mosaics keep a residual sky pedestal after
+`skymethod="globalmin+match"`, so on blank sky the source term counts sky photons (whose
+noise is already in the weight-map term) as source Poisson noise, and also picks up the
+positive half of the background noise. Related to finding A3 (per-pixel effective exposure)
+but separate: this is about which counts belong in the source term at all.
+
+## Evidence (Session 2, PyAutoReduce feature/noise-empirical-calibration, #85)
+
+Blank sky of the full mosaic, library mask, 27,600 to 29,400 blocks of 20 x 20 px:
+
+| | slacs0946+1006 | slacs1430+4105 | slacs0252+0039 |
+|---|---|---|---|
+| blank-sky median sci (e-/s) | 0.0068 | 0.0093 | 0.0024 |
+| background term k/sqrt(W) / sigma_5 | 0.990 | 0.990 | 0.990 |
+| full map / sigma_5 | 1.003 | 1.021 | 1.000 |
+
+The excess orders with the pedestal. Session 1 measured the local sky beyond 5.75" at
++0.0136 / +0.0174 / +0.0040 e-/s (legacy +0.0069 / +0.0079 / +0.0019). Tables:
+`results/tables/t5_noise_modes.json`, page `wiki/project/2026-12-03-session2-noise-calibration.md`
+in the science project.
+
+## Fix (to be planned in /start_dev)
+
+Options to weigh: subtract a local / 2D sky estimate before forming the source term (as the
+lens model would see it); or floor the source term at a sky-noise threshold; or fix the
+pedestal upstream in the sky stage. Record the choice and the blank-sky sky level in
+`reduction.json`.
+
+<!-- formalised by the Intake (Conception) Agent on 2026-12-03 from file:/home/jammy/Science/Science/development/reduce_hst_f814w/wiki/project/drafts/bug_sky_pedestal_in_poisson_term.md -->
