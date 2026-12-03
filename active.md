@@ -109,6 +109,7 @@
 - issued: 2026-12-02
 - status: workspace-dev
 - library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/99
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/541
 - prompt: active/multi_galaxy_hard_n40_cell.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-n40
 - repos:
@@ -117,5 +118,5 @@
   - autolens_inference: feature/multi-galaxy-hard-n40
   - PyAutoInsight: feature/multi-galaxy-hard-n40
 - coordination: autolens_inference shared with nautilus-ring-latent-placement (human override 2026-12-02); this task adds new multi_galaxy_hard files only
-- next: phase 2 RAL legs submitted 2026-12-02 from RAL worktree profiling/autolens_profiling_wt/multi-galaxy-hard-n40 @ f27ac3a0 (pin PyAuto_2026.12.1.1): CPU array 419755 (ral), A100 419756 (gpu). On completion: hpc/sync pull (task-worktree sync.conf), copy output/mgh_p2/results into results/, drop NOT_YET_MEASURED entry, build_catalogue --validate-with ../PyAutoPulse + build_dashboard, replace WALL_GUESS_S, /ship_workspace (after PyAutoPulse#99 merged), Pulse ingest. Then phase 3 (autolens_inference) and phase 4 (GalileanNS + Insight).
+- next: phase 1 PyAutoPulse#99 MERGED 2026-12-03 (443e33a2). Phase 2 shipped: autolens_profiling#541 open (A100 419756 + RAL CPU 419755 rows, measured walls) -> human /prm, then Pulse ingest. Phase 3 submitted 2026-12-03 09:30 UTC from RAL worktree inference/autolens_inference_wt/multi-galaxy-hard-n40 @ 1108b6b (campaign mgh40_phase3): 419780_0/1 Nautilus A100 live150/500, 419782 af.NSS A100, 419783 Nautilus ral CPU. On completion: hpc/sync pull (PROJECT_NAME=autolens_inference_wt/multi-galaxy-hard-n40), export + Insight validate, /ship_workspace autolens_inference. Then phase 4 (GalileanNS A100 + Insight).
 - tier: judge — merge mode: human /prm
