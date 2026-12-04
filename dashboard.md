@@ -1651,7 +1651,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/update_autoreduce_workspace_guides_for_targetspe.md">Update autoreduce_workspace guides for TargetSpec.noise_calibration</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/10">issue #10</a> — issued 2026-12-04 — workspace-dev</summary>
+<details><summary>📋 <a href="active/update_autoreduce_workspace_guides_for_targetspe.md">Update autoreduce_workspace guides for TargetSpec.noise_calibration</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/10">issue #10</a> — issued 2026-12-04 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/11">autoreduce_workspace#11</a></summary>
 
 ```
 Use the start-dev skill. active/update_autoreduce_workspace_guides_for_targetspe.md
