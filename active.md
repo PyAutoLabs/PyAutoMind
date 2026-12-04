@@ -3,13 +3,16 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837
 - issued: 2026-12-04
 - session: claude-code desktop (WSL), ~/Science session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/nfw-centre-clip
 - repos:
   - PyAutoGalaxy: feature/nfw-centre-clip
 - prompt: active/nfw_convergence_shear_centre_clip.md
 - epic: cluster-pointsolver-speed
 - tier: judge — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838
+- next: human /prm (new public name CENTRE_FLOOR); no workspace impact, targeted smoke 9/9 passed
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
