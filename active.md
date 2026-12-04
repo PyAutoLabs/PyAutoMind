@@ -187,7 +187,9 @@
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/10
 - issued: 2026-12-04
 - session: claude-code desktop (WSL), ~/Science session 17758874 (Opus 5.5)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/11
+- note: Heart dev-ship STALE (autoreduce_workspace not polled), PR opened with human approval 2026-12-04; UVIS scripts fail at MAST acquisition (pre-existing, separate session)
 - worktree: ~/Code/PyAutoLabs-wt/autoreduce-workspace-noise-guides
 - prompt: active/update_autoreduce_workspace_guides_for_targetspe.md
 - tier: judge — merge mode: human /prm
