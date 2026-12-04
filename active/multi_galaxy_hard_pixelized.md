@@ -16,6 +16,8 @@ Status: draft
 Consequence: judge
 Lane: any
 Filed: 2026-12-04
+Issued: 2026-12-04
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/544
 
 ## Request (verbatim)
 
