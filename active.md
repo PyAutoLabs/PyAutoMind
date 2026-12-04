@@ -3,7 +3,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: library-dev
+- status: library-shipped, workspace-pending
 - worktree: ~/Code/PyAutoLabs-wt/certified-point-solver
 - repos:
   - PyAutoLens: feature/certified-point-solver
@@ -11,6 +11,9 @@
 - epic: cluster-pointsolver-speed (phase 1 of 3: PyAutoLens solver; then PyAutoLens wiring, autolens_workspace cluster scripts; later rename to PointSolver)
 - note: merge gate: not before the final RAL validation run ral1 (point_solver_robust, jobs 419804 + 419932) is judged
 - tier: judge — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/910
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
+- next: phase 1 PR open (2026-12-04), human /prm after ral1 is judged; then phase 2 (PyAutoLens wiring), then phase 3 (autolens_workspace cluster scripts via /start_workspace)
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
