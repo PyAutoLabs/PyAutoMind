@@ -175,7 +175,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/87
 - issued: 2026-12-04
 - session: claude-desktop (Opus 5.5), session id unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/88
+- note: Heart dev-ship STALE (PyAutoReduce not polled), PR opened with human approval 2026-12-04; no workspace impact
+- tier: glance — merge left to the human (/prm)
 - worktree: ~/Code/PyAutoLabs-wt/mast-single-chip-footprint
 - prompt: active/mast_query_misses_single_chip_footprints.md
 - repos:
