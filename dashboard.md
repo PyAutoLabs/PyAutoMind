@@ -1635,7 +1635,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nfw_convergence_shear_centre_clip.md">Elliptical NFW convergence and shear are frozen within 1e-6 r_s…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837">issue #837</a> — issued 2026-12-04 — library-dev</summary>
+<details><summary>📋 <a href="active/nfw_convergence_shear_centre_clip.md">Elliptical NFW convergence and shear are frozen within 1e-6 r_s…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837">issue #837</a> — issued 2026-12-04 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838">PyAutoGalaxy#838</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/nfw_convergence_shear_centre_clip.md
@@ -3677,6 +3677,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#838](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838) — `active/nfw_convergence_shear_centre_clip.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
