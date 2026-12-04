@@ -195,3 +195,13 @@
 - tier: judge — merge mode: human /prm
 - repos:
   - autoreduce_workspace: feature/autoreduce-workspace-noise-guides
+
+## mast-single-chip-footprint
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/87
+- issued: 2026-12-04
+- session: claude-desktop (Opus 5.5), session id unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/mast-single-chip-footprint
+- prompt: active/mast_query_misses_single_chip_footprints.md
+- repos:
+  - PyAutoReduce: feature/mast-single-chip-footprint
