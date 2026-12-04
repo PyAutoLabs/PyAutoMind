@@ -21,6 +21,55 @@
 
 > - `draft/feature/autofit/nautilus_parent_cpu_slowdown.md — its own `Status:` says completed, but the prompt never left draft/ (reconcile its lifecycle)`
 
+<a id="looks-shipped"></a>
+## Looks shipped — confirm
+
+2 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
+
+<details><summary>📋 <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard — failure</a> — record-duplicates-draft — complete/2026/12/maint_ci_pyautonerves_nerves_board.md <code>## Original prompt</code> matches this draft's body (0.86): "Maintenance: [red]…</summary>
+
+```
+`draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- record-duplicates-draft: complete/2026/12/maint_ci_pyautonerves_nerves_board.md `## Original prompt` matches this draft's body (0.86): "Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board — failure"
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-04 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md — 2026-12-04 — <why it is not shipped>' >> looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Python Version Matrix — failure</a> — record-duplicates-draft — complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md <code>## Original prompt</code> matches this draft's body (0.86): "Maintenance…</summary>
+
+```
+`draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's body (0.86): "Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure"
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-04 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md — 2026-12-04 — <why it is not shipped>' >> looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why.
+```
+
+</details>
+
 ## Autopilot
 
 _11 queued · 0 questions_

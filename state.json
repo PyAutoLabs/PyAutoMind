@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-04T12:46:32Z",
+  "updated": "2026-12-04T15:27:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,18 @@
       "text": "Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in\u2026 \u2014 library-shipped, workspace-pending",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/910",
       "prompt": "Use the start-dev skill. active/certified_point_solver_port.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard \u2014 failure (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md",
+      "prompt": "`draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautonerves_nerves_board.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-04 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md \u2014 2026-12-04 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoHands/workflows/Python Version Matrix \u2014 failure (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md",
+      "prompt": "`draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-04 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md \u2014 2026-12-04 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
     },
     {
       "severity": "yellow",
@@ -114,18 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1817 \u2014 search-warning-empty-message",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1817",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
       "prompt": null
     }
   ]
