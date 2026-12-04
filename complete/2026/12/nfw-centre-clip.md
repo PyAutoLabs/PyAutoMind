@@ -1,3 +1,17 @@
+## nfw-centre-clip
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837
+- completed: 2026-12-04
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838
+
+- NFW `convergence_2d_from` / `shear_yx_2d_from` no longer clip at 1e-6 r_s: true coordinates, only points within the new `nfw.CENTRE_FLOOR` (1e-15 r_s) move to (1e-15, 0) r_s in the profile frame. Was 5.6 % wrong at 1e-6 r_s, over 50 % at 1e-12 r_s.
+- Circular profiles (`NFWSph` and its subclasses) now use the Keeton quadrature shear in the same region as elliptical ones; the e = 0 HK24 closed form is 0/0 on the axes and on xi = r_s (old NFWSph shear on xi = r_s was 0.25-0.65 vs exact 0.1121 for kappa_s = 0.2).
+- Every change beyond 1e-4 r_s is a correction, scored against mpmath (axis points 5.6e-6 -> 4e-15). Evidence: `Science/scratch/nfw_centre_kappa_bug/REPORT.md`.
+- Trap: the `NFWSph` deflections still clip their coordinates near the centre (out of scope), so jax.jacfwd of them is not a valid reference for q = 1; the new test pins mpmath values instead.
+- Validation: 15 new tests (10 fail on the old library); test_autogalaxy 2815 passed; test_autolens 1184 passed against the branch; targeted workspace smoke 9/9.
+
+## Original prompt
+
 # Elliptical NFW convergence and shear are frozen within 1e-6 r_s of the centre
 
 Type: bug
