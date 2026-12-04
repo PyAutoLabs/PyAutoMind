@@ -1,3 +1,26 @@
+# MAST query keeps direct exposures with single-chip footprints
+
+Merged 2026-12-04: PyAutoReduce#88 (ceb8eb9), closes PyAutoReduce#87.
+
+**Cause.** MAST cone searches match on `s_region`. The direct WFC3/UVIS F390W association
+rows for SDSS J0252+0039 (`ibzi01010`/`ibzi02010`, program 12898) carry a one-chip
+footprint 0.6-1' from the target, so the 0.5' cone returned only HAP rows and the
+direct-only hygiene left none. Widening the radius alone pulls in a DARK
+(`ic7479010`, program 13076, intentType calibration).
+
+**Fix.** `autoreduce/acquire/mast.py`: query a cone padded by `FOOTPRINT_PAD_ARCMIN` (3'),
+keep rows whose centre is within the requested radius or whose footprint contains the
+target (`covers_target`, `footprint_contains`, `parse_s_region`), drop calibration-intent
+rows. New `test_autoreduce/test_mast_selection.py`.
+
+**Evidence.** 328 tests passed; Witness PASS (UVIS F390W -> ibzi01010, ibzi02010); ACS
+J0008-0004 and WFC3/IR J0252 selections unchanged vs main; `hst_wfc3_uvis/start_here.py`
+and `step_by_step.py` (workspace 8e17282) run end to end: 8 exposures, noise floor /
+sigma_5 = 0.971, sky RMS 0.00221 e-/s vs published 0.002 (1.106), weight uniformity 0.094.
+Heart dev-ship STALE (PyAutoReduce not polled), PR opened with human approval.
+
+## Original prompt
+
 # MAST query misses direct exposures whose footprint covers one chip
 
 Type: bug
