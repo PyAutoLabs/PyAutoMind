@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 17 in flight",
-  "updated": "2026-12-04T12:11:35Z",
+  "headline": "RED \u2014 23 picks \u00b7 16 in flight",
+  "updated": "2026-12-04T12:12:00Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in\u2026 \u2014 library-shipped, workspace-pending",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/910",
       "prompt": "Use the start-dev skill. active/certified_point_solver_port.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Update autoreduce_workspace guides for TargetSpec.noise_calibration \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autoreduce_workspace/pull/11",
-      "prompt": "Use the start-dev skill. active/update_autoreduce_workspace_guides_for_targetspe.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1817 \u2014 search-warning-empty-message",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1817",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#763 \u2014 adapt-mesh-weighting-galaxy",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763",
       "prompt": null
     }
   ]

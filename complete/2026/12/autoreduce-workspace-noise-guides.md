@@ -1,3 +1,11 @@
+## autoreduce-workspace-noise-guides
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/10
+- completed: 2026-12-04
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/11
+- summary: autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank sky to match sigma_5; R recorded as reference only). 13 files: noise_maps.py rewritten; hst_acs/step_by_step.py noise-by-hand measures k (hand/shipped = 1.0000); start_here.py, dials.py, target_spec.py gain the dial and the measured 2-5% legacy comparison; WFC3 IR/UVIS closures on sigma_5; Keck wording only. Merged as 8e17282. 9 of 11 scripts ran locally; the 2 WFC3/UVIS scripts fail at MAST acquisition (pre-existing, separate session), so the UVIS edits are untested. Heart dev-ship was STALE (repo not polled), opened and merged on human command. Finding: WFC3/IR k = 0.864 with R = 2.37 (cross-check agrees to 0.3%), unvalidated beyond one run. Not changed: llms.txt and AGENTS.md describe noise_maps.py as "the Casertano R factor" (incomplete, not wrong).
+
+## Original prompt
+
 # Update autoreduce_workspace guides for TargetSpec.noise_calibration
 
 Type: feature
