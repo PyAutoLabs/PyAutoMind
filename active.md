@@ -1,4 +1,16 @@
 
+## nfw-centre-clip
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837
+- issued: 2026-12-04
+- session: claude-code desktop (WSL), ~/Science session (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/nfw-centre-clip
+- repos:
+  - PyAutoGalaxy: feature/nfw-centre-clip
+- prompt: active/nfw_convergence_shear_centre_clip.md
+- epic: cluster-pointsolver-speed
+- tier: judge — merge mode: human /prm
+
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
 - issued: 2026-12-03

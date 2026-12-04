@@ -19,6 +19,8 @@ Unattended: never
 Epic: cluster-pointsolver-speed
 Related: complete/2026/12/nfw-shear-foci.md (PyAutoGalaxy#831, fixed the foci and kept this centre clip "as before")
 Filed: 2026-12-03
+Issued: 2026-12-04
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/837
 Lane: any
 
 ## Request (human, 2026-12-03)
