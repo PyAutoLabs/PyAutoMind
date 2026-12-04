@@ -157,3 +157,14 @@
 - repos: PyAutoFit
 - split: @mwiet opens PR 1a (name dedupe, item 3); maintainers do PR 1b (matrixabs NotADirectoryError typo + factor_step catch) and PRs 2-7, crediting the reporter; tag @mwiet to test each at scale
 - next: PR 1b + PR 2 are XS/S and ready; PR 7 (batched factor_step) needs a human decision on the 2026-09-09 no-pool ruling; reply to @mwiet posted in discussions/48 links #1823
+
+## autoreduce-workspace-noise-guides
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/10
+- issued: 2026-12-04
+- session: claude-code desktop (WSL), ~/Science session 17758874 (Opus 5.5)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/autoreduce-workspace-noise-guides
+- prompt: active/update_autoreduce_workspace_guides_for_targetspe.md
+- tier: judge — merge mode: human /prm
+- repos:
+  - autoreduce_workspace: feature/autoreduce-workspace-noise-guides

@@ -10,6 +10,7 @@ Difficulty: small
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Issued: 2026-12-04
 Consequence: judge
 Witness: the three named scripts run without error against PyAutoReduce main, and none states that the shipped HST noise map applies the Casertano R by default
 Review-minutes: 9
