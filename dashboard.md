@@ -1603,7 +1603,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/mast_query_misses_single_chip_footprints.md">MAST query misses direct exposures whose footprint covers one chip</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/87">issue #87</a> — issued 2026-12-04 — library-dev</summary>
+<details><summary>📋 <a href="active/mast_query_misses_single_chip_footprints.md">MAST query misses direct exposures whose footprint covers one chip</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/87">issue #87</a> — issued 2026-12-04 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/88">PyAutoReduce#88</a></summary>
 
 ```
 Use the start-dev skill. active/mast_query_misses_single_chip_footprints.md
