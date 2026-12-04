@@ -159,7 +159,7 @@
 - repos:
   - autolens_profiling: feature/multi-galaxy-hard-pixelized
 - coordination: autolens_profiling shared with multi-galaxy-hard-n40 (its profiling PR #541 merged; human override 2026-12-04). autolens_inference is added at phase 2, after multi-galaxy-hard-n40's inference PR merges
-- next: phase 1 (autolens_profiling): open the multi_galaxy_hard delaunay (N=35) / rectangular (N=37) variants in galaxy_group.py, extend multi_galaxy_hard_p2.py with a variant axis, tests, local --fast pilot, then RAL CPU (ral) + A100 legs. Decisions on the issue: build_model_realistic priors unchanged, truth-derived adapt image, free hyperparameters, numba sparse CPU Nautilus.
+- next: phase 1 (autolens_profiling): open the multi_galaxy_hard delaunay (N=35) / rectangular (N=37) variants in galaxy_group.py, extend multi_galaxy_hard_p2.py with a variant axis, tests, local --fast pilot, then A100 legs. Decisions on the issue: build_model_realistic priors unchanged, truth-derived adapt image, free hyperparameters. GPU ONLY for both phases (human 2026-12-04, #544 comment): A100 profiling legs only (no RAL CPU legs for the pixelized cells), every inference sampler run on the A100 (numba CPU Nautilus leg dropped).
 - tier: judge — merge mode: human /prm
 
 ## interferometer-dirty-map-noise
