@@ -42,7 +42,7 @@ noise is already in the weight-map term) as source Poisson noise, and also picks
 positive half of the background noise. Related to finding A3 (per-pixel effective exposure)
 but separate: this is about which counts belong in the source term at all.
 
-## Evidence (Session 2, PyAutoReduce feature/noise-empirical-calibration, #85)
+## Evidence (Session 2, PyAutoReduce#85, merged in #86; record `complete/2026/12/noise-empirical-calibration.md`)
 
 Blank sky of the full mosaic, library mask, 27,600 to 29,400 blocks of 20 x 20 px:
 

@@ -1,3 +1,37 @@
+## Outcome
+
+Merged https://github.com/PyAutoLabs/PyAutoReduce/pull/86 (368712d, 2026-12-04); issue
+https://github.com/PyAutoLabs/PyAutoReduce/issues/85 closed.
+
+`TargetSpec.noise_calibration` (default `"empirical"`): the HST AstroDrizzle noise map is
+`sqrt(k^2/W + max(sci,0)/t)` with k = sigma_5 / RMS(1/sqrt(W)) measured on blank sky of the
+full mosaic (`rms.measure_background_scale`), recorded in `reduction.json`; `"ivm"` (k = 1);
+`"ivm_times_r"` reproduces the pre-change R x IVM maps bit for bit. The R x IVM maps were about
+23% above sigma_5 on real ACS F814W mosaics.
+
+## Evidence
+
+Science project `reduce_hst_f814w`, page `wiki/project/2026-12-03-session2-noise-calibration.md`:
+k = 1.134 / 1.167 / 1.099 (slacs0946+1006 / slacs1430+4105 / slacs0252+0039); background term /
+sigma_5 = 0.990 on all three; data.fits and ivm_times_r noise identical to the pre-change run;
+like-for-like autocorrelation agrees with sigma_5 within 0.4%. Tests 322 passed (23 new); PR CI
+green on 3.12 and 3.13. Heart read STALE at ship (PyAutoReduce not polled); shipped with
+James's go-ahead.
+
+## Residuals and follow-ups
+
+- Full map / sigma_5 = 1.044 on slacs1430+4105 under the independent Session 1 mask: sky
+  pedestal in the Poisson term + that mask's bias. Filed:
+  `draft/bug/autoreduce/residual_sky_pedestal_enters_the_hst_noise.md`.
+- Flat 3 px autocorrelation sum +7% (background plateau at 2 to 4 px); James chose sigma_5.
+- Workspace guides re-filed:
+  `draft/feature/autoreduce_workspace/update_autoreduce_workspace_guides_for_targetspe.md`.
+- Not touched: JWST (`noise_map_from_error` still applies R), Keck.
+- `draft/research/pyautoreduce/acceptance_noise_rebaseline.md` is largely answered by the
+  design-doc appendix; left standing for James to retire.
+
+## Original prompt
+
 # The HST noise map applies Casertano R on top of an IVM…
 
 Type: bug
