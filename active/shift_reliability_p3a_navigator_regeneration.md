@@ -10,13 +10,15 @@ Themes:
 Difficulty: medium
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: local only, opening no real workspace PR — in a temporary autolens_workspace checkout with a newly added script, the ship_workspace / shift-worker pre-PR gate runs `python PyAutoHands/autohands/regenerate_navigator.py autolens`, after which `git diff --exit-code -- llms-full.txt workspace_index.json` on a second regeneration is clean (the local staleness check), and before regeneration it is not; a Brain test shows the close-out/branch-update path, after a sibling merge, rewrites only `llms-full.txt` and `workspace_index.json`, commits them, and waits for green CI on the new head before the merge step
 Review-minutes: 10
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-06
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/807
 Epic: shift-reliability
 Phase: 3a
 Unblocked 2026-12-06: its gate, phase 2, MERGED as PyAutoBrain#806 (record `complete/2026/12/shift-reliability-p2-watcher-origin.md`).
