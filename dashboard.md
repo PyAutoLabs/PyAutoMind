@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 321 |
+| [Backlog](#backlog) | 322 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1499,7 +1499,7 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 </details>
 
 <details>
-<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 8 queued prompt(s), in order</summary>
+<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 9 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — FILED 2026-12-06; adversarial review applied; R1–R4 ruled</summary>
 
@@ -1521,6 +1521,14 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p2_watcher_
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md">Shift reliability 1a follow-up (Brain): community filing text cites the filed-row form</a> — pyautobrain · small · safe · medium</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md
 ```
 
 </details>
@@ -1893,7 +1901,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 35 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · local-dev 35 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
