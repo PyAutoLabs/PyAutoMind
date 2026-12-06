@@ -1650,7 +1650,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-dev (phase 3 lattice fix, then workspace); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1825">PyAutoFit#1825</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/913">PyAutoLens#913</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens</summary>
+<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-shipped, awaiting-merge (phase 3: PyAutoLens#914 + autolens_workspace#735 PR-open); phase 2 merged 2026-12-06… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1825">PyAutoFit#1825</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/913">PyAutoLens#913</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/914">PyAutoLens#914</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/735">autolens_workspace#735</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
 Use the start-dev skill. active/certified_point_solver_port.md
@@ -3791,12 +3791,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 - [PyAutoLens#913](https://github.com/PyAutoLabs/PyAutoLens/pull/913) — `active/certified_point_solver_port.md`
 - [PyAutoLens#910](https://github.com/PyAutoLabs/PyAutoLens/pull/910) — `active/certified_point_solver_port.md`
+- [PyAutoLens#914](https://github.com/PyAutoLabs/PyAutoLens/pull/914) — `active/certified_point_solver_port.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
 - [PyAutoLens#904](https://github.com/PyAutoLabs/PyAutoLens/pull/904) — `complete/2026/11/mass-profile-centres-p3.md`
 - [PyAutoLens#903](https://github.com/PyAutoLabs/PyAutoLens/pull/903) — `complete/2026/11/mass-profile-centres.md`
 - [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `complete/2026/12/point-fit-caching.md`
+- ⏸ waiting: [Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…](active/certified_point_solver_port.md)
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)
