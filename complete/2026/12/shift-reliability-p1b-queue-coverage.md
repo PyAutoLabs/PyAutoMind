@@ -1,3 +1,18 @@
+Shift-reliability epic phase 1b (ruling R1, "Name them in the brief"): the shift brief names queued standalone prompts as tasks and forecasts an early close. Merged 2026-12-06 via human /prm (PyAutoBrain#800, 3853860037; issue PyAutoBrain#799 closed).
+
+## What shipped
+- **PyAutoBrain#800**: `batch brief --new` writes every eligible queued standalone prompt into `tasks:` by name, in queue order, before the heart-green picks; it leaves one out with a reason for a `Gate:` line, `Autonomy: human-required`, `Unattended: never`/`needs-slicing`, an unknown `Unattended:` value, an open `Blocked-by:`, and the other startability checks. `_scoped_match` is unchanged, so an older brief keeps its grant.
+- `batch brief --check` prints one fate line per queue.md entry (taken, or the reason plus a one-line `fix_for`) and a startable-work forecast against `token-budget:`; under half the budget it warns "likely to close early". `--json` carries `queue_fates` and `forecast`.
+- Sizing: an unknown `Unattended:` grades `never`; a `Gate:` line keeps a draft out of `pool_gate`; a `Blocked-by:` naming Mind prompt paths releases once each named prompt's newest `active/` deletion commit also added a `complete/` record (fix 0ffdf00, after review found a substring false-unblock).
+- Tests: new `tests/test_brief_queue_coverage.py` (19); full suite 3330 passed. Gates at ship: tests, smoke, review CLEAN on re-review, Heart dev GREEN.
+
+## Notes
+- Before merge, commit 382a082 renamed a test-fixture repo to a synthetic name so the CI tenant firewall (`repos_sync.py --check --only "tenant firewall (organ code)"`) passes; future Brain fixtures must use synthetic repo names.
+- Consequence: judge, so no shadow row.
+- Next in the Brain chain: phase 1c (`shift_reliability_p1c_host_lanes.md`), whose Blocked-by names this prompt.
+
+## Original prompt
+
 # Shift reliability 1b: the brief names queued standalone prompts as tasks and forecasts an early close
 
 Type: feature

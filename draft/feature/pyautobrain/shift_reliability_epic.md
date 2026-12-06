@@ -171,7 +171,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 1a: DONE → `complete/2026/12/filed-rows-hold-nothing.md` (PyAutoBrain#797);
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
-- Phase 1b: `draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md`
+- Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: `draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md`
 - Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
@@ -207,3 +207,9 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   Hands Colab-bump PRs PyAutoHands#349
   (`complete/2026/12/release-close-superseded-colab-prs.md`). p1b's
   Blocked-by is cleared; next in the Brain chain: 1b.
+- 2026-12-06 — phase 1b MERGED via human /prm (PyAutoBrain#800, 3853860;
+  issue PyAutoBrain#799 closed) and closed out
+  (`complete/2026/12/shift-reliability-p1b-queue-coverage.md`). Before merge,
+  382a082 renamed a test-fixture repo to a synthetic name for the CI tenant
+  firewall; Brain test fixtures must use synthetic repo names. p1c's
+  Blocked-by names p1b; next in the Brain chain: 1c.
