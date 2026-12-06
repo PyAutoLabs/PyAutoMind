@@ -4,11 +4,13 @@
 - issue-fit: https://github.com/PyAutoLabs/PyAutoFit/issues/1824 (phase 2 hook, ships first)
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: library-shipped, awaiting-merge (phase 2)
+- status: workspace-dev (phase 3); phase 2 library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-wiring
+- worktree-phase3: ~/Code/PyAutoLabs-wt/certified-solver-cluster-scripts
 - repos:
   - PyAutoFit: feature/certified-solver-wiring
   - PyAutoLens: feature/certified-solver-wiring
+  - autolens_workspace: feature/certified-solver-cluster-scripts
 - prompt: active/certified_point_solver_port.md
 - epic: cluster-pointsolver-speed (phase 1 of 3: PyAutoLens solver; then PyAutoLens wiring, autolens_workspace cluster scripts; later rename to PointSolver)
 - note: ral1 judged passed 2026-12-04 (results/ral1/SUMMARY.md, port check7_m50)
