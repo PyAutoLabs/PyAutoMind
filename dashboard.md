@@ -1738,7 +1738,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1d_fresh_brief_after_early_close.md">Shift reliability 1d: a fresh same-day brief can start after an early…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/803">issue #803</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1d_fresh_brief_after_early_close.md">Shift reliability 1d: a fresh same-day brief can start after an early…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/803">issue #803</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/804">PyAutoBrain#804</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1d_fresh_brief_after_early_close.md
