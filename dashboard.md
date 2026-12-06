@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 325 |
+| [Backlog](#backlog) | 326 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1499,17 +1499,17 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 </details>
 
 <details>
-<summary><b>Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)</b> — 12 queued prompt(s), in order</summary>
+<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 13 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — FILED 2026-12-06 — from shift 2026-12-06-pm's twelve incidents (PyAutoMind#619, batches/2026-12-06-pm.md); human approved filing…</summary>
+<details><summary>📋 <b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — FILED 2026-12-06; adversarial review applied; R1–R4 ruled</summary>
 
 ```
-Continue the 'Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)' epic. Its canonical state lives in draft/feature/pyautobrain/shift_reliability_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: four phases; Brain prompts chain by Blocked-by (1a → 1b → 1c → 1d → 2 → 3a → 3b → 4) because they share the batch-conductor files; the Mind 1a half, Heart phase-2 check and Hands/Heart phase-4 Colab-bump prompt are independent. Boundaries: no ~/.claude edits (hook install is the human's step); PYAUTO_WT_FORCE stays forbidden; review-minutes-actual gate kept unless the ledger docs justify an exception; merge/close stay human.
+Continue the 'Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)' epic. Its canonical state lives in draft/feature/pyautobrain/shift_reliability_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: from shift 2026-12-06-pm's twelve incidents (PyAutoMind#619, batches/2026-12-06-pm.md); runs via --auto start_dev from a chat session, not a shift (every target is an organ a shift never edits). Brain chain by Blocked-by: 1a → 1b → 1c → 1d → 2 → 3a → 4a → 4b; 3b is a diagnosis outside the chain; 4a/4b are human-required with a Gate. Mind 1a half, Heart phase-2 check and Hands phase-4 Colab-bump prompt are independent. Boundaries: no dotfile/settings/hook edits; PYAUTO_WT_FORCE refused to agents inside worktree.sh; review-minutes-actual gate unchanged; merge/close stay human.
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md">Shift reliability 2: watcher and claim checks read origin/main; a hook blocks…</a> — pyautobrain · medium · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md">Shift reliability 2: the tick reads the brief from origin/main; worktree.sh refuses…</a> — pyautobrain · medium · safe · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md
@@ -1525,15 +1525,7 @@ Use the start-dev skill. draft/feature/pyautoheart/shift_reliability_p2_dirty_mi
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p4_expected_effects_and_regenerable_data.md">Shift reliability 4: brief drafts expected-effects; worktree_remove gets a regenerable-data allowlist</a> — pyautobrain · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p4_expected_effects_and_regenerable_data.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md">Shift reliability 4: release Colab-bump PRs stop holding Heart at open-pr</a> — pyautohands · medium · safe · normal</summary>
+<details><summary>📋 <a href="draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md">Shift reliability 4: each release closes its own superseded Colab-bump PRs</a> — pyautohands · small · safe · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md
@@ -1549,7 +1541,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_epic.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md">Shift reliability 1a: an active.md row with no worktree, branch or PR…</a> — pyautobrain · medium · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md">Shift reliability 1a: a <code>status: filed</code> row with no worktree or branch…</a> — pyautobrain · medium · safe · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md
@@ -1557,7 +1549,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1a_branchl
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: brief covers the whole queue and forecasts an early…</a> — pyautobrain · medium · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: the brief names queued standalone prompts as tasks…</a> — pyautobrain · medium · safe · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
@@ -1573,10 +1565,10 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1c_host_la
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1d_reopen_closed_early_brief.md">Shift reliability 1d: reopen a closed-early shift, and let a same-day follow-up…</a> — pyautobrain · medium · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md">Shift reliability 1d: a fresh same-day brief can start after an early…</a> — pyautobrain · small · safe · high</summary>
 
 ```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1d_reopen_closed_early_brief.md
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md
 ```
 
 </details>
@@ -1589,15 +1581,31 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p3a_navigat
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p3b_worker_ral_ssh.md">Shift reliability 3b: shift workers can reach RAL, and brief --check proves…</a> — pyautobrain · small · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p3b_diagnose_worker_ral_ssh.md">Shift reliability 3b (diagnosis): why watcher-started shift workers fail SSH auth…</a> — pyautobrain · small · safe · high</summary>
 
 ```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p3b_worker_ral_ssh.md
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p3b_diagnose_worker_ral_ssh.md
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md">Shift reliability 1a (Mind half): create_issue writes filed rows with the no-branch…</a> — pyautomind · small · safe · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md">Shift reliability 4a: brief --new drafts expected-effects that leg 4 refuses until…</a> — pyautobrain · medium · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md">Shift reliability 4b: worktree_remove gets a human-ruled regenerable-data allowlist</a> — pyautobrain · small · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md">Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch…</a> — pyautomind · small · safe · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md
@@ -1893,7 +1901,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · local-dev 37 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 238 · local-dev 38 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
