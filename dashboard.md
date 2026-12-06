@@ -1588,7 +1588,7 @@ Use the start-dev skill. active/certified_point_solver_port.md
 
 </details>
 
-<details><summary>📋 <a href="active/certified_solver_profiling_option.md">Certified solver as a solver option in the point and cluster image-plane…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/545">issue #545</a> — issued 2026-12-06 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/546">autolens_profiling#546</a></summary>
+<details><summary>📋 <a href="active/certified_solver_profiling_option.md">Certified solver as a solver option in the point and cluster image-plane…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/545">issue #545</a> — issued 2026-12-06 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/546">autolens_profiling#546</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/547">autolens_profiling#547</a></summary>
 
 ```
 Use the start-dev skill. active/certified_solver_profiling_option.md
