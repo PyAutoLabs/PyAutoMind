@@ -9,16 +9,18 @@ Themes:
 Difficulty: medium
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: `pytest tests/` in PyAutoBrain with new cases — (a) a Mind fixture repo whose working tree is dirty and behind its local origin/main ref, with a brief present only on origin/main: the tick reads that brief via `git show origin/main:`, copies it into the slot under the same file name, workers and `_worktree_release_queued` see a stable `PYAUTO_SHIFT_BRIEF` path, and the test asserts no `git fetch`, no fast-forward and no write to the fixture's working tree or index; (b) `worktree.sh` with `PYAUTO_WT_FORCE=1` and `PYAUTO_SHIFT_WORKER=1` refuses with a message naming the human-only allowance, and with `PYAUTO_WT_FORCE=1` alone keeps today's behaviour; (c) worktree.sh's dirty-tree and stale-claim messages no longer tell an agent to set the flag
 Review-minutes: 10
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-06
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/805
 Epic: shift-reliability
 Phase: 2
-Blocked-by: draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md (same batch-conductor files; ship 1d first)
+Unblocked 2026-12-06: its gate, phase 1d, MERGED as PyAutoBrain#804 (record `complete/2026/12/shift-reliability-p1d-fresh-brief.md`).
 
 Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
