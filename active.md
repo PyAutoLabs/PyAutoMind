@@ -184,11 +184,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/807
 - issued: 2026-12-06
 - session: claude-code subagent (Opus 5.5), --auto; ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p3a-navigator
 - repos:
   - PyAutoBrain: feature/shift-reliability-p3a-navigator
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/808
 - prompt: active/shift_reliability_p3a_navigator_regeneration.md
 - epic: shift-reliability (phase 3a)
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
 - heart-ack: none (Heart YELLOW at the door: Mind / Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
+- next: human /prm PyAutoBrain#808 (gates: tests 3381 passed, smoke n/a, review CLEAN after fixes, Heart dev GREEN, witness PASS); AUTONOMY.md ruling (a) amended — check at /prm; then phase 4a unblocks

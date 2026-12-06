@@ -1730,7 +1730,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p3a_navigator_regeneration.md">Shift reliability 3a: workers regenerate the workspace navigator before a PR…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/807">issue #807</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p3a_navigator_regeneration.md">Shift reliability 3a: workers regenerate the workspace navigator before a PR…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/807">issue #807</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/808">PyAutoBrain#808</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p3a_navigator_regeneration.md

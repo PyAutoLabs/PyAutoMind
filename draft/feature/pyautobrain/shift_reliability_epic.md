@@ -179,7 +179,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 2: COMPLETE (Brain #806, Heart #396)
 - Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate: the marker mechanism)
-- Phase 3a: ISSUED → `active/shift_reliability_p3a_navigator_regeneration.md` (PyAutoBrain#807)
+- Phase 3a: PR-OPEN → `active/shift_reliability_p3a_navigator_regeneration.md` (PyAutoBrain#807, PR #808)
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix choice open on PyAutoBrain#798
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
