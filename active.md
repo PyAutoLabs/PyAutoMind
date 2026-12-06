@@ -180,11 +180,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/803
 - issued: 2026-12-06
 - session: claude-code subagent (Opus 5.5), --auto; ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1d-fresh-brief
 - repos:
   - PyAutoBrain: feature/shift-reliability-p1d-fresh-brief
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/804
 - prompt: active/shift_reliability_p1d_fresh_brief_after_early_close.md
 - epic: shift-reliability (phase 1d)
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
 - heart-ack: none (Heart YELLOW at the door: Mind / Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
+- next: human /prm PyAutoBrain#804 (gates: tests 3355 passed, smoke ok, review CLEAN after one fix, Heart dev GREEN); then phase 2 unblocks
