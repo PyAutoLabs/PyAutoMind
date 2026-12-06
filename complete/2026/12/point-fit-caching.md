@@ -1,3 +1,25 @@
+Every image-plane point fit in PyAutoLens now runs the point solver once per likelihood instead of up to six
+times, and computes the solved source centre, the magnifications and the time delays once. Likelihoods are
+unchanged.
+
+- PR: PyAutoLabs/PyAutoLens#912 (merged 95493a69, 2026-12-06), issue PyAutoLabs/PyAutoLens#911.
+- Mechanism: a private per-fit cache that JAX flattens to nothing, so no cached value crosses `jax.jit`.
+- Witness: `test_autolens/point/fit/test_fit_caching.py` (solve, Hessian, solved-centre and time-delay counts;
+  parity with origin/main 0e405271 on 11 configurations; a JAX subprocess check).
+- NumPy, triangle solver, per likelihood: PairRepeatSolved 6 -> 1 solves, 13 -> 3 Hessians, 0.67 -> 0.14 s;
+  PairAllSolved 2 -> 1 solves, 0.21 -> 0.13 s. JAX compile: PairRepeatSolved 29.0 -> 5.6 s; warm unchanged.
+- CI note: the first CI run failed the exact parity comparison by 1e-14 to 8.5e-12 relative (CI's numpy/BLAS);
+  on one machine origin/main and the branch were bit-identical with current library mains, so the test now
+  compares at rel 1e-9.
+- Found by the CertifiedPointSolver phase 2 review (PyAutoLens#909); Pulse's eager and compile numbers for point
+  and cluster cells were inflated by the repeats (autolens_profiling#546 carries before/after rows).
+- Parked follow-up (pre-existing, PyAutoArray): `AbstractFit` caches `log_likelihood` / `chi_squared` as pytree
+  aux data, which leaks a tracer on a `jax.jit(fit_from)` round trip.
+
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/912
+
+## Original prompt
+
 # Cache the expensive steps of every point fit (one solve per likelihood)
 
 Type: refactor
