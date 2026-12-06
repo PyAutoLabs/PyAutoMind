@@ -163,7 +163,10 @@
 - community: https://github.com/PyAutoLabs/.github/discussions/47
 - status: filed
 - prompt: active/interferometer_dirty_maps_noise_units.md
-- repos: PyAutoArray (primary), PyAutoGalaxy, PyAutoLens; suggested branch feature/interferometer-dirty-map-noise
+- repos:
+  - PyAutoArray (no branch — filed, not started; primary; suggested feature/interferometer-dirty-map-noise)
+  - PyAutoGalaxy (no branch — filed, not started)
+  - PyAutoLens (no branch — filed, not started)
 - next: /start_dev to plan and claim; reply to @HRSAstro in discussions/47 links this issue; companion draft draft/research/autoarray/interferometer_uv_sign_convention.md (blocked on reporter answers + human frame decision)
 
 ## ep-scaling-community-48
@@ -173,7 +176,8 @@
 - community: https://github.com/PyAutoLabs/.github/discussions/48
 - status: filed (umbrella; each PR is its own /start_dev at pick-up)
 - prompt: active/ep_scaling_community_48.md
-- repos: PyAutoFit
+- repos:
+  - PyAutoFit (no branch — umbrella; each PR claims at its own /start_dev)
 - split: @mwiet opens PR 1a (name dedupe, item 3); maintainers do PR 1b (matrixabs NotADirectoryError typo + factor_step catch) and PRs 2-7, crediting the reporter; tag @mwiet to test each at scale
 - next: PR 1b + PR 2 are XS/S and ready; PR 7 (batched factor_step) needs a human decision on the 2026-09-09 no-pool ruling; reply to @mwiet posted in discussions/48 links #1823
 
