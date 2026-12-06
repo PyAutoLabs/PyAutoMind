@@ -1754,7 +1754,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1c_host_lanes.md">Shift reliability 1c: brief --new includes every lane the host has</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/801">issue #801</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1c_host_lanes.md">Shift reliability 1c: brief --new includes every lane the host has</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/801">issue #801</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/802">PyAutoBrain#802</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1c_host_lanes.md

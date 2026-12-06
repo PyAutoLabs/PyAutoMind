@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 16 in flight",
-  "updated": "2026-12-06T17:36:24Z",
+  "updated": "2026-12-06T17:58:53Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "CertifiedPointSolver lattice breaks under PYAUTO_SMALL_DATASETS=1 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/914",
       "prompt": "Use the start-dev skill. active/certified_solver_lattice_small_datasets.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Shift reliability 1c: brief --new includes every lane the host has \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/802",
+      "prompt": "Use the start-dev skill. active/shift_reliability_p1c_host_lanes.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1825 \u2014 Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1825",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
       "prompt": null
     }
   ]
