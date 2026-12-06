@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 17 in flight",
-  "updated": "2026-12-06T15:09:55Z",
+  "headline": "RED \u2014 23 picks \u00b7 16 in flight",
+  "updated": "2026-12-06T15:10:37Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Certified solver as a solver option in the point and cluster image-plane\u2026 \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/546",
       "prompt": "Use the start-dev skill. active/certified_solver_profiling_option.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "The imaging `features/advanced/subhalo/sensitivity` example needs improving and padding out before \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/730",
-      "prompt": "Use the start-dev skill. active/group_subhalo_sensitivity.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#715 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/715",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
       "prompt": null
     }
   ]
