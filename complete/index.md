@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2562 records across 12 buckets.
+2563 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -133,6 +133,7 @@ markers; everything below GENERATED is rebuilt.
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
+- [group-los-halos](2026/12/group-los-halos.md)
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…

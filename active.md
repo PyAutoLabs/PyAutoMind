@@ -126,20 +126,6 @@
 - next: close-out runs the witness, waits for CI, merges on green (glance)
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 
-## group-los-halos
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/703
-- issued: 2026-11-26
-- session: shift worker 2026-12-06-pm (12fd40b9)
-- status: awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/group-los-halos
-- prompt: active/group_los_halos.md
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/729
-- repos:
-  - autolens_workspace: feature/group-los-halos
-- note: resumed after Q39 (wait for #701, then build the plan in the issue body). PR open; Witness passes under smoke (los_halo_0 z=0.3 on plane 0, group z=0.5 on plane 1; planes [0.3, 0.5, 1.0]); review CLEAN; Heart GREEN.
-- next: unattended close-out runs the Witness, waits for CI and merges on green (glance)
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
-
 ## vmap-jit-recompiles-per-nautilus-batch-length
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1811
 - issued: 2026-11-26

@@ -1,3 +1,16 @@
+## group-los-halos
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/703
+- completed: 2026-12-06
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/729
+
+- Added the group line-of-sight halos feature example at `scripts/group/features/advanced/los_halos/` (`start_here.py`, `simulator.py`, `modeling.py`, `README.md`): extra galaxies at the group redshift share one plane, LOS galaxies/halos at other redshifts get their own (prior-median tracer planes `[0.3, 0.5, 1.0]`, 33 free parameters).
+- `modeling.py` documents that `AnalysisImaging` builds the tracer only from `galaxies`, `extra_galaxies` and `scaling_galaxies`, so a LOS galaxy in any other collection is silently dropped.
+- Cross-links from the group features READMEs and the `__Redshifts__` section of `scripts/group/modeling.py`.
+- A catalogue regen commit (77592038ae) fixed the Catalogue staleness check before merge.
+- Gate: tests n/a (workspace scripts); Witness pass under smoke; targeted smoke `group/modeling.py` PASS; independent Opus review CLEAN; Heart GREEN (dev-ship); CI 8/8 green. Merged by human /prm (e20705e86e), unchanged.
+
+## Original prompt
+
 # The imaging `features/advanced/los_halos` example needs improving and padding out before
 
 Type: feature
