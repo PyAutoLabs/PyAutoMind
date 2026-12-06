@@ -18,6 +18,7 @@ Review-minutes: 10
 Unattended: ready
 Lane: any
 Filed: 2026-12-06
+Issued: 2026-12-06
 Epic: shift-reliability
 Phase: 4
 
