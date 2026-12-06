@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 18 in flight",
-  "updated": "2026-12-06T16:09:55Z",
+  "updated": "2026-12-06T16:10:13Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/622",
       "prompt": "Use the start-dev skill. active/shift_reliability_p1a_filed_rows_no_branch_marker.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Shift reliability 4: each release closes its own superseded Colab-bump PRs \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/349",
+      "prompt": "Use the start-dev skill. active/shift_reliability_p4_release_colab_bump_prs.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
       "prompt": null
     }
   ]

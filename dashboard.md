@@ -1786,7 +1786,7 @@ Use the start-dev skill. active/shift_reliability_p2_dirty_mind_checkout_check.m
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p4_release_colab_bump_prs.md">Shift reliability 4: each release closes its own superseded Colab-bump PRs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/348">issue #348</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p4_release_colab_bump_prs.md">Shift reliability 4: each release closes its own superseded Colab-bump PRs</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/348">issue #348</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/349">PyAutoHands#349</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p4_release_colab_bump_prs.md
