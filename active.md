@@ -3,15 +3,15 @@
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 execution worker, --auto (human approval in chat 2026-12-06)
 - status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/546
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/546 (merged 75634ef5); https://github.com/PyAutoLabs/autolens_profiling/pull/547 (canonical switch, open)
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-profiling
 - repos:
-  - autolens_profiling: feature/certified-solver-profiling
+  - autolens_profiling: feature/certified-solver-canonical
 - prompt: active/certified_solver_profiling_option.md
 - epic: cluster-pointsolver-speed (part B question 5: certified solver as a profiling solver option)
 - tier: judge — merge mode: human /prm
 - coordination: autolens_profiling shared with multi-galaxy-hard-n40 / multi-galaxy-hard-pixelized; brief (Science/scratch/certified_phase2_handoff_2026-12-04/BRIEF_profiling_certified.md) anticipated the shared repo; disjoint files
-- next: human /prm of autolens_profiling#546 (caching rows depend on unmerged PyAutoLens#912); refresh stale RAL dataset/cluster/simple
+- next: human /prm of autolens_profiling#547 (cluster/image_plane canonical -> certified; 4 coverage cells stale until a release ships CertifiedPointSolver), then one close-out for #546 + #547 and issue #545
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
