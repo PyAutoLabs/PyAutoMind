@@ -8,12 +8,12 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 10 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 26 |
+| [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 325 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_10 queued · 0 questions_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -80,16 +80,17 @@ _10 queued · 0 questions_
 
 **Queue** ([`queue.md`](queue.md)) — read-only; change it in a `/queue` chat
 
-1. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
-2. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
-3. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
-4. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
-5. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
-6. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
-7. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
-8. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
-9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
-10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+1. [Shift reliability — shifts that don't go idle, don't drift, and don't need rescuing](draft/feature/pyautobrain/shift_reliability_epic.md)
+2. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
+3. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
+4. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
+5. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
+6. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
+7. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
+8. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
+9. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
+10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
+11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
 **Questions** (0 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
@@ -1498,6 +1499,115 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 </details>
 
 <details>
+<summary><b>Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)</b> — 12 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — FILED 2026-12-06 — from shift 2026-12-06-pm's twelve incidents (PyAutoMind#619, batches/2026-12-06-pm.md); human approved filing…</summary>
+
+```
+Continue the 'Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)' epic. Its canonical state lives in draft/feature/pyautobrain/shift_reliability_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: four phases; Brain prompts chain by Blocked-by (1a → 1b → 1c → 1d → 2 → 3a → 3b → 4) because they share the batch-conductor files; the Mind 1a half, Heart phase-2 check and Hands/Heart phase-4 Colab-bump prompt are independent. Boundaries: no ~/.claude edits (hook install is the human's step); PYAUTO_WT_FORCE stays forbidden; review-minutes-actual gate kept unless the ledger docs justify an exception; merge/close stay human.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md">Shift reliability 2: watcher and claim checks read origin/main; a hook blocks…</a> — pyautobrain · medium · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautoheart/shift_reliability_p2_dirty_mind_checkout_check.md">Shift reliability 2 (Heart): report a shared Mind checkout that is dirty…</a> — pyautoheart · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautoheart/shift_reliability_p2_dirty_mind_checkout_check.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p4_expected_effects_and_regenerable_data.md">Shift reliability 4: brief drafts expected-effects; worktree_remove gets a regenerable-data allowlist</a> — pyautobrain · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p4_expected_effects_and_regenerable_data.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md">Shift reliability 4: release Colab-bump PRs stop holding Heart at open-pr</a> — pyautohands · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_epic.md">Shift reliability — shifts that don't go idle, don't drift, and don't…</a> — pyautobrain · too-large · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md">Shift reliability 1a: an active.md row with no worktree, branch or PR…</a> — pyautobrain · medium · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: brief covers the whole queue and forecasts an early…</a> — pyautobrain · medium · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md">Shift reliability 1c: brief --new includes every lane the host has</a> — pyautobrain · small · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1d_reopen_closed_early_brief.md">Shift reliability 1d: reopen a closed-early shift, and let a same-day follow-up…</a> — pyautobrain · medium · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1d_reopen_closed_early_brief.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md">Shift reliability 3a: workers regenerate the workspace navigator before a PR…</a> — pyautobrain · medium · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p3b_worker_ral_ssh.md">Shift reliability 3b: shift workers can reach RAL, and brief --check proves…</a> — pyautobrain · small · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p3b_worker_ral_ssh.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md">Shift reliability 1a (Mind half): create_issue writes filed rows with the no-branch…</a> — pyautomind · small · safe · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1783,7 +1893,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 27 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 238 · local-dev 37 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
