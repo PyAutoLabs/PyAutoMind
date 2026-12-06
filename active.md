@@ -10,7 +10,7 @@
 - prompt: active/shift_reliability_p2_dirty_mind_checkout_check.md
 - epic: shift-reliability (phase 2, Heart half)
 - tier: judge — merge mode: human /prm
-- next: human /prm of PyAutoHands#349; no workspace impact (release workflow only)
+- next: human /prm of PyAutoHeart#396 (workspace impact none)
 
 ## release-close-superseded-colab-prs
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/348
@@ -24,7 +24,7 @@
 - prompt: active/shift_reliability_p4_release_colab_bump_prs.md
 - epic: shift-reliability (phase 4, ruling R4 "Close superseded")
 - tier: judge — merge mode: human /prm
-- next: human /prm of PyAutoHeart#396 (workspace impact none)
+- next: human /prm of PyAutoHands#349; no workspace impact (release workflow only)
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
