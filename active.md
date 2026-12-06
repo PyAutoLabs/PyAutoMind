@@ -184,12 +184,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/805
 - issued: 2026-12-06
 - session: claude-code subagent (Opus 5.5), --auto; ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p2-watcher-origin
 - repos:
   - PyAutoBrain: feature/shift-reliability-p2-watcher-origin
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/806
 - prompt: active/shift_reliability_p2_watcher_reads_origin_main.md
 - epic: shift-reliability (phase 2)
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
 - heart-ack: none (Heart YELLOW at the door: Mind / Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
-- next: implement tick-from-origin + worktree.sh flag ban, ship_library to PR-open
+- next: human /prm PyAutoBrain#806 (gates: tests 3365 passed, smoke ok, review CLEAN after one fix, Heart dev GREEN); then phase 3a unblocks
