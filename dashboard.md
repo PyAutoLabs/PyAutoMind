@@ -107,7 +107,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 6 finished, 1 refusal reasons · tokens 1629759 of 10000000 (close-outs 105357; cache-read 45375059) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:28:22Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
+Live: LIVE · 8 finished, 1 refusal reasons · tokens 1833854 of 10000000 (close-outs 156656; cache-read 54394211) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:32:28Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
 
 _(nothing to review yet)_
 
@@ -1575,7 +1575,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/acceptance_noise_rebaseline.md">Re-baseline the slacs0008 acceptance parity after the HAP-dedupe fix</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/89">issue #89</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/acceptance_noise_rebaseline.md">Re-baseline the slacs0008 acceptance parity after the HAP-dedupe fix</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/89">issue #89</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/90">PyAutoReduce#90</a></summary>
 
 ```
 Use the start-dev skill. active/acceptance_noise_rebaseline.md
@@ -1599,7 +1599,7 @@ Use the start-dev skill. active/certified_point_solver_port.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_mass_parameterizations_print_and_draw_every_model.md">cluster/mass_parameterizations*.py promise model.info prints (and figures) they never make</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/732">issue #732</a> — issued 2026-12-06 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_mass_parameterizations_print_and_draw_every_model.md">cluster/mass_parameterizations*.py promise model.info prints (and figures) they never make</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/732">issue #732</a> — issued 2026-12-06 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/734">autolens_workspace#734</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_mass_parameterizations_print_and_draw_every_model.md
