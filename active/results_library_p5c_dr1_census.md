@@ -74,3 +74,4 @@ in this task.
 - Q8 (2026-11-18, ruling claimed, shift ready-2026-11-18): (b) record a coordination line: the census touches only PyAutoCortex and reads released PyAutoFit on RAL, so it shares PyAutoFit with ep-projected-model-shared-prior with no file overlap. Coordination line added to that claim in active.md.
 - Q9 (2026-11-18, ruling unattended, shift ready-2026-11-18): (a) make it ready: slice or size it so a shift can start it
 - Q10 (2026-11-18, ruling human-required, shift ready-2026-11-18): (a) lower it to supervised
+- Q49 (2026-12-06, shift 2026-12-06-pm question on PyAutoCortex#111): (b) — fix the shift's SSH to euclid_jump and grant a one-off hpc/sync submit. Shift sessions should have RAL access. https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7459267355

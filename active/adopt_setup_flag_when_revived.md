@@ -28,3 +28,6 @@ Deferred from 5H (design call 4, human-approved 2026-11-25), because the project
 - `hpc/batch_cpu/submit_slam_pipeline:80` and `submit_slam_source_lp:40` pass `--use_cpu`.
 
 Mirror the pipeline's 5H change, including the `--use_cpu` → `--setup cpu` alias.
+
+## Answers from the human
+- Q48 (2026-12-06, shift 2026-12-06-pm question on euclid_detailed#1): The project is revived — go ahead and adopt --setup in place of --use_cpu. https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7459267124

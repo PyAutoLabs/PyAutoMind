@@ -116,25 +116,6 @@ the ruling on the prompt.
 - asked: 2026-11-27T23:49Z
 - worker: readiness pass
 
-### Q48. adopt_setup_flag_when_revived — see the question on the issue
-- task: active/adopt_setup_flag_when_revived.md
-- issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223
-- kind: question
-- ask: see the question on the issue
-- shift: 2026-12-06-pm
-- asked: 2026-12-06T12:10Z
-- worker: 5684fa6e
-
-### Q49. results_library_p5c_dr1_census — 5c census: the shift can't reach RAL (ssh refused). Copy the hardened…
-- task: active/results_library_p5c_dr1_census.md
-- issue: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
-- kind: question
-- ask: 5c census: the shift can't reach RAL (ssh refused). Copy the hardened census.sbatch.20261206, read the 415560 logs and resubmit, or another route?
-- options: (a) I copy census.sbatch.20261206, read the 415560 logs, sbatch it and reply with the job id · (b) Fix the shift's SSH to euclid_jump and grant a one-off hpc/sync submit · (c) Defer 5c (e.g. until DR1 v1.0) and take it out of shift scope
-- shift: 2026-12-06-pm
-- asked: 2026-12-06T12:10Z
-- worker: e7e14635
-
 ### Q50. cluster_usability — `cluster_usability` cannot start: repo PyAutoLens is claimed by `cert…
 - task: draft/feature/autolens/cluster_usability.md
 - kind: ruling
@@ -606,6 +587,31 @@ the ruling on the prompt.
 - answered: 2026-11-28T16:35Z by Jammy2211 (chat)
 - answer: 1, share the repo: the human-approved conflict-override already covers this task; the worker guard ignoring overrides is a bug, filed.
 - answer-comment: https://github.com/PyAutoLabs/autolens_workspace/issues/706#issuecomment-7242356011
+
+### Q48. adopt_setup_flag_when_revived — see the question on the issue
+- task: active/adopt_setup_flag_when_revived.md
+- issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223
+- kind: question
+- ask: see the question on the issue
+- shift: 2026-12-06-pm
+- asked: 2026-12-06T12:10Z
+- worker: 5684fa6e
+- answered: 2026-12-06T14:45Z by Jammy2211 (chat)
+- answer: The project is revived — go ahead and adopt --setup in place of --use_cpu.
+- answer-comment: https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7459267124
+
+### Q49. results_library_p5c_dr1_census — 5c census: the shift can't reach RAL (ssh refused). Copy the hardened…
+- task: active/results_library_p5c_dr1_census.md
+- issue: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
+- kind: question
+- ask: 5c census: the shift can't reach RAL (ssh refused). Copy the hardened census.sbatch.20261206, read the 415560 logs and resubmit, or another route?
+- options: (a) I copy census.sbatch.20261206, read the 415560 logs, sbatch it and reply with the job id · (b) Fix the shift's SSH to euclid_jump and grant a one-off hpc/sync submit · (c) Defer 5c (e.g. until DR1 v1.0) and take it out of shift scope
+- shift: 2026-12-06-pm
+- asked: 2026-12-06T12:10Z
+- worker: e7e14635
+- answered: 2026-12-06T14:45Z by Jammy2211 (chat)
+- answer: (b) — fix the shift's SSH to euclid_jump and grant a one-off hpc/sync submit. Shift sessions should have RAL access.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7459267355
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 
