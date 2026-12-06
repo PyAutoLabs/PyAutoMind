@@ -1,3 +1,19 @@
+Shift-reliability epic phase 1d: a fresh same-day brief can start after an early close. Merged 2026-12-06 via human /prm (PyAutoBrain#804, ead190bb57; issue PyAutoBrain#803 closed).
+
+## What shipped
+- **PyAutoBrain#804**: `find_briefs` no longer counts a brief that closed early (`closed_early(slot)`: digest marker present while inside its window) as open for the two-open-briefs rule. A running brief, or one awaiting review, still counts.
+- A closed-early brief is still ticked in its window after the live brief, keeping its late sweep and digest-once behaviour; a closed-early `--brief` / `$PYAUTO_SHIFT_BRIEF` override no longer displaces the fresh brief.
+- `brief --new` accepts `YYYY-MM-DD-am|pm` with a `2`-`9` suffix (`-pm2`, `-am2`); the shift label strips the digit.
+- Unchanged: the review-minutes-actual gate, `/add` after close, the close itself. No reopen route.
+- Tests: new `tests/test_fresh_brief_after_early_close.py` (17); full suite 3355 passed, 1 skipped. Gates at ship: tests, smoke, review CLEAN after one fix, Heart dev GREEN.
+
+## Notes
+- AUTONOMY.md "Two open briefs grant nothing" left unedited (flagged in the PR); its early-close sentence is already consistent.
+- Consequence: judge, so no shadow row.
+- Shift-reliability phase 1 is complete (1a #797 + Mind #622, 1b #800, 1c #802, 1d #804). Next in the Brain chain: phase 2 (`shift_reliability_p2_watcher_reads_origin_main.md`).
+
+## Original prompt
+
 # Shift reliability 1d: a fresh same-day brief can start after an early close
 
 Type: feature

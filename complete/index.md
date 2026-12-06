@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2575 records across 12 buckets.
+2576 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -173,6 +173,7 @@ markers; everything below GENERATED is rebuilt.
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [shift-reliability-p1b-queue-coverage](2026/12/shift-reliability-p1b-queue-coverage.md)
 - [shift-reliability-p1c-host-lanes](2026/12/shift-reliability-p1c-host-lanes.md)
+- [shift-reliability-p1d-fresh-brief](2026/12/shift-reliability-p1d-fresh-brief.md)
 - [shift-reliability-p2-mind-checkout-check](2026/12/shift-reliability-p2-mind-checkout-check.md)
 - [shift-reliability-p3b-worker-ral-ssh](2026/12/shift-reliability-p3b-worker-ral-ssh.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)

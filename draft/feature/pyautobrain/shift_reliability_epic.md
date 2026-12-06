@@ -173,7 +173,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
-- Phase 1d: ISSUED → `active/shift_reliability_p1d_fresh_brief_after_early_close.md` (PyAutoBrain#803)
+- Phase 1d: DONE → `complete/2026/12/shift-reliability-p1d-fresh-brief.md` (PyAutoBrain#804)
+- Phase 1: COMPLETE (1a PyAutoBrain#797 + PyAutoMind#622, 1b #800, 1c #802, 1d #804)
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`
@@ -218,3 +219,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   (`complete/2026/12/shift-reliability-p1c-host-lanes.md`). Laptop shifts now
   get the `gpu` lane automatically along with `wsl-data`; the human merged it
   knowing this. p1d's Blocked-by names p1c; next in the Brain chain: 1d.
+- 2026-12-06 — phase 1d MERGED via human /prm (PyAutoBrain#804, ead190bb57;
+  issue PyAutoBrain#803 closed) and closed out
+  (`complete/2026/12/shift-reliability-p1d-fresh-brief.md`). Phase 1 is
+  COMPLETE: 1a (PyAutoBrain#797 + PyAutoMind#622), 1b (#800), 1c (#802),
+  1d (#804). p2's Blocked-by names p1d; NEXT in the Brain chain: 2.
