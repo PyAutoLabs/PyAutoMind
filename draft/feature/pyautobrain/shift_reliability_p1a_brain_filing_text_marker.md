@@ -46,5 +46,9 @@ invented each time. The exact Brain lines:
    and any repos it names use the block list with the `(no branch …)` marker,
    per Mind REFERENCE.md → "Filed, not started (`status: filed`)". Link it;
    do not copy the rules.
-2. Text only; no reader change (the reader half is
+2. `skills/start_workspace` (step that says "extend `repos:`") and
+   `skills/start_library` (the step that rewrites the entry): say the claim
+   line replaces that repo's `(no branch …)` marker line, which is deleted
+   (REFERENCE.md "When the task starts").
+3. Text only; no reader change (the reader half is
    `shift_reliability_p1a_branchless_rows_hold_nothing.md`).

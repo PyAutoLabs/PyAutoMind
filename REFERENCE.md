@@ -699,17 +699,18 @@ filing whose work waits for a later `/start_dev`. Such a row has no
   tasks and shift workers can still take the repo (PyAutoBrain#742). Without
   the marker a bare repos line is read as a claim, and a filed row can block
   every task that needs the same library.
-- **Keep `": "` out of the marker.** The reader takes whatever follows the
+- **Keep `": "` off the whole line.** Both readers take whatever follows the
   first `": "` on a repos line as the branch name, so
-  `PyAutoFit (no branch: filed)` would read as a branch called `filed)`. Use a
-  dash or a semicolon inside the brackets.
+  `PyAutoFit (no branch: filed)` reads as a branch called `filed)`, and
+  `PyAutoFit (no branch — filed) primary: yes` as a branch called `yes`.
+  Either one is a claim. Use a dash or a semicolon, and put any extra words
+  (primary repo, suggested branch) inside the brackets.
 - **`repos:` is optional on a filed row.** Leave it out when the repos are not
-  known yet. Anything past the marker (primary repo, suggested branch) is free
-  text.
-- **When the task starts,** `start_library` / `start_workspace` replace each
-  marker line with the real claim, `  - <RepoName>: feature/<branch-name>`,
-  and set `status:` and `worktree:`. A marker line next to a real `worktree:`
-  is stale and should be fixed.
+  known yet.
+- **When the task starts,** whoever claims a repo writes the real claim,
+  `  - <RepoName>: feature/<branch-name>`, and deletes that repo's marker
+  line, along with setting `status:` and `worktree:`. A marker line left next
+  to a real claim is stale: it holds nothing, but delete it.
 
 
 #### The PR keys (`library-pr:` / `workspace-pr:`)

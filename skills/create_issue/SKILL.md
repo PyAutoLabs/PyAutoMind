@@ -164,10 +164,9 @@ row `status: filed`. If it names repos, write them as a block list with the
   - <RepoName> (no branch — filed, not started)
 ```
 
-Never write an inline `- repos: A, B` line or a bare `  - <RepoName>` line on
-such a row: either one reads as a claim and blocks other tasks on that repo.
-Full rules: [REFERENCE.md](../../REFERENCE.md) → "Filed, not started
-(`status: filed`)".
+The rules (why an inline or bare repos line blocks other tasks, and what
+must stay out of the marker) are in [REFERENCE.md](../../REFERENCE.md) →
+"Filed, not started (`status: filed`)".
 
 **If the caller is handling registration itself** — e.g. `$start-dev` routing a
 conflicted task to `planned.md` — skip this step and let it register (that
