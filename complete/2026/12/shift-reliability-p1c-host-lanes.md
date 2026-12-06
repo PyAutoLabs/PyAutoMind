@@ -1,3 +1,19 @@
+Shift-reliability epic phase 1c: `batch brief --new` includes every lane the host has. Merged 2026-12-06 via human /prm (PyAutoBrain#802, 16afc71f92; issue PyAutoBrain#801 closed).
+
+## What shipped
+- **PyAutoBrain#802**: `brief --new` writes `any local-dev ral`, plus `wsl-data` on WSL with the Windows data mount, plus `gpu` only when `nvidia-smi -L` lists a GPU (`host_lanes`). `ral` stays in by default; `ral-allowance:` is written only beside a granted `ral`.
+- `--lanes "<lanes>"` writes exactly those lanes; an unknown lane is a usage error. `--new` prints the lanes and their source on stderr; the same lanes feed the queue fates and the keep-Heart-green lane.
+- `brief --check` notes the brief's `lanes:`; a queued epic whose next phase is refused for its lane gets the fix `add lane <lane> to the brief's lanes:` (`admit_lanes`).
+- `PYAUTO_HOST_PROBE=off` skips the probes; `tests/conftest.py` sets it so the suite is host-independent.
+- Tests: new `tests/test_brief_host_lanes.py` (8); full suite 3338 passed, 1 skipped. Gates at ship: tests, smoke, review CLEAN, Heart dev GREEN.
+
+## Notes
+- Laptop shifts now get the `gpu` lane automatically along with `wsl-data`; the human merged it knowing this (flagged in the PR's "Decided and flagged").
+- Consequence: judge, so no shadow row.
+- Next in the Brain chain: phase 1d (`shift_reliability_p1d_fresh_brief_after_early_close.md`).
+
+## Original prompt
+
 # Shift reliability 1c: brief --new includes every lane the host has
 
 Type: feature

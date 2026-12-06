@@ -172,7 +172,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
-- Phase 1c: ISSUED → `active/shift_reliability_p1c_host_lanes.md` (PyAutoBrain#801)
+- Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
 - Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
@@ -213,3 +213,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   382a082 renamed a test-fixture repo to a synthetic name for the CI tenant
   firewall; Brain test fixtures must use synthetic repo names. p1c's
   Blocked-by names p1b; next in the Brain chain: 1c.
+- 2026-12-06 — phase 1c MERGED via human /prm (PyAutoBrain#802, 16afc71f92;
+  issue PyAutoBrain#801 closed) and closed out
+  (`complete/2026/12/shift-reliability-p1c-host-lanes.md`). Laptop shifts now
+  get the `gpu` lane automatically along with `wsl-data`; the human merged it
+  knowing this. p1d's Blocked-by names p1c; next in the Brain chain: 1d.
