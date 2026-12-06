@@ -198,11 +198,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/801
 - issued: 2026-12-06
 - session: claude-code subagent (Opus 5.5), --auto; ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1c-host-lanes
 - repos:
   - PyAutoBrain: feature/shift-reliability-p1c-host-lanes
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/802
 - prompt: active/shift_reliability_p1c_host_lanes.md
 - epic: shift-reliability (phase 1c)
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
 - heart-ack: none (Heart YELLOW at the door: Mind Lifecycle Drift / Pages Dashboard and Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
+- next: human /prm PyAutoBrain#802 (gates: tests 3338 passed, smoke ok, review CLEAN, Heart dev GREEN); then phase 1d unblocks
