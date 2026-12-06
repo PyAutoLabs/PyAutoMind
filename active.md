@@ -94,12 +94,14 @@
 ## group-los-halos
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/703
 - issued: 2026-11-26
-- session: shift worker 2026-11-26-pm2 (1f616415-9676-4136-a025-6e1195558fab)
-- status: awaiting-input
-- question: https://github.com/PyAutoLabs/autolens_workspace/issues/703#issuecomment-7203799575
+- session: shift worker 2026-12-06-pm (12fd40b9)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/group-los-halos
 - prompt: active/group_los_halos.md
-- note: no repo claim, branch or worktree yet. #701 merged 2026-11-27, so autolens_workspace is free; Q39 answered: build the plan in the issue body. Imaging half already done (02f19489). LOS halo must sit in `galaxies` (analysis drops other collections).
-- next: next shift resumes — branch feature/group-los-halos and build the plan in the issue body
+- repos:
+  - autolens_workspace: feature/group-los-halos
+- note: resumed after Q39 (wait for #701, then build the plan in the issue body). Imaging half already done (02f19489). LOS halo must sit in `galaxies` (analysis drops other collections).
+- next: build the plan in the issue body, then ship_workspace
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 
 ## vmap-jit-recompiles-per-nautilus-batch-length
@@ -170,3 +172,42 @@
 - repos: PyAutoFit
 - split: @mwiet opens PR 1a (name dedupe, item 3); maintainers do PR 1b (matrixabs NotADirectoryError typo + factor_step catch) and PRs 2-7, crediting the reporter; tag @mwiet to test each at scale
 - next: PR 1b + PR 2 are XS/S and ready; PR 7 (batched factor_step) needs a human decision on the 2026-09-09 no-pool ruling; reply to @mwiet posted in discussions/48 links #1823
+
+## adopt-setup-flag-when-revived
+- issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1
+- issued: 2026-12-06
+- session: shift worker 2026-12-06-pm (5684fa6e-b9c2-476e-a41b-30f0eef212ec)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223
+- prompt: active/adopt_setup_flag_when_revived.md
+- note: no repo claim, branch or worktree. Gate "project revived" is unclear: Cortex still says dormant, but the human committed on 2026-12-03 (IDR cutouts, residual census) and the checkout is dirty. 5H merged and released (autolens 2026.12.3.1), so revival is the only open gate. Premise check unknown (repo euclid_detailed not resolved).
+- next: on "yes", branch feature/adopt-setup-flag from origin/main in a separate worktree (the human's checkout is dirty) and follow the issue plan; PR for /prm
+- tier: judge — merge mode: human /prm
+
+## results-library-p5c-dr1-census
+- issue: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
+- issued: 2026-12-06
+- session: shift worker 2026-12-06-pm (e7e14635-8e93-4f6d-9c98-f296f7fc0302)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
+- prompt: active/results_library_p5c_dr1_census.md
+- epic: results-library (phase 5c)
+- note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
+- next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
+- tier: supervised — merge mode: human /prm
+
+## assistants-regime-extension
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/204
+- issued: 2026-12-06
+- session: shift worker 2026-12-06-pm (9a468a18-7421-491d-94bd-697a61f9bdc8)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/assistants-regime-extension
+- repos:
+  - autolens_assistant: feature/assistants-regime-extension
+- prompt: active/assistants_regime_extension.md
+- heart-ack:
+  - [red] PyAutoFit, PyAutoGalaxy, PyAutoLens: local checkouts behind origin (report only)
+  - [yellow] PyAutoFit, PyAutoGalaxy, PyAutoLens: open PR 9d old
+  - [stale] release validation incomplete: no rehearsal for current source
+  - [stale] release push credential check stale (pyautolabs-bot, 79h old)
+- tier: notify — merge mode: auto-merge on green after a merge slot
