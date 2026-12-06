@@ -1,3 +1,14 @@
+## Summary
+
+`CertifiedPointSolver`'s step-0 lattice was built with `Grid2D.uniform`, which `PYAUTO_SMALL_DATASETS=1` shrinks to 16x16. The lattice then failed to cover the field and raised, so every workspace script using the solver failed smoke. The lattice now passes `respect_small_datasets=False`; the witness test fails on main and passes after the fix.
+
+## PRs
+- PyAutoLabs/PyAutoLens#914 (merged 2265c25c), part of PyAutoLabs/PyAutoLens#909 phase 3.
+
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/914
+
+## Original prompt
+
 # CertifiedPointSolver lattice breaks under PYAUTO_SMALL_DATASETS=1
 
 Consequence: glance

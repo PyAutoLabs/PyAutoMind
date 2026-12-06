@@ -1,3 +1,25 @@
+## Summary
+
+Ported the point_solver_robust certified image finder into PyAutoLens as `CertifiedPointSolver`. It certifies every image and raises a flag instead of silently missing one. Point fits now carry that flag: a flagged solve gives a NaN likelihood, which any search resamples. Host-side searches (Nautilus batched, emcee, dynesty and other scalar searches) can instead rescue the row through PyAutoFit's new `Analysis.fallback_analysis()` hook. The autolens_workspace cluster scripts now use the certified solver: the triangle solver loses real cluster images, such as viz_cluster point_0's fifth image beside a member galaxy. Comparison with Lenstool, glafic and lenstronomy found every image those codes lose to be real, lost to their search grids (point_solver_robust results/external/WHY_LOST.md).
+
+## PRs
+- PyAutoLabs/PyAutoLens#910: phase 1, `CertifiedPointSolver`.
+- PyAutoLabs/PyAutoFit#1825: the fallback-analysis rescue hook (issue PyAutoLabs/PyAutoFit#1824).
+- PyAutoLabs/PyAutoLens#913: phase 2, point fits carry the flag; repair off by default; 256 slots above 45 elliptical dPIEs.
+- PyAutoLabs/PyAutoLens#914: lattice keeps full size under PYAUTO_SMALL_DATASETS (found by the phase 3 smoke).
+- PyAutoLabs/autolens_workspace#735: phase 3, cluster scripts.
+
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/914
+
+## Follow-ups
+- Factor-graph fits (all workspace cluster scripts) have no `fallback_analysis`, so they resample and never rescue: draft/feature/autofit/factor_graph_fallback_analysis.md.
+- Rename to `PointSolver` once PowerLaw and multi-plane are covered: draft/refactor/autolens/certified_solver_rename_to_point_solver.md.
+
+## Original prompt
+
 # Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in solver
 
 Type: feature
