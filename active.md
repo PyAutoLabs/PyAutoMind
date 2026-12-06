@@ -224,10 +224,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/796
 - issued: 2026-12-06
 - session: claude-code --auto worker (subagent of chat session 0b66c3f4)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - prompt: active/shift_reliability_p1a_branchless_rows_hold_nothing.md
 - worktree: ~/Code/PyAutoLabs-wt/filed-rows-hold-nothing
 - repos:
   - PyAutoBrain: feature/filed-rows-hold-nothing
 - epic: shift-reliability
 - tier: judge — merge mode: human /prm (effective level safe; ends at PR-open)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/797
