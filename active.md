@@ -207,13 +207,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/621
 - issued: 2026-12-06
 - session: Claude Code subagent (--auto from chat 2026-12-06); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/622
 - prompt: active/shift_reliability_p1a_filed_rows_no_branch_marker.md
 - worktree: ~/Code/PyAutoLabs-wt/mind-filed-rows-no-branch-marker
 - repos:
   - PyAutoMind: feature/mind-filed-rows-no-branch-marker
 - tier: glance — merge mode: auto-merge on green if the Witness passes (this run ends at PR-open by launch instruction)
-- next: Heart YELLOW at launch (Release YELLOW; monitoring RED), no human heart-ack recorded; edit REFERENCE.md + create_issue step 4, file Brain follow-up, ship to PR
+- next: human /prm on PyAutoMind#622 (decision-taken: Witness clause on Brain filing text met only when follow-up draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md lands). No workspace impact (doc-only).
 
 ## filed-rows-hold-nothing
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/796
