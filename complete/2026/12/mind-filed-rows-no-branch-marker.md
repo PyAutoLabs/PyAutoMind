@@ -1,3 +1,15 @@
+Shift-reliability epic phase 1a, Mind half: hand-filed and community `active.md` rows carry the `(no branch …)` marker. Merged 2026-12-06 via human /prm, unchanged (PyAutoMind#622, 3d8d35a550; issue PyAutoMind#621 closed). A mechanical dashboard regen commit (f324811f7) rode along before merge.
+
+## What shipped
+- **PyAutoMind#622**: REFERENCE.md's `active.md` schema documents the `(no branch …)` marker for a `status: filed` row and the block-list `repos:` form (no `: ` anywhere on a marker line; claiming the row deletes the marker); the community / start_dev_for_user filing path shows a filed row written that way; `skills/create_issue/SKILL.md` links the rules.
+- Gate: PyAutoMind 1078 passed, 1 skipped; independent Opus review FINDINGS → minors fixed, re-review CLEAN with the Witness gap on Brain filing text as a flagged decision; Heart dev GREEN.
+
+## Follow-ups
+- The Witness clause on the Brain's own filing text is met by `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md` (filed by this PR).
+- The Brain half shipped as PyAutoBrain#797 (`complete/2026/12/filed-rows-hold-nothing.md`).
+
+## Original prompt
+
 # Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch marker
 
 Type: feature

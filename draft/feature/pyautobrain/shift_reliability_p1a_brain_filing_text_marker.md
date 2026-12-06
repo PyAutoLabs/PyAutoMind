@@ -50,5 +50,5 @@ invented each time. The exact Brain lines:
    `skills/start_library` (the step that rewrites the entry): say the claim
    line replaces that repo's `(no branch …)` marker line, which is deleted
    (REFERENCE.md "When the task starts").
-3. Text only; no reader change (the reader half is
-   `shift_reliability_p1a_branchless_rows_hold_nothing.md`).
+3. Text only; no reader change (the reader half shipped as
+   PyAutoBrain#797, `complete/2026/12/filed-rows-hold-nothing.md`).

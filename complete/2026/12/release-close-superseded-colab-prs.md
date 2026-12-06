@@ -1,3 +1,14 @@
+Shift-reliability epic phase 4 (ruling R4, "Close superseded"): releases close their own superseded Colab URL bump PRs and never merge them. Merged 2026-12-06 via human /prm (PyAutoHands#349, 5741094cf6; issue PyAutoHands#348 closed).
+
+## What shipped
+- **PyAutoHands#349**: new `autohands/supersede_colab_bump_prs.py` (pure selection + `close_superseded` via an injectable `gh` runner); `release.yml`'s Colab-bump step calls it after opening/updating the PR, closing only older-version, bot-authored `release/<version>` → `main` bump PRs with a "Superseded by #N" comment; failures are warnings only. Registered in `bin/autohands`. Heart's `open-pr` rule unchanged.
+- Tests: `tests/test_supersede_colab_bump_prs.py` (witness, fake gh, no merge call) and a workflow-shape test. Offline run on PyAutoFit's open PRs selects exactly its 7 bump PRs.
+
+## Follow-ups
+- The existing stale bump PRs close on the next real release (none was triggered here).
+
+## Original prompt
+
 # Shift reliability 4: each release closes its own superseded Colab-bump PRs
 
 Type: feature

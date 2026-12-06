@@ -1,3 +1,14 @@
+Shift-reliability epic phase 2, Heart half: a report-only check that says when the shared PyAutoMind checkout is dirty with a change already on origin/main. Merged 2026-12-06 via human /prm (PyAutoHeart#396, 5ee0c2e6ed; issue PyAutoHeart#395 closed).
+
+## What shipped
+- **PyAutoHeart#396**: new `heart/checks/mind_checkout_lag.py` reports each modified tracked file as `identical` or `contained` (clean three-way `git merge-file` into origin/main's version, in a private temp dir) plus the behind count. Read-only (no fetch/stash/reset, `--no-optional-locks`), report-only: `worktree_drift.json` gains `mind_checkout_lag`, the board's Worktree drift row a detail line; verdicts unchanged. `REFERENCE.md` lists it.
+- Tests: `tests/test_mind_checkout_lag.py` (8); full Heart suite 1770 passed. Review CLEAN on re-review.
+
+## Follow-ups
+- Phase 2 Brain half (`draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`) stays in the Brain chain.
+
+## Original prompt
+
 # Shift reliability 2 (Heart): report a shared Mind checkout that is dirty with a change already on origin/main
 
 Type: feature

@@ -1,3 +1,15 @@
+Shift-reliability epic phase 1a, Brain half (incident 3 of shift 2026-12-06-pm): an `active.md` row that was filed and never started no longer holds any repos. Merged 2026-12-06 via human /prm (PyAutoBrain#797, e184c727a1; issue PyAutoBrain#796 closed).
+
+## What shipped
+- **PyAutoBrain#797**: a row with status `filed`, no `worktree:` line, no `branch:` key and no repos entry with branch text holds nothing, in both claim readers: `_claims.claim_sections` (batch planner, `_held_for`, `brief --check`, `batch ready`) and `worktree.sh` `worktree_list_claimed` (start_dev conflict guard, repo_cleanup, hygiene). Every other branchless row still holds. Both readers parse an inline `- repos:` line the same way; `_orchestrator._holds_for` is the single hold rule; `brief --check` notes each filed-not-started row and the repos it leaves free.
+- Tests: `tests/test_claims_filed_rows.py` incl. Python-vs-awk parity; 20 fail on the old main; full suite 3311 passed. Review CLEAN (second pass), Heart dev GREEN.
+
+## Follow-ups
+- Mind half of 1a: PyAutoMind#622 (REFERENCE.md + community filing path), pending merge.
+- Phase 1b (`draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md`) is unblocked.
+
+## Original prompt
+
 # Shift reliability 1a: a `status: filed` row with no worktree or branch holds nothing
 
 Type: feature

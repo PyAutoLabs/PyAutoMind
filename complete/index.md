@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2566 records across 12 buckets.
+2570 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -133,6 +133,7 @@ markers; everything below GENERATED is rebuilt.
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
+- [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [group-los-halos](2026/12/group-los-halos.md)
 - [group-subhalo-sensitivity](2026/12/group-subhalo-sensitivity.md)
@@ -147,6 +148,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea](2026/12/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
+- [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
 - [nfw-shear-foci](2026/12/nfw-shear-foci.md)
@@ -164,8 +166,10 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s5-mass-dark-rest](2026/12/profile-tests-parametrise-s5-mass-dark-rest.md) — the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_co…
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
+- [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [shift-reliability-p2-mind-checkout-check](2026/12/shift-reliability-p2-mind-checkout-check.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 
 ## 2026/11

@@ -168,17 +168,17 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 
 ## Members
 
-- Phase 1a: `draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md`;
-  `active/shift_reliability_p1a_filed_rows_no_branch_marker.md` (PyAutoMind#621);
+- Phase 1a: DONE → `complete/2026/12/filed-rows-hold-nothing.md` (PyAutoBrain#797);
+  DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: `draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md`
 - Phase 1c: `draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md`
 - Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
-  `draft/feature/pyautoheart/shift_reliability_p2_dirty_mind_checkout_check.md`
+  DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`
 - Phase 3b: `draft/feature/pyautobrain/shift_reliability_p3b_diagnose_worker_ral_ssh.md`
-- Phase 4: `draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md`;
+- Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
@@ -196,3 +196,14 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   diagnosis outside the Brain chain; p4 Brain split into gated 4a
   (expected-effects drafts) and 4b (regenerable allowlist); phase-4 witness
   reworded; the epic runs via `--auto` `/start_dev` from chat, not a shift.
+- 2026-12-06 — four PRs MERGED via human /prm and closed out. Phase 1a
+  (both halves): Brain PyAutoBrain#797
+  (`complete/2026/12/filed-rows-hold-nothing.md`) and Mind PyAutoMind#622
+  (`complete/2026/12/mind-filed-rows-no-branch-marker.md`, glance shadow row
+  appended); its text-only follow-up
+  `shift_reliability_p1a_brain_filing_text_marker.md` stays filed. Phase 2
+  Heart half PyAutoHeart#396
+  (`complete/2026/12/shift-reliability-p2-mind-checkout-check.md`). Phase 4
+  Hands Colab-bump PRs PyAutoHands#349
+  (`complete/2026/12/release-close-superseded-colab-prs.md`). p1b's
+  Blocked-by is cleared; next in the Brain chain: 1b.
