@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-06T13:43:32Z",
+  "updated": "2026-12-06T14:33:37Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in\u2026 \u2014 library-shipped, workspace-pending",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/910",
       "prompt": "Use the start-dev skill. active/certified_point_solver_port.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Certified solver as a solver option in the point and cluster image-plane\u2026 \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/546",
+      "prompt": "Use the start-dev skill. active/certified_solver_profiling_option.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#723 \u2014 delaunaynn-barycentric-fallback",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/723",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#718 \u2014 hilbert-image-mesh-frame-independent",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/718",
       "prompt": null
     }
   ]
