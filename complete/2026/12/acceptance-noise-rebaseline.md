@@ -1,3 +1,18 @@
+## acceptance-noise-rebaseline
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/89
+- completed: 2026-12-06
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/90
+
+- Re-baselined the SLACS acceptance parity in `docs/design/hst_acs_pipeline.md` on deduplicated inputs (slacs0946/1430/0252, 4 unique direct-family exposures each): data within 0.4% of legacy after sky subtraction; noise `ivm_times_r` 1.31–1.33, R-free 0.96–0.97, `empirical` 1.02–1.05.
+- Legacy-noise stance: legacy SLACS maps are R-free; accepted product is `"empirical"`; existing `noise_calibration="ivm"` is the R-free compatibility mode (no new mode).
+- Decision taken: keep the direct exposure family over HAP (HAP SVM WCS off by 0.21–0.31 px relative within a visit; direct <= 0.09 px). `prototypes/hap_vs_direct_wcs.py` added.
+- Human action: regenerate `Science/dataset/PJ011646` (WFC3/IR, carries R x IVM noise with R = 2.39) with `"empirical"` and re-check the `complete/PJ011646_final` fits.
+- Open: the slacs0008 residual flux deficit (0.959 after dedupe) is still unexplained; slacs0008 was not re-reduced.
+- Pending: RAL wave-1 science-invariance verdict.
+- Gate: tests 328 passed / 3 skip; smoke n/a; review (independent Opus) FINDINGS→fixed→CLEAN; Heart STALE structural; witness held. Merged by human /prm, unchanged.
+
+## Original prompt
+
 # Re-baseline the slacs0008 acceptance parity after the HAP-dedupe fix
 
 Type: research
