@@ -17,7 +17,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/911
 - issued: 2026-12-06
 - session: claude-code desktop (WSL), --auto worker launched from the certified phase 2 handoff (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/912
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/912
 - worktree: ~/Code/PyAutoLabs-wt/point-fit-caching
 - repos:
   - PyAutoLens: feature/point-fit-caching
@@ -25,6 +27,7 @@
 - epic: cluster-pointsolver-speed (ahead of #909 phase 2)
 - tier: judge — merge mode: human /prm
 - note: effective level: safe; merge mode: human /prm (--auto, human approval in chat 2026-12-06)
+- next: human /prm on PyAutoLens#912 (gate: tests, smoke 9/9, review CLEAN, Heart GREEN); no workspace impact; parked follow-up: PyAutoArray AbstractFit functools.cached_property rides pytree aux (tracer leak on jit(fit_from) round-trip, pre-existing)
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
