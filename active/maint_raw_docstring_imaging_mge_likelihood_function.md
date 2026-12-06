@@ -12,6 +12,8 @@ Filed: 2026-11-28
 Consequence: glance
 Witness: `scripts/imaging/features/multi_gaussian_expansion/likelihood_function.py` opens its module docstring with `r"""`, line 35 reads `$\chi^2$` with one backslash, and Brain's `_hygiene_escapes` detector reads warned 0, silent 0 on the file
 Review-minutes: 3
+Issued: 2026-12-06
+Verified: 2026-12-06 dfe98cdf (autolens_workspace)
 Lane: local-dev
 
 Follow-up to `complete/2026/11/maint_escapes_autolens_workspace_scripts_imaging_features_multi_ga.md` (autolens_workspace#714, merged 2026-11-28).

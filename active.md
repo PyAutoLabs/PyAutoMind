@@ -215,3 +215,18 @@
   - [stale] release push credential check stale (pyautolabs-bot, 79h old)
 - note: research, docs-only (parity appendix re-baseline from the reduce_hst_f814w science project + HAP-vs-direct WCS check)
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## raw-docstring-mge-likelihood
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/731
+- issued: 2026-12-06
+- session: shift worker 2026-12-06-pm (536767b4-4648-43d3-9c42-439e53c8f39b)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/raw-docstring-mge-likelihood
+- prompt: active/maint_raw_docstring_imaging_mge_likelihood_function.md
+- heart-ack:
+  - [red] PyAutoFit, PyAutoGalaxy, PyAutoLens: local checkouts behind origin (report only)
+  - [yellow] PyAutoFit, PyAutoGalaxy, PyAutoLens: open PR 9d old
+  - [stale] release validation incomplete: no rehearsal for current source
+  - [stale] release push credential check stale (pyautolabs-bot, 79h old)
+- repos:
+  - autolens_workspace: feature/raw-docstring-mge-likelihood
