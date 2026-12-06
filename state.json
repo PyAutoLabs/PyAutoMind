@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 17 in flight",
-  "updated": "2026-12-06T12:10:18Z",
+  "updated": "2026-12-06T12:12:27Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -18,12 +18,6 @@
       "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
       "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
-    },
-    {
-      "severity": "red",
-      "text": "The imaging `features/advanced/subhalo/sensitivity` example needs improving and padding out before \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/702",
-      "prompt": "Use the start-dev skill. active/group_subhalo_sensitivity.md"
     },
     {
       "severity": "red",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
       "prompt": null
     }
   ]
