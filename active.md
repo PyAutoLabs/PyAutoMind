@@ -22,6 +22,15 @@
 - release-gate: PyAutoLens
 - next: human /prm PyAutoLens#914 then autolens_workspace#735 (after the release carrying #910/#912/#913/#914 + PyAutoFit#1825); follow-up draft draft/feature/autofit/factor_graph_fallback_analysis.md (factor-graph fits never rescue)
 
+## certified-solver-lattice-small-datasets
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909 (phase 3 sub-task)
+- issued: 2026-12-06
+- status: library-shipped, awaiting-merge
+- coordination: part of certified-point-solver (its repos: claim covers PyAutoLens and autolens_workspace on feature/certified-solver-cluster-scripts)
+- prompt: active/certified_solver_lattice_small_datasets.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/914
+- tier: judge — merge mode: human /prm
+- next: human /prm PyAutoLens#914 (with the certified-point-solver entry)
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
