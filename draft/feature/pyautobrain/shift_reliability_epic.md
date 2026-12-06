@@ -173,7 +173,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
-- Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
+- Phase 1d: ISSUED → `active/shift_reliability_p1d_fresh_brief_after_early_close.md` (PyAutoBrain#803)
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`

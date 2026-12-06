@@ -175,3 +175,16 @@
 - tier: supervised — merge mode: human /prm
 - heart-ack: none (Heart YELLOW at the door: Mind and Pulse Pages Dashboard workflow failures; none on PyAutoFit)
 - next: implement FactorGraphModel.fallback_analysis + tests, pilot, ship library then workspace to PR-open
+
+## shift-reliability-p1d-fresh-brief
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/803
+- issued: 2026-12-06
+- session: claude-code subagent (Opus 5.5), --auto; ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1d-fresh-brief
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p1d-fresh-brief
+- prompt: active/shift_reliability_p1d_fresh_brief_after_early_close.md
+- epic: shift-reliability (phase 1d)
+- tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
+- heart-ack: none (Heart YELLOW at the door: Mind / Pulse Pages Dashboard workflow failures; none on PyAutoBrain)

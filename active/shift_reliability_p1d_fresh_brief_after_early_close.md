@@ -9,16 +9,18 @@ Themes:
 Difficulty: small
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: `pytest tests/` in PyAutoBrain with new cases — `find_briefs` no longer counts a brief closed by `early_close_ready` as open for the two-open-briefs rule, while a brief still running or awaiting review still counts; `batch brief --new` accepts slot `2026-12-06-pm2` (and `-am2`); the review-minutes-actual gate behaves exactly as before (an existing test, or a new one, shows it still refuses when it refuses today); no reopen route exists
 Review-minutes: 5
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-06
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/803
 Epic: shift-reliability
 Phase: 1d
-Blocked-by: draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md (same batch-conductor files; ship 1c first)
+Unblocked 2026-12-06: its gate, phase 1c, MERGED as PyAutoBrain#802 (record `complete/2026/12/shift-reliability-p1c-host-lanes.md`).
 
 Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
