@@ -1770,7 +1770,7 @@ Use the start-dev skill. active/shift_reliability_p1a_branchless_rows_hold_nothi
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1a_filed_rows_no_branch_marker.md">Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/621">issue #621</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1a_filed_rows_no_branch_marker.md">Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/621">issue #621</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/622">PyAutoMind#622</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1a_filed_rows_no_branch_marker.md
