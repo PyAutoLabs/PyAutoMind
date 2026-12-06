@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
-| [In flight](#in-flight) | 14 |
+| [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 319 |
+| [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -92,8 +92,10 @@ _LIVE · 0 in progress_
 10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (0 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
+**Questions** (2 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
 
+- Q48 — see the question on the issue (https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223, today)
+- Q49 — 5c census: the shift can't reach RAL (ssh refused). Copy the hardened census.sbatch.20261206, read the 415560 logs and resubmit, or another route? (https://github.com/PyAutoLabs/PyAutoCortex/issues/111, today)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 10 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 10 days)
 - Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 10 days)
@@ -106,7 +108,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 1 refusal reasons · tokens 0 of 10000000 (4 session(s) unmeasured) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:06:58Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
+Live: LIVE · 3 running, 2 finished, 1 refusal reasons · tokens 347581 of 10000000 (cache-read 7022178; 1 session(s) unmeasured) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:10:01Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
 
 _(nothing to review yet)_
 
@@ -210,7 +212,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 78
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -300,10 +302,10 @@ Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_wi
 
 </details>
 
-<details><summary>📋 <a href="draft/docs/workspaces/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)</a> — workspaces · medium · safe · low</summary>
+<details><summary>📋 <a href="draft/refactor/autoarray/sparse_operator_int32_indexes.md">Sparse CPU operator: shrink the 172 MB per-dataset payload…</a> — autoarray · supervised</summary>
 
 ```
-Use the start-dev skill. draft/docs/workspaces/assistants_regime_extension.md
+Use the start-dev skill. draft/refactor/autoarray/sparse_operator_int32_indexes.md
 ```
 
 </details>
@@ -423,7 +425,7 @@ Use the start-dev skill. draft/release/arcticpy/upstream_packaging_pr.md
 </details>
 
 <details>
-<summary><b>Likelihood lifecycle — optimal setups baked into PyAutoLens (<code>setup="auto"</code>), Pulse/Insight day zero, mirrored autolens_profiling / autolens_inference trees, and one repeatable profiling → validation → gradient → sampler sequence per likelihood</b> — 8 queued prompt(s), in order</summary>
+<summary><b>Likelihood lifecycle — optimal setups baked into PyAutoLens (<code>setup="auto"</code>), Pulse/Insight day zero, mirrored autolens_profiling / autolens_inference trees, and one repeatable profiling → validation → gradient → sampler sequence per likelihood</b> — 7 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Likelihood lifecycle — optimal setups baked into PyAutoLens (<code>setup="auto"</code>), Pulse/Insight day zero, mirrored autolens_profiling / autolens_inference trees, and one repeatable profiling → validation → gradient → sampler sequence per likelihood</b> — ledger: <code>draft/research/autolens_profiling/likelihood_lifecycle_epic.md</code> — PHASE 0 COMPLETE 2026-10-24 — 0A PyAutoPulse#70; 0B autolens_profiling#444/#447/#448/#449/#450/#451 + PyAutoPulse#74 (lens at…</summary>
 
@@ -477,14 +479,6 @@ Use the start-dev skill. draft/research/autolens_profiling/piecewise_constant_im
 
 ```
 Use the start-dev skill. draft/bug/autolens_profiling/legacy_numba_presets_deviate_from_production.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/euclid_detailed/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of <code>--use_cpu</code> when the project…</a> — euclid_detailed · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/feature/euclid_detailed/adopt_setup_flag_when_revived.md
 ```
 
 </details>
@@ -590,7 +584,7 @@ Use the start-dev skill. draft/research/autofit/hpc_campaign_epic.md
 </details>
 
 <details>
-<summary><b>Results library — PyAutoFit infrastructure to index, complete, export, package and reconcile thousands of finished results (follow-up to hpc-campaign; Euclid DR1 is the pilot)</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Results library — PyAutoFit infrastructure to index, complete, export, package and reconcile thousands of finished results (follow-up to hpc-campaign; Euclid DR1 is the pilot)</b> — 1 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Results library — PyAutoFit infrastructure to index, complete, export, package and reconcile thousands of finished results (follow-up to hpc-campaign; Euclid DR1 is the pilot)</b> — ledger: <code>draft/feature/autofit/results_library_epic.md</code> — STARTED 2026-10-28 — concurrent with hpc-campaign; phase 0 shared, owned by results-library. Rulings F1–F12 recorded in the…</summary>
 
@@ -604,14 +598,6 @@ Continue the 'Results library — PyAutoFit infrastructure to index, complete, e
 
 ```
 Use the start-dev skill. draft/feature/autofit/results_library_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/results_library_p5c_dr1_census.md
 ```
 
 </details>
@@ -1590,6 +1576,22 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of <code>--use_cpu</code> when the project…</a> — <a href="https://github.com/PyAutoLabs/euclid_detailed/issues/1">issue #1</a> — issued 2026-12-06 — awaiting-input</summary>
+
+```
+Use the start-dev skill. active/adopt_setup_flag_when_revived.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/204">issue #204</a> — issued 2026-12-06 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/assistants_regime_extension.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
@@ -1614,7 +1616,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/703">issue #703</a> — issued 2026-11-26 — awaiting-input</summary>
+<details><summary>📋 <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/703">issue #703</a> — issued 2026-11-26 — workspace-dev</summary>
 
 ```
 Use the start-dev skill. active/group_los_halos.md
@@ -1690,6 +1692,14 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 ```
 Use the start-dev skill. active/pyautolens_ii_case_studies.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> — <a href="https://github.com/PyAutoLabs/PyAutoCortex/issues/111">issue #111</a> — issued 2026-12-06 — awaiting-input</summary>
+
+```
+Use the start-dev skill. active/results_library_p5c_dr1_census.md
 ```
 
 </details>
@@ -1793,7 +1803,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 240 · local-dev 28 · ral 28 · wsl-data 25 · gpu 1
+Lanes: any 238 · local-dev 28 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3112,7 +3122,7 @@ Use the start-dev skill. draft/maintenance/science_projects/hardware_auto_select
 </details>
 
 <details>
-<summary><b>docs</b> — 24</summary>
+<summary><b>docs</b> — 23</summary>
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -3198,14 +3208,6 @@ Use the start-dev skill. draft/docs/autolens_profiling/positions_source_jacobian
 
 ```
 Use the start-dev skill. draft/docs/autolens_workspace/cluster_mass_parameterizations_print_and_draw_every_model.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/workspaces/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)</a> — workspaces · medium · safe · low</summary>
-
-```
-Use the start-dev skill. draft/docs/workspaces/assistants_regime_extension.md
 ```
 
 </details>
@@ -3484,6 +3486,9 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
+| 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
+| 2026-12-06 | issued | <a href="active/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
@@ -3491,14 +3496,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | filed | <a href="draft/maintenance/autofit/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md">Maintenance: [noise] DeprecationWarning from…</a> |
 | 2026-12-03 | filed | <a href="draft/research/autoarray/interferometer_uv_sign_convention.md">Interferometer uv sign convention: PyAutoLens images are mirrored…</a> |
 | 2026-12-03 | issued | <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual…</a> |
-| 2026-12-03 | issued | <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-03 | issued | <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into…</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp…</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
@@ -3506,14 +3511,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
-| 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
-| 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
-| 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
+| 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
+| 2026-11-28 | filed | <a href="draft/maintenance/autolens_workspace/maint_raw_docstring_imaging_mge_likelihood_function.md">Maintenance: make the imaging MGE likelihood_function docstring raw…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
 | 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
@@ -3521,14 +3526,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | issued | <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
-| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
-| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
-| 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
@@ -3536,14 +3541,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
-| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
-| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
-| 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
+| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
+| 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
 | 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
@@ -3551,9 +3556,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
-| 2026-11-09 | filed | <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> |
-| 2026-11-06 | filed | <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the…</a> |
-| 2026-11-06 | filed | <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run…</a> |
 
 </details>
 
@@ -3630,7 +3632,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-54 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+53 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3640,7 +3642,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autoarray/source_clumps_robust_scale.md — unknown theme keyword(s): source-reconstruction`
 - `draft/feature/autofit/certified_solver_batched_guard_c2.md — unknown theme keyword(s): inversion`
 - `draft/feature/autofit/results_library_epic.md — unknown theme keyword(s): hpc, euclid, results, aggregator`
-- `draft/feature/autofit/results_library_p5c_dr1_census.md — unknown theme keyword(s): results, euclid, hpc`
 - `draft/feature/autolens/coolest_pixel_grid_export.md — unknown theme keyword(s): coolest, interop, euclid`
 - `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md — unknown theme keyword(s): measurement-tools`
 - `draft/feature/euclid/dr1_campaign_sed_status_root.md — unknown theme keyword(s): euclid, hpc`

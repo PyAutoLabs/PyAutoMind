@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-06T12:07:42Z",
+  "headline": "RED \u2014 23 picks \u00b7 17 in flight",
+  "updated": "2026-12-06T12:10:18Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "severity": "red",
-      "text": "The imaging `features/advanced/los_halos` example needs improving and padding out before \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/703",
-      "prompt": "Use the start-dev skill. active/group_los_halos.md"
+      "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
+      "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
+      "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
     },
     {
       "severity": "red",
@@ -30,6 +30,12 @@
       "text": "Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/73",
       "prompt": "Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md"
+    },
+    {
+      "severity": "red",
+      "text": "Results library 5c \u2014 read-only census of the DR1 v5 500-lens sample\u2026 \u2014 awaiting-input",
+      "url": "https://github.com/PyAutoLabs/PyAutoCortex/issues/111",
+      "prompt": "Use the start-dev skill. active/results_library_p5c_dr1_census.md"
     },
     {
       "severity": "red",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
       "prompt": null
     }
   ]
