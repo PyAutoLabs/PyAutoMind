@@ -84,13 +84,14 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/702
 - issued: 2026-11-26
 - session: shift worker 2026-12-06-pm (8721fe3b)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/730
 - worktree: ~/Code/PyAutoLabs-wt/group-subhalo-sensitivity
 - prompt: active/group_subhalo_sensitivity.md
 - repos:
   - autolens_workspace: feature/group-subhalo-sensitivity
-- note: resumed after Q40 (wait for #701; Witness = deterministic injected-signal S/N map with vs without companions). Shares autolens_workspace with sibling group-los-halos (same shift, disjoint folders).
-- next: build the plan in the issue body, then ship_workspace
+- note: resumed after Q40 (wait for #701; Witness = deterministic injected-signal S/N map with vs without companions). Shares autolens_workspace with sibling group-los-halos (same shift, disjoint folders). PR labelled decision-taken.
+- next: close-out runs the witness, waits for CI, merges on green (glance)
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 
 ## group-los-halos
