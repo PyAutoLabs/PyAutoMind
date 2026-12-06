@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 321 |
+| [Backlog](#backlog) | 322 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1861,7 +1861,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 34 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 238 · local-dev 34 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2277,7 +2277,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 58</summary>
+<summary><b>bug</b> — 59</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2723,6 +2723,14 @@ Use the start-dev skill. draft/bug/autofit/blas_thread_oversubscription_multipro
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/certified_solver_lattice_small_datasets.md">CertifiedPointSolver lattice breaks under PYAUTO_SMALL_DATASETS=1</a> — autolens</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/certified_solver_lattice_small_datasets.md
 ```
 
 </details>
