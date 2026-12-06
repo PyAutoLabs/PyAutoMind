@@ -82,34 +82,39 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+## 1. Shift reliability — shifts that don't go idle, don't drift, and don't need rescuing
+- kind: prompt
+- ref: draft/feature/pyautobrain/shift_reliability_epic.md
+- note: Human wants this next (2026-12-06): run the phases in auto mode, Brain chain 1a→4 in order.
+
+## 2. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 2. autofit.campaign: per-stage status_root
+## 3. autofit.campaign: per-stage status_root
 - kind: prompt
 - ref: draft/feature/autofit/campaign_per_stage_status_root.md
 - note: blocker of dr1_campaign_sed_status_root (Q21)
 
-## 3. autofit.campaign: zip_complete success check accepts a glob pattern
+## 4. autofit.campaign: zip_complete success check accepts a glob pattern
 - kind: prompt
 - ref: draft/feature/autofit/campaign_zip_complete_pattern.md
 - note: blocker of dr1_campaign_zip_success_checks (Q22)
 
-## 4. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
+## 5. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
 
-## 5. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
+## 6. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
 - kind: prompt
 - ref: draft/research/autofit/hpc_campaign_epic.md
 
-## 6. Results library — index, complete, export and ship thousands of PyAutoFit results
+## 7. Results library — index, complete, export and ship thousands of PyAutoFit results
 - kind: prompt
 - ref: draft/feature/autofit/results_library_epic.md
 
-## 7. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
+## 8. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 

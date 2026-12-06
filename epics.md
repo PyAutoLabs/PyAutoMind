@@ -146,3 +146,9 @@ epic, never picked standalone.
 - ledger: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 - status: SLICED 2026-11-26 by `batch slice` into 2 children (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md, draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md); the parent is unchanged and stays the ledger
 - notes: phases in order: 1 Candidate interferometer S/N adapt images, offline (PyAutoGalaxy) → 2 Interferometer fit arms, prepared not submitted (autolens_workspace)
+
+## shift-reliability
+- title: Shift reliability — shifts that don't go idle (branchless rows hold nothing, whole-queue coverage + early-close forecast, host lanes, reopen a closed-early brief), no shared-checkout drift (watcher reads origin/main, PYAUTO_WT_FORCE hook, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL SSH probe), less Heart noise and launch friction (release Colab-bump PRs, drafted expected-effects, regenerable-data allowlist)
+- ledger: draft/feature/pyautobrain/shift_reliability_epic.md
+- status: FILED 2026-12-06 — from shift 2026-12-06-pm's twelve incidents (PyAutoMind#619, batches/2026-12-06-pm.md); human approved filing and running the phases in auto mode; queued at the top of queue.md
+- notes: four phases; Brain prompts chain by Blocked-by (1a → 1b → 1c → 1d → 2 → 3a → 3b → 4) because they share the batch-conductor files; the Mind 1a half, Heart phase-2 check and Hands/Heart phase-4 Colab-bump prompt are independent. Boundaries: no ~/.claude edits (hook install is the human's step); PYAUTO_WT_FORCE stays forbidden; review-minutes-actual gate kept unless the ledger docs justify an exception; merge/close stay human.
