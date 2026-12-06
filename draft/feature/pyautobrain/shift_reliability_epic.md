@@ -177,7 +177,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`
-- Phase 3b: `draft/feature/pyautobrain/shift_reliability_p3b_diagnose_worker_ral_ssh.md`
+- Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix choice open on PyAutoBrain#798
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`

@@ -157,6 +157,5 @@
 - prompt: draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
 - classification: library
 - suggested-branch: feature/shift-reliability-p1b-queue-coverage
-- blocked-by: shift-reliability-p3b-worker-ral-ssh (using PyAutoBrain) — its row claims PyAutoBrain with "none (diagnose only, no diff)", which the claim readers count as a claim; a human either marks that line `(no branch …)` or adds a coordination line naming this task
 - affected-repos:
   - PyAutoBrain

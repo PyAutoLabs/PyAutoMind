@@ -1,15 +1,3 @@
-## shift-reliability-p3b-worker-ral-ssh
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/798
-- issued: 2026-12-06
-- session: claude-code (WSL) Opus 5.5 worker, --auto (human launch in chat 2026-12-06)
-- status: research-done, awaiting-human-ruling
-- repos:
-  - PyAutoBrain: none (diagnose only, no diff)
-- prompt: active/shift_reliability_p3b_diagnose_worker_ral_ssh.md
-- epic: shift-reliability (phase 3b, ruling R3 "Diagnose only")
-- tier: judge — merge mode: human /prm (no PR)
-- finding: watcher-started workers have no SSH_AUTH_SOCK (systemd user env + daemon spares; keychain only in interactive .bashrc); passphrase id_rsa unusable; ProxyJump inner ssh lacks BatchMode → finan "Too many authentication failures". Reproduced worker-shaped + control; options 1-6 on the issue
-- next: human rules on the fix options on PyAutoBrain#798 (each a separate prompt); then close #798 and move prompt to complete/
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909

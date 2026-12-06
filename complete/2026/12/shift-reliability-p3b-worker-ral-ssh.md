@@ -1,3 +1,22 @@
+Diagnosis delivered (shift-reliability phase 3b, human ruling R3 "Diagnose only"); no code, credential or config change. Closed out by the human's ruling in chat 2026-12-06 ("Close out p3b") so its PyAutoBrain row stops blocking phase 1b. PyAutoBrain#798 stays OPEN for the human's choice of fix.
+
+## Finding
+Watcher-started shift workers start with no `SSH_AUTH_SOCK`: the agent comes from keychain in `.bashrc`, which runs only in interactive shells; the systemd user service env carries no socket and the `claude --bg` daemon spares inherit it. `id_rsa` has a passphrase, so ssh cannot use it without the agent. The ProxyJump inner ssh does not inherit `BatchMode`, so the jump hop tries empty passwords and the server disconnects with "Too many authentication failures" (not a key-count problem: `IdentitiesOnly yes` is set). `_ral.probe` passes falsely because it runs in the launch chat's env, not the worker's.
+
+Reproduced with a worker-shaped `systemd-run --user --scope` launch plus a control; not yet from a real watcher-started worker (witness partly met).
+
+## Options (on the issue, each a separate prompt once ruled)
+1. Pass the agent socket through `shift_env`.
+2. Give the agent a stable socket path.
+3. `IdentityAgent` in the SSH config.
+4. `BatchMode` on the jump host.
+5. Probe from the worker env.
+6. A restricted, passphrase-free key.
+
+Diagnosis comment: https://github.com/PyAutoLabs/PyAutoBrain/issues/798#issuecomment-7460699802
+
+## Original prompt
+
 # Shift reliability 3b (diagnosis): why watcher-started shift workers fail SSH auth to RAL
 
 Type: research
