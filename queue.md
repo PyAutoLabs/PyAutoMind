@@ -113,10 +113,6 @@ phase is `local-dev` by construction.
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 
-## 8. Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)
-- kind: prompt
-- ref: draft/docs/workspaces/assistants_regime_extension.md
-
 ## 9. Cluster usability — from the first plot to a paper-scale fit
 - kind: prompt
 - ref: draft/feature/autolens/cluster_usability.md
@@ -133,6 +129,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)
+- shipped-as: https://github.com/PyAutoLabs/autolens_assistant/pull/205 → complete/2026/12/assistants-regime-extension.md (2026-12-06)
+- note: retired by the shift close-out (queue-retire)
 
 ### Elliptical NFW analytic shear is wrong next to the focal points
 - shipped-as: complete/2026/12/nfw-shear-foci.md (2026-12-02)

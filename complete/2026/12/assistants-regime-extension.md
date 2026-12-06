@@ -1,3 +1,39 @@
+# Assistants: regime-aware routing for multi_galaxy / group / cluster
+
+Completed: 2026-12-06
+Issue: https://github.com/PyAutoLabs/autolens_assistant/issues/204
+PR: https://github.com/PyAutoLabs/autolens_assistant/pull/205 (merged a6b09aa, 2026-12-06, unattended close-out of shift 2026-12-06-pm)
+Earlier leg: https://github.com/PyAutoLabs/autolens_assistant/pull/91 (2026-07-25, routing + skill_citation_map multi_galaxy row)
+Consequence: notify
+
+## What shipped
+
+- autolens_assistant `wiki/literature/entities/` gained one flagship page per regime:
+  `sdss-j1011-0143` (multi_galaxy; Shu et al. 2016, Bolton et al. 2006),
+  `cassowary-19` (group; Ding et al. 2025, a PyAutoLens model) and `abell-2744`
+  (cluster; Bergamini et al. 2023 A&A and ApJ, Furtak et al. 2023, Abell S1063
+  counterpoint from Caminha et al. 2016, Lotz et al. 2017).
+- Eight BibTeX entries, claim-support sections in `sources/specific-lenses.md` and
+  `sources/cluster-lensing.md`, links from `index.md`, `concepts/cluster-lensing.md`
+  and `wiki/core/concepts/group_and_cluster_lensing.md`, and a `log.md` row.
+- Unsupported claims were left as TODOs: Abell 2744 "merging", Abell S1063
+  "relaxed", and the SDSS designation and arc morphology of CSWA 19.
+- The autogalaxy leg needed no change: autogalaxy_assistant main already routes by
+  regime (`ag_multi_galaxy_and_cluster` skill, the "Route by regime first" section of
+  `wiki/core/external/index.md`, and multi_galaxy and cluster rows in
+  `skill_citation_map.md`). The close-out session checked this on main.
+
+## Witness
+
+Run by the independent close-out session on head fc5f715: `skill_citation_map.md:63`
+carries the multi_galaxy row (routes to `multi_galaxy/start_here.py`); the three
+flagships named in the parent plan's literature section each have an entity page with
+the `wiki/literature/AGENTS.md` frontmatter; numeric claims checked against the arXiv
+abstracts; `validate-citations` valid; literature and provenance tests 10 passed.
+Heart dev-ship green; CI GREEN (3/3).
+
+## Original prompt
+
 # Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)
 
 Type: docs
