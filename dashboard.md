@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 14 |
-| [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 322 |
+| [In flight](#in-flight) | 15 |
+| [Planned](#planned) | 10 |
+| [Backlog](#backlog) | 321 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1499,7 +1499,7 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 </details>
 
 <details>
-<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 9 queued prompt(s), in order</summary>
+<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 8 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — IN PROGRESS — FILED 2026-12-06; adversarial review applied; R1–R4 ruled. MERGED 2026-12-06: phase 1a both halves…</summary>
 
@@ -1529,14 +1529,6 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_epic.md
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: the brief names queued standalone prompts as tasks…</a> — pyautobrain · medium · safe · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
 ```
 
 </details>
@@ -1762,6 +1754,14 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
+<details><summary>📋 <a href="active/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: the brief names queued standalone prompts as tasks…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/799">issue #799</a> — issued 2026-12-06 — library-dev</summary>
+
+```
+Use the start-dev skill. active/shift_reliability_p1b_queue_coverage_and_forecast.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch length</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1811">issue #1811</a> — issued 2026-11-26 — awaiting-input</summary>
 
 ```
@@ -1775,7 +1775,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>11</b> task(s)</summary>
+<summary><b>10</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -1857,19 +1857,11 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 </details>
 
-<details><summary>📋 <b>shift-reliability-p1b-queue-coverage</b> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/799">issue #799</a> — planned 2026-12-06</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
-```
-
-</details>
-
 </details>
 
 ## Backlog
 
-Lanes: any 237 · local-dev 35 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · local-dev 34 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3528,8 +3520,8 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-06 | planned | <a href="planned.md#shift-reliability-p1b-queue-coverage">shift-reliability-p1b-queue-coverage</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
+| 2026-12-06 | issued | <a href="active/shift_reliability_p1b_queue_coverage_and_forecast.md">Shift reliability 1b: the brief names queued standalone prompts as…</a> |
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
