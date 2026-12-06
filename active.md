@@ -9,12 +9,14 @@
 - prompt: active/shift_reliability_p2_dirty_mind_checkout_check.md
 - epic: shift-reliability (phase 2, Heart half)
 - tier: judge — merge mode: human /prm
+- next: human /prm of PyAutoHands#349; no workspace impact (release workflow only)
 
 ## release-close-superseded-colab-prs
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/348
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 worker, --auto (human launch in chat 2026-12-06)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/349
 - worktree: ~/Code/PyAutoLabs-wt/release-close-superseded-colab-prs
 - repos:
   - PyAutoHands: feature/release-close-superseded-colab-prs
