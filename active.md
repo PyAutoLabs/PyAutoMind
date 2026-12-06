@@ -4,7 +4,7 @@
 - issue-fit: https://github.com/PyAutoLabs/PyAutoFit/issues/1824 (phase 2 hook, ships first)
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: workspace-dev (phase 3); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d)
+- status: workspace-dev (phase 3) PARKED on a library blocker; phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d)
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-wiring
 - worktree-phase3: ~/Code/PyAutoLabs-wt/certified-solver-cluster-scripts
 - repos:
@@ -19,7 +19,7 @@
 - pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
-- next: phase 3 worker to PR-open (autolens_workspace cluster scripts, brief Science/scratch/certified_phase2_handoff_2026-12-04/BRIEF_phase3_workspace.md); then human /prm; workspace PR needs the release carrying #910/#912/#913/#1825
+- next: phase 3 parked 2026-12-06: fix CertifiedPointSolver lattice under PYAUTO_SMALL_DATASETS (draft/bug/autolens/certified_solver_lattice_small_datasets.md; PyAutoLens#909 comment 7461263287), then smoke + review + Heart on autolens_workspace feature/certified-solver-cluster-scripts (cf33c71a, pushed, no PR) and open the PR pending-release; logs Science/scratch/certified_phase2_handoff_2026-12-04/phase3_logs
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
