@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_10 queued · 2 questions_
+_10 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -91,10 +91,8 @@ _10 queued · 2 questions_
 9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (2 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
-- Q48 — see the question on the issue (https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223, today)
-- Q49 — 5c census: the shift can't reach RAL (ssh refused). Copy the hardened census.sbatch.20261206, read the 415560 logs and resubmit, or another route? (https://github.com/PyAutoLabs/PyAutoCortex/issues/111, today)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 10 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 10 days)
 - Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 10 days)
