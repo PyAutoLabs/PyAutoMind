@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 10 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 17 |
@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_10 queued · 2 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -91,7 +91,7 @@ _LIVE · 0 in progress_
 9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (2 open, 0 deferred, 9 rulings — [`questions.md`](questions.md))
+**Questions** (2 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
 - Q48 — see the question on the issue (https://github.com/PyAutoLabs/euclid_detailed/issues/1#issuecomment-7457141223, today)
 - Q49 — 5c census: the shift can't reach RAL (ssh refused). Copy the hardened census.sbatch.20261206, read the 415560 logs and resubmit, or another route? (https://github.com/PyAutoLabs/PyAutoCortex/issues/111, today)
@@ -104,12 +104,11 @@ _LIVE · 0 in progress_
 - Q43 — `blas_thread_oversubscription_multiprocess_searches` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 9 days)
 - Q44 — `blas_thread_oversubscription_multiprocess_searches` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 9 days)
 - Q45 — `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 9 days)
+- Q50 — `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it. (ruling claimed, today)
 
-**Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 8 finished, 1 refusal reasons · tokens 1833854 of 10000000 (close-outs 156656; cache-read 54394211) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:32:28Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
-
-_(nothing to review yet)_
+_(last shift 2026-12-06-pm — closed, nothing to review · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619))_
 
 ## Start here
 
