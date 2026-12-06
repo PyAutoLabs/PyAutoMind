@@ -1,3 +1,15 @@
+## shift-reliability-p2-mind-checkout-check
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/395
+- issued: 2026-12-06
+- session: claude-code (WSL) Opus 5.5 execution worker, --auto (human approval in chat 2026-12-06)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p2-mind-checkout-check
+- repos:
+  - PyAutoHeart: feature/shift-reliability-p2-mind-checkout-check
+- prompt: active/shift_reliability_p2_dirty_mind_checkout_check.md
+- epic: shift-reliability (phase 2, Heart half)
+- tier: judge — merge mode: human /prm
+
 ## release-close-superseded-colab-prs
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/348
 - issued: 2026-12-06
