@@ -220,8 +220,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/731
 - issued: 2026-12-06
 - session: shift worker 2026-12-06-pm (536767b4-4648-43d3-9c42-439e53c8f39b)
-- status: workspace-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/raw-docstring-mge-likelihood
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/733
 - prompt: active/maint_raw_docstring_imaging_mge_likelihood_function.md
 - heart-ack:
   - [red] PyAutoFit, PyAutoGalaxy, PyAutoLens: local checkouts behind origin (report only)
@@ -230,3 +231,19 @@
   - [stale] release push credential check stale (pyautolabs-bot, 79h old)
 - repos:
   - autolens_workspace: feature/raw-docstring-mge-likelihood
+
+## cluster-mass-param-print-draw
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/732
+- issued: 2026-12-06
+- session: shift worker 2026-12-06-pm (3642c180-f108-4ed7-a028-5cae826f25b0)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/cluster-mass-param-print-draw
+- repos:
+  - autolens_workspace: feature/cluster-mass-param-print-draw
+- prompt: active/cluster_mass_parameterizations_print_and_draw_every_model.md
+- tier: notify — effective level: supervised; merge mode: auto-merge on green after a merge slot
+- heart-ack:
+  - [red] PyAutoFit, PyAutoGalaxy, PyAutoLens: local checkouts behind origin (report only)
+  - [yellow] PyAutoFit, PyAutoGalaxy, PyAutoLens: open PR 9d old
+  - [stale] release validation incomplete: no rehearsal for current source
+  - [stale] release push credential check stale (pyautolabs-bot, 79h old)
