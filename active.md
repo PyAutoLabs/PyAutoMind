@@ -186,10 +186,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/799
 - issued: 2026-12-06
 - session: claude-code subagent (Opus 5.5), --auto resume; ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1b-queue-coverage
 - repos:
   - PyAutoBrain: feature/shift-reliability-p1b-queue-coverage
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/800
 - prompt: active/shift_reliability_p1b_queue_coverage_and_forecast.md
 - epic: shift-reliability (phase 1b)
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
+- next: human /prm PyAutoBrain#800 (gates: tests 3330 passed, smoke ok, review CLEAN on re-review, Heart dev GREEN); then phase 1c unblocks
