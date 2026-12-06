@@ -169,7 +169,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 ## Members
 
 - Phase 1a: `draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md`;
-  `draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md`
+  `active/shift_reliability_p1a_filed_rows_no_branch_marker.md` (PyAutoMind#621);
+  follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: `draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md`
 - Phase 1c: `draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md`
 - Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
