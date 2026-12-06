@@ -1658,7 +1658,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/factor_graph_fallback_analysis.md">FactorGraphModel delegates fallback_analysis to its factors</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1826">issue #1826</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/factor_graph_fallback_analysis.md">FactorGraphModel delegates fallback_analysis to its factors</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1826">issue #1826</a> — issued 2026-12-06 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1827">PyAutoFit#1827</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/736">autolens_workspace#736</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/factor_graph_fallback_analysis.md
@@ -3732,6 +3732,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1827](https://github.com/PyAutoLabs/PyAutoFit/pull/1827) — `active/factor_graph_fallback_analysis.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
