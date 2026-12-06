@@ -108,7 +108,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 2 finished, 1 refusal reasons · tokens 531064 of 10000000 (cache-read 11576280; 1 session(s) unmeasured) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:12:03Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
+Live: LIVE · 3 running, 3 finished, 1 refusal reasons · tokens 904495 of 10000000 (cache-read 21682999) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:15:26Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
 
 _(nothing to review yet)_
 
@@ -1584,7 +1584,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/204">issue #204</a> — issued 2026-12-06 — workspace-dev</summary>
+<details><summary>📋 <a href="active/assistants_regime_extension.md">Assistants: regime-aware routing for multi_galaxy / group / cluster (follow-up)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/204">issue #204</a> — issued 2026-12-06 — ready-to-ship — PRs: <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/205">autolens_assistant#205</a></summary>
 
 ```
 Use the start-dev skill. active/assistants_regime_extension.md
