@@ -1,4 +1,17 @@
 
+## point-fit-caching
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/911
+- issued: 2026-12-06
+- session: claude-code desktop (WSL), --auto worker launched from the certified phase 2 handoff (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/point-fit-caching
+- repos:
+  - PyAutoLens: feature/point-fit-caching
+- prompt: active/point_fit_caching.md
+- epic: cluster-pointsolver-speed (ahead of #909 phase 2)
+- tier: judge — merge mode: human /prm
+- note: effective level: safe; merge mode: human /prm (--auto, human approval in chat 2026-12-06)
+
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
 - issued: 2026-12-03
@@ -13,6 +26,7 @@
 - tier: judge — merge mode: human /prm
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/910
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
+- coordination: point-fit-caching (PyAutoLens#911) may claim PyAutoLens on its own branch: phase 1 is merged (#910) and the human-approved REVIEWED_PLAN.md (2026-12-06, part A) runs it as a separate task ahead of phase 2
 - next: phase 1 merged (PyAutoLens#910, 0e405271, 2026-12-04, ral1 passed); phase 2 (PyAutoLens wiring) next, on a new branch; then phase 3 (autolens_workspace cluster scripts via /start_workspace)
 
 ## witt-wynne-b-norm-sky-pa
