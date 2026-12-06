@@ -203,7 +203,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/89
 - issued: 2026-12-06
 - session: shift worker 2026-12-06-pm (e5bac0db)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/90
 - worktree: ~/Code/PyAutoLabs-wt/acceptance-noise-rebaseline
 - prompt: active/acceptance_noise_rebaseline.md
 - repos:
@@ -236,8 +237,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/732
 - issued: 2026-12-06
 - session: shift worker 2026-12-06-pm (3642c180-f108-4ed7-a028-5cae826f25b0)
-- status: workspace-dev
+- status: awaiting-review
 - worktree: ~/Code/PyAutoLabs-wt/cluster-mass-param-print-draw
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/734
 - repos:
   - autolens_workspace: feature/cluster-mass-param-print-draw
 - prompt: active/cluster_mass_parameterizations_print_and_draw_every_model.md
