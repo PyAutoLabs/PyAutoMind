@@ -2,7 +2,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/395
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 execution worker, --auto (human approval in chat 2026-12-06)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/396
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p2-mind-checkout-check
 - repos:
   - PyAutoHeart: feature/shift-reliability-p2-mind-checkout-check
@@ -23,6 +24,7 @@
 - prompt: active/shift_reliability_p4_release_colab_bump_prs.md
 - epic: shift-reliability (phase 4, ruling R4 "Close superseded")
 - tier: judge — merge mode: human /prm
+- next: human /prm of PyAutoHeart#396 (workspace impact none)
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
