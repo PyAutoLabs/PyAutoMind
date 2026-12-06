@@ -4,7 +4,7 @@
 - issue-fit: https://github.com/PyAutoLabs/PyAutoFit/issues/1824 (phase 2 hook, ships first)
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: library-dev (phase 3 lattice fix, then workspace); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d)
+- status: library-shipped, awaiting-merge (phase 3: PyAutoLens#914 + autolens_workspace#735 PR-open); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d)
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-cluster-scripts
 - repos:
   - PyAutoLens: feature/certified-solver-cluster-scripts
@@ -13,11 +13,14 @@
 - epic: cluster-pointsolver-speed (phase 1 of 3: PyAutoLens solver; then PyAutoLens wiring, autolens_workspace cluster scripts; later rename to PointSolver)
 - note: ral1 judged passed 2026-12-04 (results/ral1/SUMMARY.md, port check7_m50)
 - tier: judge — merge mode: human /prm
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1825 (merged), https://github.com/PyAutoLabs/PyAutoLens/pull/913 (phase 2, merged); phase 1 https://github.com/PyAutoLabs/PyAutoLens/pull/910 merged
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1825 (merged), https://github.com/PyAutoLabs/PyAutoLens/pull/913 (phase 2, merged); phase 1 https://github.com/PyAutoLabs/PyAutoLens/pull/910 merged; phase 3 https://github.com/PyAutoLabs/PyAutoLens/pull/914 (lattice fix, merge before the workspace PR)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/735
 - pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
-- next: phase 3 resumed 2026-12-06: PyAutoLens lattice/small-datasets fix (prompt active/certified_solver_lattice_small_datasets.md, linked to #909) to PR-open, then autolens_workspace smoke + review + Heart and PR-open (both pending-release)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/914
+- release-gate: PyAutoLens
+- next: human /prm PyAutoLens#914 then autolens_workspace#735 (after the release carrying #910/#912/#913/#914 + PyAutoFit#1825); follow-up draft draft/feature/autofit/factor_graph_fallback_analysis.md (factor-graph fits never rescue)
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
