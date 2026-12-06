@@ -4,7 +4,7 @@
 - issue-fit: https://github.com/PyAutoLabs/PyAutoFit/issues/1824 (phase 2 hook, ships first)
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: workspace-dev (phase 3); phase 2 library-shipped, awaiting-merge
+- status: workspace-dev (phase 3); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d)
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-wiring
 - worktree-phase3: ~/Code/PyAutoLabs-wt/certified-solver-cluster-scripts
 - repos:
@@ -15,9 +15,11 @@
 - epic: cluster-pointsolver-speed (phase 1 of 3: PyAutoLens solver; then PyAutoLens wiring, autolens_workspace cluster scripts; later rename to PointSolver)
 - note: ral1 judged passed 2026-12-04 (results/ral1/SUMMARY.md, port check7_m50)
 - tier: judge — merge mode: human /prm
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1825 (merge first), https://github.com/PyAutoLabs/PyAutoLens/pull/913 (phase 2); phase 1 https://github.com/PyAutoLabs/PyAutoLens/pull/910 merged
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825, PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913, PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
-- next: human /prm PyAutoFit#1825 then PyAutoLens#913 (phase 2, PR-open 2026-12-06, gates green; logs Science/scratch/certified_phase2_handoff_2026-12-04/phase2_build_logs); then phase 3 (autolens_workspace cluster scripts via /start_workspace, incl. the cluster-fit memory note)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1825 (merged), https://github.com/PyAutoLabs/PyAutoLens/pull/913 (phase 2, merged); phase 1 https://github.com/PyAutoLabs/PyAutoLens/pull/910 merged
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
+- next: phase 3 worker to PR-open (autolens_workspace cluster scripts, brief Science/scratch/certified_phase2_handoff_2026-12-04/BRIEF_phase3_workspace.md); then human /prm; workspace PR needs the release carrying #910/#912/#913/#1825
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
