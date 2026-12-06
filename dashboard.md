@@ -1762,7 +1762,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1a_branchless_rows_hold_nothing.md">Shift reliability 1a: a <code>status: filed</code> row with no worktree or branch…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/796">issue #796</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1a_branchless_rows_hold_nothing.md">Shift reliability 1a: a <code>status: filed</code> row with no worktree or branch…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/796">issue #796</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/797">PyAutoBrain#797</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1a_branchless_rows_hold_nothing.md
