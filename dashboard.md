@@ -1694,7 +1694,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/point_fit_caching.md">Cache the expensive steps of every point fit (one solve per likelihood)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/911">issue #911</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/point_fit_caching.md">Cache the expensive steps of every point fit (one solve per likelihood)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/911">issue #911</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/912">PyAutoLens#912</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/point_fit_caching.md
@@ -3737,6 +3737,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#910](https://github.com/PyAutoLabs/PyAutoLens/pull/910) — `active/certified_point_solver_port.md`
+- [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `active/point_fit_caching.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
