@@ -202,7 +202,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_assistant/issues/204
 - issued: 2026-12-06
 - session: shift worker 2026-12-06-pm (9a468a18-7421-491d-94bd-697a61f9bdc8)
-- status: workspace-dev
+- status: ready-to-ship
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/205
 - worktree: ~/Code/PyAutoLabs-wt/assistants-regime-extension
 - repos:
   - autolens_assistant: feature/assistants-regime-extension
