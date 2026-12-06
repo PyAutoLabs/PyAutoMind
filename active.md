@@ -229,3 +229,15 @@
   - PyAutoMind: feature/mind-filed-rows-no-branch-marker
 - tier: glance — merge mode: auto-merge on green if the Witness passes (this run ends at PR-open by launch instruction)
 - next: Heart YELLOW at launch (Release YELLOW; monitoring RED), no human heart-ack recorded; edit REFERENCE.md + create_issue step 4, file Brain follow-up, ship to PR
+
+## filed-rows-hold-nothing
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/796
+- issued: 2026-12-06
+- session: claude-code --auto worker (subagent of chat session 0b66c3f4)
+- status: library-dev
+- prompt: active/shift_reliability_p1a_branchless_rows_hold_nothing.md
+- worktree: ~/Code/PyAutoLabs-wt/filed-rows-hold-nothing
+- repos:
+  - PyAutoBrain: feature/filed-rows-hold-nothing
+- epic: shift-reliability
+- tier: judge — merge mode: human /prm (effective level safe; ends at PR-open)
