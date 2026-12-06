@@ -9,13 +9,15 @@ Themes:
 Difficulty: small
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: `pytest tests/` in PyAutoBrain with new cases — on a host detected as the laptop (WSL with the data mounts), `batch brief --new` writes lanes including `wsl-data` and a queued epic whose phases are `Lane: wsl-data` yields a member; on a host without WSL data the lanes stay `any local-dev ral`; an explicit `--lanes` still overrides
 Review-minutes: 5
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-06
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/801
 Epic: shift-reliability
 Phase: 1c
 Blocked-by: draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md (same batch-conductor files; ship 1b first)

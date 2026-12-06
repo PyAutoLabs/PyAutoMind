@@ -172,7 +172,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md`
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
-- Phase 1c: `draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md`
+- Phase 1c: ISSUED → `active/shift_reliability_p1c_host_lanes.md` (PyAutoBrain#801)
 - Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)

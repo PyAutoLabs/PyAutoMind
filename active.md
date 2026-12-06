@@ -181,3 +181,16 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
+## shift-reliability-p1c-host-lanes
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/801
+- issued: 2026-12-06
+- session: claude-code subagent (Opus 5.5), --auto; ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1c-host-lanes
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p1c-host-lanes
+- prompt: active/shift_reliability_p1c_host_lanes.md
+- epic: shift-reliability (phase 1c)
+- tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
+- heart-ack: none (Heart YELLOW at the door: Mind Lifecycle Drift / Pages Dashboard and Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
