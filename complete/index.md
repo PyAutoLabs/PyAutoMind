@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2565 records across 12 buckets.
+2566 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -125,6 +125,7 @@ markers; everything below GENERATED is rebuilt.
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
+- [certified-solver-profiling](2026/12/certified-solver-profiling.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [cluster-mass-param-print-draw](2026/12/cluster-mass-param-print-draw.md)
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…

@@ -1,3 +1,16 @@
+## Summary
+
+Added a certified point-solver option to the autolens_profiling point and cluster image-plane cells and profiled it on CPU and A100. The cluster cell's canonical solver is now `CertifiedPointSolver`, because the triangle solver finds only 4 of 5 images for viz_cluster point_0: it misses (10.36, 8.15), mu -0.89, which sits beside a member galaxy. The point cell stays on the triangle solver, which finds 4 of 4. The certified solver's compiled likelihood costs about 3x the triangle solver's, a cost the cell records. The work also found that every point fit repeated its solve, fixed in PyAutoLens#912.
+
+## PRs
+- autolens_profiling#546: certified solver option and profiling results (merged 75634ef55)
+- autolens_profiling#547: cluster canonical switched to certified; stale-cell rule (merged eb70219ea)
+
+## Follow-ups
+- Phase 2 of PyAutoLens#909 (fit wiring + PyAutoFit rescue hook, PyAutoFit#1824) is being built in feature/certified-solver-wiring.
+
+## Original prompt
+
 # Certified solver as a solver option in the point and cluster image-plane profiling cells
 
 Type: feature
