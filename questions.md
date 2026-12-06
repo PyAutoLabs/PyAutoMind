@@ -135,6 +135,16 @@ the ruling on the prompt.
 - asked: 2026-12-06T12:10Z
 - worker: e7e14635
 
+### Q50. cluster_usability — `cluster_usability` cannot start: repo PyAutoLens is claimed by `cert…
+- task: draft/feature/autolens/cluster_usability.md
+- kind: ruling
+- gate: claimed
+- ask: `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it.
+- options: (a) wait for certified-point-solver to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-06-pm
+- asked: 2026-12-06T12:42Z
+- worker: readiness pass
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
