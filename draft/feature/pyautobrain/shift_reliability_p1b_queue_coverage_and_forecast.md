@@ -16,6 +16,7 @@ Review-minutes: 10
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/799
 Epic: shift-reliability
 Phase: 1b
 Unblocked 2026-12-06: its gate, phase 1a Brain half, MERGED as PyAutoBrain#797 (record `complete/2026/12/filed-rows-hold-nothing.md`).
