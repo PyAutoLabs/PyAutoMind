@@ -1,4 +1,4 @@
-# Shift reliability 1a (Mind half): create_issue writes filed rows with the no-branch marker
+# Shift reliability 1a (Mind half): hand-filed and community rows carry the no-branch marker
 
 Type: feature
 Target: PyAutoMind
@@ -11,7 +11,7 @@ Autonomy: safe
 Priority: high
 Status: draft
 Consequence: glance
-Witness: `grep -n "no branch" skills/create_issue/SKILL.md` shows step 4's active.md template carrying the `(no branch …)` marker for a filed row, the REFERENCE.md "`active.md` schema" section documents it, and `python3 scripts/lifecycle.py check` stays clean
+Witness: REFERENCE.md's "`active.md` schema" section documents the `(no branch …)` marker for a `status: filed` row and the block-list `repos:` form (no inline `- repos:`); the community / start_dev_for_user filing instructions show a filed row written with that marker; `grep -rn "no branch" REFERENCE.md` and the filing skill's text show it; `python3 scripts/lifecycle.py check` stays clean
 Review-minutes: 3
 Unattended: ready
 Lane: any
@@ -19,25 +19,33 @@ Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 1a
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); retargeted 2026-12-06 after adversarial review. Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoMind is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
-Incident 3: two `status: filed` active.md rows with no worktree, branch or PR
+Incident 3: two `status: filed` active.md rows with no worktree or branch
 (interferometer-dirty-map-noise, ep-scaling-community-48) held four libraries
 and blocked four planned tasks; the `(no branch …)` marker (PyAutoBrain#742)
 was the manual unblock. The Brain half
 (`draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md`)
 makes such rows hold nothing; this half makes the filing path say so explicitly.
 
-Rows are written by `@PyAutoMind/skills/create_issue/SKILL.md` step 4
-("Register the task in active.md"). Check intake and any script that appends
-active.md rows (`scripts/`) for the same template.
+The ghost rows did not come from `create_issue`: its step-4 template writes
+no repos line. They came from hand-written community filings with an inline
+`- repos:` line (commits 016550234, d56ef8f34), on the community /
+`start_dev_for_user` filing path.
 
 ## Task
 
-1. Step 4's template (and any other path that writes a filed row with no
-   branch yet) writes the `(no branch …)` marker in the branch key, removed
-   when `start_library` / `start_workspace` records the real branch.
-2. Document the marker in REFERENCE.md's `active.md` schema.
-3. Skill/doc text only; no change to Brain readers.
+1. REFERENCE.md's `active.md` schema documents the `(no branch …)` marker for
+   a filed row with no branch yet (removed when `start_library` /
+   `start_workspace` records the real branch) and the block-list `repos:`
+   form.
+2. The community / `start_dev_for_user` filing instructions (find where the
+   two commits above got their row shape: Brain `skills/community`,
+   `skills/start_dev_for_user`, or Mind text they cite) write filed rows
+   with the marker. If the instructions live in Brain, note the exact lines
+   in the PR and file a small Brain follow-up under this epic rather than
+   editing Brain from this prompt.
+3. Skill/doc text only; no change to Brain readers. Do not rewrite the two
+   historical rows' commits.

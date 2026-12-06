@@ -12,7 +12,7 @@ Autonomy: safe
 Priority: high
 Status: draft
 Consequence: judge
-Witness: on an autolens_workspace worktree with a newly added script, the ship_workspace / shift-worker pre-PR gate runs `python PyAutoHands/autohands/regenerate_navigator.py autolens` and the local catalogue staleness check, and the resulting PR passes CI `navigator / Catalogue staleness` first time; a Brain test shows the close-out/branch-update path, after a sibling merge, rewrites only `llms-full.txt` and `workspace_index.json` and commits them
+Witness: local only, opening no real workspace PR — in a temporary autolens_workspace checkout with a newly added script, the ship_workspace / shift-worker pre-PR gate runs `python PyAutoHands/autohands/regenerate_navigator.py autolens`, after which `git diff --exit-code -- llms-full.txt workspace_index.json` on a second regeneration is clean (the local staleness check), and before regeneration it is not; a Brain test shows the close-out/branch-update path, after a sibling merge, rewrites only `llms-full.txt` and `workspace_index.json`, commits them, and waits for green CI on the new head before the merge step
 Review-minutes: 10
 Unattended: ready
 Lane: local-dev
@@ -21,7 +21,7 @@ Epic: shift-reliability
 Phase: 3a
 Blocked-by: draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md (same batch-conductor files; ship 2 first)
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
@@ -35,10 +35,14 @@ those generated files.
 
 1. `skills/ship_workspace` and the shift worker's pre-PR gate
    (`agents/conductors/batch/worker_template.md` and its checks) run
-   `regenerate_navigator.py <workspace>` and the same staleness check CI runs,
-   locally, for any workspace that has the navigator workflow.
+   `regenerate_navigator.py <workspace>` and the local staleness check
+   (regenerate, then `git diff --exit-code` on the two files), for any
+   workspace that has the navigator workflow.
 2. The close-out / branch-update path (`closeout_update_template.md` and
    code) regenerates those two files after a sibling merge and commits them.
    Mechanical, those two files only; any other conflict still stops for a human.
-3. If the generator itself needs a change (e.g. a `--check` mode), file a
+3. Requirement: the regeneration commit must get green CI on its new head
+   before the close-out merges. A green run on the old head does not count.
+4. If the generator itself needs a change (e.g. a `--check` mode), file a
    PyAutoHands prompt at plan time under this epic rather than editing Hands here.
+5. Do not open a real workspace PR to prove the witness.

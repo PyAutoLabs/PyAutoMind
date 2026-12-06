@@ -19,7 +19,7 @@ Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 2
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoHeart is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
@@ -28,7 +28,7 @@ origin/main, held back by a stale uncommitted active.md edit whose change was
 already on main. The watcher read the old working tree and ignored a pushed
 brief; incident 2's `PYAUTO_WT_FORCE=1` came from the same lag. The Brain
 half (`draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`)
-stops depending on the working tree; this check makes the drift visible.
+makes the tick read the brief from origin/main instead of the working tree; this check makes the drift visible.
 
 ## Task
 

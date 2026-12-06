@@ -1,4 +1,4 @@
-# Shift reliability 1b: brief covers the whole queue and forecasts an early close
+# Shift reliability 1b: the brief names queued standalone prompts as tasks and forecasts an early close
 
 Type: feature
 Target: PyAutoBrain
@@ -11,7 +11,7 @@ Autonomy: safe
 Priority: high
 Status: draft
 Consequence: judge
-Witness: `pytest tests/` in PyAutoBrain with new cases — with a queue.md fixture whose #1 is a judge-tier standalone prompt (shaped like `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`), `batch brief --new` includes it in scope, while `Autonomy: human-required`, `Unattended: never` and an open `Blocked-by:` are still excluded; `batch brief --check` prints one fate line per queue.md entry (taken / why not + one-line fix) and a "likely to close early" warning when the forecast startable work is well under the token budget
+Witness: `pytest tests/` in PyAutoBrain with new cases — with a queue.md fixture whose #1 is a judge-tier standalone prompt (shaped like `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`), `batch brief --new` writes it into the brief's `tasks:` as a named task; one test per exclusion shows a queued draft is NOT written when it has a `Gate:` line, `Autonomy: human-required`, `Unattended: never`, or an invalid/unknown `Unattended:` value (e.g. `no`, the `adopt_setup_flag_when_revived` shape); an existing brief without the new tasks keeps exactly its current grant under `_scoped_match`; `batch brief --check` prints one fate line per queue.md entry (taken / why not + one-line fix) and a "likely to close early" warning when forecast startable work is well under the token budget
 Review-minutes: 10
 Unattended: ready
 Lane: local-dev
@@ -20,7 +20,7 @@ Epic: shift-reliability
 Phase: 1b
 Blocked-by: draft/feature/pyautobrain/shift_reliability_p1a_branchless_rows_hold_nothing.md (same batch-conductor files; ship 1a first)
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
@@ -30,19 +30,35 @@ judge tier) was rejected as "outside the brief's scoped backlog", because
 `brief --new` scopes the dip to `tiers: notify, glance` plus queued epics.
 The human's top-ranked task was never considered.
 
+The same shift also dispatched a draft it should not have:
+`adopt_setup_flag_when_revived` had `Unattended: no` and a `Gate:` line
+(record `batches/2026-12-06-pm.md` ~136-146). `_sizing.py` (~566) lets an
+unknown `Unattended:` value fall back to a dispatchable reading today.
+
 Incident 12: the token budget was raised to 10M, but the shift closed with about
 2M spent because nothing startable was left; nothing forecast that at launch.
 
+## Ruling R1 (human, 2026-12-06)
+
+"Name them in the brief". `brief --new` writes queued standalone prompts into
+`tasks:` as named tasks. How `_scoped_match` (`_brief.py` ~886) reads
+existing briefs does NOT change, so old briefs keep their grant.
+
 ## Task
 
-1. `brief --new` (`@PyAutoBrain/agents/conductors/batch/_brief.py`) puts
-   every queued standalone prompt in scope whatever its tier, still respecting
-   `Autonomy: human-required`, `Unattended: never`, `Blocked-by:`, Witness
-   and lane gates.
-2. `brief --check` prints every queue.md entry's fate: taken, or the reason it
-   is not and a one-line fix (e.g. "add lane wsl-data", "clear Blocked-by X").
-3. `brief --check` forecasts startable work (estimated tokens of the members
+1. `brief --new` (`@PyAutoBrain/agents/conductors/batch/_brief.py`) writes
+   every queued standalone prompt into `tasks:` by name, whatever its tier.
+   Do not widen the tier dip and do not change `_scoped_match`.
+2. Exclude, and name the reason in the fate line: a draft with a `Gate:`
+   line; `Autonomy: human-required`; `Unattended: never`; an invalid or
+   unknown `Unattended:` value (anything outside the documented set). Open
+   `Blocked-by:`, missing Witness and lane gates still apply as today. Fix
+   the `_sizing.py` fallback so an unknown `Unattended:` value is not
+   dispatchable anywhere, not only in `brief --new`.
+3. `brief --check` prints every queue.md entry's fate: taken, or the reason
+   it is not and a one-line fix (e.g. "add lane wsl-data", "clear Blocked-by X").
+4. `brief --check` forecasts startable work (estimated tokens of the members
    it could start, after holds and gates) against `token-budget` and warns
    "likely to close early" when it falls well short; reuse existing token
    estimates rather than inventing a new model.
-4. Tests as in the witness; batch AGENTS.md updated.
+5. One test per exclusion, plus the tests in the witness; batch AGENTS.md updated.

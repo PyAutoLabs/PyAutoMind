@@ -20,7 +20,7 @@ Epic: shift-reliability
 Phase: 1c
 Blocked-by: draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md (same batch-conductor files; ship 1b first)
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
@@ -32,8 +32,11 @@ phases are `Lane: wsl-data`, and `brief --new` defaults lanes to
 
 1. `brief --new` derives the default lanes from what the host actually has
    (reuse any existing host/lane detection in the batch conductor or
-   `bin/lane_backfill.py`; `gpu` only if a GPU is visible, `ral` per 3b's
-   reachability check once it exists).
+   `bin/lane_backfill.py`; `gpu` only if a GPU is visible). Keep `ral` in
+   the default as today: the RAL launch probe already exists
+   (`agents/conductors/batch/_ral.py`) and stays a warning (AUTONOMY.md RAL
+   probe ruling, 2026-11-22). Do not wait on phase 3b, which is now a
+   diagnosis only.
 2. `brief --check` names the lanes and, per skipped queued member, the lane
    that would admit it (ties into 1b's fate lines).
 3. Tests as in the witness.

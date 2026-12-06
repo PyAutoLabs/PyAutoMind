@@ -1,4 +1,4 @@
-# Shift reliability 1a: an active.md row with no worktree, branch or PR holds nothing
+# Shift reliability 1a: a `status: filed` row with no worktree or branch holds nothing
 
 Type: feature
 Target: PyAutoBrain
@@ -11,7 +11,7 @@ Autonomy: safe
 Priority: high
 Status: draft
 Consequence: judge
-Witness: `pytest tests/` in PyAutoBrain with new cases — an active.md fixture holding two `status: filed` rows with no `worktree:`, branch or PR key (shaped like interferometer-dirty-map-noise / ep-scaling-community-48) over PyAutoFit/PyAutoArray/PyAutoGalaxy/PyAutoLens yields no hold from `claim_sections`, `_held_for`, `batch brief --check` and `batch ready`, while a row with a branch or PR still holds its repos and a `(no branch …)` row keeps today's behaviour
+Witness: `pytest tests/` in PyAutoBrain with new cases — an active.md fixture holding two `status: filed` rows with no `worktree:` and no branch key (shaped like interferometer-dirty-map-noise / ep-scaling-community-48, including the inline `- repos:` form) over PyAutoFit/PyAutoArray/PyAutoGalaxy/PyAutoLens yields no hold from `claim_sections`, `_held_for`, `batch brief --check`, `batch ready` and `worktree.sh` `worktree_list_claimed`; a branchless row with any other status (a legacy canonical-checkout claim, `worktree.sh` ~460) still holds; a row with a worktree or branch still holds; a `(no branch …)` row keeps today's behaviour; and a parity test feeds the same fixtures to the Python reader and the awk reader and asserts identical claimed-repo sets
 Review-minutes: 10
 Unattended: ready
 Lane: local-dev
@@ -19,32 +19,43 @@ Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 1a
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review. Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
 ## Background
 
-Incident 3: two `status: filed` active.md rows with no worktree, branch or PR
+Incident 3: two `status: filed` active.md rows with no worktree or branch
 (interferometer-dirty-map-noise, ep-scaling-community-48) held PyAutoFit,
 PyAutoArray, PyAutoGalaxy and PyAutoLens for the whole shift. Four planned
 tasks were blocked and the digest showed 216 backlog drafts skipped; the shift
 then closed early (incident 6). The only way out was the manual
 `(no branch …)` marker (PyAutoBrain#742).
 
-Holds come from `@PyAutoBrain/agents/conductors/batch/_claims.py`
-(`claim_sections`, `_not_a_claim`) and
-`@PyAutoBrain/agents/conductors/batch/_orchestrator.py` `_held_for`.
+Claims are read in two places that already disagree:
+
+- Python: `@PyAutoBrain/agents/conductors/batch/_claims.py`
+  (`claim_sections`, `_not_a_claim`), used by `_orchestrator.py` `_held_for`,
+  `brief --check` and `batch ready`.
+- awk: `@PyAutoBrain/bin/worktree.sh` `worktree_list_claimed`, which already
+  differs from the Python reader on inline `- repos:` lines.
+
+Branchless rows are not all ghosts. Legacy canonical-checkout claims
+(`worktree.sh` ~460) have no worktree or branch and must keep holding.
 
 ## Task
 
-1. One shared rule in `_claims.py`: a row with no worktree, no branch and no
-   PR key is not a claim (it is registered intent, not work in flight). Keep
-   the existing `(no branch …)` and parked-section readings.
-2. Every reader uses that rule: the planner, the watcher, `batch brief --check`
-   and `batch ready`. Remove any duplicated hold logic rather than patching
-   each copy.
-3. `brief --check` names rows it skipped as non-claims, so the human sees why
-   a repo is free.
-4. Tests as in the witness. Docs: the batch conductor AGENTS.md section on claims.
+1. One narrow rule: a row whose status is `filed` and which has no
+   `worktree:` and no branch key is not a claim. Every other branchless row
+   still holds. Keep the existing `(no branch …)` and parked-section readings.
+2. Apply it in BOTH readers, the Python `_claims.py` and the awk
+   `worktree_list_claimed`, and fix the inline `- repos:` difference while
+   there. All Python callers go through `_claims.py`; remove duplicated hold
+   logic rather than patching each copy.
+3. A parity test runs both readers over the same fixtures (including inline
+   `- repos:`, legacy canonical-checkout, `(no branch …)` and parked rows)
+   and asserts the same claimed repos.
+4. `brief --check` names rows it skipped as filed-not-started, so the human
+   sees why a repo is free.
+5. Tests as in the witness. Docs: the batch conductor AGENTS.md section on claims.
 
-The Mind half (create_issue writing filed rows with the marker) is a separate
-prompt: `draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md`.
+The Mind half (filed rows carry the marker) is a separate prompt:
+`draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md`.

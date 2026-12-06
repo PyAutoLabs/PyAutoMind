@@ -1,4 +1,4 @@
-# Shift reliability 4: release Colab-bump PRs stop holding Heart at open-pr
+# Shift reliability 4: each release closes its own superseded Colab-bump PRs
 
 Type: feature
 Target: PyAutoHands
@@ -8,12 +8,12 @@ Repos:
 Themes:
 - release
 - ci-smoke
-Difficulty: medium
+Difficulty: small
 Autonomy: safe
 Priority: normal
 Status: draft
 Consequence: judge
-Witness: Heart's readiness run against the live org (`pyauto-heart readiness`) no longer raises `open-pr` for release `Colab URL bump` PRs, shown either by a release run that merges/closes its predecessors (PyAutoFit/PyAutoGalaxy/PyAutoLens left with at most one open bump PR each) or by a Heart unit test where release/* bot PRs are ignored by the open-pr rule while a human-authored open PR still raises it
+Witness: a Hands/Heart unit test, not a real release — given a fixture repo state with older open `Colab URL bump` PRs from earlier releases, the release step that opens the new bump PR closes each older one (with a "superseded by #N" comment) and merges none of them; a human-authored open PR is left alone
 Review-minutes: 10
 Unattended: ready
 Lane: any
@@ -21,25 +21,30 @@ Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 4
 
-Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode").
+Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and ruling R4. Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoHands and PyAutoHeart are organs a shift never edits (`self_organ_why`).
 
 ## Background
 
 Incident 9: Heart stayed RED/YELLOW across launches on 2026-12-06 and needed a
-human heart-ack twice. Causes: 7 open release `Colab URL bump` PRs per library
-(PyAutoFit#1804–#1819, the same on PyAutoGalaxy/PyAutoLens, the oldest 9 days)
-raise `open-pr`, plus the stale release rehearsal and push-credential reads.
+human heart-ack twice. One cause: 7 open release `Colab URL bump` PRs per
+library (PyAutoFit#1804–#1819, the same on PyAutoGalaxy/PyAutoLens, the oldest
+9 days) raise `open-pr`. Other launch-RED causes (library checkouts behind
+origin, a stale push credential, the stale release rehearsal) are out of scope
+for this epic.
+
+## Ruling R4 (human, 2026-12-06)
+
+"Close superseded". Each release closes its own previous `Colab URL bump` PRs
+and never merges them. The route is decided; the worker does not choose
+between Hands and Heart.
 
 ## Task
 
-Pick one route in the dev plan (do not assume either here), and say why:
-
-- **Hands:** the release workflow merges or closes its own previous Colab-bump
-  PRs when it opens a new one, so at most one is ever open per repo; or
-- **Heart:** the `open-pr` rule ignores release/* bot PRs (by branch prefix
-  and author), keeping human PRs in scope.
-
-Also report, without fixing unless trivial, why the release rehearsal and
-push-credential reads go stale between launches; file follow-ups under this
-epic if they need their own change. Close the existing stale bump PRs only
-with the human's OK.
+1. The release workflow (Hands), when it opens a new Colab-bump PR, closes
+   that repo's earlier open Colab-bump PRs opened by the release bot, with a
+   "superseded by #N" comment. Never merge them. Touch no other PR.
+2. Heart's `open-pr` rule is unchanged; only add Heart-side test fixtures if
+   the witness needs them.
+3. Do not close the existing stale bump PRs from this task; the next real
+   release does that.
+4. Test as in the witness.

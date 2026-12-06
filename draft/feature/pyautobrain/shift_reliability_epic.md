@@ -16,7 +16,7 @@ Autonomy: human-required
 Priority: high
 Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
 Consequence: judge
-Witness: phase 1 — a replay of the 2026-12-06-pm brief (two branchless `status: filed` rows, queue #1 judge-tier, wsl-data epics on the laptop) under `pyauto-brain batch brief --check` reports no repo held by a branchless row, gives every queue.md entry a fate line, and includes `wsl-data`; phase 2 — the watcher picks up a brief pushed to origin/main while the shared Mind checkout is dirty and behind; phase 3 — a shift workspace PR passes `navigator / Catalogue staleness` first time; phase 4 — Heart is GREEN at launch with no human heart-ack while release Colab-bump PRs exist
+Witness: phase 1 — a replay of the 2026-12-06-pm brief (two branchless `status: filed` rows, queue #1 judge-tier, wsl-data epics on the laptop) under `pyauto-brain batch brief --check` reports no repo held by a branchless `status: filed` row, names queue #1 in `tasks:` (or gives its exclusion), gives every queue.md entry a fate line, and includes `wsl-data`; phase 2 — the watcher picks up a brief pushed to origin/main while the shared Mind checkout is dirty and behind; phase 3 — the local navigator staleness check (regenerate, then `git diff --exit-code` on `llms-full.txt` + `workspace_index.json`) is clean in a temp autolens_workspace checkout, and the RAL auth failure has a written diagnosis with a reproduction transcript; phase 4 — no Heart `open-pr` reason is caused by release Colab-bump PRs (other launch-RED causes are out of scope, see Boundaries)
 Review-minutes: 30
 Unattended: needs-slicing
 Lane: local-dev
@@ -58,10 +58,10 @@ The incidents, numbered as the phase prompts cite them:
    staleness`: workers added scripts without rerunning PyAutoHands
    `autohands/regenerate_navigator.py autolens` (regenerates `llms-full.txt` +
    `workspace_index.json`), and sibling PRs then collide on those generated files.
-8. results_library_p5c (Q49) parked because shift workers got "ssh refused" to
-   RAL (`euclid_jump`), although the human's laptop has access. Hypothesis
-   (unverified): `worker_env` in `_orchestrator.py` lacks the SSH agent/config.
-   Nothing checked RAL reachability at launch.
+8. results_library_p5c (Q49) parked because shift workers could not reach RAL
+   (`euclid_jump`), although the human's laptop has access. The record shows
+   "Permission denied … Too many authentication failures" (~227). `worker_env`
+   (`_orchestrator.py` ~580) copies os.environ whole, so the cause is open.
 9. Heart stayed RED/YELLOW across launches, needing a human heart-ack twice:
    7 open release `Colab URL bump` PRs per library (PyAutoFit#1804–#1819, the
    same on PyAutoGalaxy/PyAutoLens, oldest 9 days) raise `open-pr`, plus the
@@ -75,48 +75,96 @@ The incidents, numbered as the phase prompts cite them:
 
 ## Phases
 
-One prompt per item, one issue per repo per phase, each through `/start_dev`
-(the human asked for these to run in `--auto` mode). The Brain prompts edit the
-same batch-conductor files (`_brief.py`, `_orchestrator.py`, `_claims.py`,
-`_watch.py`, `bin/worktree.sh`), so they chain with `Blocked-by:` in the order
-below. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
+One prompt per item, one issue per repo per phase, each through `/start_dev`.
+Every target (PyAutoBrain, PyAutoMind, PyAutoHeart, PyAutoHands) is an organ a
+shift never edits (`self_organ_why`), so the epic runs via `--auto` `/start_dev`
+from a chat session, not via a shift. The prompts' `Unattended:` lines are left
+as filed; they do not make these phases shift-eligible.
+
+The Brain prompts that edit the batch-conductor files (`_brief.py`,
+`_orchestrator.py`, `_claims.py`, `_watch.py`, `bin/worktree.sh`) chain with
+`Blocked-by:`: 1a → 1b → 1c → 1d → 2 → 3a → 4a → 4b. Phase 3b is a diagnosis
+that edits no code, so it is outside the chain. 4a and 4b are
+`Autonomy: human-required` with a `Gate:` line and need a human ruling before
+any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 
 1. **Shifts don't go idle (PyAutoBrain).**
-   - 1a branchless rows hold nothing — one shared rule in `_claims.py` for the
-     planner, watcher, `brief --check` and `batch ready` (incident 3).
-     Mind half: `create_issue` writes filed rows with the no-branch marker.
-   - 1b queue coverage — `brief --new` includes queued standalone prompts;
-     `brief --check` prints every queue.md entry's fate and a startable-work
-     forecast against the token budget (incidents 4, 12).
-   - 1c lanes — `brief --new` includes every lane the host has (incident 5).
-   - 1d resume — reopen a closed-early brief before review-at; closed-early
-     briefs leave `find_briefs`; `-pm2` slots accepted; rule on the
-     review-minutes-actual gate (incident 6).
-2. **Shared-checkout drift.** Brain: watcher reads brief/active.md from
-   `origin/main`; `worktree.sh` claim check reads a fetched `origin/main`; a
-   PreToolUse hook blocks `PYAUTO_WT_FORCE=1` (incidents 1, 2). Heart: a
-   report-only "shared Mind checkout dirty with a change already on origin/main"
-   check.
+   - 1a filed rows hold nothing — only `status: filed` rows with no worktree
+     or branch stop holding; legacy canonical-checkout claims keep holding.
+     Both readers change (`_claims.py` and the awk `worktree_list_claimed`)
+     with a parity test (incident 3). Mind half: REFERENCE.md active.md schema
+     and the community / start_dev_for_user filing path write the
+     `(no branch …)` marker (the ghost rows came from hand-written community
+     filings with inline `- repos:`, commits 016550234, d56ef8f34).
+   - 1b queue coverage (R1) — `brief --new` names queued standalone prompts in
+     `tasks:`; `_scoped_match` unchanged; excludes `Gate:`, human-required,
+     `Unattended: never` and invalid/unknown `Unattended:`; `brief --check`
+     prints every queue entry's fate and a startable-work forecast
+     (incidents 4, 12).
+   - 1c lanes — `brief --new` includes every lane the host has; `ral` stays
+     as today, the `_ral.py` probe already exists (incident 5).
+   - 1d fresh brief after early close (R2) — closed-early briefs leave
+     `find_briefs`' open count; `-pm2` slots accepted; review-minutes-actual
+     gate unchanged; no reopen route (incident 6).
+2. **Shared-checkout drift.** Brain: the tick reads the brief via
+   `git show origin/main:` (no fetch, no write to the shared checkout) and
+   copies it into the slot under the same name; `worktree.sh` refuses
+   `PYAUTO_WT_FORCE=1` in agent sessions and its messages stop suggesting it;
+   no hook or settings wiring (incidents 1, 2). Heart: a report-only "shared
+   Mind checkout dirty with a change already on origin/main" check.
 3. **Worker quality gates (PyAutoBrain).**
    - 3a navigator regeneration in ship_workspace / the worker pre-PR gate and
-     after sibling merges (incident 7; a PyAutoHands prompt only if the
-     generator itself needs changes).
-   - 3b worker SSH to RAL plus a BatchMode reachability check in
-     `brief --check` (incident 8).
-4. **Heart noise and launch friction.** Hands/Heart: release Colab-bump PRs
-   stop raising `open-pr` (incident 9). Brain: `brief --new` drafts
-   `expected-effects:` for confirmation; `worktree_remove` gets an explicit
-   regenerable-data allowlist (incidents 10, 11).
+     after sibling merges; local staleness check as witness; the regeneration
+     commit needs green CI on its new head before the close-out merges
+     (incident 7).
+   - 3b diagnosis only (R3) — reproduce the RAL auth failure from a real
+     watcher-started worker and write findings plus options to the issue
+     (incident 8).
+4. **Heart noise and launch friction.** Hands/Heart: each release closes its
+   superseded Colab-bump PRs (R4, incident 9). Brain, both gated: 4a
+   `brief --new` drafts expected-effects with a draft marker leg 4 refuses
+   (incident 10); 4b `worktree_remove` regenerable allowlist the human rules
+   on (incident 11).
 
 ## Boundaries
 
 - Filing only on 2026-12-06; no code written with this ledger.
-- No prompt edits `~/.claude` or any dotfile: installing the hook is the
-  human's step.
-- `PYAUTO_WT_FORCE=1` stays forbidden; phase 2 enforces that, it does not relax it.
-- Phase 1d keeps the review-minutes-actual gate unless the ledger docs justify
-  an exception, recorded in the PR.
+- No prompt edits `~/.claude`, any dotfile, `settings.json` or hook wiring.
+- `PYAUTO_WT_FORCE=1` stays forbidden to agents; phase 2 enforces that inside
+  `worktree.sh`. The abandoned-work allowance stays human-only.
+- Phase 1d keeps the review-minutes-actual gate unchanged (R2).
+- Phase 3b changes no credentials, SSH config or worker env; the `_ral.py`
+  launch probe stays a warning (AUTONOMY.md RAL probe ruling, 2026-11-22).
+- Out of scope: the other launch-RED causes on 2026-12-06 (library checkouts
+  behind origin, a stale push credential, the stale release rehearsal). No
+  phase fixes them; file them separately if they recur.
 - Merge and close stay human.
+
+## Rulings (human, 2026-12-06, in chat)
+
+- **R1 (p1b queue scope), 2026-12-06:** "Name them in the brief". Applied:
+  `brief --new` writes queued standalone prompts into `tasks:` as named tasks;
+  `_scoped_match` (`_brief.py` ~886) is unchanged so old briefs keep their
+  grant; drafts with a `Gate:`, `Autonomy: human-required`,
+  `Unattended: never` or an invalid/unknown `Unattended:` value are excluded,
+  one test each (the pm shift dispatched `adopt_setup_flag_when_revived`,
+  `Unattended: no` plus a `Gate:`, record ~136-146; `_sizing.py` ~566 lets
+  unknown values fall back today); the per-queue-entry fate list and the
+  startable-work forecast in `brief --check` stay.
+- **R2 (p1d reopen), 2026-12-06:** "Fresh brief only". Applied: no reopen
+  route of any kind (no `--reopen` verb, no `/reopen` steering); scope is
+  only closed-early briefs leaving `find_briefs`' open count, `-pm2`-style
+  slot suffixes in `brief --new`, and the review-minutes-actual gate kept
+  unchanged. Prompt renamed `shift_reliability_p1d_fresh_brief_after_early_close.md`.
+- **R3 (p3b RAL), 2026-12-06:** "Diagnose only". Applied: p3b is a diagnosis
+  (Type research, Consequence judge) reproducing the auth failure from a real
+  watcher-started `claude --bg` worker, findings plus options to the issue;
+  the `_ral.py` probe stays a warning; no credential, SSH config or worker env
+  change. Prompt renamed `shift_reliability_p3b_diagnose_worker_ral_ssh.md`.
+- **R4 (release Colab PRs), 2026-12-06:** "Close superseded". Applied: each
+  release closes its own previous `Colab URL bump` PRs and never merges them;
+  the witness is a Hands/Heart unit test, not a real release; the worker no
+  longer chooses a route.
 
 ## Members
 
@@ -124,16 +172,26 @@ below. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   `draft/feature/pyautomind/shift_reliability_p1a_filed_rows_no_branch_marker.md`
 - Phase 1b: `draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md`
 - Phase 1c: `draft/feature/pyautobrain/shift_reliability_p1c_host_lanes.md`
-- Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_reopen_closed_early_brief.md`
+- Phase 1d: `draft/feature/pyautobrain/shift_reliability_p1d_fresh_brief_after_early_close.md`
 - Phase 2: `draft/feature/pyautobrain/shift_reliability_p2_watcher_reads_origin_main.md`;
   `draft/feature/pyautoheart/shift_reliability_p2_dirty_mind_checkout_check.md`
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`
-- Phase 3b: `draft/feature/pyautobrain/shift_reliability_p3b_worker_ral_ssh.md`
+- Phase 3b: `draft/feature/pyautobrain/shift_reliability_p3b_diagnose_worker_ral_ssh.md`
 - Phase 4: `draft/feature/pyautohands/shift_reliability_p4_release_colab_bump_prs.md`;
-  `draft/feature/pyautobrain/shift_reliability_p4_expected_effects_and_regenerable_data.md`
+  `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
+  `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
 ## Log
 
 - 2026-12-06 — filed from shift 2026-12-06-pm's incidents (PyAutoMind#619);
   human approved filing as an epic and running the phases in auto mode.
   Queued at the top of queue.md.
+- 2026-12-06 — adversarial review applied and rulings R1–R4 recorded. p1a
+  narrowed to `status: filed` rows and both readers (parity test); Mind 1a
+  half retargeted to REFERENCE.md and the community filing path; p1c no
+  longer waits on 3b; p1d renamed to a fresh-brief scope; p2 rewritten (tick
+  reads origin/main with no fetch or write; force-flag ban inside
+  `worktree.sh`; no hook); p3a witness made local; p3b renamed to a
+  diagnosis outside the Brain chain; p4 Brain split into gated 4a
+  (expected-effects drafts) and 4b (regenerable allowlist); phase-4 witness
+  reworded; the epic runs via `--auto` `/start_dev` from chat, not a shift.
