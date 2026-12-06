@@ -9,13 +9,14 @@ Themes:
 Difficulty: small
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: glance
 Witness: REFERENCE.md's "`active.md` schema" section documents the `(no branch …)` marker for a `status: filed` row and the block-list `repos:` form (no inline `- repos:`); the community / start_dev_for_user filing instructions show a filed row written with that marker; `grep -rn "no branch" REFERENCE.md` and the filing skill's text show it; `python3 scripts/lifecycle.py check` stays clean
 Review-minutes: 3
 Unattended: ready
 Lane: any
 Filed: 2026-12-06
+Issued: 2026-12-06
 Epic: shift-reliability
 Phase: 1a
 

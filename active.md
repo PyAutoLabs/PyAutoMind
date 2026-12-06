@@ -205,3 +205,15 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
+## mind-filed-rows-no-branch-marker
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/621
+- issued: 2026-12-06
+- session: Claude Code subagent (--auto from chat 2026-12-06); session ID unavailable
+- status: library-dev
+- prompt: active/shift_reliability_p1a_filed_rows_no_branch_marker.md
+- worktree: ~/Code/PyAutoLabs-wt/mind-filed-rows-no-branch-marker
+- repos:
+  - PyAutoMind: feature/mind-filed-rows-no-branch-marker
+- tier: glance — merge mode: auto-merge on green if the Witness passes (this run ends at PR-open by launch instruction)
+- next: Heart YELLOW at launch (Release YELLOW; monitoring RED), no human heart-ack recorded; edit REFERENCE.md + create_issue step 4, file Brain follow-up, ship to PR
