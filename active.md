@@ -199,6 +199,7 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
 ## acceptance-noise-rebaseline
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/89
 - issued: 2026-12-06
@@ -216,22 +217,6 @@
   - [stale] release push credential check stale (pyautolabs-bot, 79h old)
 - note: research, docs-only (parity appendix re-baseline from the reduce_hst_f814w science project + HAP-vs-direct WCS check)
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
-
-## raw-docstring-mge-likelihood
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/731
-- issued: 2026-12-06
-- session: shift worker 2026-12-06-pm (536767b4-4648-43d3-9c42-439e53c8f39b)
-- status: awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/raw-docstring-mge-likelihood
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/733
-- prompt: active/maint_raw_docstring_imaging_mge_likelihood_function.md
-- heart-ack:
-  - [red] PyAutoFit, PyAutoGalaxy, PyAutoLens: local checkouts behind origin (report only)
-  - [yellow] PyAutoFit, PyAutoGalaxy, PyAutoLens: open PR 9d old
-  - [stale] release validation incomplete: no rehearsal for current source
-  - [stale] release push credential check stale (pyautolabs-bot, 79h old)
-- repos:
-  - autolens_workspace: feature/raw-docstring-mge-likelihood
 
 ## cluster-mass-param-print-draw
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/732

@@ -1,5 +1,33 @@
 # Maintenance: make the imaging MGE likelihood_function docstring raw instead of doubled backslash
 
+Completed: 2026-12-06
+Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/731
+PR: https://github.com/PyAutoLabs/autolens_workspace/pull/733 (merged 505bb1c, 2026-12-06, unattended close-out of shift 2026-12-06-pm)
+Consequence: glance
+
+## What shipped
+
+`scripts/imaging/features/multi_gaussian_expansion/likelihood_function.py`: the module
+docstring now opens with `r"""` and line 35 reads `$\chi^2$` (one backslash), reverting
+the `$\\chi^2$` written by autolens_workspace#714. The Python value of the docstring is
+unchanged; the next notebook regeneration renders `\chi` instead of a MathJax line break,
+as for the sibling fix autolens_workspace#715. The committed notebook keeps the old text
+until that regeneration.
+
+## Close-out gate (independent session, claude-opus-5-5)
+
+- Witness re-run on head 58b2357d: line 1 `r"""`, line 35 `$\chi^2$`, Brain
+  `_hygiene_escapes` warned 0, silent 0; the docstring holds exactly one backslash.
+- Review: 2-line docstring diff, no behaviour change; the #715 sibling's `r"""` docstring
+  converts to a clean markdown cell with single-backslash `\chi^2`.
+- public-names CLEAN (not a library repo); docs-scope: not a docs: task.
+- Heart dev-ship verdict (autolens_workspace): green.
+- CI: ci-verdict GREEN 8/8, mergeable clean; merged with --match-head-commit.
+
+## Original prompt
+
+# Maintenance: make the imaging MGE likelihood_function docstring raw instead of doubled backslash
+
 Type: maintenance
 Target: autolens_workspace
 Repos:
