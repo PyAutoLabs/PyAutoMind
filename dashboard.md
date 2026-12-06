@@ -1730,7 +1730,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p2_watcher_reads_origin_main.md">Shift reliability 2: the tick reads the brief from origin/main; worktree.sh refuses…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/805">issue #805</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p2_watcher_reads_origin_main.md">Shift reliability 2: the tick reads the brief from origin/main; worktree.sh refuses…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/805">issue #805</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/806">PyAutoBrain#806</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p2_watcher_reads_origin_main.md
