@@ -15,19 +15,21 @@
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
+- issue-fit: https://github.com/PyAutoLabs/PyAutoFit/issues/1824 (phase 2 hook, ships first)
 - issued: 2026-12-03
 - session: claude-code desktop (WSL), ~/Science session 4f6384e2 (Opus 5.5)
-- status: library-shipped, workspace-pending
-- worktree: ~/Code/PyAutoLabs-wt/certified-point-solver
+- status: library-dev (phase 2)
+- worktree: ~/Code/PyAutoLabs-wt/certified-solver-wiring
 - repos:
-  - PyAutoLens: feature/certified-point-solver
+  - PyAutoFit: feature/certified-solver-wiring
+  - PyAutoLens: feature/certified-solver-wiring
 - prompt: active/certified_point_solver_port.md
 - epic: cluster-pointsolver-speed (phase 1 of 3: PyAutoLens solver; then PyAutoLens wiring, autolens_workspace cluster scripts; later rename to PointSolver)
 - note: ral1 judged passed 2026-12-04 (results/ral1/SUMMARY.md, port check7_m50)
 - tier: judge — merge mode: human /prm
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/910
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
-- next: phase 1 merged (PyAutoLens#910, 0e405271, 2026-12-04, ral1 passed); phase 2 (PyAutoLens wiring) next, on a new branch; then phase 3 (autolens_workspace cluster scripts via /start_workspace)
+- next: phase 2 build (approved 2026-12-06, --auto supervised; spec Science/scratch/certified_phase2_handoff_2026-12-04/REVIEWED_PLAN.md part C): PyAutoFit#1824 hook PR first, then PyAutoLens wiring PR; then phase 3 (autolens_workspace cluster scripts)
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)

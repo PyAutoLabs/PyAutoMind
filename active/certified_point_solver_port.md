@@ -60,3 +60,7 @@ Multi-plane; `PowerLaw`; replacing `PointSolver` as the default (galaxy scale st
 - Name (human: "Yes, rename later"): `CertifiedPointSolver` now. Once it covers `PowerLaw` and multi-plane it takes the name
   `PointSolver` and becomes the default; the triangle solver becomes `TrianglePointSolver`. That rename is its own phase of the
   epic, filed after this task.
+
+## Phase 2 (2026-12-06)
+
+Approved in chat 2026-12-06 ("Prm and yes build phase 2 with that plan"), --auto, effective level supervised, merge mode human /prm. Spec: `Science/scratch/certified_phase2_handoff_2026-12-04/REVIEWED_PLAN.md` part C. Repos: PyAutoFit (hook, issue PyAutoFit#1824, ships first) and PyAutoLens (wiring, #909). Branch `feature/certified-solver-wiring`, worktree `~/Code/PyAutoLabs-wt/certified-solver-wiring`.
