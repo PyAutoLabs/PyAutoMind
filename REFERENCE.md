@@ -671,6 +671,47 @@ the known harness and mark the session ID unavailable; omit the field when even
 the harness is unknown. Never infer a provider or invent an ID. Existing values
 and historical session records remain valid and are preserved verbatim.
 
+`repos:` is always the block list above, one `  - <RepoName>…` line per repo.
+An inline `- repos: A, B` line is not the schema: the two claim readers
+(Brain's `_claims.py` and `worktree.sh`) do not read it the same way, so a row
+written that way can hold repos one reader thinks are free.
+
+#### Filed, not started (`status: filed`)
+
+A row can register an issue before anyone starts it, for example a community
+filing whose work waits for a later `/start_dev`. Such a row has no
+`worktree:` and no branch, so every repo it lists carries the
+`(no branch …)` marker:
+
+```markdown
+## <task-name>
+- issue: https://github.com/<owner>/<repo>/issues/<n>
+- issued: YYYY-MM-DD
+- status: filed
+- prompt: active/<file>.md
+- repos:
+  - <RepoName> (no branch — filed, not started)
+  - <RepoName> (no branch — filed, not started; suggested feature/<branch-name>)
+```
+
+- **What the marker means.** The repo is named for the reader, not claimed.
+  A repos line whose branch text starts `(no branch` holds nothing, so planned
+  tasks and shift workers can still take the repo (PyAutoBrain#742). Without
+  the marker a bare repos line is read as a claim, and a filed row can block
+  every task that needs the same library.
+- **Keep `": "` off the whole line.** Both readers take whatever follows the
+  first `": "` on a repos line as the branch name, so
+  `PyAutoFit (no branch: filed)` reads as a branch called `filed)`, and
+  `PyAutoFit (no branch — filed) primary: yes` as a branch called `yes`.
+  Either one is a claim. Use a dash or a semicolon, and put any extra words
+  (primary repo, suggested branch) inside the brackets.
+- **`repos:` is optional on a filed row.** Leave it out when the repos are not
+  known yet.
+- **When the task starts,** whoever claims a repo writes the real claim,
+  `  - <RepoName>: feature/<branch-name>`, and deletes that repo's marker
+  line, along with setting `status:` and `worktree:`. A marker line left next
+  to a real claim is stale: it holds nothing, but delete it.
+
 
 #### The PR keys (`library-pr:` / `workspace-pr:`)
 
