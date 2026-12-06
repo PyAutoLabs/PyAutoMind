@@ -176,3 +176,17 @@
 - tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)
 - heart-ack: none (Heart YELLOW at the door: Mind Lifecycle Drift / Pages Dashboard and Pulse Pages Dashboard workflow failures; none on PyAutoBrain)
 - next: human /prm PyAutoBrain#802 (gates: tests 3338 passed, smoke ok, review CLEAN, Heart dev GREEN); then phase 1d unblocks
+
+## factor-graph-fallback
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1826
+- issued: 2026-12-06
+- session: claude-code subagent (Opus 5.5); ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/factor-graph-fallback
+- repos:
+  - PyAutoFit: feature/factor-graph-fallback
+  - autolens_workspace: feature/factor-graph-fallback
+- prompt: active/factor_graph_fallback_analysis.md
+- tier: supervised — merge mode: human /prm
+- heart-ack: none (Heart YELLOW at the door: Mind and Pulse Pages Dashboard workflow failures; none on PyAutoFit)
+- next: implement FactorGraphModel.fallback_analysis + tests, pilot, ship library then workspace to PR-open

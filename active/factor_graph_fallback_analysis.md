@@ -1,5 +1,7 @@
 # FactorGraphModel delegates fallback_analysis to its factors
 
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1826
+
 Consequence: judge
 
 Found 2026-12-06 by the independent review of PyAutoLabs/PyAutoLens#909 phase 3. `af.FactorGraphModel` subclasses
