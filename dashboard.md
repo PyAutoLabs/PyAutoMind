@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 15 |
+| [In flight](#in-flight) | 16 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 322 |
+| [Backlog](#backlog) | 321 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1658,10 +1658,18 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — workspace-dev (phase 3) PARKED on a library blocker; phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1825">PyAutoFit#1825</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/913">PyAutoLens#913</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens</summary>
+<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-dev (phase 3 lattice fix, then workspace); phase 2 merged 2026-12-06 (PyAutoFit#1825 4c5795de, PyAutoLens#913 ebfa290d) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1825">PyAutoFit#1825</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/913">PyAutoLens#913</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/certified_point_solver_port.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/certified_solver_lattice_small_datasets.md">CertifiedPointSolver lattice breaks under PYAUTO_SMALL_DATASETS=1</a></summary>
+
+```
+Use the start-dev skill. active/certified_solver_lattice_small_datasets.md
 ```
 
 </details>
@@ -1861,7 +1869,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · local-dev 34 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · local-dev 34 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2277,7 +2285,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 59</summary>
+<summary><b>bug</b> — 58</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2723,14 +2731,6 @@ Use the start-dev skill. draft/bug/autofit/blas_thread_oversubscription_multipro
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens/certified_solver_lattice_small_datasets.md">CertifiedPointSolver lattice breaks under PYAUTO_SMALL_DATASETS=1</a> — autolens</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens/certified_solver_lattice_small_datasets.md
 ```
 
 </details>
