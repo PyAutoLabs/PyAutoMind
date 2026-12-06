@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 17 in flight",
-  "updated": "2026-12-06T12:15:45Z",
+  "updated": "2026-12-06T12:17:30Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in\u2026 \u2014 library-shipped, workspace-pending",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/910",
       "prompt": "Use the start-dev skill. active/certified_point_solver_port.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "The imaging `features/advanced/los_halos` example needs improving and padding out before \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/729",
+      "prompt": "Use the start-dev skill. active/group_los_halos.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1801 \u2014 likelihood-lifecycle-r6d-prerelease-fixes",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1801",
       "prompt": null
     }
   ]

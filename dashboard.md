@@ -108,7 +108,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 3 running, 3 finished, 1 refusal reasons · tokens 904495 of 10000000 (cache-read 21682999) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:15:26Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
+Live: LIVE · 2 running, 4 finished, 1 refusal reasons · tokens 1041462 of 10000000 (close-outs 88832; cache-read 25779311) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:17:10Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
 
 _(nothing to review yet)_
 
@@ -1616,7 +1616,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/703">issue #703</a> — issued 2026-11-26 — workspace-dev</summary>
+<details><summary>📋 <a href="active/group_los_halos.md">The imaging <code>features/advanced/los_halos</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/703">issue #703</a> — issued 2026-11-26 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/729">autolens_workspace#729</a></summary>
 
 ```
 Use the start-dev skill. active/group_los_halos.md
