@@ -179,3 +179,15 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
+## shift-reliability-p1b-queue-coverage
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/799
+- issued: 2026-12-06
+- session: claude-code subagent (Opus 5.5), --auto resume; ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1b-queue-coverage
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p1b-queue-coverage
+- prompt: active/shift_reliability_p1b_queue_coverage_and_forecast.md
+- epic: shift-reliability (phase 1b)
+- tier: judge — merge mode: human /prm (effective level safe; --auto ends at PR-open)

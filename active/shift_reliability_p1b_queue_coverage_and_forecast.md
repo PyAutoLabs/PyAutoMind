@@ -9,7 +9,7 @@ Themes:
 Difficulty: medium
 Autonomy: safe
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: `pytest tests/` in PyAutoBrain with new cases — with a queue.md fixture whose #1 is a judge-tier standalone prompt (shaped like `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`), `batch brief --new` writes it into the brief's `tasks:` as a named task; one test per exclusion shows a queued draft is NOT written when it has a `Gate:` line, `Autonomy: human-required`, `Unattended: never`, or an invalid/unknown `Unattended:` value (e.g. `no`, the `adopt_setup_flag_when_revived` shape); an existing brief without the new tasks keeps exactly its current grant under `_scoped_match`; `batch brief --check` prints one fate line per queue.md entry (taken / why not + one-line fix) and a "likely to close early" warning when forecast startable work is well under the token budget
 Review-minutes: 10

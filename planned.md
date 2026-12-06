@@ -12,7 +12,6 @@
 - [interferometer-primary-beam-persistence-mirror](#interferometer-primary-beam-persistence-mirror)
 - [point-plots-yaml-keys-assistant](#point-plots-yaml-keys-assistant)
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
-- [shift-reliability-p1b-queue-coverage](#shift-reliability-p1b-queue-coverage)
 
 <!-- toc:end -->
 
@@ -151,11 +150,3 @@
   3. Ingest: old rows → results/imaging/delaunay_nn/hst/numba_cpu_sparse_fp64/hpc_ral_cpu/history/2026.10.23.1_2026-10-25/, new rows current; re-key catalogue/peak_rss_backfill.json to the history path; add the tag to catalogue/release_revisions.json; build_catalogue → build_dashboard (PYAUTO_BRAIN set) → coverage_matrix; commit all of dashboard/; PR closes #528.
   4. Pulse: update tasks/numba_num_threads_pin_and_delaunay_nn_remeasure.md (no longer blocked; day-zero rows were 2026.10.23.1 carried to .25.1). Frozen day_zero snapshot is never rewritten.
 
-## shift-reliability-p1b-queue-coverage
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/799
-- planned: 2026-12-06
-- prompt: draft/feature/pyautobrain/shift_reliability_p1b_queue_coverage_and_forecast.md
-- classification: library
-- suggested-branch: feature/shift-reliability-p1b-queue-coverage
-- affected-repos:
-  - PyAutoBrain
