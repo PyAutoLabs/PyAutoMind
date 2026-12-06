@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 15 in flight",
-  "updated": "2026-12-06T20:53:54Z",
+  "headline": "RED \u2014 23 picks \u00b7 14 in flight",
+  "updated": "2026-12-06T21:30:58Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "FactorGraphModel delegates fallback_analysis to its factors \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1827",
       "prompt": "Use the start-dev skill. active/factor_graph_fallback_analysis.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Shift reliability 2: the tick reads the brief from origin/main; worktree.sh refuses\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/806",
-      "prompt": "Use the start-dev skill. active/shift_reliability_p2_watcher_reads_origin_main.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
       "prompt": null
     }
   ]

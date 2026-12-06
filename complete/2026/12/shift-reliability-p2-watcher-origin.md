@@ -1,3 +1,15 @@
+Shift reliability phase 2, Brain half. Merged 2026-12-06 as PyAutoBrain#806 (2f14231987) via human /prm; issue PyAutoBrain#805 closed.
+
+What shipped:
+- The shift tick reads the brief from origin/main with `git show origin/main:` and copies it into the slot under the same file name, so workers and `_worktree_release_queued` see a stable `PYAUTO_SHIFT_BRIEF` path. No fetch, no fast-forward, no write to the shared Mind checkout's working tree or index.
+- `worktree.sh` refuses `PYAUTO_WT_FORCE=1` when `PYAUTO_SHIFT_WORKER=1`, naming the human-only allowance; without the marker today's behaviour is kept. The dirty-tree and stale-claim messages no longer tell an agent to set the flag.
+
+Gates at PR-open: tests 3365 passed, smoke ok, independent review FINDINGS then re-review CLEAN after one fix, Heart dev GREEN.
+
+With the Heart half (PyAutoHeart#396, `complete/2026/12/shift-reliability-p2-mind-checkout-check.md`) phase 2 is COMPLETE. Follow-up: the force-flag ban covers only shift workers; chat-launched agent sessions (the actual 2026-12-06 incident was a /prm close-out sub-agent) are filed as `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md`. NEXT in the Brain chain: 3a.
+
+## Original prompt
+
 # Shift reliability 2: the tick reads the brief from origin/main; worktree.sh refuses PYAUTO_WT_FORCE in agent sessions
 
 Type: feature

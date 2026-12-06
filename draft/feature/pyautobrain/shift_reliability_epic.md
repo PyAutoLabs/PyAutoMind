@@ -175,8 +175,10 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
 - Phase 1d: DONE → `complete/2026/12/shift-reliability-p1d-fresh-brief.md` (PyAutoBrain#804)
 - Phase 1: COMPLETE (1a PyAutoBrain#797 + PyAutoMind#622, 1b #800, 1c #802, 1d #804)
-- Phase 2: ISSUED → `active/shift_reliability_p2_watcher_reads_origin_main.md` (PyAutoBrain#805);
+- Phase 2: DONE → `complete/2026/12/shift-reliability-p2-watcher-origin.md` (PyAutoBrain#806);
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
+- Phase 2: COMPLETE (Brain #806, Heart #396)
+- Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate: the marker mechanism)
 - Phase 3a: `draft/feature/pyautobrain/shift_reliability_p3a_navigator_regeneration.md`
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix choice open on PyAutoBrain#798
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
@@ -224,3 +226,11 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   (`complete/2026/12/shift-reliability-p1d-fresh-brief.md`). Phase 1 is
   COMPLETE: 1a (PyAutoBrain#797 + PyAutoMind#622), 1b (#800), 1c (#802),
   1d (#804). p2's Blocked-by names p1d; NEXT in the Brain chain: 2.
+- 2026-12-06 — phase 2 Brain half MERGED via human /prm (PyAutoBrain#806,
+  2f14231987; issue PyAutoBrain#805 closed) and closed out
+  (`complete/2026/12/shift-reliability-p2-watcher-origin.md`). Phase 2 is
+  COMPLETE: Brain #806, Heart #396. Filed follow-up p2b
+  (`shift_reliability_p2b_force_flag_chat_agents.md`): #806's force-flag ban
+  keys only on PYAUTO_SHIFT_WORKER=1, but the incident was a chat-launched
+  /prm sub-agent; the human chooses the marker mechanism. p3a's Blocked-by
+  is cleared; NEXT in the Brain chain: 3a.
