@@ -2,7 +2,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/545
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 execution worker, --auto (human approval in chat 2026-12-06)
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/546
 - worktree: ~/Code/PyAutoLabs-wt/certified-solver-profiling
 - repos:
   - autolens_profiling: feature/certified-solver-profiling
@@ -10,7 +11,7 @@
 - epic: cluster-pointsolver-speed (part B question 5: certified solver as a profiling solver option)
 - tier: judge — merge mode: human /prm
 - coordination: autolens_profiling shared with multi-galaxy-hard-n40 / multi-galaxy-hard-pixelized; brief (Science/scratch/certified_phase2_handoff_2026-12-04/BRIEF_profiling_certified.md) anticipated the shared repo; disjoint files
-- next: implement --point-solver flag, laptop + RAL rows (main, then point-fit-caching branch), ship_workspace to PR-open
+- next: human /prm of autolens_profiling#546 (caching rows depend on unmerged PyAutoLens#912); refresh stale RAL dataset/cluster/simple
 
 
 ## point-fit-caching
