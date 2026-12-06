@@ -107,7 +107,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-06-pm — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 4 finished, 1 refusal reasons · tokens 1041462 of 10000000 (close-outs 88832; cache-read 25779311) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:17:10Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
+Live: LIVE · 3 running, 5 finished, 1 refusal reasons · tokens 1263698 of 10000000 (close-outs 105357; cache-read 36076509; 2 session(s) unmeasured) · review-at 2026-12-06T14:04Z (as of 2026-12-06T12:25:19Z) · [shift issue #619](https://github.com/PyAutoLabs/PyAutoMind/issues/619#issuecomment-7457119240)
 
 _(nothing to review yet)_
 
@@ -1623,7 +1623,7 @@ Use the start-dev skill. active/group_los_halos.md
 
 </details>
 
-<details><summary>📋 <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/702">issue #702</a> — issued 2026-11-26 — workspace-dev</summary>
+<details><summary>📋 <a href="active/group_subhalo_sensitivity.md">The imaging <code>features/advanced/subhalo/sensitivity</code> example needs improving and padding out before</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/702">issue #702</a> — issued 2026-11-26 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/730">autolens_workspace#730</a></summary>
 
 ```
 Use the start-dev skill. active/group_subhalo_sensitivity.md
