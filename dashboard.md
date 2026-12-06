@@ -1778,7 +1778,7 @@ Use the start-dev skill. active/shift_reliability_p1a_filed_rows_no_branch_marke
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p2_dirty_mind_checkout_check.md">Shift reliability 2 (Heart): report a shared Mind checkout that is dirty…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/395">issue #395</a> — issued 2026-12-06 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p2_dirty_mind_checkout_check.md">Shift reliability 2 (Heart): report a shared Mind checkout that is dirty…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/395">issue #395</a> — issued 2026-12-06 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/396">PyAutoHeart#396</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p2_dirty_mind_checkout_check.md
