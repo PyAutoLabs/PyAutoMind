@@ -17,6 +17,7 @@ Review-minutes: 5
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-06
 Epic: shift-reliability
 Phase: 3b
 

@@ -1,26 +1,43 @@
+## shift-reliability-p3b-worker-ral-ssh
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/798
+- issued: 2026-12-06
+- session: claude-code (WSL) Opus 5.5 worker, --auto (human launch in chat 2026-12-06)
+- status: research-done, awaiting-human-ruling
+- repos:
+  - PyAutoBrain: none (diagnose only, no diff)
+- prompt: active/shift_reliability_p3b_diagnose_worker_ral_ssh.md
+- epic: shift-reliability (phase 3b, ruling R3 "Diagnose only")
+- tier: judge — merge mode: human /prm (no PR)
+- finding: watcher-started workers have no SSH_AUTH_SOCK (systemd user env + daemon spares; keychain only in interactive .bashrc); passphrase id_rsa unusable; ProxyJump inner ssh lacks BatchMode → finan "Too many authentication failures". Reproduced worker-shaped + control; options 1-6 on the issue
+- next: human rules on the fix options on PyAutoBrain#798 (each a separate prompt); then close #798 and move prompt to complete/
+
 ## shift-reliability-p2-mind-checkout-check
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/395
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 execution worker, --auto (human approval in chat 2026-12-06)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/396
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p2-mind-checkout-check
 - repos:
   - PyAutoHeart: feature/shift-reliability-p2-mind-checkout-check
 - prompt: active/shift_reliability_p2_dirty_mind_checkout_check.md
 - epic: shift-reliability (phase 2, Heart half)
 - tier: judge — merge mode: human /prm
+- next: human /prm of PyAutoHeart#396 (workspace impact none)
 
 ## release-close-superseded-colab-prs
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/348
 - issued: 2026-12-06
 - session: claude-code (WSL) Opus 5.5 worker, --auto (human launch in chat 2026-12-06)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/349
 - worktree: ~/Code/PyAutoLabs-wt/release-close-superseded-colab-prs
 - repos:
   - PyAutoHands: feature/release-close-superseded-colab-prs
 - prompt: active/shift_reliability_p4_release_colab_bump_prs.md
 - epic: shift-reliability (phase 4, ruling R4 "Close superseded")
 - tier: judge — merge mode: human /prm
+- next: human /prm of PyAutoHands#349; no workspace impact (release workflow only)
 
 ## certified-point-solver
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/909
@@ -207,22 +224,24 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/621
 - issued: 2026-12-06
 - session: Claude Code subagent (--auto from chat 2026-12-06); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/622
 - prompt: active/shift_reliability_p1a_filed_rows_no_branch_marker.md
 - worktree: ~/Code/PyAutoLabs-wt/mind-filed-rows-no-branch-marker
 - repos:
   - PyAutoMind: feature/mind-filed-rows-no-branch-marker
 - tier: glance — merge mode: auto-merge on green if the Witness passes (this run ends at PR-open by launch instruction)
-- next: Heart YELLOW at launch (Release YELLOW; monitoring RED), no human heart-ack recorded; edit REFERENCE.md + create_issue step 4, file Brain follow-up, ship to PR
+- next: human /prm on PyAutoMind#622 (decision-taken: Witness clause on Brain filing text met only when follow-up draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_marker.md lands). No workspace impact (doc-only).
 
 ## filed-rows-hold-nothing
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/796
 - issued: 2026-12-06
 - session: claude-code --auto worker (subagent of chat session 0b66c3f4)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - prompt: active/shift_reliability_p1a_branchless_rows_hold_nothing.md
 - worktree: ~/Code/PyAutoLabs-wt/filed-rows-hold-nothing
 - repos:
   - PyAutoBrain: feature/filed-rows-hold-nothing
 - epic: shift-reliability
 - tier: judge — merge mode: human /prm (effective level safe; ends at PR-open)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/797
