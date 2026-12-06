@@ -1666,7 +1666,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-dev (phase 2) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoLens</summary>
+<details><summary>📋 <a href="active/certified_point_solver_port.md">Certified point solver: port the point_solver_robust solver into PyAutoLens as an opt-in…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/909">issue #909</a> — issued 2026-12-03 — library-shipped, awaiting-merge (phase 2) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1825">PyAutoFit#1825</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/913">PyAutoLens#913</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/910">PyAutoLens#910</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/certified_point_solver_port.md
@@ -3748,6 +3748,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1825](https://github.com/PyAutoLabs/PyAutoFit/pull/1825) — `active/certified_point_solver_port.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3788,6 +3789,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#913](https://github.com/PyAutoLabs/PyAutoLens/pull/913) — `active/certified_point_solver_port.md`
 - [PyAutoLens#910](https://github.com/PyAutoLabs/PyAutoLens/pull/910) — `active/certified_point_solver_port.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
