@@ -1,3 +1,26 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/829
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/830
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/626
+- epic: physiology-life, phase 3 (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: judge (declared), merged on the human's /prm; Brain 6ab6e0a. CI GREEN 3/3 (pytest 3.12, 3.13, docs-build)
+- summary: |
+    Added the brief's `process:` key and process tags. No pick, cap, merge or close decision changed.
+    A brief may say `process: growth` or `process: homeostasis`. Without the line, a brief with a `maintenance:` block is Homeostasis and any other is Growth. `brief --check` refuses a value that is not a live process, or one that contradicts the brief's shape. `batch brief --new` and the maintenance brief writer emit the line.
+    Every event (`process` field, schema still v1), `counters.json` and the digest's first line (`Process: …`) name the process. An event already at the 1024-byte record limit goes out untagged rather than trimmed. `_orchestrator.py` gained two tag lines and nothing else.
+    `agents/physiology/` holds the generated `_physiology.py` (fifth physiology_sync target) and one `Process` contract with Growth and Homeostasis modules. They delegate to the existing survey and maintenance code; the watcher does not call them yet.
+- decisions:
+    - The tag stays outside the record trim budget, so adding it never shortens an event's text.
+    - Growth's candidates are `survey`, the seam the watcher starts from, not the uncalled `planner_pool`.
+- gates: Brain 3503 passed, 3 skipped; all 15 tests/test_orchestrator_*.py suites unchanged and passing; `brief --check` over every real and example Mind brief gave identical errors before and after the change; physiology_sync --check OK (5 entries, 5 blocks). The independent Opus review returned FINDINGS (2 plus 1 nit), all fixed. Heart RED at the start_dev door under the human's development-only override for phase 3.
+- witness: the laptop slot-replay digest diff (2026-12-06-pm, 2026-12-03-pm; only the `Process:` line should differ) was left to the human under the split run. The cloud session did not observe it before the human's /prm.
+- traps:
+    - There is no tool that replays a watcher tick; a digest diff is the nearest witness.
+- follow-ups:
+    - Phase 4 (Life's reflexes, report-only) has no prompt yet.
+
+## Original prompt
+
 # Physiology and Life phase 3: the process key, and Growth and Homeostasis as modules…
 
 Type: feature
