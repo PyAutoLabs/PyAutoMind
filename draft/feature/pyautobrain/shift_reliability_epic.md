@@ -200,7 +200,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 1a: DONE → `complete/2026/12/filed-rows-hold-nothing.md` (PyAutoBrain#797);
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up DONE → `complete/2026/12/shift-reliability-p1a-filing-text.md` (PyAutoBrain#812);
-  remainder PR-OPEN → `active/shift_reliability_p1a_brain_filing_text_remainder.md` (PyAutoBrain#815, PR #817)
+  remainder DONE → `complete/2026/12/shift-reliability-p1a-remainder.md` (PyAutoBrain#817)
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
 - Phase 1d: DONE → `complete/2026/12/shift-reliability-p1d-fresh-brief.md` (PyAutoBrain#804)
@@ -322,3 +322,9 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   pass; awaiting human /prm. R8 doctrine: AUTONOMY.md leg 4 in the PR;
   Mind `batches/AGENTS.md` pushed to main (ledger-only path). p4b runs
   after 4a merges.
+- 2026-12-07 — p1a remainder MERGED via human /prm (PyAutoBrain#817,
+  ec5cab2106; issue PyAutoBrain#815 closed) and closed out
+  (`complete/2026/12/shift-reliability-p1a-remainder.md`; glance shadow row
+  appended, human-/prm so left out of the count). Phase 1a is fully done.
+  #817's PR body carried #818's text (`Closes #816`), so the merge
+  auto-closed #816; it was reopened at close-out — p4a stays open in #818.
