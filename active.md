@@ -1,4 +1,16 @@
 
+## pr-body-cross-task-guard
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
+- issued: 2026-12-07
+- session: claude-code (Opus 5.5 sub-agent; session ID unavailable)
+- status: library-dev
+- prompt: active/pr_body_cross_task_swap.md
+- worktree: ~/Code/PyAutoLabs-wt/pr-body-cross-task-guard
+- conflict-override: shift-reliability-p4a-expected-effects (human 2026-12-07: no file overlap)
+- repos:
+  - PyAutoBrain: feature/pr-body-cross-task-guard
+  - PyAutoMind: feature/pr-body-cross-task-guard
+
 ## shift-reliability-p4a-expected-effects
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/816
 - issued: 2026-12-07

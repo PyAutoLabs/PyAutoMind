@@ -10,6 +10,8 @@ Autonomy: supervised
 Priority: high
 Status: draft
 Filed: 2026-12-07
+Issued: 2026-12-07
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
 Consequence: judge
 Witness: `bin/pr_body_check.py` tests pass for right issue (exit 0), wrong issue, no closing keyword, two issues (exit 1), and the cross-repo `owner/repo#N` and full-URL forms; `pytest tests/ -q` is green in PyAutoBrain.
 Review-minutes: 10
