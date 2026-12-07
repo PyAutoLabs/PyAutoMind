@@ -1722,7 +1722,7 @@ Use the start-dev skill. active/shift_reliability_p2b_force_flag_chat_agents.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p3c_worker_ral_agent_socket.md">Shift reliability 3c: shift workers get keychain's ssh agent socket; the RAL…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/811">issue #811</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p3c_worker_ral_agent_socket.md">Shift reliability 3c: shift workers get keychain's ssh agent socket; the RAL…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/811">issue #811</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/814">PyAutoBrain#814</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p3c_worker_ral_agent_socket.md
