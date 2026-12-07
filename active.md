@@ -172,3 +172,15 @@
 - repos:
   - PyAutoBrain: feature/shift-reliability-p1a-filing-text
 - conflict-override: shift-reliability-p2b-force-flag, shift-reliability-ral-worker-agent (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
+
+## shift-reliability-p2b-force-flag
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/810
+- issued: 2026-12-07
+- session: claude-code local (Opus sub-agent from chat)
+- status: library-dev
+- prompt: active/shift_reliability_p2b_force_flag_chat_agents.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/shift-reliability-p2b-force-flag
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p2b-force-flag
+- conflict-override: shift-reliability-p1a-filing-text, shift-reliability-ral-worker-agent (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
+- tier: effective level: human-required; merge mode: human /prm

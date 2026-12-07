@@ -20,6 +20,7 @@ Lane: local-dev
 Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 2b
+Issued: 2026-12-07
 
 Source: /prm close-out of PyAutoBrain#806 (shift-reliability phase 2, record `complete/2026/12/shift-reliability-p2-watcher-origin.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md`. Filed 2026-12-06 by the close-out worker at the human's request ("Prm and continue"). Runs via `/start_dev` from a chat session after the human has ruled on the Gate, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
