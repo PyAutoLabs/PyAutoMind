@@ -1,3 +1,18 @@
+## fork-safe-test-pools
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1828
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1829
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1829
+
+- PyAutoFit unit tests no longer fork the pytest process after JAX has started (the cause of the PyAutoFit#1827 3.12 CI hang). Full suite 4,440 passed; popen_fork multi-threaded warnings 120 -> 0 (1,896 before #1827). Test-only.
+- New `fresh_interpreter` fixture (`test_autofit/conftest.py`): runs a function in a spawned interpreter, re-raises its traceback, fails at once with the exit code if the child dies, and SIGKILLs a hung child's process group (os.setsid in the child), plus `process.kill()` for a child that hung before setsid.
+- Fork-based subjects (SneakyPool, Process job pool, the unpicklable Nautilus likelihood) run through it; the crash/restore and Nautilus pool tests use `forkserver`; `test_fit_context` uses a serial initializer; the `test_mcp_tools` module fixture passes `number_of_cores=1` (module-scoped fixtures run before the autouse `one_detected_core` patch).
+- Trap: two pytest runs in one worktree collide on `test_autofit/output` and fail aggregator/dynesty tests spuriously. Run the full suite alone.
+- Left: fork warnings inside the fresh interpreters come from the library's own threads (multiprocessing queue feeder, `autofit-status`, tqdm), not JAX. A library change, not filed. Python 3.14's forkserver default is noted in the prompt.
+- Gates: --auto supervised; review FINDINGS x2 -> CLEAN; smoke targeted import check; Heart dev GREEN; CI GREEN on d5c50899. Merged by human /prm 2026-12-07 (0c52ec05).
+
+## Original prompt
+
 # Maintenance: [noise] DeprecationWarning from multiprocessing.popen_fork (PyAutoFit, third-party, 652 re
 
 Type: maintenance
