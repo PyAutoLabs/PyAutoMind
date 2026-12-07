@@ -1666,7 +1666,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pr_body_cross_task_swap.md">PR bodies swap between parallel tasks through a fixed scratch file</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/819">issue #819</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/pr_body_cross_task_swap.md">PR bodies swap between parallel tasks through a fixed scratch file</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/819">issue #819</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/820">PyAutoBrain#820</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/623">PyAutoMind#623</a></summary>
 
 ```
 Use the start-dev skill. active/pr_body_cross_task_swap.md
