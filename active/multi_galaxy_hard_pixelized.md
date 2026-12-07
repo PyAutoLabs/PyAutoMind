@@ -61,3 +61,7 @@ Delivery
 - Library-first if any library change is needed, then workspace PRs: autolens_profiling, then
   autolens_inference. Pulse and Insight ingest after merge.
 - Record progress on a new issue linked from #540, and a Mind row.
+
+## Notes
+
+- 2026-12-07: multi-galaxy-hard-n40 closed. Its Mind row is now the record complete/2026/12/multi-galaxy-hard-n40.md, and its inference PR is autolens_inference#78 (merged, 854e6f28). Read those where the request above says "the Mind row" and "autolens_inference branch feature/multi-galaxy-hard-n40". Nautilus does not scale to high N (human ruling 2026-12-07): at N=40 no Nautilus run recovered the truth.

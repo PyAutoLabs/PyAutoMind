@@ -53,7 +53,7 @@
 - repos:
   - autolens_inference: feature/nautilus-ring-latent-placement
 - epic: nautilus-fast-likelihoods
-- conflict-override: multi-galaxy-hard-n40 (human 2026-12-02, autolens_profiling#540): adds new multi_galaxy_hard files in autolens_inference only
+- conflict-override: multi-galaxy-hard-n40 (human 2026-12-02, autolens_profiling#540): adds new multi_galaxy_hard files in autolens_inference only — CLOSED 2026-12-07 (autolens_inference#78 merged; complete/2026/12/multi-galaxy-hard-n40.md)
 - tier: judge — merge mode: human /prm
 
 ## intake-memory-workspace-root
@@ -82,25 +82,6 @@
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
-## multi-galaxy-hard-n40
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/540
-- issued: 2026-12-02
-- status: workspace-dev
-- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/99
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/541 (MERGED 2026-12-03)
-- prompt: active/multi_galaxy_hard_n40_cell.md
-- worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-n40
-- repos:
-  - PyAutoPulse: feature/multi-galaxy-hard-n40
-  - autolens_profiling: feature/multi-galaxy-hard-n40
-  - autolens_inference: feature/multi-galaxy-hard-n40
-  - PyAutoInsight: feature/multi-galaxy-hard-n40
-- coordination: autolens_inference shared with nautilus-ring-latent-placement (human override 2026-12-02); this task adds new multi_galaxy_hard files only
-- conflict-override: multi-galaxy-hard-pixelized (human 2026-12-04, autolens_profiling#544): this row's autolens_profiling PR #541 has merged; the follow-on adds new pixelized legs only, and its autolens_inference phase waits for this row's inference PR to merge
-- next: phases 1-2 MERGED (PyAutoPulse#99 443e33a2; autolens_profiling#541 b9bb627f). Phases 3-4 SHIPPED 2026-12-07 as autolens_inference#78 (open, judge: human /prm; head 45e2aca): 12 search.json rows + GalileanNS summary (results/misc/galilean_ns_mgh40, kernel stays uncommitted in Science/development/galilean_ns) + dashboard regenerated + wiki/project/state.md 2026-12-07 entry; Insight catalogue inference-summary@2 ok (835 records); pytest 560 passed. Findings: Nautilus does not scale to high N (live150 A100 wrong mode; live500 A100 16 h and ral CPU 4 d timeouts, failed rows exported as is); af.NSS 5 slice steps unreliable at d=40 (A,C,D,E wrong mode; 58-nat log Z scatter); H 26,136.0 / I 26,138.3 agree ~26,137; GalileanNS 26,145.2+-0.7 ~8 nat above. Leg I finished without resume (420154 never ran) -> no timing_comparable exporter change (human 12-07). Commented #540. Next: human /prm autolens_inference#78; its merge unblocks autolens_profiling#544 phase 2.
-- tier: judge — merge mode: human /prm
-- coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
-
 ## multi-galaxy-hard-pixelized
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/544
 - issued: 2026-12-04
@@ -109,7 +90,7 @@
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-pixelized
 - repos:
   - autolens_profiling: feature/multi-galaxy-hard-pixelized
-- coordination: autolens_profiling shared with multi-galaxy-hard-n40 (its profiling PR #541 merged; human override 2026-12-04). autolens_inference is added at phase 2, after multi-galaxy-hard-n40's inference PR merges
+- coordination: autolens_profiling shared with multi-galaxy-hard-n40 (its profiling PR #541 merged; human override 2026-12-04). autolens_inference is added at phase 2; UNBLOCKED 2026-12-07: multi-galaxy-hard-n40's inference PR autolens_inference#78 merged (854e6f28) and the task closed (complete/2026/12/multi-galaxy-hard-n40.md)
 - next: phase 1 ROWS IN PR 2026-12-07: autolens_profiling#548 (feature/multi-galaxy-hard-pixelized @ acf6693f) ingests the A100 rows from RAL 420326/420328 (delaunay 52.65 ms, vmap16 29.6 ms/call, logE 16117.674; rectangular 40.56 ms, 22.7 ms, 12885.123; parity match; grad/forward 1.66/1.70; FD fail + hazard flag = known pixelized hazard), catalogue/dashboard regenerated, all lint --checks + --validate-with ../PyAutoPulse pass, pytest 1940 pass. GPU ONLY (human 2026-12-04). Awaiting human merge (/prm), then Pulse ingest + pyauto-pulse check --offline. Optional follow-up: move the pixelized A100 submits onto measured walls (as #541 did for mge). Decisions on #544: build_model_realistic priors unchanged, truth-derived adapt image, free hyperparameters. Phase 2 (autolens_inference) waits for multi-galaxy-hard-n40's inference PR.
 - tier: judge — merge mode: human /prm
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)

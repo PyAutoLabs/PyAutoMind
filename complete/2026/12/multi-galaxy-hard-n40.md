@@ -1,3 +1,21 @@
+Shipped: a multi_galaxy_hard N=40 lensing cell (3 PowerLaw+MGE lenses, shear, 2 MGE sources at one redshift), carried from simulation through profiling to a sampler comparison, and on to Pulse and Insight. Closed by the human's /prm on 2026-12-07.
+
+## Merged
+- PyAutoPulse#99 (443e33a2, 2026-12-03): the `multi_galaxy_hard` dataset type in profiling-summary@3.
+- autolens_profiling#541 (b9bb627f, 2026-12-03): the N=40 MGE cell with RAL CPU and A100 rows, ingested into Pulse.
+- autolens_inference#78 (854e6f28, 2026-12-07): 12 sampler rows (Nautilus A100/CPU, the af.NSS baseline and the A–I settings scan) and the GalileanNS summary in `results/misc/galilean_ns_mgh40/`, with provenance pointing at Science/development/galilean_ns, where the kernel stays uncommitted. Insight ingests these on its dashboard refresh.
+
+## Findings (N=40, realistic priors)
+- **Nautilus does not scale to high N** (human ruling 2026-12-07). n_live 150 on the A100 completed in a wrong mode (max log L −479,010 against +26,338 at truth). n_live 500 timed out after 16 h on the A100 and after 4 days on the numba CPU.
+- **af.NSS needs decorrelation at d=40.** H (250/125/40) gave log Z 26,136.0 ± 1.2 and I (500/100/20) gave 26,138.3 ± 0.7; both found the true mode. The 5-step runs scattered by 58 nat (26,098–26,156), and every run with n_live ≤ 250 at 5 steps ended in a wrong mode.
+- **GalileanNS recovered the truth** with log Z 26,145.2 ± 0.7 in 11.6 h, about 8 nat above the H/I reference.
+- The `timing_comparable` exporter change was not needed: leg I finished without resuming.
+
+## Follow-on
+- autolens_profiling#544 (multi-galaxy-hard-pixelized): its inference phase is now unblocked.
+
+## Original prompt
+
 # Add a multi_galaxy "hard" MGE cell at N=40 (3 lenses + 2 sources) for the Galilean vs Nautilus comparison
 
 Type: feature
