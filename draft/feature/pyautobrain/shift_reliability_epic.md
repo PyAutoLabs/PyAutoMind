@@ -200,7 +200,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate cleared 2026-12-07 by R6)
 - Phase 3a: DONE → `complete/2026/12/shift-reliability-p3a-navigator.md` (PyAutoBrain#808)
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix chosen on PyAutoBrain#798 (R7)
-- Phase 3c: `draft/feature/pyautobrain/shift_reliability_p3c_worker_ral_agent_socket.md` (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
+- Phase 3c: `active/shift_reliability_p3c_worker_ral_agent_socket.md` (PyAutoBrain#811) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
