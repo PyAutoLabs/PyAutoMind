@@ -1706,7 +1706,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1a_brain_filing_text_marker.md">Shift reliability 1a follow-up (Brain): community filing text cites the filed-row form</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/809">issue #809</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1a_brain_filing_text_marker.md">Shift reliability 1a follow-up (Brain): community filing text cites the filed-row form</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/809">issue #809</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/812">PyAutoBrain#812</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1a_brain_filing_text_marker.md
