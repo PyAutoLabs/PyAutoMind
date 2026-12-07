@@ -1,3 +1,14 @@
+## shift-reliability-p4b-prm-wording
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/823
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/824
+- epic: shift-reliability (phase 4b follow-up)
+- summary: the /prm close-out text now cites the `bin/worktree_regenerable.py` allowlist (rulings R9 + R9a). `skills/prm/closeout.md` step 5 and `skills/prm/reference.md` "### 5. Worktree" say: run `worktree_remove`; on a refusal, quote the named paths with sizes and ask the human once. The worker never judges what is regenerable and never cleans the tree to get past a refusal. The old `du -sh` / `--ignored` "look before you remove" probe is gone. `skills/prm/prm.md` step 6 names the allowlist refusal as the data-products guard, still /prm's only question.
+- verification: witness held (`grep -n "worktree_regenerable"` hits closeout.md + reference.md on main); PyAutoBrain 3443 passed, 1 skipped; Heart dev readiness GREEN; CI green 2/2 (pytest 3.12, 3.13).
+- merged: b68b8e5e5a via human /prm 2026-12-07 (ci-verdict GREEN, pr_body_check OK).
+
+## Original prompt
+
 # Shift reliability 4b follow-up: /prm close-out step 5 cites the regenerable allowlist
 
 Type: feature
