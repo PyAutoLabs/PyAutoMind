@@ -1,3 +1,47 @@
+# shift-reliability-p4b-regenerable — worktree_remove regenerable-data allowlist
+
+- Completed: 2026-12-07
+- Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/821 (closed)
+- PR: https://github.com/PyAutoLabs/PyAutoBrain/pull/822 — MERGED 53f89f6ac0 via human /prm (ci-verdict GREEN, pr_body_check OK)
+- Epic: shift-reliability, phase 4b (ruling R9; R9a at merge)
+
+## What shipped
+
+- New `bin/worktree_regenerable.py`: lists every untracked and ignored file in a
+  task worktree and sorts it against the allowlist — `simulated-dataset`
+  (untracked `dataset/<type>/<name>/` folders that `bin/dataset_provenance.py`
+  rules REGENERABLE, only in `clean_slate.sh`'s `DATASET_REPOS`),
+  `test-mode-output` (`output/test_mode/**`, `test_report.md`, `test_results/**`,
+  `test-results/**` at the repo root) and `tool-cache` (`__pycache__/`, `*.pyc`,
+  `.pytest_cache/`, `.mypy_cache/`, `.ruff_cache/`, `.ipynb_checkpoints/`).
+  Exit 0 = all allowlisted, 1 = `keep <path>` lines, 2 = check failed.
+- `worktree_remove`: dirty check reads tracked changes only; untracked/ignored
+  files go through the allowlist check, which deletes allowlisted files and
+  refuses (naming the paths) on anything else.
+- `agents/conductors/batch/closeout_template.md` step 9 cites the allowlist;
+  workers never judge what is regenerable and never clean the tree to get past
+  a refusal.
+- 23 new tests (`tests/test_worktree_regenerable.py`); full suite 3443 passed.
+
+## Rulings
+
+- R9 (human 2026-12-07): simulated datasets and test-mode output are regenerable.
+- R9a (human 2026-12-07, "Keep caches"): tool caches stay on the allowlist
+  (https://github.com/PyAutoLabs/PyAutoBrain/pull/822#issuecomment-7482381753).
+
+## Notes
+
+- `worktree_remove` now refuses on any untracked or ignored file outside the
+  allowlist — e.g. `build/`, `*.egg-info`, a local venv, `*.log`, `.jax_cache/`,
+  other `output/` folders. Expect early close-out refusals; the refusal names
+  the paths and the human decides.
+- Deferred: `skills/prm/closeout.md` step 5 and `skills/prm/reference.md`
+  "5. Worktree" should cite the allowlist instead of "look before you remove,
+  and ask once". Filed as
+  `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md`.
+
+## Original prompt
+
 # Shift reliability 4b: worktree_remove gets a human-ruled regenerable-data allowlist
 
 Type: feature

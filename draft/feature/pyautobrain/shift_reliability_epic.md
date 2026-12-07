@@ -14,7 +14,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
+Status: all phases shipped 2026-12-07; remaining: `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md` (glance follow-up) and the human's checks (p2b `CLAUDECODE`, R7 option-4 ssh lines under `Host jump_finan`); campaign map — this file is never issued itself; the human closes the epic
 Consequence: judge
 Witness: phase 1 — a replay of the 2026-12-06-pm brief (two branchless `status: filed` rows, queue #1 judge-tier, wsl-data epics on the laptop) under `pyauto-brain batch brief --check` reports no repo held by a branchless `status: filed` row, names queue #1 in `tasks:` (or gives its exclusion), gives every queue.md entry a fate line, and includes `wsl-data`; phase 2 — the watcher picks up a brief pushed to origin/main while the shared Mind checkout is dirty and behind; phase 3 — the local navigator staleness check (regenerate, then `git diff --exit-code` on `llms-full.txt` + `workspace_index.json`) is clean in a temp autolens_workspace checkout, and the RAL auth failure has a written diagnosis with a reproduction transcript; phase 4 — no Heart `open-pr` reason is caused by release Colab-bump PRs (other launch-RED causes are out of scope, see Boundaries)
 Review-minutes: 30
@@ -194,6 +194,11 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   in a task worktree count as regenerable; `worktree_remove` may delete
   untracked/ignored files matching that allowlist and refuses (naming the
   paths) for anything else. Clears p4b's Gate; 4b runs after 4a merges.
+- **R9a (p4b tool caches), 2026-12-07 (human, on PyAutoBrain#822):** "Keep
+  caches". Tool caches (`__pycache__`, `*.pyc`, `.pytest_cache`,
+  `.mypy_cache`, `.ruff_cache`, `.ipynb_checkpoints`) stay in the regenerable
+  allowlist
+  (https://github.com/PyAutoLabs/PyAutoBrain/pull/822#issuecomment-7482381753).
 
 ## Members
 
@@ -214,7 +219,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 3c: DONE → `complete/2026/12/shift-reliability-ral-worker-agent.md` (PyAutoBrain#814) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
-  Phase 4b: PR-OPEN → PyAutoBrain#822 (issue #821), `active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
+  Phase 4b: DONE → `complete/2026/12/shift-reliability-p4b-regenerable.md` (PyAutoBrain#822) (R9 + R9a);
+  follow-up filed → `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md` (glance)
 
 ## Log
 
@@ -341,3 +347,17 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   Follow-up: `skills/prm` close-out step 5 wording should cite the
   allowlist (left out; that skill was open in pr-body-cross-task-guard).
   Awaiting human /prm.
+- 2026-12-07 — phase 4b MERGED via human /prm (PyAutoBrain#822, 53f89f6ac0,
+  ci-verdict GREEN; issue PyAutoBrain#821 closed) and closed out
+  (`complete/2026/12/shift-reliability-p4b-regenerable.md`; Consequence
+  judge, no shadow row). Ruling R9a recorded: tool caches stay on the
+  allowlist. `worktree_remove` now refuses on any untracked/ignored file
+  outside the allowlist (e.g. `build/`, `*.egg-info`, a local venv) — expect
+  early close-out refusals. The deferred `skills/prm` close-out step 5
+  wording is filed as
+  `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md`.
+- 2026-12-07 — all phases shipped 2026-12-07; remaining:
+  `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md`
+  (glance follow-up), plus the human's checks (p2b `CLAUDECODE`; R7 option-4
+  ssh lines moved under `Host jump_finan`). Epic left in `draft/` for the
+  human to close.
