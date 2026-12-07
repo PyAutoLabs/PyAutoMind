@@ -10,20 +10,6 @@
 - repos:
   - PyAutoBrain: feature/shift-reliability-p4b-regenerable
 
-## pr-body-cross-task-guard
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
-- issued: 2026-12-07
-- session: claude-code (Opus 5.5 sub-agent; session ID unavailable)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/820
-- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/623
-- prompt: active/pr_body_cross_task_swap.md
-- worktree: ~/Code/PyAutoLabs-wt/pr-body-cross-task-guard
-- conflict-override: shift-reliability-p4a-expected-effects (human 2026-12-07: no file overlap)
-- repos:
-  - PyAutoBrain: feature/pr-body-cross-task-guard
-  - PyAutoMind: feature/pr-body-cross-task-guard
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

@@ -1,3 +1,15 @@
+## pr-body-cross-task-guard
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/820
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/623
+- Summary: parallel ship sub-agents swapped PR bodies through a fixed `scratchpad/pr_body.md` (PyAutoBrain#814 and #817 went out with siblings' bodies; merging #817 wrongly closed #816). New `bin/pr_body_check.py` (with `tests/test_pr_body_check.py`) verifies a PR body closes exactly the task's issue (`#N`, `owner/repo#N`, full URL); ship_library, ship_workspace and prm.md now write bodies to a `mktemp` file and run the check before `gh pr create`; create_issue writes issue bodies to a `mktemp` file too.
+- Note: the `--allow-none` flag (for PRs in a repo other than the issue's, which carry no closing keyword) was an addition beyond the approved plan.
+- Note: the create_issue skill was already 221 lines, over the skill line-count check, before this change; the edit was kept line-neutral.
+- Merged via human /prm 2026-12-07 after ci-verdict GREEN (Brain ab922259db, Mind a359e6ba83). Consequence judge: no shadow row.
+
+## Original prompt
+
 # PR bodies swap between parallel tasks through a fixed scratch file
 
 Type: bug
