@@ -1690,7 +1690,7 @@ Use the start-dev skill. active/shift_reliability_p1a_brain_filing_text_remainde
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p4a_drafted_expected_effects.md">Shift reliability 4a: brief --new drafts expected-effects that leg 4 refuses until…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/816">issue #816</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p4a_drafted_expected_effects.md">Shift reliability 4a: brief --new drafts expected-effects that leg 4 refuses until…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/816">issue #816</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/818">PyAutoBrain#818</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p4a_drafted_expected_effects.md
