@@ -269,3 +269,6 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   tests the worker env. The human approved the plan in chat ("Yes, all
   three"); runs from chat in parallel with p1a-filing-text and p2b (no file
   overlap).
+- 2026-12-07 — phase 3c PR open: PyAutoBrain#814 (issue #811); 3390 tests
+  pass; awaiting human /prm. Option 4 (`~/.ssh/config`) is still the
+  human's step.
