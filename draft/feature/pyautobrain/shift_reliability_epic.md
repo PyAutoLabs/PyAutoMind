@@ -199,7 +199,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 2: COMPLETE (Brain #806, Heart #396)
 - Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate cleared 2026-12-07 by R6)
 - Phase 3a: DONE → `complete/2026/12/shift-reliability-p3a-navigator.md` (PyAutoBrain#808)
-- Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix choice open on PyAutoBrain#798
+- Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix chosen on PyAutoBrain#798 (R7)
+- Phase 3c: `draft/feature/pyautobrain/shift_reliability_p3c_worker_ral_agent_socket.md` (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
@@ -263,3 +264,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   added to the p2b prompt. R7 picks the #798 RAL fix (options 1 + 4 + 5),
   recorded on PyAutoBrain#798; the fix prompt is filed through start_dev,
   and the `~/.ssh/config` change is the human's act.
+- 2026-12-07 — phase 3c filed from R7 (PyAutoBrain#798): workers get
+  keychain's agent socket via `shift_env`/`worker_env`, and `_ral.probe`
+  tests the worker env. The human approved the plan in chat ("Yes, all
+  three"); runs from chat in parallel with p1a-filing-text and p2b (no file
+  overlap).
