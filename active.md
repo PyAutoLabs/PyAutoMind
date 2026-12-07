@@ -162,24 +162,6 @@
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
 
-## factor-graph-fallback
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1826
-- issued: 2026-12-06
-- session: claude-code subagent (Opus 5.5); ID unavailable
-- status: workspace-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/factor-graph-fallback
-- repos:
-  - PyAutoFit: feature/factor-graph-fallback
-  - autolens_workspace: feature/factor-graph-fallback
-- prompt: active/factor_graph_fallback_analysis.md
-- tier: supervised — merge mode: human /prm
-- heart-ack: none (Heart YELLOW at the door: Mind and Pulse Pages Dashboard workflow failures; none on PyAutoFit)
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1827
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/736
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1827
-- note: gates both PRs: tests (autofit 4440, autogalaxy 2815, autolens 1332 passed), smoke (failures pre-existing/env, see PR), independent Opus review CLEAN, Heart dev GREEN. Pilot cluster/simple image-plane: rescued 193 of 266 flagged; peak RSS 2.03 -> 3.11 GB. EP fits already reach the hook (per-factor search.fit); no draft filed.
-- next: human /prm PyAutoFit#1827, then autolens_workspace#736 (library-first)
-
 ## shift-reliability-p3a-navigator
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/807
 - issued: 2026-12-06
