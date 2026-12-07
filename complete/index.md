@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2585 records across 12 buckets.
+2586 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -184,6 +184,7 @@ markers; everything below GENERATED is rebuilt.
 - [shift-reliability-p2b-force-flag](2026/12/shift-reliability-p2b-force-flag.md)
 - [shift-reliability-p3a-navigator](2026/12/shift-reliability-p3a-navigator.md)
 - [shift-reliability-p3b-worker-ral-ssh](2026/12/shift-reliability-p3b-worker-ral-ssh.md)
+- [shift-reliability-p4a-expected-effects](2026/12/shift-reliability-p4a-expected-effects.md)
 - [shift-reliability-ral-worker-agent](2026/12/shift-reliability-ral-worker-agent.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 

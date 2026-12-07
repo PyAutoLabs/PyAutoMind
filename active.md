@@ -13,18 +13,6 @@
   - PyAutoBrain: feature/pr-body-cross-task-guard
   - PyAutoMind: feature/pr-body-cross-task-guard
 
-## shift-reliability-p4a-expected-effects
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/816
-- issued: 2026-12-07
-- session: claude-code (Opus 5.5 sub-agent; session ID unavailable)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/818
-- prompt: active/shift_reliability_p4a_drafted_expected_effects.md
-- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p4a-expected-effects
-- conflict-override: shift-reliability-p1a-remainder (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
-- repos:
-  - PyAutoBrain: feature/shift-reliability-p4a-expected-effects
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

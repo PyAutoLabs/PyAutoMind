@@ -213,7 +213,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix chosen on PyAutoBrain#798 (R7)
 - Phase 3c: DONE → `complete/2026/12/shift-reliability-ral-worker-agent.md` (PyAutoBrain#814) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
-  Phase 4a: PR-OPEN → PyAutoBrain#818 (issue #816), `active/shift_reliability_p4a_drafted_expected_effects.md`;
+  Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
 ## Log
@@ -328,3 +328,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   appended, human-/prm so left out of the count). Phase 1a is fully done.
   #817's PR body carried #818's text (`Closes #816`), so the merge
   auto-closed #816; it was reopened at close-out — p4a stays open in #818.
+- 2026-12-07 — phase 4a MERGED via human /prm ("Merge 818"; PyAutoBrain#818,
+  d3567da55e, ci-verdict GREEN; issue PyAutoBrain#816 closed) and closed out
+  (`complete/2026/12/shift-reliability-p4a-expected-effects.md`; Mind half
+  `batches/AGENTS.md` already on main as 6d4c60f89; Consequence judge, no
+  shadow row). p4b's `Blocked-by:` removed; p4b starts now (R9).
