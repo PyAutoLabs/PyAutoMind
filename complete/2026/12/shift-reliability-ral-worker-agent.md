@@ -1,3 +1,20 @@
+Shift reliability phase 3c: shift workers get keychain's ssh agent socket; the RAL probe tests the worker env. Merged 2026-12-07 as PyAutoBrain#814 (73e4e84923) via human /prm after a GREEN ci-verdict; issue PyAutoBrain#811 closed.
+
+What shipped:
+- `agents/conductors/batch/_ssh_agent.py` (new): resolves the live agent socket named by keychain's `~/.keychain/<host>-sh` file; a stale or non-socket path is omitted.
+- `_orchestrator.py`: `shift_env` / `worker_env` carry that socket as `SSH_AUTH_SOCK`, so watcher-started workers and daemon spares can reach the agent holding the passphrase-protected key.
+- `_ral.py`: the RAL probe runs ssh with the worker's environment (dropping the caller's `SSH_AUTH_SOCK` when keychain names no live socket) and its detail says keychain has not been unlocked since boot.
+- `agents/conductors/batch/AGENTS.md` updated; tests `tests/test_ssh_agent_socket.py`, `tests/test_shift_env_settings.py`.
+
+Gates at PR-open: `pytest tests/ -q` 3390 passed, 1 skipped; CI green. The PR description was mistakenly carried over from #813 (it says "Closes #810"); the commit and files are this task's, and #811 was closed by the commit.
+
+Remaining (not code in this task):
+- Human, option 4: add `BatchMode yes`, `KbdInteractiveAuthentication no`, `PasswordAuthentication no` to the `jump_finan` Host block of `~/.ssh/config`.
+- Boot limit: workers fail until an interactive terminal unlocks keychain after boot; the probe now warns about it.
+- A real watcher-started worker transcript reaching RAL is still to be captured at the next shift that grants `ral`. PyAutoBrain#798 stays open for the human.
+
+## Original prompt
+
 # Shift reliability 3c: shift workers get keychain's ssh agent socket; the RAL probe tests the worker env
 
 Type: feature
