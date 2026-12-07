@@ -200,7 +200,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 1a: DONE → `complete/2026/12/filed-rows-hold-nothing.md` (PyAutoBrain#797);
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
   follow-up DONE → `complete/2026/12/shift-reliability-p1a-filing-text.md` (PyAutoBrain#812);
-  remainder `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_remainder.md`
+  remainder PR-OPEN → `active/shift_reliability_p1a_brain_filing_text_remainder.md` (PyAutoBrain#815, PR #817)
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
 - Phase 1d: DONE → `complete/2026/12/shift-reliability-p1d-fresh-brief.md` (PyAutoBrain#804)
@@ -315,3 +315,6 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   option 4) and checking `CLAUDECODE` in a plain terminal (p2b follow-up).
   The ssh lines were found placed after `Host ssh.github.com`; the human was
   asked to move them under `Host jump_finan`.
+- 2026-12-07 — p1a remainder PR-OPEN: PyAutoBrain#817 (issue #815); witness
+  grep hits all three skills, `pytest tests/` 3397 passed, Heart dev-ship
+  GREEN. Stops at PR-open for human /prm.

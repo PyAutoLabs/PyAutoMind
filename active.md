@@ -160,7 +160,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/815
 - issued: 2026-12-07
 - session: claude-code local (Opus 5.5 bounded dev worker)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/817
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1a-remainder
 - prompt: active/shift_reliability_p1a_brain_filing_text_remainder.md
 - epic: shift-reliability (phase 1a remainder)
