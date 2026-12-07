@@ -11,7 +11,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) is next
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) has PRs open awaiting the human's /prm (PyAutoBrain#826, PyAutoMind#624; issue PyAutoBrain#825); next after that: phase 2 (registry and naming), no prompt filed yet. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
 Filed: 2026-12-07
 Epic: physiology-life
 Consequence: judge
