@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: normal
 Status: draft
 Filed: 2026-12-03
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1828
+Issued: 2026-12-07
 Consequence: judge
 Witness: the key is absent from the next `main` run's `cli_noise.json` (Heart's `performance.noise` block, with the repo read and not over the published cut); the PR's own CI leg's `cli_noise.json` is the proof
 Review-minutes: 9

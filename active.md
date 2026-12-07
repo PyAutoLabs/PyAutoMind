@@ -196,3 +196,15 @@
   - PyAutoBrain: feature/shift-reliability-ral-worker-agent
 - conflict-override: shift-reliability-p1a-filing-text, shift-reliability-p2b-force-flag (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
 - tier: effective level: supervised; merge mode: human /prm
+
+## fork-safe-test-pools
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1828
+- issued: 2026-12-07
+- session: claude-code local (desktop Code tab, Opus 5.5), launched --auto by the human
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/fork-safe-test-pools
+- repos:
+  - PyAutoFit: feature/fork-safe-test-pools
+- prompt: active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md
+- tier: supervised — merge mode: human /prm
+- heart-ack: none (Heart YELLOW at the door: PyAutoPulse, autolens_inference, autolens_workspace_developer; none on PyAutoFit)
