@@ -9,7 +9,7 @@ Themes:
 Difficulty: medium
 Autonomy: human-required
 Priority: normal
-Status: draft
+Status: active
 Consequence: judge
 Gate: the human's doctrine edit — AUTONOMY.md (~446, leg 4 "does not get to write its own licence") and Mind `batches/AGENTS.md` (~150) must say whether and how a drafted expected-effects line may exist before any dev starts
 Gate-cleared: 2026-12-07 — R8 (epic ledger)
@@ -18,6 +18,7 @@ Review-minutes: 10
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-07
 Epic: shift-reliability
 Phase: 4a
 
