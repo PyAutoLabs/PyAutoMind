@@ -11,8 +11,9 @@ Themes:
 Difficulty: medium
 Autonomy: human-required
 Priority: high
-Status: draft
+Status: issued (PyAutoBrain#825)
 Filed: 2026-12-07
+Issued: 2026-12-07
 Epic: physiology-life
 Phase: 1
 Consequence: judge

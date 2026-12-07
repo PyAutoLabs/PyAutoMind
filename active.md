@@ -144,3 +144,20 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
+## physiology-life-p1
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/825
+- issued: 2026-12-07
+- session: claude-code local (desktop Code tab), session 6bfa335c-4e28-4a9a-9855-fb764194c730
+- status: library-dev
+- prompt: active/physiology_life_p1_doctrine_and_names.md
+- worktree: ~/Code/PyAutoLabs-wt/physiology-life-p1
+- repos:
+  - PyAutoBrain: feature/physiology-life-p1
+  - PyAutoMind: feature/physiology-life-p1
+- tier: judge — merge mode: human /prm (effective level human-required)
+- heart-red-override:
+    live human, 2026-12-07, this session: asked "Override Heart RED for the physiology-life phase 1 task and continue to its plan?" and answered "Override for phase 1". Development only; merge stays a separate /prm.
+    RED reasons at the door: release validation FAILED (stage integrate); PyAutoHeart/workflows/Release Integrate: failure; PyAutoHeart: failure; Release readiness: release validation FAILED (stage integrate); autolens: red; Release validation: NOT release_ready — v2026.12.7.1.dev91701 profile=release (2026-12-07T11:05:20+00:00); validation_report/stages/integrate: fail; autolens_inference: red; autolens_workspace_developer: red; Worktree drift: 0 orphan / 0 missing / 2 dirty
+- summary: |
+    Phase 1 of epic physiology-life: Life (master orchestrator) doctrine in AUTONOMY.md, the physiology layer in ORGANISM.md, name collisions removed, doctrine tests, brief schema doc. Prose and tests only. Plan approved by the human 2026-12-07.

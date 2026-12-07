@@ -202,7 +202,7 @@ Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
    tick (today it is only in a session memory). Rename the Feature Agent's "Growth Agent"
    tagline. Refresh the stale state lines in `autonomous_orchestrators_epic.md` (phase 14
    row) and `epics.md` ("4c IN PROGRESS"). Prompt:
-   `draft/feature/pyautobrain/physiology_life_p1_doctrine_and_names.md`.
+   `active/physiology_life_p1_doctrine_and_names.md` (PyAutoBrain#825, started 2026-12-07).
    *Consequence:* judge. *Lane:* any.
 2. **Registry and naming everywhere, no behaviour change.** `physiology.yaml`, the sync
    script, the router roster, the board directory, the dashboard labels, the Read the Docs
