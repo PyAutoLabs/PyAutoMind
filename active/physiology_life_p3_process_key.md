@@ -11,8 +11,9 @@ Themes:
 Difficulty: large
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: issued (PyAutoBrain#829)
 Filed: 2026-12-07
+Issued: 2026-12-07
 Epic: physiology-life
 Phase: 3
 Consequence: judge
@@ -54,9 +55,11 @@ contract" and "Risks" (phase 3 destabilising the tick) first.
    `config/physiology.yaml`). Absent, it is derived exactly as phase 1 ruled. A
    `process: homeostasis` brief with no `maintenance:` block, or the reverse, is a brief
    error. `batch brief --new` writes the line.
-2. **Tags.** `process` on every event `_events.py` writes (bump `SCHEMA`, readers tolerate
-   both), in `counters.json`, and on each digest section heading or its first line. Tagging
-   only: no pick, cap, merge or close decision changes.
+2. **Tags.** `process` on every event `_events.py` writes, as an optional field of schema 1
+   (no `SCHEMA` bump: `test_orchestrator_events.py` pins `v == 1`, and the suites must pass
+   unchanged), in `counters.json`, and one `Process:` line under the digest heading (one
+   process per shift until phase 6). Tagging only: no pick, cap, merge or close decision
+   changes.
 3. **The two process modules behind one contract.** A small package (for example
    `agents/physiology/`, never a bare `life` identifier) with one module per live process.
    Each answers the contract questions: where candidates come from, what it admits and may

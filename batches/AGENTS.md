@@ -212,6 +212,7 @@ only while a brief is open (`policy/shift_watcher.md`).
     - packets: 2
     - partition: ral
     - cpu-hours: 64
+  - process: growth                  # optional: growth | homeostasis — a tag; derived when absent (below)
   - maintenance:                     # optional: makes this a maintenance shift (below)
     - sources: census, monitoring, release, hygiene, timing, noise   # the default: all six
     - cap: glance 5, judge 3         # per tier (notify | glance | judge); defaults notify 5, glance 5, judge 3
@@ -240,11 +241,17 @@ A maintenance brief must also have a goal that starts `maintenance:` (the
 writer puts `maintenance: board findings …`); the digest reads it. Full behaviour: `PyAutoBrain/agents/conductors/batch/AGENTS.md`
 "The maintenance brief".
 
-**Which process a brief runs.** A `process` key naming the Physiology process
-arrives in phase 3 of the physiology-life epic
-(`draft/feature/pyautobrain/physiology_life_epic.md`). Until then a brief with
-a `maintenance:` block is Homeostasis (maintenance orchestrator), and any other
-brief is Growth (dev orchestrator).
+**Which process a brief runs.** The optional `process:` key (physiology-life
+epic phase 3, PyAutoBrain#829) names the Physiology process the shift runs as:
+`growth` or `homeostasis`, the live processes in PyAutoBrain's
+`config/physiology.yaml`. Without it, a brief with a `maintenance:` block is
+Homeostasis (maintenance orchestrator) and any other brief is Growth (dev
+orchestrator). `brief --check` refuses a value that is not a live process, and
+one the brief's shape contradicts (`homeostasis` without a `maintenance:` block,
+`growth` with one). `batch brief --new` writes `process: growth` and
+`--new --maintenance` writes `process: homeostasis`. It is a tag only: the
+watcher stamps it on every event in `events.jsonl`, in `counters.json` and on
+the digest's first line (`Process: …`), and no pick, cap or merge reads it.
 
 **Goals come from [`goals.md`](../goals.md)** (PyAutoMind#565). `pyauto-brain
 batch brief --new <slot> --review-at <ISO>` writes a skeleton brief whose
