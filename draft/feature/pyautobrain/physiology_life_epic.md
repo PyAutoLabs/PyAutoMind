@@ -11,7 +11,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); phase 2 (registry and naming everywhere) COMPLETE 2026-12-07 (PyAutoBrain#828 + PyAutoMind#625, issue PyAutoBrain#827; record `complete/2026/12/physiology-life-p2.md`); phase 3 (the process key and the two process modules) COMPLETE 2026-12-07 (PyAutoBrain#830 + PyAutoMind#626, issue PyAutoBrain#829; record `complete/2026/12/physiology-life-p3.md`), built in a cloud session under the human's Heart RED override and merged on the human's /prm; next: phase 4 (reflexes, report-only), no prompt yet. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); phase 2 (registry and naming everywhere) COMPLETE 2026-12-07 (PyAutoBrain#828 + PyAutoMind#625, issue PyAutoBrain#827; record `complete/2026/12/physiology-life-p2.md`); phase 3 (the process key and the two process modules) COMPLETE 2026-12-07 (PyAutoBrain#830 + PyAutoMind#626, issue PyAutoBrain#829; record `complete/2026/12/physiology-life-p3.md`), built in a cloud session under the human's Heart RED override and merged on the human's /prm; next: phase 4 (reflexes, report-only), issued 2026-12-07 (PyAutoBrain#831; prompt `active/physiology_life_p4_reflexes.md`), built in a cloud session under the human's Heart RED override. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
 Filed: 2026-12-07
 Epic: physiology-life
 Consequence: judge
@@ -214,7 +214,8 @@ Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
    record `complete/2026/12/physiology-life-p3.md`).
    *Consequence:* judge. *Lane:* local-dev.
 4. **Reflexes, report-only.** Detectors, `anomaly` events, the outside liveness check, a
-   digest section. Nothing acts. *Witness:* the epic header's phase 4 clause.
+   digest section. Nothing acts. *Witness:* the epic header's phase 4 clause. Prompt:
+   `active/physiology_life_p4_reflexes.md` — **ISSUED 2026-12-07** (PyAutoBrain#831).
    *Consequence:* glance. *Lane:* local-dev.
 5. **Attention.** The session template, the repair-op allowlist, `interventions.jsonl`,
    keyed bug drafts, the Interventions table, the look before an early close. *Witness:*
