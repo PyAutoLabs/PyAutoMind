@@ -189,7 +189,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 
 - Phase 1a: DONE → `complete/2026/12/filed-rows-hold-nothing.md` (PyAutoBrain#797);
   DONE → `complete/2026/12/mind-filed-rows-no-branch-marker.md` (PyAutoMind#622);
-  follow-up PR OPEN → `active/shift_reliability_p1a_brain_filing_text_marker.md` (PyAutoBrain#809, PR #812; awaiting /prm)
+  follow-up DONE → `complete/2026/12/shift-reliability-p1a-filing-text.md` (PyAutoBrain#812);
+  remainder `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_remainder.md`
 - Phase 1b: DONE → `complete/2026/12/shift-reliability-p1b-queue-coverage.md` (PyAutoBrain#800)
 - Phase 1c: DONE → `complete/2026/12/shift-reliability-p1c-host-lanes.md` (PyAutoBrain#802)
 - Phase 1d: DONE → `complete/2026/12/shift-reliability-p1d-fresh-brief.md` (PyAutoBrain#804)
@@ -272,3 +273,10 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - 2026-12-07 — phase 3c PR open: PyAutoBrain#814 (issue #811); 3390 tests
   pass; awaiting human /prm. Option 4 (`~/.ssh/config`) is still the
   human's step.
+- 2026-12-07 — p1a Brain text follow-up MERGED via human /prm
+  (PyAutoBrain#812, 97e259aca3; issue PyAutoBrain#809 closed) and closed out
+  (`complete/2026/12/shift-reliability-p1a-filing-text.md`; glance shadow
+  row appended, human-/prm so left out of the count). Two prompt edits the
+  approved plan left out (start_dev_for_user.md step 6 pointer; the "marker
+  replaced" text in start_library / start_workspace) are re-filed as
+  `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_remainder.md`.

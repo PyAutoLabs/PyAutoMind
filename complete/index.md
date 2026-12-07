@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2581 records across 12 buckets.
+2582 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -174,6 +174,7 @@ markers; everything below GENERATED is rebuilt.
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [shift-reliability-p1a-filing-text](2026/12/shift-reliability-p1a-filing-text.md)
 - [shift-reliability-p1b-queue-coverage](2026/12/shift-reliability-p1b-queue-coverage.md)
 - [shift-reliability-p1c-host-lanes](2026/12/shift-reliability-p1c-host-lanes.md)
 - [shift-reliability-p1d-fresh-brief](2026/12/shift-reliability-p1d-fresh-brief.md)

@@ -1,3 +1,14 @@
+Shift reliability phase 1a, Brain text follow-up. Merged 2026-12-07 as PyAutoBrain#812 (97e259aca3) via human /prm; issue PyAutoBrain#809 closed.
+
+What shipped:
+- `skills/community/community.md` (Boundary, "No new state") and `skills/start_dev_for_user/reference.md` (step 4, partial entry) each gain one sentence pointing a filed-but-not-started `active.md` row at Mind REFERENCE.md → "Filed, not started (`status: filed`)": block-list `repos:` with the `(no branch …)` marker. Linked, not copied. Text only; the reader half shipped as PyAutoBrain#797.
+
+Gates at PR-open: witness `grep -n "no branch"` hits both files; `pytest tests/` 3381 passed, 1 skipped; Heart dev-ship GREEN; CI pytest 3.12 + 3.13 green. No independent review leg recorded.
+
+Remaining scope (not shipped; the approved plan left these two prompt edits out): a third pointer in `skills/start_dev_for_user/start_dev_for_user.md` step 6, and the "claim line replaces that repo's `(no branch …)` marker line" text in the `start_library` and `start_workspace` skills. Re-filed as `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_remainder.md`.
+
+## Original prompt
+
 # Shift reliability 1a follow-up (Brain): community filing text cites the filed-row form
 
 Type: feature
