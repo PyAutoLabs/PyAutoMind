@@ -1642,7 +1642,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md">Maintenance: [noise] DeprecationWarning from multiprocessing.popen_fork (PyAutoFit, third-party, 652 re</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1828">issue #1828</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md">Maintenance: [noise] DeprecationWarning from multiprocessing.popen_fork (PyAutoFit, third-party, 652 re</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1828">issue #1828</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1829">PyAutoFit#1829</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md
@@ -3716,6 +3716,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1829](https://github.com/PyAutoLabs/PyAutoFit/pull/1829) — `active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`

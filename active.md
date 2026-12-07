@@ -205,10 +205,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1828
 - issued: 2026-12-07
 - session: claude-code local (desktop Code tab, Opus 5.5), launched --auto by the human
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/fork-safe-test-pools
 - repos:
   - PyAutoFit: feature/fork-safe-test-pools
 - prompt: active/maint_noise_pyautofit_deprecationwarning_multiprocessing_popen_for.md
 - tier: supervised — merge mode: human /prm
 - heart-ack: none (Heart YELLOW at the door: PyAutoPulse, autolens_inference, autolens_workspace_developer; none on PyAutoFit)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1829
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1829
+- note: gate: full suite 4440 passed, 0 fork-after-JAX warnings (120 before); targeted smoke PASS (import check); independent Opus review CLEAN after 2 fix rounds; Heart dev GREEN. Workspace impact: none (test-only).
+- next: human /prm PyAutoLabs/PyAutoFit#1829
