@@ -11,7 +11,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); next: phase 2 (registry and naming everywhere), no prompt filed yet. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); next: phase 2 (registry and naming everywhere), prompt `draft/feature/pyautobrain/physiology_life_p2_registry_and_naming.md`, handed to a mobile Opus session 2026-12-07. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
 Filed: 2026-12-07
 Epic: physiology-life
 Consequence: judge
@@ -207,7 +207,8 @@ Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
 2. **Registry and naming everywhere, no behaviour change.** `physiology.yaml`, the sync
    script, the router roster, the board directory, the dashboard labels, the Read the Docs
    pages. *Witness:* `--check` is clean; the board fixture lists the processes with their
-   descriptive names. *Consequence:* glance. *Lane:* any.
+   descriptive names. Prompt:
+   `draft/feature/pyautobrain/physiology_life_p2_registry_and_naming.md`. *Consequence:* glance. *Lane:* any.
 3. **The process key and the two process modules.** *Witness:* the epic header's phase 3
    clause. *Consequence:* judge. *Lane:* local-dev.
 4. **Reflexes, report-only.** Detectors, `anomaly` events, the outside liveness check, a
