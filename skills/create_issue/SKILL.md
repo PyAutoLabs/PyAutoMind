@@ -128,11 +128,11 @@ Build the body in this structure, then create it (present for review first):
 </details>
 ```
 
+Body goes in a fresh `mktemp` file, never a fixed scratch name (PyAutoBrain#819).
+
 ```bash
-gh issue create --repo <owner/repo> --title "<title>" --body "$(cat <<'ISSUE_EOF'
-<body content>
-ISSUE_EOF
-)"
+body=$(mktemp --suffix=.md)   # parallel sessions share the scratchpad; re-read before use
+gh issue create --repo <owner/repo> --title "<title>" --body-file "$body"
 ```
 
 ### 4. Register the task in active.md (Mind)
