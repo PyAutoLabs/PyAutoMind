@@ -10,8 +10,9 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: issued (PyAutoBrain#827)
 Filed: 2026-12-07
+Issued: 2026-12-07
 Epic: physiology-life
 Phase: 2
 Consequence: glance
