@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 315 |
+| [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1054,12 +1054,20 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — ledger: <code>draft/feature/pyautobrain/physiology_life_epic.md</code> — FILED 2026-12-07; human rulings recorded in the ledger (name Life; reflexes + attention, no long-lived session; one multi-process…</summary>
 
 ```
 Continue the 'Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a `process` key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention' epic. Its canonical state lives in draft/feature/pyautobrain/physiology_life_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. The human confirmed 2026-12-07 that "testing" meant Homeostasis: four processes and Life, no fifth. Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_p3_process_key.md">Physiology and Life phase 3: the process key, and Growth and Homeostasis…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/physiology_life_p3_process_key.md
 ```
 
 </details>
@@ -1772,7 +1780,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · local-dev 28 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3585,7 +3593,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-54 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+55 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3602,6 +3610,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md — unknown theme keyword(s): euclid, catalogue`
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautobrain/physiology_life_epic.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_p3_process_key.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md — unknown theme keyword(s): colab`
 - `draft/feature/pyautohands/release_fires_visualization_dispatch.md — unknown theme keyword(s): infrastructure`
 - `draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md — unknown theme keyword(s): source-reconstruction`
