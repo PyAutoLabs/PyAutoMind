@@ -128,11 +128,10 @@ Build the body in this structure, then create it (present for review first):
 </details>
 ```
 
-Body goes in a fresh `mktemp` file, never a fixed scratch name (parallel
-sessions share the scratchpad; PyAutoBrain#819); re-read it before creating.
+Body goes in a fresh `mktemp` file, never a fixed scratch name (PyAutoBrain#819).
 
 ```bash
-body=$(mktemp --suffix=.md)   # then write the assembled body into "$body"
+body=$(mktemp --suffix=.md)   # parallel sessions share the scratchpad; re-read before use
 gh issue create --repo <owner/repo> --title "<title>" --body-file "$body"
 ```
 
