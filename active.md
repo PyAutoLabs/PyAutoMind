@@ -144,3 +144,16 @@
 - note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
+
+## shift-reliability-p1a-remainder
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/815
+- issued: 2026-12-07
+- session: claude-code local (Opus 5.5 bounded dev worker)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p1a-remainder
+- prompt: active/shift_reliability_p1a_brain_filing_text_remainder.md
+- epic: shift-reliability (phase 1a remainder)
+- tier: safe — merge mode: auto-merge on green if the Witness passes (this run stops at PR-open; human /prm)
+- conflict-override: shift-reliability-p4a-expected-effects (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p1a-remainder
