@@ -12,6 +12,7 @@ Priority: normal
 Status: draft
 Consequence: judge
 Gate: the human's doctrine edit — AUTONOMY.md (~446, leg 4 "does not get to write its own licence") and Mind `batches/AGENTS.md` (~150) must say whether and how a drafted expected-effects line may exist before any dev starts
+Gate-cleared: 2026-12-07 — R8 (epic ledger)
 Witness: `pytest tests/` in PyAutoBrain with new cases — `batch brief --new` writes a drafted `expected-effects:` line carrying a draft marker for each planned member that merges into a library, and none for workspace-only members; the leg-4 matcher refuses a member whose line still carries the draft marker and accepts it once the marker is removed by the human's confirmation
 Review-minutes: 10
 Unattended: ready

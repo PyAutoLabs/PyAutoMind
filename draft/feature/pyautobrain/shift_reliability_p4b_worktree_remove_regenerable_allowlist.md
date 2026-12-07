@@ -12,6 +12,7 @@ Priority: normal
 Status: draft
 Consequence: judge
 Gate: the human rules which paths count as regenerable (simulated datasets, test-mode output, others) before any dev starts
+Gate-cleared: 2026-12-07 — R9 (epic ledger)
 Witness: `pytest tests/` in PyAutoBrain with new cases — on a fixture worktree, `worktree_remove` removes untracked or ignored files matching the ruled allowlist, and refuses (naming the paths) when any untracked or ignored file outside the allowlist would be deleted; close-out templates cite the allowlist instead of asking the worker to judge
 Review-minutes: 5
 Unattended: ready

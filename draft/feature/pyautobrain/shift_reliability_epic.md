@@ -184,6 +184,16 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   `jump_finan` Host block in `~/.ssh/config` themselves; (5) `_ral.probe`
   tests the worker env, staying a warning. No dotfile/SSH-config edit by
   agents; no passphrase-less key.
+- **R8 (p4a drafted expected-effects), 2026-12-07 (human, in chat):** "4a
+  yes it may do that". `batch brief --new` may write a drafted
+  `expected-effects:` line carrying a draft marker; leg 4 refuses a line
+  that still carries the marker; the human confirms by removing the
+  marker. Clears p4a's Gate.
+- **R9 (p4b regenerable allowlist), 2026-12-07 (human, in chat):** "4b
+  yeah delete them they are safe". Simulated datasets and test-mode output
+  in a task worktree count as regenerable; `worktree_remove` may delete
+  untracked/ignored files matching that allowlist and refuses (naming the
+  paths) for anything else. Clears p4b's Gate; 4b runs after 4a merges.
 
 ## Members
 
@@ -298,3 +308,10 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   until an interactive terminal unlocks keychain); a real watcher-started
   worker transcript at the next shift granting `ral`. PyAutoBrain#798 left
   open for the human.
+- 2026-12-07 — human rulings R8 (p4a) and R9 (p4b) recorded; `Gate-cleared:`
+  lines added to both prompts. p4a starts now from chat (approved "4a yes");
+  p4b runs after p4a merges.
+- 2026-12-07 — the human reports adding the `jump_finan` ssh options (R7
+  option 4) and checking `CLAUDECODE` in a plain terminal (p2b follow-up).
+  The ssh lines were found placed after `Host ssh.github.com`; the human was
+  asked to move them under `Host jump_finan`.
