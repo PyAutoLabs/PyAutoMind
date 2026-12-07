@@ -1657,7 +1657,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p4_reflexes.md">Physiology and Life phase 4: Life's reflexes, report-only</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/831">issue #831</a> — issued 2026-12-07 — in-progress</summary>
+<details><summary>📋 <a href="active/physiology_life_p4_reflexes.md">Physiology and Life phase 4: Life's reflexes, report-only</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/831">issue #831</a> — issued 2026-12-07 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/832">PyAutoBrain#832</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p4_reflexes.md
