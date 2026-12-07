@@ -1682,7 +1682,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p1a_brain_filing_text_remainder.md">Shift reliability 1a follow-up, remainder (Brain): the last two filed-row text edits</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/815">issue #815</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p1a_brain_filing_text_remainder.md">Shift reliability 1a follow-up, remainder (Brain): the last two filed-row text edits</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/815">issue #815</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/817">PyAutoBrain#817</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p1a_brain_filing_text_remainder.md
