@@ -149,8 +149,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/823
 - issued: 2026-12-07
 - session: Claude Code (Opus sub-agent of a chat session; ID unavailable)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p4b-prm-wording
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/824
 - prompt: active/shift_reliability_p4b_prm_closeout_wording.md
 - repos:
   - PyAutoBrain: feature/shift-reliability-p4b-prm-wording

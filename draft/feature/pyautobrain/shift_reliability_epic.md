@@ -220,7 +220,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
   Phase 4b: DONE → `complete/2026/12/shift-reliability-p4b-regenerable.md` (PyAutoBrain#822) (R9 + R9a);
-  follow-up ISSUED → `active/shift_reliability_p4b_prm_closeout_wording.md` (PyAutoBrain#823, glance)
+  follow-up PR-OPEN → `active/shift_reliability_p4b_prm_closeout_wording.md` (PyAutoBrain#823, PR PyAutoBrain#824, glance; human /prm)
 
 ## Log
 
