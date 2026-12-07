@@ -9,7 +9,7 @@ Themes:
 Difficulty: small
 Autonomy: human-required
 Priority: normal
-Status: draft
+Status: active
 Consequence: judge
 Gate: the human rules which paths count as regenerable (simulated datasets, test-mode output, others) before any dev starts
 Gate-cleared: 2026-12-07 — R9 (epic ledger)
@@ -18,6 +18,7 @@ Review-minutes: 5
 Unattended: ready
 Lane: local-dev
 Filed: 2026-12-06
+Issued: 2026-12-07
 Epic: shift-reliability
 Phase: 4b
 

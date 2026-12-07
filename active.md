@@ -1,4 +1,15 @@
 
+## shift-reliability-p4b-regenerable
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/821
+- issued: 2026-12-07
+- session: claude-code (Opus 5.5 sub-agent; session ID unavailable)
+- status: library-dev
+- prompt: active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md
+- worktree: ~/Code/PyAutoLabs-wt/shift-reliability-p4b-regenerable
+- conflict-override: pr-body-cross-task-guard (human 2026-12-07: no file overlap)
+- repos:
+  - PyAutoBrain: feature/shift-reliability-p4b-regenerable
+
 ## pr-body-cross-task-guard
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
 - issued: 2026-12-07

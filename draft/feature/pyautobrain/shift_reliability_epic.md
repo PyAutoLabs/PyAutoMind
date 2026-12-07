@@ -214,7 +214,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 3c: DONE → `complete/2026/12/shift-reliability-ral-worker-agent.md` (PyAutoBrain#814) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
-  `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
+  Phase 4b: ACTIVE → PyAutoBrain#821, `active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
 ## Log
 
