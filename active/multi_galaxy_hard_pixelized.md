@@ -65,3 +65,21 @@ Delivery
 ## Notes
 
 - 2026-12-07: multi-galaxy-hard-n40 closed. Its Mind row is now the record complete/2026/12/multi-galaxy-hard-n40.md, and its inference PR is autolens_inference#78 (merged, 854e6f28). Read those where the request above says "the Mind row" and "autolens_inference branch feature/multi-galaxy-hard-n40". Nautilus does not scale to high N (human ruling 2026-12-07): at N=40 no Nautilus run recovered the truth.
+
+## Scope extension (human, 2026-12-07): hybrid nested sampling
+
+> The downloads folder has an improved method called hybrid nested sampling, give me a prompt to describe it
+> to me and how it improves things, implement it and then get these runs going on RAL
+
+- Source: `Downloads/hybrid_nested_sampling.ipynb` (the colleague's sibling of the Galilean notebook).
+  Galilean trajectories, polar ρ-slice moves and a gradient-fitted ellipsoid, mixed per iteration by a
+  decorrelation-budget controller. Each move is exact. Explainer:
+  `Science/scratch/hybrid_ns_2026-12-07/README.md`.
+- Implementation: `_hybrid_kernel.py` plus a `HybridNS` search in `Science/development/galilean_ns`. Like
+  `_gmc_kernel.py`, it stays uncommitted until the colleague agrees. Latent (Gaussianised) sample space, and
+  chunked vmap for the dense pixelized likelihood. Only result summaries are committed, to autolens_inference.
+- Decisions (human, 2026-12-07):
+  1. Submit an N=40 MGE hybrid run now: it validates against the reference log Z ≈ 26,137 and compares cost
+     with GalileanNS's 11.6 h. The Delaunay and rectangular hybrid runs go to RAL only after the
+     small-step gradient probe shows usable gradients.
+  2. On the pixelized cells, hybrid NS **replaces** the planned GalileanNS runs.
