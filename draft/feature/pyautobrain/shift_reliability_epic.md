@@ -14,7 +14,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: all phases shipped 2026-12-07; remaining: `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md` (glance follow-up) and the human's checks (p2b `CLAUDECODE`, R7 option-4 ssh lines under `Host jump_finan`); campaign map — this file is never issued itself; the human closes the epic
+Status: all phases shipped 2026-12-07; remaining: `active/shift_reliability_p4b_prm_closeout_wording.md` (glance follow-up, PyAutoBrain#823) and the human's checks (p2b `CLAUDECODE`, R7 option-4 ssh lines under `Host jump_finan`); campaign map — this file is never issued itself; the human closes the epic
 Consequence: judge
 Witness: phase 1 — a replay of the 2026-12-06-pm brief (two branchless `status: filed` rows, queue #1 judge-tier, wsl-data epics on the laptop) under `pyauto-brain batch brief --check` reports no repo held by a branchless `status: filed` row, names queue #1 in `tasks:` (or gives its exclusion), gives every queue.md entry a fate line, and includes `wsl-data`; phase 2 — the watcher picks up a brief pushed to origin/main while the shared Mind checkout is dirty and behind; phase 3 — the local navigator staleness check (regenerate, then `git diff --exit-code` on `llms-full.txt` + `workspace_index.json`) is clean in a temp autolens_workspace checkout, and the RAL auth failure has a written diagnosis with a reproduction transcript; phase 4 — no Heart `open-pr` reason is caused by release Colab-bump PRs (other launch-RED causes are out of scope, see Boundaries)
 Review-minutes: 30
@@ -220,7 +220,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
   Phase 4b: DONE → `complete/2026/12/shift-reliability-p4b-regenerable.md` (PyAutoBrain#822) (R9 + R9a);
-  follow-up filed → `draft/feature/pyautobrain/shift_reliability_p4b_prm_closeout_wording.md` (glance)
+  follow-up ISSUED → `active/shift_reliability_p4b_prm_closeout_wording.md` (PyAutoBrain#823, glance)
 
 ## Log
 

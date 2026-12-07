@@ -9,13 +9,14 @@ Themes:
 Difficulty: trivial
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
 Consequence: glance
 Witness: `grep -n "worktree_regenerable" skills/prm/closeout.md skills/prm/reference.md` hits both files, and neither step 5 still tells the worker to "look before you remove, and ask once if anything real is there"
 Review-minutes: 5
 Unattended: ready
 Lane: any
 Filed: 2026-12-07
+Issued: 2026-12-07
 Epic: shift-reliability
 Phase: 4b-follow-up
 
