@@ -128,7 +128,7 @@ epic, never picked standalone.
 - title: Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a `process` key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention
 - ledger: draft/feature/pyautobrain/physiology_life_epic.md
 - status: FILED 2026-12-07; human rulings recorded in the ledger (name Life; reflexes + attention, no long-lived session; one multi-process brief; mid-shift organ fixes propose-only); phase 1 doctrine and names PR-OPEN 2026-12-07 (PyAutoBrain#826, PyAutoMind#624), awaiting /prm; next: phase 2 registry and naming
-- notes: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. One question is open for the human in the ledger (is "testing" a new process, proposed name Immunity?). Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
+- notes: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. The human confirmed 2026-12-07 that "testing" meant Homeostasis: four processes and Life, no fifth. Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
 
 ## autonomous-orchestrators
 - title: Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended `glance` merges under guards; drafts-only goal decomposition

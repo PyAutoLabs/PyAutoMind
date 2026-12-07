@@ -64,7 +64,7 @@ the master's job.
 - **The only roster is the router.** `bin/pyauto-brain` holds `CONDUCTOR_ORDER`,
   `FACULTY_ORDER` and `SURFACE_ORDER`; the board's directory is built from them
   ("never a second hand-written roster").
-- **Nothing called a testing orchestrator exists** in Brain or Mind (see Open question).
+- **Nothing called a testing orchestrator exists** in Brain or Mind; the human meant Homeostasis (ruling below).
 
 ## Human decisions (2026-12-07)
 
@@ -96,13 +96,13 @@ Standing from 2026-11-28: always show the descriptive name beside the physiology
 Physiology is cut out; arrange the code so that cut is cheap (the Brain keeps the rules,
 Physiology keeps the loops).
 
-## Open question for the human
+## "Testing" is Homeostasis (human, 2026-12-07)
 
-The request named "growth, testing" as example orchestrators. No testing orchestrator
-exists. Either it means Homeostasis, or it is a new process for verification campaigns and
-parity gates (autonomous-orchestrators phase 7a/7b); the proposed name for that is
-**Immunity (testing orchestrator)**. Phase 2 registers it as `proposed` only if the human
-says it is a new process.
+The request named "growth, testing" as example orchestrators. The human confirmed that
+"testing" meant Homeostasis (maintenance orchestrator). There is no fifth process and no
+Immunity; the verification campaigns and parity gates (autonomous-orchestrators phase
+7a) stay inside Homeostasis, as that epic already places them. The registry in phase 2
+lists four processes and Life.
 
 ## Design
 
