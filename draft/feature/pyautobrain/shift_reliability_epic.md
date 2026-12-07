@@ -165,6 +165,25 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   release closes its own previous `Colab URL bump` PRs and never merges them;
   the witness is a Hands/Heart unit test, not a real release; the worker no
   longer chooses a route.
+- **R5 (p3a doctrine), 2026-12-07 (human, in chat):** "Approve, then /prm".
+  The `AUTONOMY.md` ruling (a) extension in PyAutoBrain#808 (one navigator
+  regeneration push; resolve conflicts touching only `llms-full.txt` /
+  `workspace_index.json`) is approved; merged.
+- **R6 (p2b marker), 2026-12-07 (human, in chat):** "Both markers".
+  `worktree.sh` refuses `PYAUTO_WT_FORCE=1` when `CLAUDECODE` (set by Claude
+  Code in chat sessions and sub-agents; checked present in a desktop chat
+  session 2026-12-07) OR `PYAUTO_AGENT_SESSION` is set, beside the existing
+  `PYAUTO_SHIFT_WORKER` refusal. Brain ships a snippet + install note for
+  `PYAUTO_AGENT_SESSION` (for Codex); the human installs it; agents never
+  edit `~/.claude`.
+- **R7 (RAL fix, PyAutoBrain#798), 2026-12-07 (human, in chat):** "options
+  1 + 4 + 5". (1) Brain reads keychain's agent socket (e.g.
+  `~/.keychain/$HOSTNAME-sh`) at tick time and passes `SSH_AUTH_SOCK` to
+  workers via `shift_env`; (4) the human adds `BatchMode yes` /
+  `KbdInteractiveAuthentication no` / `PasswordAuthentication no` to the
+  `jump_finan` Host block in `~/.ssh/config` themselves; (5) `_ral.probe`
+  tests the worker env, staying a warning. No dotfile/SSH-config edit by
+  agents; no passphrase-less key.
 
 ## Members
 
@@ -178,8 +197,8 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 2: DONE → `complete/2026/12/shift-reliability-p2-watcher-origin.md` (PyAutoBrain#806);
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 2: COMPLETE (Brain #806, Heart #396)
-- Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate: the marker mechanism)
-- Phase 3a: PR-OPEN → `active/shift_reliability_p3a_navigator_regeneration.md` (PyAutoBrain#807, PR #808)
+- Phase 2b: `draft/feature/pyautobrain/shift_reliability_p2b_force_flag_chat_agents.md` (human-required; Gate cleared 2026-12-07 by R6)
+- Phase 3a: DONE → `complete/2026/12/shift-reliability-p3a-navigator.md` (PyAutoBrain#808)
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix choice open on PyAutoBrain#798
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
@@ -234,3 +253,13 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   keys only on PYAUTO_SHIFT_WORKER=1, but the incident was a chat-launched
   /prm sub-agent; the human chooses the marker mechanism. p3a's Blocked-by
   is cleared; NEXT in the Brain chain: 3a.
+- 2026-12-07 — phase 3a MERGED via human /prm (PyAutoBrain#808, c922922;
+  issue PyAutoBrain#807 closed) and closed out
+  (`complete/2026/12/shift-reliability-p3a-navigator.md`). The human
+  approved #808's `AUTONOMY.md` ruling (a) extension in chat before the
+  merge (R5). p4a's Blocked-by (3a) removed; NEXT in the Brain chain: 4a.
+- 2026-12-07 — human rulings R5–R7 recorded. R6 clears p2b's Gate (both
+  markers: `CLAUDECODE` or `PYAUTO_AGENT_SESSION`); `Gate-cleared:` line
+  added to the p2b prompt. R7 picks the #798 RAL fix (options 1 + 4 + 5),
+  recorded on PyAutoBrain#798; the fix prompt is filed through start_dev,
+  and the `~/.ssh/config` change is the human's act.

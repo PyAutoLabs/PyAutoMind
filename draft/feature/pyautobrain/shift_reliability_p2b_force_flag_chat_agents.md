@@ -12,6 +12,7 @@ Priority: normal
 Status: draft
 Consequence: judge
 Gate: human chooses the marker mechanism; any ~/.claude change is the human's act
+Gate-cleared: 2026-12-07 — R6 "Both markers" (epic ledger)
 Witness: `pytest tests/` in PyAutoBrain with new cases — `worktree.sh` with `PYAUTO_WT_FORCE=1` and the chosen agent-session marker (and no `PYAUTO_SHIFT_WORKER`) refuses with the human-only message; with `PYAUTO_WT_FORCE=1` and neither marker (the human's own terminal) it keeps today's behaviour; the existing `PYAUTO_SHIFT_WORKER=1` refusal still passes; plus a recorded manual check that a sub-agent launched from a chat session on the laptop sees the marker and a plain human terminal does not
 Review-minutes: 5
 Unattended: never

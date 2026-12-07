@@ -19,7 +19,6 @@ Lane: local-dev
 Filed: 2026-12-06
 Epic: shift-reliability
 Phase: 4a
-Blocked-by: active/shift_reliability_p3a_navigator_regeneration.md (same batch-conductor files; ship 3a first)
 
 Source: shift 2026-12-06-pm (PyAutoMind#619, record `batches/2026-12-06-pm.md`); epic ledger `draft/feature/pyautobrain/shift_reliability_epic.md` (incident numbers below are the ledger's). Filed 2026-12-06 with human approval ("file as epic and then do them in auto mode"); revised 2026-12-06 after adversarial review and the human's rulings R1–R4 (recorded in the ledger). Runs via `--auto` `/start_dev` from a chat session, not via a shift: PyAutoBrain is an organ a shift never edits (`self_organ_why`).
 
