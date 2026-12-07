@@ -3,7 +3,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/819
 - issued: 2026-12-07
 - session: claude-code (Opus 5.5 sub-agent; session ID unavailable)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/820
+- mind-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/623
 - prompt: active/pr_body_cross_task_swap.md
 - worktree: ~/Code/PyAutoLabs-wt/pr-body-cross-task-guard
 - conflict-override: shift-reliability-p4a-expected-effects (human 2026-12-07: no file overlap)
