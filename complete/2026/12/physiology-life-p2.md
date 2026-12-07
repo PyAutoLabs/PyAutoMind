@@ -1,3 +1,29 @@
+## physiology-life-p2
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/827
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/828
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/625
+- epic: physiology-life, phase 2 (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: glance declared, but merged by the human's /prm because the PR adds a public name (`pyauto-brain physiology`); Brain 26decf6. CI GREEN 3/3 (pytest 3.12, 3.13, docs-build)
+- summary: |
+    Gave the Physiology layer one machine-readable source. No behaviour change.
+    `config/physiology.yaml` holds Growth (dev orchestrator), Homeostasis (maintenance orchestrator), Metabolism (science orchestrator), Adaptation (experiment orchestrator) and Life (master orchestrator) with name, display, descriptive, role, kind, status, sources, executor, merge-tiers, board, goals-prefix and code.
+    `bin/physiology_sync.py --check | --write` renders four marked blocks: the ORGANISM.md process list, the docs/concepts/physiology.md table, the router's PHYSIOLOGY_* arrays and `_status.py`'s PROCESS_LABEL. It refuses an invalid registry, including one where Growth or Homeostasis is not live.
+    `pyauto-brain physiology [--json]` is a read-only surface. The Brain board directory gains a Physiology group read from the router roster. The Mind dashboard's Shift heading names a running shift's process (a `maintenance:` block in the brief means Homeostasis, otherwise Growth); this is a label only. Read the Docs gains concepts/physiology.
+- decisions:
+    - Generated blocks, not run-time yaml reads, because the router is bash and `_status.py` must stay stdlib-only for the Mind's bare dashboard_refresh run.
+    - Added a `role` key (one sentence) so the generated ORGANISM.md list keeps phase 1's wording.
+    - Executors: Growth and Homeostasis pr-worker, Metabolism ral-packet, Adaptation campaign, Life none. Unattended merge tiers: notify and glance for the two live processes, none for the others.
+- gates: Brain 3478 passed, 3 skipped; every tests/test_orchestrator_*.py suite unchanged and passing; sphinx 0 warnings; tenant firewall OK. The independent Opus review returned FINDINGS (2 plus 1 robustness note), all fixed: a repo-wide paired-name guard, plain words on the docs page, and the live-process guard. Heart RED at the start_dev door under the human's development-only override for phase 2.
+- traps:
+    - This remote surface has `gh api` (REST) but no `mcp__github__*` tools, despite what the handoff said.
+    - The Mind PR's Dashboard Refresh check fails when the branch's committed dashboard is stale after registry edits. Regenerate on the branch with Brain main's renderer.
+    - `board/_homeostasis.py` TITLE is still a literal (the module imports batch code lazily). The repo-wide test guards it.
+- follow-ups:
+    - Phase 3 (the process key and the two process modules) has no prompt yet.
+
+## Original prompt
+
 # Physiology and Life phase 2: the registry, and the names everywhere…
 
 Type: feature
