@@ -1674,7 +1674,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p4b_prm_closeout_wording.md">Shift reliability 4b follow-up: /prm close-out step 5 cites the regenerable allowlist</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/823">issue #823</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p4b_prm_closeout_wording.md">Shift reliability 4b follow-up: /prm close-out step 5 cites the regenerable allowlist</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/823">issue #823</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/824">PyAutoBrain#824</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p4b_prm_closeout_wording.md
