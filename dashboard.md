@@ -1650,7 +1650,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/544">issue #544</a> — issued 2026-12-04 — workspace-dev</summary>
+<details><summary>📋 <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/544">issue #544</a> — issued 2026-12-04 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/548">autolens_profiling#548</a></summary>
 
 ```
 Use the start-dev skill. active/multi_galaxy_hard_pixelized.md
