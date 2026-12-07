@@ -1657,7 +1657,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p1_doctrine_and_names.md">Physiology and Life phase 1: doctrine and names (prose only)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/825">issue #825</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p1_doctrine_and_names.md">Physiology and Life phase 1: doctrine and names (prose only)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/825">issue #825</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/826">PyAutoBrain#826</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/624">PyAutoMind#624</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p1_doctrine_and_names.md

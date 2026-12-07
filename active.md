@@ -149,7 +149,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/825
 - issued: 2026-12-07
 - session: claude-code local (desktop Code tab), session 6bfa335c-4e28-4a9a-9855-fb764194c730
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/826
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/624
 - prompt: active/physiology_life_p1_doctrine_and_names.md
 - worktree: ~/Code/PyAutoLabs-wt/physiology-life-p1
 - repos:
