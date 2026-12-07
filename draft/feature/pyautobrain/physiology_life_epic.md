@@ -11,7 +11,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) has PRs open awaiting the human's /prm (PyAutoBrain#826, PyAutoMind#624; issue PyAutoBrain#825); next after that: phase 2 (registry and naming), no prompt filed yet. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); next: phase 2 (registry and naming everywhere), no prompt filed yet. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
 Filed: 2026-12-07
 Epic: physiology-life
 Consequence: judge
@@ -202,7 +202,7 @@ Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
    tick (today it is only in a session memory). Rename the Feature Agent's "Growth Agent"
    tagline. Refresh the stale state lines in `autonomous_orchestrators_epic.md` (phase 14
    row) and `epics.md` ("4c IN PROGRESS"). Prompt:
-   `active/physiology_life_p1_doctrine_and_names.md` (PyAutoBrain#825, started 2026-12-07).
+   **COMPLETE 2026-12-07** (PyAutoBrain#826 + PyAutoMind#624, issue PyAutoBrain#825; record `complete/2026/12/physiology-life-p1.md`).
    *Consequence:* judge. *Lane:* any.
 2. **Registry and naming everywhere, no behaviour change.** `physiology.yaml`, the sync
    script, the router roster, the board directory, the dashboard labels, the Read the Docs

@@ -1,3 +1,29 @@
+## physiology-life-p1
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/825
+- completed: 2026-12-07
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/826
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/624
+- epic: physiology-life, phase 1 (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: judge — merged by human /prm 2026-12-07 (Brain 42c77d0b, Mind 3462f41f); both PRs GREEN on every completed check (Mind: one named non-test skip, Spawn Drift)
+- summary: |
+    Wrote the human's rulings of 2026-12-07 into doctrine. Prose, comments and doctrine tests only; no behaviour change.
+    AUTONOMY.md gained "Life (master orchestrator) and its interventions — 2026-12-07": reflexes (deterministic checks in the tick, no LLM) and attention (a session started only when a reflex fires, ending at its intervention record), the may and may-never lists, propose-only organ fixes, the intervention record and digest table, the tick rule, a revert condition (one intervention ruled harmful returns Life to report-only).
+    ORGANISM.md gained "Physiology: processes and Life": three layers; Growth (dev orchestrator), Homeostasis (maintenance orchestrator), Metabolism (science orchestrator), Adaptation (experiment orchestrator); Life (master orchestrator). "Growth rule" heading became "No new organs by default". Feature Agent "Growth Agent" became "Capability Agent".
+    Mind batches/AGENTS.md documents the `maintenance:` brief block.
+- decisions:
+    - The Life section grants nothing yet. Today a steering command counts only from the human's login and any other login retires the watcher to fake mode, and the watcher starts only worker sessions. Phase 5 must bring the human dated amendments to "Shift brief = launch" and "The watcher's network surface" before Life may start a session or issue a command.
+    - "Testing" means Homeostasis (human, 2026-12-07): four processes and Life, no fifth.
+- gates: Brain 3452 passed, 1 skipped; doctrine tests 33; Mind 1079 passed; hook byte-identical; independent Opus review FINDINGS (9) all fixed; Heart RED at the start_dev door under the human's development-only override ("Override for phase 1"); scoped dev readiness GREEN at ship.
+- traps:
+    - A task worktree's `activate.sh` sets paths only; activate `~/venv/PyAuto313` first or `python` is not found.
+    - `pyauto-heart readiness --dev` reads the local snapshot and goes STALE after 6 h; `pyauto-heart tick` (about 40 s) refreshes it. The start_dev door reads the published feed instead.
+    - The intake slug truncates long titles; rename the file before the first commit if other files will cite its path.
+- follow-ups:
+    - `PyAutoPulse/AGENTS.md:102` still says "growth-rule state" (outside this task's repos).
+    - Phase 2 (registry and naming) has no prompt yet.
+
+## Original prompt
+
 # Physiology and Life phase 1: doctrine and names (prose only)
 
 Type: feature
