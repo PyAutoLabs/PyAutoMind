@@ -1657,7 +1657,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p3_process_key.md">Physiology and Life phase 3: the process key, and Growth and Homeostasis…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/829">issue #829</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p3_process_key.md">Physiology and Life phase 3: the process key, and Growth and Homeostasis…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/829">issue #829</a> — issued 2026-12-07 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/830">PyAutoBrain#830</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p3_process_key.md
