@@ -212,7 +212,39 @@ only while a brief is open (`policy/shift_watcher.md`).
     - packets: 2
     - partition: ral
     - cpu-hours: 64
+  - maintenance:                     # optional: makes this a maintenance shift (below)
+    - sources: census, monitoring, release, hygiene, timing, noise   # the default: all six
+    - cap: glance 5, judge 3         # per tier (notify | glance | judge); defaults notify 5, glance 5, judge 3
+    - tiers: glance, judge           # the default; any of notify | glance | judge
 ```
+
+**The `maintenance:` block** (Phase 14.3, PyAutoBrain#737) makes the brief a
+maintenance shift; `batch brief --new <slot> --maintenance` writes it. Its
+keys, all optional, are the only ones `brief --check` accepts:
+
+- `sources:` the board sources its tasks come from, a non-empty subset of
+  `census`, `monitoring`, `release`, `hygiene`, `timing`, `noise`; omitted,
+  all six.
+- `cap:` how many generated prompts it files and names, per Consequence tier,
+  as `glance 5, judge 3` (tiers `notify` | `glance` | `judge`; `notify` 5 by
+  default). A bare whole number sets every tier; a tier
+  the line leaves out keeps its default (`notify 5`, `glance 5`, `judge 3`).
+  An unknown or repeated tier refuses the brief.
+- `tiers:` the Consequence tiers it may name, from `notify`, `glance`,
+  `judge`; omitted, `glance, judge`. `judge` tasks start and stop at an open
+  PR for `/prm`; only `glance` and `notify` merge unattended.
+- `gate-open:` retired (the M3 gate was granted 2026-11-29, PyAutoBrain#757);
+  an old brief carrying it still parses, and the line has no effect.
+
+A maintenance brief must also have a goal that starts `maintenance:` (the
+writer puts `maintenance: board findings …`); the digest reads it. Full behaviour: `PyAutoBrain/agents/conductors/batch/AGENTS.md`
+"The maintenance brief".
+
+**Which process a brief runs.** A `process` key naming the Physiology process
+arrives in phase 3 of the physiology-life epic
+(`draft/feature/pyautobrain/physiology_life_epic.md`). Until then a brief with
+a `maintenance:` block is Homeostasis (maintenance orchestrator), and any other
+brief is Growth (dev orchestrator).
 
 **Goals come from [`goals.md`](../goals.md)** (PyAutoMind#565). `pyauto-brain
 batch brief --new <slot> --review-at <ISO>` writes a skeleton brief whose
