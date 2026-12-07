@@ -179,7 +179,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/810
 - issued: 2026-12-07
 - session: claude-code local (Opus sub-agent from chat)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/813
 - prompt: active/shift_reliability_p2b_force_flag_chat_agents.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/shift-reliability-p2b-force-flag
 - repos:
