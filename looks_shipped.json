@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-06",
-  "scanned": 326,
+  "generated": "2026-12-07",
+  "scanned": 319,
   "repos": [
     "ECLIPSE_lens_catalogue",
     "HowToFit",
@@ -68,8 +68,8 @@
           "evidence": "complete/2026/12/maint_ci_pyautonerves_nerves_board.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-06 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md \u2014 2026-12-06 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-07 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md \u2014 2026-12-07 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     },
     {
       "path": "draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md",
@@ -83,8 +83,8 @@
           "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-06 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md \u2014 2026-12-06 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-07 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md \u2014 2026-12-07 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     }
   ]
 }
