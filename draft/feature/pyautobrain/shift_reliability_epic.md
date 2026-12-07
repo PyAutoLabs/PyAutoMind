@@ -198,7 +198,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 2: DONE → `complete/2026/12/shift-reliability-p2-watcher-origin.md` (PyAutoBrain#806);
   DONE → `complete/2026/12/shift-reliability-p2-mind-checkout-check.md` (PyAutoHeart#396)
 - Phase 2: COMPLETE (Brain #806, Heart #396)
-- Phase 2b: PR OPEN → `active/shift_reliability_p2b_force_flag_chat_agents.md` (PyAutoBrain#810, PR #813; human-required; awaiting /prm)
+- Phase 2b: DONE → `complete/2026/12/shift-reliability-p2b-force-flag.md` (PyAutoBrain#813)
 - Phase 3a: DONE → `complete/2026/12/shift-reliability-p3a-navigator.md` (PyAutoBrain#808)
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix chosen on PyAutoBrain#798 (R7)
 - Phase 3c: `active/shift_reliability_p3c_worker_ral_agent_socket.md` (PyAutoBrain#811) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
@@ -280,3 +280,10 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   approved plan left out (start_dev_for_user.md step 6 pointer; the "marker
   replaced" text in start_library / start_workspace) are re-filed as
   `draft/feature/pyautobrain/shift_reliability_p1a_brain_filing_text_remainder.md`.
+- 2026-12-07 — phase 2b MERGED via human /prm (PyAutoBrain#813, 2fce643da6;
+  issue PyAutoBrain#810 closed) and closed out
+  (`complete/2026/12/shift-reliability-p2b-force-flag.md`). `worktree.sh`
+  now refuses `PYAUTO_WT_FORCE=1` on `PYAUTO_SHIFT_WORKER`, `CLAUDECODE` or
+  `PYAUTO_AGENT_SESSION`. The human still checks that `CLAUDECODE` is unset
+  in a plain terminal; the stale-claim message's shift-only branch was kept
+  on purpose.

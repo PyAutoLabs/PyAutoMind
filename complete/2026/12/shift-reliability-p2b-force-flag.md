@@ -1,3 +1,17 @@
+Shift reliability phase 2b. Merged 2026-12-07 as PyAutoBrain#813 (2fce643da6) via human /prm; issue PyAutoBrain#810 closed.
+
+What shipped:
+- `bin/worktree.sh` refuses `PYAUTO_WT_FORCE=1` in any agent session, per ruling R6 ("Both markers"): `PYAUTO_SHIFT_WORKER=1` (message unchanged), `CLAUDECODE` non-empty (Claude Code chats, their sub-agents and `!` commands), or `PYAUTO_AGENT_SESSION` non-empty (installed by the human for Codex and other harnesses). The message names the marker, never its value, and keeps the human-only wording. With no marker (the human's plain terminal) behaviour is unchanged.
+- `docs/agent_session_marker.md` (new): install snippets for `PYAUTO_AGENT_SESSION`; the human installs them, no dotfile was touched. `skills/prm/reference.md` names the markers. Tests cover each marker; `tests/_helpers.py` gains `human_environ()` so force-using tests pass inside Claude Code.
+
+Gates at PR-open: worktree full suite 3387 passed (one test then fixed; affected modules 33 passed), CI green; Heart dev-ship pass. Manual witness, sub-agent half: a chat-launched sub-agent sees `CLAUDECODE` set.
+
+Still for the human: the plain-terminal half of the witness — in a plain terminal, `[ -n "${CLAUDECODE:-}" ] && echo set || echo unset` should print `unset`.
+
+Intentionally kept: the stale-claim refusal's shift-only branch (the `PYAUTO_SHIFT_WORKER` ledger hint to queue a `drop-section` op). A chat agent has no shift ledger, so it keeps the non-shift advice; force is already refused before that guard for every marker.
+
+## Original prompt
+
 # Shift reliability 2b: the PYAUTO_WT_FORCE ban also covers agent sessions launched from a human chat
 
 Type: feature

@@ -145,19 +145,6 @@
 - next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
 - tier: supervised — merge mode: human /prm
 
-## shift-reliability-p2b-force-flag
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/810
-- issued: 2026-12-07
-- session: claude-code local (Opus sub-agent from chat)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/813
-- prompt: active/shift_reliability_p2b_force_flag_chat_agents.md
-- worktree: /home/jammy/Code/PyAutoLabs-wt/shift-reliability-p2b-force-flag
-- repos:
-  - PyAutoBrain: feature/shift-reliability-p2b-force-flag
-- conflict-override: shift-reliability-p1a-filing-text, shift-reliability-ral-worker-agent (human 2026-12-07: parallel PyAutoBrain tasks, no file overlap)
-- tier: effective level: human-required; merge mode: human /prm
-
 ## shift-reliability-ral-worker-agent
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/811
 - issued: 2026-12-07
