@@ -214,7 +214,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 3c: DONE → `complete/2026/12/shift-reliability-ral-worker-agent.md` (PyAutoBrain#814) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
   Phase 4a: DONE → `complete/2026/12/shift-reliability-p4a-expected-effects.md` (PyAutoBrain#818 + Mind 6d4c60f89);
-  Phase 4b: ACTIVE → PyAutoBrain#821, `active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
+  Phase 4b: PR-OPEN → PyAutoBrain#822 (issue #821), `active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
 ## Log
 
@@ -333,3 +333,11 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
   (`complete/2026/12/shift-reliability-p4a-expected-effects.md`; Mind half
   `batches/AGENTS.md` already on main as 6d4c60f89; Consequence judge, no
   shadow row). p4b's `Blocked-by:` removed; p4b starts now (R9).
+- 2026-12-07 — phase 4b PR open: PyAutoBrain#822 (issue #821). Allowlist in
+  `bin/worktree_regenerable.py`: simulated datasets (dataset_provenance
+  REGENERABLE, clean_slate's DATASET_REPOS only), test-mode output
+  (`output/test_mode/`, smoke reports), tool caches (beyond R9's wording;
+  flagged for the human in the PR). 3443 tests pass, Heart dev GREEN.
+  Follow-up: `skills/prm` close-out step 5 wording should cite the
+  allowlist (left out; that skill was open in pr-body-cross-task-guard).
+  Awaiting human /prm.

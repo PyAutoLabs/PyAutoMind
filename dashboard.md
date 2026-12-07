@@ -1674,7 +1674,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md">Shift reliability 4b: worktree_remove gets a human-ruled regenerable-data allowlist</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/821">issue #821</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md">Shift reliability 4b: worktree_remove gets a human-ruled regenerable-data allowlist</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/821">issue #821</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/822">PyAutoBrain#822</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md
