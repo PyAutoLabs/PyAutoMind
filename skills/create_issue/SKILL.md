@@ -128,9 +128,8 @@ Build the body in this structure, then create it (present for review first):
 </details>
 ```
 
-Write the body to a fresh `mktemp` file, never a fixed scratch name: the
-scratchpad may be shared by parallel sessions, and a fixed name once swapped
-two tasks' PR bodies (PyAutoBrain#819). Re-read it just before creating.
+Body goes in a fresh `mktemp` file, never a fixed scratch name (parallel
+sessions share the scratchpad; PyAutoBrain#819); re-read it before creating.
 
 ```bash
 body=$(mktemp --suffix=.md)   # then write the assembled body into "$body"
