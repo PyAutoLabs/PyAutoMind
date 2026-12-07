@@ -1714,7 +1714,7 @@ Use the start-dev skill. active/shift_reliability_p1a_brain_filing_text_marker.m
 
 </details>
 
-<details><summary>📋 <a href="active/shift_reliability_p2b_force_flag_chat_agents.md">Shift reliability 2b: the PYAUTO_WT_FORCE ban also covers agent sessions launched…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/810">issue #810</a> — issued 2026-12-07 — library-dev</summary>
+<details><summary>📋 <a href="active/shift_reliability_p2b_force_flag_chat_agents.md">Shift reliability 2b: the PYAUTO_WT_FORCE ban also covers agent sessions launched…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/810">issue #810</a> — issued 2026-12-07 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/813">PyAutoBrain#813</a></summary>
 
 ```
 Use the start-dev skill. active/shift_reliability_p2b_force_flag_chat_agents.md
