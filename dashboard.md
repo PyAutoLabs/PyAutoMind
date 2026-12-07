@@ -8,12 +8,12 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 11 |
+| [Autopilot](#autopilot) | 10 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 27 |
+| [Epics](#epics) | 26 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 315 |
+| [Backlog](#backlog) | 314 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_11 queued · 0 questions_
+_10 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -80,17 +80,16 @@ _11 queued · 0 questions_
 
 **Queue** ([`queue.md`](queue.md)) — read-only; change it in a `/queue` chat
 
-1. [Shift reliability — shifts that don't go idle, don't drift, and don't need rescuing](draft/feature/pyautobrain/shift_reliability_epic.md)
-2. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
-3. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
-4. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
-5. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
-6. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
-7. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
-8. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
-9. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
-10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
-11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+1. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
+2. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
+3. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
+4. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
+5. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
+6. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
+7. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
+8. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
+9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
+10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
 **Questions** (0 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
@@ -1491,27 +1490,6 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 </details>
 
 <details>
-<summary><b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — 1 queued prompt(s), in order</summary>
-
-<details><summary>📋 <b>Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)</b> — ledger: <code>draft/feature/pyautobrain/shift_reliability_epic.md</code> — IN PROGRESS — FILED 2026-12-06; adversarial review applied; R1–R4 ruled. MERGED 2026-12-06: phase 1a both halves…</summary>
-
-```
-Continue the 'Shift reliability — shifts that don't go idle (filed rows hold nothing, queued prompts named in the brief + early-close forecast, host lanes, fresh brief after an early close), no shared-checkout drift (tick reads the brief from origin/main, worktree.sh refuses PYAUTO_WT_FORCE in agent sessions, Heart dirty-checkout report), worker quality gates (navigator regeneration, RAL auth diagnosis), less Heart noise and launch friction (releases close superseded Colab-bump PRs, gated expected-effects drafts and regenerable-data allowlist)' epic. Its canonical state lives in draft/feature/pyautobrain/shift_reliability_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: from shift 2026-12-06-pm's twelve incidents (PyAutoMind#619, batches/2026-12-06-pm.md); runs via --auto start_dev from a chat session, not a shift (every target is an organ a shift never edits). Brain chain by Blocked-by: 1a → 1b → 1c → 1d → 2 → 3a → 4a → 4b; 3b is a diagnosis outside the chain; 4a/4b are human-required with a Gate. Mind 1a half, Heart phase-2 check and Hands phase-4 Colab-bump prompt are independent. Boundaries: no dotfile/settings/hook edits; PYAUTO_WT_FORCE refused to agents inside worktree.sh; review-minutes-actual gate unchanged; merge/close stay human.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_reliability_epic.md">Shift reliability — shifts that don't go idle, don't drift, and don't…</a> — pyautobrain · too-large · human-required · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_reliability_epic.md
-```
-
-</details>
-
-</details>
-
-<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1773,7 +1751,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · ral 27 · local-dev 26 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
