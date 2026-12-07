@@ -153,7 +153,11 @@ batch* — but only where it matches an `expected-effects:` line the **human**
 wrote here at dispatch. A run classifying a new reason as its sibling's doing on
 its own authority is an autonomous acknowledgement, which the hard invariants
 forbid (`AUTONOMY.md`, "Leg 4 under a batch launch", 2026-08-31 amendment). No
-line, no match, the run parks.
+line, no match, the run parks. A **drafted** line is not a licence (ruling R8, 2026-12-07):
+`batch brief --new` may write a line for each named member that merges into a
+library, carrying the `[draft]` marker, and leg 4 refuses any line that still
+carries it. Only the human's removal of the marker makes it a licence, so the
+human stays its writer.
 
 ## Shift brief (2026-11-03)
 

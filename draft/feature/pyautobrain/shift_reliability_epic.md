@@ -213,7 +213,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - Phase 3b: DONE 2026-12-06 — diagnosis delivered, `complete/2026/12/shift-reliability-p3b-worker-ral-ssh.md`; fix chosen on PyAutoBrain#798 (R7)
 - Phase 3c: DONE → `complete/2026/12/shift-reliability-ral-worker-agent.md` (PyAutoBrain#814) (R7 options 1 + 5; option 4 is the human's `~/.ssh/config` act)
 - Phase 4: DONE → `complete/2026/12/release-close-superseded-colab-prs.md` (PyAutoHands#349);
-  `draft/feature/pyautobrain/shift_reliability_p4a_drafted_expected_effects.md`;
+  Phase 4a: PR-OPEN → PyAutoBrain#818 (issue #816), `active/shift_reliability_p4a_drafted_expected_effects.md`;
   `draft/feature/pyautobrain/shift_reliability_p4b_worktree_remove_regenerable_allowlist.md`
 
 ## Log
@@ -318,3 +318,7 @@ any dev. The PyAutoMind, PyAutoHeart and PyAutoHands prompts are independent.
 - 2026-12-07 — p1a remainder PR-OPEN: PyAutoBrain#817 (issue #815); witness
   grep hits all three skills, `pytest tests/` 3397 passed, Heart dev-ship
   GREEN. Stops at PR-open for human /prm.
+- 2026-12-07 — phase 4a PR open: PyAutoBrain#818 (issue #816); 3404 tests
+  pass; awaiting human /prm. R8 doctrine: AUTONOMY.md leg 4 in the PR;
+  Mind `batches/AGENTS.md` pushed to main (ledger-only path). p4b runs
+  after 4a merges.
