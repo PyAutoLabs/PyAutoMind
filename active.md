@@ -4,7 +4,8 @@
 - issued: 2026-12-07
 - session: claude-code-remote https://claude.ai/code/session_016nhQ8QA8k4w2mWQQDqsz13
 - location: claude-code-remote container clone (no task worktree)
-- status: library-dev
+- status: awaiting-review
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/828
 - prompt: active/physiology_life_p2_registry_and_naming.md
 - heart-ack: RED at the start_dev door 2026-12-07; human development-only override for phase 2 ("Yeah do it"), recorded on the issue
 - repos:
