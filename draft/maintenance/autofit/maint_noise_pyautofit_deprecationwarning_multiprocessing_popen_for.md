@@ -21,7 +21,46 @@ Source-key: noise:PyAutoFit:DeprecationWarning:multiprocessing.popen_fork:This p
 Finding (`noise`, key `noise:PyAutoFit:DeprecationWarning:multiprocessing.popen_fork:This process (pid=<n>) is multi-threaded, use of fork() may lead to deadlocks in the child.`):
 > [noise] DeprecationWarning from multiprocessing.popen_fork (PyAutoFit, third-party, 652 records): This process (pid=<n>) is multi-threaded, use of fork() may lead to deadlocks in the child.
 
-**Action.** Fix the call site that emits it (or the deprecated call it warns about), so the warning or log line no longer fires; where it cannot be fixed here (a third-party library's own warning), add one narrow `filterwarnings` entry matching this message and module, with a written reason beside it. Never silence a whole category or module, and never drop a test to quiet it.
+**Update 2026-12-07: this warning is a real hang risk; do not filter it.** One of these forks deadlocked
+the Python 3.12 unit leg of PyAutoFit#1827 for over 45 minutes, in `test_autofit/non_linear/paths/test_artefact_integrity.py`.
+The cause: by the time most search tests run, the pytest process has started JAX, which runs threads. A child
+forked from a threaded process can inherit a lock that no thread will ever release. Each fork is a small chance of a
+hung CI run. The `filterwarnings` route in the generic action below would hide the symptom and keep the hang, so
+it is ruled out here.
+
+- **Done already (PyAutoFit#1827, merged 2026-12-07):** the autouse fixture `one_detected_core` in
+  `test_autofit/conftest.py` makes `number_of_cores="auto"` resolve to 1 core. Local full suite: fork warnings fell
+  from 1,896 to 120, and suite time fell from 11m43s to 9m37s. The 652 records above predate this, so re-measure
+  first.
+- **What is left:** tests that fork on purpose (origin/main, 2026-12-07):
+  - Real pools: `test_nautilus.py` (`get_context("fork").Pool` at lines ~366, ~449, ~503) and
+    `test_artefact_integrity.py` (`get_context("fork")` at ~95 and ~221).
+  - Searches built with `number_of_cores` of 2 or more: `test_emcee.py`, `test_zeus.py`, `test_lbfgs.py`,
+    `test_dynesty.py`, `test_dynesty_single_core_sentinel.py`, `test_nss/test_search.py`, `test_abstract_search.py`
+    and `graphical/test_ep_no_multiprocessing.py`. Some of these may only build the search or use a stub pool, so
+    check which ones actually fork.
+  - The noise board's `first_nodeid` is `test_mcp_tools.py::test_list_searches`, which is not in the list above.
+    Find out what forks there.
+  - `conftest.py` line 18 forces `fork` on macOS only. Linux already forks by default on 3.12/3.13.
+
+**Action.** Make the remaining forks safe without losing what each test checks. Decide per test:
+1. **Test only the wiring?** Use a stub or recording pool, as `test_dynesty_single_core_sentinel.py` and parts of
+   `test_nautilus.py` already do, so nothing forks.
+2. **Needs real worker processes?** Fork before JAX has started, or not at all. One option: run these tests in a
+   fresh subprocess or a separate pytest step, but first check whether importing `autofit` starts JAX. Another:
+   use the `forkserver` or `spawn` context, checking that the test's objects pickle and that run time stays
+   reasonable.
+3. Never drop a test or weaken an assertion to stop the warning, and never add `filterwarnings` for this message.
+
+Done when a full local suite run shows no `popen_fork` multi-threaded warnings, or each one left has a written reason
+it is safe (the child never touches JAX and the parent has no JAX threads yet). The witness above still applies.
+
+Out of scope, note only: Python 3.14 changes the Linux default start method to `forkserver`. Whether the library's
+own pools (Nautilus `_LikelihoodWorkerPool`, Dynesty, Emcee) should pick a start method explicitly is a separate
+library question; file it as its own draft if the test work shows it matters.
+
+Generic action from the writer, kept for the record (its `filterwarnings` route is ruled out above):
+Fix the call site that emits it (or the deprecated call it warns about), so the warning or log line no longer fires; where it cannot be fixed here (a third-party library's own warning), add one narrow `filterwarnings` entry matching this message and module, with a written reason beside it. Never silence a whole category or module, and never drop a test to quiet it.
 
 Evidence:
 ```json
