@@ -222,9 +222,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/93
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (d7e5a905-9441-4556-9ad6-93993151e13c)
-- status: library-dev
+- status: awaiting-review
 - worktree: ~/Code/PyAutoLabs-wt/record-calibration-state
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/94
 - prompt: active/record_the_calibration_state_and_exposure_facts.md
+- next: human accepts key name acquire.exposure_facts (vs acquire.exposures as dicts) — PR is decision-taken; then /prm
 - repos:
   - PyAutoReduce: feature/record-calibration-state
 - heart-ack:
