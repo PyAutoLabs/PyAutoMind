@@ -1673,7 +1673,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Autonomic phase 5a: the attention doctrine and record (nothing acts)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/833">issue #833</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Autonomic phase 5a: the attention doctrine and record (nothing acts)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/833">issue #833</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/834">PyAutoBrain#834</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p5a_attention_doctrine.md
