@@ -1,0 +1,24 @@
+# url_check.sh still tells people to use a date-tagged Colab URL
+
+Type: bug
+Target: PyAutoHeart
+Repos:
+- PyAutoHeart
+Difficulty: small
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: glance
+Witness: `heart/checks/url_check.sh` messages for `/blob/release/` and `/blob/main/` workspace Colab URLs name `/blob/latest-release/` as the fix, and its tests pass
+
+Request (human, 2026-12-08, after PyAutoHands#350): sort the follow-up "Heart's url_check.sh still tells people to 'use a date-tagged version', which is now the wrong advice."
+
+## Situation
+
+- PyAutoHands#350 (merged 2026-12-08) moved library Colab links to `.../blob/latest-release/...`. The release moves each workspace's `latest-release` branch to the new tag (PyAutoHands#351).
+- `heart/checks/url_check.sh` line 25 flags `/blob/release/` with "(use a date-tagged version)". Line 30 flags workspace `/blob/main/` with "(use a date-tagged version — the release bumper skips main)". The comment near line 28 explains the old bumper design.
+- Line 47's `/tree/release/` rule has the same wording.
+
+## Goal
+
+The advice names `/blob/latest-release/` (dated tags remain valid for workspace-internal links). Keep `/blob/release/` and `/blob/main/` flagged. Update the comments and any tests that match the message text.

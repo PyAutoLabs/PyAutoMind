@@ -1,0 +1,28 @@
+# test_gradient_mode and test_atomic_write fail when PyAutoFit tests run in parallel
+
+Type: bug
+Target: PyAutoFit
+Repos:
+- PyAutoFit
+Difficulty: small
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: glance
+Witness: `python -m pytest test_autofit -n 4` on main passes `test_autofit/non_linear/test_gradient_mode.py` and `test_autofit/tools/test_atomic_write.py`, three runs in a row
+
+Request (human, 2026-12-08, after PyAutoHands#350): sort the follow-up "PyAutoFit's `test_gradient_mode` and `test_atomic_write` fail on `main` when the tests run in parallel."
+
+## Situation
+
+- Seen 2026-12-08 on the laptop (venv PyAuto313). `pytest test_autofit -q -n 4` gave 20 failed + 3 errors, all in these two files, for example:
+  - `test_gradient_mode.py::test__multi_start_forward_and_reverse_give_the_same_fit[scaler]` / `[bijector]`
+  - `test_gradient_mode.py::test__multi_start_resolves_the_analysis_declaration_when_unset`
+  - `test_gradient_mode.py::test__multi_start_keyword_overrides_the_analysis_declaration`
+  - `test_atomic_write.py::TestCorruptOutputDoesNotPoisonTheNextRun::test__truncated_summary_lets_the_next_run_proceed`
+- The same two files on canonical `main` with `-n 4`: 4 failed, 33 passed. Run serially: 37 passed. So the failures depend on parallel runs, probably shared output paths or shared global state between xdist workers.
+- PR CI runs the suite without `-n`, so it stays green. Shift workers use `-n 4` (ruling S1), so they see false failures.
+
+## Goal
+
+Find the shared state (likely a fixed output path or a module-level config/mode toggle) and isolate it per test, for example with `tmp_path` or a fixture that restores state. Do not mark the tests serial-only unless isolation is impossible.
