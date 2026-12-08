@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 310 |
+| [Backlog](#backlog) | 309 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1857,7 +1857,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 27 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 235 · local-dev 27 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2718,7 +2718,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 30</summary>
+<summary><b>research</b> — 29</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2908,14 +2908,6 @@ Use the start-dev skill. draft/research/autolens_inference/prepared_problems_wit
 
 ```
 Use the start-dev skill. draft/research/autolens_assistant/free_agent_harness_evaluation.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/interferometer_sparse_jax_grad_vs_finite_difference_1pct.md">Sparse interferometer inversion: jax.grad of the log-evidence terms w.r.t</a> — autoarray · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/interferometer_sparse_jax_grad_vs_finite_difference_1pct.md
 ```
 
 </details>
@@ -3646,7 +3638,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-53 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+52 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3693,7 +3685,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md — unknown theme keyword(s): euclid, simulation`
 - `draft/maintenance/pyautoheart/arcticpy_pin_bump_after_upstream_release.md — unknown theme keyword(s): install`
 - `draft/maintenance/pyautomind/witness_backfill_scan.md — unknown theme keyword(s): autonomy`
-- `draft/research/autoarray/interferometer_sparse_jax_grad_vs_finite_difference_1pct.md — unknown theme keyword(s): jax-grad`
 - `draft/research/autoarray/interferometer_uv_sign_convention.md — unknown theme keyword(s): sky-orientation`
 - `draft/research/autofit/hpc_campaign_epic.md — unknown theme keyword(s): hpc, euclid, carbon`
 - `draft/research/autofit/search_extensibility_epic.md — unknown theme keyword(s): searches, jax, documentation, inference`
