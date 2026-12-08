@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 315 |
+| [Backlog](#backlog) | 317 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -208,7 +208,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 75
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1780,7 +1780,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2196,7 +2196,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 58</summary>
+<summary><b>bug</b> — 60</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2378,6 +2378,22 @@ Use the start-dev skill. draft/bug/autoreduce/record_the_calibration_state_and_e
 
 ```
 Use the start-dev skill. draft/bug/autoreduce/residual_sky_pedestal_enters_the_hst_noise.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/route_a_star_selection_on_wfc3_ir.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/targetspec_final_scale_ignores_the_instrument_s.md">TargetSpec.final_scale ignores the instrument's recommended output scale</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/targetspec_final_scale_ignores_the_instrument_s.md
 ```
 
 </details>
