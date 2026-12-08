@@ -204,9 +204,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/91
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (69548298-3e52-45bb-87c6-438e9bcb72f3)
-- status: library-dev
+- status: awaiting-review
 - worktree: ~/Code/PyAutoLabs-wt/local-weight-deficit-detector-angle
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/92
 - prompt: active/local_weight_deficit_cannot_see_detector_column.md
+- next: human decides (1) accept witness 0.786 vs band 0.82±0.02 or bilinear, (2) keep/revert bits 336 (issue #91 comment); then /prm
 - repos:
   - PyAutoReduce: feature/local-weight-deficit-detector-angle
 - heart-ack:
