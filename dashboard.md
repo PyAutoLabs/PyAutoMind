@@ -1670,7 +1670,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nufft_non_square_pixel_scales.md">TransformerNUFFT ignores non-square pixel_scales (uses pixel_scales[0] for both axes)</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/728">issue #728</a> — library-dev</summary>
+<details><summary>📋 <a href="active/nufft_non_square_pixel_scales.md">TransformerNUFFT ignores non-square pixel_scales (uses pixel_scales[0] for both axes)</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/728">issue #728</a> — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/729">PyAutoArray#729</a></summary>
 
 ```
 Use the start-dev skill. active/nufft_non_square_pixel_scales.md
