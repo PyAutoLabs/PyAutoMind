@@ -14,6 +14,7 @@ Consequence: glance
 Witness: a fresh reduction's reduction.json alone gives exposure times, dither offsets, CRDS context and PHOTFLAM, and data.fits carries FILTER2 = 'F814W'
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # Record the calibration state and exposure facts a dataset depends on
