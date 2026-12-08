@@ -1,3 +1,10 @@
+- summary: closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off in `log_det_regularization_matrix_term` (dense Cholesky of the intrinsic-GMRF H, whose constant null mode was held up only by the 1e-8 jitter), amplified by 1/eps and the ±30 cancellation between the two log-det gradients. PyAutoArray#682 (a589c35b, pseudo-determinant, merged 2026-11-09) fixed it: bisected to that one commit (a589c35b~1 reproduces 1.3e-2 at eps 1e-5 bit-for-bit, value 138.40994245567; a589c35b gives 3.8e-6). jax.grad was right throughout (1.09153e-2 → 1.09157e-2).
+- witness: FD step swept 1e-3..1e-8, each of the four terms differentiated separately, seeds 11/0/1/2/42 on main 8d0e5bf1. The total gap reaches ≤ 1e-6 at some step for every seed (seed 11: 1.3e-8 at eps 1e-3) and grows as eps shrinks. Positive-only active set is unchanged across c ± 1e-3. Recorded step: eps = 1e-3.
+- not done: no regression test added (the noise source is gone and #682 pins the spectrum); repro script was scratch only.
+- found by: shift 2026-12-08-pm worker.
+
+## Original prompt
+
 # Sparse interferometer inversion: jax.grad of the log-evidence terms w.r.t. the regularization coefficient differs from a central finite difference by 1.3 % (UNVERIFIED — may be the FD step choice)
 
 Type: research
