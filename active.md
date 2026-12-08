@@ -190,3 +190,12 @@
 - note: Q49 (b) acted on in shift 2026-12-08-pm. 415560 died because the bundle lacked census.py (exit 2 masked by the trailing rm). Hardened census.sbatch.20261206 submitted via euclid_dr1 hpc/sync submit as RAL job 421193 (ral, 2 CPU, 24 h; PENDING; test-only start estimate ~2026-12-15). Logged as a Cortex euclid_dr1 note (a retired ledger lists no runs). No repo code change. https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7519474255
 - next: once `sacct -j 421193` shows COMPLETED, a ral-lane shift runs shape steps 3–4 (pull census/ + index/, README, af.export.verify, cortex library euclid_dr1); if it failed, read census.421193.err first
 - tier: supervised — merge mode: human /prm
+
+## rectangular-mesh-coverage
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (64c24d03-e085-44c1-9c06-39148c5678fc)
+- status: research (offline, in the science project Science/development/adapt_snr_cap; no claim/worktree, no library or workspace edits)
+- prompt: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md
+- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 1 of 3)
+- tier: supervised — merge mode: none (research page for the human to judge; no PR)
