@@ -11,8 +11,9 @@ Themes:
 Difficulty: large
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: issued (PyAutoBrain#835)
 Filed: 2026-12-08
+Issued: 2026-12-08
 Epic: physiology-life
 Phase: 5b
 Consequence: judge
@@ -90,14 +91,14 @@ The human approved this plan and ruled both amendments as drafted, and the 5a/5b
    (`autonomic:<key>`), `_measure(kind="attention")`, and a watcher-side time cap and token cap
    enforced with `claude_stop`.
 2. A slot command file the attention session writes; the tick applies it through
-   `_apply_command(who="life")`, filtered to the allowed commands. No GitHub comment.
+   `_apply_command(who="autonomic")`, filtered to the allowed commands. No GitHub comment.
 3. Repairs as ops the tick applies, each reversible and each recorded: drop a branchless
    non-`filed` claim row (Mind writer), release a stale lease (slot marker), refetch the
    Mind origin (Mind writer fetch, inside the existing cadence cap), add a brief exclude
    (a `counters["excluded"]` overlay in `_brief.effective`; the brief file is not edited),
    re-kick the watcher.
 4. Keyed bug drafts through the one Mind writer: a create-or-bump op that files
-   `draft/bug/pyautobrain/life_<key>.md` with `Source-key:` and bumps `Seen:` on a repeat.
+   `draft/bug/pyautobrain/autonomic_<key>.md` with `Source-key:` and bumps `Seen:` on a repeat.
 5. The look before an early close: when early-close-held fires and no attention session
    has run for it, start one and hold `close_early` until it ends or hits its time cap.
 

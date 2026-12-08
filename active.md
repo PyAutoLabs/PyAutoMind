@@ -1,4 +1,15 @@
 
+## physiology-life-p5b
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/835
+- issued: 2026-12-08
+- session: claude-code-desktop (laptop)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/physiology-life-p5b
+- prompt: active/physiology_life_p5b_attention_acts.md
+- heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate); human development-only override for phase 5 ("Yes, override"), carried into 5b on "prm and continue"
+- repos:
+  - PyAutoBrain: feature/physiology-life-p5b
+
 ## group-sensitivity-pin-cosmology
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/737
 - issued: 2026-12-08
