@@ -109,7 +109,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-08-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 10 finished, 1 refusal reasons · tokens 2154303 of 5000000 (cache-read 57269357) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T15:20:54Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
+Live: LIVE · 1 running, 11 finished, 1 refusal reasons · tokens 2197908 of 5000000 (cache-read 59051552; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T15:25:01Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
 
 _(nothing to review yet)_
 
@@ -1750,7 +1750,7 @@ Use the start-dev skill. active/source_clumps_robust_scale.md
 
 </details>
 
-<details><summary>📋 <a href="active/subtract_a_local_background_from_epsf_star.md">Subtract a local background from ePSF star stamps; fix the PSF diagnostics</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/98">issue #98</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/subtract_a_local_background_from_epsf_star.md">Subtract a local background from ePSF star stamps; fix the PSF diagnostics</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/98">issue #98</a> — issued 2026-12-08 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/99">PyAutoReduce#99</a></summary>
 
 ```
 Use the start-dev skill. active/subtract_a_local_background_from_epsf_star.md
