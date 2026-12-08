@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 317 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -211,7 +211,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 78
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1807,7 +1807,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 26 · gpu 1
+Lanes: any 238 · local-dev 27 · ral 27 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2231,7 +2231,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 59</summary>
+<summary><b>bug</b> — 60</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2381,6 +2381,14 @@ Use the start-dev skill. draft/bug/autofit/nautilus_refuses_one_parameter_prior_
 
 ```
 Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_workspace/align_autolens_workspace_prior_configs_with_cons.md">Align autolens_workspace prior configs with Constant redshift defaults</a> — autolens_workspace · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_workspace/align_autolens_workspace_prior_configs_with_cons.md
 ```
 
 </details>
