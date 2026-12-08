@@ -19,8 +19,9 @@
 - prompt: active/group_subhalo_sensitivity_free_cosmology.md
 - repos:
   - autolens_workspace: feature/group-sensitivity-pin-cosmology
-- corrective-red: reason "release validation FAILED (stage integrate)"; authorization pending (human comment on autolens_workspace#737 before push)
-- tier: supervised — merge mode: human merge (corrective-PR exception forbids automatic merge)
+- pr: https://github.com/PyAutoLabs/autolens_workspace/pull/738
+- status-note: awaiting-merge; scoped dev-ship gate GREEN, so no corrective-RED exception was needed
+- tier: supervised — merge mode: human /prm (Witness needs the next Release Integrate group shard green)
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
