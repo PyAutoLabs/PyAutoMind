@@ -21,8 +21,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/397
 - issued: 2026-12-08
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/colab-url-check-advice
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/398
 - prompt: active/url_check_colab_advice_names_latest_release.md
 - repos:
   - PyAutoHeart: feature/colab-url-check-advice
