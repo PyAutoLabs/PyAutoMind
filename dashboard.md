@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 312 |
+| [Backlog](#backlog) | 311 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -213,7 +213,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 73
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1670,6 +1670,14 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
+<details><summary>📋 <a href="active/nufft_non_square_pixel_scales.md">TransformerNUFFT ignores non-square pixel_scales (uses pixel_scales[0] for both axes)</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/728">issue #728</a> — library-dev</summary>
+
+```
+Use the start-dev skill. active/nufft_non_square_pixel_scales.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — awaiting-input</summary>
 
 ```
@@ -1841,7 +1849,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 22 · gpu 1
+Lanes: any 236 · local-dev 27 · ral 27 · wsl-data 22 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2257,7 +2265,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 57</summary>
+<summary><b>bug</b> — 56</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2543,14 +2551,6 @@ Use the start-dev skill. draft/bug/priors/14_replace_transform_stack_with_biject
 
 ```
 Use the start-dev skill. draft/bug/priors/z_features.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/nufft_non_square_pixel_scales.md">TransformerNUFFT ignores non-square pixel_scales (uses pixel_scales[0] for both axes)</a> — autoarray · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/nufft_non_square_pixel_scales.md
 ```
 
 </details>
