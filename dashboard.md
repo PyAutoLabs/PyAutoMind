@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 320 |
+| [Backlog](#backlog) | 321 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -208,7 +208,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 78
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 79
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1788,7 +1788,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · local-dev 28 · wsl-data 28 · ral 27 · gpu 1
+Lanes: any 239 · local-dev 28 · wsl-data 28 · ral 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2220,7 +2220,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 60</summary>
+<summary><b>bug</b> — 61</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2450,6 +2450,14 @@ Use the start-dev skill. draft/bug/autofit/model_identifier_ignores_jax_array_an
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/profile_prior_configs_make_cosmology_and_redshif.md">Profile prior configs: make cosmology and redshift constructor arguments Constant by default</a> — autogalaxy · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/profile_prior_configs_make_cosmology_and_redshif.md
 ```
 
 </details>
