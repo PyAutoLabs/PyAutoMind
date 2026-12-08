@@ -11,6 +11,8 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
+Issued: 2026-12-08
+Issue: https://github.com/PyAutoLabs/PyAutoHands/issues/350
 Witness: after two consecutive live releases, PyAutoFit, PyAutoGalaxy and PyAutoLens have no open "release <version>: Colab URL bump" PR and each library README's Colab link names the latest released workspace tag, with no human action between the releases
 
 Request (human, health chat, 2026-12-08): "give me a prompt to stop these Colab PRs

@@ -1,4 +1,18 @@
 
+## colab-latest-release-branch
+- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/350
+- issued: 2026-12-08
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/colab-latest-release-branch
+- prompt: active/colab_bump_prs_without_manual_merge.md
+- heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate; PyAutoPulse dashboard); human development-only override ("Override and plan")
+- repos:
+  - PyAutoHands: feature/colab-latest-release-branch
+  - PyAutoFit: feature/colab-latest-release-branch
+  - PyAutoGalaxy: feature/colab-latest-release-branch
+  - PyAutoLens: feature/colab-latest-release-branch
+
 ## physiology-life-p5b
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/835
 - issued: 2026-12-08
