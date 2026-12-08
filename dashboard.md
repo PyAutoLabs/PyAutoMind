@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 319 |
+| [Backlog](#backlog) | 321 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -110,12 +110,20 @@ _(last shift 2026-12-06-pm — closed, nothing to review · [shift issue #619](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
+**Highest priority** (filed as `high`) — showing 12 of 19
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/docs/autolens_assistant/ai_options_page_autolens_leg.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_workspace/group_subhalo_sensitivity_free_cosmology.md">Group subhalo sensitivity script fails the JAX trace preflight (free H0/Om0)</a> — autolens_workspace · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_workspace/group_subhalo_sensitivity_free_cosmology.md
 ```
 
 </details>
@@ -196,14 +204,6 @@ Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visua
 
 ```
 Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autocti/cti_upkeep_epic.md">CTI upkeep parity — bring PyAutoCTI and its satellites to the same…</a> — autocti · too-large · human-required · high</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 ```
 
 </details>
@@ -1788,7 +1788,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 28 · wsl-data 28 · ral 27 · gpu 1
+Lanes: any 239 · local-dev 28 · wsl-data 28 · ral 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1839,7 +1839,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 46</summary>
+<summary><b>feature</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1997,6 +1997,14 @@ Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_should_check_that
 
 ```
 Use the start-dev skill. draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautohands/colab_bump_prs_without_manual_merge.md">Stop library Colab URL bump PRs needing a manual merge every release</a> — pyautohands · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautohands/colab_bump_prs_without_manual_merge.md
 ```
 
 </details>
@@ -2212,7 +2220,15 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 60</summary>
+<summary><b>bug</b> — 61</summary>
+
+<details><summary>📋 <a href="draft/bug/autolens_workspace/group_subhalo_sensitivity_free_cosmology.md">Group subhalo sensitivity script fails the JAX trace preflight (free H0/Om0)</a> — autolens_workspace · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_workspace/group_subhalo_sensitivity_free_cosmology.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3625,7 +3641,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-55 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+56 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3664,6 +3680,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
+- `draft/bug/autolens_workspace/group_subhalo_sensitivity_free_cosmology.md — unknown theme keyword(s): lens`
 - `draft/bug/autolens_workspace/start_here_multistart_compile_time.md — unknown theme keyword(s): jax, compile-time, first-contact`
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md — unknown theme keyword(s): jax`
 - `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md — unknown theme keyword(s): critical-curves`
