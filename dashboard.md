@@ -1756,7 +1756,7 @@ Use the start-dev skill. active/targetspec_final_scale_ignores_the_instrument_s.
 
 </details>
 
-<details><summary>📋 <a href="active/url_check_colab_advice_names_latest_release.md">url_check.sh still tells people to use a date-tagged Colab URL</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/397">issue #397</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/url_check_colab_advice_names_latest_release.md">url_check.sh still tells people to use a date-tagged Colab URL</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/397">issue #397</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/398">PyAutoHeart#398</a></summary>
 
 ```
 Use the start-dev skill. active/url_check_colab_advice_names_latest_release.md
