@@ -183,11 +183,10 @@
 ## results-library-p5c-dr1-census
 - issue: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
 - issued: 2026-12-06
-- session: shift worker 2026-12-06-pm (e7e14635-8e93-4f6d-9c98-f296f7fc0302)
-- status: awaiting-input
-- question: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
+- session: shift worker 2026-12-08-pm (73d294a3-d3d3-4800-b8f6-dde9b0058bbb)
+- status: awaiting-job
 - prompt: active/results_library_p5c_dr1_census.md
 - epic: results-library (phase 5c)
-- note: no claim/worktree, no repo code change. RAL unreachable from the shift (ssh BatchMode refused); job 415560 logs unread. Hardened sbatch at Workspace/Science/scratch/results_library_p5c_census/census.sbatch.20261206 (README_2026-12-06.md).
-- next: human picks (a) resubmit with the hardened sbatch and give the job id, (b) fix shift SSH + grant a one-off hpc/sync submit, or (c) defer; then steps 3–4 after the job ends
+- note: Q49 (b) acted on in shift 2026-12-08-pm. 415560 died because the bundle lacked census.py (exit 2 masked by the trailing rm). Hardened census.sbatch.20261206 submitted via euclid_dr1 hpc/sync submit as RAL job 421193 (ral, 2 CPU, 24 h; PENDING; test-only start estimate ~2026-12-15). Logged as a Cortex euclid_dr1 note (a retired ledger lists no runs). No repo code change. https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7519474255
+- next: once `sacct -j 421193` shows COMPLETED, a ral-lane shift runs shape steps 3–4 (pull census/ + index/, README, af.export.verify, cortex library euclid_dr1); if it failed, read census.421193.err first
 - tier: supervised — merge mode: human /prm
