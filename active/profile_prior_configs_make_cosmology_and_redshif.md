@@ -9,6 +9,7 @@ Difficulty: medium
 Autonomy: safe
 Priority: normal
 Status: formalised
+Issued: 2026-12-08
 Consequence: judge
 Witness: af.Model(al.mp.dPIEMassSph).prior_count is 5 (centre x2, sigma, r_core, r_cut) and a new PyAutoGalaxy test fails if any profile prior config gives H0, Om0, redshift_object or redshift_source a non-Constant prior
 Review-minutes: 9

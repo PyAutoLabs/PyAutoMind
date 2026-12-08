@@ -10,6 +10,7 @@ Difficulty: medium
 Autonomy: safe
 Priority: normal
 Status: formalised
+Issued: 2026-12-08
 Consequence: judge
 Witness: every sensitivity script in autolens_workspace (imaging, interferometer and group subhalo/sensitivity, plus slam_source_parametric and slam_source_pixelized) finishes under the release profile (PYAUTO_TEST_MODE=1, real fit output and visualization) in under 300 s on the Heart Release Integrate runner
 Review-minutes: 9
