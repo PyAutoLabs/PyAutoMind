@@ -318,7 +318,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/100
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (a23a9d4b-c7b7-43d3-b4ce-eb66f8a25572)
-- status: library-dev
+- status: awaiting-review
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/101
+- next: close-out runs the witness (TestFinalScaleResolution), waits for CI, merges on green after siblings #92/#94/#96/#99
 - worktree: ~/Code/PyAutoLabs-wt/targetspec-final-scale
 - prompt: active/targetspec_final_scale_ignores_the_instrument_s.md
 - repos:
