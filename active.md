@@ -12,7 +12,6 @@
   - PyAutoBrain: ccr-2880a895-qhfye2
   - PyAutoMind: ccr-2880a895-qhfye2
 
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
