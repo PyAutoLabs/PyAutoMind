@@ -109,7 +109,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-08-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 11 finished, 1 refusal reasons · tokens 2197908 of 5000000 (cache-read 59051552; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T15:25:01Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
+Live: LIVE · 12 finished, 1 refusal reasons · tokens 2410251 of 5000000 (cache-read 64647728) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T15:33:14Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
 
 _(nothing to review yet)_
 
@@ -1758,7 +1758,7 @@ Use the start-dev skill. active/subtract_a_local_background_from_epsf_star.md
 
 </details>
 
-<details><summary>📋 <a href="active/targetspec_final_scale_ignores_the_instrument_s.md">TargetSpec.final_scale ignores the instrument's recommended output scale</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/100">issue #100</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/targetspec_final_scale_ignores_the_instrument_s.md">TargetSpec.final_scale ignores the instrument's recommended output scale</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/100">issue #100</a> — issued 2026-12-08 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/101">PyAutoReduce#101</a></summary>
 
 ```
 Use the start-dev skill. active/targetspec_final_scale_ignores_the_instrument_s.md
