@@ -296,3 +296,19 @@
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot (shift merge-cap 0)
 - repos:
   - PyAutoArray: feature/nufft-non-square-pixel-scales
+
+## epsf-local-background
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/98
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (04c89281-1ea1-4cc0-a6cb-762a13eb9b73)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/epsf-local-background
+- prompt: active/subtract_a_local_background_from_epsf_star.md
+- repos:
+  - PyAutoReduce: feature/epsf-local-background
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+  - [yellow] PyAutoFit: open PR 11d old
+  - [yellow] PyAutoGalaxy: open PR 11d old
+  - [yellow] PyAutoLens: open PR 11d old
+- tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
