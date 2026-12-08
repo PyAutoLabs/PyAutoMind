@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 10 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 23 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1596,14 +1596,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/align_autolens_workspace_prior_configs_with_cons.md">Align autolens_workspace prior configs with Constant redshift defaults</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/739">issue #739</a> — issued 2026-12-08 — awaiting-merge</summary>
-
-```
-Use the start-dev skill. active/align_autolens_workspace_prior_configs_with_cons.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -1847,7 +1839,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · local-dev 27 · ral 27 · wsl-data 20 · gpu 1
+Lanes: any 235 · local-dev 27 · ral 27 · wsl-data 20 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2263,7 +2255,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 53</summary>
+<summary><b>bug</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2413,6 +2405,14 @@ Use the start-dev skill. draft/bug/autofit/nautilus_refuses_one_parameter_prior_
 
 ```
 Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_assistant/align_assistant_and_euclid_prior_configs_constant_redshift.md">Make redshift/H0/Om0 priors Constant in the assistant and Euclid pipeline prior configs</a> — autolens_assistant · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_assistant/align_assistant_and_euclid_prior_configs_constant_redshift.md
 ```
 
 </details>
@@ -3475,7 +3475,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-08 | issued | <a href="active/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md">Offline rectangular mesh coverage</a> |
-| 2026-12-08 | issued | <a href="active/align_autolens_workspace_prior_configs_with_cons.md">Align autolens_workspace prior configs with Constant redshift defaults</a> |
+| 2026-12-08 | filed | <a href="draft/bug/autolens_assistant/align_assistant_and_euclid_prior_configs_constant_redshift.md">Make redshift/H0/Om0 priors Constant in the assistant and Euclid…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
@@ -3563,7 +3563,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-122 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+123 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3608,7 +3608,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
 - `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
 - `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`
-- _… and 82 more_
+- _… and 83 more_
 
 </details>
 

@@ -1,24 +1,4 @@
 
-## workspace-prior-constant-redshift
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/739
-- issued: 2026-12-08
-- session: Claude Code desktop (Opus 5.5), health chat
-- status: awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/workspace-prior-constant-redshift
-- prompt: active/align_autolens_workspace_prior_configs_with_cons.md
-- repos:
-  - autolens_workspace: feature/workspace-prior-constant-redshift
-  - autogalaxy_workspace: feature/workspace-prior-constant-redshift
-  - autolens_workspace_test: feature/workspace-prior-constant-redshift
-  - autogalaxy_workspace_test: feature/workspace-prior-constant-redshift
-  - HowToLens: feature/workspace-prior-constant-redshift
-  - HowToGalaxy: feature/workspace-prior-constant-redshift
-- heart-ack: RED at the start_dev door 2026-12-08 ("release validation FAILED (stage integrate)"); human said "do these one shot" with the RED verdict known; ships only on a GREEN scoped dev-ship gate
-- note: euclid_strong_lens_modeling_pipeline has the same overrides but is claimed by witt-wynne-b-norm-sky-pa; left for a follow-up
-- prs: autolens_workspace#740, autogalaxy_workspace#291, autolens_workspace_test#383, autogalaxy_workspace_test#143, HowToLens#143, HowToGalaxy#111
-- gate: scoped dev-ship GREEN 2026-12-08; smoke 3/3 pass
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

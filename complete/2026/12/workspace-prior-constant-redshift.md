@@ -1,3 +1,18 @@
+## Summary
+The prior config overrides in the six workspace and tutorial repos (`config/priors`) no longer free the cosmology and redshift arguments of mass profiles. Each `redshift_object`, `redshift_source`, `H0` and `Om0` block is now `type: Constant`, with the value of the matching library default from PyAutoGalaxy#841. These overrides were why the group sensitivity script fitted a free H0 and hit a JAX tracing failure.
+
+## Changed
+- autolens_workspace (7 YAMLs), autogalaxy_workspace (6), autolens_workspace_test (7), autogalaxy_workspace_test (11, CRLF line endings kept), HowToLens (7), HowToGalaxy (6). Only the key blocks changed.
+
+## Verification
+- With each repo's config, `af.Model` of every NFW-MCR, gNFW, SMBH and dPIE profile has no free redshift, H0 or Om0 prior. dPIE's library default is Constant on PyAutoGalaxy main.
+- Smoke runs in test mode passed: `cluster/mass_parameterizations.py`, `imaging/jax_likelihood/smbh.py`, HowToLens `tutorial_4_group_scale.py`. The scoped Heart dev-ship gate was GREEN.
+
+## Follow-up
+- autolens_assistant, autogalaxy_assistant, autocti_assistant and euclid_strong_lens_modeling_pipeline have the same free redshift and cosmology overrides. The Euclid pipeline was claimed by witt-wynne-b-norm-sky-pa at ship time. They were left for a separate task.
+
+## Original prompt
+
 # Align autolens_workspace prior configs with Constant redshift defaults
 
 Type: bug
