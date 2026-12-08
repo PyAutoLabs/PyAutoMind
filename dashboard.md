@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 10 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 23 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1596,14 +1596,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/colab_bump_prs_without_manual_merge.md">Stop library Colab URL bump PRs needing a manual merge every release</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/350">issue #350</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/351">PyAutoHands#351</a>, <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1831">PyAutoFit#1831</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840">PyAutoGalaxy#840</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/915">PyAutoLens#915</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
-
-```
-Use the start-dev skill. active/colab_bump_prs_without_manual_merge.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -1847,7 +1839,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 235 · local-dev 27 · ral 27 · wsl-data 20 · gpu 1
+Lanes: any 237 · local-dev 27 · ral 27 · wsl-data 20 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2263,7 +2255,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 54</summary>
+<summary><b>bug</b> — 56</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2401,6 +2393,14 @@ Use the start-dev skill. draft/bug/autofit/visualization_warmup_swallowed_except
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autofit/gradient_mode_atomic_write_tests_fail_under_xdist.md">test_gradient_mode and test_atomic_write fail when PyAutoFit tests run in parallel</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/gradient_mode_atomic_write_tests_fail_under_xdist.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> — autofit · small · supervised · normal</summary>
 
 ```
@@ -2429,6 +2429,14 @@ Use the start-dev skill. draft/bug/autolens_workspace/align_autolens_workspace_p
 
 ```
 Use the start-dev skill. draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautoheart/url_check_colab_advice_names_latest_release.md">url_check.sh still tells people to use a date-tagged Colab URL</a> — pyautoheart · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautoheart/url_check_colab_advice_names_latest_release.md
 ```
 
 </details>
@@ -3478,18 +3486,17 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-08 | issued | <a href="active/source_clumps_robust_scale.md"><code>Inversion.source_clumps_from</code> needs a robust scale — thresholding…</a> |
 | 2026-12-08 | issued | <a href="active/targetspec_final_scale_ignores_the_instrument_s.md">TargetSpec.final_scale ignores the instrument's recommended output…</a> |
 | 2026-12-08 | issued | <a href="active/subtract_a_local_background_from_epsf_star.md">Subtract a local background from ePSF star stamps; fix the PSF…</a> |
-| 2026-12-08 | issued | <a href="active/colab_bump_prs_without_manual_merge.md">Stop library Colab URL bump PRs needing a manual merge every release</a> |
 | 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 | 2026-12-08 | issued | <a href="active/residual_sky_pedestal_enters_the_hst_noise.md">Residual sky pedestal enters the HST noise map's source Poisson term</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-08 | issued | <a href="active/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md">Offline rectangular mesh coverage</a> |
+| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
@@ -3499,12 +3506,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | issued | <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
@@ -3514,12 +3521,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
+| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
@@ -3529,12 +3536,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 | 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
+| 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
@@ -3544,6 +3551,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
 | 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
 | 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
+| 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 
 </details>
 
@@ -3694,11 +3702,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
-- [PyAutoFit#1831](https://github.com/PyAutoLabs/PyAutoFit/pull/1831) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
 - [PyAutoFit#1825](https://github.com/PyAutoLabs/PyAutoFit/pull/1825) — `complete/2026/12/certified-point-solver.md`
+- [PyAutoFit#1831](https://github.com/PyAutoLabs/PyAutoFit/pull/1831) — `complete/2026/12/colab-latest-release-branch.md`
 - [PyAutoFit#1827](https://github.com/PyAutoLabs/PyAutoFit/pull/1827) — `complete/2026/12/factor-graph-fallback.md`
 - [PyAutoFit#1829](https://github.com/PyAutoLabs/PyAutoFit/pull/1829) — `complete/2026/12/fork-safe-test-pools.md`
 - [PyAutoFit#1817](https://github.com/PyAutoLabs/PyAutoFit/pull/1817) — `complete/2026/12/search-warning-empty-message.md`
@@ -3706,7 +3714,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#840](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
@@ -3727,6 +3734,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#765](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765) — `complete/2026/11/remove-r6-sweep-pins.md`
 - [PyAutoGalaxy#779](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779) — `complete/2026/11/sersic-cse-qr.md`
 - [PyAutoGalaxy#829](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829) — `complete/2026/12/chameleon-precision.md`
+- [PyAutoGalaxy#840](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840) — `complete/2026/12/colab-latest-release-branch.md`
 - [PyAutoGalaxy#827](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827) — `complete/2026/12/dpie-hessian-off-centre.md`
 - [PyAutoGalaxy#820](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820) — `complete/2026/12/elliptical-singular-deflections.md`
 - [PyAutoGalaxy#838](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838) — `complete/2026/12/nfw-centre-clip.md`
@@ -3741,7 +3749,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
-- [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3751,6 +3758,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#910](https://github.com/PyAutoLabs/PyAutoLens/pull/910) — `complete/2026/12/certified-point-solver.md`
 - [PyAutoLens#914](https://github.com/PyAutoLabs/PyAutoLens/pull/914) — `complete/2026/12/certified-point-solver.md`
 - [PyAutoLens#914](https://github.com/PyAutoLabs/PyAutoLens/pull/914) — `complete/2026/12/certified-solver-lattice-small-datasets.md`
+- [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `complete/2026/12/colab-latest-release-branch.md`
 - [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `complete/2026/12/point-fit-caching.md`
 
 
