@@ -267,3 +267,19 @@
 - status: awaiting-input (parked before the first edit: point-source reference for the IR star test; question on the issue)
 - prompt: active/route_a_star_selection_on_wfc3_ir.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## source-clumps-robust-scale
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/726
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (40b6340c)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/source-clumps-robust-scale
+- prompt: active/source_clumps_robust_scale.md
+- repos:
+  - PyAutoArray: feature/source-clumps-robust-scale
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+  - [yellow] PyAutoFit: open PR 11d old
+  - [yellow] PyAutoGalaxy: open PR 11d old
+  - [yellow] PyAutoLens: open PR 11d old
