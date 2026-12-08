@@ -289,7 +289,8 @@
 ## nufft-non-square-pixel-scales
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/728
 - session: shift worker 2026-12-08-pm (97e14086)
-- status: library-dev
+- status: awaiting-review
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/729
 - worktree: ~/Code/PyAutoLabs-wt/nufft-non-square-pixel-scales
 - prompt: active/nufft_non_square_pixel_scales.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot (shift merge-cap 0)

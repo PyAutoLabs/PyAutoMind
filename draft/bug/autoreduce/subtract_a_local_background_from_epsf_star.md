@@ -14,6 +14,7 @@ Consequence: glance
 Witness: on slacs0946+1006 the route A psf_full.fits outer-ring median is below 1e-5 of its peak and EE(0.5") is within 0.05 of the legacy PSF's
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # Subtract a local background from ePSF star stamps; fix the PSF diagnostics
