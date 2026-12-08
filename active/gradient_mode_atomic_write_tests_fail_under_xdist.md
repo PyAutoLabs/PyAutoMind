@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: glance
+Issued: 2026-12-08
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1833
 Witness: `python -m pytest test_autofit -n 4` on main passes `test_autofit/non_linear/test_gradient_mode.py` and `test_autofit/tools/test_atomic_write.py`, three runs in a row
 
 Request (human, 2026-12-08, after PyAutoHands#350): sort the follow-up "PyAutoFit's `test_gradient_mode` and `test_atomic_write` fail on `main` when the tests run in parallel."

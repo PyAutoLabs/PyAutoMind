@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: glance
+Issued: 2026-12-08
+Issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/397
 Witness: `heart/checks/url_check.sh` messages for `/blob/release/` and `/blob/main/` workspace Colab URLs name `/blob/latest-release/` as the fix, and its tests pass
 
 Request (human, 2026-12-08, after PyAutoHands#350): sort the follow-up "Heart's url_check.sh still tells people to 'use a date-tagged version', which is now the wrong advice."
