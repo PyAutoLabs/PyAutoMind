@@ -11,6 +11,7 @@ Difficulty: small
 Autonomy: supervised
 Priority: high
 Status: formalised
+Issued: 2026-12-08
 Consequence: glance
 Witness: scripts/group/features/advanced/subhalo/sensitivity/start_here.py passes under the release profile (PYAUTO_TEST_MODE=1, PYAUTO_SKIP_FIT_OUTPUT=0, PYAUTO_SKIP_VISUALIZATION=0) inside the 1800s cap, and the next Heart Release Integrate autolens/group shard is green
 
