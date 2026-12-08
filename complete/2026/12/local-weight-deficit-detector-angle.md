@@ -1,3 +1,13 @@
+Merged 2026-12-08 as PyAutoReduce#92 (5bd6c9451) via human /prm; issue PyAutoReduce#91 closed.
+
+What shipped: `local_weight_deficit(..., line_angles_deg=...)` also tests lines at each frame's detector-column angle on the north-up mosaic, at two band phases half a pixel apart and with no interpolation, so a weight stripe through the lens (slacs1430+4105) is no longer averaged away by row/column-only tests.
+
+Gates at PR-open: PyAutoReduce 198 passed (5 modules); independent Opus review FINDINGS → fixed → CLEAN; smoke n/a; Heart scoped STALE, RED under brief heart-ack.
+
+Human decisions at /prm (2026-12-08): (1) the witness slacs1430 min_line_ratio 0.786 (band 0.82±0.02, missed by 0.014) accepted as shipped; (2) the bits-336 change kept. No change made to the PR before merge.
+
+## Original prompt
+
 # `local_weight_deficit` cannot see detector-column stripes on a north-up mosaic
 
 Type: bug

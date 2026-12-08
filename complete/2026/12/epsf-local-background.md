@@ -1,3 +1,13 @@
+Merged 2026-12-08 as PyAutoReduce#99 (d836c3d94) via human /prm; issue PyAutoReduce#98 closed.
+
+What shipped (`autoreduce/psf/epsf.py`): each ePSF star stamp has the 3σ-clipped median of an annulus outside the extended kernel subtracted before the build (stamps with <50 usable annulus pixels dropped; `reduction.json` `psf.local_background` records annulus and level), and the PSF FWHM is now fitted rather than grid-snapped.
+
+Gates at PR-open: tests 129 passed, 3 skipped; witness on b02330e (ring/peak -5.9e-5, EE(0.5") 0.933 vs legacy 0.948, fwhm 1.854); review FINDINGS → fixed → CLEAN; Heart YELLOW under heart-ack.
+
+Human decision at /prm (2026-12-08): the stellar size cut / ring-median method accepted as shipped. No change made to the PR before merge.
+
+## Original prompt
+
 # Subtract a local background from ePSF star stamps; fix the PSF diagnostics
 
 Type: bug

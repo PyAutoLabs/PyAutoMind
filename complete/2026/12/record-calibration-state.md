@@ -1,3 +1,13 @@
+Merged 2026-12-08 as PyAutoReduce#94 (e46fe5481) via human /prm; issue PyAutoReduce#93 closed.
+
+What shipped: `reduction.json` records the calibration state and per-exposure facts — `acquire.exposure_facts`, one entry per combined exposure (file, rootname, asn_id, exptime, date/time, postargs, pattern, orientat, wcsname, per-chip mdrizsky/photflam), plus the CRDS context — and ACS `data.fits` now carries its filter (`FILTER1`/`FILTER2`). Finding C12 of `reduce_hst_f814w`.
+
+Gates at PR-open: witness PASS on head 6308ecc (fresh slacs0946+1006 reduction); tests 335 passed, 3 skipped; review FINDINGS → fixed → CLEAN; Heart scoped STALE + heart-ack RED.
+
+Human decision at /prm (2026-12-08): key name `acquire.exposure_facts` accepted (vs `acquire.exposures` as dicts). No change made to the PR before merge.
+
+## Original prompt
+
 # Record the calibration state and exposure facts a dataset depends on
 
 Type: bug

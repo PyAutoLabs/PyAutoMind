@@ -1,3 +1,13 @@
+Merged 2026-12-08 as PyAutoReduce#96 (ec58eedbb) via human /prm; issue PyAutoReduce#95 closed.
+
+What shipped: the HST noise map's source Poisson term is now `max(sci - S, 0) / t`, where S is the residual sky pedestal measured as the median of the blank-sky pixels `measure_background_scale` already selects; applied in both empirical and ivm modes. The shipped `data.fits` is unchanged.
+
+Gates at PR-open: 62 passed (noise_calibration, noise, keck_combine_psf); targeted smoke none selected; independent Opus review CLEAN; witness full/bkg 1.0047/1.0066/1.0057 <= 1.01; Heart scoped STALE, RED under heart-ack.
+
+Human decision at /prm (2026-12-08): the global blank-sky median sky accepted. No change made to the PR before merge.
+
+## Original prompt
+
 # Residual sky pedestal enters the HST noise map's source Poisson term
 
 Type: bug

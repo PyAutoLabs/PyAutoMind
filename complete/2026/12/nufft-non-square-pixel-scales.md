@@ -1,3 +1,11 @@
+Merged 2026-12-08 as PyAutoArray#729 (d39d1b6e2) via human /prm; issue PyAutoArray#728 closed.
+
+What shipped (`autoarray/operators/transformer.py`): `TransformerNUFFT` scales each axis by its own pixel size — `u` (columns) uses `pixel_scales[1]`, `v` (rows) `pixel_scales[0]` — for the NUFFT frequencies and the mask-origin offset. On non-square pixels the old code had ~0.65 relative error against `TransformerDFT`; square-pixel results do not change.
+
+Gates at PR-open: witness NUFFT vs DFT on a (10,12) mask with pixel_scales (0.5,0.25), forward rel 9.9e-13 (main 0.65), new test fails on main; operators 28 passed, inversion+dataset+fit 1645 passed; targeted smoke 9/9; review CLEAN. No change made to the PR before merge.
+
+## Original prompt
+
 # TransformerNUFFT ignores non-square pixel_scales (uses pixel_scales[0] for both axes)
 
 Type: bug

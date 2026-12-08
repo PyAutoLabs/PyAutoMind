@@ -1,3 +1,11 @@
+Merged 2026-12-08 as PyAutoReduce#101 (dbc6a7a2b) via human /prm; issue PyAutoReduce#100 closed.
+
+What shipped: `TargetSpec.final_scale` is `Optional[float] = None`, meaning "use the instrument's recommended scale"; `reduce_target` resolves it once after the adapter lookup, and `reduction.json` records the resolved value and its origin (`final_scale_source`). A WFC3/IR reduction left at defaults now drizzles at 0.065" instead of 0.05". An explicit value stays the user dial and must be positive.
+
+Gates at PR-open: PyAutoReduce 340 passed, 3 skipped; witness TestFinalScaleResolution 12 passed; targeted smoke none selected; review FINDINGS → CLEAN; Heart YELLOW under heart-ack. No change made to the PR before merge.
+
+## Original prompt
+
 # TargetSpec.final_scale ignores the instrument's recommended output scale
 
 Type: bug

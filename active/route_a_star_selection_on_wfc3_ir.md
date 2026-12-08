@@ -54,7 +54,8 @@ Witness: on the three SLACS F160W fields (program 11202) the route A star list c
 Consequence: route A's F160W PSF is built mostly from compact galaxies: FWHM 0.25 to 0.31"
 against 0.175 to 0.184" for the STScI library drizzled at the lens, and 4 to 7 x worse reduced
 chi^2 on stars. (Separately, its 31 to 44% flat pedestal is the already-filed star-stamp
-background bug, `subtract_a_local_background_from_epsf_star.md`.)
+background bug, fixed by PyAutoReduce#99 (merged 2026-12-08;
+`complete/2026/12/epsf-local-background.md`).)
 
 ## Evidence
 

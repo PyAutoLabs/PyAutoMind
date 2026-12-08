@@ -1,3 +1,13 @@
+Merged 2026-12-08 as PyAutoArray#727 (9c1217abf) via human /prm; issue PyAutoArray#726 closed.
+
+What shipped: `Inversion.source_clumps_from(..., scale="max", scale_percentile=99.0)`. `scale="max"` keeps today's behaviour; `scale="percentile"` thresholds against the reconstruction's 99th percentile, so the clump finder works on adaptive-mesh reconstructions whose maximum is an isolated spike (the max-scaled finder returned `[]` on four Euclid DR1 tiles, euclid_strong_lens_modeling_pipeline#78). An unknown `scale` raises.
+
+Gates at PR-open: PyAutoArray 91 passed; witness spike mesh [] at max, 10-px clump at p99; targeted smoke 1/1; independent Opus review CLEAN; Heart GREEN dev-ship. No change made to the PR before merge.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/727
+
+## Original prompt
+
 # `Inversion.source_clumps_from` needs a robust scale — thresholding against the raw maximum finds nothing on real adaptive-mesh reconstructions
 
 Type: feature
