@@ -1593,7 +1593,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/colab_bump_prs_without_manual_merge.md">Stop library Colab URL bump PRs needing a manual merge every release</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/350">issue #350</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/colab_bump_prs_without_manual_merge.md">Stop library Colab URL bump PRs needing a manual merge every release</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/350">issue #350</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/351">PyAutoHands#351</a>, <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1831">PyAutoFit#1831</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840">PyAutoGalaxy#840</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/915">PyAutoLens#915</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/colab_bump_prs_without_manual_merge.md
@@ -3708,6 +3708,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1831](https://github.com/PyAutoLabs/PyAutoFit/pull/1831) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3718,6 +3719,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#840](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
@@ -3751,6 +3753,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `active/colab_bump_prs_without_manual_merge.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
