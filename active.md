@@ -1,4 +1,16 @@
 
+## group-sensitivity-pin-cosmology
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/737
+- issued: 2026-12-08
+- session: Claude Code desktop (Opus 5.5), health chat
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/group-sensitivity-pin-cosmology
+- prompt: active/group_subhalo_sensitivity_free_cosmology.md
+- repos:
+  - autolens_workspace: feature/group-sensitivity-pin-cosmology
+- corrective-red: reason "release validation FAILED (stage integrate)"; authorization pending (human comment on autolens_workspace#737 before push)
+- tier: supervised — merge mode: human merge (corrective-PR exception forbids automatic merge)
+
 ## physiology-life-p5a
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/833
 - issued: 2026-12-08
