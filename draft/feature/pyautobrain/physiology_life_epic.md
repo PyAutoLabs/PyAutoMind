@@ -1,4 +1,4 @@
-# Physiology layer and Life (master orchestrator) epic: named processes, one supervisor…
+# Physiology layer and Autonomic (master orchestrator) epic: named processes, one supervisor…
 
 Type: feature
 Target: PyAutoBrain
@@ -11,7 +11,7 @@ Themes:
 Difficulty: too-large
 Autonomy: human-required
 Priority: high
-Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); phase 2 (registry and naming everywhere) COMPLETE 2026-12-07 (PyAutoBrain#828 + PyAutoMind#625, issue PyAutoBrain#827; record `complete/2026/12/physiology-life-p2.md`); phase 3 (the process key and the two process modules) COMPLETE 2026-12-07 (PyAutoBrain#830 + PyAutoMind#626, issue PyAutoBrain#829; record `complete/2026/12/physiology-life-p3.md`), built in a cloud session under the human's Heart RED override and merged on the human's /prm; phase 4 (reflexes, report-only) COMPLETE 2026-12-08 (PyAutoBrain#832 + PyAutoMind#628, issue PyAutoBrain#831; record `complete/2026/12/physiology-life-p4.md`), built in a cloud session under the human's Heart RED override; laptop replay witness PARTIAL, accepted by the human (early-close-held and worker-blocked fired; idle-with-room quiet on 2026-12-06-pm); next: phase 5 (attention), split 2026-12-08 into 5a (doctrine and record, nothing acts; issue PyAutoBrain#833, prompt `active/physiology_life_p5a_attention_doctrine.md`) and 5b (attention acts; prompt `draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md`, blocked by 5a); the human ruled amendments A1 and A2 on 2026-12-08 as drafted in the 5a prompt; built under the human's Heart RED override. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Life may start a session or issue a steering command
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself. Filed 2026-12-07; phase 1 (doctrine and names) COMPLETE 2026-12-07 (PyAutoBrain#826 + PyAutoMind#624; record `complete/2026/12/physiology-life-p1.md`); phase 2 (registry and naming everywhere) COMPLETE 2026-12-07 (PyAutoBrain#828 + PyAutoMind#625, issue PyAutoBrain#827; record `complete/2026/12/physiology-life-p2.md`); phase 3 (the process key and the two process modules) COMPLETE 2026-12-07 (PyAutoBrain#830 + PyAutoMind#626, issue PyAutoBrain#829; record `complete/2026/12/physiology-life-p3.md`), built in a cloud session under the human's Heart RED override and merged on the human's /prm; phase 4 (reflexes, report-only) COMPLETE 2026-12-08 (PyAutoBrain#832 + PyAutoMind#628, issue PyAutoBrain#831; record `complete/2026/12/physiology-life-p4.md`), built in a cloud session under the human's Heart RED override; laptop replay witness PARTIAL, accepted by the human (early-close-held and worker-blocked fired; idle-with-room quiet on 2026-12-06-pm); next: phase 5 (attention), split 2026-12-08 into 5a (doctrine and record, nothing acts; issue PyAutoBrain#833, prompt `active/physiology_life_p5a_attention_doctrine.md`) and 5b (attention acts; prompt `draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md`, blocked by 5a); the human ruled amendments A1 and A2 on 2026-12-08 as drafted in the 5a prompt; built under the human's Heart RED override. Phase 5 must bring two dated amendments to the human ("Shift brief = launch" and "The watcher's network surface") before Autonomic may start a session or issue a steering command
 Filed: 2026-12-07
 Epic: physiology-life
 Consequence: judge
@@ -70,7 +70,15 @@ the master's job.
 
 These are rulings. Later phases sharpen the wording; they do not reopen the decision.
 
-- **The master is named Life (master orchestrator).** Growth, homeostasis, metabolism and
+- **Renamed 2026-12-08 (human): the master is Autonomic (master orchestrator).** **Life**
+  now names the physiological processes running together, one cycle per shift (phase 6's
+  multi-process brief and `/shift` door are where Life becomes a thing you start).
+  **Consciousness** is reserved for future autonomous goal-setting and reflection. The
+  12-07 rejection of Autonomic ("the master does think") is superseded: the thinking half,
+  attention, is Autonomic's. The epic slug `physiology-life` and its filenames stay. The
+  rename ships in phase 5a (PyAutoBrain#833). Below, "Autonomic" replaces "Life" wherever
+  the master is meant; the 12-07 naming bullets are kept as history.
+- *(Superseded 2026-12-08, above.)* **The master is named Life (master orchestrator).** Growth, homeostasis, metabolism and
   adaptation are textbook characteristics of life; the thing doing all of them at once is
   the organism living. Rejected: Regulation (too loose), Circadian (says scheduling only),
   Allostasis (niche), Autonomic (the master does think, see below).
@@ -78,17 +86,17 @@ These are rulings. Later phases sharpen the wording; they do not reopen the deci
   them. *Attention*: a session started only when a reflex fires, which diagnoses, acts,
   records and ends. "Consciousness" is held back as a name until Life has a self-model
   across shifts and composes its own shifts (stages 2 and 3 below).
-- **Life is not a long-lived session.** Each attention session ends at its deliverable (an
+- **Autonomic is not a long-lived session.** Each attention session ends at its deliverable (an
   intervention record), so `policy/end_at_deliverable.md` and its hook are unchanged. A
-  per-shift Life log gives the sessions continuity. No tokens are spent watching.
+  per-shift Autonomic log gives the sessions continuity. No tokens are spent watching.
 - **One shift, several processes, one loop.** The brief gains a block per process with a
-  budget share; Life allocates between them and may move budget from a starved process to
+  budget share; Autonomic allocates between them and may move budget from a starved process to
   another instead of closing early. The one-open-brief rule stays.
-- **Mid-shift fixes to organ code start propose-only.** Life works around the problem,
+- **Mid-shift fixes to organ code start propose-only.** Autonomic works around the problem,
   opens the fix PR and files the bug draft; it does not merge a fix to the code it runs
   under. Widening that (pause, merge, pull, resume) is phase 7 and needs a ruling made on a
   window of judged interventions.
-- **The next test shift runs after phase 5**, with Life supervising one process. The
+- **The next test shift runs after phase 5**, with Autonomic supervising one process. The
   multi-process brief (phase 6) follows that shift.
 
 Standing from 2026-11-28: always show the descriptive name beside the physiology name
@@ -102,7 +110,7 @@ The request named "growth, testing" as example orchestrators. The human confirme
 "testing" meant Homeostasis (maintenance orchestrator). There is no fifth process and no
 Immunity; the verification campaigns and parity gates (autonomous-orchestrators phase
 7a) stay inside Homeostasis, as that epic already places them. The registry in phase 2
-lists four processes and Life.
+lists four processes and Autonomic.
 
 ## Design
 
@@ -112,7 +120,7 @@ lists four processes and Life.
 |---|---|---|
 | Anatomy | Organs: one repo each | `PyAutoMind/repos.yaml` |
 | Cognition | The Brain's conductors (decide and act) and faculties (read-only opinions) | `bin/pyauto-brain` rosters |
-| Physiology | Processes that run in cycles: Growth, Homeostasis, Metabolism, Adaptation, supervised by Life | new registry, below |
+| Physiology | Processes that run in cycles: Growth, Homeostasis, Metabolism, Adaptation, supervised by Autonomic | new registry, below |
 
 Vocabulary: a shift is one circadian cycle; a shadow shift is dreaming; the M3 gate is
 maturation.
@@ -138,7 +146,7 @@ board, goals-line prefix.
   Metabolism and Adaptation are registered as `planned` and not built here.
 - Phase 3 is a tagging change. It does not restructure `_orchestrator.py`.
 
-### Life: reflexes
+### Autonomic: reflexes
 
 Deterministic, computed each tick, each with a set point, each emitting an `anomaly` event
 with an evidence bundle:
@@ -149,14 +157,14 @@ with an evidence bundle:
 - a worker blocked on a prompt past a threshold
 - a stale or dirty Mind checkout
 - ledger ops set aside
-- an early close about to fire with tasks still held (Life gets a look first)
+- an early close about to fire with tasks still held (Autonomic gets a look first)
 - token burn far from forecast
 
 The word "vitals" is taken by the Heart-reading faculty; these are called reflexes.
 
-### Life: attention
+### Autonomic: attention
 
-One session per anomaly, spawned from a template with a token cap, a time cap and the Life
+One session per anomaly, spawned from a template with a token cap, a time cap and the Autonomic
 log to read first. It may read anything. It may act only through:
 
 - the existing steering commands (`pause`, `resume`, `drop`, `stop`, `add`, `cap`, `kill`,
@@ -183,7 +191,7 @@ is the dispatch as today.
 
 ## Growing into the name
 
-| Stage | What Life can do | In this epic |
+| Stage | What Autonomic can do | In this epic |
 |---|---|---|
 | 1 | Reflexes plus attention on anomalies, within a shift the human starts | phases 4 to 6 |
 | 2 | A self-model across shifts: one picture of processes, boards, Heart, queue and budgets, and a memory of which interventions worked | later |
@@ -195,7 +203,7 @@ is the dispatch as today.
 
 Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
 
-1. **Doctrine and names (prose only).** A dated `AUTONOMY.md` section for Life: the two
+1. **Doctrine and names (prose only).** A dated `AUTONOMY.md` section for Autonomic: the two
    halves, the effectors, the never-list, the intervention record, propose-only organ
    fixes, a revert condition. `ORGANISM.md` gains the three layers and the vocabulary.
    Write down the rule that decisions belong in conductors and processes, never in the
@@ -246,9 +254,9 @@ Phase numbers start at 1. In the planning chat they were numbered 0 to 6.
 
 ## Risks
 
-- **Life hides bugs by quietly fixing them.** Guard: a draft per intervention, the repeat
+- **Autonomic hides bugs by quietly fixing them.** Guard: a draft per intervention, the repeat
   count, the digest table.
-- **Life makes a shift worse.** Guard: reversible effectors only, the intervention cap,
+- **Autonomic makes a shift worse.** Guard: reversible effectors only, the intervention cap,
   the token sub-budget, the human's row-by-row rulings and the revert condition.
 - **Phase 3 destabilises the tick** just after shift-reliability closed. Guard: tagging
   only, with the existing suites and the replay as the witness.

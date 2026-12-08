@@ -1054,17 +1054,17 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 2 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — ledger: <code>draft/feature/pyautobrain/physiology_life_epic.md</code> — FILED 2026-12-07; human rulings recorded in the ledger (name Life; reflexes + attention, no long-lived session; one multi-process…</summary>
+<details><summary>📋 <b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — ledger: <code>draft/feature/pyautobrain/physiology_life_epic.md</code> — FILED 2026-12-07; human rulings recorded in the ledger (name Life, renamed 2026-12-08 to Autonomic (master orchestrator) with…</summary>
 
 ```
-Continue the 'Physiology layer and Life (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a `process` key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention' epic. Its canonical state lives in draft/feature/pyautobrain/physiology_life_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. The human confirmed 2026-12-07 that "testing" meant Homeostasis: four processes and Life, no fifth. Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
+Continue the 'Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a `process` key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention' epic. Its canonical state lives in draft/feature/pyautobrain/physiology_life_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. The human confirmed 2026-12-07 that "testing" meant Homeostasis: four processes and Life, no fifth. Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_epic.md">Physiology layer and Life (master orchestrator) epic: named processes, one supervisor…</a> — pyautobrain · too-large · human-required · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_epic.md">Physiology layer and Autonomic (master orchestrator) epic: named processes, one supervisor…</a> — pyautobrain · too-large · human-required · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/physiology_life_epic.md
@@ -1072,7 +1072,7 @@ Use the start-dev skill. draft/feature/pyautobrain/physiology_life_epic.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md">Physiology and Life phase 5b: attention acts</a> — pyautobrain · large · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md">Physiology and Autonomic phase 5b: attention acts</a> — pyautobrain · large · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md
@@ -1665,7 +1665,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Life phase 5a: the attention doctrine and record (nothing acts)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/833">issue #833</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Autonomic phase 5a: the attention doctrine and record (nothing acts)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/833">issue #833</a> — issued 2026-12-08 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p5a_attention_doctrine.md
@@ -3479,7 +3479,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-08 | issued | <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Life phase 5a: the attention doctrine and record…</a> |
+| 2026-12-08 | issued | <a href="active/physiology_life_p5a_attention_doctrine.md">Physiology and Autonomic phase 5a: the attention doctrine and record…</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |

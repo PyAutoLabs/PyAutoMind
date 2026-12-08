@@ -1,4 +1,4 @@
-# Physiology and Life phase 5b: attention acts
+# Physiology and Autonomic phase 5b: attention acts
 
 Type: feature
 Target: PyAutoBrain
@@ -24,19 +24,21 @@ Blocked-by: physiology-life-p5a
 
 ## Why
 
-Phase 4 (record `complete/2026/12/physiology-life-p4.md`, PyAutoBrain#832) gave Life
+Phase 4 (record `complete/2026/12/physiology-life-p4.md`, PyAutoBrain#832) gave Autonomic
 (master orchestrator) its reflexes: eight deterministic, report-only health checks that
 emit `anomaly` events. Its laptop replay caught the 2026-12-06-pm early close and the
 2026-11-06 blocked worker, but only after the fact. Phase 5 builds the other half,
 *attention*: a short session started only when a reflex fires, which diagnoses, acts
 through the steering commands and a fixed list of reversible repairs, writes one
 intervention record, files one keyed bug draft and ends. The doctrine is AUTONOMY.md
-"Life (master orchestrator) and its interventions — 2026-12-07". Until the two dated
+"Autonomic (master orchestrator) and its interventions — 2026-12-07". Until the two dated
 amendments below are ruled, nothing in that section is granted, so this phase brings
-them to the human first. The next test shift runs after this phase, with Life
+them to the human first. The next test shift runs after this phase, with Autonomic
 supervising one process.
 
 ## Rulings (human, 2026-12-08)
+
+- **Rename.** The master orchestrator is **Autonomic (master orchestrator)**; **Life** names the processes running together; **Consciousness** is reserved for future autonomous goal-setting and reflection. Folded into 5a: the AUTONOMY.md section becomes "Autonomic (master orchestrator) and its interventions", the registry key `life` becomes `autonomic`, and docs and tests follow. The epic slug and filenames stay.
 
 The human approved this plan and ruled both amendments as drafted, and the 5a/5b split.
 
@@ -79,14 +81,14 @@ The human approved this plan and ruled both amendments as drafted, and the 5a/5b
   `_record_events` does not return the new anomalies.
 - Digest: `_digest.reflex_lines` renders the Reflexes section outside `SECTIONS`.
 - Organ rule: `_brief.SELF_PATHS` names `agents/conductors/batch/` but not
-  `agents/physiology/`, so Life's own code is not yet the shift's own code.
+  `agents/physiology/`, so Autonomic's own code is not yet the shift's own code.
 
 ## What to build
 
 1. A third session kind, `spawn_attention`, beside `spawn_closeout`, with its own template
-   (`attention_template.md`: read the Life log first, diagnose, act only through the slot
+   (`attention_template.md`: read the Autonomic log first, diagnose, act only through the slot
    command file and the allowlist, write the intervention row, end), its own name
-   (`life:<key>`), `_measure(kind="attention")`, and a watcher-side time cap and token cap
+   (`autonomic:<key>`), `_measure(kind="attention")`, and a watcher-side time cap and token cap
    enforced with `claude_stop`.
 2. A slot command file the attention session writes; the tick applies it through
    `_apply_command(who="life")`, filtered to the allowed commands. No GitHub comment.
