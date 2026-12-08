@@ -246,9 +246,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/95
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (90673262-ca85-4287-8b16-49bf3e90cae9)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/residual-sky-pedestal-noise
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/96
 - prompt: active/residual_sky_pedestal_enters_the_hst_noise.md
+- next: decision-taken (global blank-sky median sky; applied in empirical + ivm) -> human /prm; witness 1.0047/1.0066/1.0057 <= 1.01
 - repos:
   - PyAutoReduce: feature/residual-sky-pedestal-noise
 - heart-ack:
