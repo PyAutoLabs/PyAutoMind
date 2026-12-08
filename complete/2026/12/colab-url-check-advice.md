@@ -1,3 +1,13 @@
+## colab-url-check-advice
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/397
+- completed: 2026-12-08
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/398
+
+- url_check.sh: the `/blob/release/` and workspace `/blob/main/` Colab messages now name `/blob/latest-release/` (follow-up to PyAutoHands#350); the bumper comment is rewritten. The `/tree/release/` rule is a GitHub link, not Colab, and keeps its advice.
+- New test: `blob/latest-release/` Colab links pass the check. Heart tests 1771 passed.
+
+## Original prompt
+
 # url_check.sh still tells people to use a date-tagged Colab URL
 
 Type: bug

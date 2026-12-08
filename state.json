@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 25 in flight",
-  "updated": "2026-12-08T17:05:28Z",
+  "headline": "RED \u2014 23 picks \u00b7 24 in flight",
+  "updated": "2026-12-08T17:06:40Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,12 +70,6 @@
     },
     {
       "severity": "yellow",
-      "text": "url_check.sh still tells people to use a date-tagged Colab URL \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/398",
-      "prompt": "Use the start-dev skill. active/url_check_colab_advice_names_latest_release.md"
-    },
-    {
-      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard \u2014 failure (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md",
       "prompt": "`draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautonerves_nerves_board.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-07 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md \u2014 2026-12-07 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#723 \u2014 delaunaynn-barycentric-fallback",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/723",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#718 \u2014 hilbert-image-mesh-frame-independent",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/718",
       "prompt": null
     }
   ]
