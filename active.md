@@ -10,19 +10,6 @@
 - repos:
   - PyAutoBrain: feature/physiology-life-p5b
 
-## group-sensitivity-pin-cosmology
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/737
-- issued: 2026-12-08
-- session: Claude Code desktop (Opus 5.5), health chat
-- status: workspace-dev
-- worktree: ~/Code/PyAutoLabs-wt/group-sensitivity-pin-cosmology
-- prompt: active/group_subhalo_sensitivity_free_cosmology.md
-- repos:
-  - autolens_workspace: feature/group-sensitivity-pin-cosmology
-- pr: https://github.com/PyAutoLabs/autolens_workspace/pull/738
-- status-note: awaiting-merge; scoped dev-ship gate GREEN, so no corrective-RED exception was needed
-- tier: supervised — merge mode: human /prm (Witness needs the next Release Integrate group shard green)
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

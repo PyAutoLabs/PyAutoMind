@@ -1,3 +1,17 @@
+# group-sensitivity-pin-cosmology
+
+Fixed the only failing script in Heart Release Integrate run 47810327120 (Heart RED reason "release validation FAILED (stage integrate)"): `autolens_workspace/scripts/group/features/advanced/subhalo/sensitivity/start_here.py`. The companions' `af.Model(al.mp.dPIEMassSph)` left `H0` and `Om0` as free UniformPriors, so JAX traced `H0` into `FlatLambdaCDM`'s NumPy path (`TracerArrayConversionError`, `autogalaxy/cosmology/model.py:596`) and the trace preflight refused the fit. Pinned `H0 = 67.66`, `Om0 = 0.30966` as `group/start_here.py` does.
+
+- PR: autolens_workspace#738 (merged 2026-12-08, `ee79d6c128`); issue autolens_workspace#737.
+- Verified: failure reproduced locally under the release profile; with the pin the preflight passes; smoke profile passes (95 s); PR CI 8/8 green.
+- Not yet verified: the release-profile runtime against the 1800 s cap. Locally the run exceeded 1800 s, but the imaging sibling also exceeded 1200 s locally while passing in 78 s on CI, so the laptop is not a proxy. The next Release Integrate `autolens, group` shard is the witness.
+
+Follow-ups filed:
+- `draft/feature/autolens_workspace/sensitivity_mapping_scripts_need_a_fast_test.md`: a fast test mode for af.Sensitivity grids (no test-mode handling today; each cell pays full JIT compile and fit output).
+- `draft/bug/autogalaxy/profile_prior_configs_make_cosmology_and_redshif.md`: make H0, Om0 and redshift_object/redshift_source Constant in every profile prior config.
+
+## Original prompt
+
 # Group subhalo sensitivity script fails the JAX trace preflight (free H0/Om0)
 
 Type: bug
