@@ -1,3 +1,27 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/831
+- completed: 2026-12-08
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/832
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/628
+- epic: physiology-life, phase 4 (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: glance (declared), merged on the human's /prm because it adds a public name; Brain c74abc1, Mind cc78fed. CI GREEN 3/3 on Brain; Mind 3 success + 1 skipped (drift)
+- summary: |
+    Life (master orchestrator) got its first half: eight deterministic, report-only reflexes in `agents/physiology/_reflexes.py`. They are watcher-silent, idle-with-room, refusal-repeats, worker-blocked, mind-checkout, ledger-stuck, early-close-held and token-burn.
+    Each episode writes one `anomaly:<reflex>:<subject>:<since>` event with `needs_you` false, so no shift-issue comment is posted. The digest gains a reflex section. `pyauto-brain physiology reflexes [--replay <slot>]` reports them live or on a recorded slot.
+    No reflex pauses, stops, parks, spawns or changes a pick, cap, merge or close decision. The watcher now judges early close before the tick's events are written; nothing `_record_events` writes is read by `early_close_ready`.
+- decisions:
+    - idle-with-room counts only candidates the shift could actually run (reviewer S1). This trades a possible miss for no false positives on a shift with nothing runnable.
+- gates: Brain 3543 passed, 3 skipped; `tests/test_physiology_reflexes.py` 40 tests; no existing test file edited; physiology_sync --check clean. The independent Opus review returned FINDINGS (1 blocking, 5 should-fix, 5 nits); the blocker, S1–S5 and N1–N3 were fixed in d56daa2. Heart RED at the start_dev door under the human's development-only override.
+- witness: PARTIAL, accepted by the human. The laptop replay ran on 2026-12-08 from the PR head. On 2026-12-06-pm, `early-close-held` fired at 12:42Z (3 tasks held) but `idle-with-room` did not, because no candidate was runnable after the S1 fix. `token-burn` also fired at 12:06Z for two workers (2.0×, 2.2×). On 2026-11-06-pm (the re-run), `worker-blocked` fired at 11:39Z. On 2026-11-06-am (control), nothing fired.
+- traps:
+    - `physiology reflexes --replay` from a checkout outside the workspace needs `PYAUTO_ROOT=<workspace>`, or the sizing import fails looking for `PyAutoMind/repos.yaml` beside it.
+    - The orchestrator home on the laptop is `~/Code/PyAutoLabs-wt/.orchestrator/`. The 2026-11-06 re-run is the `-pm` slot.
+    - A ledger row ending in two blank lines fails `test_the_real_registries_round_trip_through_split` (Spawn Drift / privacy).
+- follow-ups:
+    - Phase 5 (Life acts) must bring the two dated amendments to the human first.
+    - Whether idle-with-room should see the 12-06-pm kind of stall is a possible later tuning; early-close-held covers it today.
+
+## Original prompt
+
 # Physiology and Life phase 4: Life's reflexes, report-only
 
 Type: feature
