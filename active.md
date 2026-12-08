@@ -301,8 +301,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/98
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (04c89281-1ea1-4cc0-a6cb-762a13eb9b73)
-- status: library-dev
+- status: awaiting-review
 - worktree: ~/Code/PyAutoLabs-wt/epsf-local-background
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/99
+- next: human decides the stellar size cut (decision-taken: method + ring median -5.9e-5 of peak, negative) at /prm
 - prompt: active/subtract_a_local_background_from_epsf_star.md
 - repos:
   - PyAutoReduce: feature/epsf-local-background
