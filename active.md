@@ -1,4 +1,28 @@
 
+## profile-prior-constant-cosmology
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/839
+- issued: 2026-12-08
+- session: Claude Code desktop (Opus 5.5), health chat
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/profile-prior-constant-cosmology
+- prompt: active/profile_prior_configs_make_cosmology_and_redshif.md
+- repos:
+  - PyAutoGalaxy: feature/profile-prior-constant-cosmology
+- tier: judge — merge mode: human /prm
+- heart-red-override: human 2026-12-08 (health chat), answered "Override for both" to "Authorize the development-only Heart RED override for these two tasks? It allows commit, push and opening PRs only; merging still needs a separate /prm with green checks, and no release." RED reasons: "release validation FAILED (stage integrate)"; "PyAutoHeart/workflows/Release Integrate: failure"; "Release validation: NOT release_ready — v2026.12.7.1.dev91701 profile=release". Gates: recorded at ship.
+
+## sensitivity-test-mode-grid
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1830
+- issued: 2026-12-08
+- session: Claude Code desktop (Opus 5.5), health chat
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/sensitivity-test-mode-grid
+- prompt: active/sensitivity_mapping_scripts_need_a_fast_test.md
+- repos:
+  - PyAutoFit: feature/sensitivity-test-mode-grid
+- tier: judge — merge mode: human /prm
+- heart-red-override: human 2026-12-08 (health chat), answered "Override for both" to "Authorize the development-only Heart RED override for these two tasks? It allows commit, push and opening PRs only; merging still needs a separate /prm with green checks, and no release." RED reasons: "release validation FAILED (stage integrate)"; "PyAutoHeart/workflows/Release Integrate: failure"; "Release validation: NOT release_ready — v2026.12.7.1.dev91701 profile=release". Gates: recorded at ship.
+
 ## colab-latest-release-branch
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/350
 - issued: 2026-12-08
@@ -12,6 +36,7 @@
   - PyAutoFit: feature/colab-latest-release-branch
   - PyAutoGalaxy: feature/colab-latest-release-branch
   - PyAutoLens: feature/colab-latest-release-branch
+- conflict-override: profile-prior-constant-cosmology, sensitivity-test-mode-grid (human 2026-12-08, health chat: "Override, run alongside"): those edit PyAutoGalaxy config/priors and PyAutoFit autofit/non_linear/grid/sensitivity only; this task's PyAutoFit/PyAutoGalaxy edits are docs-only (README.md, docs/, paper/)
 
 ## physiology-life-p5b
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/835
