@@ -314,3 +314,18 @@
   - [yellow] PyAutoGalaxy: open PR 11d old
   - [yellow] PyAutoLens: open PR 11d old
 - tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
+## targetspec-final-scale
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/100
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (a23a9d4b-c7b7-43d3-b4ce-eb66f8a25572)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/targetspec-final-scale
+- prompt: active/targetspec_final_scale_ignores_the_instrument_s.md
+- repos:
+  - PyAutoReduce: feature/targetspec-final-scale
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+  - [yellow] PyAutoFit: open PR 11d old
+  - [yellow] PyAutoGalaxy: open PR 11d old
+  - [yellow] PyAutoLens: open PR 11d old
+- tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot

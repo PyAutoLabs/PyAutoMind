@@ -14,6 +14,7 @@ Consequence: glance
 Witness: TargetSpec(name=..., ra=..., dec=..., instrument="wfc3_ir") drizzles at 0.065"/px and reduction.json records where the scale came from
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # TargetSpec.final_scale ignores the instrument's recommended output scale
