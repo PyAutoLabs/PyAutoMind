@@ -8,12 +8,12 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 10 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_10 queued · 3 questions_
+_11 queued · 3 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -80,16 +80,17 @@ _10 queued · 3 questions_
 
 **Queue** ([`queue.md`](queue.md)) — read-only; change it in a `/queue` chat
 
-1. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
-2. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
-3. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
-4. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
-5. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
-6. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
-7. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
-8. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
-9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
-10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+1. [Rectangular mesh coverage page: show the source reconstructions](draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md)
+2. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
+3. [autofit.campaign: per-stage status_root](draft/feature/autofit/campaign_per_stage_status_root.md)
+4. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
+5. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
+6. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
+7. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
+8. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
+9. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
+10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
+11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
 **Questions** (3 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
@@ -1839,7 +1840,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · local-dev 27 · ral 27 · wsl-data 20 · gpu 1
+Lanes: any 234 · local-dev 27 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2684,7 +2685,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 29</summary>
+<summary><b>research</b> — 30</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2770,6 +2771,14 @@ Use the start-dev skill. draft/research/autolens_profiling/critical_curve_oracle
 
 ```
 Use the start-dev skill. draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
 ```
 
 </details>
@@ -3464,15 +3473,16 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-08 | issued | <a href="active/subtract_a_local_background_from_epsf_star.md">Subtract a local background from ePSF star stamps; fix the PSF…</a> |
 | 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 | 2026-12-08 | issued | <a href="active/residual_sky_pedestal_enters_the_hst_noise.md">Residual sky pedestal enters the HST noise map's source Poisson term</a> |
+| 2026-12-08 | filed | <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-08 | issued | <a href="active/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md">Offline rectangular mesh coverage</a> |
-| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
@@ -3482,12 +3492,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | issued | <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
@@ -3497,12 +3507,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-27 | filed | <a href="draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md">Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard…</a> |
-| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
@@ -3512,12 +3522,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 | 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
-| 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
@@ -3527,7 +3537,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
 | 2026-11-12 | filed | <a href="draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md">autolens_profiling: drop the D12 eigen flag from CPU campaign legs…</a> |
 | 2026-11-12 | issued | <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> |
-| 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 
 </details>
 
