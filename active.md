@@ -12,7 +12,7 @@
 - pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1831
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/915
-- note: `latest-release` created at 2026.12.3.1 in the 7 workspaces 2026-12-08 (29 linked notebooks verified); library PRs safe to merge; 21 backlog bump PRs to close (human OK pending)
+- note: `latest-release` created at 2026.12.3.1 in the 7 workspaces 2026-12-08 (29 linked notebooks verified); library PRs safe to merge; 21 backlog bump PRs closed and their release/* branches deleted 2026-12-08
 - prompt: active/colab_bump_prs_without_manual_merge.md
 - heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate; PyAutoPulse dashboard); human development-only override ("Override and plan")
 - repos:
