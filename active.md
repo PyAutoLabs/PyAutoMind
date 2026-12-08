@@ -8,7 +8,6 @@
   - euclid_strong_lens_modeling_pipeline: feature/witt-wynne-b-norm-sky-pa (PR https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/147)
   - ECLIPSE_lens_catalogue: feature/witt-wynne-frame-note (PR https://github.com/PyAutoLabs/ECLIPSE_lens_catalogue/pull/14)
 - next: human /prm; merge ECLIPSE#14 together with euclid#147 (or once regenerated Witt-Wynne files are uploaded). Recreate a worktree from the remote branches if more edits are needed.
-- conflict-override: assistant-prior-constant-redshift (euclid#147 touches no config/priors; human said "do this" 2026-12-08)
 - tier: judge — merge mode: human /prm
 
 ## pyautolens-ii-case-studies
@@ -281,20 +280,3 @@
   - [yellow] PyAutoGalaxy: open PR 11d old
   - [yellow] PyAutoLens: open PR 11d old
 - tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
-
-## assistant-prior-constant-redshift
-- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/206
-- issued: 2026-12-08
-- session: Claude Code desktop (Opus 5.5), health chat
-- status: awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/assistant-prior-constant-redshift
-- prompt: active/align_assistant_and_euclid_prior_configs_constant_redshift.md
-- repos:
-  - autolens_assistant: feature/assistant-prior-constant-redshift
-  - autogalaxy_assistant: feature/assistant-prior-constant-redshift
-  - autocti_assistant: feature/assistant-prior-constant-redshift
-  - euclid_strong_lens_modeling_pipeline: feature/assistant-prior-constant-redshift
-- heart-ack: scoped dev-ship gate GREEN 2026-12-08 for these four repos; human said "do this"
-- prs: autolens_assistant#207, autogalaxy_assistant#52, autocti_assistant#46, euclid_strong_lens_modeling_pipeline#148
-- gate: scoped dev-ship GREEN 2026-12-08; euclid pipeline unit tests 551 passed
-- tier: judge — merge mode: human /prm
