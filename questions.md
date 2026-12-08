@@ -136,6 +136,16 @@ the ruling on the prompt.
 - asked: 2026-12-08T14:18Z
 - worker: 64c24d03
 
+### Q52. adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not — Slice 2 (rectangular fit arms) waits on slice 1's arms question on #7…
+- task: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7520308057
+- kind: question
+- ask: Slice 2 (rectangular fit arms) waits on slice 1's arms question on #725: answer that one, then the next shift builds them as local commits.
+- options: (a) Both meshes x cap3/uncapped/soft, workspace priors (6 arms) · (b) Bilinear only x cap3/uncapped/soft, workspace priors (3 arms) · (c) As Bilinear-only, but rescale each adapt image to peak 1 so weight_floor means the same on all · (d) Something else (say on the issue)
+- shift: 2026-12-08-pm
+- asked: 2026-12-08T14:36Z
+- worker: 292fd36e
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
