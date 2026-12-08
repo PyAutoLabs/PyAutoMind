@@ -1617,7 +1617,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/group_subhalo_sensitivity_free_cosmology.md">Group subhalo sensitivity script fails the JAX trace preflight (free H0/Om0)</a> — issued 2026-12-08</summary>
+<details><summary>📋 <a href="active/group_subhalo_sensitivity_free_cosmology.md">Group subhalo sensitivity script fails the JAX trace preflight (free H0/Om0)</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/737">issue #737</a> — issued 2026-12-08 — workspace-dev</summary>
 
 ```
 Use the start-dev skill. active/group_subhalo_sensitivity_free_cosmology.md
