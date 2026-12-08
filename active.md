@@ -1,4 +1,16 @@
 
+## physiology-life-p5a
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/833
+- issued: 2026-12-08
+- session: claude-code-desktop (laptop)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/physiology-life-p5a
+- prompt: active/physiology_life_p5a_attention_doctrine.md
+- heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate); human development-only override for phase 5 ("Yes, override")
+- note: phase 5 split 5a/5b on the human's approval 2026-12-08; amendments A1 and A2 ruled as drafted (in the prompt's "Rulings"); 5b prompt is draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md
+- repos:
+  - PyAutoBrain: feature/physiology-life-p5a
+
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
