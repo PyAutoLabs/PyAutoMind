@@ -91,8 +91,9 @@ _LIVE · 0 in progress_
 9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (0 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
+**Questions** (1 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
+- Q51 — Rectangular mesh coverage page is up (24 datasets): which arms should slice 2 prepare? (https://github.com/PyAutoLabs/PyAutoArray/issues/725, today)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 12 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 12 days)
 - Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 12 days)
@@ -106,7 +107,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-08-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 1 finished · tokens 294789 of 5000000 (cache-read 6497095) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T14:07:06Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
+Live: LIVE · 1 running, 3 finished · tokens 676821 of 5000000 (cache-read 19916499; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T14:18:49Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
 
 _(nothing to review yet)_
 
@@ -1635,7 +1636,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/local_weight_deficit_cannot_see_detector_column.md"><code>local_weight_deficit</code> cannot see detector-column stripes on a north-up mosaic</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/91">issue #91</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/local_weight_deficit_cannot_see_detector_column.md"><code>local_weight_deficit</code> cannot see detector-column stripes on a north-up mosaic</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/91">issue #91</a> — issued 2026-12-08 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/92">PyAutoReduce#92</a></summary>
 
 ```
 Use the start-dev skill. active/local_weight_deficit_cannot_see_detector_column.md
