@@ -17,8 +17,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/835
 - issued: 2026-12-08
 - session: claude-code-desktop (laptop)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/physiology-life-p5b
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/836
+- note: human ruling 2026-12-08 — idle-with-room also counts a named task held by another task's branchless claim (witness fault a)
 - prompt: active/physiology_life_p5b_attention_acts.md
 - heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate); human development-only override for phase 5 ("Yes, override"), carried into 5b on "prm and continue"
 - repos:
