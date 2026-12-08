@@ -241,3 +241,19 @@
 - prompt: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
 - epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 2 of 3)
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
+
+## residual-sky-pedestal-noise
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/95
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (90673262-ca85-4287-8b16-49bf3e90cae9)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/residual-sky-pedestal-noise
+- prompt: active/residual_sky_pedestal_enters_the_hst_noise.md
+- repos:
+  - PyAutoReduce: feature/residual-sky-pedestal-noise
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+  - [yellow] PyAutoFit: open PR 11d old
+  - [yellow] PyAutoGalaxy: open PR 11d old
+  - [yellow] PyAutoLens: open PR 11d old
+- tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
