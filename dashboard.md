@@ -1596,7 +1596,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/align_autolens_workspace_prior_configs_with_cons.md">Align autolens_workspace prior configs with Constant redshift defaults</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/739">issue #739</a> — issued 2026-12-08 — workspace-dev</summary>
+<details><summary>📋 <a href="active/align_autolens_workspace_prior_configs_with_cons.md">Align autolens_workspace prior configs with Constant redshift defaults</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/739">issue #739</a> — issued 2026-12-08 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/align_autolens_workspace_prior_configs_with_cons.md
