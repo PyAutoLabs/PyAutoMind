@@ -1,3 +1,18 @@
+# profile-prior-constant-cosmology
+
+Made `H0`, `Om0`, `redshift_object` and `redshift_source` `Constant` at the constructor default in every PyAutoGalaxy profile prior config (14 files, 20 profiles), so `af.Model(profile)` never samples model constants by default. Root cause found in the health chat on 2026-12-08: `dPIEMassSph` sampled `H0`/`Om0`, which JAX traced into `FlatLambdaCDM`'s NumPy path and broke Heart Release Integrate (autolens_workspace#737/#738).
+
+- PR: PyAutoGalaxy#841 (merged 2026-12-08, `298d00855c`); issue PyAutoGalaxy#839.
+- Guard test: `test_autogalaxy/test_priors_config.py::test__cosmology_and_redshift_arguments_are_constant_at_constructor_default`; witness `af.Model(ag.mp.dPIEMassSph).prior_count == 5` passes.
+- PyAutoGalaxy 2817 passed, PyAutoLens 1332 passed, 4 autolens_workspace scripts pass under smoke settings.
+- User-visible: these profiles' model identifiers changed, so re-running an existing default-prior search starts a new output folder.
+- Shipped under the human Heart RED development-only override (health chat, "Override for both").
+- Follow-up: `draft/bug/autolens_workspace/align_autolens_workspace_prior_configs_with_cons.md` (workspace prior configs still free the redshifts for 7 profiles).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841
+
+## Original prompt
+
 # Profile prior configs: make cosmology and redshift constructor arguments Constant by default
 
 Type: bug

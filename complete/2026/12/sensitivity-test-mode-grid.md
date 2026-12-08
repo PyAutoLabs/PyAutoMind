@@ -1,3 +1,16 @@
+# sensitivity-test-mode-grid
+
+Under any `PYAUTO_TEST_MODE`, `af.Sensitivity.run` now fits only the unmasked cell nearest the grid centre and fills the other cells as masked placeholders, keeping the full grid shape so `al.SubhaloSensitivityResult` and workspace post-processing still work. Release validation no longer pays a full JAX compile plus fit output for every grid cell. Real runs are unchanged. Library approach chosen by the human (health chat, 2026-12-08); a 1x1 grid was rejected because `SubhaloSensitivityResult._array_2d_from` needs neighbouring cells.
+
+- PR: PyAutoFit#1832 (merged 2026-12-08, `f6e004214f`); issue PyAutoFit#1830.
+- Tests: 6 new in `test_autofit/non_linear/grid/test_sensitivity/test_test_mode.py`; PyAutoFit 4446 passed.
+- All five autolens_workspace sensitivity scripts finish under release-profile settings with no script edits (laptop: group 596 s, was >1800 s; imaging 260 s, was >1200 s). The 300 s witness on the Release Integrate runner is checked on the next release run.
+- Shipped under the human Heart RED development-only override (health chat, "Override for both").
+
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1832
+
+## Original prompt
+
 # Sensitivity mapping scripts need a fast test mode so release validation does…
 
 Type: feature
