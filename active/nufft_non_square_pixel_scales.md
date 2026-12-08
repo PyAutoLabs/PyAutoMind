@@ -14,6 +14,7 @@ Consequence: glance
 Witness: on an all-false (10, 12) mask with pixel_scales (0.5, 0.25), `TransformerNUFFT.visibilities_from` agrees with `TransformerDFT.visibilities_from` to 1e-10 relative (today ~0.8 relative error), or `TransformerNUFFT` raises a clear error on non-square pixel scales.
 Review-minutes: 3
 Unattended: ready
+Verified: 2026-12-08 8d0e5bf1 (PyAutoArray)
 Lane: any
 Source: independent review of the PyAutoArray#707 branch (shift 2026-11-26-pm), PRE-EXISTING on main.
 

@@ -285,3 +285,13 @@
   - [yellow] PyAutoFit: open PR 11d old
   - [yellow] PyAutoGalaxy: open PR 11d old
   - [yellow] PyAutoLens: open PR 11d old
+
+## nufft-non-square-pixel-scales
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/728
+- session: shift worker 2026-12-08-pm (97e14086)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/nufft-non-square-pixel-scales
+- prompt: active/nufft_non_square_pixel_scales.md
+- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot (shift merge-cap 0)
+- repos:
+  - PyAutoArray: feature/nufft-non-square-pixel-scales
