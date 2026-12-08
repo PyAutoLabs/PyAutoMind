@@ -1692,7 +1692,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/93">issue #93</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/record_the_calibration_state_and_exposure_facts.md">Record the calibration state and exposure facts a dataset depends on</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/93">issue #93</a> — issued 2026-12-08 — awaiting-review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/94">PyAutoReduce#94</a></summary>
 
 ```
 Use the start-dev skill. active/record_the_calibration_state_and_exposure_facts.md
