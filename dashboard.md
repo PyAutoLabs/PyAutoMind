@@ -1673,7 +1673,7 @@ Use the start-dev skill. active/physiology_life_p5b_attention_acts.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_prior_configs_make_cosmology_and_redshif.md">Profile prior configs: make cosmology and redshift constructor arguments Constant by default</a> — issued 2026-12-08</summary>
+<details><summary>📋 <a href="active/profile_prior_configs_make_cosmology_and_redshif.md">Profile prior configs: make cosmology and redshift constructor arguments Constant by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/839">issue #839</a> — issued 2026-12-08 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/profile_prior_configs_make_cosmology_and_redshif.md
@@ -1697,7 +1697,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/sensitivity_mapping_scripts_need_a_fast_test.md">Sensitivity mapping scripts need a fast test mode so release validation does…</a> — issued 2026-12-08</summary>
+<details><summary>📋 <a href="active/sensitivity_mapping_scripts_need_a_fast_test.md">Sensitivity mapping scripts need a fast test mode so release validation does…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1830">issue #1830</a> — issued 2026-12-08 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/sensitivity_mapping_scripts_need_a_fast_test.md
