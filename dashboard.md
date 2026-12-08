@@ -1734,7 +1734,7 @@ Use the start-dev skill. active/sensitivity_mapping_scripts_need_a_fast_test.md
 
 </details>
 
-<details><summary>📋 <a href="active/source_clumps_robust_scale.md"><code>Inversion.source_clumps_from</code> needs a robust scale — thresholding against the raw maximum finds…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/726">issue #726</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/source_clumps_robust_scale.md"><code>Inversion.source_clumps_from</code> needs a robust scale — thresholding against the raw maximum finds…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/726">issue #726</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/727">PyAutoArray#727</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/source_clumps_robust_scale.md
@@ -3711,6 +3711,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `active/source_clumps_robust_scale.md`
 - [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoArray#717](https://github.com/PyAutoLabs/PyAutoArray/pull/717) — `complete/2026/11/adapt-mesh-weighting-library.md`
 - [PyAutoArray#720](https://github.com/PyAutoLabs/PyAutoArray/pull/720) — `complete/2026/11/convolver-blurring-image-warning.md`
