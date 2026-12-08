@@ -14,6 +14,7 @@ Consequence: glance
 Witness: on the three SLACS reductions (noise_calibration="empirical"), blank-sky full noise map / sigma_5 is within 1% of the background term alone (0.990 today), i.e. the source term adds no more than 1% on blank sky
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # Residual sky pedestal enters the HST noise map's source Poisson term
