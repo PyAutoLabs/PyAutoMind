@@ -11,6 +11,7 @@ Difficulty: small
 Autonomy: safe
 Priority: normal
 Status: formalised
+Issued: 2026-12-08
 Consequence: judge
 Witness: in an autolens_workspace run, af.Model(al.mp.NFWMCRLudlowSph).prior_count excludes redshift_object and redshift_source, and no file under autolens_workspace/config/priors gives H0, Om0, redshift_object or redshift_source a non-Constant prior
 Review-minutes: 9
