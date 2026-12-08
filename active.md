@@ -199,3 +199,16 @@
 - prompt: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md
 - epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 1 of 3)
 - tier: supervised — merge mode: none (research page for the human to judge; no PR)
+
+## local-weight-deficit-detector-angle
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/91
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (69548298-3e52-45bb-87c6-438e9bcb72f3)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/local-weight-deficit-detector-angle
+- prompt: active/local_weight_deficit_cannot_see_detector_column.md
+- repos:
+  - PyAutoReduce: feature/local-weight-deficit-detector-angle
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
