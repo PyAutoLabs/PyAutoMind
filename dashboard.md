@@ -1665,7 +1665,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p5b_attention_acts.md">Physiology and Autonomic phase 5b: attention acts</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/835">issue #835</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p5b_attention_acts.md">Physiology and Autonomic phase 5b: attention acts</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/835">issue #835</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/836">PyAutoBrain#836</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p5b_attention_acts.md
