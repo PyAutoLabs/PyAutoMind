@@ -19,18 +19,6 @@
 - gate: scoped dev-ship GREEN 2026-12-08; smoke 3/3 pass
 - tier: judge — merge mode: human /prm
 
-## xdist-test-isolation
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1833
-- issued: 2026-12-08
-- session: Claude Code desktop (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/xdist-test-isolation
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1834
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1834
-- prompt: active/gradient_mode_atomic_write_tests_fail_under_xdist.md
-- repos:
-  - PyAutoFit: feature/xdist-test-isolation
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

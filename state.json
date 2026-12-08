@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 24 in flight",
-  "updated": "2026-12-08T17:06:40Z",
+  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
+  "updated": "2026-12-08T17:16:26Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Align autolens_workspace prior configs with Constant redshift defaults \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/739",
       "prompt": "Use the start-dev skill. active/align_autolens_workspace_prior_configs_with_cons.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "test_gradient_mode and test_atomic_write fail when PyAutoFit tests run in parallel \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1834",
-      "prompt": "Use the start-dev skill. active/gradient_mode_atomic_write_tests_fail_under_xdist.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#718 \u2014 hilbert-image-mesh-frame-independent",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/718",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#715 \u2014 likelihood-lifecycle-r6-default-auto",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/715",
       "prompt": null
     }
   ]
