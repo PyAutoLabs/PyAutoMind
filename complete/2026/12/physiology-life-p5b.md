@@ -1,3 +1,26 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/835
+- completed: 2026-12-08
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/836
+- epic: physiology-life, phase 5b (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: judge (declared), merged on the human's /prm; Brain 3019fb6. CI GREEN 3/3 on 6c18a8c
+- summary: |
+    Autonomic (master orchestrator) acts. When a reflex amendment A1 rules fires, the watcher starts one attention session (`spawn_attention`, `attention_template.md`, `autonomic:<key>`, own --settings) capped at 20 minutes and 150k tokens and stopped with `claude stop` at every end (report, cap, shift end, early close, STOP), with stop retries.
+    Steering goes through a per-session slot file applied as `who: autonomic`: the ruled commands only, never `add`; Autonomic may only lower a `/cap` and only `/resume` its own pause. Five repairs: drop-branchless-claim (exact-text Mind-writer edit, refused on a duplicate slug), release-stale-lease (only once the session ended or was stopped; recorded `released`, never done), refetch-mind, add-exclude (a `counters["excluded"]` overlay), rekick-watcher.
+    The tick writes one `interventions.jsonl` row and files or bumps one keyed draft (`draft-keyed` Mind-writer op, `draft/bug/pyautobrain/autonomic_<key>.md`, `Source-key:`, `Seen:`). A running session holds an early close; early-close-held earns one session per shift.
+    Human ruling 2026-12-08: idle-with-room also counts a named task held by another task's branchless claim (`backlog_gates["origin_branchless"]`).
+- decisions:
+    - Narrowings beyond A1 sit in a dated "implementation note, narrowing only" after the ruled A1 text: a 50k-token floor, no session on an expired CLI login, none within the cap plus one tick of review-at, permission deny rules (gh, git push/fetch/pull/-C/remote, curl, wget, ssh, scp, the shift ledger script, web tools), no ledger dir / SSH agent / GitHub token in the session env, attention usage counted in token-budget.
+- gates: full suite 3679 passed, 1 skipped locally; CI 3678 passed, 2 skipped; three-fault witness passes (stale claim, stale Mind, blocked worker: one row and one draft each, repeat bumps Seen:); phase-4 replays unchanged (12-06-pm token-burn x2 + early-close-held; 11-06-pm worker-blocked; 11-06-am none). Independent Opus review FINDINGS (2 blocking, 4 should-fix, 4 nits), all fixed in 8cf26b9. Heart: dev-ship gate GREEN for PyAutoBrain; organism RED (release integrate); human dev-only override for phase 5.
+- witness: PASS (unit/fake-shift level). Not yet verified against a live `claude --bg`: the permission deny settings and the stripped session env; the next test shift is the first real check.
+- traps:
+    - CI wraps worker launches in a `systemd-run --scope` wrapper, so tests must read argv after `--name`, never a fixed index.
+    - The tenant firewall refuses satellite repo names (PyAutoFit, PyAutoGalaxy, ...) in unlisted organ files, tests included; use organ repos as fixtures. The first failing test hides it, because the firewall step runs after the tests.
+- follow-ups:
+    - The next test shift, with Autonomic supervising one process (Growth), then phase 6 (multi-process brief and /shift).
+    - `_brief._own_files` does not refuse a bare physiology file name without its path (from 5a).
+
+## Original prompt
+
 # Physiology and Autonomic phase 5b: attention acts
 
 Type: feature
