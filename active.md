@@ -218,3 +218,15 @@
 - heart-ack:
   - [red] release validation FAILED (stage integrate)
 - tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
+## record-calibration-state
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/93
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (d7e5a905-9441-4556-9ad6-93993151e13c)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/record-calibration-state
+- prompt: active/record_the_calibration_state_and_exposure_facts.md
+- repos:
+  - PyAutoReduce: feature/record-calibration-state
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
