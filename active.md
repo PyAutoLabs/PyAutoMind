@@ -27,8 +27,16 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/350
 - issued: 2026-12-08
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/colab-latest-release-branch
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/351
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1831
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/915
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1831
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/915
+- note: library PRs merge only after the one-off `latest-release` branch exists in the 7 workspaces (human OK pending); 21 backlog bump PRs to close (human OK pending)
 - prompt: active/colab_bump_prs_without_manual_merge.md
 - heart-ack: RED at the start_dev door 2026-12-08 (release validation failed at integrate; PyAutoPulse dashboard); human development-only override ("Override and plan")
 - repos:
