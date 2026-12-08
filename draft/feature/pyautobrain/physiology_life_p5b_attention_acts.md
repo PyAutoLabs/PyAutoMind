@@ -20,7 +20,6 @@ Witness: a fake shift with three injected faults — a branchless claim row that
 Review-minutes: 45
 Unattended: never
 Lane: local-dev
-Blocked-by: physiology-life-p5a
 
 ## Why
 

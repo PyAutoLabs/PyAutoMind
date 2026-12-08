@@ -1,3 +1,26 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/833
+- completed: 2026-12-08
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/834
+- epic: physiology-life, phase 5a (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: judge (declared), merged on the human's /prm; Brain 48ebad8. CI GREEN 3/3
+- summary: |
+    Renamed the master orchestrator to Autonomic (master orchestrator) (human, 2026-12-08). Life now names the physiological processes running together; Consciousness is reserved for future autonomous goal-setting and reflection. Registry key `life` → `autonomic`; generated blocks, board and router follow; the AUTONOMY.md section is "Autonomic (master orchestrator) and its interventions — 2026-12-07" with a dated rename note.
+    Wrote the human's amendments A1 ("Shift brief = launch") and A2 ("The watcher's network surface"), 2026-12-08. The never-list now says an attention session opens no fix PR.
+    Added `agents/physiology/_attention.py` (allowlists, budget, wants_session, the bounded `interventions.jsonl` record), the brief keys `attention:` (default on), `attention-cap:`, `attention-tokens:` with `brief --check`, `agents/physiology/` in `SELF_PATHS`, and the digest Interventions table with the two-or-more-shifts finding. Nothing acts: the tick is unchanged.
+- decisions:
+    - `attention:` defaults to on, per the spec ("off until the amendments are ruled, then on").
+    - The steering marker is `who: autonomic` (the ruling's `who: life`, renamed).
+    - The ORGANISM heading "Physiology: processes and Life" is kept; Life there now means the processes.
+- gates: full suite 3636 passed, 1 skipped (task worktree); 91 tests in tests/test_physiology_attention.py; existing tests edited only for the rename; physiology_sync --check clean. Independent Opus review FINDINGS (0 blocking, 4 should-fix, 5 nits), all fixed in be9e2b9. Heart: dev-ship gate GREEN for PyAutoBrain; organism RED (release integrate), shown not blocking; human dev-only RED override for phase 5 also recorded on #833.
+- witness: PASS — the 5a witness is unit-level (amendments present as ruled, allowlists, caps, digest table, brief keys, SELF_PATHS) and its tests are in the suite above; no session is started.
+- traps:
+    - `tests/test_workspace_root.py::test_root_resolves_beside_this_checkout` fails on main in the canonical checkout only (the resolver finds a `.pyauto-root` marker); it passes in a task worktree. Filed as a separate task suggestion.
+- follow-ups:
+    - Phase 5b (attention acts): `draft/feature/pyautobrain/physiology_life_p5b_attention_acts.md`.
+    - `_brief._own_files` does not refuse a bare physiology file name (e.g. `_reflexes.py`) without its path.
+
+## Original prompt
+
 # Physiology and Autonomic phase 5a: the attention doctrine and record (nothing acts)
 
 Type: feature
