@@ -1596,7 +1596,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/align_assistant_and_euclid_prior_configs_constant_redshift.md">Make redshift/H0/Om0 priors Constant in the assistant and Euclid pipeline prior configs</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/206">issue #206</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/align_assistant_and_euclid_prior_configs_constant_redshift.md">Make redshift/H0/Om0 priors Constant in the assistant and Euclid pipeline prior configs</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/206">issue #206</a> — issued 2026-12-08 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/align_assistant_and_euclid_prior_configs_constant_redshift.md

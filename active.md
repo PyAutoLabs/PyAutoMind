@@ -286,7 +286,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_assistant/issues/206
 - issued: 2026-12-08
 - session: Claude Code desktop (Opus 5.5), health chat
-- status: library-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/assistant-prior-constant-redshift
 - prompt: active/align_assistant_and_euclid_prior_configs_constant_redshift.md
 - repos:
@@ -295,4 +295,6 @@
   - autocti_assistant: feature/assistant-prior-constant-redshift
   - euclid_strong_lens_modeling_pipeline: feature/assistant-prior-constant-redshift
 - heart-ack: scoped dev-ship gate GREEN 2026-12-08 for these four repos; human said "do this"
+- prs: autolens_assistant#207, autogalaxy_assistant#52, autocti_assistant#46, euclid_strong_lens_modeling_pipeline#148
+- gate: scoped dev-ship GREEN 2026-12-08; euclid pipeline unit tests 551 passed
 - tier: judge — merge mode: human /prm
