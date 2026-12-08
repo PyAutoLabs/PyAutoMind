@@ -1620,7 +1620,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/gradient_mode_atomic_write_tests_fail_under_xdist.md">test_gradient_mode and test_atomic_write fail when PyAutoFit tests run in parallel</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1833">issue #1833</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/gradient_mode_atomic_write_tests_fail_under_xdist.md">test_gradient_mode and test_atomic_write fail when PyAutoFit tests run in parallel</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1833">issue #1833</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1834">PyAutoFit#1834</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/gradient_mode_atomic_write_tests_fail_under_xdist.md
@@ -3702,6 +3702,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1834](https://github.com/PyAutoLabs/PyAutoFit/pull/1834) — `active/gradient_mode_atomic_write_tests_fail_under_xdist.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
