@@ -14,6 +14,7 @@ Consequence: glance
 Witness: on the three SLACS F160W fields (program 11202) the route A star list contains the Gaia stars with G 17 to 20 and its median candidate concentration is within 10% of a point source
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # Route A star selection on WFC3/IR rejects the real stars and keeps galaxies
