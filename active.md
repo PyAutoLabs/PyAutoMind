@@ -272,11 +272,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/726
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (40b6340c)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/source-clumps-robust-scale
 - prompt: active/source_clumps_robust_scale.md
 - repos:
   - PyAutoArray: feature/source-clumps-robust-scale
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/727
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/727
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 - heart-ack:
   - [red] release validation FAILED (stage integrate)
