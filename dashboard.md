@@ -108,7 +108,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-08-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 5 finished, 1 refusal reasons · tokens 1139281 of 5000000 (cache-read 32715915) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T14:36:47Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
+Live: LIVE · 1 running, 6 finished, 1 refusal reasons · tokens 1276488 of 5000000 (cache-read 37200543; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T14:42:56Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
 
 _(nothing to review yet)_
 
@@ -1701,7 +1701,7 @@ Use the start-dev skill. active/record_the_calibration_state_and_exposure_facts.
 
 </details>
 
-<details><summary>📋 <a href="active/residual_sky_pedestal_enters_the_hst_noise.md">Residual sky pedestal enters the HST noise map's source Poisson term</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/95">issue #95</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/residual_sky_pedestal_enters_the_hst_noise.md">Residual sky pedestal enters the HST noise map's source Poisson term</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/95">issue #95</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/96">PyAutoReduce#96</a></summary>
 
 ```
 Use the start-dev skill. active/residual_sky_pedestal_enters_the_hst_noise.md

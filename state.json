@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-08T14:39:11Z",
+  "updated": "2026-12-08T14:43:18Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Profile prior configs: make cosmology and redshift constructor arguments Constant by default \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841",
       "prompt": "Use the start-dev skill. active/profile_prior_configs_make_cosmology_and_redshif.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Residual sky pedestal enters the HST noise map's source Poisson term \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/96",
+      "prompt": "Use the start-dev skill. active/residual_sky_pedestal_enters_the_hst_noise.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1831 \u2014 Stop library Colab URL bump PRs needing a manual merge every release",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1831",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1832 \u2014 Sensitivity mapping scripts need a fast test mode so release validation does\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1832",
       "prompt": null
     }
   ]
