@@ -14,6 +14,7 @@ Consequence: glance
 Witness: reduction.json local_weight_deficit.min_line_ratio for slacs1430+4105 reads 0.82 +/- 0.02 with acceptable: false
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-08 2e0cdfb3 (PyAutoReduce)
 Lane: wsl-data
 
 # `local_weight_deficit` cannot see detector-column stripes on a north-up mosaic
