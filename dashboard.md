@@ -109,7 +109,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-08-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 7 finished, 1 refusal reasons · tokens 1443787 of 5000000 (cache-read 41097309; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T14:53:11Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
+Live: LIVE · 1 running, 8 finished, 1 refusal reasons · tokens 1659381 of 5000000 (cache-read 47616916; 1 session(s) unmeasured) · review-at 2026-12-08T16:00:00Z (as of 2026-12-08T15:01:24Z) · [shift issue #629](https://github.com/PyAutoLabs/PyAutoMind/issues/629#issuecomment-7519401075)
 
 _(nothing to review yet)_
 
