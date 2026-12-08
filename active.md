@@ -259,3 +259,11 @@
   - [yellow] PyAutoGalaxy: open PR 11d old
   - [yellow] PyAutoLens: open PR 11d old
 - tier: glance (effective supervised) — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## route-a-star-selection-wfc3-ir
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
+- issued: 2026-12-08
+- session: shift worker 2026-12-08-pm (0bc258fa-6c8f-400f-87ad-04aec3d999ce)
+- status: awaiting-input (parked before the first edit: point-source reference for the IR star test; question on the issue)
+- prompt: active/route_a_star_selection_on_wfc3_ir.md
+- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot

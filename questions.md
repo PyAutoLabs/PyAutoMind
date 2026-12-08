@@ -146,6 +146,16 @@ the ruling on the prompt.
 - asked: 2026-12-08T14:36Z
 - worker: 292fd36e
 
+### Q53. route_a_star_selection_on_wfc3_ir — WFC3/IR route A star test: which point-source reference? 0946's own G…
+- task: active/route_a_star_selection_on_wfc3_ir.md
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
+- kind: question
+- ask: WFC3/IR route A star test: which point-source reference? 0946's own Gaia stars are 0.87 of the library PSF, so the witness as written cannot pass
+- options: (a) Field's own stellar locus (self-calibrated); witness restated vs the field's Gaia stars (recommended) · (b) Gaia DR3 star-identity prior, locus fallback; same restated witness · (c) Keep library PSF + witness as written: bring STDPSF into PyAutoReduce (bigger task) · (d) Something else (say on the issue)
+- shift: 2026-12-08-pm
+- asked: 2026-12-08T14:53Z
+- worker: 0bc258fa
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
