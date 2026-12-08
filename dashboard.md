@@ -1676,7 +1676,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/profile_prior_configs_make_cosmology_and_redshif.md">Profile prior configs: make cosmology and redshift constructor arguments Constant by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/839">issue #839</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/profile_prior_configs_make_cosmology_and_redshif.md">Profile prior configs: make cosmology and redshift constructor arguments Constant by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/839">issue #839</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841">PyAutoGalaxy#841</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/profile_prior_configs_make_cosmology_and_redshif.md
@@ -1700,7 +1700,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/sensitivity_mapping_scripts_need_a_fast_test.md">Sensitivity mapping scripts need a fast test mode so release validation does…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1830">issue #1830</a> — issued 2026-12-08 — library-dev</summary>
+<details><summary>📋 <a href="active/sensitivity_mapping_scripts_need_a_fast_test.md">Sensitivity mapping scripts need a fast test mode so release validation does…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1830">issue #1830</a> — issued 2026-12-08 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1832">PyAutoFit#1832</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/sensitivity_mapping_scripts_need_a_fast_test.md
@@ -3712,6 +3712,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoFit**
 
 - [PyAutoFit#1831](https://github.com/PyAutoLabs/PyAutoFit/pull/1831) — `active/colab_bump_prs_without_manual_merge.md`
+- [PyAutoFit#1832](https://github.com/PyAutoLabs/PyAutoFit/pull/1832) — `active/sensitivity_mapping_scripts_need_a_fast_test.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
@@ -3723,6 +3724,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoGalaxy**
 
 - [PyAutoGalaxy#840](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840) — `active/colab_bump_prs_without_manual_merge.md`
+- [PyAutoGalaxy#841](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841) — `active/profile_prior_configs_make_cosmology_and_redshif.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
