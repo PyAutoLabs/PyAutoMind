@@ -1,5 +1,23 @@
 # PyAutoInsight: one Pulse-style inference results table (phase 1)
 
+- issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/44 (closed)
+- pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/45 (merged 2026-12-09, merge commit 986212d)
+
+## What shipped
+- One filterable results table across instances, one row group per comparison problem: Nautilus baseline plus the fastest accepted non-Nautilus variant, seed-median aggregation, bold optimal row.
+- Per-problem detail pages with per-seed breakdown; fit figures via commit-pinned raw URL when a record declares one.
+- SLaM stage and pipeline-parent records hidden from the board (kept in snapshots); no record JSON inlined: dashboard.html 11.28 MB -> 215 KB, dashboard.md 8.05 MB -> 15 KB.
+- Likelihood evals fall back to diagnostics.values.likelihood_evals.
+- campaigns.yaml cleanup; new active campaign multi-galaxy-hard-samplers (autolens_inference#78, links #79, #76).
+- Tests: 221 passed; Chromium browser checks passed; Heart dev-ship gate (scoped) pass.
+
+## Follow-up
+- Phase 2 (fixed single-stage comparison problems per lens setup, fit PNG export, sampler runs on RAL) re-filed as `draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md`.
+
+## Original prompt
+
+# PyAutoInsight: one Pulse-style inference results table (phase 1)
+
 Type: maintenance
 Target: PyAutoInsight
 Repos:
