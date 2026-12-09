@@ -214,7 +214,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/44
 - issued: 2026-12-09
 - session: claude-code (bounded worker; session ID unavailable)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/45 (opened 2026-12-09, 8abc60c)
 - worktree: ~/Code/PyAutoLabs-wt/insight-results-table
 - prompt: active/inference_results_table_phase1.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes
