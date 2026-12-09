@@ -3,13 +3,15 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/843
 - issued: 2026-12-09
 - session: claude-code desktop (WSL), Opus 5.5 high effort (6356cb87-c17c-4da4-9e1d-952b433c8171)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/physiology-life-p6c-shift-door
 - repos:
   - PyAutoBrain: feature/physiology-life-p6c-shift-door
 - prompt: active/physiology_life_p6c_shift_door.md
 - epic: physiology-life (phase 6c of 6a/6b/6c)
 - note: folds in draft/feature/pyautobrain/shift_launch_from_phone.md (retire it at close-out); AUTONOMY.md idle-fetch amendment ruled by the human 2026-12-09 at plan approval
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/846
+- mind-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/631
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa
