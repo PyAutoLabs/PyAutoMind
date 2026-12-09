@@ -298,6 +298,25 @@ the Cortex ledger line carries the index hash. Pipeline legs wait until DR1
 v1.0 has shipped.
 Depends on: phases 2, 3 and 4.
 
+### Phase 6 — Project results website, published by the campaign (PyAutoFit, autolens_assistant, Cortex) — depends on 1, 2, 3
+
+Phase map: `draft/feature/autofit/results_library_p6_project_results_website.md`
+(filed 2026-12-09; slices 6a–6e, issued one at a time).
+
+- **6a site export** (`python -m autofit.export site`): from the index, a static
+  site tree and manifest; copies PNGs and summaries from folders or zips, never
+  links into `output/`; incremental.
+- **6b publish stage** (hpc-campaign): a `campaign.yaml` stage that runs the
+  export and an upload after each modelling stage, so no agent is asked.
+- **6c findings record and dated feed**: a human-confirmed finding per claim with
+  its evidence, plus an automatic dated entry per publish from the digest.
+- **6d hosting** (human decisions): one private site, a section per Cortex
+  project, on the ECLIPSE_lens_catalogue stack.
+- **6e organism wiring**: assistant skill step, Cortex card link, `hpc/sync publish`.
+
+Ruling F2 stands: the fit writes only `status.json`; the site is built post-run.
+Does not depend on 5c and does not touch 5d.
+
 ## Non-library lessons
 
 About half the pain was not PyAutoFit's (report §2, layers "project
@@ -352,3 +371,4 @@ follow only after the library PR merges.
 - 2026-11-16 — 5c filed as `draft/feature/autofit/results_library_p5c_dr1_census.md`. Human ruling: rebuild the census bundle from the released 2026.11.12.1 tags (not the staged pre-release mains 963ff296a / 68cbac3); repoint `census.py` to `/mnt/ral/jnightin/complete/euclid_dr1` (moved 2026-11-13). Prep attended in chat; the human submits.
 - 2026-11-16 — 5c CENSUS SUBMITTED by the human: RAL job 415560 (`rl_census_p5c`, partition `ral`, 2 CPU, 8G, 24 h; PENDING at submit). Bundle rebuilt from the 2026.11.12.1 tags (PyAutoFit 570abac2, PyAutoNerves b987c8d6; md5 ca274e80…), `census.py` repointed to `/mnt/ral/jnightin/complete/euclid_dr1`; login-node import check passed; 2026-11-02 files kept as `*.20261102`. Notes: `Workspace/Science/scratch/results_library_p5c_census/README_2026-11-16.md`. NEXT (follow-up session, after the job ends): pull `census/` + `index/`, README counts, `cortex.py library euclid_dr1 <index_dir>`.
 - 2026-11-23 — 5c CENSUS DID NOT RUN. RAL job 415560 shows `COMPLETED`, exit 0, **elapsed 00:00:01** (ended 2026-11-16T19:31): the census never started. `census.sbatch` has no `set -e` and ends with `rm -rf $WORK`, so a failed `tar`/`python3` still exits 0. Root cause unread: today `/mnt/ral` is not mounted on the euclid-saas login node (`/mnt/ral/jnightin` missing, so the job's `census.<id>.out/.err` and the bundle cannot be read); other users' `ral`/`gpu` jobs ran normally on 11-17 to 11-20. NEXT: once the mount is back, read `census.415560.{out,err}`; harden `census.sbatch` (`set -euo pipefail`, test the bundle and `/mnt/ral/jnightin/complete/euclid_dr1` up front, `exit` with the python code); **the human resubmits**. Nothing pulled; no Cortex line.
+- 2026-12-09 — PHASE 6 FILED (human "Yes, file it", after a review of how science results are inspected): `draft/feature/autofit/results_library_p6_project_results_website.md`, a phase map with slices 6a–6e (site export, campaign publish stage, findings record and dated feed, hosting, organism wiring); pilot `sdssj0946_subhalo_v2`. Nothing issued. Open before 6b: whether a RAL compute node can upload to R2, and which active projects run through `autofit.campaign`. NEXT: `/start_dev` on slice 6a when the human chooses.
