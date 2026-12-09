@@ -11,6 +11,8 @@ Difficulty: large
 Autonomy: human-required
 Priority: high
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/839
 Epic: physiology-life
 Consequence: judge
 Witness: (1) replays of two recorded single-process slots, 2026-12-08-pm (Growth) and 2026-12-03-pm (Homeostasis), give identical picks and digest apart from the new process fields; (2) a two-block brief (growth 70, homeostasis 30) passes `brief --check`, and the tick refuses it with a clear "multi-process briefs run from phase 6b" reason; (3) every existing `tests/test_orchestrator_*.py`, `tests/test_physiology_*.py` and `tests/test_batch_*.py` suite passes unchanged
