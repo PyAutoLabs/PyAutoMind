@@ -217,6 +217,25 @@ only while a brief is open (`policy/shift_watcher.md`).
     - sources: census, monitoring, release, hygiene, timing, noise   # the default: all six
     - cap: glance 5, judge 3         # per tier (notify | glance | judge); defaults notify 5, glance 5, judge 3
     - tiers: glance, judge           # the default; any of notify | glance | judge
+  - processes:                       # optional (phase 6a): one block per process, instead of process:/maintenance:
+    - growth:
+      - share: 70                    # whole percent 1-100 of token-budget, sessions and merge-cap; shares sum to <= 100
+      - tasks:
+        - draft/feature/<repo>/<name>.md
+      - backlog: scoped              # none | fill-idle | scoped, per block
+      - scoped:
+        - epics: <epic>
+      - exclude:
+        - draft/feature/<repo>/<name>.md
+    - homeostasis:
+      - share: 30
+      - tasks:                       # generated (Source-key) prompts
+        - draft/maintenance/<repo>/<name>.md
+      - backlog: none
+      - maintenance:                 # Homeostasis's block only
+        - sources: census, monitoring, release, hygiene, timing, noise
+        - cap: glance 5, judge 3
+        - tiers: glance, judge
 ```
 
 **The `maintenance:` block** (Phase 14.3, PyAutoBrain#737) makes the brief a
@@ -252,6 +271,29 @@ one the brief's shape contradicts (`homeostasis` without a `maintenance:` block,
 `--new --maintenance` writes `process: homeostasis`. It is a tag only: the
 watcher stamps it on every event in `events.jsonl`, in `counters.json` and on
 the digest's first line (`Process: …`), and no pick, cap or merge reads it.
+A brief with several process blocks tags each pick, and each event about a
+pick, with the pick's own process; `counters.json` totals each process under
+`processes`, and the digest adds a section per process and a `process` column
+in Interventions.
+
+**Process blocks** (physiology-life epic phase 6a, PyAutoBrain#839). A brief
+may name several processes in one `processes:` block, a key per process
+(`growth:`, `homeostasis:`). Each block has `share:` (a whole percent, 1-100,
+of the token budget, sessions and merge-cap alike; shares sum to at most 100,
+carved out of the totals, never added) and its own `tasks:`, `backlog:`,
+`scoped:` and `exclude:`; the Homeostasis block also has the `maintenance:`
+block, and the Growth block must not. Goals, caps, lanes, `review-minutes:`
+(one budget for the whole shift) and the other keys stay at the brief's top
+level; a top-level `exclude:` holds in every block. A brief without
+`processes:` is one process at share 100, as before. `brief --check` refuses
+`processes:` beside a top-level `process:`, `maintenance:`, `tasks:`,
+`backlog:` or `scoped:`; an unknown or not-live process; a process named
+twice; a share outside 1-100 or shares over 100; a task named in two blocks;
+and `maintenance:` in the wrong block. Each draft is decided by its own
+block: the block that names it, else Homeostasis's for a generated
+(`Source-key:`) prompt and Growth's for any other. Until phase 6b the
+watcher's tick refuses a brief with more than one block ("multi-process
+briefs run from phase 6b"); `brief --check` accepts it.
 
 **Goals come from [`goals.md`](../goals.md)** (PyAutoMind#565). `pyauto-brain
 batch brief --new <slot> --review-at <ISO>` writes a skeleton brief whose
