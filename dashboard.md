@@ -1645,7 +1645,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens setup…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/81">issue #81</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens setup…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/81">issue #81</a> — issued 2026-12-09 — running-on-ral (branch pushed @819f12f; laptop pilot passed 2026-12-09; no PR yet)</summary>
 
 ```
 Use the start-dev skill. active/fixed_stage_comparison_problems_phase2.md
