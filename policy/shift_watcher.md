@@ -23,9 +23,13 @@ What keeps the exemption narrow:
   `PyAutoMind/batches/<slot>.md` record carrying a `brief:` block whose
   `dispatched:` has passed and whose `review-at:` has not
   (`PyAutoBrain/AUTONOMY.md`, "Shift briefs and unattended `glance`"). A
-  tick with no open brief does nothing. **It finds the brief itself** on
-  Mind `origin/main`, read locally and never fetched for this, so only a
-  pushed brief opens; two open briefs grant nothing, and it idles saying so.
+  tick with no open brief does nothing but one read-only `git fetch` of Mind
+  `main`, at most every 5 minutes and never while `STOP` exists in its home
+  (`PyAutoBrain/AUTONOMY.md` watcher network surface, amendment 2026-12-09,
+  PyAutoBrain#843). **It finds the brief itself** on Mind `origin/main`, read
+  locally (`git show`), so only a pushed brief opens, from any machine, and
+  the shared checkout is never pulled or written; two open briefs grant
+  nothing, and it idles saying so.
   `PYAUTO_SHIFT_BRIEF` in its env file is only an override, honoured inside
   that brief's own window (2026-11-17, PyAutoBrain#659).
 - **An expired CLI login holds it.** When the login probe finds `loggedIn:
@@ -36,7 +40,8 @@ What keeps the exemption narrow:
   sweeps late arrivals; once `review-at:` + 45 min has passed and the digest
   is posted, it stops ticking that slot and renews no lease.
 - **Kill switch:** it checks for a `STOP` file in its slot directory **first**,
-  before reading anything else, and does nothing while that file exists. The
+  before reading anything else, and does nothing while that file exists. A
+  `STOP` file in the watcher's home holds the idle fetch (2026-12-09). The
   human can also write it from their phone by commenting `/stop` on the
   shift's issue, or comment `/pause` to hold spawns, re-dispatches and new
   close-outs until `/resume` (reaps and mentions continue)

@@ -291,9 +291,26 @@ level; a top-level `exclude:` holds in every block. A brief without
 twice; a share outside 1-100 or shares over 100; a task named in two blocks;
 and `maintenance:` in the wrong block. Each draft is decided by its own
 block: the block that names it, else Homeostasis's for a generated
-(`Source-key:`) prompt and Growth's for any other. Until phase 6b the
-watcher's tick refuses a brief with more than one block ("multi-process
-briefs run from phase 6b"); `brief --check` accepts it.
+(`Source-key:`) prompt and Growth's for any other. Since phase 6b the watcher
+runs a brief with several blocks in one loop, each process within its share's
+ceilings; an idle process's unspent budget (sessions, tokens and, since 6c,
+merges) can move to a process its own share refused, never raising a total.
+
+**One brief, two processes: `/shift`** (physiology-life phase 6c,
+PyAutoBrain#843; rulings of 2026-12-09). `pyauto-brain batch brief --new <slot>
+--processes growth=N,homeostasis=M --review-at <ISO> --mind <worktree> --home
+<home> --out <record>` writes the brief with both blocks: goals.md's goals,
+then the maintenance goal; Growth's block with the dev composer's named tasks
+and dip; Homeostasis's with the maintenance writer's generated prompts and
+`maintenance:`; the dev lanes; and `merge-cap: 5`, split by share (70/30 gives
+Growth 4 and Homeostasis 1). It is live unless `--shadow` (the whole shift),
+makes the shift issue as `brief --new` does, and files and closes drafts
+exactly as `--maintenance` does (commit them with the record). `brief --check`
+states each process's share in plain words ("Growth may merge 4 glance tasks
+unattended"), so the human sets the shares or `merge-cap:` before Go. The
+`/shift` skill (PyAutoBrain `skills/shift/`) walks the launch: compose, check,
+show the plan per process, take the heart-ack in the human's words, push on
+their Go.
 
 **Goals come from [`goals.md`](../goals.md)** (PyAutoMind#565). `pyauto-brain
 batch brief --new <slot> --review-at <ISO>` writes a skeleton brief whose
@@ -319,7 +336,11 @@ names a file, so writing the record — the dispatch — stays the human's act.
   `claude /login`).
 - **Only a pushed brief opens.** The watcher finds the brief itself on Mind
   `origin/main`: the one whose `dispatched:` has passed and whose
-  `review-at:` has not. A brief written but not pushed grants nothing.
+  `review-at:` has not. A brief written but not pushed grants nothing. While
+  no brief is open the watcher fetches Mind `main` at most every 5 minutes
+  (AUTONOMY.md, amendment 2026-12-09), so a brief pushed from the phone or
+  another machine opens within about 5 minutes; the shared checkout is never
+  pulled or written.
 - **Never two open briefs.** If two pushed briefs overlap, the watcher ticks
   neither and says `two open briefs on origin/main`.
 - **The watcher stops at `review-at:` + 45 min.** It posts the digest at
@@ -535,7 +556,10 @@ state, or every 10 minutes), never @-mentioning anyone. It shows each task's
 state, tokens against the budget, blocks, parks, refusals, time to `review-at:`
 and the steering commands. The human steers by commenting, the comment's first
 line one of `/pause`, `/resume`, `/drop <task>` or `/stop`; only their
-`mention_login` counts. Each command is acknowledged once, in that status
+`mention_login` counts. In a brief with process blocks, `/add <task>
+<process>` puts the task in that block (`growth` or `homeostasis`); without a
+process it joins Growth's, and a process the shift does not run is refused
+(physiology-life p6c). Each command is acknowledged once, in that status
 comment. `/pause` holds spawns, re-dispatches and new close-outs until
 `/resume`; reaps and mentions continue. `/stop` writes the watcher's `STOP`
 file. `/drop` takes only a task of this shift; a dropped worker already
