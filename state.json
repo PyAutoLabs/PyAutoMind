@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 17 in flight",
-  "updated": "2026-12-09T12:06:13Z",
+  "updated": "2026-12-09T12:26:16Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Physiology and Autonomic: live attention check (fake workers, real attention sessions) \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/838",
       "prompt": "Use the start-dev skill. active/physiology_life_attention_live_check.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
+      "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1800 \u2014 likelihood-lifecycle-r6-default-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1800",
       "prompt": null
     }
   ]

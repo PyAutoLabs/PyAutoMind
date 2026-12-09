@@ -1709,7 +1709,7 @@ Use the start-dev skill. active/route_a_star_selection_on_wfc3_ir.md
 
 </details>
 
-<details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — issued 2026-12-09 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/80">autolens_inference#80</a></summary>
 
 ```
 Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
