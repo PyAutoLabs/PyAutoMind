@@ -151,6 +151,11 @@ Cortex row first.
   `unique_tag` is a data variant (sdssj0946: `h25`, lens only in `path_prefix`) get
   lens grouping from a hook — the PyAutoLens SLaM hook slice or the project's own.
 
+- **Findings home (2026-12-09, human, before 6c):** one file per finding in the project's
+  `wiki/project/findings/` (agent drafts and confirmed alike); confirming one also writes a
+  dated Cortex `result` entry (`cortex.py log --kind result`, on the human's ask) linking to
+  the file. The site reads the files.
+
 ## Open, to settle before the slice that needs it
 
 - Can a RAL **compute** node upload to R2? The ECLIPSE upload from RAL worked, node
