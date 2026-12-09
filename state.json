@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-09T19:52:16Z",
+  "updated": "2026-12-09T19:58:12Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Pulse: dashboard review cleanup\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/102",
       "prompt": "Use the start-dev skill. active/dashboard_review_cleanup.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "PyAutoInsight: one Pulse-style inference results table (phase 1) \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/45",
+      "prompt": "Use the start-dev skill. active/inference_results_table_phase1.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#727 \u2014 source-clumps-robust-scale",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/727",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
       "prompt": null
     }
   ]

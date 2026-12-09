@@ -1653,7 +1653,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/inference_results_table_phase1.md">PyAutoInsight: one Pulse-style inference results table (phase 1)</a> — <a href="https://github.com/PyAutoLabs/PyAutoInsight/issues/44">issue #44</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/inference_results_table_phase1.md">PyAutoInsight: one Pulse-style inference results table (phase 1)</a> — <a href="https://github.com/PyAutoLabs/PyAutoInsight/issues/44">issue #44</a> — issued 2026-12-09 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/45">PyAutoInsight#45</a></summary>
 
 ```
 Use the start-dev skill. active/inference_results_table_phase1.md
