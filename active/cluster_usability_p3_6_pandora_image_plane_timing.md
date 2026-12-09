@@ -11,7 +11,7 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: formalised
+Status: issued
 Consequence: judge
 Witness: an autolens_profiling PR adds a Pandora (Abell 2744) image-plane CPU row in which every family's `CertifiedPointSolver` solve completes inside JIT, the JAX log L is finite and its absolute difference from NumPy is recorded; the README states which model or solver setting made the solve complete
 Review-minutes: 20
@@ -20,12 +20,18 @@ Lane: local-dev
 Epic: cluster-usability
 Phase: 3.6
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/551
 
 ## Why
 
 Phase 3.5 (autolens_profiling#550, record `complete/2026/12/cluster-pandora-profiling.md`) profiled Pandora at the gallery starting model. Families `point_3` and `point_4` leave "2 unresolved final cells" in the first certified solve. The eager NumPy path re-solves with `fallback()` and certifies both families, but the solver cannot fall back inside JIT, so the JAX likelihood returns NaN. The committed image-plane row (378.9 ms median) is therefore diagnostic only. The author ruled on 2026-12-09 to merge it as diagnostic and time it properly later.
 
-## Decide in the plan (the author's call)
+## The author's decision (2026-12-09)
+
+> Fallback settings in JIT
+
+Use the fallback solver's settings as the primary solver inside JIT: `CertifiedPointSolver` with `stop_scale / 4`, `slot_rule="R7B"`, `repair=False`, the same field, scale and magnification threshold. Also time Simple with these settings to state the cost against the default (45.66 ms). The options considered were:
 
 - **A better model:** time at a model where every solve completes, such as a short fit's maximum-likelihood instance or a documented reference fit, or
 - **Different solver settings:** use solver settings that certify `point_3` and `point_4` inside JIT, recording the cost of the change.

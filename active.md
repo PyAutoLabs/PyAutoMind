@@ -99,6 +99,7 @@
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
+- coordination: cluster-pandora-image-plane-timing (autolens_profiling#551, approved by the human in chat 2026-12-09) also works in autolens_profiling; file sets are disjoint (cluster_standard.py / point_solvers.py solver option, results/cluster/image_plane/{pandora,simple} vs multi_galaxy_hard cells)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
 
 ## interferometer-dirty-map-noise
@@ -202,3 +203,16 @@
   - autolens_inference: feature/fixed-stage-problems-2a
 - conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized, source-label-switching and nautilus-ring-latent-placement (human 2026-12-09, in chat): this task adds new files under scripts/misc/searches/ and a figures field in scripts/export_inference_summary.py; the file sets are disjoint
 - tier: supervised — merge mode: human /prm
+
+## cluster-pandora-image-plane-timing
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/551
+- issued: 2026-12-09
+- session: Claude Code desktop (Opus 5.5)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-pandora-image-plane-timing
+- prompt: active/cluster_usability_p3_6_pandora_image_plane_timing.md
+- epic: cluster-usability
+- repos:
+  - autolens_profiling: feature/cluster-pandora-image-plane-timing
+- coordination: shares autolens_profiling with multi-galaxy-hard-pixelized (#544); its entry carries the matching coordination line (human 2026-12-09)
+- tier: judge — merge mode: human /prm (effective level supervised)
