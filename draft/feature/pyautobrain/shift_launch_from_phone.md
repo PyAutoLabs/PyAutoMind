@@ -7,7 +7,7 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: medium
-Status: draft
+Status: draft — folded into physiology-life p6c (PyAutoBrain#843, 2026-12-09); retire at its close-out
 Filed: 2026-11-17
 Epic: autonomous-orchestrators
 Consequence: judge

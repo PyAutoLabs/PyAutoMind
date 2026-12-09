@@ -11,6 +11,8 @@ Difficulty: large
 Autonomy: human-required
 Priority: high
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/843
 Epic: physiology-life
 Consequence: judge
 Witness: (1) `batch brief --new <slot> --processes growth=70,homeostasis=30 --out <file>` writes one brief with a Growth block (the dev composer's tasks, goals and dip) and a Homeostasis block (the maintenance writer's generated prompts and `maintenance:`), makes its shift issue, and passes `brief --check`; (2) the `/shift` skill, walked through on a scratch Mind (no push), composes that brief, shows the plan per process, asks for the heart-ack when Heart needs one, and stops at the human's Go; (3) in the 6b fake two-process harness, a close-out refused by its process's merge cap waits rather than being final, and the allocator moves an idle process's unspent merge budget so the close-out takes a slot, with one `reallocated` event; (4) single-process `brief --new` (with and without `--maintenance`) output is unchanged, the 6a/6b replays still give zero diff, and every existing `tests/test_orchestrator_*.py`, `tests/test_physiology_*.py`, `tests/test_batch_*.py`, `tests/test_brief_processes.py` and `tests/test_physiology_allocate.py` suite passes unchanged
