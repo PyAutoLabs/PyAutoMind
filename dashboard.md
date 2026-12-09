@@ -12,8 +12,8 @@
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 17 |
-| [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 308 |
+| [Planned](#planned) | 10 |
+| [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1058,12 +1058,28 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 3 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — ledger: <code>draft/feature/pyautobrain/physiology_life_epic.md</code> — FILED 2026-12-07; human rulings recorded in the ledger (name Life, renamed 2026-12-08 to Autonomic (master orchestrator) with…</summary>
 
 ```
 Continue the 'Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a `process` key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention' epic. Its canonical state lives in draft/feature/pyautobrain/physiology_life_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Every phase targets an organ, so it runs from a chat with `--auto`, never inside a shift. The next test shift waits for phase 5. The human confirmed 2026-12-07 that "testing" meant Homeostasis: four processes and Life, no fifth. Builds on the autonomous-orchestrators epic; does not build Metabolism or Adaptation.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md">Autonomic attention sessions cannot act under a <code>worker-mode: acceptEdits</code> brief</a> — pyautobrain · small · human-required · medium</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md">Shift closed early with tasks held, but no <code>early-close-held</code> anomaly (UNVERIFIED)</a> — pyautobrain · small · human-required · medium</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md
 ```
 
 </details>
@@ -1661,7 +1677,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_attention_live_check.md">Physiology and Autonomic: live attention check (fake workers, real attention sessions)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/837">issue #837</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_attention_live_check.md">Physiology and Autonomic: live attention check (fake workers, real attention sessions)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/837">issue #837</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/838">PyAutoBrain#838</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_attention_live_check.md
@@ -1693,7 +1709,7 @@ Use the start-dev skill. active/route_a_star_selection_on_wfc3_ir.md
 
 </details>
 
-<details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — planned 2026-12-09 — blocked — repos claimed by other tasks</summary>
+<details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — issued 2026-12-09 — workspace-dev</summary>
 
 ```
 Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
@@ -1714,7 +1730,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>11</b> task(s)</summary>
+<summary><b>10</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -1796,19 +1812,11 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 </details>
 
-<details><summary>📋 <b>source-label-switching</b> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — planned 2026-12-09 — blocked — repos claimed by other tasks</summary>
-
-```
-Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
-```
-
-</details>
-
 </details>
 
 ## Backlog
 
-Lanes: any 234 · local-dev 27 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 234 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3435,8 +3443,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-09 | planned | <a href="planned.md#source-label-switching">source-label-switching</a> |
-| 2026-12-09 | planned | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
+| 2026-12-09 | issued | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
 | 2026-12-09 | issued | <a href="active/physiology_life_attention_live_check.md">Physiology and Autonomic: live attention check (fake workers, real…</a> |
 | 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 | 2026-12-08 | filed | <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> |
@@ -3445,12 +3452,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
+| 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-03 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in…</a> |
 | 2026-12-03 | filed | <a href="draft/research/autoarray/interferometer_uv_sign_convention.md">Interferometer uv sign convention: PyAutoLens images are mirrored…</a> |
@@ -3460,12 +3467,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
+| 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
@@ -3475,12 +3482,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
+| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
@@ -3490,12 +3497,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
+| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 | 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
@@ -3505,6 +3512,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-10 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> |
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
+| 2026-11-09 | filed | <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> |
 
 </details>
 
@@ -3532,7 +3540,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-122 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+124 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3577,11 +3585,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
 - `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
 - `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`
-- _… and 82 more_
+- _… and 84 more_
 
 </details>
 
-52 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+54 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3619,6 +3627,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
 - `draft/bug/autolens_workspace/start_here_multistart_compile_time.md — unknown theme keyword(s): jax, compile-time, first-contact`
+- `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md — unknown theme keyword(s): jax`
 - `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md — unknown theme keyword(s): critical-curves`
 - `draft/refactor/autolens/cache_readers_fall_back_to_zip_member.md — unknown theme keyword(s): aggregator, paths`
