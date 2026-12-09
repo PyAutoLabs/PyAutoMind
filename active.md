@@ -200,6 +200,8 @@
 - repos:
   - autolens_profiling: feature/cluster-pandora-profiling
 - coordination: shares autolens_profiling with multi-galaxy-hard-pixelized (#544); its entry carries the matching coordination line (human 2026-12-09)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/550 (OPEN 2026-12-09, 16cd0d288)
+- next: human judgement on PR #550: Pandora image-plane row is diagnostic only (certified solve flags point_3/point_4 at the gallery starting model; JIT returns NaN, NumPy fallback certifies). Source plane 9.76 ms median, JAX-NumPy 8.6e-8; Simple certified re-time 45.66 ms (7/7 images). Then /prm.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
 ## fixed-stage-problems-2a
