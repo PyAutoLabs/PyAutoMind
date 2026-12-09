@@ -14,6 +14,9 @@ Consequence: judge
 Review-minutes: 9
 Unattended: ready
 Lane: ral
+Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
 
 ## Report (verbatim, human 2026-12-09)
 

@@ -12,6 +12,7 @@
 - [interferometer-primary-beam-persistence-mirror](#interferometer-primary-beam-persistence-mirror)
 - [point-plots-yaml-keys-assistant](#point-plots-yaml-keys-assistant)
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
+- [source-label-switching](#source-label-switching)
 
 <!-- toc:end -->
 
@@ -150,3 +151,16 @@
   3. Ingest: old rows → results/imaging/delaunay_nn/hst/numba_cpu_sparse_fp64/hpc_ral_cpu/history/2026.10.23.1_2026-10-25/, new rows current; re-key catalogue/peak_rss_backfill.json to the history path; add the tag to catalogue/release_revisions.json; build_catalogue → build_dashboard (PYAUTO_BRAIN set) → coverage_matrix; commit all of dashboard/; PR closes #528.
   4. Pulse: update tasks/numba_num_threads_pin_and_delaunay_nn_remeasure.md (no longer blocked; day-zero rows were 2026.10.23.1 carried to .25.1). Frozen day_zero snapshot is never rewritten.
 
+
+## source-label-switching
+- status: blocked — repos claimed by other tasks
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
+- planned: 2026-12-09
+- filed: 2026-12-09
+- prompt: active/source_label_switching_in_multi_galaxy_hard.md
+- classification: workspace
+- suggested-branch: feature/source-label-switching
+- blocked-by: multi-galaxy-hard-pixelized (using autolens_inference; its branch rewrites build_model_realistic in _multi_galaxy_hard.py and RAL jobs run from it) — human decision 2026-12-09: queue behind it, start from main after its PR merges
+- tier: judge — merge mode: human /prm (effective level supervised)
+- affected-repos:
+  - autolens_inference
