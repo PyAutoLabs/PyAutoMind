@@ -1,3 +1,21 @@
+- epic: results-library (phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md)
+- summary: `python -m autofit.export site INDEX_DIR SITE [--library] [--title] [--hook] [--force]` builds a static,
+  self-contained HTML site + versioned `site.json` from a results index (never updates it; F2). Pages: project
+  (state counts, objects + status/problems/latest, completeness gaps with reasons, new since last build, stages in
+  run order + object × stage grid), object, object×stage, search, per-stage contact sheet. Copies only an allow-list
+  (image/*.png, model.results, samples_summary.json, status record) from folders or lazily from zips; never links
+  into output/. Incremental via row_fingerprint + status/model.results/image listing/state/placement; write-if-changed.
+  `SiteHook` for object/stage/variant grouping, stage order, contact image, extra object sections.
+- rulings (human, 2026-12-09): default object grouping stays; lens grouping (sdssj0946 unique_tag = h25) comes from a
+  hook. Stages follow run order (earliest result date) by default — added on request after the pilot.
+- tests: witness first; 9 site tests; full suite 4455 passed. CI green.
+- pilot: sdssj0946_subhalo_v2, 36 fits → 114 MB / 386 files, first build 41.6 s, warm 15–39 s (/mnt/c stats);
+  site at Science/scratch/results_site_p6a/.
+- built by a delegated Opus worker, reviewed in-session; stage-order follow-up in-session.
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1836
+
+## Original prompt
+
 # Results library 6a — static site export (`python -m autofit.export site`)
 
 Type: feature

@@ -116,7 +116,7 @@ Two layers on one site.
 
 ## Slices (issue one at a time, library first)
 
-- **6a — site export (PyAutoFit, `autofit.export`).** `python -m autofit.export site`:
+- **6a — site export (PyAutoFit, `autofit.export`).** COMPLETE 2026-12-09 — PyAutoFit#1836 merged (record complete/2026/12/results-site-export.md; stages follow run order, lens grouping via hook). `python -m autofit.export site`:
   from an index (and optional `library.yaml`), write the static site tree and a
   versioned manifest. Allow-list of copied files; reads folders and zips; incremental
   through the phase 3 row fingerprint; no network. The witness above is this slice.

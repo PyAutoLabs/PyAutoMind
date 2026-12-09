@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2614 records across 12 buckets.
+2615 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -193,6 +193,7 @@ markers; everything below GENERATED is rebuilt.
 - [record-calibration-state](2026/12/record-calibration-state.md)
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
+- [results-site-export](2026/12/results-site-export.md) — phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
