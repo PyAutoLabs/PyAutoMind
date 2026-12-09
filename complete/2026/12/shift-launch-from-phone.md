@@ -1,3 +1,7 @@
+Retired 2026-12-09, folded into physiology-life p6c: shipped as the idle fetch in PyAutoBrain#846 (issue PyAutoBrain#843) with the AUTONOMY.md amendment of 2026-12-09, documented in PyAutoMind#631. See `complete/2026/12/physiology-life-p6c-shift-door.md`. No separate PR.
+
+## Original prompt
+
 # Launch a shift from the phone: the idle watcher never sees a brief pushed from elsewhere
 
 Type: feature

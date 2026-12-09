@@ -1,3 +1,27 @@
+Merged 2026-12-09 on the human's /prm: PyAutoBrain#846 (80e560097) and PyAutoMind#631 (7106ea18a, docs). Issue PyAutoBrain#843. Tier judge. Phase 6c of physiology-life; phase 6 is complete.
+
+## What shipped
+- `batch brief --new <slot> --processes growth=N,homeostasis=M` composes one brief with a Growth block (the dev composer's tasks, goals, dip) and a Homeostasis block (the maintenance writer's prompts and `maintenance:`); live by default, `--shadow` makes the whole shift propose-only; `merge-cap: 5` split by share, stated in plain words by `brief --check`.
+- The `/shift` skill (`skills/shift/`): compose, check, show per-process limits, the merge split and the review-minute forecast, take the heart-ack in the human's words, push on Go. `/batch` and `/cockpit` point to it.
+- Merge budget now moves between processes: a close-out refused only by its own process's merge cap waits (`merge_cap_waits`) while the allocator can move merges to it, recorded as the existing `reallocated` event.
+- `/add <task> <process>` names the block an added task joins (Growth by default).
+- Launch from the phone: AUTONOMY.md amendment 2026-12-09 lets an idle watcher run one read-only `git fetch` of Mind `main` at most every 5 minutes (home `STOP` holds it; `PYAUTO_IDLE_FETCH=off` turns it off); never pulls or writes the shared checkout. Folds and retires `draft/feature/pyautobrain/shift_launch_from_phone.md`.
+- Mind docs: `batches/AGENTS.md`, `policy/shift_watcher.md`.
+
+## Witness
+Full Brain suite 3781 passed, 1 skipped; witnesses 1-5 (composer brief passes `brief --check`; `/shift` walked through on a scratch Mind; merge-cap wait and one `reallocated` event; a brief pushed from a second clone found by the idle fetch with a clean working tree; zero diff for 6a/6b single-process replays and eight single-process `brief --new` cases). Mind tests 1078 passed. PR CI first failed only the skill line-count budget (`skills/cockpit/` at 203 lines); fixed on the branch (c992cab) by rewrapping the `/add` bullet, then green on 3.12 and 3.13.
+
+## Before it shipped
+Brain Tests on main were RED from a timing race in the live-check fault test (not 6a/6b code); fixed first under the corrective-PR exception (PyAutoBrain#845, record `complete/2026/12/live-check-stub-race.md`).
+
+## Build decisions accepted by the human (2026-12-09)
+Idle fetch obeys a home-level STOP and has an off switch, claiming its time before fetching; a late brief is not open; no tick change needed; `--processes` needs both processes and refuses `--maintenance`/`--live`; the merge-cap wait covers merge close-outs only and adds no new event kind.
+
+## Next
+Phase 7 (mid-shift organ fixes) needs a human ruling on the intervention window first. Deferred drafts: `draft/feature/pyautobrain/physiology_life_cap_per_process.md`, `physiology_life_per_pick_stale_exemption.md`. A two-process test shift via `/shift`.
+
+## Original prompt
+
 # Physiology and Autonomic phase 6c: the `/shift` door, and what 6b left open
 
 Type: feature

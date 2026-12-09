@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2616 records across 12 buckets.
+2618 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -179,6 +179,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p5b](2026/12/physiology-life-p5b.md)
 - [physiology-life-p6a-process-blocks](2026/12/physiology-life-p6a-process-blocks.md)
 - [physiology-life-p6b-one-loop-budgets](2026/12/physiology-life-p6b-one-loop-budgets.md)
+- [physiology-life-p6c-shift-door](2026/12/physiology-life-p6c-shift-door.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
@@ -198,6 +199,7 @@ markers; everything below GENERATED is rebuilt.
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
+- [shift-launch-from-phone](2026/12/shift-launch-from-phone.md)
 - [shift-reliability-p1a-filing-text](2026/12/shift-reliability-p1a-filing-text.md)
 - [shift-reliability-p1a-remainder](2026/12/shift-reliability-p1a-remainder.md)
 - [shift-reliability-p1b-queue-coverage](2026/12/shift-reliability-p1b-queue-coverage.md)
