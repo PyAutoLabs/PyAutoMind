@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 17 |
+| [In flight](#in-flight) | 16 |
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
@@ -1673,14 +1673,6 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 ```
 Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/physiology_life_p6b_one_loop_budgets.md">Physiology and Autonomic phase 6b: one loop, per-process budgets and deterministic reallocation</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/841">issue #841</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/842">PyAutoBrain#842</a></summary>
-
-```
-Use the start-dev skill. active/physiology_life_p6b_one_loop_budgets.md
 ```
 
 </details>
@@ -3444,7 +3436,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-09 | issued | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
-| 2026-12-09 | issued | <a href="active/physiology_life_p6b_one_loop_budgets.md">Physiology and Autonomic phase 6b: one loop, per-process budgets and…</a> |
 | 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 | 2026-12-08 | filed | <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
@@ -3453,12 +3444,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-06 | issued | <a href="active/results_library_p5c_dr1_census.md">Results library 5c — read-only census of the DR1 v5 500-lens sample…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
+| 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-03 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in…</a> |
 | 2026-12-03 | filed | <a href="draft/research/autoarray/interferometer_uv_sign_convention.md">Interferometer uv sign convention: PyAutoLens images are mirrored…</a> |
 | 2026-12-03 | issued | <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual…</a> |
@@ -3468,12 +3459,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
+| 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-30 | filed | <a href="draft/bug/autogalaxy/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
@@ -3483,12 +3474,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
@@ -3498,12 +3489,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
+| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
 | 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 | 2026-11-12 | issued | <a href="planned.md#delaunay-nn-numba-remeasure">delaunay-nn-numba-remeasure</a> |
@@ -3513,6 +3504,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-10 | filed | <a href="draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md">Remove the pipeline-side Poisson round-off workaround once…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats…</a> |
 | 2026-11-09 | filed | <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> |
+| 2026-11-06 | filed | <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the…</a> |
 
 </details>
 

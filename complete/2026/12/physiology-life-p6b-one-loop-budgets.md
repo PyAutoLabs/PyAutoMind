@@ -1,3 +1,33 @@
+Merged 2026-12-09 on the human's /prm: PyAutoBrain#842 (194e1eb2c). Issue PyAutoBrain#841. Tier judge.
+
+## What shipped
+- The 6a multi-process gate is lifted: a brief with Growth and Homeostasis blocks runs in one shift loop.
+- Per-process ceilings for tokens (net of `attention-tokens:`), sessions and merges from each `share:`, by largest-remainder rounding (`agents/physiology/_allocate.py`), enforced in the spawn loop and in `_merge_slots`; `max-workers` stays shift-wide. Refusal reasons name the process.
+- Ruling 3 library contention in the planner (`_batch.contention_order`) and the spawn order: brief-named tasks first, then the process furthest below its share; one worker per library.
+- The deterministic allocator moves an idle process's unspent remainder of a refused budget to the process refused by its own ceiling, which gets one more spawn pass in the same tick; a `reallocated` event, `counters["reallocations"]` and a digest row per move; no total raised.
+- The early close also waits while the allocator could still move budget to a refused task. `brief --check` warns when a share rounds to 0 sessions.
+
+## Witness
+1. Fake two-process shift (growth 70, homeostasis 30, stub workers): both run in one loop, never two workers on one library, each within its ceilings; a real-spawner test shows a token-share refusal naming the process.
+2. Growth's 7th task refused by its share; next tick idle Homeostasis's unspent session moves and the task starts; one `reallocated` event, one digest row, sessions total stays 8.
+3. 6a replays and a dry single-process spawn-loop shift: zero diff between b629952 and the branch.
+4. Orchestrator/physiology/batch suites and `test_brief_processes.py` 1062 passed (only the 6a gate test changed, as planned); full suite 3745 passed, 1 skipped.
+
+## Build decisions (accepted by the human 2026-12-09)
+1. Only the refused budget moves (a session refusal moves sessions only), one event per move.
+2. Merge-cap budget does not yet move in practice: a close-out refused by its process's merge cap stays refused, so no merge refusal feeds the allocator. **Follow-up for 6c or later.**
+3. The allocator runs after the first spawn pass, with one more pass for the receiver.
+4. Ruling 3 also in the planner; with both contending tasks named, the process further below its share wins.
+5. Idle = no live worker and nothing waiting (startable, own-share refusal, re-dispatch, park, /prm wait, `max-workers` wait).
+6. Event field `budget` (not `kind`); per-worker reserve is the larger of shift and process share; share refusals count like cap refusals in the reflexes.
+
+Deferred: `/add <task> <process>`, `/cap … <process>`, per-pick Heart stale exemption.
+
+## Next
+Phase 6c, the `/shift` door; carry the merge-cap reallocation follow-up and the deferred items above into its prompt.
+
+## Original prompt
+
 # Physiology and Autonomic phase 6b: one loop, per-process budgets and deterministic reallocation
 
 Type: feature
