@@ -1725,7 +1725,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_library_p6c_findings_feed.md">Results library 6c — findings record and dated feed on the results…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1839">issue #1839</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/results_library_p6c_findings_feed.md">Results library 6c — findings record and dated feed on the results…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1839">issue #1839</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1840">PyAutoFit#1840</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/208">autolens_assistant#208</a></summary>
 
 ```
 Use the start-dev skill. active/results_library_p6c_findings_feed.md
