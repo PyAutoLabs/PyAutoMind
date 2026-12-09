@@ -215,6 +215,7 @@
   - autolens_profiling: feature/cluster-pandora-profiling
 - coordination: shares autolens_profiling with multi-galaxy-hard-pixelized (#544); its entry carries the matching coordination line (human 2026-12-09)
 - tier: judge — merge mode: human /prm (effective level supervised)
+
 ## fixed-stage-problems-2a
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/81
 - issued: 2026-12-09
