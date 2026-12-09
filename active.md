@@ -197,3 +197,15 @@
   - autolens_inference: feature/source-label-switching
 - coordination: autolens_inference shared with multi-galaxy-hard-pixelized and nautilus-ring-latent-placement by human override 2026-12-09 (was queued in planned.md); pixelized also rewrites build_model_realistic, second to merge rebases
 - tier: judge — merge mode: human /prm (effective level supervised)
+
+## results-site-export
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1835
+- issued: 2026-12-09
+- session: Claude Code desktop (Opus 5.5) 0b4cedda-5011-4317-b3a6-26713310825c
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/results-site-export
+- prompt: active/results_library_p6a_site_export.md
+- epic: results-library (phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md)
+- tier: human-required — merge mode: human /prm
+- repos:
+  - PyAutoFit: feature/results-site-export

@@ -11,6 +11,8 @@ Autonomy: human-required
 Priority: high
 Status: formalised
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1835
 Epic: results-library
 Phase: 6a
 Consequence: judge
