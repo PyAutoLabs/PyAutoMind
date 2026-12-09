@@ -1637,7 +1637,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/dashboard_review_cleanup.md">Pulse: dashboard review cleanup…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/101">issue #101</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/dashboard_review_cleanup.md">Pulse: dashboard review cleanup…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/101">issue #101</a> — issued 2026-12-09 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/102">PyAutoPulse#102</a></summary>
 
 ```
 Use the start-dev skill. active/dashboard_review_cleanup.md
