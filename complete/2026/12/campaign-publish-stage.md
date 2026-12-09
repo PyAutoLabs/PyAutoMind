@@ -1,3 +1,25 @@
+- epic: results-library (phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign)
+- summary: `python -m autofit.export publish ROOT... --index-dir --site [--library] [--hook] [--title] [--upload] [--timeout]`
+  updates the index, rebuilds the 6a site and runs a user-supplied upload command (shlex, no shell, {site}/{index},
+  timeout); writes `<site>.publish.json` + `.publish.jsonl` beside the site; outcome ok / upload_failed /
+  upload_timeout / error, never raises. `campaign.yaml` `kind: publish` stages (publish block: index_dir, site, roots,
+  library, hook, title, upload, timeout, setup): one single-task job per upstream chunk, always afterany + Slurm
+  singleton; `setup` (e.g. `source activate.sh`) runs first. validate: no GPU/gres, after: modelling stages only, no
+  fit waits on publish. Collector/digest/plan/pilot/resubmit exclude publish jobs; digest gains a publish line.
+- found while planning: only stars_dm_slope_hst of five active projects uses campaign.yaml; the other four use
+  hpc/batch_cpu via hpc/sync, hence the plain command (6e wires `hpc/sync publish`).
+- review fixes in-session: `publish.setup` (bare `python` on a RAL node would not find autofit); record named after
+  the site so two sites in one folder do not collide.
+- tests: witness first; 18 publish tests; full suite 4474 passed; CI green.
+- laptop check: sdssj0946 (36 fits) publish cold 51.9 s (index 22.9 / site 15.0 / rsync 9.0), warm 14.6 s; dry-run
+  sbatch of a scratch stars_dm campaign in Science/scratch/results_site_p6b/. A PreToolUse hook blocked a raw
+  `autofit.campaign submit --help`; the dry run went through the library's submit(dry_run=True) with no scheduler.
+- not done: no RAL run; R2 upload from a compute node waits on 6d's bucket and token.
+- built by a delegated Opus worker, reviewed and amended in-session.
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1838
+
+## Original prompt
+
 # Results library 6b — publish stage (index → site → upload after each modelling stage)
 
 Type: feature

@@ -122,7 +122,7 @@ Two layers on one site.
   through the phase 3 row fingerprint; no network. The witness above is this slice.
   Lensing-specific pages (SLaM stage order, subhalo grid) come through a hook, as the
   COOLEST/FITS hooks do; no lensing science in PyAutoFit.
-- **6b — publish stage (PyAutoFit, `autofit.campaign`; epic hpc-campaign).** A stage
+- **6b — publish stage (PyAutoFit, `autofit.campaign`; epic hpc-campaign).** COMPLETE 2026-12-09 — PyAutoFit#1838 merged (record complete/2026/12/campaign-publish-stage.md; also a plain `python -m autofit.export publish` for batch-script projects, and `publish.setup`). RAL/R2 still untested (6d). A stage
   kind in `campaign.yaml` that runs the export and an upload command `after:` each
   modelling stage, so no agent is asked after a run. The partition lint applies (CPU,
   never `gpu`). A failed publish never marks a modelling task failed.
