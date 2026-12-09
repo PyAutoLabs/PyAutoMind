@@ -210,3 +210,15 @@
   - PyAutoPulse: feature/pulse-dashboard-review-cleanup
 - next: autolens_profiling item 6 not changed (relabel/reclass would break path-identity and designation invariants; see issue); autolens_profiling not claimed (held by multi-galaxy-hard-pixelized)
 - tier: glance declared — merge mode: human /prm (effective level supervised)
+
+## campaign-publish-stage
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1837
+- issued: 2026-12-09
+- session: Claude Code desktop (Opus 5.5) 0b4cedda-5011-4317-b3a6-26713310825c
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/campaign-publish-stage
+- prompt: active/results_library_p6b_publish_stage.md
+- epic: results-library (phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign)
+- tier: human-required — merge mode: human /prm
+- repos:
+  - PyAutoFit: feature/campaign-publish-stage
