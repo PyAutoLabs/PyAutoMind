@@ -1677,7 +1677,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p6b_one_loop_budgets.md">Physiology and Autonomic phase 6b: one loop, per-process budgets and deterministic reallocation</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/841">issue #841</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p6b_one_loop_budgets.md">Physiology and Autonomic phase 6b: one loop, per-process budgets and deterministic reallocation</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/841">issue #841</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/842">PyAutoBrain#842</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p6b_one_loop_budgets.md
