@@ -50,6 +50,11 @@ dispatch"); that difference is the Cortex's, not a change here.
 - sweep-after: 2026-09-11        # when the branch sweep may delete those refs
 - review: batches/reviews/<YYYY-MM-DD>-<slot>.md
 - review-minutes-actual: <n>
+- intervention-rulings:       # the human's ruling per digest Interventions row
+  - 1: right
+  - 2: asked — should have paused first
+  - 3: wrong — dropped the human's named task
+- attention-regrant: 2026-12-12 — <the human's words>   # any record; usually the next brief's
 - notes: |
     What actually happened. Anything that stalled, and why.
 ```
@@ -107,6 +112,21 @@ about what it dispatched, and the member's question and witness cannot be read),
 and a closed record with no `review-minutes-actual:` is a **warning**. Member
 lines that are not the grammar — a hand submission, a science wave with a
 sentence where the path goes — are left alone.
+
+**`intervention-rulings:` and `attention-regrant:` are the human's word on
+Autonomic (physiology-life p7a, PyAutoBrain#847).** At review the human rules
+each row of the digest's Interventions table: `right`, `wrong` or `asked`
+(should have asked), with an optional note after ` — `. The review writes them
+in the record's header, keyed by the table's `row`, at the same step as
+`review-minutes-actual:`. A row with no ruling is unjudged. One `wrong` ruling
+returns Autonomic to report-only: `batch brief --check` refuses attention on,
+and `batch brief --new` writes `attention: off`. That lasts until a later
+dated `attention-regrant:` line, written only from the human's own words, like
+`heart-ack:`. Both are read from the header only, never from the digest.
+`lifecycle.py check` calls a ruling that is not one of the three words, a
+ruling for a row the table does not have, or a malformed re-grant **drift**;
+a closed record with unruled rows is a **warning**. `pyauto-brain batch
+interventions` reports the whole window.
 
 **`packet:` is the page the human actually reviewed, archived.** One
 self-contained HTML file per slot under `batches/packets/` (see that folder's
