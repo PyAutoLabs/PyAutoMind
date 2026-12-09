@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 311 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1058,7 +1058,7 @@ Use the start-dev skill. draft/feature/pyautoscientist/scientist_optional_organ_
 </details>
 
 <details>
-<summary><b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Physiology layer and Autonomic (master orchestrator) — orchestrators become named processes (Growth, Homeostasis, Metabolism, Adaptation) in a registry with a <code>process</code> key; Life supervises them all in one shift through deterministic reflexes and event-started attention sessions that repair, record and file a bug draft per intervention</b> — ledger: <code>draft/feature/pyautobrain/physiology_life_epic.md</code> — FILED 2026-12-07; human rulings recorded in the ledger (name Life, renamed 2026-12-08 to Autonomic (master orchestrator) with…</summary>
 
@@ -1096,6 +1096,14 @@ Use the start-dev skill. draft/feature/pyautobrain/physiology_life_cap_per_proce
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/physiology_life_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/physiology_life_p7_mid_shift_organ_fixes.md">Physiology and Autonomic phase 7: mid-shift organ fixes, starting with the evidence…</a> — pyautobrain · large · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/physiology_life_p7_mid_shift_organ_fixes.md
 ```
 
 </details>
@@ -1840,7 +1848,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 235 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 235 · local-dev 30 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3613,7 +3621,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-57 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3631,6 +3639,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautobrain/physiology_life_cap_per_process.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautobrain/physiology_life_epic.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_p7_mid_shift_organ_fixes.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md — unknown theme keyword(s): colab`
 - `draft/feature/pyautohands/release_fires_visualization_dispatch.md — unknown theme keyword(s): infrastructure`
