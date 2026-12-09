@@ -169,3 +169,14 @@
 - status: awaiting-input (parked before the first edit: point-source reference for the IR star test; question on the issue)
 - prompt: active/route_a_star_selection_on_wfc3_ir.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## physiology-life-attention-live
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/837
+- issued: 2026-12-09
+- session: Claude Code desktop (Opus 5.5), laptop
+- status: library-dev
+- prompt: active/physiology_life_attention_live_check.md
+- epic: physiology-life (live attention check before phase 6)
+- worktree: ~/Code/PyAutoLabs-wt/physiology-life-attention-live
+- repos:
+  - PyAutoBrain: feature/physiology-life-attention-live
