@@ -15,6 +15,8 @@ Consequence: glance
 Review-minutes: 15
 Unattended: never
 Lane: any
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/101
 
 Dashboard-only change plus a metadata relabel in the profiling results repo. No profiling is rerun.
 Approved by the human in chat on 2026-12-09.
