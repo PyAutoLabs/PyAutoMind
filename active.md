@@ -192,8 +192,11 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/81
 - issued: 2026-12-09
 - session: Claude Code bounded worker (Opus 5.5)
-- status: workspace-dev
+- status: running-on-ral (branch pushed @819f12f; laptop pilot passed 2026-12-09; no PR yet)
 - prompt: active/fixed_stage_comparison_problems_phase2.md
+- campaign: insight_phase2a — RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2a (pin 2026.12.1.1)
+- jobs: 421427 (Nautilus, gpu A100, 0-23%1, 6h/task), 421428 (af.NSS, gpu A100, 0-23%1, 24h/task); 8 problems x seeds 0-2
+- on completion: from the laptop worktree `hpc/sync pull`; run export_inference_summary.py and validate offline against PyAutoInsight (rows bind to setups, seed-0 fit.png figures); commit rows + PNGs; /ship_workspace (revert results/misc/simulators first — local re-simulation noise, never commit)
 - worktree: /home/jammy/Code/PyAutoLabs-wt/fixed-stage-problems-2a
 - repos:
   - autolens_inference: feature/fixed-stage-problems-2a
