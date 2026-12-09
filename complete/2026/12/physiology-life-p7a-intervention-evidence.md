@@ -1,3 +1,25 @@
+Merged 2026-12-09 on the human's /prm: PyAutoBrain#848 (3e9a7929d) and PyAutoMind#632 (512bd7b66). Issue PyAutoBrain#847. Tier judge. Phase 7a of physiology-life; it grants nothing new.
+
+## What shipped
+- Rulings live in each shift's Mind record: an `intervention-rulings:` block (`right`, `wrong`, `asked`, optional note) keyed by the digest Interventions table's `row`, written at review beside `review-minutes-actual:`; a dated `attention-regrant:` line written only from the human's words. Both are read from the record's header only, never from the digest.
+- `pyauto-brain batch interventions [--json]` (read-only): rows by reflex, action and ruling; unjudged rows named; truncated tables flagged; repeated source keys; each filed draft's state and `Consequence:`; the proposed 7b threshold (10 judged rows, 3 real shifts, 0 wrong, at most 1 asked, all judged, 2 glance-sized drafts) and whether it is met; the revert state.
+- The revert condition is enforced: while a `wrong` ruling has no later re-grant, `brief --check` refuses attention on (written or by default) and `brief --new` (all modes) writes `attention: off`.
+- New `agents/physiology/_rulings.py`; Mind `scripts/lifecycle.py` validates the fields (bad value, unknown row, malformed re-grant = error; unruled rows on a closed record = warning); AUTONOMY.md clarification dated 2026-12-09; `skills/batch/reference.md` review step; Mind `batches/AGENTS.md`.
+
+## Human answers (2026-12-09)
+Threshold as proposed (reported only; 7b rules); rulings entered in the review chat only; re-grant is a dated `attention-regrant:` dictated by the human; 7a before real shifts.
+
+## Witness
+Witnesses 1-4 pass (31 Brain tests, 9 Mind tests); composer output byte-identical to main with no rulings. Brain full suite 3809 passed (3 failures local only: a test asserts "evidence" is absent from output that prints the worktree path, whose slug contains it). PR CI green on 3.12 and 3.13.
+
+## Along the way
+Heart RED for PyAutoMind ("Spawn Drift startup_failure on main", a 12-07 scheduled run GitHub never started) cleared by a fresh dispatched run; Mind main's `active.md` was missing a blank line before `fixed-stage-problems-2a` (6abc6d042), breaking the registry round-trip test; fixed on main in 6975a964c.
+
+## Next
+Run real shifts through `/shift` with attention on and rule every Interventions row at review; `batch interventions` says when the 7b threshold is met. Then file 7b (the human's dated ruling). Follow-up idea: a digest line pointing at `batch interventions` (not done; the digest was held unchanged).
+
+## Original prompt
+
 # Physiology and Autonomic phase 7: mid-shift organ fixes, starting with the evidence they need
 
 Type: feature
