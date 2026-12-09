@@ -1709,7 +1709,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p6c_shift_door.md">Physiology and Autonomic phase 6c: the <code>/shift</code> door, and what 6b left…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/843">issue #843</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p6c_shift_door.md">Physiology and Autonomic phase 6c: the <code>/shift</code> door, and what 6b left…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/843">issue #843</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/846">PyAutoBrain#846</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p6c_shift_door.md

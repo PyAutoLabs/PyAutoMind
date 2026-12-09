@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-09T19:39:53Z",
+  "updated": "2026-12-09T19:41:20Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Pulse: dashboard review cleanup\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/102",
       "prompt": "Use the start-dev skill. active/dashboard_review_cleanup.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Physiology and Autonomic phase 6c: the `/shift` door, and what 6b left\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/846",
+      "prompt": "Use the start-dev skill. active/physiology_life_p6c_shift_door.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#727 \u2014 source-clumps-robust-scale",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/727",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1806 \u2014 grid-search-cores-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1806",
       "prompt": null
     }
   ]
