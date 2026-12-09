@@ -1,19 +1,4 @@
 
-## physiology-life-p6a-process-blocks
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/839
-- issued: 2026-12-09
-- session: claude-code desktop (WSL), Opus 5.5 high effort (6356cb87-c17c-4da4-9e1d-952b433c8171)
-- status: library-shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/physiology-life-p6a-process-blocks
-- repos:
-  - PyAutoBrain: feature/physiology-life-p6a-process-blocks
-- prompt: active/physiology_life_p6a_process_blocks.md
-- epic: physiology-life (phase 6a of 6a/6b/6c)
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/840
-- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/630
-- next: human /prm; merge PyAutoBrain#840 with PyAutoMind#630 (doc companion); then the 6b prompt
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

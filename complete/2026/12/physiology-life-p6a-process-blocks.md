@@ -1,3 +1,29 @@
+Merged 2026-12-09 on the human's /prm: PyAutoBrain#840 (b6299523d) and the Mind doc companion PyAutoMind#630 (8394c9884). Issue PyAutoBrain#839. Tier judge.
+
+## What shipped
+- A `processes:` block in the shift brief (`growth:`, `homeostasis:`), each with `share:` and its own `tasks:`, `backlog:`, `scoped:`, `exclude:` and (Homeostasis) `maintenance:`. A brief without it is one process at share 100, as before.
+- `brief --check` validates the blocks (mixed old/new keys, unknown or not-live process, process named twice, share outside 1-100 or over 100 in total, task in two blocks, `maintenance:` in the wrong block).
+- `scope`, `released_here`, `/add` and the `_batch` dip and Heart-stale rules decide by each record's own block (`_brief.record_block` / `block_view`).
+- Per-process tagging and accounting: `counters["processes"]`, `pick_record.process`, per-pick event process, per-process digest sections and an Interventions process column (the last three only for multi-block briefs).
+- The tick refuses a multi-block brief ("multi-process briefs run from phase 6b"); `brief --check` accepts it.
+
+## Witness
+1. Replays of 2026-12-08-pm (Growth) and 2026-12-03-pm (Homeostasis), old code against new over copies of the slot records: zero diff lines across planner, scope, pick records, check verdict, status label, digest and events.
+2. A growth 70 / homeostasis 30 brief passes `brief --check`; the tick refuses it and starts nothing.
+3. Existing orchestrator/physiology/batch suites 1002 passed unchanged; full suite 3725 passed, 1 skipped; 40 new tests.
+
+## Build decisions (accepted by the human 2026-12-09)
+1. `process` on pick records and the Interventions process column appear only for multi-block briefs (single-process output stays byte-identical).
+2. "Generated drafts only in Homeostasis" applies to unnamed drafts; Growth may still name a generated prompt.
+3. Heart stale exemption only when every block is Homeostasis (6b may make it per pick).
+4. An `/add`ed task joins Growth; unnamed records go to Homeostasis if generated, else Growth.
+5. Top-level `tasks:`/`backlog:`/`scoped:` refused beside `processes:`; top-level `exclude:` holds in every block; shift-wide events in a multi-process shift carry no process tag.
+
+## Next
+Phase 6b (one loop, per-process budgets, deterministic reallocation, library contention per ruling 3), then 6c (the `/shift` door). Outlines are in the original prompt below.
+
+## Original prompt
+
 # Physiology and Autonomic phase 6a: process blocks in the brief, per-process tagging and accounting
 
 Type: feature

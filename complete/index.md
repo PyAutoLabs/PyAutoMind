@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2612 records across 12 buckets.
+2613 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -176,6 +176,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p4](2026/12/physiology-life-p4.md)
 - [physiology-life-p5a](2026/12/physiology-life-p5a.md)
 - [physiology-life-p5b](2026/12/physiology-life-p5b.md)
+- [physiology-life-p6a-process-blocks](2026/12/physiology-life-p6a-process-blocks.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
