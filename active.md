@@ -218,6 +218,7 @@
 - issued: 2026-12-09
 - session: Claude Code desktop (Opus 5.5)
 - status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-pandora-profiling
 - prompt: active/cluster_usability_p3_5_pandora_profiling.md
 - epic: cluster-usability
 - repos:
