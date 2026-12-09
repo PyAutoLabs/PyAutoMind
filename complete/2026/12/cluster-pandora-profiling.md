@@ -1,3 +1,25 @@
+## Summary
+
+Phase 3.5 of the cluster-usability epic profiled Pandora (Abell 2744), the intermediate tier, on the laptop CPU with JAX FP64.
+
+- The shared cluster driver now takes `--instrument {simple,pandora}`.
+- The new `pandora_cluster/` package pins the gallery inputs (autolens_visualization `017c8673`) by sha256 and copies the gallery's starting model: the CSV dPIE pair, the NFW halo and 188 members at sigma_ref 150 km/s.
+- At that model, `point_6` reproduces the gallery's source-plane χ² of 14,234.79.
+
+Results:
+
+- **Pandora, source plane:** warm median 9.76 ms (p10–p90 7.62–15.34 ms); JAX and NumPy log L differ by 8.6e-8.
+- **Pandora, image plane:** diagnostic only. At the starting model the certified solver leaves `point_3` and `point_4` unresolved. The NumPy fallback resolves both, but the JAX likelihood returns NaN, so its 378.9 ms median times that path. The author ruled 2026-12-09: merge as diagnostic.
+- **Simple, image plane, re-timed with the certified solver:** 7 of 7 images, 45.66 ms. The triangle solver row (6 of 7 images, 8.92 ms) is kept for comparison.
+
+## PRs
+- PyAutoLabs/autolens_profiling#550 (merged 069a5e2fd)
+
+## Follow-ups
+- A real Pandora image-plane time: draft/feature/autolens/cluster_usability_p3_6_pandora_image_plane_timing.md
+
+## Original prompt
+
 # Profile the Pandora (Abell 2744) cluster likelihoods in autolens_profiling, as Simple was
 
 Type: feature
