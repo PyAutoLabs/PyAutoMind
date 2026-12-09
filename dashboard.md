@@ -1621,7 +1621,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p3_6_pandora_image_plane_timing.md">Time Pandora's image-plane likelihood at a model where every family's certified solve…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/551">issue #551</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p3_6_pandora_image_plane_timing.md">Time Pandora's image-plane likelihood at a model where every family's certified solve…</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/551">issue #551</a> — issued 2026-12-09 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/552">autolens_profiling#552</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p3_6_pandora_image_plane_timing.md
