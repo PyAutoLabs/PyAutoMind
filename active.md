@@ -220,7 +220,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/101
 - issued: 2026-12-09
 - session: Claude Code bounded worker (session ID unavailable)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/102 (opened 2026-12-09, be3ff49; merge mode human /prm)
 - prompt: active/dashboard_review_cleanup.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/pulse-dashboard-review-cleanup
 - repos:
