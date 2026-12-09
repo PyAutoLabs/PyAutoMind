@@ -1,3 +1,20 @@
+# Pulse: dashboard review cleanup
+
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/101 (closed)
+- pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/102 (merged 2026-12-09, merge commit 016029d)
+
+## What shipped
+- campaigns.yaml: completed/superseded campaigns and tasks marked with dated closing notes; parked items and unissued measurement-tools tasks left untouched.
+- "Extra Information" knowledge links moved into their own top-level section above Decision History (HTML and markdown), tests and REFERENCE.md updated.
+- Optimal rows in the timings table are bold (tr[data-class="optimal"]); non-optimal time cells no longer forced bold.
+- Lens detail pages embed the record's fit figure from the commit-pinned raw URL (display only).
+- A solver change's canonical rows display the new solver's name.
+
+## Not done
+- autolens_profiling item 6 (relabel/reclass) left unchanged: it would break path-identity and designation invariants (see issue #101). autolens_profiling was not claimed.
+
+## Original prompt
+
 # Pulse: dashboard review cleanup (campaign statuses, Extra Information section, optimal rows, fit figures, certified cluster label)
 
 Type: maintenance

@@ -186,19 +186,6 @@
 - coordination: autolens_inference shared with multi-galaxy-hard-pixelized and nautilus-ring-latent-placement by human override 2026-12-09 (was queued in planned.md); pixelized also rewrites build_model_realistic, second to merge rebases
 - tier: judge — merge mode: human /prm (effective level supervised)
 
-## pulse-dashboard-review-cleanup
-- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/101
-- issued: 2026-12-09
-- session: Claude Code bounded worker (session ID unavailable)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/102 (opened 2026-12-09, be3ff49; merge mode human /prm)
-- prompt: active/dashboard_review_cleanup.md
-- worktree: /home/jammy/Code/PyAutoLabs-wt/pulse-dashboard-review-cleanup
-- repos:
-  - PyAutoPulse: feature/pulse-dashboard-review-cleanup
-- next: autolens_profiling item 6 not changed (relabel/reclass would break path-identity and designation invariants; see issue); autolens_profiling not claimed (held by multi-galaxy-hard-pixelized)
-- tier: glance declared — merge mode: human /prm (effective level supervised)
-
 ## campaign-publish-stage
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1837
 - issued: 2026-12-09
