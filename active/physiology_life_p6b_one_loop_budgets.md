@@ -11,6 +11,8 @@ Difficulty: large
 Autonomy: human-required
 Priority: high
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/841
 Epic: physiology-life
 Consequence: judge
 Witness: (1) a fake two-process shift (growth 70, homeostasis 30; `PYAUTO_ORCHESTRATOR_FAKE` stub workers) runs both processes in one loop with no double library claim, and each process's token, session and merge totals stay within its share; (2) in the same harness Homeostasis runs out of startable work, the allocator moves its unspent share to Growth, which then starts a task its own share had refused, with one `reallocated` event and one digest row, and no shift total raised; (3) the 6a replays of 2026-12-08-pm (Growth) and 2026-12-03-pm (Homeostasis) still give zero diff; (4) every existing `tests/test_orchestrator_*.py`, `tests/test_physiology_*.py`, `tests/test_batch_*.py` and `tests/test_brief_processes.py` suite passes unchanged
