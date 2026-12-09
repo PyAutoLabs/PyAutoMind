@@ -174,7 +174,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/837
 - issued: 2026-12-09
 - session: Claude Code desktop (Opus 5.5), laptop
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/838
+- witness: live PASS 2026-12-09 (auto mode); verdict https://github.com/PyAutoLabs/PyAutoBrain/issues/837#issuecomment-7549786918
 - prompt: active/physiology_life_attention_live_check.md
 - epic: physiology-life (live attention check before phase 6)
 - worktree: ~/Code/PyAutoLabs-wt/physiology-life-attention-live
