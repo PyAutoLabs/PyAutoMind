@@ -1629,7 +1629,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p3_5_pandora_profiling.md">Profile the Pandora (Abell 2744) cluster likelihoods in autolens_profiling, as Simple was</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/549">issue #549</a> — issued 2026-12-09 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p3_5_pandora_profiling.md">Profile the Pandora (Abell 2744) cluster likelihoods in autolens_profiling, as Simple was</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/549">issue #549</a> — issued 2026-12-09 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/550">autolens_profiling#550</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p3_5_pandora_profiling.md
