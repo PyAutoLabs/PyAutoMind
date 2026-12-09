@@ -215,4 +215,6 @@
 - repos:
   - autolens_profiling: feature/cluster-pandora-image-plane-timing
 - coordination: shares autolens_profiling with multi-galaxy-hard-pixelized (#544); its entry carries the matching coordination line (human 2026-12-09)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/552 (OPEN 2026-12-09, 095559bd9)
+- next: witness PASSED (every Pandora family certified inside JIT, |JAX-NumPy| 2.4e-8). Pandora fallback median 772.85 ms; Simple fallback ~1.3-1.9x default in back-to-back controls. Human /prm.
 - tier: judge — merge mode: human /prm (effective level supervised)
