@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 18 |
+| [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1653,6 +1653,14 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
+<details><summary>📋 <a href="active/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens setup…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/81">issue #81</a> — issued 2026-12-09 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/fixed_stage_comparison_problems_phase2.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/723">issue #723</a> — issued 2026-11-25 — issued</summary>
 
 ```
@@ -1840,7 +1848,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 236 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1891,7 +1899,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 46</summary>
+<summary><b>feature</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -1953,14 +1961,6 @@ Use the start-dev skill. draft/feature/autolens/coolest_pixel_grid_export.md
 
 ```
 Use the start-dev skill. draft/feature/pyautoheart/howto_real_settings_nightly.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens setup…</a> — autolens_inference · large · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md
 ```
 
 </details>
@@ -3475,7 +3475,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-09 | filed | <a href="draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens…</a> |
+| 2026-12-09 | issued | <a href="active/fixed_stage_comparison_problems_phase2.md">autolens_inference: fixed single-stage comparison problems per lens…</a> |
 | 2026-12-09 | issued | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
 | 2026-12-09 | issued | <a href="active/cluster_usability_p3_5_pandora_profiling.md">Profile the Pandora (Abell 2744) cluster likelihoods in…</a> |
 | 2026-12-09 | issued | <a href="active/physiology_life_p7_mid_shift_organ_fixes.md">Physiology and Autonomic phase 7: mid-shift organ fixes, starting…</a> |
@@ -3572,7 +3572,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-126 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+125 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3586,7 +3586,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens/cluster_usability.md`
 - `draft/feature/autolens/magnification_maps_visualization.md`
 - `draft/feature/autolens/source_cluster_arc.md`
-- `draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md`
 - `draft/feature/autolens_profiling/delaunay_nn_numba_optimal_remeasure_after_677.md`
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
 - `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
@@ -3617,11 +3616,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md`
 - `draft/bug/autoarray/rectangular_adaptive_zeroed_ring_guard_row_mismatch.md`
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
-- _… and 86 more_
+- `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
+- _… and 85 more_
 
 </details>
 
-59 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3633,7 +3633,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit/results_library_p6_project_results_website.md — unknown theme keyword(s): results, hpc`
 - `draft/feature/autofit/results_library_p6c_findings_feed.md — unknown theme keyword(s): results`
 - `draft/feature/autolens/coolest_pixel_grid_export.md — unknown theme keyword(s): coolest, interop, euclid`
-- `draft/feature/autolens_inference/fixed_stage_comparison_problems_phase2.md — unknown theme keyword(s): inference`
 - `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md — unknown theme keyword(s): measurement-tools`
 - `draft/feature/euclid/dr1_campaign_sed_status_root.md — unknown theme keyword(s): euclid, hpc`
 - `draft/feature/euclid/dr1_campaign_zip_success_checks.md — unknown theme keyword(s): euclid, hpc`
