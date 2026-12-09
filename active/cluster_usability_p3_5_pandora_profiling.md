@@ -10,15 +10,18 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: formalised
+Status: issued
 Consequence: judge
-Witness: an autolens_profiling PR adds Pandora (Abell 2744) source-plane and image-plane CPU likelihood profiling beside `simple_cluster/`, with a README table of first-call-after-compile, warm median and p10–p90 per likelihood, the JAX–NumPy log L difference, and the observed vs predicted image count per family on the phase-3.2 solver grid; Simple's image-plane row is re-timed on that grid; Pulse contract and repo checks pass
+Witness: an autolens_profiling PR adds Pandora (Abell 2744) source-plane and image-plane CPU likelihood profiling beside `simple_cluster/`, with a README table of first-call-after-compile, warm median and p10–p90 per likelihood, the JAX–NumPy log L difference, and the observed vs predicted image count per family with the `CertifiedPointSolver` (the cluster cell's canonical solver since autolens_profiling#547); Simple's image-plane row is re-timed with that solver; Pulse contract and repo checks pass
 Review-minutes: 20
 Unattended: ready
 Lane: local-dev
 Epic: cluster-usability
 Phase: 3.5
 Filed: 2026-11-26
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/549
+Reference-model: the autolens_visualization gallery starting configuration (CSV dPIE pair + NFW + 188 members, sigma_ref 150 km/s); human 2026-12-09
 
 ## Why
 
@@ -36,9 +39,11 @@ and Insight"), for the second tier. Simple's CPU profiling is in autolens_profil
 3. Profile both likelihoods on the local CPU (JAX FP64): first call after compile, warm median of
    ≥ 200 synchronised calls after 5 warm-ups, p10–p90, JAX–NumPy agreement, and a breakdown that
    reproduces the headline log L.
-4. Use the solver starting grid adopted in phase 3.2 (if 3.2 has not merged, use 0.25″ and say
-   so). Record observed and predicted family sizes; an image-plane time from an incomplete solve
-   is diagnostic only, as in #537. Re-time Simple's image-plane likelihood on the same grid.
+4. Use the `CertifiedPointSolver`, the cluster cell's canonical solver since autolens_profiling#547
+   (amended 2026-12-09: phase 3.2's grid default is superseded by the certified solver,
+   autolens_workspace#735). Record observed and predicted family sizes; an image-plane time from
+   an incomplete solve is diagnostic only, as in #537. Re-time Simple's image-plane likelihood
+   with the same solver.
 5. Regenerate the dashboard, run the Pulse contract and repo checks, and ship to an open PR.
 
 ## Rules

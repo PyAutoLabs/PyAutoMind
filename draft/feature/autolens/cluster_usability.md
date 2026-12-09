@@ -4,7 +4,7 @@ Type: feature
 Target: PyAutoLens
 Epic: cluster-usability
 Priority: high
-Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling (both likelihoods and a paired starting-grid comparison) merged 2026-11-28 in autolens_profiling#537. Phase 3.2 (solver grid default) and phase 3.5 (Pandora profiling, now unblocked) are filed.
+Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 in autolens_profiling#537. Phase 3.2 (solver grid default) is superseded by the `CertifiedPointSolver`. Phase 3.5 (Pandora CPU profiling) is in progress in autolens_profiling#549.
 Consequence: judge
 
 Prioritise this work ahead of the [cluster strong-lensing science epic](source_cluster_arc.md). The goal is to make today's cluster modelling usable at three scales. A reader should be able to see the constraints, identify which multiple-image family fits poorly, and follow that family into a diagnostic figure. The same examples should tell developers how runtime and inference behave as the science case gets harder. New lensing methods belong in the science epic.
@@ -95,3 +95,10 @@ A paired run then timed the full solved image-plane likelihood at both starting 
 | 0.25″ · 400 × 400 | 5/5 | 2/2 | 51.101 | 43.292–80.163 | 2.13e-13 |
 
 The 0.25″ grid took 4.34× as long per evaluation as the 1″ control measured alongside it. The 8.918 ms figure above came from a separate run. Each matched image has a distinct prediction within 0.01″, twice the catalogue positional uncertainty. For the second `point_0` observation the nearest prediction moved from 2.764″ to 0.00745″. The comparison covers one fitted mass model and two solved source centres. The results and driver are in [the starting-grid experiment](https://github.com/PyAutoLabs/autolens_profiling/tree/feature/simple-cluster-profiling/results/cluster/image_plane/simple/jax_cpu_na_fp64/local_laptop/experiments/starting_grid_spacing). The profiling solver settings are unchanged in #537. Following the author's 2026-11-26 ruling, [phase 3.2](cluster_usability_p3_2_solver_grid_default.md) chooses the coarsest default grid that recovers every image on each tier and states the per-solve cost of the change. [Phase 3.5](cluster_usability_p3_5_pandora_profiling.md) profiles Pandora and re-times Simple on that grid once #537 merges.
+
+## Certified solver and Pandora profiling (2026-12-09)
+
+The cluster point-solver research has finished. `CertifiedPointSolver` returns every image in the field above its magnification threshold, or raises a flag when it cannot certify a solve. The workspace cluster scripts adopted it in [autolens_workspace #735](https://github.com/PyAutoLabs/autolens_workspace/pull/735). The profiling cluster image-plane cell made it canonical in [autolens_profiling #547](https://github.com/PyAutoLabs/autolens_profiling/pull/547), where it recovers the second `point_0` image of the gallery cluster that the 1″ triangle grid missed. Phase 3.2's starting-grid default therefore no longer decides which images are found. Its issue [autolens_workspace #704](https://github.com/PyAutoLabs/autolens_workspace/issues/704) and branch `feature/cluster-solver-grid-default` remain open for the author to close as superseded.
+
+Phase 3.5 was issued on 2026-12-09 as [autolens_profiling #549](https://github.com/PyAutoLabs/autolens_profiling/issues/549). It profiles both Pandora likelihoods on the laptop CPU with the certified solver. On the author's ruling, the reference point is the gallery starting configuration: the CSV dPIE pair, the NFW halo and all 188 scaling members at a member reference velocity dispersion of 150 km/s. Simple's image-plane row is re-timed with the same solver.
+
