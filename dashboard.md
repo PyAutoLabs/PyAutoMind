@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 16 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 309 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -212,7 +212,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1792,7 +1792,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 234 · local-dev 27 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 234 · ral 28 · local-dev 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2208,7 +2208,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 53</summary>
+<summary><b>bug</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2406,6 +2406,14 @@ Use the start-dev skill. draft/bug/autogalaxy/lenscalc_masked_grid_caustic_diffe
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_inference/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — autolens_inference · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_inference/source_label_switching_in_multi_galaxy_hard.md
 ```
 
 </details>
@@ -3516,7 +3524,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-122 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+123 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3561,7 +3569,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
 - `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
 - `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`
-- _… and 82 more_
+- _… and 83 more_
 
 </details>
 
