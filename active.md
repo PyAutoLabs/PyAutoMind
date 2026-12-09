@@ -189,7 +189,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
 - issued: 2026-12-09
 - session: Claude Code desktop (this session)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/80 (opened 2026-12-09, b84cd4b; merge mode human /prm)
 - prompt: active/source_label_switching_in_multi_galaxy_hard.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/source-label-switching
 - repos:
