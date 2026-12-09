@@ -146,6 +146,11 @@ throwaway viewer to compare against and four journal pages to backfill findings 
 `slacs_bells_subhalo_grid` (352 fits, about 1 GB slim) is the scale test and needs its
 Cortex row first.
 
+- **Site grouping (2026-12-09, human, after the 6a pilot):** `SiteHook`'s default
+  object order (`unique_tag` → `object_id` → `path_prefix`) stays. Projects whose
+  `unique_tag` is a data variant (sdssj0946: `h25`, lens only in `path_prefix`) get
+  lens grouping from a hook — the PyAutoLens SLaM hook slice or the project's own.
+
 ## Open, to settle before the slice that needs it
 
 - Can a RAL **compute** node upload to R2? The ECLIPSE upload from RAL worked, node

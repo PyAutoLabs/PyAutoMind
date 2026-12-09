@@ -208,7 +208,7 @@
 - epic: results-library (phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md)
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1836
 - pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1836
-- note: workspace impact — Added only, no workspace script uses it (option iii; smoke not run). sdssj0946 pilot site at Science/scratch/results_site_p6a/: default object grouping took unique_tag h25/h25_rep1 (lens is in path_prefix) — needs a hook or default-order decision.
+- note: workspace impact — Added only, no workspace script uses it (option iii; smoke not run). sdssj0946 pilot site at Science/scratch/results_site_p6a/: default object grouping took unique_tag h25/h25_rep1 (lens is in path_prefix) — ruled 2026-12-09: the default stays; lens grouping comes from the project's or the PyAutoLens SLaM hook.
 - tier: human-required — merge mode: human /prm
 - repos:
   - PyAutoFit: feature/results-site-export
