@@ -218,7 +218,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1839
 - issued: 2026-12-09
 - session: Claude Code desktop (Opus 5.5) 0b4cedda-5011-4317-b3a6-26713310825c
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1840
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/208
 - worktree: ~/Code/PyAutoLabs-wt/results-findings-feed
 - prompt: active/results_library_p6c_findings_feed.md
 - epic: results-library (phase 6c; map draft/feature/autofit/results_library_p6_project_results_website.md)
