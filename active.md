@@ -3,7 +3,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/847
 - issued: 2026-12-09
 - session: claude-code desktop (WSL), Opus 5.5 high effort (6356cb87-c17c-4da4-9e1d-952b433c8171)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/physiology-life-p7a-intervention-evidence
 - repos:
   - PyAutoBrain: feature/physiology-life-p7a-intervention-evidence
@@ -11,6 +11,8 @@
 - prompt: active/physiology_life_p7_mid_shift_organ_fixes.md
 - epic: physiology-life (phase 7a of 7a/7b/7c)
 - note: human answers 2026-12-09 — threshold as proposed (report only), rulings in the review chat only, re-grant a dated `attention-regrant:` line dictated by the human, 7a before real shifts
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/848
+- mind-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/632
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa
