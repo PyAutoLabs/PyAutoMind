@@ -1677,7 +1677,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p6a_process_blocks.md">Physiology and Autonomic phase 6a: process blocks in the brief, per-process tagging…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/839">issue #839</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p6a_process_blocks.md">Physiology and Autonomic phase 6a: process blocks in the brief, per-process tagging…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/839">issue #839</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/840">PyAutoBrain#840</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/630">PyAutoMind#630</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p6a_process_blocks.md
