@@ -1924,6 +1924,144 @@ def batch_record_warning_findings(root: Path) -> "list[Finding]":
     return warnings
 
 
+# --------------------------------------------------------------------------- #
+# intervention rulings (physiology-life p7a, PyAutoBrain#847)
+#
+# At review the human rules each row of the digest's `### Interventions` table
+# (right, wrong, or `asked`: should have asked) in the record's header:
+#
+#   - intervention-rulings:
+#     - 1: right
+#     - 2: asked — should have paused first
+#   - attention-regrant: 2026-12-12 — <the human's words>
+#
+# A `wrong` ruling holds Autonomic to report-only until a later re-grant;
+# PyAutoBrain enforces that in `batch brief --check`. This is a small TWIN of
+# PyAutoBrain `agents/physiology/_rulings.py` (Mind cannot import Brain): the
+# table, rulings and re-grant parse. Change both together.
+# --------------------------------------------------------------------------- #
+INTERVENTION_RULINGS = ("right", "wrong", "asked")
+INTERVENTIONS_HEADING = "### Interventions"
+_RULINGS_TOP_RE = re.compile(r"^- ([a-z][a-z0-9-]*):\s*(.*)$")
+_RULINGS_CHILD_RE = re.compile(r"^[ \t]+- (\S+?):\s*(.*)$")
+_RULING_VALUE_RE = re.compile(r"^([a-z]+)(?:\s+[—–-]\s+(.*))?$")
+_REGRANT_VALUE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\s+[—–-]\s+\S")
+_RULING_COMMENT_RE = re.compile(r"\s+#\s.*$")
+
+
+def _record_header(text: str) -> "list[str]":
+    """The record's own lines, before its first `## ` heading: rulings are
+    never read from the digest, which quotes workers' text."""
+    out = []
+    for line in text.splitlines():
+        if line.startswith("## "):
+            break
+        out.append(line)
+    return out
+
+
+def intervention_rows(text: str) -> "list[str]":
+    """The `row` keys of the record's digest Interventions table (the
+    optional `process` column is read by the header like any other)."""
+    lines = text.splitlines()
+    try:
+        at = next(i for i, ln in enumerate(lines) if ln.rstrip() == "## Digest")
+        at = next(i for i in range(at + 1, len(lines))
+                  if lines[i].rstrip() == INTERVENTIONS_HEADING)
+    except StopIteration:
+        return []
+    columns, rows = None, []
+    for ln in lines[at + 1:]:
+        if ln.startswith("#"):
+            break
+        s = ln.strip()
+        if not s.startswith("|"):
+            continue
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", s.strip("|"))]
+        if columns is None:
+            columns = cells
+        elif not all(re.fullmatch(r":?-+:?", c) for c in cells if c):
+            rows.append(dict(zip(columns, cells)).get("row", ""))
+    return rows
+
+
+def intervention_rulings(text: str) -> "tuple[dict[str, str], list[str]]":
+    """({row: ruling}, errors) from the header's `intervention-rulings:`
+    block(s), and errors for malformed `attention-regrant:` lines."""
+    out: "dict[str, str]" = {}
+    errors: "list[str]" = []
+    inside = False
+    for line in _record_header(text):
+        top = _RULINGS_TOP_RE.match(line)
+        if top:
+            inside = top.group(1) == "intervention-rulings"
+            if top.group(1) == "attention-regrant":
+                raw = top.group(2).strip()
+                m = _REGRANT_VALUE_RE.match(raw)
+                try:
+                    ok = bool(m) and bool(_dt.date.fromisoformat(m.group(1)))
+                except ValueError:
+                    ok = False
+                if not ok:
+                    errors.append(f"`attention-regrant: {raw}` is not "
+                                  "`YYYY-MM-DD — <the human's words>`")
+            continue
+        if not inside or not line.strip():
+            continue
+        child = _RULINGS_CHILD_RE.match(line)
+        if not child:
+            inside = False
+            continue
+        key = child.group(1)
+        raw = _RULING_COMMENT_RE.sub("", child.group(2)).strip()
+        m = _RULING_VALUE_RE.match(raw)
+        if not m or m.group(1) not in INTERVENTION_RULINGS:
+            errors.append(f"intervention ruling for row {key} is `{raw}` — one of "
+                          + ", ".join(INTERVENTION_RULINGS))
+        elif key in out:
+            errors.append(f"intervention row {key} is ruled twice")
+        else:
+            out[key] = m.group(1)
+    return out, errors
+
+
+def batch_ruling_findings(root: Path) -> "list[Finding]":
+    """Drift: a ruling that is not right, wrong or asked, a ruling for a row
+    the record's Interventions table does not have, or a malformed re-grant."""
+    out: "list[Finding]" = []
+    for record in batch_records(root):
+        text = record.read_text(errors="replace")
+        ruled, errors = intervention_rulings(text)
+        rows = set(intervention_rows(text))
+        errors += [f"intervention ruling for row {k}, which is not in the record's "
+                   "Interventions table" for k in ruled if k not in rows]
+        out += [Finding(f"{record.relative_to(root)}: {e}", (_rel(root, record),))
+                for e in errors]
+    return out
+
+
+def batch_ruling_warning_findings(root: Path) -> "list[Finding]":
+    """A warning: a closed record whose Interventions rows are not each ruled.
+    An unruled row is `unjudged` in the window phase 7 is ruled on."""
+    out: "list[Finding]" = []
+    for record in batch_records(root):
+        fields = _record_fields(record)
+        if not any(fields.get(k) for k in BATCH_CLOSED_KEYS):
+            continue
+        text = record.read_text(errors="replace")
+        ruled, _errors = intervention_rulings(text)
+        unruled = [r for r in intervention_rows(text) if r not in ruled]
+        if unruled:
+            out.append(Finding(
+                f"{record.relative_to(root)}: the review has landed but "
+                f"{len(unruled)} intervention row(s) are unruled "
+                f"({', '.join(unruled)}) — rule each right, wrong or asked "
+                "(batches/AGENTS.md)",
+                (_rel(root, record),),
+            ))
+    return out
+
+
 def draft_issue_refs(root: Path) -> "list[tuple[str, str]]":
     """(draft_path, issue_url) for draft prompts citing a GitHub issue.
 
@@ -3409,6 +3547,10 @@ def check_findings(root: Path) -> "tuple[list[Finding], list[Finding]]":
     problems.extend(questions_findings(root))
     warnings.extend(batch_member_notes_findings(root))
     warnings.extend(batch_record_warning_findings(root))
+    # Intervention rulings (physiology-life p7a): a malformed ruling or
+    # re-grant is drift; a closed record with unruled rows only warns.
+    problems.extend(batch_ruling_findings(root))
+    warnings.extend(batch_ruling_warning_findings(root))
     return problems, warnings
 
 
