@@ -1701,7 +1701,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/physiology_life_p7_mid_shift_organ_fixes.md">Physiology and Autonomic phase 7: mid-shift organ fixes, starting with the evidence…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/847">issue #847</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/physiology_life_p7_mid_shift_organ_fixes.md">Physiology and Autonomic phase 7: mid-shift organ fixes, starting with the evidence…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/847">issue #847</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/848">PyAutoBrain#848</a></summary>
 
 ```
 Use the start-dev skill. active/physiology_life_p7_mid_shift_organ_fixes.md
