@@ -38,9 +38,9 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-08 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply
+   python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-09 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md — 2026-12-08 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md — 2026-12-09 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
@@ -60,9 +60,9 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-08 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply
+   python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-09 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md — 2026-12-08 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md — 2026-12-09 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
