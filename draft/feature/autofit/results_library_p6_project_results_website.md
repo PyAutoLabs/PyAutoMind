@@ -127,7 +127,8 @@ Two layers on one site.
   modelling stage, so no agent is asked after a run. The partition lint applies (CPU,
   never `gpu`). A failed publish never marks a modelling task failed.
 - **6c — findings record and dated feed (PyAutoFit export + autolens_assistant
-  project template).** The record format, the front-page timeline, the automatic
+  project template).** COMPLETE 2026-12-09 — PyAutoFit#1840 + autolens_assistant#208 merged
+  (record complete/2026/12/results-findings-feed.md). The record format, the front-page timeline, the automatic
   digest entry, and the confirmed / agent-draft distinction.
 - **6d — hosting (human decisions; ECLIPSE_lens_catalogue is the precedent).** One
   private site with a section per Cortex project: Cloudflare Pages, a private R2

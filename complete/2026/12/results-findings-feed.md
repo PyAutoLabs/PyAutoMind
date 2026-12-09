@@ -1,3 +1,30 @@
+Slice 6c of the results-library epic (phase 6, project results website). The results site
+gained a front-page timeline of the project's findings and automatic dated build notes; the
+assistant gained the finding template and the drafting / confirming rules.
+
+- PyAutoFit#1840 (merged 31bc10f78): `autofit/export/findings.py` (finding parser, feed);
+  `site(findings=, project_root=)` and `--findings` / `--project-root` on `site` and `publish`;
+  campaign `publish.findings`. Agent drafts are badged "agent draft — not confirmed";
+  retracted struck through; malformed files listed under "Findings not shown". Every build
+  that sees new or changed results appends one entry to `<site>.feed.jsonl` beside the site.
+  A finding's PNG figure (inside the project root, ≤ 5 MB) is the one widening of 6a's
+  copy allow-list.
+- autolens_assistant#208 (merged 22c78e4ae): `wiki/project/findings/README.md`,
+  `_finding_template.md`, the rules in `wiki/project/README.md` (agents draft; only the user
+  confirms, and confirming writes `cortex.py log --kind result`), the `start-new-project`
+  scaffold, a "results site" section in `wiki/core/operations/results_library.md`; clone
+  findings are gitignored like the journal.
+- Ruling (human, 2026-12-09): findings live one file each in the project's
+  `wiki/project/findings/`; confirming one also writes a dated Cortex `result` entry.
+- Pilot: three agent-draft findings from sdssj0946_subhalo_v2's journal (scratch only,
+  `Science/scratch/results_site_p6c/`); 36 results, all 22 finding links resolve, build 45 s.
+  Whether they go into the project is the human's call.
+- Follow-ups: 6d hosting (human decisions), 6e assistant wiring of `al_build_results_library`.
+
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1840
+
+## Original prompt
+
 # Results library 6c — findings record and dated feed on the results site
 
 Type: feature
