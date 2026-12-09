@@ -1,4 +1,19 @@
 
+## live-check-stub-race
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/844
+- issued: 2026-12-09
+- session: claude-code desktop (WSL), Opus 5.5 high effort (6356cb87-c17c-4da4-9e1d-952b433c8171)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/live-check-stub-race
+- repos:
+  - PyAutoBrain: feature/live-check-stub-race
+- prompt: active/live_check_stub_race.md
+- corrective-red:
+  reason: PyAutoBrain: Brain Tests failure on main
+  authorization: https://github.com/PyAutoLabs/PyAutoBrain/issues/844#issuecomment-7562599401
+- coordination: shares PyAutoBrain with physiology-life-p6c-shift-door (human-approved order: this fix first)
+- tier: judge — merge mode: human /prm
+
 ## physiology-life-p6c-shift-door
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/843
 - issued: 2026-12-09
@@ -10,6 +25,7 @@
 - prompt: active/physiology_life_p6c_shift_door.md
 - epic: physiology-life (phase 6c of 6a/6b/6c)
 - note: folds in draft/feature/pyautobrain/shift_launch_from_phone.md (retire it at close-out); AUTONOMY.md idle-fetch amendment ruled by the human 2026-12-09 at plan approval
+- coordination: human approved 2026-12-09 ("Fix main test first") the corrective task live-check-stub-race on PyAutoBrain (one test file) ahead of this task's ship
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa
