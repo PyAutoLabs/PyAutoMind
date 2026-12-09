@@ -172,19 +172,6 @@
 - prompt: active/route_a_star_selection_on_wfc3_ir.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
 
-## physiology-life-attention-live
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/837
-- issued: 2026-12-09
-- session: Claude Code desktop (Opus 5.5), laptop
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/838
-- witness: live PASS 2026-12-09 (auto mode); verdict https://github.com/PyAutoLabs/PyAutoBrain/issues/837#issuecomment-7549786918
-- prompt: active/physiology_life_attention_live_check.md
-- epic: physiology-life (live attention check before phase 6)
-- worktree: ~/Code/PyAutoLabs-wt/physiology-life-attention-live
-- repos:
-  - PyAutoBrain: feature/physiology-life-attention-live
-
 ## source-label-switching
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
 - issued: 2026-12-09

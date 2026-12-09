@@ -1,3 +1,26 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/837
+- completed: 2026-12-09
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/838
+- epic: physiology-life, live attention check before phase 6 (ledger `draft/feature/pyautobrain/physiology_life_epic.md`)
+- tier: judge (declared), merged on the human's /prm; Brain 0614c75. CI GREEN 2/2 on bea1540
+- summary: |
+    The first live check of Autonomic (master orchestrator)'s attention. `PYAUTO_ORCHESTRATOR_FAKE=attention` keeps stub workers but starts real `claude --bg` attention sessions (`FakeWorkersLiveAttention`, the `RealSpawner.spawn_attention` route; no merges, PR reads or shift-end sweep). `bin/attention_live_check.py` runs a shift with three injected faults over an isolated throwaway Mind (a local bare repo as origin; `PYAUTO_ROOT`, `PYAUTO_ORCHESTRATOR_HOME`, `XDG_STATE_HOME` inside it) and writes a verdict and evidence.
+- witness: |
+    Live PASS, `--worker-mode auto`, 2026-12-09 11:05-11:17Z: idle-with-room -> drop-branchless-claim + rekick-watcher; worker-blocked -> release-stale-lease; mind-checkout -> no action (left for the human). One interventions row and one autonomic_* draft each; each session reported and ended in about 1 min (38-45k tokens); 15 deny rules and blanked env on every launch; no gh/push/fetch call, nothing denied (so no deny rule was exercised live); real PyAutoMind main unchanged. Run 1 (`acceptEdits`) was PARTIAL: sessions blocked on permission prompts.
+- gates: full suite 3685 passed, 1 skipped; Heart dev-ship gate GREEN for PyAutoBrain (2026-12-09 11:41Z). First CI run RED on the tenant firewall (hardcoded PyAutoMind URL in the harness), fixed in bea1540.
+- decisions:
+    - A `status: filed` branchless row holds nothing by design; the claim fault uses a non-filed branchless row.
+- traps:
+    - Every `PYAUTO_ORCHESTRATOR_FAKE` check must treat `attention` as a dry shift (`_default_pr_state`, `_sweep_cfg`); the sweep read real runs through gh until 3c0a7ec.
+    - The tenant firewall refuses org names and URLs in unlisted organ files; read them from a checkout's origin.
+    - Attention sessions inherit the brief's `worker-mode`; `acceptEdits` stalls them.
+- follow-ups:
+    - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md`
+    - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md`
+    - Epic phase 6 (multi-process brief and the `/shift` door).
+
+## Original prompt
+
 # Physiology and Autonomic: live attention check (fake workers, real attention sessions)
 
 Type: feature

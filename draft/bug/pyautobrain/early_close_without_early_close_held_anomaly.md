@@ -26,9 +26,9 @@ holds an early close, and early-close-held earns one session per shift).
 Not yet diagnosed: it may be that the close fires on the tick a session ends, before
 `result["early_close_holds"]` is computed, or that holds from a branchless claim are not
 counted as holds. Reproduce first from the slot files of run 1
-(`~/Code/PyAutoLabs-wt/physiology-life-attention-live/witness_root/20261209T102508Z/`,
-copied to `Science/scratch/physiology_attention_live_check/` only for run 2), e.g. with
-`_reflexes.replay(slot)`.
+(copied to `Science/scratch/physiology_attention_live_check/run1_slot/` on the laptop;
+the task worktree is gone; record `complete/2026/12/physiology-life-attention-live.md`),
+e.g. with `_reflexes.replay(slot)`.
 
 Witness: a test where a session ends on the tick an early close becomes ready with tasks
 held, and `early-close-held` fires (or the close waits a tick).
