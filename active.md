@@ -3,7 +3,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/844
 - issued: 2026-12-09
 - session: claude-code desktop (WSL), Opus 5.5 high effort (6356cb87-c17c-4da4-9e1d-952b433c8171)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/live-check-stub-race
 - repos:
   - PyAutoBrain: feature/live-check-stub-race
@@ -12,6 +12,8 @@
   reason: PyAutoBrain: Brain Tests failure on main
   authorization: https://github.com/PyAutoLabs/PyAutoBrain/issues/844#issuecomment-7562599401
 - coordination: shares PyAutoBrain with physiology-life-p6c-shift-door (human-approved order: this fix first)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/845
+- next: human /prm once PR CI is green; then main Brain Tests green and a Heart refresh, then ship physiology-life-p6c
 - tier: judge — merge mode: human /prm
 
 ## physiology-life-p6c-shift-door
