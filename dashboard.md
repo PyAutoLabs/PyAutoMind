@@ -1725,7 +1725,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_library_p6a_site_export.md">Results library 6a — static site export (<code>python -m autofit.export site</code>)</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1835">issue #1835</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/results_library_p6a_site_export.md">Results library 6a — static site export (<code>python -m autofit.export site</code>)</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1835">issue #1835</a> — issued 2026-12-09 — library-shipped, awaiting-merge (judge — human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1836">PyAutoFit#1836</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/results_library_p6a_site_export.md
@@ -3700,6 +3700,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1836](https://github.com/PyAutoLabs/PyAutoFit/pull/1836) — `active/results_library_p6a_site_export.md`
 - [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
 - [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
