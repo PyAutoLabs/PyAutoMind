@@ -1,3 +1,17 @@
+## Summary
+
+Superseded; nothing merged. Phase 3.2 was to choose the coarsest default triangle `PointSolver` starting grid that recovers every observed image (the author chose 0.1″ on 2026-11-28). The work was paused for the point-solver research, which shipped `CertifiedPointSolver`:
+
+- every workspace cluster script uses it (autolens_workspace#735);
+- the profiling cluster cell uses it by default (autolens_profiling#547).
+
+The starting grid no longer decides which images are found. The author closed autolens_workspace#704 as not planned on 2026-12-09. The WIP branch `feature/cluster-solver-grid-default` (97e4567c) stays on the remote, unmerged.
+
+## PRs
+- none (superseded)
+
+## Original prompt
+
 # Cluster point solver: adopt a default starting grid fine enough to find every observed image
 
 Type: bug

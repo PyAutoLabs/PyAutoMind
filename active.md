@@ -99,7 +99,6 @@
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
-- coordination: cluster-pandora-profiling (autolens_profiling#549, approved by the human in chat 2026-12-09) also works in autolens_profiling from 2026-12-09; file sets are disjoint (cluster_standard.py driver, new pandora_cluster/, results/cluster/*/pandora and the Simple image-plane row vs multi_galaxy_hard cells)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
 
 ## interferometer-dirty-map-noise

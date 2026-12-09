@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -843,7 +843,7 @@ Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens
 </details>
 
 <details>
-<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 4 queued prompt(s), in order</summary>
+<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 3 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — ledger: <code>draft/feature/autolens/cluster_usability.md</code> — Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 (autolens_profiling#537). Phase…</summary>
 
@@ -857,14 +857,6 @@ Continue the 'Cluster usability — three datasets for visualization, profiling,
 
 ```
 Use the start-dev skill. draft/feature/autolens/cluster_usability.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_p3_2_solver_grid_default.md">Cluster point solver: adopt a default starting grid fine enough to find…</a> — autolens · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/cluster_usability_p3_2_solver_grid_default.md
 ```
 
 </details>
@@ -1840,7 +1832,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 30 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 236 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
 
 <a id="human-review"></a>
 <details>
