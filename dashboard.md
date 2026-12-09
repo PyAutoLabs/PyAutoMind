@@ -1669,7 +1669,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/live_check_stub_race.md">Live-check test races a real-time stub worker against simulated ticks</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/844">issue #844</a> — issued 2026-12-09 — library-dev</summary>
+<details><summary>📋 <a href="active/live_check_stub_race.md">Live-check test races a real-time stub worker against simulated ticks</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/844">issue #844</a> — issued 2026-12-09 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/845">PyAutoBrain#845</a></summary>
 
 ```
 Use the start-dev skill. active/live_check_stub_race.md
