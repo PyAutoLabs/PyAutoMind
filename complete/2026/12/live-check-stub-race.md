@@ -1,3 +1,21 @@
+Merged 2026-12-09 on the human's /prm: PyAutoBrain#845 (3330b9c78). Issue PyAutoBrain#844. Tier judge. Shipped under AUTONOMY.md "Corrective-PR exception for Heart RED", authorized by the human 2026-12-09 (https://github.com/PyAutoLabs/PyAutoBrain/issues/844#issuecomment-7562599401).
+
+- corrective-red reason: PyAutoBrain: Brain Tests failure on main
+
+## What shipped
+Test only: `ScriptedLive.spawn` in `tests/test_physiology_attention_acts.py` waits for a real stub worker's pid, so the live-check fault test's faults fire by the same simulated minute on any runner.
+
+## Cause
+The test's 24 ticks are simulated minutes, but free task t1's stub worker is a real process sleeping 0.5 s of wall time and counts as done only once it exits. On fast runners (the Python 3.12 push legs, 172-174 s against 188-267 s for every passing leg) t1 was reaped too late for `worker-blocked`'s 5-minute set point to fall inside the 24 ticks. Present since #838; 6a/6b only coincided with faster runners. Diagnosed in a CI replica.
+
+## Witness
+Python 3.12 with the stub's sleep forced to 0.5/1.0/3.0 s: patched passes all three, unpatched fails at 1.0 and 3.0 s with the CI assertion; the file 49 passed (3.12); full suite 3745 passed, 1 skipped (3.13); PR CI green on 3.12 and 3.13.
+
+## Next
+Main's Brain Tests push run must pass and Heart refresh to clear the RED; then physiology-life-p6c (PyAutoBrain#843) ships.
+
+## Original prompt
+
 # Live-check test races a real-time stub worker against simulated ticks
 
 Type: bug
