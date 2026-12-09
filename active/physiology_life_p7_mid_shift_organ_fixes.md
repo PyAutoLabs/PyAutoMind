@@ -12,6 +12,8 @@ Difficulty: large
 Autonomy: human-required
 Priority: high
 Filed: 2026-12-09
+Issued: 2026-12-09
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/847
 Epic: physiology-life
 Consequence: judge
 Witness: (7a) (1) rulings for intervention rows are recorded durably in the shift's Mind record and read back, and a malformed ruling is refused; (2) a window report over fixture shift records counts interventions by reflex, op and ruling (right, wrong, should have asked, unjudged), lists repeated source keys, and says whether the proposed threshold is met and what is missing; (3) after a `wrong` ruling, the next `batch brief --new` (and `--processes`) writes `attention: off` and `brief --check` refuses `attention: on` until a dated re-grant is recorded, and a re-grant restores it; (4) a brief and digest with no rulings behave exactly as today, and every existing `tests/test_physiology_*.py`, `tests/test_orchestrator_*.py`, `tests/test_batch_*.py` and `tests/test_digest*.py` suite passes unchanged
