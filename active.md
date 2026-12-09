@@ -202,10 +202,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1837
 - issued: 2026-12-09
 - session: Claude Code desktop (Opus 5.5) 0b4cedda-5011-4317-b3a6-26713310825c
-- status: library-dev
+- status: library-shipped, awaiting-merge (judge — human /prm)
 - worktree: ~/Code/PyAutoLabs-wt/campaign-publish-stage
 - prompt: active/results_library_p6b_publish_stage.md
 - epic: results-library (phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1838
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1838
+- note: workspace impact — Added only (option iii; smoke not run). Laptop check: export publish on sdssj0946 cold 51.9 s / warm 14.6 s; dry-run sbatch for a scratch stars_dm campaign in Science/scratch/results_site_p6b/. Added `publish.setup` (e.g. `source activate.sh`) after review: a bare `python` on a RAL node would not find autofit. Not run on RAL (R2 needs 6d bucket/token).
 - tier: human-required — merge mode: human /prm
 - repos:
   - PyAutoFit: feature/campaign-publish-stage
