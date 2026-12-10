@@ -16,12 +16,12 @@ Witness: `python -m autofit.campaign validate hpc/campaign/dr1.yaml` passes agai
 Review-minutes: 3
 Unattended: ready
 Lane: any
-Blocked-by: draft/feature/autofit/campaign_per_stage_status_root.md (per-stage `status_root:` must be merged into PyAutoFit first)
+Unblocked: 2026-12-10 — per-stage `status_root:` merged into PyAutoFit main (PyAutoFit#1847; record `complete/2026/12/campaign-per-stage-status-root.md`); not yet in a PyAutoFit release
 Epic: hpc-campaign
 Phase: 5f
 Filed: 2026-11-20
 
-Source: step 3 of `draft/feature/autofit/campaign_per_stage_status_root.md` (hpc-campaign phase 5e), split out on the human's request 2026-11-20 because it lands in a different repo from the PyAutoFit change.
+Source: step 3 of `campaign_per_stage_status_root.md` (now `complete/2026/12/campaign-per-stage-status-root.md`) (hpc-campaign phase 5e), split out on the human's request 2026-11-20 because it lands in a different repo from the PyAutoFit change.
 
 The DR1 campaign's `sed` stage writes into `output_sed/` (`PYAUTO_OUTPUT_DIR`), outside the campaign-wide `status_root: output`. `status` therefore sees SED only through the stage's shell record and sacct, and an SED failure shows as a plain `failed`. Risk 4 of euclid_strong_lens_modeling_pipeline#133 (human ruling 2026-11-16: acceptable until autofit.campaign has a per-stage root).
 

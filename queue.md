@@ -92,11 +92,6 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 3. autofit.campaign: per-stage status_root
-- kind: prompt
-- ref: draft/feature/autofit/campaign_per_stage_status_root.md
-- note: blocker of dr1_campaign_sed_status_root (Q21)
-
 ## 4. autofit.campaign: zip_complete success check accepts a glob pattern
 - kind: prompt
 - ref: draft/feature/autofit/campaign_zip_complete_pattern.md
@@ -134,6 +129,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### autofit.campaign: per-stage status_root
+- shipped-as: complete/2026/12/campaign-per-stage-status-root.md (2026-12-10)
+- note: blocker of dr1_campaign_sed_status_root (Q21) — retired by `lifecycle.py close`
 
 ### Shift reliability — shifts that don't go idle, don't drift, and don't need rescuing
 - shelved-as: draft/feature/pyautobrain/shift_reliability_epic.md — off the queue 2026-12-07; epic shift-reliability closed 2026-12-07 (all phases shipped)

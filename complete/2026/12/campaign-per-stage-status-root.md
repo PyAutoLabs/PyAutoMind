@@ -1,3 +1,18 @@
+## campaign-per-stage-status-root
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1846
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1847
+- epic: hpc-campaign (phase 5e)
+- merge: human-typed /prm, merge commit 4ef0a1aa6c; shipped by shift worker 2026-12-10-pm
+
+Summary:
+- `campaign.yaml` stages take an optional `status_root:` (campaign root stays the default; a publish stage refuses one). New `Stage.status_root`, `Campaign.stage_status_root(name)`, `collector.status_by_stage(...)`.
+- `autofit.campaign status` and `retro` read each stage's status records under that stage's root (`retro(..., stage_status_roots=...)`, CLI `--stage-status-root STAGE=DIR`), so the Euclid SED stage (`output_sed/`) reports its recorded failure class instead of `unrecorded`.
+- Gates at PR-open: `test_autofit/campaign` 175 passed; control (collector/retro reverted) fails the 4 new tests; targeted smoke 57/57; independent review CLEAN.
+- Additions only. Not yet released: reaches users with the next PyAutoFit release (the PR carried no `pending-release` label and the row no `pending-release:` line).
+
+## Original prompt
+
 # autofit.campaign: per-stage status_root
 
 Type: feature

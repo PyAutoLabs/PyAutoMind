@@ -243,17 +243,6 @@
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
 
-## campaign-per-stage-status-root
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1846
-- issued: 2026-12-10
-- session: shift worker 2026-12-10-pm (b4ce5720)
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1847
-- worktree: /home/jammy/Code/PyAutoLabs-wt/campaign-per-stage-status-root
-- prompt: active/campaign_per_stage_status_root.md
-- repos:
-  - PyAutoFit: feature/campaign-per-stage-status-root
-
 ## no-run-cluster-visualization
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/384
 - issued: 2026-12-10
