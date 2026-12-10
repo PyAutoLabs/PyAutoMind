@@ -218,28 +218,6 @@
 - next: reference outputs, LensCalc Hessian reuse + combined plot helper, bit-identity check, re-time with the 4a harness; then ship_library; file 4c (autolens_profiling + Pulse)
 - tier: judge — merge mode: human /prm
 
-## results-site-6e
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1843
-- issued: 2026-12-10
-- session: Claude Code desktop (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1844
-- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/209
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/849
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/113
-- merged: PyAutoFit#1844, autolens_assistant#209, PyAutoBrain#849, PyAutoCortex#113 (12-10); RAL install pulled; live RAL publish ran (36 results, 3 draft findings, projects.json ok)
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1845
-- next: human /prm PyAutoFit#1845 (status.json still carried RAL paths on all 36 result pages); then pull RAL again and rerun hpc/sync publish on sdssj0946, check 0 absolute paths; then close #1843. Project sdssj0946 holds hpc/sync.6e (new template) to rename over hpc/sync once the human agrees
-- worktree: ~/Code/PyAutoLabs-wt/results-site-6e
-- prompt: active/results_library_p6e_wiring.md
-- epic: results-library (phase 6e)
-- repos:
-  - PyAutoFit: feature/results-site-6e
-  - autolens_assistant: feature/results-site-6e
-  - PyAutoCortex: feature/results-site-6e
-  - PyAutoBrain: feature/results-site-6e
-- tier: human-required — merge mode: human /prm
-
 ## fixed-stage-problems-2b
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
 - issued: 2026-12-10

@@ -138,7 +138,7 @@ Two layers on one site.
   token (write-only, one bucket) are the human's to create.
 - **6e — organism wiring.** A seventh step in `al_build_results_library`; a site link
   on each Cortex board card; `hpc/sync` learns `publish` for projects that do not
-  run through a campaign.
+  run through a campaign. **COMPLETE 2026-12-10** (PyAutoFit#1844 + #1845, autolens_assistant#209, PyAutoBrain#849, PyAutoCortex#113; record `complete/2026/12/results-site-6e.md`). With 6e, all of phase 6 is shipped.
 
 ## Pilot
 
