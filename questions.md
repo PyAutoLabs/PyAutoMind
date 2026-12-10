@@ -26,116 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q32. cluster_usability — `cluster_usability` is Unattended: needs-slicing, so no shift starts…
-- task: draft/feature/autolens/cluster_usability.md
-- kind: ruling
-- gate: unattended
-- ask: `cluster_usability` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-26-pm
-- asked: 2026-11-26T20:56Z
-- worker: readiness pass
-
-### Q33. cluster_usability — `cluster_usability` is Autonomy: human-required, so a shift worker wo…
-- task: draft/feature/autolens/cluster_usability.md
-- kind: ruling
-- gate: human-required
-- ask: `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship.
-- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-26-pm
-- asked: 2026-11-26T20:56Z
-- worker: readiness pass
-
-### Q34. cluster_usability — `cluster_usability` has no valid Lane:, so every unattended pick fail…
-- task: draft/feature/autolens/cluster_usability.md
-- kind: ruling
-- gate: no-lane
-- ask: `cluster_usability` has no valid Lane:, so every unattended pick fails closed.
-- options: (a) declare Lane: any · (b) declare a laptop lane · (c) drop it from the queue
-- shift: 2026-11-26-pm
-- asked: 2026-11-26T20:56Z
-- worker: readiness pass
-
-### Q36. adaptive_rectangular_meshes_repeat_the_adapt_ima — `adaptive_rectangular_meshes_repeat_the_adapt_ima` is Unattended: nee…
-- task: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
-- kind: ruling
-- gate: unattended
-- ask: `adaptive_rectangular_meshes_repeat_the_adapt_ima` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-26-pm
-- asked: 2026-11-26T20:56Z
-- worker: readiness pass
-
-### Q38. interferometer_adapt_image_get_the_imaging_mesh — `interferometer_adapt_image_get_the_imaging_mesh` is Unattended: need…
-- task: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
-- kind: ruling
-- gate: unattended
-- ask: `interferometer_adapt_image_get_the_imaging_mesh` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-26-pm
-- asked: 2026-11-26T20:56Z
-- worker: readiness pass
-
-### Q42. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` cannot start: re…
-- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
-- kind: ruling
-- gate: claimed
-- ask: `blas_thread_oversubscription_multiprocess_searches` cannot start: repo PyAutoFit is claimed by `vmap-jit-recompiles-per-nautilus-batch-length` in active.md with no coordination line naming it.
-- options: (a) wait for vmap-jit-recompiles-per-nautilus-batch-length to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-11-27-pm
-- asked: 2026-11-27T23:49Z
-- worker: readiness pass
-
-### Q43. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` is Unattended: n…
-- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
-- kind: ruling
-- gate: unattended
-- ask: `blas_thread_oversubscription_multiprocess_searches` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-27-pm
-- asked: 2026-11-27T23:49Z
-- worker: readiness pass
-
-### Q44. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` is Autonomy: hum…
-- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
-- kind: ruling
-- gate: human-required
-- ask: `blas_thread_oversubscription_multiprocess_searches` is Autonomy: human-required, so a shift worker would park at ship.
-- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-11-27-pm
-- asked: 2026-11-27T23:49Z
-- worker: readiness pass
-
-### Q45. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` has no valid Lan…
-- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
-- kind: ruling
-- gate: no-lane
-- ask: `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed.
-- options: (a) declare Lane: any · (b) declare a laptop lane · (c) drop it from the queue
-- shift: 2026-11-27-pm
-- asked: 2026-11-27T23:49Z
-- worker: readiness pass
-
-### Q50. cluster_usability — `cluster_usability` cannot start: repo PyAutoLens is claimed by `cert…
-- task: draft/feature/autolens/cluster_usability.md
-- kind: ruling
-- gate: claimed
-- ask: `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it.
-- options: (a) wait for certified-point-solver to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-06-pm
-- asked: 2026-12-06T12:42Z
-- worker: readiness pass
-
-### Q53. route_a_star_selection_on_wfc3_ir — WFC3/IR route A star test: which point-source reference? 0946's own G…
-- task: active/route_a_star_selection_on_wfc3_ir.md
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
-- kind: question
-- ask: WFC3/IR route A star test: which point-source reference? 0946's own Gaia stars are 0.87 of the library PSF, so the witness as written cannot pass
-- options: (a) Field's own stellar locus (self-calibrated); witness restated vs the field's Gaia stars (recommended) · (b) Gaia DR3 star-identity prior, locus fallback; same restated witness · (c) Keep library PSF + witness as written: bring STDPSF into PyAutoReduce (bigger task) · (d) Something else (say on the issue)
-- shift: 2026-12-08-pm
-- asked: 2026-12-08T14:53Z
-- worker: 0bc258fa
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -648,6 +538,139 @@ the ruling on the prompt.
 - answered: 2026-12-10T19:10Z by Jammy2211 (chat)
 - answer: Build the 6 arms (both image meshes on cap3/uncapped/soft, adapt image rescaled to peak 1, workspace priors); witness is 19 lenses x 6 arms. Local commits in adapt_snr_cap; nothing submitted to RAL.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896
+
+### Q53. route_a_star_selection_on_wfc3_ir — WFC3/IR route A star test: which point-source reference? 0946's own G…
+- task: active/route_a_star_selection_on_wfc3_ir.md
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
+- kind: question
+- ask: WFC3/IR route A star test: which point-source reference? 0946's own Gaia stars are 0.87 of the library PSF, so the witness as written cannot pass
+- options: (a) Field's own stellar locus (self-calibrated); witness restated vs the field's Gaia stars (recommended) · (b) Gaia DR3 star-identity prior, locus fallback; same restated witness · (c) Keep library PSF + witness as written: bring STDPSF into PyAutoReduce (bigger task) · (d) Something else (say on the issue)
+- shift: 2026-12-08-pm
+- asked: 2026-12-08T14:53Z
+- worker: 0bc258fa
+- answered: 2026-12-10T19:44Z by Jammy2211 (issue)
+- answer: Gaia DR3 by default for every waveband whenever reachable, falling back to the field's own stellar locus when Gaia is unreachable or has too few stars (option 1 widened from IR-only to every adapter). Caveat: the 2026-12-08 18:47 evidence shows the locus fallback inherits the WFC3/IR size-cut problem.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoReduce/issues/97#issuecomment-7526138336
+
+### Q36. adaptive_rectangular_meshes_repeat_the_adapt_ima — `adaptive_rectangular_meshes_repeat_the_adapt_ima` is Unattended: nee…
+- task: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
+- kind: ruling
+- gate: unattended
+- ask: `adaptive_rectangular_meshes_repeat_the_adapt_ima` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-26-pm
+- asked: 2026-11-26T20:56Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (a) already done: sliced 2026-11-26 into 3 children; phases come in through the epic (phase 1 complete 2026-12-10, phase 2 next).
+
+### Q38. interferometer_adapt_image_get_the_imaging_mesh — `interferometer_adapt_image_get_the_imaging_mesh` is Unattended: need…
+- task: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
+- kind: ruling
+- gate: unattended
+- ask: `interferometer_adapt_image_get_the_imaging_mesh` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-26-pm
+- asked: 2026-11-26T20:56Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (a) already done: sliced into phase children; phases come in through the epic (phase 1 draft filed).
+
+### Q50. cluster_usability — `cluster_usability` cannot start: repo PyAutoLens is claimed by `cert…
+- task: draft/feature/autolens/cluster_usability.md
+- kind: ruling
+- gate: claimed
+- ask: `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it.
+- options: (a) wait for certified-point-solver to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-06-pm
+- asked: 2026-12-06T12:42Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (a) resolved: certified-point-solver is no longer claimed in active.md.
+
+### Q32. cluster_usability — `cluster_usability` is Unattended: needs-slicing, so no shift starts…
+- task: draft/feature/autolens/cluster_usability.md
+- kind: ruling
+- gate: unattended
+- ask: `cluster_usability` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-26-pm
+- asked: 2026-11-26T20:56Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+
+### Q33. cluster_usability — `cluster_usability` is Autonomy: human-required, so a shift worker wo…
+- task: draft/feature/autolens/cluster_usability.md
+- kind: ruling
+- gate: human-required
+- ask: `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-26-pm
+- asked: 2026-11-26T20:56Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+
+### Q34. cluster_usability — `cluster_usability` has no valid Lane:, so every unattended pick fail…
+- task: draft/feature/autolens/cluster_usability.md
+- kind: ruling
+- gate: no-lane
+- ask: `cluster_usability` has no valid Lane:, so every unattended pick fails closed.
+- options: (a) declare Lane: any · (b) declare a laptop lane · (c) drop it from the queue
+- shift: 2026-11-26-pm
+- asked: 2026-11-26T20:56Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+
+### Q42. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` cannot start: re…
+- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
+- kind: ruling
+- gate: claimed
+- ask: `blas_thread_oversubscription_multiprocess_searches` cannot start: repo PyAutoFit is claimed by `vmap-jit-recompiles-per-nautilus-batch-length` in active.md with no coordination line naming it.
+- options: (a) wait for vmap-jit-recompiles-per-nautilus-batch-length to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-11-27-pm
+- asked: 2026-11-27T23:49Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (a) wait for vmap-jit-recompiles-per-nautilus-batch-length to release PyAutoFit.
+
+### Q43. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` is Unattended: n…
+- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
+- kind: ruling
+- gate: unattended
+- ask: `blas_thread_oversubscription_multiprocess_searches` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-27-pm
+- asked: 2026-11-27T23:49Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
+
+### Q44. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` is Autonomy: hum…
+- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
+- kind: ruling
+- gate: human-required
+- ask: `blas_thread_oversubscription_multiprocess_searches` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-11-27-pm
+- asked: 2026-11-27T23:49Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
+
+### Q45. blas_thread_oversubscription_multiprocess_searches — `blas_thread_oversubscription_multiprocess_searches` has no valid Lan…
+- task: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
+- kind: ruling
+- gate: no-lane
+- ask: `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed.
+- options: (a) declare Lane: any · (b) declare a laptop lane · (c) drop it from the queue
+- shift: 2026-11-27-pm
+- asked: 2026-11-27T23:49Z
+- worker: readiness pass
+- answered: 2026-12-10T19:44Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

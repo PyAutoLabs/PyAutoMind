@@ -114,3 +114,9 @@ Phase 3.6 ([autolens_profiling #552](https://github.com/PyAutoLabs/autolens_prof
 - **`start_here.py` (Pandora):** the download, loads and first figure take under 5 s, and `ModelPlotter` about 40 s. The fit took 1,089 s when resumed from a converged checkpoint, and it ran past the 30-minute cap cold. Nautilus needed only 7,800 likelihood calls, about 2 s of compute. Inside the fit, critical-curve Hessians take 457 s and JAX tracing about 300 s. The closing result figures did not finish within the cap. Extrapolated, they would take about 3.5 h.
 
 Phase 4b (`draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md`) lists the candidate fixes. The recommended one computes one Hessian per figure in PyAutoGalaxy `LensCalc`. The author chooses the fix.
+
+## Answers from the human
+- Q50 (2026-12-10, ruling claimed, shift 2026-12-06-pm): (a) resolved: certified-point-solver is no longer claimed in active.md.
+- Q32 (2026-12-10, ruling unattended, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+- Q33 (2026-12-10, ruling human-required, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+- Q34 (2026-12-10, ruling no-lane, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).

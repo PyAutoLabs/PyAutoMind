@@ -79,3 +79,9 @@ Known claim: PyAutoFit is claimed by parked task vmap-jit-recompiles-per-nautilu
 slacs_bells_subhalo_grid) already pin all five variables to 1 in their submit scripts.
 
 > **Update 2026-12-01 (PyAutoFit#1817, complete/2026/12/search-warning-empty-message.md):** the empty `SearchWarning("")` at runtime.py:114 is gone. The human ruled to drop it rather than give it a message, and the multiprocessing hint stays a `logger.warning`. The step above that fixes the empty SearchWarning is done that way. If this task wants a real warning (not only a log line) for the oversubscription case, raise one with the full message; do not restore the empty one.
+
+## Answers from the human
+- Q42 (2026-12-10, ruling claimed, shift 2026-11-27-pm): (a) wait for vmap-jit-recompiles-per-nautilus-batch-length to release PyAutoFit.
+- Q43 (2026-12-10, ruling unattended, shift 2026-11-27-pm): (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
+- Q44 (2026-12-10, ruling human-required, shift 2026-11-27-pm): (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
+- Q45 (2026-12-10, ruling no-lane, shift 2026-11-27-pm): (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.

@@ -72,3 +72,4 @@ science project `~/Science/Science/development/adapt_snr_cap`), filed at the hum
 
 ## Answers from the human
 - Q37 (2026-11-27, ruling claimed, shift 2026-11-26-pm): (a) gate cleared: sparse_terms_nufft_origin_and_mask_compatibility shipped 2026-11-27 (PyAutoArray#721), so its PyAutoArray claim is released. Recorded at /prm; the needs-slicing ruling Q38 stays open.
+- Q38 (2026-12-10, ruling unattended, shift 2026-11-26-pm): (a) already done: sliced into phase children; phases come in through the epic (phase 1 draft filed).

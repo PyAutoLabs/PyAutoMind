@@ -77,3 +77,6 @@ On the three SLACS F160W fields the route A star list contains the Gaia stars wi
 and the median candidate concentration is within 10% of the library PSF's.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-08 from file:/home/jammy/Science/Science/development/reduce_hst_f160w/wiki/project/drafts/bug_wfc3ir_star_selection.md -->
+
+## Answers from the human
+- Q53 (2026-12-10, shift 2026-12-08-pm question on PyAutoReduce#97): Gaia DR3 by default for every waveband whenever reachable, falling back to the field's own stellar locus when Gaia is unreachable or has too few stars (option 1 widened from IR-only to every adapter). Caveat: the 2026-12-08 18:47 evidence shows the locus fallback inherits the WFC3/IR size-cut problem. https://github.com/PyAutoLabs/PyAutoReduce/issues/97#issuecomment-7526138336
