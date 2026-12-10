@@ -40,14 +40,15 @@ what will not start, or what one action of theirs would let in.
   from the queue, not from goals (`goals.md:16-17`). Nothing said so.
 - **Rulings counted, not shown.** Both digests end "The next shift needs 10
   rulings from you." They were the same ten (Q32 to Q34, Q36, Q38, Q42 to Q45,
-  Q50). Nine were filed on 11-26 and 11-27 and sat 13 days across 8 shifts, until
+  Q50). Nine were filed on 11-26 and 11-27 and sat 13 to 14 days across 8 shifts, until
   they were answered in one sitting on 12-10. Queue entry 2 and three epics
   waited on them.
 - **One PR holding 13 drafts.** euclid_strong_lens_modeling_pipeline#147 has
   awaited /prm since 12-02. Heart reported it as "open PR 8d old", with nothing
   to say it was also a claim holding 13 drafts.
-- **Claims as a run-on line.** The digest names 134 skipped drafts one by one
-  (`batches/2026-12-10-pm.md:357`). It never says "77 of them wait on one claim".
+- **Claims as a run-on line.** The digest reports 134 skipped drafts in one
+  line that names eight of them (`batches/2026-12-10-pm.md:357`). It never says
+  "77 of them wait on one claim".
 - **An answer that did not reach the inbox.** The human answered the slice 2
   question on PyAutoArray#725 on 12-08. The inbox entry (Q52) and the "parked"
   row in `active.md` stayed open until 12-10, so the 12-10 brief was composed on
@@ -95,3 +96,23 @@ All of it is reporting. No new gate, and no change to what the check refuses.
 - The decisions sheet after a shift (the related draft above).
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-10 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/7318131b-b7d4-4524-b41d-0b74e5a68378/scratchpad/prompts/p3.md -->
+
+## Corrections from planning, 2026-12-10
+
+A read-only planning pass the same evening found the following.
+
+- `brief --check` lives in `_batch._main_brief` (`_batch.py:2980-3203`), not in
+  `_brief.py`.
+- Two PRs. The first is goal reach and the offline table at the check, with the
+  Witness replay. The second is the digest table and the "answered on the issue"
+  blocker, which needs a GitHub read and so cannot be in the offline check.
+- Item 4 (closing the inbox entry when a ruling is recorded on the issue) belongs
+  to `/questions` and `/prm`. File it separately.
+- The row holding 13 drafts is the claim `witt-wynne-b-norm-sky-pa`. Its PR row
+  names both PRs: euclid_strong_lens_modeling_pipeline#147 and
+  ECLIPSE_lens_catalogue#14.
+- The counts 77, 35 and 13 come from the shift's tick counters. Confirm them
+  through `check_plan` on a Mind 2a116b15 worktree before fixing them in the test.
+- With no `epics:` or `tags:`, match a goal to drafts strictly (the repo the goal
+  names, plus another goal word in the title). 44 drafts mention "dashboard".
+

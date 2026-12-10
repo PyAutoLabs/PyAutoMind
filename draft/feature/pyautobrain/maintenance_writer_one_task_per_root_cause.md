@@ -10,7 +10,7 @@ Priority: high
 Status: formalised
 Filed: 2026-12-10
 Consequence: judge
-Witness: a maintenance-writer test fed the 2026-12-10-pm findings (151 read) files one task for the four `ci:` keys whose failing run shows "Found 0 artifact(s)" (PyAutoEyes, PyAutoInsight, PyAutoMemory, PyAutoBrain), links it to the open draft `draft/bug/pyautomemory/pages_dashboard_deploy_artifact_race_retry.md` instead of filing a new one, and names other findings in the three freed slots; and `batch maintain` (or the brief check) prints, per tier, the forecast and the measured review minutes of the last five reviewed shifts with the cap those numbers would support, changing no cap itself
+Witness: a maintenance-writer test fed the 2026-12-10-pm findings (rebuilt from `batches/2026-12-10-pm.md:96-256`) and a copy of the Pages race draft that lists the four `ci:` keys shows those keys skipped as a known cause, no `maint_ci_*` file written for them, the draft left byte-identical and the freed judge slot taken by the next judge finding in rank order; a second fixture with one `noise:` warning in three repos files one task carrying all three keys; and `batch calibrate` prints, per tier, the forecast and measured review minutes of the last five reviewed shifts with the cap those numbers would support, changing no cap
 Review-minutes: 15
 Unattended: never
 Lane: any
@@ -49,16 +49,17 @@ inside one minute. Three of them were 12 lines or fewer.
 
 ## What
 
-1. **Group by root cause before the caps apply.** Findings that share a cause
-   become one task: at least the same failure signature in the failing step of a
-   `ci:` key (the "Found 0 artifact(s)" case), and the same warning text for
-   `noise:` keys across repos. The task lists every key it covers and closes them
-   together.
-2. **A cause with an open draft is linked, not filed again.** When a grouped
-   cause matches an open draft (by `Source-key:` or the signature recorded in it),
-   the writer adds the new keys to that draft and reports "known cause, waits for
-   `<draft>`". It spends no slot, and the digest says how many shifts have now
-   met it.
+1. **Group by root cause before the caps apply.** `noise:` keys with the same
+   warning text across repos become one task. It lists every key it covers and
+   closes them together. `ci:` keys cannot be grouped on a failure signature
+   today: a CI finding carries only the run's conclusion and URL, and the writer
+   reads no network (`_maintain_write.py:79`). They are tied to a cause by item 2.
+2. **A cause with an open draft is linked, not filed again.** A draft names the
+   keys it covers (a `Covers-keys:` header a human writes once). The writer skips
+   those keys as "known cause, waits for `<draft>`", spends no slot, never edits
+   the draft, and counts in its own state how many shifts have met the cause. The
+   digest reports that count. The writer already skips a key that any open prompt
+   mentions (`match`, `_maintain_write.py:315`); this adds the reason and the count.
 3. **Report the caps the measured numbers support.** From each reviewed record's
    `review-minutes-forecast` and `review-minutes-actual`, print the per-task
    review cost by tier and the cap that fits the brief's `review-minutes:`. This
@@ -82,3 +83,16 @@ inside one minute. Three of them were 12 lines or fewer.
 - The claims gate and the readiness pass (filed separately the same day).
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-10 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/7318131b-b7d4-4524-b41d-0b74e5a68378/scratchpad/prompts/p2.md -->
+
+## Corrections from planning, 2026-12-10
+
+A read-only planning pass the same evening changed three things in this prompt.
+
+- All 139 deferred findings are judge tier. No glance finding was deferred, so
+  freeing glance slots gains nothing. Tying the four Pages keys to their draft
+  frees one judge slot and the tokens of three verdict-only workers.
+- The four `ci:` keys could have been skipped already, at no cost, had the Pages
+  race draft named them. It now does (updated the same day).
+- Suggested slices: (a) known cause and the witness test; (b) the cap report,
+  read-only, extending `batch calibrate`; (c) `noise:` grouping and intermittent
+  keys. Slice (b) is the one with no cheaper substitute.

@@ -32,3 +32,10 @@ Judge tier: it edits `.github/workflows/*` in three organs (human decision 2, 20
 **Update (shift 2026-12-10-pm, PyAutoInsight#48).**
 - PyAutoInsight "Pages Dashboard": 11 of the last 40 runs failed with this race, all 11 with the same signature. Latest: run 48571440687 on 727a0a7, where the 37,604-byte artifact was finalised and then `Found 0 artifact(s)`.
 - The `workflow_dispatch` remedy can itself fail. The dispatch endpoint returned HTTP 500 three times (2026-12-10, about 16:40Z, githubstatus green), so the red could not be cleared from the shift. This adds weight to the in-job retry.
+
+**Update (shift review, 2026-12-10).**
+- Scope, measured: nine organs upload and deploy in one job, and none has a retry. Failures in each workflow's last 40 runs: PyAutoPulse 13, PyAutoInsight 12, PyAutoMind 9, PyAutoMemory 8, PyAutoNerves 8, PyAutoGut 7, PyAutoHands 6, PyAutoEyes 3, PyAutoCortex 0 (66 of 320). The cause of each failure was not read run by run.
+- The four organs that deploy in a second job (PyAutoHeart, PyAutoBroca, PyAutoDNA, PyAutoEars) failed 0 of their last 126 runs. Leave them.
+- Template: PyAutoBrain#851 (merged 2026-12-10) on `brain_board.yml`: `continue-on-error` on the deploy, a 30 s wait, one more `deploy-pages`, and the environment URL falling back to the retry step.
+- The keys this task covers, named here so the maintenance writer stops filing them one by one: `ci:PyAutoEyes:Pages Dashboard`, `ci:PyAutoInsight:Pages Dashboard`, `ci:PyAutoMemory:Dashboard`, `ci:PyAutoPulse:Pages Dashboard`, `ci:PyAutoNerves:Nerves Board`, `ci:PyAutoHands:Dashboard`, `ci:PyAutoMind:Pages Dashboard`, `ci:PyAutoCortex:Pages Dashboard`, `ci:PyAutoGut:Gut Board`.
+
