@@ -1645,7 +1645,7 @@ Use the start-dev skill. active/fixed_stage_comparison_problems_phase2.md
 
 </details>
 
-<details><summary>📋 <a href="active/insight_results_project_groups.md">Insight board: per-project result sections, drop status noise, wall time in hours</a> — <a href="https://github.com/PyAutoLabs/PyAutoInsight/issues/46">issue #46</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/insight_results_project_groups.md">Insight board: per-project result sections, drop status noise, wall time in hours</a> — <a href="https://github.com/PyAutoLabs/PyAutoInsight/issues/46">issue #46</a> — issued 2026-12-10 — library-shipped, awaiting-merge (PR open) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/47">PyAutoInsight#47</a></summary>
 
 ```
 Use the start-dev skill. active/insight_results_project_groups.md
