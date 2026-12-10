@@ -1701,7 +1701,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pulse_lifecycle_group_headings.md">Pulse board: per-likelihood sub-heading rows in the Profiling Timings table</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/103">issue #103</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/pulse_lifecycle_group_headings.md">Pulse board: per-likelihood sub-heading rows in the Profiling Timings table</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/103">issue #103</a> — issued 2026-12-10 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/104">PyAutoPulse#104</a></summary>
 
 ```
 Use the start-dev skill. active/pulse_lifecycle_group_headings.md
