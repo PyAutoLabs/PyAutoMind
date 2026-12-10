@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 25 |
@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_11 queued · 3 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -59,11 +59,9 @@ _LIVE · 0 in progress_
 - Q45 — `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 13 days)
 - Q50 — `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it. (ruling claimed, 4 days)
 
-**Shift** (2026-12-10-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 1 running, 11 finished, 1 refusal reasons · tokens 1500961 of 5000000 (cache-read 38690671) · review-at 2026-12-10T18:30:00Z (as of 2026-12-10T17:44:57Z) · [shift issue #633](https://github.com/PyAutoLabs/PyAutoMind/issues/633#issuecomment-7593933229)
-
-_(nothing to review yet)_
+_(last shift 2026-12-10-pm — closed, nothing to review · [shift issue #633](https://github.com/PyAutoLabs/PyAutoMind/issues/633))_
 
 ## Start here
 
