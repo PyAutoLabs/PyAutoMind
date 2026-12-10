@@ -217,3 +217,17 @@
 - epic: cluster-usability (phase 4b; human chose fix 1, one Hessian per figure, 2026-12-10)
 - next: reference outputs, LensCalc Hessian reuse + combined plot helper, bit-identity check, re-time with the 4a harness; then ship_library; file 4c (autolens_profiling + Pulse)
 - tier: judge — merge mode: human /prm
+
+## results-site-6e
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1843
+- issued: 2026-12-10
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/results-site-6e
+- prompt: active/results_library_p6e_wiring.md
+- epic: results-library (phase 6e)
+- repos:
+  - PyAutoFit: feature/results-site-6e
+  - autolens_assistant: feature/results-site-6e
+  - PyAutoCortex: feature/results-site-6e
+- tier: human-required — merge mode: human /prm
