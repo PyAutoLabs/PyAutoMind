@@ -51,3 +51,5 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: ci:PyAutoInsight:Pages Dashboard -->
 <!-- filed 2026-12-10 by the maintenance writer (PyAutoBrain#733) -->
+
+**Shift 2026-12-10-pm verdict (PyAutoInsight#48).** The failure is the transient deploy-pages artifact race (`draft/bug/pyautomemory/pages_dashboard_deploy_artifact_race_retry.md`), not Insight code. The fresh dispatch was refused with HTTP 500, so the key was still red at hand-off. To clear it, dispatch `pages_dashboard.yml` once (never rerun), or wait for the next refresh that commits. Then close this draft on a green Heart read.
