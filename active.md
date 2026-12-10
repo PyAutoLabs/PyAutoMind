@@ -207,10 +207,11 @@
 ## results-library-p6d-hosting
 - issue: https://github.com/PyAutoLabs/pyauto_results_site/issues/1
 - issued: 2026-12-10
-- status: library-dev
-- worktree: /home/jammy/Code/PyAutoLabs/pyauto_results_site (new repo; canonical checkout on feature/results-site-hosting, no other users)
+- status: awaiting-human
+- library-pr: https://github.com/PyAutoLabs/pyauto_results_site/pull/2 (MERGED 0ee9d82, no CI — human waived at /prm 2026-12-10; issue #1 reopened on purpose)
+- location: /home/jammy/Code/PyAutoLabs/pyauto_results_site (canonical checkout, back on main)
 - prompt: active/results_library_p6d_hosting.md
 - epic: results-library (phase 6d)
-- repos: pyauto_results_site (feature/results-site-hosting)
-- next: human creates bucket pyauto-results, Pages project + DATA binding, Access app, bucket-scoped token as rclone remote r2results (laptop + RAL); then pilot publish laptop → RAL ral job
+- repos: pyauto_results_site (main)
+- next: human follows Science/scratch/results_site_6d/cloudflare_setup.md (creates bucket pyauto-results, Pages project + DATA binding, Access app, bucket-scoped token as rclone remote r2results (laptop + RAL)); then pilot publish laptop → RAL ral job
 - tier: human-required — merge mode: human /prm
