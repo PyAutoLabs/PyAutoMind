@@ -261,3 +261,12 @@
 - prompt: active/maint_no_run_autolens_workspace_test_cluster_visualization.md
 - repos:
   - autolens_workspace_test: feature/no-run-cluster-visualization
+
+## rectangular-coverage-reconstructions
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
+- issued: 2026-12-10
+- session: shift worker 2026-12-10-pm (ee433db1-fd64-4789-9a4b-32d567e9c8fc)
+- status: research (offline, in the science project Science/development/adapt_snr_cap; local commits, no remote; no claim/worktree, no library or workspace edits)
+- prompt: active/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
+- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (follow-up to slice 1)
+- tier: supervised — merge mode: none (research page for the human to judge; no PR)
