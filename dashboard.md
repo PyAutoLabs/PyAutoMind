@@ -1717,7 +1717,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_library_p6e_wiring.md">Results library 6e: wire the results site into the organism</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1843">issue #1843</a> — issued 2026-12-10 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1844">PyAutoFit#1844</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/209">autolens_assistant#209</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/849">PyAutoBrain#849</a>, <a href="https://github.com/PyAutoLabs/PyAutoCortex/pull/113">PyAutoCortex#113</a></summary>
+<details><summary>📋 <a href="active/results_library_p6e_wiring.md">Results library 6e: wire the results site into the organism</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1843">issue #1843</a> — issued 2026-12-10 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1844">PyAutoFit#1844</a>, <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1845">PyAutoFit#1845</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/209">autolens_assistant#209</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/849">PyAutoBrain#849</a>, <a href="https://github.com/PyAutoLabs/PyAutoCortex/pull/113">PyAutoCortex#113</a></summary>
 
 ```
 Use the start-dev skill. active/results_library_p6e_wiring.md
