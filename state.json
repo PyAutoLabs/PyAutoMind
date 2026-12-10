@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-10T14:04:25Z",
+  "updated": "2026-12-10T14:11:21Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -64,6 +64,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Results library 6d: host the private results site \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/pyauto_results_site/pull/2",
+      "prompt": "Use the start-dev skill. active/results_library_p6d_hosting.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#718 \u2014 hilbert-image-mesh-frame-independent",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/718",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#715 \u2014 likelihood-lifecycle-r6-default-auto",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/715",
       "prompt": null
     }
   ]
