@@ -249,7 +249,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1841
 - issued: 2026-12-10
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1842
+- note: no workspace impact (nothing uses autofit.export site). sdssj0946 pilot republished with the branch 2026-12-10 for the human to judge live.
 - worktree: ~/Code/PyAutoLabs-wt/results-site-stage-fit-gallery
 - prompt: active/results_site_stage_fit_gallery.md
 - epic: results-library (phase 6 follow-on)
