@@ -241,3 +241,15 @@
 - repos:
   - PyAutoInsight: feature/insight-results-project-groups
 - tier: judge — merge mode: human /prm
+
+## pulse-lifecycle-group-headings
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/103
+- issued: 2026-12-10
+- session: Claude Code (Opus 5.5 worker)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/pulse-lifecycle-group-headings
+- repos:
+  - PyAutoPulse: feature/pulse-lifecycle-group-headings
+- prompt: active/pulse_lifecycle_group_headings.md
+- next: implement group heading rows, checks, offline preview; human reviews preview before PR
+- tier: human-required — merge mode: human /prm
