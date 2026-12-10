@@ -232,3 +232,20 @@
   - PyAutoCortex: feature/results-site-6e
   - PyAutoBrain: feature/results-site-6e
 - tier: human-required — merge mode: human /prm
+
+## fixed-stage-problems-2b
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
+- issued: 2026-12-10
+- session: claude-code desktop (WSL), bounded worker (Opus 5.5) of the parent Insight phase 2b session
+- status: workspace-dev
+- prompt: active/fixed_stage_comparison_problems_phase2b_pixelized.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/fixed-stage-problems-2b
+- repos:
+  - autolens_inference: feature/fixed-stage-problems-2b
+- tier: supervised — merge mode: human /prm
+- conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized, source-label-switching and nautilus-ring-latent-placement (human 2026-12-10, in chat): this task adds new PROBLEMS entries, pixelized builders and a truth adapt-image helper in scripts/misc/searches/_fixed_problem.py plus new samplers/fixed_search.py leaves and submit scripts; file sets are disjoint
+- heart-red-override:
+  - authorized: live human, in chat 2026-12-10 (relayed by the parent session), development only (commit, push, open this task's PR); merge needs a separate /prm with green checks; no release
+  - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
+  - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
+  - branch-gates: pending (posted to the issue before the PR)
