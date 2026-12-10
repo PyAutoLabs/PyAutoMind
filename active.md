@@ -222,7 +222,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1843
 - issued: 2026-12-10
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1844
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/209
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/849
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/113
+- next: human /prm in order PyAutoFit#1844 → autolens_assistant#209 → PyAutoBrain#849 → PyAutoCortex#113; then HPCPullPyAuto (approved) and a live `hpc/sync publish` on sdssj0946 (copy the new hpc/sync into the project first); issue #1843 closes at the end
 - worktree: ~/Code/PyAutoLabs-wt/results-site-6e
 - prompt: active/results_library_p6e_wiring.md
 - epic: results-library (phase 6e)
