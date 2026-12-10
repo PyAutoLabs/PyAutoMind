@@ -10,7 +10,7 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: formalised
+Status: active
 Consequence: judge
 Witness: an autolens_workspace_developer PR adds `cluster_tutorial_timing/` whose README tables give seconds per stage for `start_here.py` and `simulator.py` (cold and cached runs, with dataset, backend and CPU recorded) and names each script's largest stage; a `Phase: 4b` draft proposes its fix
 Review-minutes: 20
@@ -19,6 +19,8 @@ Lane: local-dev
 Epic: cluster-usability
 Phase: 4a
 Filed: 2026-11-26
+Issued: 2026-12-10
+Issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/148
 
 ## Why
 
