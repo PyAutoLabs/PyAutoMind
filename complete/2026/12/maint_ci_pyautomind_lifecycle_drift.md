@@ -1,3 +1,10 @@
+Shipped by shift worker 2026-12-10-pm on 2026-12-10 as a Mind-data fix (no PR): in active.md, row cluster-tutorial-timing, the bare `- pr:` key for autolens_workspace_developer#149 is renamed to `- workspace-pr:`. That row was the only error in `scripts/lifecycle.py check`. With the rename the check reads OK (8 warnings, all already there). Verdict: https://github.com/PyAutoLabs/PyAutoMind/issues/633#issuecomment-7594146284
+
+- batch: 2026-12-10-pm / maint_ci_pyautomind_lifecycle_drift
+- verdict: https://github.com/PyAutoLabs/PyAutoMind/issues/633#issuecomment-7594146284
+
+## Original prompt
+
 # Maintenance: [red] ci_status: PyAutoMind/workflows/Lifecycle Drift — failure
 
 Type: maintenance

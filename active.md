@@ -195,7 +195,7 @@
 - issued: 2026-12-10
 - session: Claude Code desktop (Opus 5.5)
 - status: awaiting-merge
-- pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-tutorial-timing
 - repos:
   - autolens_workspace_developer: feature/cluster-tutorial-timing
