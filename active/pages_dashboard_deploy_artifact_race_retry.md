@@ -4,13 +4,20 @@ Type: bug
 Target: PyAutoMemory
 Repos:
 - PyAutoMemory
-- PyAutoPulse
+- PyAutoEyes
 - PyAutoInsight
+- PyAutoPulse
+- PyAutoNerves
+- PyAutoHands
+- PyAutoMind
+- PyAutoCortex
+- PyAutoGut
 Difficulty: small
 Autonomy: supervised
 Priority: normal
 Status: draft
 Filed: 2026-11-28
+Issued: 2026-12-10
 Epic: autonomous-orchestrators
 Consequence: judge
 Witness: each organ's Pages dashboard workflow retries `actions/deploy-pages` when it reports `Found 0 artifact(s)` / `No artifacts named "github-pages"` after a successful `upload-pages-artifact` (a short wait and up to 2 retries); over the next 20 scheduled runs per repo, no run fails with that error; workflow permissions unchanged

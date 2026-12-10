@@ -233,3 +233,33 @@
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
+
+## pages-deploy-retry
+- issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/156
+- issued: 2026-12-10
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session 7318131b-b7d4-4524-b41d-0b74e5a68378 (Fable 5.2; Opus workers)
+- status: library-dev
+- prompt: active/pages_dashboard_deploy_artifact_race_retry.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/pages-deploy-retry
+- repos:
+  - PyAutoMemory: feature/pages-deploy-retry
+  - PyAutoEyes: feature/pages-deploy-retry
+  - PyAutoInsight: feature/pages-deploy-retry
+  - PyAutoPulse: feature/pages-deploy-retry
+  - PyAutoNerves: feature/pages-deploy-retry
+  - PyAutoHands: feature/pages-deploy-retry
+  - PyAutoMind: feature/pages-deploy-retry
+  - PyAutoCortex: feature/pages-deploy-retry
+  - PyAutoGut: feature/pages-deploy-retry
+- next: one workflow file per repo (.github/workflows/ only), the PyAutoBrain#851 retry; nine PRs, human /prm. Attended session, plan approved in chat 2026-12-10.
+
+## brief-unblock-table
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/852
+- issued: 2026-12-10
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session 7318131b-b7d4-4524-b41d-0b74e5a68378 (Fable 5.2; Opus workers)
+- status: library-dev
+- prompt: active/brief_check_warn_on_a_goal_with.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/brief-unblock-table
+- repos:
+  - PyAutoBrain: feature/brief-unblock-table
+- next: PR 1 of 2 (check-time goal reach and offline table, agents/conductors/batch/); human /prm. Attended session, plan approved in chat 2026-12-10.

@@ -9,6 +9,7 @@ Autonomy: supervised
 Priority: high
 Status: formalised
 Filed: 2026-12-10
+Issued: 2026-12-10
 Consequence: judge
 Witness: a test replays the 2026-12-10-pm Mind state (Mind 2a116b15) through `batch brief --check` and shows (a) a warning that goal 1 ("Fix 3 bugs in the PyAutoMind dashboard in every orchestrator run") has no named task, no `epics:` or `tags:` and no matching draft, and (b) an "Unblock before Go" list whose rows are sorted by drafts held and include the claim `cluster-critical-curve-speed` (77 drafts), the claim `multi-galaxy-hard-pixelized` (35), the PR euclid_strong_lens_modeling_pipeline#147 awaiting /prm (13) and the ten open rulings with their age in days; the check's pass or refuse result is unchanged by either
 Review-minutes: 10
