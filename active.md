@@ -205,19 +205,6 @@
 - conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized, source-label-switching and nautilus-ring-latent-placement (human 2026-12-09, in chat): this task adds new files under scripts/misc/searches/ and a figures field in scripts/export_inference_summary.py; the file sets are disjoint
 - tier: supervised — merge mode: human /prm
 
-## results-library-p6d-hosting
-- issue: https://github.com/PyAutoLabs/pyauto_results_site/issues/1
-- issued: 2026-12-10
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/pyauto_results_site/pull/2 (MERGED 0ee9d82, no CI — human waived at /prm 2026-12-10; issue #1 reopened on purpose)
-- location: /home/jammy/Code/PyAutoLabs/pyauto_results_site (canonical checkout, back on main)
-- prompt: active/results_library_p6d_hosting.md
-- epic: results-library (phase 6d)
-- repos: pyauto_results_site (main)
-- next: human /prm pyauto_results_site#3 (docs: address is pyauto-results-site.pages.dev); then close out 6d (witness met 2026-12-10). 6e follows.
-- tier: human-required — merge mode: human /prm
-- done 2026-12-10: Cloudflare set up by human (Pages project is `pyauto-results-site` — cannot rename — so the address is pyauto-results-site.pages.dev; Access app covers it + wildcard; R2 bucket pyauto-results; token as rclone remote r2results on laptop and RAL at /mnt/ral/jnightin/.rclone). Pilot published from the laptop: 36 results, 390 files, 114 MB, 3 draft findings, rclone check 0 differences; projects.json uploaded. RAL compute node reaches R2 (job 421605 on euclid-ral-compute-10-2: lsf/put/get/delete all rc 0). Project commit 07018ad adds scripts/publish_site.sh + hpc/batch_cpu/r2_probe.
-
 ## cluster-tutorial-timing
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/148
 - issued: 2026-12-10

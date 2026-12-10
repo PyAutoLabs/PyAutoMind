@@ -1,3 +1,14 @@
+Slice 6d of the results-library epic (phase 6, project results website). The results site now has a private home: https://pyauto-results-site.pages.dev, one section per Cortex project, behind one Cloudflare Access login, with files served from a private R2 bucket. The sdssj0946_subhalo_v2 pilot is live.
+
+- pyauto_results_site#2 (merged 0ee9d82; no CI, waived by the human at /prm): the new private repo `PyAutoLabs/pyauto_results_site` (registered in `repos.yaml`). It has a static landing page (`public/`, listing `projects.json`) and Pages Functions, modelled on ECLIPSE. `/<project>/<path>` serves R2 key `<project>/site/<path>` through the `DATA` binding. They are read only, GET/HEAD only, never list the bucket, use the SAFE_SEGMENT guard, pass range and conditional requests through, and send `cache-control: private`. The README holds the one-time Cloudflare setup. `/projects.json` is dispatched from the catch-all, because Pages routes it to `[project]/[[path]]` first. No project may be called `assets`.
+- pyauto_results_site#3 (merged 32dc8eb): the docs name the real address.
+- Rulings (human, 2026-12-10): a new private bucket `pyauto-results` (prefix per project); a bucket-scoped Object Read & Write token as the rclone remote `r2results`; Pages + Access; a new private repo; the three p6c findings go into the pilot as agent drafts (project commit e8cfab7). The Pages project came out as `pyauto-results-site` and cannot be renamed, so that is the address.
+- Pilot: a laptop publish wrote 36 results, 390 files and 114 MB, with `rclone check` showing 0 differences and the 3 findings as drafts. Project commit 07018ad adds `scripts/publish_site.sh`.
+- RAL: compute nodes reach R2 (job 421605, euclid-ral-compute-10-2, list/put/get/delete all ok). RAL rclone and its config live in `/mnt/ral/jnightin/.rclone/` and are not on PATH. The open question in the p6 prompt is answered.
+- Follow-ups for 6e: the Cortex card link, `al_build_results_library` step 7, and `hpc/sync publish`. Also, PyAutoFit `site.json` records the laptop `index_dir` path.
+
+## Original prompt
+
 # Results library 6d: host the private results site
 
 Type: feature
