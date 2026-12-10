@@ -1,0 +1,97 @@
+# Brief check: warn on a goal with no reachable task, and list human-only blockers by work unlocked
+
+Type: feature
+Target: PyAutoBrain
+Repos:
+- PyAutoBrain
+Difficulty: medium
+Autonomy: supervised
+Priority: high
+Status: formalised
+Filed: 2026-12-10
+Consequence: judge
+Witness: a test replays the 2026-12-10-pm Mind state (Mind 2a116b15) through `batch brief --check` and shows (a) a warning that goal 1 ("Fix 3 bugs in the PyAutoMind dashboard in every orchestrator run") has no named task, no `epics:` or `tags:` and no matching draft, and (b) an "Unblock before Go" list whose rows are sorted by drafts held and include the claim `cluster-critical-curve-speed` (77 drafts), the claim `multi-galaxy-hard-pixelized` (35), the PR euclid_strong_lens_modeling_pipeline#147 awaiting /prm (13) and the ten open rulings with their age in days; the check's pass or refuse result is unchanged by either
+Review-minutes: 10
+Unattended: never
+Lane: any
+
+Source: the review of shifts 2026-12-08-pm and 2026-12-10-pm, section 6 change 3
+(`Science/scratch/shift_review_2026-12-10/review.md` on the laptop; shift issues
+PyAutoMind#629 and #633). Filed at the human's request, 2026-12-10.
+
+`Unattended: never` because this is the launch gate, the shift's own code (organ
+rule).
+
+This builds on the readiness pass (`batch ready`, `_ready.py`, PyAutoBrain#674),
+which already files one `ruling` per gate on a queued task. It adds what that pass
+does not say: which goals nothing serves, and which blockers are worth clearing
+first. Related: `draft/feature/pyautobrain/shift_decisions_sheet.md` is the sheet
+after a shift; this is the missing half of the sheet before one.
+
+## Why
+
+At launch the human sees the plan for the tasks that will start. Nothing shows
+what will not start, or what one action of theirs would let in.
+
+- **A goal no task can serve.** Goal 1 headed both briefs
+  (`batches/2026-12-10-pm.md:21`, `batches/2026-12-08-pm.md:16`). Neither shift
+  fixed a dashboard bug, and neither could: no draft in Mind is a Mind dashboard
+  bug, `goals.md` gives the goal no `epics:` or `tags:`, and the planner ranks
+  from the queue, not from goals (`goals.md:16-17`). Nothing said so.
+- **Rulings counted, not shown.** Both digests end "The next shift needs 10
+  rulings from you." They were the same ten (Q32 to Q34, Q36, Q38, Q42 to Q45,
+  Q50). Nine were filed on 11-26 and 11-27 and sat 13 days across 8 shifts, until
+  they were answered in one sitting on 12-10. Queue entry 2 and three epics
+  waited on them.
+- **One PR holding 13 drafts.** euclid_strong_lens_modeling_pipeline#147 has
+  awaited /prm since 12-02. Heart reported it as "open PR 8d old", with nothing
+  to say it was also a claim holding 13 drafts.
+- **Claims as a run-on line.** The digest names 134 skipped drafts one by one
+  (`batches/2026-12-10-pm.md:357`). It never says "77 of them wait on one claim".
+- **An answer that did not reach the inbox.** The human answered the slice 2
+  question on PyAutoArray#725 on 12-08. The inbox entry (Q52) and the "parked"
+  row in `active.md` stayed open until 12-10, so the 12-10 brief was composed on
+  stale state.
+
+## What
+
+All of it is reporting. No new gate, and no change to what the check refuses.
+
+1. **Goal reach.** For each goal in the brief, count the named tasks and the
+   startable drafts that serve it (its `epics:`, its `tags:`, and failing those a
+   match on the goal's words). A goal with none gets a warning at `brief --check`
+   and a line at the top of the digest: "goal N: nothing this shift can do for
+   it", with the reason (no draft, all drafts held, no epic or tag).
+2. **Unblock before Go.** One table in the `brief --check` output, which `/shift`
+   step 3 relays: one row per blocker that only the human can clear, sorted by
+   the work it holds.
+   - kinds: an open ruling, a claim row (grouped by claimant), a PR awaiting
+     /prm, an epic with no draft for its next phase, a question answered on the
+     issue but still open in the inbox;
+   - columns: the blocker, its age, the drafts and queue entries it holds, and
+     the one action that clears it (`/questions Q42`, `/prm <PR>`, "run the
+     epic's Continue prompt").
+3. **The same table in the digest**, in place of the per-draft run-on lines,
+   which move below it in a collapsed block.
+4. **Close the loop on answers.** When a review session records a ruling on an
+   issue for a parked task, the same step answers the inbox entry. If that
+   belongs to `/questions` or `/prm` rather than here, say so in the plan and
+   file it there.
+
+## Questions for the human before planning
+
+- Goal 1 as written asks for three dashboard bugs "in every orchestrator run".
+  Should a shift look for them itself (a standing task that inspects the
+  dashboard and fixes what it finds), or only work drafts you have filed? This
+  task only reports the gap; closing it is a separate decision.
+- Should a goal with nothing reachable stay a warning, or should the check ask
+  for your "Go anyway"?
+- Is the table wanted on the dashboard too, or only at launch and in the digest?
+
+## Out of scope
+
+- Releasing stale claims (the claims gate task, filed the same day).
+- The maintenance caps (filed the same day).
+- The decisions sheet after a shift (the related draft above).
+
+<!-- formalised by the Intake (Conception) Agent on 2026-12-10 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/7318131b-b7d4-4524-b41d-0b74e5a68378/scratchpad/prompts/p3.md -->
