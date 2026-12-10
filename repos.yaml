@@ -433,3 +433,8 @@ repos:
     github: PyAutoLabs/pyautolabs.github.io
     category: project
     role: "Public front door \u2014 static docs hub served at pyautolabs.github.io (GitHub Pages)."
+  pyauto_results_site:
+    path: pyauto_results_site
+    github: PyAutoLabs/pyauto_results_site
+    category: project
+    role: "The private results site — one section per Cortex project, built by `autofit.export publish`; Cloudflare Pages behind one login, files from a private R2 bucket."

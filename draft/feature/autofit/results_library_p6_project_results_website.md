@@ -130,7 +130,7 @@ Two layers on one site.
   project template).** COMPLETE 2026-12-09 — PyAutoFit#1840 + autolens_assistant#208 merged
   (record complete/2026/12/results-findings-feed.md). The record format, the front-page timeline, the automatic
   digest entry, and the confirmed / agent-draft distinction.
-- **6d — hosting (human decisions; ECLIPSE_lens_catalogue is the precedent).** One
+- **6d — hosting (human decisions; ECLIPSE_lens_catalogue is the precedent).** ACTIVE 2026-12-10 — pyauto_results_site#1 (prompt active/results_library_p6d_hosting.md). Ruled: new private bucket `pyauto-results` (prefix per project), bucket-scoped Object Read & Write token as rclone remote `r2results`, `pyauto-results.pages.dev` behind Access, code in new private repo `pyauto_results_site`; the three p6c findings went into sdssj0946 as agent drafts. One
   private site with a section per Cortex project: Cloudflare Pages, a private R2
   bucket behind a Pages Function, one login with an email allow-list. Not GitHub
   Pages: those sites are public on most plans and committed images bloat git (the

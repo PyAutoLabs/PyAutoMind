@@ -202,3 +202,14 @@
   - autolens_inference: feature/fixed-stage-problems-2a
 - conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized, source-label-switching and nautilus-ring-latent-placement (human 2026-12-09, in chat): this task adds new files under scripts/misc/searches/ and a figures field in scripts/export_inference_summary.py; the file sets are disjoint
 - tier: supervised — merge mode: human /prm
+
+## results-library-p6d-hosting
+- issue: https://github.com/PyAutoLabs/pyauto_results_site/issues/1
+- issued: 2026-12-10
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs/pyauto_results_site (new repo; canonical checkout on feature/results-site-hosting, no other users)
+- prompt: active/results_library_p6d_hosting.md
+- epic: results-library (phase 6d)
+- repos: pyauto_results_site (feature/results-site-hosting)
+- next: human creates bucket pyauto-results, Pages project + DATA binding, Access app, bucket-scoped token as rclone remote r2results (laptop + RAL); then pilot publish laptop → RAL ral job
+- tier: human-required — merge mode: human /prm
