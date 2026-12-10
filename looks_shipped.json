@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-09",
-  "scanned": 315,
+  "generated": "2026-12-10",
+  "scanned": 313,
   "repos": [
     "ECLIPSE_lens_catalogue",
     "HowToFit",
@@ -52,39 +52,40 @@
     "autolens_workspace_test",
     "autoreduce_workspace",
     "euclid_strong_lens_modeling_pipeline",
+    "pyauto_results_site",
     "pyautolabs.github.io"
   ],
   "dismissed": 34,
   "flags": [
     {
-      "path": "draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md",
-      "title": "Maintenance: [red] ci_status: PyAutoHands/workflows/Dashboard \u2014 failure",
+      "path": "draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md",
+      "title": "Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard \u2014 failure",
       "grade": "looks-shipped",
-      "filed": "2026-11-27",
+      "filed": "2026-12-10",
       "signals": [
         {
           "kind": "record-duplicates-draft",
           "repo": "PyAutoMind",
-          "evidence": "complete/2026/12/maint_ci_pyautonerves_nerves_board.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoNerves/workflows/Nerves Board \u2014 failure\""
+          "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-dashboard --date 2026-12-09 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_dashboard.md \u2014 2026-12-09 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-10 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-10 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     },
     {
-      "path": "draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md",
-      "title": "Maintenance: [red] ci_status: PyAutoHands/workflows/Python Version Matrix \u2014 failure",
+      "path": "draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md",
+      "title": "Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure",
       "grade": "looks-shipped",
-      "filed": "2026-11-30",
+      "filed": "2026-12-10",
       "signals": [
         {
           "kind": "record-duplicates-draft",
           "repo": "PyAutoMind",
-          "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's body (0.86): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
+          "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautohands-python-version-matrix --date 2026-12-09 --from-file <record-body.md> --prompt draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautohands/maint_ci_pyautohands_python_version_matrix.md \u2014 2026-12-09 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-10 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md \u2014 2026-12-10 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     }
   ]
 }

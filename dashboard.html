@@ -340,14 +340,46 @@ Use intake to record new intent and the established development workflow for acc
 Keep track of decisions and outstanding questions throughout this conversation. After changes, report what was recorded, where it lives and what remains to do.
 
 Work on GitHub:
-- Open Mind repository: https://github.com/PyAutoLabs/PyAutoMind</textarea></details><div class="orchestration-freshness" data-freshness="grey"><details data-freshness-stamp data-refreshed-at="2026-12-10T21:15:30Z"><summary><span data-freshness-label>Last updated 2026-12-10 21:15:30 UTC</span></summary><time datetime="2026-12-10T21:15:30Z">2026-12-10 21:15:30 UTC</time></details><a data-refresh-link href="https://github.com/PyAutoLabs/PyAutoMind/actions/workflows/dashboard_refresh.yml" title="Open the dashboard refresh controls">↻ Update</a></div></div><p class="orchestration-status" role="status" aria-live="polite"></p></section>
+- Open Mind repository: https://github.com/PyAutoLabs/PyAutoMind</textarea></details><div class="orchestration-freshness" data-freshness="grey"><details data-freshness-stamp data-refreshed-at="2026-12-10T23:37:23Z"><summary><span data-freshness-label>Last updated 2026-12-10 23:37:23 UTC</span></summary><time datetime="2026-12-10T23:37:23Z">2026-12-10 23:37:23 UTC</time></details><a data-refresh-link href="https://github.com/PyAutoLabs/PyAutoMind/actions/workflows/dashboard_refresh.yml" title="Open the dashboard refresh controls">↻ Update</a></div></div><p class="orchestration-status" role="status" aria-live="polite"></p></section>
 <nav class="board-nav" style="--nav-columns:8" aria-label="Board sections"><a class="board-nav-card" href="#autopilot"><span class="board-nav-count">9</span><span class="board-nav-label">Autopilot</span></a><a class="board-nav-card" href="#start-here"><span class="board-nav-count">23</span><span class="board-nav-label">Start here</span></a><a class="board-nav-card" href="#epics"><span class="board-nav-count">27</span><span class="board-nav-label">Epics</span></a><a class="board-nav-card" href="#in-flight"><span class="board-nav-count">18</span><span class="board-nav-label">In flight</span></a><a class="board-nav-card" href="#planned"><span class="board-nav-count">10</span><span class="board-nav-label">Planned</span></a><a class="board-nav-card" href="#backlog"><span class="board-nav-count">309</span><span class="board-nav-label">Backlog</span></a><a class="board-nav-card" href="#recent"><span class="board-nav-count">50</span><span class="board-nav-label">Recent</span></a><a class="board-nav-card" href="#pending-release"><span class="board-nav-count">5</span><span class="board-nav-label">Pending release</span></a></nav>
 
 <p>⚠️ <b>Needs lifecycle reconciliation</b> — draft prompts whose body records a fix PR (done, never advanced):</p>
 <ul>
 <li><code>draft/feature/autofit/nautilus_parent_cpu_slowdown.md — its own `Status:` says completed, but the prompt never left draft/ (reconcile its lifecycle)</code></li>
 </ul>
-<details class="board-section"><summary><h2>Autopilot</h2><span class="section-badge">9 queued · 0 questions</span></summary><div class="board-section-body"><a id="autopilot"></a>
+<details class="board-section"><summary><h2>Looks shipped — confirm</h2></summary><div class="board-section-body"><a id="looks-shipped"></a>
+<p class="muted">2 draft(s) with strong evidence the work already shipped. Held out of the pick lists and the batch planner until closed or dismissed in <code>looks_shipped_dismissed.md</code>.</p>
+<div class="task"><button class="copy" data-cmd="`draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): &quot;Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure&quot;
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-10 --from-file &lt;record-body.md&gt; --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md — 2026-12-10 — &lt;why it is not shipped&gt;' &gt;&gt; looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why." aria-label="Copy the AI command">📋</button><p><a href="https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md">Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard — failure</a> — <span class="facets">record-duplicates-draft</span><br><span class="facets">complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md <code>## Original prompt</code> matches this draft's title (0.94): "Maintenance…</span></p></div>
+<div class="task"><button class="copy" data-cmd="`draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): &quot;Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure&quot;
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-10 --from-file &lt;record-body.md&gt; --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md — 2026-12-10 — &lt;why it is not shipped&gt;' &gt;&gt; looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why." aria-label="Copy the AI command">📋</button><p><a href="https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md">Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure</a> — <span class="facets">record-duplicates-draft</span><br><span class="facets">complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md <code>## Original prompt</code> matches this draft's title (1.00): "Maintenance…</span></p></div>
+</div></details><details class="board-section"><summary><h2>Autopilot</h2><span class="section-badge">9 queued · 0 questions</span></summary><div class="board-section-body"><a id="autopilot"></a>
 <h3 id="goals">Goals</h3>
 <ol><li>Fix 3 bugs in the PyAutoMind dashboard in every orchestrator run</li></ol>
 <h3 id="queue">Queue <span class="facets">(read-only — paste a row's 📋 into a chat that ran <code>/queue</code> to change it)</span></h3>
