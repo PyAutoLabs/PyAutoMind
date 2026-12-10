@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_10 queued · 3 questions_
+_10 queued · 1 question_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -42,10 +42,8 @@ _10 queued · 3 questions_
 9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (3 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
+**Questions** (1 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
 
-- Q51 — Rectangular mesh coverage page is up (24 datasets): which arms should slice 2 prepare? (https://github.com/PyAutoLabs/PyAutoArray/issues/725, 2 days)
-- Q52 — Slice 2 (rectangular fit arms) waits on slice 1's arms question on #725: answer that one, then the next shift builds them as local commits. (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7520308057, 2 days)
 - Q53 — WFC3/IR route A star test: which point-source reference? 0946's own Gaia stars are 0.87 of the library PSF, so the witness as written cannot pass (https://github.com/PyAutoLabs/PyAutoReduce/issues/97, 2 days)
 - Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 14 days)
 - Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 14 days)
