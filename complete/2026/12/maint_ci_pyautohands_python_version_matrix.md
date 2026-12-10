@@ -1,3 +1,7 @@
+Closed by the maintenance writer on 2026-12-10: ci:PyAutoHands:Python Version Matrix absent from monitoring since 2026-12-03T13:01Z (fresh reads; no fix recorded).
+
+## Original prompt
+
 # Maintenance: [red] ci_status: PyAutoHands/workflows/Python Version Matrix — failure
 
 Type: maintenance
