@@ -266,9 +266,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/852
 - issued: 2026-12-10
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session 7318131b-b7d4-4524-b41d-0b74e5a68378 (Fable 5.2; Opus workers)
-- status: library-dev
+- status: awaiting-merge
 - prompt: active/brief_check_warn_on_a_goal_with.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/brief-unblock-table
 - repos:
   - PyAutoBrain: feature/brief-unblock-table
-- next: PR 1 of 2 (check-time goal reach and offline table, agents/conductors/batch/); human /prm. Attended session, plan approved in chat 2026-12-10.
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/853
+- next: PR 1 of 2 open 2026-12-10 (check-time goal reach and the offline table), human /prm (judge tier). Independent review FINDINGS, two fixed in 40153f5. PR 2 (digest table, answered-on-the-issue blocker) is not started and needs its own prompt.

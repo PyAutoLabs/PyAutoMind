@@ -1526,7 +1526,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/brief_check_warn_on_a_goal_with.md">Brief check: warn on a goal with no reachable task, and list…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/852">issue #852</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/brief_check_warn_on_a_goal_with.md">Brief check: warn on a goal with no reachable task, and list…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/852">issue #852</a> — issued 2026-12-10 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/853">PyAutoBrain#853</a></summary>
 
 ```
 Use the start-dev skill. active/brief_check_warn_on_a_goal_with.md
