@@ -244,3 +244,15 @@
 - prompt: active/pulse_lifecycle_group_headings.md
 - next: PR #104 open (human approved the preview 2026-12-10); human /prm when CI is green
 - tier: human-required — merge mode: human /prm
+
+## results-site-stage-fit-gallery
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1841
+- issued: 2026-12-10
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/results-site-stage-fit-gallery
+- prompt: active/results_site_stage_fit_gallery.md
+- epic: results-library (phase 6 follow-on)
+- repos:
+  - PyAutoFit: feature/results-site-stage-fit-gallery
+- tier: human-required — merge mode: human /prm

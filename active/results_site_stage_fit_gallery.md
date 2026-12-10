@@ -9,7 +9,9 @@ Themes:
 Difficulty: small
 Autonomy: human-required
 Priority: high
-Status: draft
+Status: active
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1841
+Consequence: judge
 Filed: 2026-12-10
 Epic: results-library
 Phase: 6
