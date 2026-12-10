@@ -230,4 +230,5 @@
   - PyAutoFit: feature/results-site-6e
   - autolens_assistant: feature/results-site-6e
   - PyAutoCortex: feature/results-site-6e
+  - PyAutoBrain: feature/results-site-6e
 - tier: human-required — merge mode: human /prm
