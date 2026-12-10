@@ -222,7 +222,14 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
 - issued: 2026-12-10
 - session: claude-code desktop (WSL), bounded worker (Opus 5.5) of the parent Insight phase 2b session
-- status: workspace-dev
+- status: running-on-ral
+- branch-head: 256a47a (pushed; no PR yet)
+- ral: campaign insight_phase2b; RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2b (pin 2026.12.1.1); jobs 421672 (Nautilus, 0-29%1, 6 h/task) and 421673 (NSS, 0-29%1, 24 h/task), gpu partition, gres/gpu=1, 4 CPU, 64 GB, no-requeue; submitted 2026-12-10 16:37 UTC
+- on-completion:
+  - pull results/ only from the RAL worktree (rsync results/ + hpc/batch_gpu/{output,error} logs). NOT a full hpc/sync pull, which copies output/ and is slow
+  - run scripts/misc/tooling/export_inference_summary.py; validate offline against PyAutoInsight origin/main (pyauto-insight board --offline --from lens=<worktree>)
+  - commit the 60 rows + seed-0 fit.png; revert results/misc/simulators; then /ship_workspace (PR body carries the heart-red-override; autonomy_log row outcome red-override)
+  - any acceptance ruling for a row failing the 3-sigma rule needs the human's explicit OK first
 - prompt: active/fixed_stage_comparison_problems_phase2b_pixelized.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/fixed-stage-problems-2b
 - repos:
@@ -233,4 +240,4 @@
   - authorized: live human, in chat 2026-12-10 (relayed by the parent session), development only (commit, push, open this task's PR); merge needs a separate /prm with green checks; no release
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
-  - branch-gates: pending (posted to the issue before the PR)
+  - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
