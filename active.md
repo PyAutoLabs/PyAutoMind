@@ -193,7 +193,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/81
 - issued: 2026-12-09
 - session: Claude Code bounded worker (Opus 5.5)
-- status: pr-open, awaiting human /prm — https://github.com/PyAutoLabs/autolens_inference/pull/82 (head c39e042; ruff + 574 tests clean; Heart dev GREEN)
+- status: pr-open, awaiting human /prm — https://github.com/PyAutoLabs/autolens_inference/pull/82 (head 8596cdb; ruff + 574 tests clean; Heart dev GREEN)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/82
+- next: 2026-12-10 /prm stopped on red lint (walltime_validation.json carried producer_revision b2926d2); exports regenerated at c39e042 and pushed as 8596cdb; human re-runs /prm when CI is green
 - prompt: active/fixed_stage_comparison_problems_phase2.md
 - campaign: insight_phase2a — RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2a (pin 2026.12.1.1)
 - jobs: 421427 (Nautilus, gpu A100, 0-23%1, 6h/task), 421428 (af.NSS, gpu A100, 0-23%1, 24h/task); 8 problems x seeds 0-2 — COMPLETED 2026-12-10, all 48 tasks exit 0; 48 rows + 16 seed-0 fit.png committed (b2926d2), summary 835 -> 883 (7469503)
