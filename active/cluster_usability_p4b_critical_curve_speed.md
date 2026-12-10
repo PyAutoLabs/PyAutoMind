@@ -15,15 +15,17 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: the same harness (`autolens_workspace_developer/cluster_tutorial_timing/`) reruns both cluster scripts after the fix; the simulator's `figures` stage and the tutorial's in-fit visualization drop by the measured factor; critical curves, caustics and every other output agree with the pre-fix run on the same inputs within a stated tolerance; the post-fix stage times are a tracked autolens_profiling entry shown on Pulse
 Review-minutes: 30
-Unattended: no (the human picks the fix first)
+Unattended: no (human chose fix 1 on 2026-12-10)
 Lane: local-dev
 Epic: cluster-usability
 Phase: 4b
 Filed: 2026-12-10
+Issued: 2026-12-10
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/842
 
 ## Why
 

@@ -256,3 +256,17 @@
 - repos:
   - PyAutoFit: feature/results-site-stage-fit-gallery
 - tier: human-required — merge mode: human /prm
+
+## cluster-critical-curve-speed
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/842
+- issued: 2026-12-10
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-critical-curve-speed
+- repos:
+  - PyAutoGalaxy: feature/cluster-critical-curve-speed
+  - PyAutoLens: feature/cluster-critical-curve-speed
+- prompt: active/cluster_usability_p4b_critical_curve_speed.md
+- epic: cluster-usability (phase 4b; human chose fix 1, one Hessian per figure, 2026-12-10)
+- next: reference outputs, LensCalc Hessian reuse + combined plot helper, bit-identity check, re-time with the 4a harness; then ship_library; file 4c (autolens_profiling + Pulse)
+- tier: judge — merge mode: human /prm
