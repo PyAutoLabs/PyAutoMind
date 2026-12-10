@@ -146,7 +146,8 @@
 - prompt: active/results_library_p5c_dr1_census.md
 - epic: results-library (phase 5c)
 - note: Q49 (b) acted on in shift 2026-12-08-pm. 415560 died because the bundle lacked census.py (exit 2 masked by the trailing rm). Hardened census.sbatch.20261206 submitted via euclid_dr1 hpc/sync submit as RAL job 421193 (ral, 2 CPU, 24 h; PENDING; test-only start estimate ~2026-12-15). Logged as a Cortex euclid_dr1 note (a retired ledger lists no runs). No repo code change. https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7519474255
-- next: once `sacct -j 421193` shows COMPLETED, a ral-lane shift runs shape steps 3–4 (pull census/ + index/, README, af.export.verify, cortex library euclid_dr1); if it failed, read census.421193.err first
+- note2: 2026-12-10 421193 FAILED in 1 s (exit 127: compute nodes have no `tar`); 415560 had died on a bundle without census.py. Both unpacked on NFS ($TMPDIR=/mnt/ral/jnightin/tmp). census.sbatch.20261210 unpacks with the venv Python into node-local /tmp; resubmitted via euclid_dr1 hpc/sync submit as RAL job 421681 (ral, 2 CPU, 24 h), RUNNING on compute-10-4 from 17:12Z: imports ok, 562 tiles resolved, 1,559 index roots. README_2026-12-10.md in Science/scratch/results_library_p5c_census/
+- next: once `sacct -j 421681` shows COMPLETED, run shape steps 3–4 (pull census/ + index/, README, af.export.verify, cortex library euclid_dr1); if it failed, read census.421681.err first
 - tier: supervised — merge mode: human /prm
 
 ## rectangular-mesh-coverage
