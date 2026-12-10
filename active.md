@@ -192,10 +192,11 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/81
 - issued: 2026-12-09
 - session: Claude Code bounded worker (Opus 5.5)
-- status: running-on-ral (branch pushed @819f12f; laptop pilot passed 2026-12-09; no PR yet)
+- status: pr-open, awaiting human /prm — https://github.com/PyAutoLabs/autolens_inference/pull/82 (head 7469503; ruff + 570 tests clean; Heart dev GREEN)
 - prompt: active/fixed_stage_comparison_problems_phase2.md
 - campaign: insight_phase2a — RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2a (pin 2026.12.1.1)
-- jobs: 421427 (Nautilus, gpu A100, 0-23%1, 6h/task), 421428 (af.NSS, gpu A100, 0-23%1, 24h/task); 8 problems x seeds 0-2
+- jobs: 421427 (Nautilus, gpu A100, 0-23%1, 6h/task), 421428 (af.NSS, gpu A100, 0-23%1, 24h/task); 8 problems x seeds 0-2 — COMPLETED 2026-12-10, all 48 tasks exit 0; 48 rows + 16 seed-0 fit.png committed (b2926d2), summary 835 -> 883 (7469503)
+- open question (human acceptance ruling): cluster image/source plane 0/3 accepted for both samplers (main-member dPIE b0/ra/rs >3σ off truth; core/cut radii poorly constrained by point images, chi2 ~1.1, not a sampler failure); multi_galaxy/mge/hst 0/3 for both (lens_0.ell_comps_0 3.2-3.8σ off in every run: dataset realisation). Nautilus and NSS agree on all 8 problems; NSS ln Z noisier on MGE problems and cluster
 - on completion: from the laptop worktree `hpc/sync pull`; run export_inference_summary.py and validate offline against PyAutoInsight (rows bind to setups, seed-0 fit.png figures); commit rows + PNGs; /ship_workspace (revert results/misc/simulators first — local re-simulation noise, never commit)
 - worktree: /home/jammy/Code/PyAutoLabs-wt/fixed-stage-problems-2a
 - repos:
