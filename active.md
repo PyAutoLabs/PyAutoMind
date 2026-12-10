@@ -235,7 +235,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/46
 - issued: 2026-12-10
 - session: claude-code (bounded worker subagent; ID unavailable)
-- status: library-dev
+- status: library-shipped, awaiting-merge (PR open)
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/47
 - prompt: active/insight_results_project_groups.md
 - worktree: ~/Code/PyAutoLabs-wt/insight-results-project-groups
 - repos:
