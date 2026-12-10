@@ -1733,7 +1733,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_site_stage_fit_gallery.md">Results site: a per-stage fit gallery with 3-sigma limits beside each lens</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1841">issue #1841</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/results_site_stage_fit_gallery.md">Results site: a per-stage fit gallery with 3-sigma limits beside each lens</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1841">issue #1841</a> — issued 2026-12-10 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1842">PyAutoFit#1842</a></summary>
 
 ```
 Use the start-dev skill. active/results_site_stage_fit_gallery.md
