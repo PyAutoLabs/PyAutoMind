@@ -1566,7 +1566,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/array_in_collection_dropped_on_model_json_reload.md">An af.Array inside a Collection is dropped when the model is reloaded…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1848">issue #1848</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/array_in_collection_dropped_on_model_json_reload.md">An af.Array inside a Collection is dropped when the model is reloaded…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1848">issue #1848</a> — issued 2026-12-10 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1849">PyAutoFit#1849</a></summary>
 
 ```
 Use the start-dev skill. active/array_in_collection_dropped_on_model_json_reload.md
