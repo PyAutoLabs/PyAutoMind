@@ -1,3 +1,14 @@
+# Rectangular mesh coverage, offline (slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima)
+
+Completed 2026-12-10, research and no PR. It ran in `Science/development/adapt_snr_cap`, which is a local git repo with no remote.
+
+- **Built:** `scripts/rectangular_metrics.py` writes `results/rectangular/coverage.csv` (24 datasets, 19 lenses) and `results/rectangular/index.html`. Shift 2026-12-08-pm: https://github.com/PyAutoLabs/PyAutoArray/issues/725
+- **Witness:** exit 0 from a clean shell, and the CSV is byte-identical on a rerun.
+- **Ruling on the arms question (Q51):** slice 2 prepares 6 arms, the two image meshes on cap3, uncapped and soft, each adapt image rescaled to peak 1. Ruled 2026-12-08 (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7526137650) and kept 2026-12-10 (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896).
+- **Follow-up:** the human asked for source reconstructions on the page; that was done by `rectangular-coverage-reconstructions`.
+
+## Original prompt
+
 # Offline rectangular mesh coverage
 
 Type: research

@@ -150,15 +150,6 @@
 - next: once `sacct -j 421681` shows COMPLETED, run shape steps 3–4 (pull census/ + index/, README, af.export.verify, cortex library euclid_dr1); if it failed, read census.421681.err first
 - tier: supervised — merge mode: human /prm
 
-## rectangular-mesh-coverage
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
-- issued: 2026-12-08
-- session: shift worker 2026-12-08-pm (64c24d03-e085-44c1-9c06-39148c5678fc)
-- status: research (offline, in the science project Science/development/adapt_snr_cap; no claim/worktree, no library or workspace edits)
-- prompt: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md
-- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 1 of 3)
-- tier: supervised — merge mode: none (research page for the human to judge; no PR)
-
 ## rectangular-fit-arms
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
 - issued: 2026-12-08
@@ -242,12 +233,3 @@
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
-
-## rectangular-coverage-reconstructions
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
-- issued: 2026-12-10
-- session: shift worker 2026-12-10-pm (ee433db1-fd64-4789-9a4b-32d567e9c8fc)
-- status: research (offline, in the science project Science/development/adapt_snr_cap; local commits, no remote; no claim/worktree, no library or workspace edits)
-- prompt: active/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
-- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (follow-up to slice 1)
-- tier: supervised — merge mode: none (research page for the human to judge; no PR)

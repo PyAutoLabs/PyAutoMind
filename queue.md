@@ -82,11 +82,6 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Rectangular mesh coverage page: show the source reconstructions
-- kind: prompt
-- ref: draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
-- note: Review follow-up 2026-12-08 (PyAutoArray#725): better visuals to judge the rectangular mesh variants; does not block slice 2
-
 ## 2. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
@@ -129,6 +124,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Rectangular mesh coverage page: show the source reconstructions
+- shipped-as: complete/2026/12/rectangular-coverage-reconstructions.md (2026-12-10)
+- note: Review follow-up 2026-12-08 (PyAutoArray#725): better visuals to judge the rectangular mesh variants; does not block slice 2 — retired by `lifecycle.py close`
 
 ### autofit.campaign: per-stage status_root
 - shipped-as: complete/2026/12/campaign-per-stage-status-root.md (2026-12-10)

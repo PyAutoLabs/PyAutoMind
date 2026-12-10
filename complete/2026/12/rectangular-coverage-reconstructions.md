@@ -1,3 +1,19 @@
+# Coverage page: source reconstructions (follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima)
+
+Completed 2026-12-10, research and no PR. Shift 2026-12-10-pm, local commit `9c1c6d7` in `Science/development/adapt_snr_cap` (no remote).
+
+- **Built:** `results/rectangular/index.html` now shows one reconstruction figure per dataset (24 datasets, 192 reconstructions): the Delaunay reference plus 8 rectangular variants on a fixed lens model, each at the highest-evidence `Constant` coefficient. Verdict: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597147733
+- **Witness:** a clean-shell rerun gave exit 0, every dataset has its reconstruction figure, and no coefficient sits at the edge of the grid. The review found 3 issues, all fixed, then came back clean.
+- **The human's read (2026-12-10), an impression and not a ruling:**
+  - The density meshes are too coarse.
+  - Bilinear-image uncapped and RTU-image uncapped look good.
+  - Soft looks over-adapted.
+  - Some input models and images look poor.
+- **Decision:** slice 2 keeps 6 arms (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896).
+- **For slice 3:** at the fixed lens model, soft Bilinear has the highest median evidence (+532 over Bilinear density), against its over-adapted look.
+
+## Original prompt
+
 # Rectangular mesh coverage page: show the source reconstructions
 
 Type: research

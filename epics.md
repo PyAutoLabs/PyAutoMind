@@ -145,7 +145,7 @@ epic, never picked standalone.
 - title: Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
 - ledger: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
 - status: SLICED 2026-11-26 by `batch slice` into 3 children (draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md, draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md, draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table.md); the parent is unchanged and stays the ledger
-- notes: phases in order: 1 Offline rectangular mesh coverage (PyAutoArray) → 2 Rectangular fit arms, prepared not submitted (autolens_workspace) → 3 Rectangular vs Delaunay comparison table (autolens_workspace)
+- notes: phases in order: 1 Offline rectangular mesh coverage (PyAutoArray) → 2 Rectangular fit arms, prepared not submitted (autolens_workspace) → 3 Rectangular vs Delaunay comparison table (autolens_workspace). Phase 1 complete 2026-12-10: complete/2026/12/rectangular-mesh-coverage.md (+ reconstructions follow-up complete/2026/12/rectangular-coverage-reconstructions.md); phase 2 keeps 6 arms (Q51/Q52 answered)
 
 ## interferometer-adapt-image-get-the-imaging-mesh
 - title: Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…

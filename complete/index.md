@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2641 records across 12 buckets.
+2643 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -212,6 +212,8 @@ markers; everything below GENERATED is rebuilt.
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
 - [record-calibration-state](2026/12/record-calibration-state.md)
+- [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
+- [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
 - [results-findings-feed](2026/12/results-findings-feed.md)
