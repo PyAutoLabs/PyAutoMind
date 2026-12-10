@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2643 records across 12 buckets.
+2645 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -128,6 +128,7 @@ markers; everything below GENERATED is rebuilt.
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
+- [brief-unblock-table](2026/12/brief-unblock-table.md)
 - [campaign-per-stage-status-root](2026/12/campaign-per-stage-status-root.md)
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
 - [certified-point-solver](2026/12/certified-point-solver.md)
@@ -186,6 +187,7 @@ markers; everything below GENERATED is rebuilt.
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
+- [pages-deploy-retry](2026/12/pages-deploy-retry.md)
 - [physiology-life-attention-live](2026/12/physiology-life-attention-live.md)
 - [physiology-life-p1](2026/12/physiology-life-p1.md)
 - [physiology-life-p2](2026/12/physiology-life-p2.md)

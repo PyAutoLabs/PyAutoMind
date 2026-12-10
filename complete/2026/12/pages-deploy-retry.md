@@ -1,3 +1,30 @@
+From the 2026-12-10-pm shift review (`Science/scratch/shift_review_2026-12-10/`): the deploy-pages artifact race took four of seven maintenance slots in that shift and had been found again by three shifts. Scope was widened at start_dev from the three organs the prompt named to every organ that uploads the Pages artifact and deploys in the same job. Attended session; plan approved in chat; human /prm the same evening.
+
+- issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/156
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/157
+- library-pr: https://github.com/PyAutoLabs/PyAutoEyes/pull/40
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/49
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/105
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/225
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/352
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/634
+- library-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/114
+- library-pr: https://github.com/PyAutoLabs/PyAutoGut/pull/34
+
+- What shipped: in each of the nine workflows, `continue-on-error: true` on the `deployment` step, a 30 s wait when it failed, a `deployment_retry` step running `actions/deploy-pages@v4` again on the same artifact, and the environment URL falling back to the retry's output. One file per repo, +12/−1, the PyAutoBrain#851 pattern. Memory, Nerves, Hands and Gut keep their existing `if: github.ref == 'refs/heads/main'` on the new steps.
+- Not touched: the four organs that deploy in a second job (PyAutoHeart, PyAutoBroca, PyAutoDNA, PyAutoEars), which failed 0 of their last 126 runs.
+- Measured before the fix: the nine workflows failed 66 of their last 320 runs (Pulse 13, Insight 12, Mind 9, Memory 8, Nerves 8, Gut 7, Hands 6, Eyes 3, Cortex 0). The cause of each failure was not read run by run.
+- Gates: Heart dev-ship GREEN for eight repos. PyAutoGut reads STALE by policy ("not polled by Heart"); its PR was opened on the human's OK. PyAutoCortex#114 had no CI check on its head; the human waived that at /prm. The other eight were `ci-verdict` GREEN.
+- After the merges all nine workflows deployed green on their merge commits (eight dispatched once, PyAutoHands on its schedule). In every run the first deploy succeeded and the retry steps were skipped. PyAutoInsight and PyAutoMemory, red on main before, are green.
+- Witness still open: no `Found 0 artifact(s)` failure in the next 20 runs per repo, read from the Heart board. The retry path has not been seen to fire.
+- Trap: the comment copied from PyAutoBrain#851 carried a Brain-only statistic ("4 of 8 runs"); it was reworded before the push.
+- Trap: a task spanning nine organs held 42 backlog drafts by its claims for the two hours it was open.
+
+- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/225
+
+## Original prompt
+
 # Pages dashboards fail on a deploy-pages artifact race: add a retry (Memory, Pulse, Insight)
 
 Type: bug

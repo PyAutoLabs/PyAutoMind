@@ -33,10 +33,10 @@ writer files one task per `Source-key:`, so one cause in four repos is four task
 
 - Three of the four ended as a verdict with no fix. PyAutoInsight is still red,
   and PyAutoMemory went red again within minutes of its verdict.
-- The cause already has a draft, filed 2026-11-28 and widened on 11-29:
-  `draft/bug/pyautomemory/pages_dashboard_deploy_artifact_race_retry.md`. It is
-  `Unattended: never`, so no shift can do it. Shifts on 11-28, 11-29 and 12-10
-  each spent slots finding it again.
+- The cause had a draft from 2026-11-28, widened on 11-29. It was
+  `Unattended: never`, so no shift could do it. Shifts on 11-28, 11-29 and 12-10
+  each spent slots finding it again. It shipped in an attended session on
+  2026-12-10: `complete/2026/12/pages-deploy-retry.md`.
 
 **The caps come from a review forecast that is too high.** 139 of the 143 skipped
 findings read "deferred — judge cap 3 reached; next run"

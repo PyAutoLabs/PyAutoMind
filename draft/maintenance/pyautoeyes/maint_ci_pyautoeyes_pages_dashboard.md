@@ -49,3 +49,5 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: ci:PyAutoEyes:Pages Dashboard -->
 <!-- filed 2026-12-10 by the maintenance writer (PyAutoBrain#733) -->
+
+**2026-12-10, after the fix merged (PyAutoEyes#40).** The cause was the deploy-pages artifact race, fixed in `complete/2026/12/pages-deploy-retry.md`. `pages_dashboard.yml` was dispatched on main at the merge commit and deployed green (run 48648888082). The key should read green on the next Heart board refresh.

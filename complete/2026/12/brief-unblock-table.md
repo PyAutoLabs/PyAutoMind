@@ -1,3 +1,22 @@
+From the 2026-12-10-pm shift review (`Science/scratch/shift_review_2026-12-10/`). PR 1 of 2: the check-time half shipped; the digest half is re-filed as `draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md`. Attended session; plan approved in chat; human /prm the same evening.
+
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/852
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/853
+
+- What shipped (PyAutoBrain#853, merge commit 52601161a): `batch brief --check` gains two reporting-only outputs.
+  - Goal reach: per goal (the maintenance goal apart), the startable and held drafts that serve it, by `epics:` or `tags:`, or by a strict word match (the repo the goal names, plus another goal word in the title or filename). A goal nothing can serve gets a warning with the reason.
+  - "Unblock before Go": one row per blocker only the human can clear. Rows are open rulings, claims grouped by task, claims whose PRs await /prm (status contains `awaiting-merge` or `awaiting-review`, with a PR not marked merged), and queued epics with no next-phase draft. Columns are age, drafts held, queue entries held and the action. Sorted by drafts held, then age.
+  - `/shift` step 3 relays the table.
+- The check's `ok`, exit code and `errors` are unchanged, including when the report raises. Nothing on the check path calls GitHub.
+- Code: new `agents/conductors/batch/_unblock.py`; `_batch.check_plan` keeps `surveyed` and `holders` in the plan dict; `_batch.unblock_report`; `claim_sections` returns `issued`, `status`, `merged_prs`; `_questions.by_task` and `read_origin` take `asked=`.
+- Tests: 25 new (unit, and the witness replaying Mind `2a116b15`: 77, 35 and 13 drafts held, ten rulings with ages). 557 targeted existing tests passed after the last commit; the full suite (3834 passed) ran on the first three commits. CI green on 3.12 and 3.13.
+- Independent review (separate Opus session): FINDINGS. Fixed before the PR: `awaiting-merge` claims got no /prm row; table cells were not escaped. Accepted as they are: a /prm claim holding no drafts gets no row; goal reach does not count a named task whose title does not match; "drafts held" includes epic ledger files.
+- Not checked: a live `/shift` launch relaying the table.
+- First live reading, 2026-12-10: seven rows, headed by `cluster-critical-curve-speed` (89 drafts) and this session's own two tasks (42 and 25).
+
+## Original prompt
+
 # Brief check: warn on a goal with no reachable task, and list human-only blockers by work unlocked
 
 Type: feature
