@@ -1709,7 +1709,7 @@ Use the start-dev skill. active/results_library_p5c_dr1_census.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_library_p6d_hosting.md">Results library 6d: host the private results site</a> — <a href="https://github.com/PyAutoLabs/pyauto_results_site/issues/1">issue #1</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/results_library_p6d_hosting.md">Results library 6d: host the private results site</a> — <a href="https://github.com/PyAutoLabs/pyauto_results_site/issues/1">issue #1</a> — issued 2026-12-10 — awaiting-human — PRs: <a href="https://github.com/PyAutoLabs/pyauto_results_site/pull/2">pyauto_results_site#2</a></summary>
 
 ```
 Use the start-dev skill. active/results_library_p6d_hosting.md
