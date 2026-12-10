@@ -189,24 +189,6 @@
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm (effective level supervised)
 
-## fixed-stage-problems-2a
-- issue: https://github.com/PyAutoLabs/autolens_inference/issues/81
-- issued: 2026-12-09
-- session: Claude Code bounded worker (Opus 5.5)
-- status: pr-open, awaiting human /prm — https://github.com/PyAutoLabs/autolens_inference/pull/82 (head 8596cdb; ruff + 574 tests clean; Heart dev GREEN)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/82
-- next: 2026-12-10 /prm stopped on red lint (walltime_validation.json carried producer_revision b2926d2); exports regenerated at c39e042 and pushed as 8596cdb; human re-runs /prm when CI is green
-- prompt: active/fixed_stage_comparison_problems_phase2.md
-- campaign: insight_phase2a — RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2a (pin 2026.12.1.1)
-- jobs: 421427 (Nautilus, gpu A100, 0-23%1, 6h/task), 421428 (af.NSS, gpu A100, 0-23%1, 24h/task); 8 problems x seeds 0-2 — COMPLETED 2026-12-10, all 48 tasks exit 0; 48 rows + 16 seed-0 fit.png committed (b2926d2), summary 835 -> 883 (7469503)
-- acceptance ruling (human 2026-12-10, c39e042): fixed rows of cluster/image_plane/simple, cluster/source_plane/simple and multi_galaxy/mge/hst accepted on fit quality (completed and max log L >= log L at truth); declared in the exporter's ACCEPTANCE_RULINGS; >3σ offsets are degenerate dPIE core/cut radii (cluster) or the dataset noise realisation (multi_galaxy lens_0 ell_comps_0), not the search. Offline Insight board: 3/3 for nautilus and nss on all three, other rows unchanged. Caveat: ignores evidence; NSS ln Z on multi_galaxy up to ~30 nats below Nautilus
-- on completion: from the laptop worktree `hpc/sync pull`; run export_inference_summary.py and validate offline against PyAutoInsight (rows bind to setups, seed-0 fit.png figures); commit rows + PNGs; /ship_workspace (revert results/misc/simulators first — local re-simulation noise, never commit)
-- worktree: /home/jammy/Code/PyAutoLabs-wt/fixed-stage-problems-2a
-- repos:
-  - autolens_inference: feature/fixed-stage-problems-2a
-- conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized, source-label-switching and nautilus-ring-latent-placement (human 2026-12-09, in chat): this task adds new files under scripts/misc/searches/ and a figures field in scripts/export_inference_summary.py; the file sets are disjoint
-- tier: supervised — merge mode: human /prm
-
 ## cluster-tutorial-timing
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/148
 - issued: 2026-12-10
