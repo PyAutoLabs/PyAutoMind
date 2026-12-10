@@ -259,7 +259,8 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/352
 - library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/634
 - library-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/114
-- next: 8 of 9 PRs open 2026-12-10, human /prm (judge tier). PyAutoGut is committed locally (90462883b6) and NOT pushed: Heart reads that repo STALE ("not polled by Heart") by policy, so its push waits for the human. After each merge: dispatch the workflow once and confirm a green deploy.
+- library-pr: https://github.com/PyAutoLabs/PyAutoGut/pull/34
+- next: 9 of 9 PRs open 2026-12-10, human /prm (judge tier). PyAutoGut#34 was opened on the human's OK in chat: Heart reads that repo STALE ("not polled by Heart") by policy. PyAutoCortex#114 had no PR checks. After each merge: dispatch the workflow once and confirm a green deploy.
 
 ## brief-unblock-table
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/852
