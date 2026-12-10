@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2632 records across 12 buckets.
+2636 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -162,7 +162,11 @@ markers; everything below GENERATED is rebuilt.
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…
 - [maint-shift-rough-edges](2026/12/maint-shift-rough-edges.md) — Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. …
 - [maint-shift-watcher-prm-wait](2026/12/maint-shift-watcher-prm-wait.md) — Shipped as item 2 of maint-shift-rough-edges (commit 764be41). A named task held only by another task's claim …
+- [maint_ci_pyautohands_dashboard](2026/12/maint_ci_pyautohands_dashboard.md)
+- [maint_ci_pyautohands_python_version_matrix](2026/12/maint_ci_pyautohands_python_version_matrix.md)
 - [maint_ci_pyautoinsight_pages_dashboard](2026/12/maint_ci_pyautoinsight_pages_dashboard.md)
+- [maint_ci_pyautomemory_dashboard_8ce6d92e](2026/12/maint_ci_pyautomemory_dashboard_8ce6d92e.md)
+- [maint_ci_pyautomind_lifecycle_drift](2026/12/maint_ci_pyautomind_lifecycle_drift.md)
 - [maint_ci_pyautonerves_nerves_board](2026/12/maint_ci_pyautonerves_nerves_board.md)
 - [maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea](2026/12/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
