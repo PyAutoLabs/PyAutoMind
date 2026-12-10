@@ -247,7 +247,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1846
 - issued: 2026-12-10
 - session: shift worker 2026-12-10-pm (b4ce5720)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1847
 - worktree: /home/jammy/Code/PyAutoLabs-wt/campaign-per-stage-status-root
 - prompt: active/campaign_per_stage_status_root.md
 - repos:
@@ -278,9 +279,21 @@
 - issue: https://github.com/PyAutoLabs/autofit_workspace/issues/187
 - issued: 2026-12-10
 - session: shift worker 2026-12-10-pm (c29eec69-6559-4e29-a36e-4538f4cb72ac)
-- status: workspace-dev
+- status: awaiting-review
 - worktree: /home/jammy/Code/PyAutoLabs-wt/ep-workspace-unpark
 - repos:
   - autofit_workspace: feature/ep-workspace-unpark
 - prompt: active/maint_no_run_autofit_workspace_features_expectation_propagation_py.md
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace/pull/188
+- next: human /prm (decision-taken: un-park while workspace_test EP entries and PyAutoFit#1332 stay open)
 - tier: supervised — merge mode: human /prm
+
+## brain-board-deploy-retry
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/850
+- issued: 2026-12-10
+- session: shift worker 2026-12-10-pm (de8c3289-b724-4563-9eae-5321c725b31d)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/brain-board-deploy-retry
+- prompt: active/maint_ci_pyautobrain_brain_board.md
+- repos:
+  - PyAutoBrain: feature/brain-board-deploy-retry
