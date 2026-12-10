@@ -257,7 +257,9 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/384
 - issued: 2026-12-10
 - session: shift worker 2026-12-10-pm (5f570a1d)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/385
+- tier: glance — decision-taken (shipped on the CI retime 200.1s; local witness run hit 300s on a loaded laptop) → human /prm
 - worktree: /home/jammy/Code/PyAutoLabs-wt/no-run-cluster-visualization
 - prompt: active/maint_no_run_autolens_workspace_test_cluster_visualization.md
 - repos:
