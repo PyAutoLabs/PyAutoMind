@@ -246,10 +246,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/103
 - issued: 2026-12-10
 - session: Claude Code (Opus 5.5 worker)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/104
 - worktree: /home/jammy/Code/PyAutoLabs-wt/pulse-lifecycle-group-headings
 - repos:
   - PyAutoPulse: feature/pulse-lifecycle-group-headings
 - prompt: active/pulse_lifecycle_group_headings.md
-- next: implement group heading rows, checks, offline preview; human reviews preview before PR
+- next: PR #104 open (human approved the preview 2026-12-10); human /prm when CI is green
 - tier: human-required — merge mode: human /prm
