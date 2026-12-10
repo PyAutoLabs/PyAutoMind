@@ -238,7 +238,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/156
 - issued: 2026-12-10
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session 7318131b-b7d4-4524-b41d-0b74e5a68378 (Fable 5.2; Opus workers)
-- status: library-dev
+- status: awaiting-merge
 - prompt: active/pages_dashboard_deploy_artifact_race_retry.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/pages-deploy-retry
 - repos:
@@ -251,7 +251,15 @@
   - PyAutoMind: feature/pages-deploy-retry
   - PyAutoCortex: feature/pages-deploy-retry
   - PyAutoGut: feature/pages-deploy-retry
-- next: one workflow file per repo (.github/workflows/ only), the PyAutoBrain#851 retry; nine PRs, human /prm. Attended session, plan approved in chat 2026-12-10.
+- library-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/157
+- library-pr: https://github.com/PyAutoLabs/PyAutoEyes/pull/40
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/49
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/105
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/225
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/352
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/634
+- library-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/114
+- next: 8 of 9 PRs open 2026-12-10, human /prm (judge tier). PyAutoGut is committed locally (90462883b6) and NOT pushed: Heart reads that repo STALE ("not polled by Heart") by policy, so its push waits for the human. After each merge: dispatch the workflow once and confirm a green deploy.
 
 ## brief-unblock-table
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/852
