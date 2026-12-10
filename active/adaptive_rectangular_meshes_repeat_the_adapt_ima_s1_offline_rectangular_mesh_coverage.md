@@ -21,3 +21,6 @@ In the science project `~/Science/Science/development/adapt_snr_cap`, add `scrip
 ## Seam
 
 Slice 1 of 3 of `draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md` (epic `adaptive-rectangular-meshes-repeat-the-adapt-ima`): owns PyAutoArray; first — nothing before it; before slice 2 (Rectangular fit arms, prepared not submitted). One unattended run; reviewed against its own witness; revertible on its own PR(s).
+
+## Answers from the human
+- Q51 (2026-12-10, shift 2026-12-08-pm question on PyAutoArray#725): 6 arms stand (the 2026-12-08 ruling: both image meshes on cap3/uncapped/soft, each adapt image rescaled to peak 1). The human's view of the reconstructions (density too coarse, uncapped looks best, soft over-adapted) is an impression, not a ruling; the real fits decide. https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896

@@ -126,26 +126,6 @@ the ruling on the prompt.
 - asked: 2026-12-06T12:42Z
 - worker: readiness pass
 
-### Q51. adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage — Rectangular mesh coverage page is up (24 datasets): which arms should…
-- task: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
-- kind: question
-- ask: Rectangular mesh coverage page is up (24 datasets): which arms should slice 2 prepare?
-- options: (a) Both meshes x cap3/uncapped/soft, workspace priors (6 arms) · (b) Bilinear only x cap3/uncapped/soft, workspace priors (3 arms) · (c) As Bilinear-only, but rescale each adapt image to peak 1 so weight_floor means the same on all · (d) Something else (say on the issue)
-- shift: 2026-12-08-pm
-- asked: 2026-12-08T14:18Z
-- worker: 64c24d03
-
-### Q52. adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not — Slice 2 (rectangular fit arms) waits on slice 1's arms question on #7…
-- task: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7520308057
-- kind: question
-- ask: Slice 2 (rectangular fit arms) waits on slice 1's arms question on #725: answer that one, then the next shift builds them as local commits.
-- options: (a) Both meshes x cap3/uncapped/soft, workspace priors (6 arms) · (b) Bilinear only x cap3/uncapped/soft, workspace priors (3 arms) · (c) As Bilinear-only, but rescale each adapt image to peak 1 so weight_floor means the same on all · (d) Something else (say on the issue)
-- shift: 2026-12-08-pm
-- asked: 2026-12-08T14:36Z
-- worker: 292fd36e
-
 ### Q53. route_a_star_selection_on_wfc3_ir — WFC3/IR route A star test: which point-source reference? 0946's own G…
 - task: active/route_a_star_selection_on_wfc3_ir.md
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
@@ -642,6 +622,32 @@ the ruling on the prompt.
 - answered: 2026-12-06T14:45Z by Jammy2211 (chat)
 - answer: (b) — fix the shift's SSH to euclid_jump and grant a one-off hpc/sync submit. Shift sessions should have RAL access.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7459267355
+
+### Q51. adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage — Rectangular mesh coverage page is up (24 datasets): which arms should…
+- task: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
+- kind: question
+- ask: Rectangular mesh coverage page is up (24 datasets): which arms should slice 2 prepare?
+- options: (a) Both meshes x cap3/uncapped/soft, workspace priors (6 arms) · (b) Bilinear only x cap3/uncapped/soft, workspace priors (3 arms) · (c) As Bilinear-only, but rescale each adapt image to peak 1 so weight_floor means the same on all · (d) Something else (say on the issue)
+- shift: 2026-12-08-pm
+- asked: 2026-12-08T14:18Z
+- worker: 64c24d03
+- answered: 2026-12-10T19:10Z by Jammy2211 (chat)
+- answer: 6 arms stand (the 2026-12-08 ruling: both image meshes on cap3/uncapped/soft, each adapt image rescaled to peak 1). The human's view of the reconstructions (density too coarse, uncapped looks best, soft over-adapted) is an impression, not a ruling; the real fits decide.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896
+
+### Q52. adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not — Slice 2 (rectangular fit arms) waits on slice 1's arms question on #7…
+- task: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7520308057
+- kind: question
+- ask: Slice 2 (rectangular fit arms) waits on slice 1's arms question on #725: answer that one, then the next shift builds them as local commits.
+- options: (a) Both meshes x cap3/uncapped/soft, workspace priors (6 arms) · (b) Bilinear only x cap3/uncapped/soft, workspace priors (3 arms) · (c) As Bilinear-only, but rescale each adapt image to peak 1 so weight_floor means the same on all · (d) Something else (say on the issue)
+- shift: 2026-12-08-pm
+- asked: 2026-12-08T14:36Z
+- worker: 292fd36e
+- answered: 2026-12-10T19:10Z by Jammy2211 (chat)
+- answer: Build the 6 arms (both image meshes on cap3/uncapped/soft, adapt image rescaled to peak 1, workspace priors); witness is 19 lenses x 6 arms. Local commits in adapt_snr_cap; nothing submitted to RAL.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7597367896
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 
