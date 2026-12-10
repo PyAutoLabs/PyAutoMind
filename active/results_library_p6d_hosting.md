@@ -16,7 +16,7 @@ Filed: 2026-12-10
 Epic: results-library
 Phase: 6d
 Consequence: judge
-Witness: `pyauto-results.pages.dev` asks for the Access login, and once signed in it shows sdssj0946_subhalo_v2's results site uploaded by `python -m autofit.export publish --upload "rclone copy {site} r2results:pyauto-results/sdssj0946_subhalo_v2/site"`, with its three findings marked as agent drafts; a traversal or malformed path returns 404.
+Witness: `pyauto-results-site.pages.dev` asks for the Access login, and once signed in it shows sdssj0946_subhalo_v2's results site uploaded by `python -m autofit.export publish --upload "rclone copy {site} r2results:pyauto-results/sdssj0946_subhalo_v2/site"`, with its three findings marked as agent drafts; a traversal or malformed path returns 404.
 
 Slice 6d of `draft/feature/autofit/results_library_p6_project_results_website.md`.
 
@@ -24,7 +24,7 @@ Slice 6d of `draft/feature/autofit/results_library_p6_project_results_website.md
 
 - A new private R2 bucket `pyauto-results`, one prefix per Cortex project (`<project>/site/...`, plus `projects.json` at the root).
 - A new R2 API token with Object Read & Write on that bucket only (R2 has no write-only level), as the rclone remote `r2results` on the laptop and on RAL.
-- The address is `pyauto-results.pages.dev`, behind a new Cloudflare Access application with an email allow-list. No custom domain for now.
+- The address is `pyauto-results-site.pages.dev`, behind a new Cloudflare Access application with an email allow-list. No custom domain for now.
 - The code lives in a new private repo, `PyAutoLabs/pyauto_results_site`: Pages `public/` holds the landing page, and Functions serve each project from the bucket through the `DATA` binding. This follows ECLIPSE_lens_catalogue.
 - The three p6c pilot findings went into sdssj0946_subhalo_v2 `wiki/project/findings/` as agent drafts (project commit e8cfab7).
 
