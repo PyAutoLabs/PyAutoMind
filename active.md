@@ -221,14 +221,15 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/148
 - issued: 2026-12-10
 - session: Claude Code desktop (Opus 5.5)
-- status: workspace-dev
+- status: awaiting-merge
+- pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-tutorial-timing
 - repos:
   - autolens_workspace_developer: feature/cluster-tutorial-timing
 - prompt: active/cluster_usability_p4a_slow_path_timings.md
 - coordination: shares autolens_workspace_developer with pyautolens-ii-case-studies (#147), human approved 2026-12-10; disjoint files (new cluster_tutorial_timing/ only)
 - epic: cluster-usability (phase 4a)
-- next: build the timing harness, run cold + cached timings, file the 4b draft, ship_workspace
+- next: human /prm on autolens_workspace_developer#149; then pick the 4b fix (draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md)
 - tier: judge — merge mode: human /prm
 
 ## insight-results-project-groups
