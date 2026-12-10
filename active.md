@@ -227,7 +227,9 @@
 - workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/209
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/849
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/113
-- next: human /prm in order PyAutoFit#1844 → autolens_assistant#209 → PyAutoBrain#849 → PyAutoCortex#113; then HPCPullPyAuto (approved) and a live `hpc/sync publish` on sdssj0946 (copy the new hpc/sync into the project first); issue #1843 closes at the end
+- merged: PyAutoFit#1844, autolens_assistant#209, PyAutoBrain#849, PyAutoCortex#113 (12-10); RAL install pulled; live RAL publish ran (36 results, 3 draft findings, projects.json ok)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1845
+- next: human /prm PyAutoFit#1845 (status.json still carried RAL paths on all 36 result pages); then pull RAL again and rerun hpc/sync publish on sdssj0946, check 0 absolute paths; then close #1843. Project sdssj0946 holds hpc/sync.6e (new template) to rename over hpc/sync once the human agrees
 - worktree: ~/Code/PyAutoLabs-wt/results-site-6e
 - prompt: active/results_library_p6e_wiring.md
 - epic: results-library (phase 6e)
