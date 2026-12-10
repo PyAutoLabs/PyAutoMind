@@ -23,7 +23,7 @@
 
 ## Autopilot
 
-_9 queued · 1 question_
+_9 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -41,19 +41,9 @@ _9 queued · 1 question_
 8. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 9. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (1 open, 0 deferred, 10 rulings — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
-- Q53 — WFC3/IR route A star test: which point-source reference? 0946's own Gaia stars are 0.87 of the library PSF, so the witness as written cannot pass (https://github.com/PyAutoLabs/PyAutoReduce/issues/97, 2 days)
-- Q32 — `cluster_usability` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 14 days)
-- Q33 — `cluster_usability` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 14 days)
-- Q34 — `cluster_usability` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 14 days)
-- Q36 — `adaptive_rectangular_meshes_repeat_the_adapt_ima` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 14 days)
-- Q38 — `interferometer_adapt_image_get_the_imaging_mesh` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 14 days)
-- Q42 — `blas_thread_oversubscription_multiprocess_searches` cannot start: repo PyAutoFit is claimed by `vmap-jit-recompiles-per-nautilus-batch-length` in active.md with no coordination line naming it. (ruling claimed, 13 days)
-- Q43 — `blas_thread_oversubscription_multiprocess_searches` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 13 days)
-- Q44 — `blas_thread_oversubscription_multiprocess_searches` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 13 days)
-- Q45 — `blas_thread_oversubscription_multiprocess_searches` has no valid Lane:, so every unattended pick fails closed. (ruling no-lane, 13 days)
-- Q50 — `cluster_usability` cannot start: repo PyAutoLens is claimed by `certified-point-solver` in active.md with no coordination line naming it. (ruling claimed, 4 days)
+_(no open questions)_
 
 **Shift**
 
