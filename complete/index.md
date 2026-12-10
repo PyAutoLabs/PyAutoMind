@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2627 records across 12 buckets.
+2629 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -151,6 +151,7 @@ markers; everything below GENERATED is rebuilt.
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)
 - [group-subhalo-sensitivity](2026/12/group-subhalo-sensitivity.md)
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
+- [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
@@ -198,6 +199,7 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s5-mass-dark-rest](2026/12/profile-tests-parametrise-s5-mass-dark-rest.md) — the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_co…
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
+- [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
 - [record-calibration-state](2026/12/record-calibration-state.md)
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)

@@ -1,3 +1,16 @@
+## insight-results-project-groups
+- issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/46
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/47
+
+- Inference Results board: one collapsible `project-group` section per project (PyAutoLens, PyAutoFit), each with its own section-scoped filters; the global Project filter is removed.
+- Removed the per-instance integrity / freshness / qualification / receipt status line from the board and `dashboard.md`; warnings are kept.
+- Wall time shown in hours to 2 dp, with the exact seconds on hover.
+- Scope grew during review: inline slowdown bars on wall-time cells — ratio to the fastest comparable row, log scale 1x to 10x (capped), coloured green <2x, yellow 2-10x, red >=10x from the theme status tokens.
+- Merged by human /prm 2026-12-10 (merge commit 88f0195a, head 8c67cca). Not a published library: no pending release.
+
+## Original prompt
+
 # Insight board: per-project result sections, drop status noise, wall time in hours
 
 Type: feature

@@ -1,3 +1,16 @@
+## pulse-lifecycle-group-headings
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/103
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/104
+
+- Profiling Timings table: rows grouped under one heading per likelihood (dataset type + model). The human asked mid-task to exclude the instrument from the grouping key, and to drop the project/counts subtitle so the heading shows only the likelihood name.
+- Dataset type and Model columns moved into the heading; Instrument stays a column.
+- Inline slowdown bars on Runtime and Est. 12 CPU: ratio to the fastest value for the same instrument within the group (one reference shared by both columns), log scale 1x to 10x, coloured green <2x, yellow 2-10x, red >=10x.
+- Trap fixed: the new bar track class clashed with an existing `.bar` CSS class; renamed to `.time-track`.
+- Merged by human /prm 2026-12-10 (merge commit e344bf3c, head ad9472e). Not a published library: no pending release.
+
+## Original prompt
+
 # Pulse board: per-likelihood sub-heading rows in the Profiling Timings table
 
 @PyAutoPulse
