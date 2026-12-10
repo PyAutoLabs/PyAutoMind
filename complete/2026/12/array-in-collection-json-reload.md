@@ -1,3 +1,18 @@
+## array-in-collection-json-reload
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1848
+- completed: 2026-12-10
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1849
+- merge: human-typed /prm, merge commit aee5e2d3b8; shipped by shift worker 2026-12-10-pm
+- tier: glance (declared); shadow row not written at close-out — the /prm close-out worker could not ask the human the merged-unchanged question, so it is appended separately
+
+Summary:
+- An `af.Array` inside an `af.Collection` was dropped on `model.json` reload (`to_dict` / `from_dict`, the `paths.save_all` route): reloaded `prior_count` 0 vs 3 built, so `paths` and `identifier` differed.
+- Fix: register `"array"` as an autonerves parser type (`autofit/__init__.py`); `Array.from_dict` passes `reference` / `loaded_ids` to every element, so shared priors are created once and the #1809 prior-order restore covers the array's priors.
+- Gates at PR-open: `test_prior_order.py` 16 passed (8 fail on main's source, incl. both new tests); serialise/mapper/aggregator/database/paths 1403 passed; targeted smoke 21/21; independent review CLEAN (both halves of the fix needed).
+- Not yet released: reaches users with the next PyAutoFit release (the PR carried no `pending-release` label and the row no `pending-release:` line).
+
+## Original prompt
+
 # An af.Array inside a Collection is dropped when the model is reloaded from model.json
 
 Type: bug

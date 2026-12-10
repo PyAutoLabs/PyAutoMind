@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2637 records across 12 buckets.
+2638 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -122,6 +122,7 @@ markers; everything below GENERATED is rebuilt.
 ## 2026/12
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
+- [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
