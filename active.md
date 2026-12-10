@@ -230,3 +230,14 @@
 - epic: cluster-usability (phase 4a)
 - next: build the timing harness, run cold + cached timings, file the 4b draft, ship_workspace
 - tier: judge — merge mode: human /prm
+
+## insight-results-project-groups
+- issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/46
+- issued: 2026-12-10
+- session: claude-code (bounded worker subagent; ID unavailable)
+- status: library-dev
+- prompt: active/insight_results_project_groups.md
+- worktree: ~/Code/PyAutoLabs-wt/insight-results-project-groups
+- repos:
+  - PyAutoInsight: feature/insight-results-project-groups
+- tier: judge — merge mode: human /prm
