@@ -241,3 +241,23 @@
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
+
+## campaign-per-stage-status-root
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1846
+- issued: 2026-12-10
+- session: shift worker 2026-12-10-pm (b4ce5720)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/campaign-per-stage-status-root
+- prompt: active/campaign_per_stage_status_root.md
+- repos:
+  - PyAutoFit: feature/campaign-per-stage-status-root
+
+## no-run-cluster-visualization
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/384
+- issued: 2026-12-10
+- session: shift worker 2026-12-10-pm (5f570a1d)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/no-run-cluster-visualization
+- prompt: active/maint_no_run_autolens_workspace_test_cluster_visualization.md
+- repos:
+  - autolens_workspace_test: feature/no-run-cluster-visualization
