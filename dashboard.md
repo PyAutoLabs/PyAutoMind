@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 309 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1550,6 +1550,14 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
+<details><summary>📋 <a href="active/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/725">issue #725</a> — issued 2026-12-10 — research (offline, in the science project Science/development/adapt_snr_cap; local commits, no remote; no claim/worktree, no…</summary>
+
+```
+Use the start-dev skill. active/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md">Offline rectangular mesh coverage</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/725">issue #725</a> — issued 2026-12-08 — research (offline, in the science project Science/development/adapt_snr_cap; no claim/worktree, no library or workspace edits)</summary>
 
 ```
@@ -1809,7 +1817,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · local-dev 29 · ral 27 · wsl-data 21 · gpu 1
+Lanes: any 238 · local-dev 29 · ral 27 · wsl-data 20 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2654,7 +2662,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 30</summary>
+<summary><b>research</b> — 29</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2740,14 +2748,6 @@ Use the start-dev skill. draft/research/autolens_profiling/critical_curve_oracle
 
 ```
 Use the start-dev skill. draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> — autoarray · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md
 ```
 
 </details>
@@ -3439,19 +3439,19 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | issued | <a href="active/campaign_per_stage_status_root.md">autofit.campaign: per-stage status_root</a> |
 | 2026-12-10 | issued | <a href="active/cluster_usability_p4a_slow_path_timings.md">Time the cluster tutorial and simulator stage by stage, and name…</a> |
+| 2026-12-10 | issued | <a href="active/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> |
 | 2026-12-10 | issued | <a href="active/cluster_usability_p4b_critical_curve_speed.md">Make critical-curve figures fast for cluster lenses, then move the…</a> |
 | 2026-12-10 | filed | <a href="draft/maintenance/pyautobrain/maint_ci_pyautobrain_brain_board.md">Maintenance: [red] ci_status: PyAutoBrain/workflows/Brain Board…</a> |
 | 2026-12-10 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-10 | issued | <a href="active/maint_no_run_autolens_workspace_test_cluster_visualization.md">Maintenance: SLOW since 2026-07-21: passes in 200.11s under its 300s…</a> |
 | 2026-12-10 | filed | <a href="draft/maintenance/autofit_workspace/maint_no_run_autofit_workspace_features_expectation_propagation_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
 | 2026-12-09 | issued | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
-| 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-08 | filed | <a href="draft/research/autoarray/adaptive_rectangular_meshes_coverage_page_source_reconstructions.md">Rectangular mesh coverage page: show the source reconstructions</a> |
+| 2026-12-08 | issued | <a href="active/route_a_star_selection_on_wfc3_ir.md">Route A star selection on WFC3/IR rejects the real stars and keeps…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s1_offline_rectangular_mesh_coverage.md">Offline rectangular mesh coverage</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
