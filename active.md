@@ -243,18 +243,6 @@
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
 
-## no-run-cluster-visualization
-- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/384
-- issued: 2026-12-10
-- session: shift worker 2026-12-10-pm (5f570a1d)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/385
-- tier: glance — decision-taken (shipped on the CI retime 200.1s; local witness run hit 300s on a loaded laptop) → human /prm
-- worktree: /home/jammy/Code/PyAutoLabs-wt/no-run-cluster-visualization
-- prompt: active/maint_no_run_autolens_workspace_test_cluster_visualization.md
-- repos:
-  - autolens_workspace_test: feature/no-run-cluster-visualization
-
 ## rectangular-coverage-reconstructions
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
 - issued: 2026-12-10

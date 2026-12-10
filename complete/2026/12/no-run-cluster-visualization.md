@@ -1,3 +1,18 @@
+## no-run-cluster-visualization
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/384
+- completed: 2026-12-10
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/385
+- merge: human-typed /prm, merge commit 687f55fcbd; shipped by shift worker 2026-12-10-pm (decision-taken)
+- tier: glance (declared; diff stayed on `no_run.yaml`); shadow row not written at close-out — the /prm close-out worker could not ask the human the merged-unchanged question, so it is appended separately
+
+Summary:
+- Removed the stale `cluster/visualization` SLOW entry from `autolens_workspace_test/config/build/no_run.yaml` (one line); `scripts/cluster/visualization.py` is back in coverage.
+- Evidence: PyAutoHeart No-Run Retime run 47638029012 (2026-12-06, released 2026.12.3.1 stack) PASS 200.1s vs the 300s cap (original reason ~580s).
+- Decision taken: the local laptop witness hit the 300s cap (exit 124) under shift load; the measured laptop/CI ratio 2–2.6x accounts for it. Margin ~100s from one CI sample — if the mega/release sweep trips the cap, restore the entry.
+- Gates: targeted smoke import check PASS; review CLEAN; `smoke_tests.txt` does not list the script, so PR CI did not run it.
+
+## Original prompt
+
 # Maintenance: SLOW since 2026-07-21: passes in 200.11s under its 300s cap (measured 2026-12-06)
 
 Type: maintenance

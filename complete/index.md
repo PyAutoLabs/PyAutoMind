@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2638 records across 12 buckets.
+2639 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -178,6 +178,7 @@ markers; everything below GENERATED is rebuilt.
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
 - [nfw-shear-foci](2026/12/nfw-shear-foci.md)
+- [no-run-cluster-visualization](2026/12/no-run-cluster-visualization.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
