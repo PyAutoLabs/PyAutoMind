@@ -1697,7 +1697,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/736">PyAutoArray#736</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847">PyAutoGalaxy#847</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/920">PyAutoLens#920</a> — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/interferometer_uv_sign_convention.md
@@ -3718,6 +3718,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#736](https://github.com/PyAutoLabs/PyAutoArray/pull/736) — `active/interferometer_uv_sign_convention.md`
 - [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoArray#717](https://github.com/PyAutoLabs/PyAutoArray/pull/717) — `complete/2026/11/adapt-mesh-weighting-library.md`
 - [PyAutoArray#720](https://github.com/PyAutoLabs/PyAutoArray/pull/720) — `complete/2026/11/convolver-blurring-image-warning.md`
@@ -3749,6 +3750,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#847](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847) — `active/interferometer_uv_sign_convention.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
@@ -3787,6 +3789,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#920](https://github.com/PyAutoLabs/PyAutoLens/pull/920) — `active/interferometer_uv_sign_convention.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
