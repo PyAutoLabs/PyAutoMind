@@ -17,6 +17,8 @@ Consequence: decision
 Witness: A known-answer test (hand-written MeasurementSet visibilities of a point at dRA +2", dDec -1.4", ported from HRSAstro/pyuvimage tests/test_sky_orientation.py) puts the peak at x~-2, y~-1.4 for the DFT, chunked DFT, NUFFT, w-tilde and sparse paths; today the y sign is wrong.
 Review-minutes: 5
 Filed: 2026-12-03
+Issued: 2026-12-11
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/735
 Unblocked: 2026-12-11 — reporter answered (raw MS UVW/DATA via pyuvimage casa_export.py, no conjugation; always a pure north-south flip); human approved the plan 2026-12-11 (own branch, same release as #724; Heart RED overridden by human).
 
 ## Settled 2026-12-11 (supersedes the hypothesis below)

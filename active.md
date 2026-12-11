@@ -128,6 +128,7 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/734, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845, https://github.com/PyAutoLabs/PyAutoLens/pull/918
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
 - coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
+- coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray and the workspaces; this task's library PRs are merged; disjoint files; same release)
 - prompt: active/interferometer_dirty_maps_noise_units.md
 - repos:
   - PyAutoArray: feature/interferometer-dirty-map-noise
@@ -245,3 +246,18 @@
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
 - next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Added scaled_both (snr_noise+snr_soft scale with peak): constant clustering, best uniform chi2 (51 vs 183 at 1000), mixed on compact clump. HUMAN CHOSE more_peak 2026-12-11 (replaces scaled_soft): HilbertSNR default peak=0.15, peak_power=4 for imaging+interferometer; redo SLACS/BELLS fits. Next: library change via start_dev. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
+
+## interferometer-uv-sign-convention
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/735
+- issued: 2026-12-11
+- user-facing: true
+- community: https://github.com/PyAutoLabs/.github/discussions/47
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
+- coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
+- prompt: active/interferometer_uv_sign_convention.md
+- repos:
+  - PyAutoArray: feature/interferometer-uv-sign-convention
+  - autolens_workspace (workspace phase, after the library)
+  - autogalaxy_workspace (workspace phase, after the library)
+- next: library-dev 2026-12-11 — negate v via one helper at every transform kernel + known-answer tests (Hannah's test_sky_orientation); Heart RED overridden by human; supervised, human /prm. pyuvimage must drop V_SIGN in the same release.
