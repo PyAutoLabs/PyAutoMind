@@ -236,3 +236,13 @@
 - status: research (offline in Science/development/adapt_snr_cap; no claim/worktree)
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
+
+## results-site-prune
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/211
+- session: ed8cc979-8b76-42c9-adee-514725ac6fcc
+- status: workspace-dev
+- repos: autolens_assistant, pyauto_results_site
+- branch: feature/results-site-prune
+- worktree: ~/Code/PyAutoLabs-wt/results-site-prune
+- epic: results-library (follow-up to complete/2026/12/results-site-multilens.md)
+- next: hpc/sync prune on full publish (sync scoped to <project>/site, --max-delete max(100, n/2)), restricted publish keeps copy; tests, docs; witness on both live projects
