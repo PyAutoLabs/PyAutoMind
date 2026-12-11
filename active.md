@@ -233,3 +233,14 @@
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
+
+## maintenance-cap-report
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/854
+- issued: 2026-12-11
+- session: claude-code desktop (Opus 5.5), session id unavailable
+- status: library-dev
+- prompt: active/maintenance_writer_one_task_per_root_cause.md
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-cap-report
+- repos:
+  - PyAutoBrain: feature/maintenance-cap-report
+- notes: slice (b) of the prompt only (read-only cap report in `batch calibrate`); slices (a) known-cause link and (c) noise grouping stay in the prompt.

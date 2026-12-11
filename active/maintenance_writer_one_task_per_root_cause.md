@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: high
 Status: formalised
 Filed: 2026-12-10
+Issued: 2026-12-11
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/854
 Consequence: judge
 Witness: a maintenance-writer test fed the 2026-12-10-pm findings (rebuilt from `batches/2026-12-10-pm.md:96-256`) and a copy of the Pages race draft that lists the four `ci:` keys shows those keys skipped as a known cause, no `maint_ci_*` file written for them, the draft left byte-identical and the freed judge slot taken by the next judge finding in rank order; a second fixture with one `noise:` warning in three repos files one task carrying all three keys; and `batch calibrate` prints, per tier, the forecast and measured review minutes of the last five reviewed shifts with the cap those numbers would support, changing no cap
 Review-minutes: 15
