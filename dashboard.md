@@ -1554,7 +1554,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p4c_script_timings_in_profiling.md">Track the cluster tutorial and simulator run times in autolens_profiling and Pulse</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/553">issue #553</a> — issued 2026-12-11 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p4c_script_timings_in_profiling.md">Track the cluster tutorial and simulator run times in autolens_profiling and Pulse</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/553">issue #553</a> — issued 2026-12-11 — awaiting-ral, prs open</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p4c_script_timings_in_profiling.md
