@@ -11,19 +11,6 @@
 - next: worker: baseline PyAutoFit test failures on main, F1 (summary timing on the compiled objective), F2(a) if trace reuse confirmed, identity + trace-count checks, timing
 - tier: judge — merge mode: human /prm
 
-## hilbert-snr-repin
-- issue: https://github.com/PyAutoLabs/autogalaxy_workspace_test/issues/144
-- issued: 2026-12-11
-- status: awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/hilbert-snr-repin
-- repos:
-  - autogalaxy_workspace_test: feature/hilbert-snr-repin (PR https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/145)
-  - autolens_workspace_test: feature/hilbert-snr-repin (PR https://github.com/PyAutoLabs/autolens_workspace_test/pull/386)
-- prompt: active/hilbert_snr_repin.md
-- heart: RED override (development only) invoked by human 2026-12-11
-- next: human /prm both PRs (independent). Both edited scripts pass NumPy/vmap/jit on a fresh dataset.
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
