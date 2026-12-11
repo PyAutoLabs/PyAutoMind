@@ -239,6 +239,7 @@
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
 - status: research (offline in Science/development/adapt_snr_cap; no claim/worktree)
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
+- next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
 
 ## results-site-prune
