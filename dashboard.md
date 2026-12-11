@@ -1633,7 +1633,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p4d_visualization_hessian_reuse.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/844">issue #844</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p4d_visualization_hessian_reuse.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/844">issue #844</a> — issued 2026-12-11 — awaiting-merge — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p4d_visualization_hessian_reuse.md
@@ -3757,6 +3757,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#846](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846) — `active/cluster_usability_p4d_visualization_hessian_reuse.md`
 - [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
 - [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
@@ -3794,6 +3795,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#919](https://github.com/PyAutoLabs/PyAutoLens/pull/919) — `active/cluster_usability_p4d_visualization_hessian_reuse.md`
 - [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
 - [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
