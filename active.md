@@ -251,7 +251,12 @@
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
 - session: Claude Code desktop (Code tab); session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/742
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/292
+- release-gate: PyAutoArray
+- release-gate: PyAutoGalaxy
+- release-gate: PyAutoLens
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/736
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/920
@@ -267,4 +272,4 @@
   - PyAutoLens: feature/interferometer-uv-sign-convention
   - autolens_workspace: feature/interferometer-uv-sign-convention
   - autogalaxy_workspace: feature/interferometer-uv-sign-convention
-- next: library merged 2026-12-11 via /prm (Array#736 8368268, Galaxy#847 5519b8d, Lens#920 12f5dda; CI green; issue #735 auto-closed by the Array PR — workspace PR should Refs it). Next: /start_workspace — regenerate simulated interferometer datasets (autolens_workspace, autogalaxy_workspace) and casa_reduction.py convention docs. Release note in Array#736 (y/angle sign flip, pyuvimage drops V_SIGN — Hannah agreed, imaging-vs-interferometer sign mismatch until imaging +y-north (next task: draft/research/libraries/plus_y_north_at_fits_load.md), rebuild saved precision operators). Then a reply on discussions/47 after release.
+- next: workspace PRs open 2026-12-11 (autolens_workspace#742, autogalaxy_workspace#292; docs only; smoke autogalaxy+autolens PASS; SDP.81 new frame checked by eye by Jammy). Human /prm after the library release. Libraries merged (Array#736, Galaxy#847, Lens#920). After release: reply to Hannah on discussions/47; then imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md).
