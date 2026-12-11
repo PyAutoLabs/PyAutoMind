@@ -12,7 +12,7 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: medium
-Status: draft
+Status: active
 Consequence: judge
 Witness: autolens_profiling has a cluster-scripts entry with per-stage seconds for `simulator.py` and `start_here.py`, published through the `profiling-summary` contract; Pulse ingests it and the board shows it; the developer harness README points at it
 Review-minutes: 20
@@ -21,6 +21,8 @@ Lane: local-dev
 Epic: cluster-usability
 Phase: 4c
 Filed: 2026-12-11
+Issued: 2026-12-11
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/553
 
 ## Why
 

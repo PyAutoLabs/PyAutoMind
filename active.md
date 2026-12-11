@@ -214,3 +214,17 @@
 - epic: interferometer-adapt-image-get-the-imaging-mesh (slice 2 of 2)
 - next: prepared 2026-12-11 (adapt_snr_cap interferometer_{simulate,slam,compare}.py, hpc/batch_cpu/submit_interferometer; witness met). Human: hpc/sync push, confirm RAL >= 2026.11.26.1, submit 30-task ral array; then compare page and judge clip vs Rpeak vs RpeakPix
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
+
+## cluster-script-timings
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/553
+- issued: 2026-12-11
+- session: Claude Code desktop (Opus 5.5)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-script-timings
+- repos:
+  - autolens_profiling: feature/cluster-script-timings
+  - PyAutoPulse: feature/cluster-script-timings
+- prompt: active/cluster_usability_p4c_script_timings_in_profiling.md
+- epic: cluster-usability (phase 4c; human chose a new Pulse `script_stages` measurement, reader first, and laptop + RAL CPU rows, 2026-12-11; plan approval includes pulling the shared RAL install to mains after an squeue check)
+- next: Pulse reader PR, autolens_profiling producer + laptop rows, RAL ral-partition reference run; ship Pulse first
+- tier: judge — merge mode: human /prm
