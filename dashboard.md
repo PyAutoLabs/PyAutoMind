@@ -1697,7 +1697,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — library-dev</summary>
+<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — filed</summary>
 
 ```
 Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
