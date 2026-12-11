@@ -3654,6 +3654,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1844](https://github.com/PyAutoLabs/PyAutoFit/pull/1844) — `complete/2026/12/results-site-6e.md`
 - [PyAutoFit#1845](https://github.com/PyAutoLabs/PyAutoFit/pull/1845) — `complete/2026/12/results-site-6e.md`
 - [PyAutoFit#1836](https://github.com/PyAutoLabs/PyAutoFit/pull/1836) — `complete/2026/12/results-site-export.md`
+- [PyAutoFit#1851](https://github.com/PyAutoLabs/PyAutoFit/pull/1851) — `complete/2026/12/results-site-multilens.md`
 - [PyAutoFit#1842](https://github.com/PyAutoLabs/PyAutoFit/pull/1842) — `complete/2026/12/results-site-stage-fit-gallery.md`
 - [PyAutoFit#1817](https://github.com/PyAutoLabs/PyAutoFit/pull/1817) — `complete/2026/12/search-warning-empty-message.md`
 - [PyAutoFit#1832](https://github.com/PyAutoLabs/PyAutoFit/pull/1832) — `complete/2026/12/sensitivity-test-mode-grid.md`
