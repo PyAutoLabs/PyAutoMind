@@ -2308,7 +2308,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 52</summary>
+<summary><b>bug</b> — 53</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2394,6 +2394,14 @@ Use the start-dev skill. draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair
 
 ```
 Use the start-dev skill. draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — autoarray · medium · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/interferometer_uv_sign_convention.md
 ```
 
 </details>
@@ -2729,7 +2737,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 30</summary>
+<summary><b>research</b> — 29</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2751,14 +2759,6 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 ```
 Use the start-dev skill. draft/research/autoarray/delaunay_callback_persistent_cache_miss.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/interferometer_uv_sign_convention.md">Interferometer uv sign convention: PyAutoLens images are mirrored relative to CASA…</a> — autoarray · medium · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/interferometer_uv_sign_convention.md
 ```
 
 </details>
@@ -3534,7 +3534,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-03 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in…</a> |
-| 2026-12-03 | filed | <a href="draft/research/autoarray/interferometer_uv_sign_convention.md">Interferometer uv sign convention: PyAutoLens images are mirrored…</a> |
+| 2026-12-03 | filed | <a href="draft/bug/autoarray/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the…</a> |
 | 2026-12-03 | issued | <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
@@ -3682,6 +3682,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md — unknown theme keyword(s): source-reconstruction`
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md — unknown theme keyword(s): jax, inversion`
 - `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
+- `draft/bug/autoarray/interferometer_uv_sign_convention.md — unknown theme keyword(s): sky-orientation`
 - `draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md — unknown theme keyword(s): jax`
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md — unknown theme keyword(s): performance, delaunay`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
@@ -3710,7 +3711,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md — unknown theme keyword(s): euclid, simulation`
 - `draft/maintenance/pyautoheart/arcticpy_pin_bump_after_upstream_release.md — unknown theme keyword(s): install`
 - `draft/maintenance/pyautomind/witness_backfill_scan.md — unknown theme keyword(s): autonomy`
-- `draft/research/autoarray/interferometer_uv_sign_convention.md — unknown theme keyword(s): sky-orientation`
 - `draft/research/autofit/hpc_campaign_epic.md — unknown theme keyword(s): hpc, euclid, carbon`
 - `draft/research/autofit/search_extensibility_epic.md — unknown theme keyword(s): searches, jax, documentation, inference`
 - `draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md — unknown theme keyword(s): critical-curves`
