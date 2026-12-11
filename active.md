@@ -1,4 +1,17 @@
 
+## cluster-visualization-hessians
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/844
+- issued: 2026-12-11
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-visualization-hessians
+- repos:
+  - PyAutoGalaxy: feature/cluster-visualization-hessians
+  - PyAutoLens: feature/cluster-visualization-hessians
+- prompt: active/cluster_usability_p4d_visualization_hessian_reuse.md
+- heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
+- next: worker saves Pandora references on main, then Part A (content-keyed Hessian cache, bit-identical), Part B (NumPy visualization Hessian at positions, tolerance), tests, timings
+- tier: judge — merge mode: human /prm
+
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
