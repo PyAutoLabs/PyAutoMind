@@ -261,23 +261,70 @@ Recommendations are the session's; the human decides.
   adapt image defines `H` in the summed case, and the lifecycle vocabulary
   (likelihood family names, reference instrument, Pulse and Insight entries).
 
+## Phase 0 sign-off (human, chat, 2026-12-11)
+
+The design note (https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949)
+was accepted as it stands ("all is good"), with one decision made explicitly.
+The rules above are amended as follows; where this section and an earlier one
+disagree, this section wins.
+
+- **R5, added (P1).** The mesh is relocated once, against the reference
+  dataset's traced border; each dataset's data grid still relocates against
+  its own. Today's `shared_preloads` factor graph takes the same fix, which
+  changes the numbers of non-lead factors and needs a release note.
+- **R5.3–R5.4, amended (P2).** `DatasetModel` gains a 2×2 linear map `L`, with
+  `p_ref = R(θ) L (p − o)`: `o` from `target_pixel`, `L` from the WCS Jacobian
+  at the lens, `θ` an optional residual roll fixed at 0 by default. Phase 1b.
+- **R7, first clause, corrected (P3).** "Dense coupled at zero coupling equals
+  independent" is exact only for positive-definite `H_b`. For intrinsic
+  schemes (Constant, Adapt) the coupled evidence tends to minus infinity as
+  `½(B−1) ln μ` when `μ → 0`. The witness is zero-coupling parity with
+  positive-definite schemes plus the grounded pseudo-determinant identity
+  against eigenvalues for intrinsic ones.
+- **R4b, added (P4).** If a non-joint factor leads a factor graph, the joint
+  analysis uses its mesh and that dataset becomes the reference frame.
+- **Phasing (P5).** Phase 1b (the linear map), phase 2 split into 2a, 2b, 2c,
+  a rectangular-mesh item before phase 8, and a PyAutoReduce manifest item.
+- **Multi-wavelength adapt image: the reference band.** Decided by the human:
+  "develop around a reference band for now but have an issue somewhere for
+  doing a combined image". The combined image is filed as
+  `joint_inversion_combined_adapt_image.md` (phase 8d).
+- **Accepted recommendations.** Colour regularizer: the scaled same-pixel
+  difference, chain coupling in the user's band order, one shared coefficient.
+  Summed-case `H`: from the band's reference dataset. Names: `JointInversion`,
+  `AnalysisImagingJoint`, lifecycle variants `multi_dataset/delaunay_joint`
+  and `delaunay_joint_colour` (no Pulse contract change), Euclid as the
+  reference instrument. Multi-wavelength profiling pair: HST F814W + WFC3/IR
+  F160W. Per-dataset flux scale: fixed in phase 1b, free later. Phase 1b
+  before the `euclid_detailed` phase 3 runs. A block-structured positive-only
+  solve: decided after the phase 5 cost measurement.
+- **Scope finding.** Only the Delaunay family can be built onto a given mesh
+  today; phases 1–4 cover Delaunay only.
+- **Still open.** Retiring `draft/feature/autoarray/multiwavelength_inversion.md`
+  (the human's call; no lifecycle command retires a draft).
+
 ## Phases
 
-One at a time, library first, one issue per repo per phase. Only the current
-phase has a prompt; each later prompt is written when its predecessor nears
-shipping.
+One at a time, library first, one issue per repo per phase. Prompts exist for phases 1, 1b, 1c, 2a–2c, 7b and 8d (written at the phase 0
+sign-off); each later prompt is written when its predecessor nears shipping.
 
 | Phase | Work | Repos | Witness | Size |
 |---|---|---|---|---|
 | 0 | Design note: maths, API, naming, the open questions above | none (design only) | a decision with rationale for every phase-0 question posted on the issue, human sign-off, phase 1 and 2 prompts written | small, human-heavy |
 | 1 | Joint inversion: summed case, solve planner with the summed and independent routes | PyAutoArray | N = 1 equals the existing inversion to machine precision; N summed exposures equal one inversion on the stacked mapping matrix; independent route equals the sum of single evidences | medium |
-| 2 | Joint Fit, Analysis, Result and visualizer; R5 enforcement; JAX | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | numpy + JAX parity script in smoke; the R5.6 shift-and-roll witness; mismatched meshes raise | large |
+| 1b | `DatasetModel` linear map, fixed flux scale, `from_wcs` | PyAutoArray | `None` map bit-identical to today; `from_wcs` matches astropy; skewed-map witness | small |
+| 1c | Per-frame Jacobian and roll in the frames manifest | PyAutoReduce | manifest v3 carries both; Jacobian matches astropy on a cutout | small |
+| 2a | Joint Fit, Analysis, Result and visualizer | PyAutoGalaxy | N = 1 equals `AnalysisImaging`; 3-exposure fit equals the phase 1 stacked reference | medium |
+| 2b | Lensing classes, aggregator, R5 enforcement, relocate-once in `TracerToInversion` | PyAutoLens | N = 1 parity; per-dataset mass prior raises; mismatched meshes raise | medium |
+| 2c | Parity script, shift-and-roll witness, compile and call timings | autolens_workspace_test | numpy + JAX parity in smoke; the R5.6 witness | medium |
 | 3 | `same_wavelength` examples; simulators with dithers and roll | autolens_workspace | examples run in smoke and reconstruct one source | medium |
 | 4 | Lifecycle, same wavelength: 4a figures + Eyes review, 4b profiling → Pulse, 4c inference → Insight | autolens_visualization, PyAutoEyes, autolens_profiling, PyAutoPulse, autolens_inference, PyAutoInsight | Eyes review passed by the human; coverage cells filled; a Pulse designation; an Insight validation record | medium to large, compute |
 | 5 | Cross-dataset regularization, dense coupled route, general log-determinant | PyAutoArray | R7 in full | medium to large |
 | 6 | Multi-wavelength wiring, per-band parameters, colour figures | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | parity script; zero-coupling fit equals the `shared_preloads` factor graph | large |
 | 7 | `wavelength_dependence` examples and SLaM | autolens_workspace | examples run in smoke | medium |
+| 7b | Rectangular meshes from a mesh-defining grid | PyAutoArray, PyAutoLens | two offset datasets share identical rectangular pixels; one dataset bit-identical to today | medium |
 | 8 | Lifecycle, multi-wavelength and mixed: 8a figures + Eyes review, 8b profiling (decides the block-tridiagonal route), 8c inference | as phase 4 | as phase 4, per likelihood | medium to large, compute |
+| 8d | Combined adapt image for the multi-wavelength mesh (option; reference band stays the default) | PyAutoArray, PyAutoGalaxy, PyAutoLens | evidence and residual comparison table; the human decides the default | medium |
 | 9 | Real data: Euclid VIS exposures (`euclid_detailed` phase 3, the first consumer), F814W frames, F814W + F160W, Euclid VIS + NISP | Cortex science projects, euclid_strong_lens_modeling_pipeline | recorded in Cortex, not here | separate |
 
 Phases 0 to 4 are a self-contained first deliverable with no new science.
@@ -327,3 +374,14 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `Science/scratch/joint_inversion_design/` until the sign-off. Finding: only
   the Delaunay family can be built onto a given mesh today; rectangular
   meshes ignore it.
+- 2026-12-11 — PHASE 0 SIGNED OFF by the human in chat. Prompts filed:
+  `draft/feature/autoarray/joint_inversion_p1_joint_inversion.md`,
+  `…/autoarray/joint_inversion_p1b_dataset_model_linear_map.md`,
+  `…/autoreduce/joint_inversion_manifest_jacobian_roll.md` (1c),
+  `…/autogalaxy/joint_inversion_p2a_galaxy.md`,
+  `…/autolens/joint_inversion_p2b_lens.md`,
+  `…/workspaces/joint_inversion_p2c_workspace_test.md`,
+  `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
+  `…/autoarray/joint_inversion_combined_adapt_image.md` (8d). Phase 0's
+  witness is met; its issue (PyAutoArray#733) and Mind task wait for the
+  human's close-out. NEXT: `/start_dev` phase 1.

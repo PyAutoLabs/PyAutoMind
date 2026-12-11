@@ -232,7 +232,7 @@
 - prompt: active/joint_inversion_p0_design.md
 - epic: joint-inversion (phase 0)
 - note: design-only phase. Deliverable is a design note on the issue plus the phase 1 (PyAutoArray) and phase 2 (PyAutoGalaxy, PyAutoLens, autolens_workspace_test) prompts. No source edits, no branch.
-- next: design note posted 2026-12-11 (https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949). Gate: human signs off proposals P1–P5 and the ten parked items; then file the phase 1, 1b, 2a–2c prompts and the PyAutoReduce manifest follow-up from Science/scratch/joint_inversion_design/ and close this phase.
+- next: witness met 2026-12-11 — design note posted (https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949), signed off by the human in chat, prompts for phases 1, 1b, 1c, 2a–2c, 7b and 8d filed. Waiting only for the human's close-out of the issue and this task; then /start_dev draft/feature/autoarray/joint_inversion_p1_joint_inversion.md.
 - tier: supervised — merge mode: none (design note on the issue; no branch, no PR)
 - heart-red-override:
   - authorized: live human, in chat 2026-12-11 ("Yes, override RED"), for this design-only phase; no release

@@ -13,7 +13,7 @@
 | [Epics](#epics) | 28 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 309 |
+| [Backlog](#backlog) | 317 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1463,11 +1463,80 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 
 </details>
 
-<details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 IN PROGRESS 2026-12-11 — design note on PyAutoArray#733; rules R1–R9 approved by the human.</summary>
+<details>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 8 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 SIGNED OFF 2026-12-11 — design note on PyAutoArray#733 accepted by the human; prompts filed for phases 1, 1b, 1c, 2a–2c…</summary>
 
 ```
 Continue the 'Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle' epic. Its canonical state lives in draft/feature/autoarray/joint_inversion_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.
 ```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_p1_joint_inversion.md">Joint inversion phase 1: <code>aa.JointInversion</code> with the summed and independent routes</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_combined_adapt_image.md">Joint inversion: a combined adapt image for the multi-wavelength mesh</a> — autoarray · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_combined_adapt_image.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_p1b_dataset_model_linear_map.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_rectangular_mesh_defining_grid.md">Joint inversion: rectangular meshes built from a mesh-defining grid</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_rectangular_mesh_defining_grid.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/joint_inversion_p2a_galaxy.md">Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/joint_inversion_p2a_galaxy.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/joint_inversion_p2b_lens.md">Joint inversion phase 2b: joint Fit, Analysis, Result, aggregator and R5 enforcement…</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/joint_inversion_p2b_lens.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md">PyAutoReduce: record the per-frame local Jacobian and roll in the frames manifest</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/workspaces/joint_inversion_p2c_workspace_test.md">Joint inversion phase 2c: parity, shift-and-roll witness and timings in autolens_workspace_test</a> — workspaces · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_test.md
+```
+
+</details>
 
 </details>
 
@@ -1789,7 +1858,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 245 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
