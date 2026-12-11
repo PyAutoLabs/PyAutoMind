@@ -130,7 +130,7 @@
   - PyAutoGalaxy: feature/interferometer-dirty-map-noise
   - PyAutoLens: feature/interferometer-dirty-map-noise
   - autolens_workspace (workspace phase, after the library)
-- next: library PRs open 2026-12-11 (Consequence judge: human /prm, Array -> Galaxy -> Lens); then /start_workspace for autolens_workspace interferometer scripts (drop S/N 3 clip, AdaptImages.from_result + HilbertSNR); after release SLACS/BELLS refits
+- next: library MERGED 2026-12-11 (PyAutoArray#734 5cc88cfc, PyAutoGalaxy#845 b2eaddda, PyAutoLens#918) via /prm (human merge command; Heart RED dev override); pending-release. Workspace phase next: /start_workspace autolens_workspace interferometer scripts (drop S/N 3 clip, AdaptImages.from_result + HilbertSNR); after release SLACS/BELLS refits
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
