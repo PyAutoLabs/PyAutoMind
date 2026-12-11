@@ -239,7 +239,13 @@
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
 - session: Claude Code desktop (Code tab); session ID unavailable
-- status: library-dev
+- status: library-shipped, workspace-pending
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/736
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/920
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/736
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/920
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
 - coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
 - prompt: active/interferometer_uv_sign_convention.md
@@ -249,4 +255,4 @@
   - PyAutoLens: feature/interferometer-uv-sign-convention
   - autolens_workspace (workspace phase, after the library)
   - autogalaxy_workspace (workspace phase, after the library)
-- next: library-dev 2026-12-11 — negate v via one helper at every transform kernel + known-answer tests (Hannah's test_sky_orientation); Heart RED overridden by human; supervised, human /prm. pyuvimage must drop V_SIGN in the same release — Hannah agreed 2026-12-11 (via Jammy, Slack). Release note also flags imaging-vs-interferometer y/angle sign mismatch until imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md) lands — human: that work comes next.
+- next: library PRs open 2026-12-11 (Array#736, Galaxy#847, Lens#920; full suites 2752/2849/1333 pass); human /prm in library-first order (Consequence decision + public name added). Then /start_workspace: regenerate simulated interferometer datasets, casa_reduction.py convention docs. Release note in Array#736 (y/angle sign flip, pyuvimage drops V_SIGN — Hannah agreed, imaging-vs-interferometer sign mismatch until imaging +y-north (next task: draft/research/libraries/plus_y_north_at_fits_load.md), rebuild saved precision operators).
