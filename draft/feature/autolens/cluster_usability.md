@@ -113,7 +113,7 @@ Phase 3.6 ([autolens_profiling #552](https://github.com/PyAutoLabs/autolens_prof
 - **`simulator.py` (Simple):** the run takes 179.7 s with a warm compilation cache. Its `figures` stage takes about 80%, almost all in `aplt.subplot_tracer`. Each tangential and radial eigenvalue map recomputes the full Hessian. That makes 11 adaptive finite-difference Hessians per figure, each on a 10⁶-point evaluation grid. The JAX solver compiles in 9.4 s, and a warm solve takes 18 to 21 ms.
 - **`start_here.py` (Pandora):** the download, loads and first figure take under 5 s, and `ModelPlotter` about 40 s. The fit took 1,089 s when resumed from a converged checkpoint, and it ran past the 30-minute cap cold. Nautilus needed only 7,800 likelihood calls, about 2 s of compute. Inside the fit, critical-curve Hessians take 457 s and JAX tracing about 300 s. The closing result figures did not finish within the cap. Extrapolated, they would take about 3.5 h.
 
-Phase 4b (`draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md`) lists the candidate fixes. The recommended one computes one Hessian per figure in PyAutoGalaxy `LensCalc`. The author chooses the fix.
+Phase 4b (record `complete/2026/12/cluster-critical-curve-speed.md`) listed the candidate fixes. The recommended one computes one Hessian per figure in PyAutoGalaxy `LensCalc`. The author chooses the fix.
 
 ## Answers from the human
 - Q50 (2026-12-10, ruling claimed, shift 2026-12-06-pm): (a) resolved: certified-point-solver is no longer claimed in active.md.

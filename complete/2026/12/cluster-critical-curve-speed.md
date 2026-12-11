@@ -1,3 +1,19 @@
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/843
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/917
+
+Phase 4b of the cluster usability epic. The author chose fix 1 of the 4b draft: compute the lensing Hessian once per critical-curve figure.
+
+- **PyAutoGalaxy #843 (`364e95229`):** the NumPy eigenvalue maps take convergence and shear from one Hessian. A `LensCalc` keeps the last Hessian it computed on an evaluation grid, keyed on the grid's shape, pixel scales, origin and coordinate values. `_caustic_list_from` traces given critical curves to the source plane. The new plot helper `_critical_curves_and_caustics_from` uses one `LensCalc`. JAX paths are unchanged.
+- **PyAutoLens #917 (`5ace3a37d`):** `_compute_critical_curve_lines` uses that helper.
+
+Result: one `subplot_tracer` computes 2 Hessians instead of 11. Simple went from 245 s to 44 s, and Pandora (191 mass profiles) from 2183 s to 264 s. The cluster simulator went from 232 s to 71 s. Every array, curve, caustic, overlay line list and PNG is bit-identical, with 671 checks on Pandora. The cold Pandora tutorial fit now finishes in 1351 s, within the 30-minute cap. Part of that gain is a faster JAX compile (162 s against 324 s in 4a), which this change does not touch. The closing result figures still exceed the cap; seven are extrapolated at about 28 min.
+
+Tests: PyAutoGalaxy 2828 passed and 3 skipped; PyAutoLens 1333 passed and 1 xfailed. Smoke: 5/5 affected workspaces passed on the branch code. There is no public API change. The `pending-release` labels were added after merge because shipping missed them.
+
+Evidence: `Science/scratch/cluster_usability_timing/p4b/`. Next: phase 4c, `draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md`.
+
+## Original prompt
+
 # Make critical-curve figures fast for cluster lenses, then move the cluster run times into autolens_profiling
 
 Type: feature

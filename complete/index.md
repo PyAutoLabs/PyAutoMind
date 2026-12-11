@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2647 records across 12 buckets.
+2648 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -135,6 +135,7 @@ markers; everything below GENERATED is rebuilt.
 - [certified-solver-lattice-small-datasets](2026/12/certified-solver-lattice-small-datasets.md)
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
+- [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
 - [cluster-mass-param-print-draw](2026/12/cluster-mass-param-print-draw.md)
 - [cluster-pandora-image-plane-timing](2026/12/cluster-pandora-image-plane-timing.md)
 - [cluster-pandora-profiling](2026/12/cluster-pandora-profiling.md)
