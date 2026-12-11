@@ -316,3 +316,14 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   (2026-12-08) after filing; the first survey searched Mind, Memory, Cortex
   and GitHub but not the science projects. Findings E1–E7 added; E2 and E3
   propose changes to R5 for the human to confirm at the phase 0 sign-off.
+- 2026-12-11 — Phase 0 design note posted
+  (https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949):
+  decisions D1–D13 with D7b and D11b, a locked API sketch, the test list and
+  eleven numeric checks. AWAITING HUMAN SIGN-OFF on proposals P1–P5 (relocate
+  the mesh once; a linear map on `DatasetModel`; R7's first clause holds only
+  for positive-definite `H_b`; factor-graph lead rule; phases 1b and 2a/2b/2c
+  plus a rectangular-mesh item) and ten parked items. Draft phase 1 and phase
+  2 prompts and the PyAutoReduce manifest follow-up are held in
+  `Science/scratch/joint_inversion_design/` until the sign-off. Finding: only
+  the Delaunay family can be built onto a given mesh today; rectangular
+  meshes ignore it.
