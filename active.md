@@ -303,5 +303,5 @@
 - repos:
   - PyAutoNerves: feature/north-up-import
   - PyAutoArray: feature/north-up-import
-- next: implement phase 1 (Nerves card, Array orientation= import, Header, WCS pixel mapping, tests), then ship_library (Nerves first)
+- next: PAUSED 2026-12-11 night. Code complete, uncommitted in worktree; tests Nerves 390 / Array 2774 pass; smoke 7/7 PASS. Remaining: re-run interrupted Astra review, show scoped Heart RED (PyAutoFit CI) + evidence, get live human ship override, ship_library (Nerves then Array), stop at PR-open. Resume notes: worktree PROGRESS_north_up_import.md.
 - tier: judge — merge mode: human /prm
