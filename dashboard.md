@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 9 |
+| [Autopilot](#autopilot) | 10 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 28 |
 | [In flight](#in-flight) | 18 |
@@ -72,7 +72,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_9 queued · 0 questions_
+_10 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -89,6 +89,7 @@ _9 queued · 0 questions_
 7. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
 8. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 9. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+10. [Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization](draft/feature/autoarray/joint_inversion_epic.md)
 
 **Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
