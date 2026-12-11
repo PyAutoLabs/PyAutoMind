@@ -244,9 +244,12 @@
 ## results-site-prune
 - issue: https://github.com/PyAutoLabs/autolens_assistant/issues/211
 - session: ed8cc979-8b76-42c9-adee-514725ac6fcc
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/212
+- workspace-pr: https://github.com/PyAutoLabs/pyauto_results_site/pull/4
 - repos: autolens_assistant, pyauto_results_site
 - branch: feature/results-site-prune
 - worktree: ~/Code/PyAutoLabs-wt/results-site-prune
 - epic: results-library (follow-up to complete/2026/12/results-site-multilens.md)
-- next: hpc/sync prune on full publish (sync scoped to <project>/site, --max-delete max(100, n/2)), restricted publish keeps copy; tests, docs; witness on both live projects
+- witness: 2026-12-11 met from RAL with the branch hpc/sync (side copies hpc/sync.prune in both projects): named-root publish copied (planted stale page kept); full publishes left each bucket folder equal to its build (389, 5,066), planted pages removed, other project and projects.json untouched
+- next: human /prm autolens_assistant#212 then pyauto_results_site#4; then copy the merged hpc/sync into both projects (replacing hpc/sync, deleting hpc/sync.prune) and close #211
