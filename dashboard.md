@@ -1697,7 +1697,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a></summary>
+<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/741">autolens_workspace#741</a> — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
 Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
@@ -3734,6 +3734,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/hilbert-image-mesh-frame-independent.md`
 - [PyAutoArray#715](https://github.com/PyAutoLabs/PyAutoArray/pull/715) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `complete/2026/12/source-clumps-robust-scale.md`
+- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
 
 **PyAutoFit**
 
@@ -3790,6 +3791,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#822](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822) — `complete/2026/12/power-law-broken-high-ellipticity.md`
 - [PyAutoGalaxy#816](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/816) — `complete/2026/12/profile-identity-py314-union-repr.md`
 - [PyAutoGalaxy#841](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841) — `complete/2026/12/profile-prior-constant-cosmology.md`
+- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
 
 **PyAutoLens**
 
@@ -3805,6 +3807,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#917](https://github.com/PyAutoLabs/PyAutoLens/pull/917) — `complete/2026/12/cluster-critical-curve-speed.md`
 - [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `complete/2026/12/colab-latest-release-branch.md`
 - [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `complete/2026/12/point-fit-caching.md`
+- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
 
 **PyAutoNerves**
 
