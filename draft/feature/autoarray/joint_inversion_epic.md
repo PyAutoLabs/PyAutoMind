@@ -258,4 +258,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 
 - 2026-12-11 — FILED. Survey of prior plans and current code, rules R1–R9
   approved in chat, phase 0 prompt written
-  (`draft/feature/autoarray/joint_inversion_p0_design.md`).
+  (`joint_inversion_p0_design.md`, in `draft/feature/autoarray/` until issued).
+- 2026-12-11 — Phase 0 issued as PyAutoArray#733 (prompt moved to
+  `active/joint_inversion_p0_design.md`). Heart was RED at the door; the human
+  authorized the development override for this design-only phase in chat.

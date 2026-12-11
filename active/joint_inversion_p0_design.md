@@ -22,6 +22,7 @@ Lane: any
 Epic: joint-inversion
 Phase: 0
 Filed: 2026-12-11
+Issued: 2026-12-11
 
 Phase 0 of the `joint-inversion` epic
 (`draft/feature/autoarray/joint_inversion_epic.md`). **Design only: no source,
