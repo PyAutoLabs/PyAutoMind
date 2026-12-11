@@ -224,18 +224,6 @@
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
 
-## maintenance-cap-report
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/854
-- issued: 2026-12-11
-- session: claude-code desktop (Opus 5.5), session id unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/855
-- prompt: active/maintenance_writer_one_task_per_root_cause.md
-- worktree: ~/Code/PyAutoLabs-wt/maintenance-cap-report
-- repos:
-  - PyAutoBrain: feature/maintenance-cap-report
-- notes: slice (b) of the prompt only (read-only cap report in `batch calibrate`); slices (a) known-cause link and (c) noise grouping stay in the prompt.
-
 ## interferometer-adapt-candidates
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/731
 - issued: 2026-12-11

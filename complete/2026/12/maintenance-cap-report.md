@@ -1,3 +1,25 @@
+# maintenance-cap-report — `batch calibrate` reports the caps measured review minutes support
+
+Completed 2026-12-11. PyAutoLabs/PyAutoBrain#855 (merge `3d620e8c8`), issue PyAutoLabs/PyAutoBrain#854.
+
+Slice (b) of `maintenance_writer_one_task_per_root_cause.md` only. Slices (a), the known-cause link, and (c), noise grouping and intermittent keys, are re-filed as `draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md`.
+
+## What shipped
+
+- `batch calibrate` ends with a report-only block. Over the last five reviewed live shifts it prints, per tier, the tasks, PRs, forecast minutes, measured minutes apportioned by the seed forecast, minutes per task, and the cap that the median brief `review-minutes:` would support by measurement and by seed, beside the current cap.
+- `--json` carries it as `cap_report`. No cap, seed or brief changed. Existing output and return code unchanged.
+- 9 tests in `tests/test_batch_cap_report.py`; one paragraph in `agents/conductors/batch/AGENTS.md`.
+
+## Witness, on Mind main 2026-12-11
+
+With 2026-12-10-pm's `review-minutes-actual: 5` recorded (human, the same day), the window is 11-30-pm to 12-10-pm and the budget is 45 minutes. Glance costs 0.79 min/task and supports 56 (seed 22, current 5). Judge costs 2.69 min/task and supports 16 (seed 5, current 3). Changing a cap is the human's dated ruling.
+
+## Loose end
+
+The digests' `review-minutes-forecast` counter runs about double the per-task seed sum on 12-06-pm (52 vs 26) and 12-08-pm (61 vs 31). The report lists the gap; nobody has traced its cause.
+
+## Original prompt
+
 # Maintenance writer: one task per root cause, caps from review-minutes-actual
 
 Type: feature

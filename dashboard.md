@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 9 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 27 |
-| [In flight](#in-flight) | 19 |
+| [In flight](#in-flight) | 18 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 307 |
+| [Backlog](#backlog) | 308 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -100,7 +100,7 @@ _(last shift 2026-12-10-pm — closed, nothing to review · [shift issue #633](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 19
+**Highest priority** (filed as `high`) — showing 12 of 20
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -158,6 +158,14 @@ Use the start-dev skill. draft/feature/autogalaxy/add_a_combined_profile_effecti
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
 ```
@@ -186,14 +194,6 @@ Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visua
 
 ```
 Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
 ```
 
 </details>
@@ -1631,14 +1631,6 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_writer_one_task_per_root_cause.md">Maintenance writer: one task per root cause, caps from review-minutes-actual</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/854">issue #854</a> — issued 2026-12-11 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/855">PyAutoBrain#855</a></summary>
-
-```
-Use the start-dev skill. active/maintenance_writer_one_task_per_root_cause.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -1794,7 +1786,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 235 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 236 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1845,12 +1837,20 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 47</summary>
+<summary><b>feature</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md
 ```
 
 </details>
@@ -3421,7 +3421,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-11 | issued | <a href="active/maintenance_writer_one_task_per_root_cause.md">Maintenance writer: one task per root cause, caps from…</a> |
+| 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
