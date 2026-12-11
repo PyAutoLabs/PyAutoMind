@@ -152,3 +152,9 @@ epic, never picked standalone.
 - ledger: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 - status: SLICED 2026-11-26 by `batch slice` into 2 children (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md, draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md); the parent is unchanged and stays the ledger
 - notes: phases in order: 1 Candidate interferometer S/N adapt images, offline (PyAutoGalaxy) → 2 Interferometer fit arms, prepared not submitted (autolens_workspace)
+
+## joint-inversion
+- title: Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle
+- ledger: draft/feature/autoarray/joint_inversion_epic.md
+- status: FILED 2026-12-11 — rules R1–R9 approved by the human; phase 0 (design note) is the only prompt written.
+- notes: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.

@@ -1,0 +1,261 @@
+# Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
+
+Type: feature
+Target: PyAutoArray
+Repos:
+- PyAutoArray
+- PyAutoGalaxy
+- PyAutoLens
+- PyAutoReduce
+- autolens_workspace
+- autolens_workspace_test
+- autolens_profiling
+- autolens_inference
+- autolens_visualization
+- PyAutoPulse
+- PyAutoInsight
+- PyAutoEyes
+- euclid_strong_lens_modeling_pipeline
+Themes:
+- multi-band
+- pixelization
+- visualization
+- profiling
+Difficulty: too-large
+Autonomy: human-required
+Priority: normal
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
+Consequence: judge
+Review-minutes: 30
+Unattended: needs-slicing
+Lane: any
+Epic: joint-inversion
+Filed: 2026-12-11
+
+## Brief
+
+Today every inversion takes exactly one dataset. Several datasets of one lens
+are fitted as one `AnalysisFactor` each in a `FactorGraphModel`, which sums
+per-factor likelihoods, so there are N source reconstructions and never one.
+The only thing imaging factors can share is the source-plane mesh geometry
+(`AnalysisImaging(shared_preloads=True)`, PyAutoLens#599, July 2026).
+
+This epic adds the joint linear solve, in two forms that one class covers:
+
+- **Same wavelength, several exposures, one source.** The datasets share their
+  linear parameters, so the per-dataset blocks are summed: `F = Σ F_i`,
+  `D = Σ D_i`, one `H`, one solution `s`, one pair of log-determinants. The
+  system stays the size of a single-dataset inversion.
+- **Several wavelengths, one source reconstruction per band, coupled by a
+  colour regularization.** Each band keeps its own parameters, so the blocks
+  sit side by side and the coupling fills the off-diagonal of `H`.
+- **Mixed.** Several exposures per band: sum within a band, couple between
+  bands.
+
+Each new likelihood then takes the full lifecycle: library visualizer,
+`autolens_visualization` and an Eyes review, `autolens_profiling` → Pulse,
+`autolens_inference` → Insight.
+
+The driver is real data: per-exposure HST F814W frames from PyAutoReduce,
+F814W + F160W, and Euclid VIS + NISP.
+
+## What already exists (surveyed 2026-12-11)
+
+Earlier plans:
+
+- **PyAutoLens#14 (2018), "Notes on Modeling Multiple Images of the same
+  Lens".** One source plane per image on one pixelization, block `F_all` and
+  `D_all`, and an `H_all` whose off-diagonal blocks regularize the same source
+  pixel across planes. Asks whether the regularization coefficient can vary
+  with wavelength.
+- **`draft/feature/autoarray/multiwavelength_inversion.md` (2026-04-27,
+  placeholder).** One inversion per dataset, then a class that takes the list
+  and builds a combined `curvature_reg` matrix, with cross-dataset terms added
+  to the regularization; likelihood via an overridden `CombineAnalysis`.
+  **Superseded by this epic** — its core idea (build per dataset, combine
+  afterwards) is kept; its Analysis half is stale because `CombinedAnalysis`
+  no longer exists in PyAutoFit. Retiring that file is the human's call.
+- **PyAutoLens#599 (2026-07-10, shipped).** Shared source-plane Delaunay mesh
+  across exposures; design decision D2 deferred the literal joint solve to a
+  follow-up prompt `multi_joint_stack_inversion`, which was never written.
+  This epic is that follow-up, widened.
+
+Code state (PyAutoArray paths under `autoarray/`):
+
+- `inversion/inversion/factory.py:50` `inversion_from(dataset, linear_obj_list, …)`
+  and `abstract.py:28` take one dataset, one PSF, one noise map.
+- `H` is `block_diag` over linear objects (`abstract.py:338-350`) and the
+  log-det of `H` assumes block-diagonal blocks (`abstract.py:1279-1316`).
+  Each regularization class sees a single linear object
+  (`regularization/abstract.py:218-289`). Nothing couples two mappers.
+- No Fit or Analysis takes a list of datasets. `FactorGraphModel`
+  (`autofit/graphical/declarative/collection.py:462-516`) sums factors and
+  forwards the first non-`None` `shared_state_from`.
+- `PreloadsImaging` carries only the image-plane and source-plane mesh grids;
+  `TracerToInversion` (`autolens/lens/to_inversion.py:327-379`) can build a
+  dataset's mapper onto a mesh it is given.
+- `aa.DatasetModel` gives a per-dataset `grid_offset` (arcsec) and
+  `grid_rotation_angle` (degrees, counter-clockwise about the offset point),
+  applied to the lp, pixelization and blurring grids
+  (`fit/fit_dataset.py:186-212`).
+- PyAutoGalaxy's analyses have no shared-preloads support.
+- The Euclid pipeline fits bands one at a time (the SED chain); nothing is
+  joint.
+
+## Design rules approved by the human (chat, 2026-12-11)
+
+These are settled. Phase 0 works out the detail under them; it does not
+reopen them.
+
+**R1 — Combine after build.** Each dataset's `F_i`, `D_i`, `H_i` is built with
+the existing code and combined afterwards, so the joint inversion is
+independent of the mapping, sparse and numba paths and each dataset uses its
+own fastest route.
+
+**R2 — One class, two operations.** Blocks whose parameters are shared are
+summed; blocks whose parameters differ are placed side by side and may be
+coupled. Same-wavelength, multi-wavelength and mixed fits are the same class
+with different linking.
+
+**R3 — One joint Analysis owns the dataset list.** It takes a `Collection` of
+per-dataset models with shared priors, so the per-band prior idiom of the
+factor graph is kept and no PyAutoFit change is expected. It sits in a
+`FactorGraphModel` as one factor. Carrying a joint solve through
+`shared_state_from` was rejected in #599 D2(c) and stays rejected.
+
+**R4 — Shared preloads.** Inside a joint inversion the `shared_preloads` flag
+has no job: sharing the mesh is a requirement, not an option. What is kept:
+(a) the internal path that builds a mapper onto a given mesh, which the joint
+Analysis reuses; (b) cross-type and datacube factor-graph fits, where a joint
+imaging group may act as the lead factor and export its mesh; (c) the parity
+check in R7. Whether the imaging flag is retired is decided after phase 6.
+
+**R5 — Mesh alignment.** The mesh is never transformed. Every dataset is
+brought into one reference frame in the image plane, and the mesh is a
+function of the lens model and the reference dataset only.
+
+1. One reference dataset defines the frame; its offset and rotation are zero
+   by construction and the lens model's centres are defined in that frame.
+2. One mass model traces every dataset (lensing is achromatic). Per-dataset
+   freedom is limited to light, regularization and the dataset transform; the
+   joint Analysis refuses anything else.
+3. Alignment is `aa.DatasetModel` per dataset. Data, noise map and PSF stay in
+   native pixels; nothing is resampled.
+4. Offsets are fixed by default from PyAutoReduce `target_pixel` differences,
+   optionally free with Gaussian priors at the registration residual. Rotation
+   comes from the WCS roll and stays fixed.
+5. The joint inversion checks that every mapper points at the same mesh object
+   before it sums or couples, and raises otherwise.
+6. A convention witness: one source simulated into two datasets with a known
+   shift and roll. The correct transform must recover the unshifted evidence;
+   a flipped rotation sign must visibly fail.
+
+**R6 — Structure-aware solve.** The joint inversion never builds a big matrix
+by default. Each set of linked parameters is a block; an edge joins two blocks
+only where a colour regularization couples them; the connected groups are
+independent systems and the evidence is the sum over groups.
+
+| Situation | Built | Solved |
+|---|---|---|
+| Same wavelength, N exposures | `F = Σ F_i`, `D = Σ D_i`, one `H`; no stacking | one system of the usual size |
+| Several bands, no colour regularization | per-band blocks only | N independent systems, batched on GPU when block sizes match |
+| Several bands, colour regularization | per-band blocks plus the coupling | one coupled system per connected group |
+| Partly coupled | per group | one solve per group |
+
+`F` stays block-diagonal across bands; only `H` gains off-diagonal blocks, and
+for a same-pixel penalty those are diagonal. Coupling only adjacent bands
+gives a block-tridiagonal system whose cost grows linearly with the number of
+bands. Three routes ship first (summed, independent, dense coupled); the
+block-tridiagonal route is added when profiling shows the dense solve is the
+bottleneck, and the result is written up as setup guidance the assistant can
+apply.
+
+The route is fixed by the model, not by parameter values: whether a colour
+regularization object is present decides it when the Analysis is built, so
+JAX sees fixed shapes and a coefficient sampling near zero never switches
+route mid-fit.
+
+**R7 — Every route gives the same evidence.** The dense coupled route at zero
+coupling must match the independent route, the block route must match the
+dense one, and the zero-coupling joint fit must reproduce today's
+`shared_preloads` factor-graph likelihood to machine precision.
+
+**R8 — Visualization and Eyes are explicit.** New library figures (the joint
+source beside per-exposure residuals; per-band reconstructions on the common
+mesh, colour-ratio maps and an RGB composite; every dataset's footprint drawn
+in the reference frame), one `autolens_visualization` folder per new
+likelihood, and a human Eyes review that gates each likelihood before its
+profiling and inference campaigns. Fit-type cues go in legends only.
+
+**R9 — Order and scope.** Same wavelength first. PyAutoGalaxy parity is in
+scope from the start. Cross-channel regularization for interferometer
+datacubes uses the same machinery and is out of scope.
+
+## Open for phase 0
+
+Recommendations are the session's; the human decides.
+
+- **Colour regularizer form.** A plain difference between bands penalises
+  colour. Recommended: a scaled difference with one free flux scale per band.
+  Alternative: a small set of SED templates (a different model class).
+- **Mesh adapt image in the multi-wavelength case.** A mesh adapted to one
+  band can under-resolve the source in another; a combined adapt image may be
+  needed. Masks should cover the same sky footprint in the reference frame.
+- **Registration inputs.** Whether the PyAutoReduce manifest records each
+  frame's roll relative to the reference, and whether a rigid offset plus roll
+  is accurate enough across a cutout or residual distortion matters at the
+  0.1 pixel level.
+- **Positive-only solver on a coupled system.** No block shortcut is known;
+  this is expected to be the expensive case and needs measuring early.
+- Naming, the linking API, the joint Fit / Analysis / Result shape, which
+  adapt image defines `H` in the summed case, and the lifecycle vocabulary
+  (likelihood family names, reference instrument, Pulse and Insight entries).
+
+## Phases
+
+One at a time, library first, one issue per repo per phase. Only the current
+phase has a prompt; each later prompt is written when its predecessor nears
+shipping.
+
+| Phase | Work | Repos | Witness | Size |
+|---|---|---|---|---|
+| 0 | Design note: maths, API, naming, the open questions above | none (design only) | a decision with rationale for every phase-0 question posted on the issue, human sign-off, phase 1 and 2 prompts written | small, human-heavy |
+| 1 | Joint inversion: summed case, solve planner with the summed and independent routes | PyAutoArray | N = 1 equals the existing inversion to machine precision; N summed exposures equal one inversion on the stacked mapping matrix; independent route equals the sum of single evidences | medium |
+| 2 | Joint Fit, Analysis, Result and visualizer; R5 enforcement; JAX | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | numpy + JAX parity script in smoke; the R5.6 shift-and-roll witness; mismatched meshes raise | large |
+| 3 | `same_wavelength` examples; simulators with dithers and roll | autolens_workspace | examples run in smoke and reconstruct one source | medium |
+| 4 | Lifecycle, same wavelength: 4a figures + Eyes review, 4b profiling → Pulse, 4c inference → Insight | autolens_visualization, PyAutoEyes, autolens_profiling, PyAutoPulse, autolens_inference, PyAutoInsight | Eyes review passed by the human; coverage cells filled; a Pulse designation; an Insight validation record | medium to large, compute |
+| 5 | Cross-dataset regularization, dense coupled route, general log-determinant | PyAutoArray | R7 in full | medium to large |
+| 6 | Multi-wavelength wiring, per-band parameters, colour figures | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | parity script; zero-coupling fit equals the `shared_preloads` factor graph | large |
+| 7 | `wavelength_dependence` examples and SLaM | autolens_workspace | examples run in smoke | medium |
+| 8 | Lifecycle, multi-wavelength and mixed: 8a figures + Eyes review, 8b profiling (decides the block-tridiagonal route), 8c inference | as phase 4 | as phase 4, per likelihood | medium to large, compute |
+| 9 | Real data: F814W frames, F814W + F160W, Euclid VIS + NISP | Cortex science projects, euclid_strong_lens_modeling_pipeline | recorded in Cortex, not here | separate |
+
+Phases 0 to 4 are a self-contained first deliverable with no new science.
+
+## Risks
+
+- JAX compile time grows with the number of datasets (already seen in the
+  multi-band factor graph).
+- The positive-only solve on a coupled multi-wavelength system.
+- Sign and y-flip errors in the rotation convention (R5.6 exists for this).
+- Scope: each new likelihood multiplies by mesh type and by setup (JAX GPU
+  dense, numba CPU sparse); phase 0 fixes one reference instrument and the
+  mesh types covered first.
+
+## Original request (verbatim)
+
+> have we planned any multi-image or multi wavelength fitting tasks for PyAutoLens? I know we are thinking about it a lot now with the Euclid, F814W and F160W reductons but I want to fully flesh out how we are going to implement it in PyAutoArray including multi image (same wavelength) and multi wavelenght with unified regularizaiton. In the past I had a note on how to do this... I think it was about extending Inversion with a parent class InversionMulti or something, look to see if I have a plan but we'll reformulate anyway. Note that this is gonna be a big task, first getting multi image stuff in source (decide if it extends Inversion with its own Analysis objects) or if we can build it into the Analysis classes. There is both multi images same wavelength (one soruce plane multi images, but it gets complicated if they have the same PSF or not) but also multi wavelength stuf which could be multiple source planes with regularization across colors. This is gonna make there multiple new likelihood functions, which each need their own autolens_visualization, autolens_profiling and scale up to need their own Pulse, Insight entries. First work out what we have planned and size up the task.
+
+> Is there still a need or point in the shared preload thing if we start putting images in the same Inversion? We still need to have a clear strategy for ensuing all sources use the same mesh with the right rotation and alignment. The rest of the plan looks good
+
+> A PyAutoEyes and vosualization aspect if not in the plan is worthwhile
+
+> The code needs to be clever in understand if there is color reguliarzation to build big matrices and if not to do it the quicker more efficient way including what systems to solve e.g. one big one or smaller ones indepedently
+
+> I approve build the epic plan and well then have opus work on it
+
+## Log
+
+- 2026-12-11 — FILED. Survey of prior plans and current code, rules R1–R9
+  approved in chat, phase 0 prompt written
+  (`draft/feature/autoarray/joint_inversion_p0_design.md`).

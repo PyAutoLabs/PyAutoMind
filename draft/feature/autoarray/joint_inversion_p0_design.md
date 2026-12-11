@@ -1,0 +1,129 @@
+# Joint inversion phase 0 — design note: maths, API and alignment for joint multi-dataset inversions
+
+Type: feature
+Target: PyAutoArray
+Repos:
+- PyAutoArray
+- PyAutoGalaxy
+- PyAutoLens
+- PyAutoReduce
+Themes:
+- multi-band
+- pixelization
+Difficulty: medium
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: a design note posted on this phase's issue gives a decision with rationale for every question Q1–Q12 below, the human signs it off, and the phase 1 and phase 2 prompts are written into Mind with the locked decisions.
+Review-minutes: 30
+Unattended: ready
+Lane: any
+Epic: joint-inversion
+Phase: 0
+Filed: 2026-12-11
+
+Phase 0 of the `joint-inversion` epic
+(`draft/feature/autoarray/joint_inversion_epic.md`). **Design only: no source,
+workspace or test edits.** The deliverable is a design note posted as a
+comment on this phase's issue, in the style of the PyAutoLens#599 note
+(options weighed, one decision and its rationale per question, a locked API
+sketch), followed by the phase 1 and phase 2 prompts.
+
+Read the epic ledger first. Its rules R1–R9 were approved by the human on
+2026-12-11 and are not reopened here; this phase works out the detail under
+them. Read @PyAutoArray `autoarray/inversion/`, `autoarray/preloads/`,
+`autoarray/dataset/dataset_model.py` and `autoarray/fit/fit_dataset.py`,
+@PyAutoLens `autolens/lens/to_inversion.py` and
+`autolens/imaging/model/analysis.py`, and @PyAutoGalaxy
+`autogalaxy/galaxy/to_inversion.py`. Follow the lensing plan gate
+(`lens/autolens_assistant/AGENTS.md`, then only the relevant `skills/` and
+`wiki/core/` pages) before locking the source-reconstruction design.
+
+## Questions to resolve
+
+**Q1 — The joint inversion class.** Name and module. How the linking is
+declared: which linear objects across datasets share parameters (summed) and
+which are coupled. How per-dataset inversions are built and handed in (R1),
+and how the joint object exposes `reconstruction`, the per-dataset mapped
+reconstructed data, `regularization_term` and both log-determinant terms so
+`fit_util.log_evidence_from` still assembles the evidence.
+
+**Q2 — Linear light profiles.** In the summed case lens-light and source
+intensities at one wavelength are shared across exposures as well as mapper
+pixels. Confirm the linking covers every linear object, and say what happens
+when exposures have different linear-object lists.
+
+**Q3 — Joint Fit, Analysis and Result (R3).** Class names in PyAutoGalaxy and
+PyAutoLens. The shape of the `Collection` of per-dataset models and how
+shared priors are declared. Where per-dataset parameters live (`DatasetModel`,
+regularization coefficient, lens light). How the Analysis enforces one mass
+model (R5.2). What `Result` returns per dataset and for the joint source. How
+it sits as one factor in a `FactorGraphModel`, and how it exports its mesh
+through `shared_state_from` to imaging-plus-interferometer factors (R4b).
+
+**Q4 — Colour regularizer form.** Decide between a scaled difference with one
+free flux scale per band (recommended in the ledger) and SED templates. Give
+the matrix: where the scale enters, that `H` stays positive-definite, and how
+the regularization interface changes now that a regularization must see more
+than one linear object. Per-band regularization coefficients alongside the
+coupling coefficient.
+
+**Q5 — Solve planner (R6).** How connected groups are found from the model.
+The three first routes (summed, independent, dense coupled) and the interface
+that lets a block-tridiagonal route be added later. Batched independent solves
+when block sizes differ between bands. The static-structure rule under JAX:
+show that the route is chosen before the jitted region. State the general
+log-determinant of a non-block-diagonal `H`.
+
+**Q6 — Positive-only solver.** How each route calls the positive-only solver,
+and a measurement plan for its cost on a coupled system (sizes: 2, 4 and 9
+bands at about 1250 source pixels).
+
+**Q7 — Mesh reference frame (R5).** Which dataset is the reference and how the
+user states it. Which adapt image builds the mesh in the multi-wavelength case
+(reference band only, or a combination). Confirm every mesh type covered
+(Delaunay, rectangular, adaptive rectangular) is a function of the lens model
+and the reference dataset only, including source-plane extent and border
+relocation. Mask footprint across datasets.
+
+**Q8 — Registration inputs and conventions.** Check whether the PyAutoReduce
+frame manifest records each frame's roll relative to the reference or only
+`target_pixel`; if it does not, write a small PyAutoReduce prompt. Check
+whether a rigid offset plus roll is accurate enough across a cutout. Pin the
+`DatasetModel` sign, order and rotation-centre conventions against a WCS, and
+specify the R5.6 witness and the simulator support it needs.
+
+**Q9 — Regularization and adapt images in the summed case.** With one `H` for
+N exposures, which adapt image and which regularization instance define it
+(#599 excluded `H` from sharing because adaptive regularization is
+data-dependent).
+
+**Q10 — Compatibility.** Each dataset keeps its own PSF, noise map,
+over-sampling and sparse operator. Confirm R1 holds on the mapping, sparse and
+numba paths, and name anything that hard-assumes one dataset downstream of the
+inversion (plotters, aggregator, `Result`, adapt-image handling between SLaM
+stages).
+
+**Q11 — Visualization and Eyes (R8).** The figure list for the same-wavelength
+and multi-wavelength likelihoods, the visualizer's output layout, the
+`autolens_visualization` folders and `viz_manifest.yaml` entries, and where
+the Eyes review gate sits in phases 4 and 8.
+
+**Q12 — Lifecycle vocabulary.** Likelihood family and model names for the
+profiling registry, the reference instrument, the mesh types and setups
+covered first, and the Pulse and Insight entries each new likelihood needs.
+
+## Deliverable
+
+1. The design note as a comment on this phase's issue: decisions D1–D12 with
+   rationale, the locked API sketch, the test list behind each phase witness.
+2. The phase 1 prompt (PyAutoArray) and phase 2 prompt (PyAutoGalaxy,
+   PyAutoLens, autolens_workspace_test) written into Mind as epic members,
+   carrying the locked decisions.
+3. Any follow-up prompt the questions turn up (for example PyAutoReduce roll
+   in the manifest).
+4. A `Log` entry in the epic ledger.
+
+Questions the worker cannot settle from the code or the ledger are parked for
+the human, not guessed.

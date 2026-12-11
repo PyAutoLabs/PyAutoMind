@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 9 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 27 |
+| [Epics](#epics) | 28 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1464,6 +1464,27 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 1 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — FILED 2026-12-11 — rules R1–R9 approved by the human; phase 0 (design note) is the only prompt written.</summary>
+
+```
+Continue the 'Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle' epic. Its canonical state lives in draft/feature/autoarray/joint_inversion_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_p0_design.md">Joint inversion phase 0 — design note: maths, API and alignment…</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_p0_design.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1781,7 +1802,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 238 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1832,7 +1853,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 48</summary>
+<summary><b>feature</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2094,6 +2115,14 @@ Use the start-dev skill. draft/feature/autolens_workspace/workspace_examples_sim
 
 ```
 Use the start-dev skill. draft/feature/workspaces/restore_multiple_sources_lensing_of_lens.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_epic.md">Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization</a> — autoarray · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_epic.md
 ```
 
 </details>
@@ -3521,12 +3550,13 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-126 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+127 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
 
 - `draft/feature/autoarray/adapt_linear_default_flip.md`
+- `draft/feature/autoarray/joint_inversion_epic.md`
 - `draft/feature/autoarray/rectangular_multi_submesh.md`
 - `draft/feature/autofit/model_figures_epic.md`
 - `draft/feature/autofit/nautilus_parent_cpu_slowdown.md`
@@ -3565,8 +3595,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md`
 - `draft/bug/autoarray/rectangular_adaptive_zeroed_ring_guard_row_mismatch.md`
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
-- `draft/bug/autoarray/sub_slim_indexes_for_pix_index_padding.md`
-- _… and 86 more_
+- _… and 87 more_
 
 </details>
 
