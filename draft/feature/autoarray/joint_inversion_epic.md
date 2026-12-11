@@ -355,9 +355,9 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 
 - 2026-12-11 — FILED. Survey of prior plans and current code, rules R1–R9
   approved in chat, phase 0 prompt written
-  (`joint_inversion_p0_design.md`, in `draft/feature/autoarray/` until issued).
+  (now recorded in `complete/2026/12/joint-inversion-p0-design.md`).
 - 2026-12-11 — Phase 0 issued as PyAutoArray#733 (prompt moved to
-  `active/joint_inversion_p0_design.md`). Heart was RED at the door; the human
+  its `active/` slot; record: `complete/2026/12/joint-inversion-p0-design.md`). Heart was RED at the door; the human
   authorized the development override for this design-only phase in chat.
 - 2026-12-11 — Found the live `euclid_detailed` exposure-level plan
   (2026-12-08) after filing; the first survey searched Mind, Memory, Cortex
@@ -383,5 +383,8 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `…/workspaces/joint_inversion_p2c_workspace_test.md`,
   `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
   `…/autoarray/joint_inversion_combined_adapt_image.md` (8d). Phase 0's
-  witness is met; its issue (PyAutoArray#733) and Mind task wait for the
-  human's close-out. NEXT: `/start_dev` phase 1.
+  witness is met. NEXT: `/start_dev` phase 1.
+- 2026-12-11 — PHASE 0 CLOSED on the human's command in chat: PyAutoArray#733
+  closed, record `complete/2026/12/joint-inversion-p0-design.md`. The epic
+  ledger is queued in `queue.md` at the human's request, so a shift takes
+  phase 1 next.

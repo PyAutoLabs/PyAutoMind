@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2652 records across 12 buckets.
+2653 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -163,6 +163,7 @@ markers; everything below GENERATED is rebuilt.
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
+- [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
