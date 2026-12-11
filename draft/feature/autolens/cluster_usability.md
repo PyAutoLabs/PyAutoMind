@@ -4,7 +4,7 @@ Type: feature
 Target: PyAutoLens
 Epic: cluster-usability
 Priority: high
-Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Pandora CPU profiling complete (autolens_profiling#550, #552). Phase 4a timings in autolens_workspace_developer#149 and phase 4b one-Hessian fix in PyAutoGalaxy#843 + PyAutoLens#917, all awaiting merge. Next: phase 4c (run times into autolens_profiling and Pulse, after the 4b merges) or MACS J0416 profiling.
+Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Pandora CPU profiling complete (autolens_profiling#550, #552). Phase 4a timings merged 2026-12-11 (autolens_workspace_developer#149, record `complete/2026/12/cluster-tutorial-timing.md`); phase 4b one-Hessian fix merged 2026-12-11 (PyAutoGalaxy#843, PyAutoLens#917, record `complete/2026/12/cluster-critical-curve-speed.md`), pending release. Next: phase 4c (`draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md`) or MACS J0416 profiling.
 Consequence: judge
 
 Prioritise this work ahead of the [cluster strong-lensing science epic](source_cluster_arc.md). The goal is to make today's cluster modelling usable at three scales. A reader should be able to see the constraints, identify which multiple-image family fits poorly, and follow that family into a diagnostic figure. The same examples should tell developers how runtime and inference behave as the science case gets harder. New lensing methods belong in the science epic.
@@ -108,7 +108,7 @@ Phase 3.6 ([autolens_profiling #552](https://github.com/PyAutoLabs/autolens_prof
 
 ## Slow-path timings (phase 4a, 2026-12-10)
 
-[autolens_workspace_developer #149](https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149) (issue #148) times both cluster scripts stage by stage on the laptop CPU with JAX FP64. Its harness runs each script unmodified, and the tables are in `cluster_tutorial_timing/README.md`. Both scripts are slow because of critical-curve figures, not modelling.
+[autolens_workspace_developer #149](https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149) (issue #148, merged 2026-12-11, record `complete/2026/12/cluster-tutorial-timing.md`) times both cluster scripts stage by stage on the laptop CPU with JAX FP64. Its harness runs each script unmodified, and the tables are in `cluster_tutorial_timing/README.md`. Both scripts are slow because of critical-curve figures, not modelling.
 
 - **`simulator.py` (Simple):** the run takes 179.7 s with a warm compilation cache. Its `figures` stage takes about 80%, almost all in `aplt.subplot_tracer`. Each tangential and radial eigenvalue map recomputes the full Hessian. That makes 11 adaptive finite-difference Hessians per figure, each on a 10⁶-point evaluation grid. The JAX solver compiles in 9.4 s, and a warm solve takes 18 to 21 ms.
 - **`start_here.py` (Pandora):** the download, loads and first figure take under 5 s, and `ModelPlotter` about 40 s. The fit took 1,089 s when resumed from a converged checkpoint, and it ran past the 30-minute cap cold. Nautilus needed only 7,800 likelihood calls, about 2 s of compute. Inside the fit, critical-curve Hessians take 457 s and JAX tracing about 300 s. The closing result figures did not finish within the cap. Extrapolated, they would take about 3.5 h.

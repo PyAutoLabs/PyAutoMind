@@ -20,7 +20,6 @@
   - autolens_workspace_developer: feature/pyautolens-ii-case-studies
 - prompt: active/pyautolens_ii_case_studies.md
 - coordination: human approved PyAutoLens/paper_jax/paper.md-only edits alongside magnification-maps-wiring; no library code changes
-- conflict-override: cluster-tutorial-timing shares autolens_workspace_developer (human approved 2026-12-10); it only adds cluster_tutorial_timing/, disjoint from this task's files
 - next: validate JWST PSF/noise and export calibrated ALMA visibilities, then joint gradient check and bounded pilots
 - tier: judge — merge mode: human /prm
 
@@ -168,21 +167,6 @@
 - coordination: autolens_inference shared with multi-galaxy-hard-pixelized and nautilus-ring-latent-placement by human override 2026-12-09 (was queued in planned.md); pixelized also rewrites build_model_realistic, second to merge rebases
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm (effective level supervised)
-
-## cluster-tutorial-timing
-- issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/148
-- issued: 2026-12-10
-- session: Claude Code desktop (Opus 5.5)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-tutorial-timing
-- repos:
-  - autolens_workspace_developer: feature/cluster-tutorial-timing
-- prompt: active/cluster_usability_p4a_slow_path_timings.md
-- coordination: shares autolens_workspace_developer with pyautolens-ii-case-studies (#147), human approved 2026-12-10; disjoint files (new cluster_tutorial_timing/ only)
-- epic: cluster-usability (phase 4a)
-- next: human /prm on autolens_workspace_developer#149; then pick the 4b fix (draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md)
-- tier: judge — merge mode: human /prm
 
 ## fixed-stage-problems-2b
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83

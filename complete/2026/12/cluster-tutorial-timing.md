@@ -1,3 +1,14 @@
+Phase 4a of the cluster usability epic. It is measurement only, merged in autolens_workspace_developer#149 (`b4ceb1c45`).
+
+`cluster_tutorial_timing/time_cluster_scripts.py` runs `autolens_workspace/scripts/cluster/start_here.py` (Pandora) and `simulator.py` (Simple) unmodified, from a temporary workspace copy. It wraps library entry points to time each stage. The README holds the tables, environment record, cProfile evidence and limits. Laptop CPU, JAX FP64, i9-10885H; library mains PyAutoFit `0c52ec052`, PyAutoArray `8d0e5bf1`, PyAutoGalaxy `51a700fd`, PyAutoLens `2265c25c5`; workspace `034728ff`.
+
+- **`simulator.py`:** 179.7 s cached. The `figures` stage was about 80% of it, almost all critical-curve overlays. Each figure computed 11 adaptive finite-difference Hessians on a 10⁶-point evaluation grid. The JAX solver compiles in 9.4 s; a warm solve takes 18 to 21 ms.
+- **`start_here.py`:** everything before the fit took under 5 s except `ModelPlotter` (about 40 s). The fit took 1089 s when resumed from a converged checkpoint; cold, it ran past the 30-minute cap. The likelihood was only about 2 s of that. The rest was critical-curve Hessians (457 s) and JAX tracing (about 300 s). The closing result figures were extrapolated at about 3.5 h.
+
+The `pyautolens-ii-case-studies` claim on autolens_workspace_developer was shared by human override on 2026-12-10, with disjoint files. Phase 4b (record `complete/2026/12/cluster-critical-curve-speed.md`) fixed the Hessian repetition. Phase 4c (`draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md`) moves the run times into autolens_profiling and Pulse.
+
+## Original prompt
+
 # Time the cluster tutorial and simulator stage by stage, and name the bottleneck
 
 Type: research
