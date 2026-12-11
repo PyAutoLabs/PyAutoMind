@@ -1,3 +1,21 @@
+Results-library phase 5c, the epic's witness. A read-only census of the DR1 v5 500-lens sample on RAL, using the released PyAutoFit and PyAutoNerves 2026.11.12.1. Accepted by the human on 2026-12-11.
+
+**Outcome.** RAL job 421681 completed in 2 min 20 s on 2026-12-10. The results library reproduces the DR1 v5 catalogue exactly from the raw output tree:
+- **Sample:** 1,500 of 1,500 expected results done (500 tiles × vis_lp, vis_pix, SED-vis), and every required product is present.
+- **Exclusions:** all 62 DR1 exclusions are reproduced (0 of 186 done), each with a library reason: vis_lp interrupted 52, never started 7, missing 3.
+- **Package:** `af.export.verify` passes (17,952 members, 1,268,750 table rows), and the members are identical to the DR1 release package.
+- **Ledger:** the Cortex `euclid_dr1` library line landed (e4c3746, index 7242982c39e3).
+
+Evidence, with a README, is in `Science/scratch/results_library_p5c_census/`. The Cortex issue is PyAutoCortex#111.
+
+**Why earlier jobs failed.** Job 415560 had a bundle without `census.py`. Job 421193 failed because RAL compute nodes have no `tar`. Both had also unpacked on NFS, because `$TMPDIR` is `/mnt/ral/jnightin/tmp`. `census.sbatch.20261210` unpacks with the venv's Python into the node's own `/tmp`.
+
+**Open, minor.** The excluded62 check reports "unexpected 1,000". These are the sample's own completed results, but the count is 1,000 rather than 1,500, perhaps because `output_sed/` is not matched. It is unconfirmed and changes no verdict.
+
+No repo code changed.
+
+## Original prompt
+
 # Results library 5c — read-only census of the DR1 v5 500-lens sample on RAL (the epic's witness)
 
 Type: feature

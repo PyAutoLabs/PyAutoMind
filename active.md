@@ -138,19 +138,6 @@
 - next: on "yes", branch feature/adopt-setup-flag from origin/main in a separate worktree (the human's checkout is dirty) and follow the issue plan; PR for /prm
 - tier: judge — merge mode: human /prm
 
-## results-library-p5c-dr1-census
-- issue: https://github.com/PyAutoLabs/PyAutoCortex/issues/111
-- issued: 2026-12-06
-- session: shift worker 2026-12-08-pm (73d294a3-d3d3-4800-b8f6-dde9b0058bbb)
-- status: awaiting-job
-- prompt: active/results_library_p5c_dr1_census.md
-- epic: results-library (phase 5c)
-- note: Q49 (b) acted on in shift 2026-12-08-pm. 415560 died because the bundle lacked census.py (exit 2 masked by the trailing rm). Hardened census.sbatch.20261206 submitted via euclid_dr1 hpc/sync submit as RAL job 421193 (ral, 2 CPU, 24 h; PENDING; test-only start estimate ~2026-12-15). Logged as a Cortex euclid_dr1 note (a retired ledger lists no runs). No repo code change. https://github.com/PyAutoLabs/PyAutoCortex/issues/111#issuecomment-7519474255
-- note2: 2026-12-10 421193 FAILED in 1 s (exit 127: compute nodes have no `tar`); 415560 had died on a bundle without census.py. Both unpacked on NFS ($TMPDIR=/mnt/ral/jnightin/tmp). census.sbatch.20261210 unpacks with the venv Python into node-local /tmp; resubmitted via euclid_dr1 hpc/sync submit as RAL job 421681 (ral, 2 CPU, 24 h), RUNNING on compute-10-4 from 17:12Z: imports ok, 562 tiles resolved, 1,559 index roots. README_2026-12-10.md in Science/scratch/results_library_p5c_census/
-- result: 2026-12-11 RAL 421681 COMPLETED in 2 min 20 s (exit 0). Sample 1,500/1,500 done, all products present; 62/62 exclusions reproduced (0/186 done; vis_lp 52 interrupted, 7 never started, 3 missing); af.export.verify OK; member parity with the DR1 package IDENTICAL (17,952). Cortex euclid_dr1 library line landed (e4c3746, index 7242982c39e3). README: Science/scratch/results_library_p5c_census/README.md. One open count: the excluded62 check reports "unexpected 1,000" (sample results seen from that check; 1,000 not 1,500, likely output_sed/ skipped — unconfirmed)
-- next: human judges (Consequence: judge); then lifecycle close and epic line
-- tier: supervised — merge mode: human /prm
-
 ## rectangular-fit-arms
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
 - issued: 2026-12-08
