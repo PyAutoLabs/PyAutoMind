@@ -1673,7 +1673,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/hilbert_snr_repin.md">---</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace_test/issues/144">issue #144</a> — issued 2026-12-11 — workspace-dev</summary>
+<details><summary>📋 <a href="active/hilbert_snr_repin.md">---</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace_test/issues/144">issue #144</a> — issued 2026-12-11 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/hilbert_snr_repin.md
