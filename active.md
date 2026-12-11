@@ -188,14 +188,17 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/842
 - issued: 2026-12-10
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- prs:
+  - https://github.com/PyAutoLabs/PyAutoGalaxy/pull/843
+  - https://github.com/PyAutoLabs/PyAutoLens/pull/917 (after #843)
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-critical-curve-speed
 - repos:
   - PyAutoGalaxy: feature/cluster-critical-curve-speed
   - PyAutoLens: feature/cluster-critical-curve-speed
 - prompt: active/cluster_usability_p4b_critical_curve_speed.md
 - epic: cluster-usability (phase 4b; human chose fix 1, one Hessian per figure, 2026-12-10)
-- next: reference outputs, LensCalc Hessian reuse + combined plot helper, bit-identity check, re-time with the 4a harness; then ship_library; file 4c (autolens_profiling + Pulse)
+- next: human /prm (PyAutoGalaxy#843 first, then PyAutoLens#917); no workspace impact; phase 4c draft filed (draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md)
 - tier: judge — merge mode: human /prm
 
 ## fixed-stage-problems-2b

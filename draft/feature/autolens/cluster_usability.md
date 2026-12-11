@@ -4,7 +4,7 @@ Type: feature
 Target: PyAutoLens
 Epic: cluster-usability
 Priority: high
-Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 (autolens_profiling#537). Phase 3.2 is superseded by the `CertifiedPointSolver`. Pandora CPU profiling is complete (autolens_profiling#550, #552, merged 2026-12-09). Phase 4a timings are in [autolens_workspace_developer #149](https://github.com/PyAutoLabs/autolens_workspace_developer/pull/149) (awaiting merge): both cluster scripts are slow because of critical-curve figures. Next: phase 4b (`draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md`, the human picks the fix) or MACS J0416 profiling.
+Status: Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Pandora CPU profiling complete (autolens_profiling#550, #552). Phase 4a timings in autolens_workspace_developer#149 and phase 4b one-Hessian fix in PyAutoGalaxy#843 + PyAutoLens#917, all awaiting merge. Next: phase 4c (run times into autolens_profiling and Pulse, after the 4b merges) or MACS J0416 profiling.
 Consequence: judge
 
 Prioritise this work ahead of the [cluster strong-lensing science epic](source_cluster_arc.md). The goal is to make today's cluster modelling usable at three scales. A reader should be able to see the constraints, identify which multiple-image family fits poorly, and follow that family into a diagnostic figure. The same examples should tell developers how runtime and inference behave as the science case gets harder. New lensing methods belong in the science epic.
@@ -120,3 +120,11 @@ Phase 4b (`draft/feature/autolens/cluster_usability_p4b_critical_curve_speed.md`
 - Q32 (2026-12-10, ruling unattended, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
 - Q33 (2026-12-10, ruling human-required, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
 - Q34 (2026-12-10, ruling no-lane, shift 2026-11-26-pm): (b) keep for an attended session: cluster_usability is the epic ledger; its phases come in through the epic (phase 4b waits on the human's critical-curve fix choice).
+
+## One Hessian per figure (phase 4b, 2026-12-11)
+
+The author chose fix 1 of the 4b draft. [PyAutoGalaxy #843](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/843) changes the NumPy eigenvalue maps to take convergence and shear from a single Hessian. A `LensCalc` also keeps the last Hessian it computed on an evaluation grid. The new plot helper finds the critical curves and caustics from one `LensCalc`. [PyAutoLens #917](https://github.com/PyAutoLabs/PyAutoLens/pull/917) points the overlay at that helper. JAX paths are unchanged.
+
+One `subplot_tracer` now computes 2 Hessians instead of 11. Simple's figure went from 245 s to 44 s and Pandora's from 2183 s to 264 s, and every array, curve, caustic and PNG is bit-identical (671 checks on Pandora). The cluster simulator went from 232 s to 71 s with byte-identical outputs.
+
+The cold Pandora tutorial fit now finishes in 1351 s, within the 30-minute cap. Part of that gain is a faster JAX compile, 162 s against 324 s in 4a, which 4b does not touch. The closing result figures still did not finish within the cap; seven are extrapolated at about 28 min, against 3.5 h before. Evidence: `Science/scratch/cluster_usability_timing/p4b/`. Phase 4c (`draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md`) moves the run times into autolens_profiling and Pulse.
