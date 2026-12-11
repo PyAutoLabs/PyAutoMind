@@ -120,7 +120,7 @@
 - issued: 2026-12-03
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: library-shipped, workspace-pending
+- status: workspace-dev
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/734, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845, https://github.com/PyAutoLabs/PyAutoLens/pull/918
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
 - coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
@@ -129,8 +129,8 @@
   - PyAutoArray: feature/interferometer-dirty-map-noise
   - PyAutoGalaxy: feature/interferometer-dirty-map-noise
   - PyAutoLens: feature/interferometer-dirty-map-noise
-  - autolens_workspace (workspace phase, after the library)
-- next: library MERGED 2026-12-11 (PyAutoArray#734 5cc88cfc, PyAutoGalaxy#845 b2eaddda, PyAutoLens#918) via /prm (human merge command; Heart RED dev override); pending-release. Workspace phase next: /start_workspace autolens_workspace interferometer scripts (drop S/N 3 clip, AdaptImages.from_result + HilbertSNR); after release SLACS/BELLS refits
+  - autolens_workspace: feature/interferometer-dirty-map-noise
+- next: workspace-dev 2026-12-11 — library MERGED (PyAutoArray#734, PyAutoGalaxy#845, PyAutoLens#918); autolens_workspace interferometer scripts: drop dirty-beam S/N clip, use the (Rpeak) S/N adapt map with the same S/N 3 cap as the imaging SLaM scripts; interferometer delaunay.py mirrors imaging delaunay.py HilbertSNR section; then /ship_workspace; after release SLACS/BELLS refits
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
