@@ -252,6 +252,7 @@
 - issued: 2026-12-11
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
+- session: Claude Code desktop (Code tab); session ID unavailable
 - status: library-dev
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
 - coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
