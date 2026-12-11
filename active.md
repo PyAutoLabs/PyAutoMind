@@ -119,15 +119,14 @@
 - issued: 2026-12-03
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: library-dev
-- worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
+- status: filed
 - prompt: active/interferometer_dirty_maps_noise_units.md
 - repos:
-  - PyAutoArray (feature/interferometer-dirty-map-noise; primary)
-  - PyAutoGalaxy (feature/interferometer-dirty-map-noise)
-  - PyAutoLens (feature/interferometer-dirty-map-noise)
+  - PyAutoArray (no branch — plan approved, not started; primary; feature/interferometer-dirty-map-noise)
+  - PyAutoGalaxy (no branch — blocked: claimed by cluster-visualization-hessians)
+  - PyAutoLens (no branch — blocked: claimed by cluster-visualization-hessians)
   - autolens_workspace (workspace phase, after the library)
-- next: library-dev 2026-12-11 — #724 extended with more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge). Plan: https://github.com/PyAutoLabs/PyAutoArray/issues/724
+- next: plan approved 2026-12-11; start_library BLOCKED (PyAutoGalaxy/PyAutoLens held by cluster-visualization-hessians); human to choose PyAutoArray-first or override — #724 extended with more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge). Plan: https://github.com/PyAutoLabs/PyAutoArray/issues/724
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
