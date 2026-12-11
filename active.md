@@ -228,3 +228,13 @@
 - epic: cluster-usability (phase 4c; human chose a new Pulse `script_stages` measurement, reader first, and laptop + RAL CPU rows, 2026-12-11; plan approval includes pulling the shared RAL install to mains after an squeue check)
 - next: Pulse reader PR, autolens_profiling producer + laptop rows, RAL ral-partition reference run; ship Pulse first
 - tier: judge — merge mode: human /prm
+
+## results-site-multilens
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1850
+- session: ed8cc979-8b76-42c9-adee-514725ac6fcc
+- status: library-dev
+- repos: PyAutoFit, autolens_assistant
+- branch: feature/results-site-multilens
+- worktree: ~/Code/PyAutoLabs-wt/results-site-multilens
+- epic: results-library (rolling publish out; found publishing slacs_bells_subhalo_grid 2026-12-11)
+- next: PyAutoFit text-path scrub + grid stages; hpc/sync RESULTS_SITE_HOOK; project scripts/site_hook.py; after merge RAL pull (approved 12-11) and republish
