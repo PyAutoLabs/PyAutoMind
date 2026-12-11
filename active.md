@@ -273,3 +273,17 @@
   - autolens_workspace: feature/interferometer-uv-sign-convention
   - autogalaxy_workspace: feature/interferometer-uv-sign-convention
 - next: workspace PRs open 2026-12-11 (autolens_workspace#742, autogalaxy_workspace#292; docs only; smoke autogalaxy+autolens PASS; SDP.81 new frame checked by eye by Jammy). Human /prm after the library release. Libraries merged (Array#736, Galaxy#847, Lens#920). After release: reply to Hannah on discussions/47; then imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md).
+
+## plus-y-north-at-fits-load
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/737
+- issued: 2026-12-11
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: research (no claim/worktree; evidence in Science/scratch/plus_y_north_research_2026-12/)
+- prompt: active/plus_y_north_at_fits_load.md
+- repos:
+  - PyAutoArray (no branch — research, read-only)
+  - PyAutoGalaxy (no branch — research, read-only)
+  - PyAutoLens (no branch — research, read-only)
+- note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
+- next: witness (known-answer script + interferometer check), inventory, A/B/C comparison, migration plan → decision.md for the human
+- tier: judge — merge mode: human /prm
