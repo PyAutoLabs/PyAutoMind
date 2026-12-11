@@ -246,3 +246,12 @@
 - repos:
   - PyAutoBrain: feature/maintenance-cap-report
 - notes: slice (b) of the prompt only (read-only cap report in `batch calibrate`); slices (a) known-cause link and (c) noise grouping stay in the prompt.
+
+## interferometer-adapt-candidates
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/731
+- issued: 2026-12-11
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: research (phase 1 offline in Science/development/adapt_snr_cap; no claim/worktree)
+- prompt: active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md
+- epic: interferometer-adapt-image-get-the-imaging-mesh (slice 1 of 2)
+- tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)

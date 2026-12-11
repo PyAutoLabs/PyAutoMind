@@ -7,7 +7,8 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
+Issued: 2026-12-11
 Epic: interferometer-adapt-image-get-the-imaging-mesh
 Phase: 1
 Consequence: glance
