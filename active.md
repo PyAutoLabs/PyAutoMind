@@ -1,4 +1,29 @@
 
+## cluster-likelihood-retrace
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1852
+- issued: 2026-12-11
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-likelihood-retrace
+- repos:
+  - PyAutoFit: feature/cluster-likelihood-retrace
+- prompt: active/cluster_usability_p4e_likelihood_retrace.md
+- heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
+- next: worker: baseline PyAutoFit test failures on main, F1 (summary timing on the compiled objective), F2(a) if trace reuse confirmed, identity + trace-count checks, timing
+- tier: judge — merge mode: human /prm
+
+## hilbert-snr-repin
+- issue: https://github.com/PyAutoLabs/autogalaxy_workspace_test/issues/144
+- issued: 2026-12-11
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/hilbert-snr-repin
+- repos:
+  - autogalaxy_workspace_test: feature/hilbert-snr-repin
+  - autolens_workspace_test: feature/hilbert-snr-repin
+- prompt: active/hilbert_snr_repin.md
+- heart: RED override (development only) invoked by human 2026-12-11
+- next: update both pins, verify, ship two PRs
+- tier: judge — merge mode: human /prm
+
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
