@@ -7,6 +7,7 @@
 - repos:
   - PyAutoGalaxy: feature/cluster-visualization-hessians
   - PyAutoLens: feature/cluster-visualization-hessians
+- coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files: interferometer fit/plots vs cluster Hessians/visualization)
 - prompt: active/cluster_usability_p4d_visualization_hessian_reuse.md
 - heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
 - next: worker saves Pandora references on main, then Part A (content-keyed Hessian cache, bit-identical), Part B (NumPy visualization Hessian at positions, tolerance), tests, timings
@@ -119,14 +120,16 @@
 - issued: 2026-12-03
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: filed
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
+- coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
 - prompt: active/interferometer_dirty_maps_noise_units.md
 - repos:
-  - PyAutoArray (no branch — plan approved, not started; primary; feature/interferometer-dirty-map-noise)
-  - PyAutoGalaxy (no branch — blocked: claimed by cluster-visualization-hessians)
-  - PyAutoLens (no branch — blocked: claimed by cluster-visualization-hessians)
+  - PyAutoArray: feature/interferometer-dirty-map-noise
+  - PyAutoGalaxy: feature/interferometer-dirty-map-noise
+  - PyAutoLens: feature/interferometer-dirty-map-noise
   - autolens_workspace (workspace phase, after the library)
-- next: plan approved 2026-12-11; start_library BLOCKED (PyAutoGalaxy/PyAutoLens held by cluster-visualization-hessians); human to choose PyAutoArray-first or override — #724 extended with more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge). Plan: https://github.com/PyAutoLabs/PyAutoArray/issues/724
+- next: library-dev 2026-12-11 — worker implementing #724 + more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge)
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
