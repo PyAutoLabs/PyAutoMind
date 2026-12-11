@@ -27,6 +27,7 @@ Unblocked: 2026-12-11 — reporter answered (raw MS UVW/DATA via pyuvimage casa_
 - Decision: `uv_wavelengths` follow the MeasurementSet convention; the library negates v at every kernel through one helper in `transformer_util.py` (DFT + adjoint, chunked DFT, NUFFT `transformer.py:448-449`, `inversion_interferometer_util.py:756-757, 1004-1005, 2911`). The uv-coverage plot keeps stored (u, v).
 - Workspace phase after the library: regenerate simulated interferometer datasets; document the convention in casa_reduction.py and drop its "upside-down" troubleshooting note.
 - Release note: real-data interferometer fits flip the sign of y centres and angles; pyuvimage must drop V_SIGN in the same release (it uses autoarray transformers, datasets and matrix-free utils).
+- Release note must also say: interferometer fits are now north-up, east-left, but imaging fits are not yet (imaging still loads FITS in the native frame; +y north at load is `draft/research/libraries/plus_y_north_at_fits_load.md`). Until imaging follows, an imaging fit and an interferometer fit of the same lens on real data report y centres and angles with opposite signs. Human decision 2026-12-11: the imaging +y-north work comes straight after this task.
 - Separate: PyAutoArray#724 (dirty S/N / residual maps, HilbertSNR) stays its own task.
 
 ## Finding (verified on 2026.12.3.1)

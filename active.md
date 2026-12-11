@@ -261,4 +261,4 @@
   - PyAutoArray: feature/interferometer-uv-sign-convention
   - autolens_workspace (workspace phase, after the library)
   - autogalaxy_workspace (workspace phase, after the library)
-- next: library-dev 2026-12-11 — negate v via one helper at every transform kernel + known-answer tests (Hannah's test_sky_orientation); Heart RED overridden by human; supervised, human /prm. pyuvimage must drop V_SIGN in the same release — Hannah agreed 2026-12-11 (via Jammy, Slack).
+- next: library-dev 2026-12-11 — negate v via one helper at every transform kernel + known-answer tests (Hannah's test_sky_orientation); Heart RED overridden by human; supervised, human /prm. pyuvimage must drop V_SIGN in the same release — Hannah agreed 2026-12-11 (via Jammy, Slack). Release note also flags imaging-vs-interferometer y/angle sign mismatch until imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md) lands — human: that work comes next.
