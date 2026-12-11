@@ -241,3 +241,11 @@
 - epic: results-library (rolling publish out; found publishing slacs_bells_subhalo_grid 2026-12-11)
 - project: slacs_bells_subhalo_grid hpc/sync updated (33a7d73), results_site_hook.py (7d15804), sync.conf RESULTS_SITE_HOOK + RAL settings
 - next: human /prm PyAutoFit#1851 then autolens_assistant#210; then HPCPullPyAuto (approved 12-11), copy the new hpc/sync into the project, push results_site_hook.py to RAL, republish; check 0 leaks, one row per lens, one grid stage; close #1850
+
+## hilbert-snr-high-snr
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/732
+- issued: 2026-12-11
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: research (offline in Science/development/adapt_snr_cap; no claim/worktree)
+- prompt: active/hilbert_snr_adaptivity_at_high_snr.md
+- tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)

@@ -7,7 +7,9 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
+Issued: 2026-12-11
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/732
 Consequence: judge
 Review-minutes: 15
 Lane: wsl-data
