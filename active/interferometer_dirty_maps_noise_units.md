@@ -6,6 +6,7 @@ Repos:
 - PyAutoArray
 - PyAutoGalaxy
 - PyAutoLens
+- autolens_workspace
 Themes:
 - interferometer
 - visualization
@@ -14,7 +15,7 @@ Autonomy: supervised
 Priority: high
 user-facing: true
 Community: https://github.com/PyAutoLabs/.github/discussions/47
-Consequence: glance
+Consequence: judge
 Witness: On simulated pure-noise visibilities (perfect model, 500 and 5,000 visibilities), the plotted dirty normalised residual map has rms within 0.8-1.3 and max below 6 for both counts (today about 25 and 78, i.e. ~√N_vis); the dirty S/N of a point source matches its analytic S/N to 10%; the interferometer subplots' colourbars no longer read e-/s.
 Review-minutes: 3
 Filed: 2026-12-03
@@ -50,3 +51,14 @@ The uv sign convention (the "upside-down" part of the report) changes the fitted
 - The units are shown in e-/s but should be in Jy/pixel for radio data (data units are Jy).
 - The signal-to-noise and chi-squared maps don't make sense, they look just like a dirty beam/PSF.
 - The normalised residual map seems to use an incorrect image-plane noise because it gives hundreds of sigma where it should be a few sigma. This can be computed fairly trivially from the noise column of the data.
+
+## Extended scope (human-approved plan, 2026-12-11)
+
+Heart RED override (development only), invoked by the human 2026-12-11 (PyAutoFit unittest-nojax failure on main after #1851, unrelated). Consequence raised from glance to judge, because the HilbertSNR default change alters every imaging fit; merge stays human.
+
+1. HilbertSNR default becomes `peak=0.15, peak_power=4` (more_peak; evidence PyAutoArray#732), for imaging and interferometry.
+2. PyAutoLens `FitInterferometer.galaxy_signal_to_noise_map_dict` returns the Rpeak map: the galaxy model image × (peak of its dirty matched-filter S/N, from `dirty_noise_level`) / (its model-image peak) (evidence PyAutoArray#731). `AdaptImages.from_result` then supports interferometer fits.
+3. Workspace phase: the autolens_workspace interferometer SLaM / pixelization scripts drop the S/N 3 clip and use `from_result` with `HilbertSNR`.
+4. After release: SLACS/BELLS refits with the new default (a separate science task).
+
+Extra Witness: on autolens_workspace interferometer/simple with the true tracer, the Rpeak source map peak is within 5% of the dirty matched-filter peak S/N (387); `HilbertSNR()` equals `HilbertSNR(peak=0.15, peak_power=4)`. Plan: https://github.com/PyAutoLabs/PyAutoArray/issues/724

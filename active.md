@@ -119,13 +119,15 @@
 - issued: 2026-12-03
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: filed
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
 - prompt: active/interferometer_dirty_maps_noise_units.md
 - repos:
-  - PyAutoArray (no branch — filed, not started; primary; suggested feature/interferometer-dirty-map-noise)
-  - PyAutoGalaxy (no branch — filed, not started)
-  - PyAutoLens (no branch — filed, not started)
-- next: /start_dev to plan and claim; reply to @HRSAstro in discussions/47 links this issue; companion draft draft/research/autoarray/interferometer_uv_sign_convention.md (blocked on reporter answers + human frame decision)
+  - PyAutoArray (feature/interferometer-dirty-map-noise; primary)
+  - PyAutoGalaxy (feature/interferometer-dirty-map-noise)
+  - PyAutoLens (feature/interferometer-dirty-map-noise)
+  - autolens_workspace (workspace phase, after the library)
+- next: library-dev 2026-12-11 — #724 extended with more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge). Plan: https://github.com/PyAutoLabs/PyAutoArray/issues/724
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
