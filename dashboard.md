@@ -1705,7 +1705,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/736">PyAutoArray#736</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847">PyAutoGalaxy#847</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/920">PyAutoLens#920</a> — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
+<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/736">PyAutoArray#736</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847">PyAutoGalaxy#847</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/920">PyAutoLens#920</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/742">autolens_workspace#742</a>, <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/292">autogalaxy_workspace#292</a> — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
 Use the start-dev skill. active/interferometer_uv_sign_convention.md
@@ -3735,6 +3735,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#715](https://github.com/PyAutoLabs/PyAutoArray/pull/715) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
 - [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `complete/2026/12/source-clumps-robust-scale.md`
 - ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
+- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
 
 **PyAutoFit**
 
@@ -3794,6 +3795,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#816](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/816) — `complete/2026/12/profile-identity-py314-union-repr.md`
 - [PyAutoGalaxy#841](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841) — `complete/2026/12/profile-prior-constant-cosmology.md`
 - ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
+- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
 
 **PyAutoLens**
 
@@ -3812,6 +3814,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `complete/2026/12/colab-latest-release-branch.md`
 - [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `complete/2026/12/point-fit-caching.md`
 - ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
+- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
 
 **PyAutoNerves**
 
