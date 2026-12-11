@@ -1,0 +1,103 @@
+# North-up imaging, staged: opt-in orientation-resolving import first, default switch later
+
+Type: feature
+Target: autoarray
+Repos:
+- @PyAutoArray
+- @PyAutoNerves
+- @PyAutoFit
+- @PyAutoGalaxy
+- @PyAutoLens
+- autolens_workspace
+- autogalaxy_workspace
+- HowToLens
+- HowToGalaxy
+- euclid_strong_lens_modeling_pipeline
+Themes:
+- release
+Difficulty: large
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: Stage 1 is done when all of these hold. A north-up FITS (CD1_1<0, CD2_2>0) imported with the new orientation step gives +y = north, +x = west, with assertions (known-answer test, not a round trip, asymmetric PSF and mask). A save and reload through every image/mask writer keeps data, noise, PSF, mask, covariance and over-sampling registered. Resuming or chaining across frames raises an error. The migration helper reproduces the old-frame image to machine precision on reflected grids for every profile family and angle branch. Existing user files and scripts behave exactly as before unless the user opts in.
+Review-minutes: 20
+Unattended: needs-slicing
+Lane: any
+Filed: 2026-12-11
+
+Epic. Comes from the research task PyAutoArray#737 (`active/plus_y_north_at_fits_load.md`), human decision
+2026-12-11: **adopt A, staged**. Evidence, including the adversarial Astra review, is in
+`Science/scratch/plus_y_north_research_2026-12/` (`decision.md`, `astra_review/REVIEW.md`, `inventory.md`,
+`known_answer.py`).
+
+## Target frame
++y = north, +x = west on the sky. This is the frame of #736 (interferometer), COOLEST, herculens' default grid and
+Lenstool, so their parameters map number for number. lenstronomy is mirrored in x (its x is the RA offset, east).
+Under this frame the model angle is 90 + PA, so the COOLEST phi equals the PA. Relative to today's imaging frame,
+the y centre, ell_comps[0], gamma_2 and multipole_comps[0] change sign; shapelets and light multipoles change in a
+way that depends on the angle (see the review, finding 4).
+
+## Stage 1: additive and opt-in (nothing a user already has changes)
+
+### Phase 1: orientation-resolving import and typed writers (PyAutoArray, PyAutoNerves)
+- An explicit orientation step on import, e.g. an `orientation=` argument on `Imaging.from_fits` /
+  `Array2D.from_fits` / `Mask2D.from_fits`, or an importer. It resolves the orientation from the WCS where present,
+  with rotation and parity checks (euclid `scripts/tools/sky_frame.py` is a template), or from a value the user
+  declares. Ambiguous cases (rotated WCS, east-positive columns, no WCS and nothing declared) are refused, not
+  guessed. The default stays today's behaviour.
+- Record the resolved frame per HDU in a card in the FITS header. The card records what happened; it never decides
+  orientation on its own (review finding 2).
+- Typed image and mask writers that every writer goes through: `fits_imaging`, `aplt.fits_array`, `native_for_fits`,
+  the tracer and ellipse plotters, and adapt-image caches (review finding 3).
+- State the array order for covariance matrices and over-sampling maps passed to `Imaging.from_fits`, and permute
+  them with the data (finding 7).
+- `pixel_coordinates_wcs_2d_from` uses the resolved row mapping, not a fixed sign.
+- Unit tests: port `known_answer.py` with assertions; reload with an asymmetric mask, PSF and covariance.
+- The flip stays out of the generic `autonerves.fitsable` numeric I/O, which also carries uv tables of shape (N, 2).
+
+### Phase 2: frame in results, identifiers and aggregator (PyAutoFit, PyAutoGalaxy, PyAutoLens)
+- Add the frame to the result metadata and the fit identifier, so a resume, a SLaM chain or a `model.json` prior
+  across frames raises an error (finding 9).
+- Aggregator reads honour the recorded frame.
+- Define the layout of the 2D extensions in interferometer checkpoints (mask, primary beam, dirty image, sparse
+  terms, fingerprint) separately from external sky images (finding 8).
+- `should_simulate` regenerates only datasets positively identified as reproducible simulations. It never deletes on
+  the mere absence of a card.
+
+### Phase 3: migration and interop helpers (PyAutoGalaxy, PyAutoLens)
+- A helper that moves an instance, `model.json`, samples, positions JSON and point-dataset CSVs between frames.
+  Each profile family must be verified numerically on reflected grids at several angle branches, not by a sign
+  list. It must cover:
+  - shapelets (Cartesian, polar, exponential) and light multipoles;
+  - `grid_rotation_angle` and the y of `grid_offset`;
+  - `ExternalPotential` `tau_2` and `delta_2`;
+  - ellipse `scaled_multipole_comps`;
+  - input deflection fields;
+  - mesh vertices, keeping each brightness attached to its vertex ID (finding 5).
+- Sky-frame utilities: PA east of north, east/north offsets, and a lenstronomy x-mirror conversion. This takes over
+  the additive part of phase 3 of the sky-orientation epic.
+
+### Phase 4: workspaces, HowTos, docs
+- Opt-in examples.
+- The WCS reader guide (phase 4 of the sky-orientation epic) describes both frames and the import step.
+- Audit every shipped real dataset one by one:
+  - sdssj1011+0143 is already stored row-reversed (`prep.py:300-310`);
+  - check which frame the rxj1131 literature positions (Suyu et al. 2013) are in;
+  - the a2744 cluster/weak data use an east-positive frame;
+  - the cut-out in `scripts/cluster/lenstool/data.py:437-438` flips columns "so +x points West"; check that against
+    the RELICS header;
+  - slacs1430, cosmos_web_ring and group 102021990.
+
+### Phase 5: euclid pipeline
+- The raw `fits.getdata` paths for the lens and source peaks (`util.py:1456-1493, 1634-1663`) use the resolved frame
+  (finding 6).
+- `sky_frame.py` and `wcs_dict_from` key on the recorded frame.
+- DR1 products stay frozen.
+
+## Stage 2: switch the default to north-up
+Gate: stage 1 is shipped, the migration tests pass for every profile family, and the phase-4 dataset audit is done.
+One release with a version note, migration instructions and an Eyes re-render of real-data figures.
+
+## Supersedes
+The "KEEP the current conventions" bullet in phase 3 of `active/sky_orientation_euclid_dr1_and_library.md`.

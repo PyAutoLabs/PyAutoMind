@@ -86,3 +86,8 @@ cannot prove orientation; independent writers (fits_array, plotters, euclid simu
 shapelet and light-multipole sign rule depends on the angle branch. Revised recommendation: A staged (opt-in importer
 that resolves orientation, typed writers, frame in the fit identifier, numerically verified migration, default switch
 later). Review: Science/scratch/plus_y_north_research_2026-12/astra_review/; summary on PyAutoArray#737.
+
+### Human decision (2026-12-11)
+**A, staged.** Target frame +y north, +x west. Stage 1 is opt-in: an import step that resolves orientation, typed
+writers, the frame in the fit identifier, and a numerically verified migration. Stage 2 switches the default. The
+build epic is filed as `draft/feature/autoarray/north_up_imaging_staged.md`.

@@ -158,6 +158,9 @@ wcs.csv) must be monitored carefully:
 - Not in scope: pixel-flipping existing PNGs (text and ticks invert) - re-render instead.
 
 ## Phase 3 — library-wide (PyAutoArray / PyAutoGalaxy / PyAutoLens / HowToLens, all users)
+- SUPERSEDED IN PART (human, 2026-12-11, PyAutoArray#737): the library moves to +y north, +x west, staged; see
+  draft/feature/autoarray/north_up_imaging_staged.md. The "KEEP the current conventions" bullet below no longer holds;
+  the additive sky-frame utilities move into that epic's phase 3.
 - KEEP the current conventions (no row flip at load, angles and ell_comps unchanged, (y, x) mapping unchanged):
   no source change to rotations or coordinate conventions. Make the frame explicit instead.
 - Additive only: sky-frame conversion utilities for oriented quantities (PA east of north; e1/e2; gamma_1/gamma_2; centres to RA/Dec

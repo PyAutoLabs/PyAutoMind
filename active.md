@@ -285,5 +285,5 @@
   - PyAutoGalaxy (no branch — research, read-only)
   - PyAutoLens (no branch — research, read-only)
 - note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
-- next: Astra adversarial review 2026-12-11 BLOCKED A-as-described (blanket flip, card heuristic, sign-list migration); frame (+y N, +x W) stands. Revised recommendation: A staged (opt-in orientation-resolving importer, typed writers, frame in fit identifier, numerically verified migration; default switch later). Human to choose staged vs single-release, then file phase prompts.
+- next: DECIDED 2026-12-11 by human: A staged. Build epic filed as draft/feature/autoarray/north_up_imaging_staged.md (stage 1 phases 1-5 opt-in, stage 2 default switch). Research deliverable complete; human to close #737 and this task.
 - tier: judge — merge mode: human /prm
