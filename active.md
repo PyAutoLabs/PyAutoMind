@@ -120,7 +120,8 @@
 - issued: 2026-12-03
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: library-dev
+- status: library-shipped, workspace-pending
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/734, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845, https://github.com/PyAutoLabs/PyAutoLens/pull/918
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
 - coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
 - prompt: active/interferometer_dirty_maps_noise_units.md
@@ -129,7 +130,7 @@
   - PyAutoGalaxy: feature/interferometer-dirty-map-noise
   - PyAutoLens: feature/interferometer-dirty-map-noise
   - autolens_workspace (workspace phase, after the library)
-- next: library-dev 2026-12-11 — worker implementing #724 + more_peak HilbertSNR default (#732) + Rpeak interferometer adapt images (#731); Heart RED overridden by human; Consequence judge (human merge)
+- next: library PRs open 2026-12-11 (Consequence judge: human /prm, Array -> Galaxy -> Lens); then /start_workspace for autolens_workspace interferometer scripts (drop S/N 3 clip, AdaptImages.from_result + HilbertSNR); after release SLACS/BELLS refits
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
