@@ -239,7 +239,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/854
 - issued: 2026-12-11
 - session: claude-code desktop (Opus 5.5), session id unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/855
 - prompt: active/maintenance_writer_one_task_per_root_cause.md
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-cap-report
 - repos:
