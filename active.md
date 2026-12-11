@@ -243,5 +243,5 @@
 - status: research (phase 1 offline in Science/development/adapt_snr_cap; no claim/worktree)
 - prompt: active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md
 - epic: interferometer-adapt-image-get-the-imaging-mesh (slice 1 of 2)
-- next: phase 1 done 2026-12-11 (adapt_snr_cap 21a4648; results/interferometer/index.html, witness met). Gate: human picks a candidate on PyAutoArray#731 (A/B not S/N units; Bdirty/Rpeak added; C/baseline near-uniform). Then slice 2 fit arms. Side finding: workspace interferometer/simple data.fits 37x fainter than tracer.json
+- next: phase 1 done 2026-12-11 (adapt_snr_cap 21a4648; results/interferometer/index.html, witness met). Gate: human picks a candidate on PyAutoArray#731 (A/B not S/N units; Bdirty/Rpeak added; C/baseline near-uniform). Then slice 2 fit arms. (37x data/tracer mismatch was a local PYAUTO_SMALL_DATASETS copy, not a workspace bug; re-simulated, script fixed ec10cab)
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
