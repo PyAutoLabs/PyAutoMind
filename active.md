@@ -209,10 +209,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/731
 - issued: 2026-12-11
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: research (phase 2 in Science/development/adapt_snr_cap; no claim/worktree; prepared, not submitted)
+- status: research (phase 2 in Science/development/adapt_snr_cap; no claim/worktree; running on RAL, job 421989)
 - prompt: active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md
 - epic: interferometer-adapt-image-get-the-imaging-mesh (slice 2 of 2)
-- next: prepared 2026-12-11 (adapt_snr_cap interferometer_{simulate,slam,compare}.py, hpc/batch_cpu/submit_interferometer; witness met). Human: hpc/sync push, confirm RAL >= 2026.11.26.1, submit 30-task ral array; then compare page and judge clip vs Rpeak vs RpeakPix
+- next: prepared 2026-12-11 (adapt_snr_cap interferometer_{simulate,slam,compare}.py, hpc/batch_cpu/submit_interferometer; witness met). SUBMITTED 2026-12-11: RAL job 421989 (array 0-29%10, ral, 16 CPU/32G/12h). Next: hpc/sync pull, scripts/interferometer_compare.py, human judges clip vs Rpeak vs RpeakPix
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
 
 ## cluster-script-timings
