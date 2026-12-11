@@ -1697,7 +1697,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a></summary>
+<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a></summary>
 
 ```
 Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
