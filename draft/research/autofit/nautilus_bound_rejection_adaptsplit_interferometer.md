@@ -1,10 +1,10 @@
 # Nautilus rejects ~all candidates on 3-parameter AdaptSplit interferometer searches
 
 Type: research
-Target: PyAutoFit
+Target: PyAutoArray
 Repos:
-- PyAutoFit
 - PyAutoArray
+- PyAutoFit
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
@@ -40,3 +40,7 @@ RAL job 421989 (science project `~/Science/Science/development/adapt_snr_cap`, `
 
 - Plan first and wait for approval before editing library code.
 - Show the evidence; the human judges.
+
+## Update 2026-12-11: evidence spikes confirmed offline
+
+`scripts/interferometer_grid.py` (adapt_snr_cap) mapped log evidence over the 3 AdaptSplit hyperparameters on all 30 datasets × 3 arms (about 1000 fits each, mass fixed). The outright maximum is a narrow spike in 84 of 90 cases. Every spike has a coefficient ≥ 1e5, sits a median ~94,000 nats above its 0.25-dex neighbours, and has χ²/N up to 1e4. Example: param_simple_snr50 rpeak reaches 546,728 at (inner 1e3, outer 1e5, signal_scale 0.5) against about 22–25k over the ordinary surface. 60–100 points per arm raise non-positive-definite errors. Where the spikes land changes with the numba thread count (1 against 12 threads). So the fault is in the likelihood (log-determinant or solve at extreme regularization, CPU path), not in Nautilus; Nautilus only chases it. Start step 1 from these surfaces: `results/interferometer_grid/surface.csv`.
