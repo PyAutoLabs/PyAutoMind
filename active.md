@@ -285,5 +285,5 @@
   - PyAutoGalaxy (no branch — research, read-only)
   - PyAutoLens (no branch — research, read-only)
 - note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
-- next: research done 2026-12-11, recommends A (decision.md in Science/scratch/plus_y_north_research_2026-12/, summary on #737). Human to judge: adopt A? hold #736 for a joint release? Then file the phase prompts (libraries, workspaces/HowTos, euclid pipeline, Eyes re-render, a2744 frame, rxj1131 check).
+- next: Astra adversarial review 2026-12-11 BLOCKED A-as-described (blanket flip, card heuristic, sign-list migration); frame (+y N, +x W) stands. Revised recommendation: A staged (opt-in orientation-resolving importer, typed writers, frame in fit identifier, numerically verified migration; default switch later). Human to choose staged vs single-release, then file phase prompts.
 - tier: judge — merge mode: human /prm

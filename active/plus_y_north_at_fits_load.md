@@ -78,3 +78,11 @@ Evidence: Science/scratch/plus_y_north_research_2026-12/ (decision.md, known_ans
 options_evidence.md); summary on PyAutoArray#737.
 Open for the human: (1) adopt A as described? (2) ship #736 alone in the next release, or hold it so imaging and
 interferometer change in one release?
+
+### Adversarial review (Astra, 2026-12-11)
+BLOCKED A as first described; the frame stands (matches COOLEST, herculens default, Lenstool and #736; lenstronomy is
+x-mirrored). Blockers: sdssj1011 data is already stored pre-flipped (prep.py:300-310); the writer stamp or frame card
+cannot prove orientation; independent writers (fits_array, plotters, euclid simulator) bypass the save hooks; the
+shapelet and light-multipole sign rule depends on the angle branch. Revised recommendation: A staged (opt-in importer
+that resolves orientation, typed writers, frame in the fit identifier, numerically verified migration, default switch
+later). Review: Science/scratch/plus_y_north_research_2026-12/astra_review/; summary on PyAutoArray#737.
