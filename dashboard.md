@@ -1602,7 +1602,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/731">issue #731</a> — issued 2026-12-11 — research (phase 2 in Science/development/adapt_snr_cap; no claim/worktree; prepared, not submitted)</summary>
+<details><summary>📋 <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/731">issue #731</a> — issued 2026-12-11 — research (phase 2 in Science/development/adapt_snr_cap; no claim/worktree; running on RAL, job 421989)</summary>
 
 ```
 Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md
