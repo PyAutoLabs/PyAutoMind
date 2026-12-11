@@ -219,18 +219,18 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/553
 - issued: 2026-12-11
 - session: Claude Code desktop (Opus 5.5)
-- status: awaiting-ral, prs open
+- status: awaiting-merge
 - prs:
   - https://github.com/PyAutoLabs/PyAutoPulse/pull/106 (reader; merge first)
-  - https://github.com/PyAutoLabs/autolens_profiling/pull/554 (producer; closes #553; RAL rows pending)
-- ral: job 422050 (ral partition, 12 CPU, 2h) in /mnt/ral/jnightin/profiling/autolens_profiling_p4c (detached worktree at 4de689323), workspace /mnt/ral/jnightin/profiling/autolens_workspace_cluster_scripts; shared RAL install pulled to mains 2026-12-11 on human OK
+  - https://github.com/PyAutoLabs/autolens_profiling/pull/554 (producer; closes #553; RAL rows committed 8363d1d9a)
+- ral: job 422050 COMPLETED 63 min (simulator 43.1/38.4 s; Pandora cached fit 1004.9 s, result figures capped); rows current
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-script-timings
 - repos:
   - autolens_profiling: feature/cluster-script-timings
   - PyAutoPulse: feature/cluster-script-timings
 - prompt: active/cluster_usability_p4c_script_timings_in_profiling.md
 - epic: cluster-usability (phase 4c; human chose a new Pulse `script_stages` measurement, reader first, and laptop + RAL CPU rows, 2026-12-11; plan approval includes pulling the shared RAL install to mains after an squeue check)
-- next: when 422050 ends, scp results/misc/cluster_scripts/*/jax_cpu_na_fp64/hpc_ral_cpu/script_stages.json + log into the worktree, rebuild (build_readme, build_catalogue, export_runtime_estimates, build_day_zero_pages, build_dashboard, coverage_matrix), fill the ledger RAL row, push to #554; human /prm PyAutoPulse#106 then autolens_profiling#554. Steps in Science/scratch/cluster_usability_timing/p4c/PROGRESS.md
+- next: human /prm PyAutoPulse#106 then autolens_profiling#554; then file the visualization-Hessian follow-up (75 hessian_from calls, 1191 s per tutorial run on RAL) and the developer-harness README pointer draft
 - tier: judge — merge mode: human /prm
 
 ## hilbert-snr-high-snr
