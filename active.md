@@ -14,14 +14,14 @@
 ## hilbert-snr-repin
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace_test/issues/144
 - issued: 2026-12-11
-- status: workspace-dev
+- status: awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/hilbert-snr-repin
 - repos:
-  - autogalaxy_workspace_test: feature/hilbert-snr-repin
-  - autolens_workspace_test: feature/hilbert-snr-repin
+  - autogalaxy_workspace_test: feature/hilbert-snr-repin (PR https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/145)
+  - autolens_workspace_test: feature/hilbert-snr-repin (PR https://github.com/PyAutoLabs/autolens_workspace_test/pull/386)
 - prompt: active/hilbert_snr_repin.md
 - heart: RED override (development only) invoked by human 2026-12-11
-- next: update both pins, verify, ship two PRs
+- next: human /prm both PRs (independent). Both edited scripts pass NumPy/vmap/jit on a fresh dataset.
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa
