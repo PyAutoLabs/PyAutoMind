@@ -82,46 +82,51 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
+## 1. Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
+- kind: prompt
+- ref: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
+- note: Phase 1 of the joint-inversion epic, queued on its own so it goes before the smaller phase 1b and 1c items (the planner takes one phase task per epic per batch and picked 1b). Human asked in chat 2026-12-11 for phase 1 to be taken next.
+
+## 2. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_epic.md
 - note: Epic queued by the human in chat 2026-12-11 after the phase 0 sign-off; next phase is 1 (PyAutoArray joint inversion, summed case).
 
-## 2. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+## 3. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 3. autofit.campaign: zip_complete success check accepts a glob pattern
+## 4. autofit.campaign: zip_complete success check accepts a glob pattern
 - kind: prompt
 - ref: draft/feature/autofit/campaign_zip_complete_pattern.md
 - note: blocker of dr1_campaign_zip_success_checks (Q22)
 
-## 4. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
+## 5. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
 
-## 5. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
+## 6. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
 - kind: prompt
 - ref: draft/research/autofit/hpc_campaign_epic.md
 
-## 6. Results library — index, complete, export and ship thousands of PyAutoFit results
+## 7. Results library — index, complete, export and ship thousands of PyAutoFit results
 - kind: prompt
 - ref: draft/feature/autofit/results_library_epic.md
 
-## 7. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
+## 8. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 
-## 8. Cluster usability — from the first plot to a paper-scale fit
+## 9. Cluster usability — from the first plot to a paper-scale fit
 - kind: prompt
 - ref: draft/feature/autolens/cluster_usability.md
 
-## 9. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
+## 10. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
 - kind: prompt
 - ref: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
 
-## 10. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
+## 11. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
