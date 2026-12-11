@@ -13,7 +13,7 @@
 | [Epics](#epics) | 27 |
 | [In flight](#in-flight) | 18 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 308 |
+| [Backlog](#backlog) | 309 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -821,7 +821,7 @@ Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens
 </details>
 
 <details>
-<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — ledger: <code>draft/feature/autolens/cluster_usability.md</code> — Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 (autolens_profiling#537). Phase…</summary>
 
@@ -835,6 +835,14 @@ Continue the 'Cluster usability — three datasets for visualization, profiling,
 
 ```
 Use the start-dev skill. draft/feature/autolens/cluster_usability.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md">Track the cluster tutorial and simulator run times in autolens_profiling and Pulse</a> — autolens · medium · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/cluster_usability_p4c_script_timings_in_profiling.md
 ```
 
 </details>
@@ -1575,7 +1583,7 @@ Use the start-dev skill. active/cluster_usability_p4a_slow_path_timings.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p4b_critical_curve_speed.md">Make critical-curve figures fast for cluster lenses, then move the cluster run…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/842">issue #842</a> — issued 2026-12-10 — library-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p4b_critical_curve_speed.md">Make critical-curve figures fast for cluster lenses, then move the cluster run…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/842">issue #842</a> — issued 2026-12-10 — library-shipped, awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p4b_critical_curve_speed.md
@@ -1786,7 +1794,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 236 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 236 · local-dev 29 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
