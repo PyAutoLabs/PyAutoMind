@@ -239,7 +239,7 @@
 - user-facing: true
 - community: https://github.com/PyAutoLabs/.github/discussions/47
 - session: Claude Code desktop (Code tab); session ID unavailable
-- status: library-merged, workspace-pending
+- status: workspace-dev
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/736
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/920
@@ -253,6 +253,6 @@
   - PyAutoArray: feature/interferometer-uv-sign-convention
   - PyAutoGalaxy: feature/interferometer-uv-sign-convention
   - PyAutoLens: feature/interferometer-uv-sign-convention
-  - autolens_workspace (workspace phase, after the library)
-  - autogalaxy_workspace (workspace phase, after the library)
+  - autolens_workspace: feature/interferometer-uv-sign-convention
+  - autogalaxy_workspace: feature/interferometer-uv-sign-convention
 - next: library merged 2026-12-11 via /prm (Array#736 8368268, Galaxy#847 5519b8d, Lens#920 12f5dda; CI green; issue #735 auto-closed by the Array PR — workspace PR should Refs it). Next: /start_workspace — regenerate simulated interferometer datasets (autolens_workspace, autogalaxy_workspace) and casa_reduction.py convention docs. Release note in Array#736 (y/angle sign flip, pyuvimage drops V_SIGN — Hannah agreed, imaging-vs-interferometer sign mismatch until imaging +y-north (next task: draft/research/libraries/plus_y_north_at_fits_load.md), rebuild saved precision operators). Then a reply on discussions/47 after release.
