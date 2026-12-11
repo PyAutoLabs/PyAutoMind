@@ -1,0 +1,42 @@
+# Nautilus rejects ~all candidates on 3-parameter AdaptSplit interferometer searches
+
+Type: research
+Target: PyAutoFit
+Repos:
+- PyAutoFit
+- PyAutoArray
+Difficulty: medium
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Review-minutes: 15
+Lane: wsl-data
+Filed: 2026-12-11
+
+Found during PyAutoLabs/PyAutoArray#731 phase 2, 2026-12-11. The human approved cancelling the affected RAL job; this records the problem for a separate look.
+
+## What was seen
+
+RAL job 421989 (science project `~/Science/Science/development/adapt_snr_cap`, `scripts/interferometer_slam.py`) fitted `source_pix[2]` with Nautilus (`n_live=75`, `n_batch=64`, 16 pool workers, CPU backend) on 30 simulated SMA datasets (190 visibilities). The mass was fixed, so only AdaptSplit's 3 hyperparameters were free, with a 1000-point Delaunay mesh.
+
+- On high-S/N datasets (per-beam S/N 300) each search finished in about a minute.
+- Most other searches ran 2 h or more at a CPU efficiency of 0.049: the parent process was busy and the workers sat idle.
+- The checkpoints show the bounds rejecting almost everything. For example SDSSJ1226 S/N 50 clip: 1,242,195,000 candidates drawn, 9,000 accepted, 12,608 likelihood calls, 16 bounds. slacs1430 S/N 50: 530,680,000 drawn, 3,584 likelihood calls. `explored` was False everywhere.
+- It hit every arm (the workspace clip and the HilbertSNR arms), at S/N 10, 50 and 300.
+
+## Hypotheses (not checked)
+
+- Narrow spikes in the evidence over the AdaptSplit hyperparameters, from solver branch flips (PyAutoLabs/PyAutoArray#377), so the bounds shrink onto a sliver.
+- The CPU (NumPy/numba) likelihood path behaving differently from the JAX one used for the imaging fits, which did not show this.
+
+## What to do
+
+1. Rebuild one stuck case locally from the saved datasets and shared fits (`output/interferometer/<dataset>/shared/` on RAL) and map log evidence over the 3 hyperparameters on a fine grid. Look for spikes and solver-branch switches.
+2. Compare the CPU and JAX likelihood paths at the same points.
+3. Depending on what is found: a library fix (spike source), a Nautilus setting or a guard (e.g. a cap on candidates drawn per likelihood call with a warning), or documentation.
+
+## Rules
+
+- Plan first and wait for approval before editing library code.
+- Show the evidence; the human judges.
