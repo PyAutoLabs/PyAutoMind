@@ -1,3 +1,18 @@
+## joint-inversion-p0-design
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/733
+- completed: 2026-12-11
+- epic: joint-inversion (phase 0)
+
+- Design-only phase: no source edits, no branch, no PR. Deliverable is the design note at https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949 (decisions D1–D13 with D7b and D11b, a locked API sketch, the test list behind the phase witnesses, eleven numpy checks of the matrix identities). Drafted by an Opus worker, reviewed in the Fable session.
+- Signed off by the human in chat on 2026-12-11 ("all is good"), recorded at https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626875439. Proposals P1–P5 accepted: relocate the mesh once against the reference border (also fixes today's `shared_preloads`, needs a release note); a 2×2 linear map on `DatasetModel`; R7's first clause holds only for positive-definite `H_b`; the factor-graph lead rule; phases 1b, 2a/2b/2c and a rectangular-mesh item.
+- Decided by the human: the multi-wavelength mesh uses the reference band's adapt image; a combined adapt image is filed as `draft/feature/autoarray/joint_inversion_combined_adapt_image.md` (phase 8d).
+- Findings: only the Delaunay family can be built onto a given mesh today (rectangular meshes ignore it, so `shared_preloads` does not share them); the PyAutoReduce frames manifest records no roll or Jacobian; the live `euclid_detailed` exposure plan (2026-12-08) was missed by the first survey and folded in as ledger findings E1–E7.
+- Prompts filed as epic members: phase 1 (`joint_inversion_p1_joint_inversion.md`), 1b (`joint_inversion_p1b_dataset_model_linear_map.md`), 1c (`autoreduce/joint_inversion_manifest_jacobian_roll.md`), 2a, 2b, 2c, 7b (`joint_inversion_rectangular_mesh_defining_grid.md`), 8d.
+- Still open: retiring the April placeholder `draft/feature/autoarray/multiwavelength_inversion.md` (the human's call).
+- Gate: tests n/a (no code); smoke n/a; review: orchestrator read of the worker's note; Heart RED at the door, development override given by the human in chat for this design-only phase (https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626034990); witness met. Closed on the human's command in chat ("Yes, close it").
+
+## Original prompt
+
 # Joint inversion phase 0 — design note: maths, API and alignment for joint multi-dataset inversions
 
 Type: feature
