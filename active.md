@@ -1,21 +1,4 @@
 
-## cluster-visualization-hessians
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/844
-- issued: 2026-12-11
-- status: awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-visualization-hessians
-- repos:
-  - PyAutoGalaxy: feature/cluster-visualization-hessians (PR https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846, merge first)
-  - PyAutoLens: feature/cluster-visualization-hessians (PR https://github.com/PyAutoLabs/PyAutoLens/pull/919)
-- coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files: interferometer fit/plots vs cluster Hessians/visualization)
-- coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files: interferometer test values vs lens_calc/point analysis/conftest)
-- prompt: active/cluster_usability_p4d_visualization_hessian_reuse.md
-- heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
-- next: human /prm PyAutoGalaxy#846 then PyAutoLens#919. Part A bit-identical; Part B within 1e-11 abs (misses plan's 1e-10 per-element relative on near-zero components; PNGs identical). Laptop cold tutorial completes in 1784 s (fit 1123 s, hessian 365 s). Evidence Science/scratch/cluster_usability_timing/p4d/impl/RESULTS.md
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/919
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
