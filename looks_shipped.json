@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-10",
-  "scanned": 313,
+  "generated": "2026-12-11",
+  "scanned": 318,
   "repos": [
     "ECLIPSE_lens_catalogue",
     "HowToFit",
@@ -58,6 +58,21 @@
   "dismissed": 34,
   "flags": [
     {
+      "path": "draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md",
+      "title": "Unblock table in the digest, and rulings answered on an issue but still open in the inbox",
+      "grade": "looks-shipped",
+      "filed": "2026-12-10",
+      "signals": [
+        {
+          "kind": "witness-exists",
+          "repo": "PyAutoBrain",
+          "evidence": "Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2043; added by 3d620e8 2026-12-11 Merge pull request #855 from PyAutoLabs/feature/maintenance-cap-report (Filed 2026-12-10)"
+        }
+      ],
+      "close": "python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-11 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply",
+      "dismiss": "echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md \u2014 2026-12-11 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+    },
+    {
       "path": "draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md",
       "title": "Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard \u2014 failure",
       "grade": "looks-shipped",
@@ -69,8 +84,8 @@
           "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-10 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-10 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-11 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-11 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     },
     {
       "path": "draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md",
@@ -84,8 +99,8 @@
           "evidence": "complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-10 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply",
-      "dismiss": "echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md \u2014 2026-12-10 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-11 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply",
+      "dismiss": "echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md \u2014 2026-12-11 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     }
   ]
 }
