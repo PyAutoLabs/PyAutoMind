@@ -127,6 +127,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
 - coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
 - coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray and the workspaces; this task's library PRs are merged; disjoint files; same release)
+- coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
 - prompt: active/interferometer_dirty_maps_noise_units.md
 - repos:
   - PyAutoArray: feature/interferometer-dirty-map-noise
@@ -265,6 +266,7 @@
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/920
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
 - coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
+- coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
 - prompt: active/interferometer_uv_sign_convention.md
 - repos:
   - PyAutoArray: feature/interferometer-uv-sign-convention
@@ -285,5 +287,21 @@
   - PyAutoGalaxy (no branch — research, read-only)
   - PyAutoLens (no branch — research, read-only)
 - note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
-- next: DECIDED 2026-12-11 by human: A staged. Build epic filed as draft/feature/autoarray/north_up_imaging_staged.md (stage 1 phases 1-5 opt-in, stage 2 default switch). Research deliverable complete; human to close #737 and this task.
+- next: DECIDED 2026-12-11 by human: A staged. Build epic active/north_up_imaging_staged.md (phase 1 = north-up-import, PyAutoArray#738) (stage 1 phases 1-5 opt-in, stage 2 default switch). Research deliverable complete; human to close #737 and this task.
+- tier: judge — merge mode: human /prm
+
+## north-up-import
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/738
+- issued: 2026-12-11
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- epic: north-up imaging, stage 1 phase 1 of 5 (stage 2 = default switch); decision PyAutoArray#737
+- worktree: ~/Code/PyAutoLabs-wt/north-up-import
+- heart-override: Heart RED overridden by human 2026-12-11 (development only; unrelated PyAutoFit CI / workspace smoke)
+- coordination: interferometer-dirty-map-noise, interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray; their library PRs are merged; disjoint files)
+- prompt: active/north_up_imaging_staged.md
+- repos:
+  - PyAutoNerves: feature/north-up-import
+  - PyAutoArray: feature/north-up-import
+- next: implement phase 1 (Nerves card, Array orientation= import, Header, WCS pixel mapping, tests), then ship_library (Nerves first)
 - tier: judge — merge mode: human /prm

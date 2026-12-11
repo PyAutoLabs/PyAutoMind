@@ -18,7 +18,8 @@ Themes:
 Difficulty: large
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
+Issued: 2026-12-11
 Consequence: judge
 Witness: Stage 1 is done when all of these hold. A north-up FITS (CD1_1<0, CD2_2>0) imported with the new orientation step gives +y = north, +x = west, with assertions (known-answer test, not a round trip, asymmetric PSF and mask). A save and reload through every image/mask writer keeps data, noise, PSF, mask, covariance and over-sampling registered. Resuming or chaining across frames raises an error. The migration helper reproduces the old-frame image to machine precision on reflected grids for every profile family and angle branch. Existing user files and scripts behave exactly as before unless the user opts in.
 Review-minutes: 20
