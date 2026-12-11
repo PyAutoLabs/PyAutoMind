@@ -241,3 +241,17 @@
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
 - next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
+
+## joint-inversion-p0-design
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/733
+- issued: 2026-12-11
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Fable 5.2; design note delegated to an Opus 5.5 worker)
+- status: research (design only; no claim/worktree)
+- prompt: active/joint_inversion_p0_design.md
+- epic: joint-inversion (phase 0)
+- note: design-only phase. Deliverable is a design note on the issue plus the phase 1 (PyAutoArray) and phase 2 (PyAutoGalaxy, PyAutoLens, autolens_workspace_test) prompts. No source edits, no branch.
+- tier: supervised — merge mode: none (design note on the issue; no branch, no PR)
+- heart-red-override:
+  - authorized: live human, in chat 2026-12-11 ("Yes, override RED"), for this design-only phase; no release
+  - red-reasons: PyAutoFit CI failure (Tests workflow, run 48783577293); PyAutoInsight lint failure; autolens_inference red; autolens_workspace_developer red; worktree drift 2 dirty
+  - recorded: https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626034990

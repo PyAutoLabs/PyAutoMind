@@ -156,5 +156,5 @@ epic, never picked standalone.
 ## joint-inversion
 - title: Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle
 - ledger: draft/feature/autoarray/joint_inversion_epic.md
-- status: FILED 2026-12-11 — rules R1–R9 approved by the human; phase 0 (design note) is the only prompt written.
+- status: PHASE 0 IN PROGRESS 2026-12-11 — design note on PyAutoArray#733; rules R1–R9 approved by the human.
 - notes: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.
