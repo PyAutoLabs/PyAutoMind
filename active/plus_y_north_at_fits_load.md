@@ -65,3 +65,16 @@ This applies to essentially every user with real data, not only Euclid.
 - Builds on the DR1 task's phase-1 conversion table (PyAutoLens native -> sky -> COOLEST -> lenstronomy -> herculens)
   and its phase-3 utilities; reuse them for the witness.
 - Interacts with the workspace WCS guide (DR1 task phase 4): the guide must describe whichever convention wins.
+
+## Decision (research done 2026-12-11; awaiting human judgment)
+Recommend **A**: flip rows at load and save in the 2D image classes (Array2D/Mask2D/Grid2D.from_fits, primary beam,
+native_for_fits, fits_imaging; never in Nerves `fitsable`), flip every file, keep +x west, frame card in the FITS
+header with legacy detection, one breaking release with a y-mirror migration helper.
+Witness: imaging chi²/N 1.022 under the right rule for both loads; interferometer (#736) fits A (1.041) not the
+current frame (461.8), reversed on a pre-#736 stack (control); COOLEST export exact under A with no code change.
+Inventory: 12 BREAKS / 8 MIGRATES (real-data results and companion JSONs, `pixel_coordinates_wcs_2d_from`, euclid
+`sky_frame.py`, old outputs/caches). Supersedes the "KEEP the current conventions" bullet of the sky-orientation epic phase 3.
+Evidence: Science/scratch/plus_y_north_research_2026-12/ (decision.md, known_answer_results.md, inventory.md,
+options_evidence.md); summary on PyAutoArray#737.
+Open for the human: (1) adopt A as described? (2) ship #736 alone in the next release, or hold it so imaging and
+interferometer change in one release?

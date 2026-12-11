@@ -285,5 +285,5 @@
   - PyAutoGalaxy (no branch — research, read-only)
   - PyAutoLens (no branch — research, read-only)
 - note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
-- next: witness (known-answer script + interferometer check), inventory, A/B/C comparison, migration plan → decision.md for the human
+- next: research done 2026-12-11, recommends A (decision.md in Science/scratch/plus_y_north_research_2026-12/, summary on #737). Human to judge: adopt A? hold #736 for a joint release? Then file the phase prompts (libraries, workspaces/HowTos, euclid pipeline, Eyes re-render, a2744 frame, rxj1131 check).
 - tier: judge — merge mode: human /prm
