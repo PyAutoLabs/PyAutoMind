@@ -15,7 +15,7 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: a design note posted on this phase's issue gives a decision with rationale for every question Q1–Q12 below, the human signs it off, and the phase 1 and phase 2 prompts are written into Mind with the locked decisions.
+Witness: a design note posted on this phase's issue gives a decision with rationale for every question Q1–Q13 below, the human signs it off, and the phase 1 and phase 2 prompts are written into Mind with the locked decisions.
 Review-minutes: 30
 Unattended: ready
 Lane: any
@@ -31,7 +31,14 @@ comment on this phase's issue, in the style of the PyAutoLens#599 note
 (options weighed, one decision and its rationale per question, a locked API
 sketch), followed by the phase 1 and phase 2 prompts.
 
-Read the epic ledger first. Its rules R1–R9 were approved by the human on
+Read the epic ledger first, then
+`Science/active/euclid_detailed/wiki/project/2026-12-08-exposure-level-modelling-plan.md`
+and `Science/scratch/exposure_joint_inversion/test_shared.py` (the ledger's
+findings E1–E7 summarise them; that project's phase 2 is this epic's phases
+1–2 and its exposures are the first real data). Read only; nothing in the
+science project is edited.
+
+The ledger's rules R1–R9 were approved by the human on
 2026-12-11 and are not reopened here; this phase works out the detail under
 them. Read @PyAutoArray `autoarray/inversion/`, `autoarray/preloads/`,
 `autoarray/dataset/dataset_model.py` and `autoarray/fit/fit_dataset.py`,
@@ -88,7 +95,16 @@ user states it. Which adapt image builds the mesh in the multi-wavelength case
 and the reference dataset only, including source-plane extent and border
 relocation. Mask footprint across datasets.
 
-**Q8 — Registration inputs and conventions.** Check whether the PyAutoReduce
+**Q7b — Border relocation (E2).** Decide between relocating the mesh once
+against the reference dataset's border and not relocating it, and say how each
+dataset's data grid relocates.
+
+**Q8 — Registration inputs and conventions.** E3 has measured that a rigid
+offset plus rotation is not enough for native Euclid VIS pixels: design the
+per-dataset linear map (2×2 plus offset) on `DatasetModel`, how it composes
+with the existing offset and rotation, how it is fixed from a WCS or left
+free, and which phase it lands in. Use the E5 selftest as the model for the
+R5.6 witness. Check whether the PyAutoReduce
 frame manifest records each frame's roll relative to the reference or only
 `target_pixel`; if it does not, write a small PyAutoReduce prompt. Check
 whether a rigid offset plus roll is accurate enough across a cutout. Pin the
@@ -111,9 +127,19 @@ and multi-wavelength likelihoods, the visualizer's output layout, the
 `autolens_visualization` folders and `viz_manifest.yaml` entries, and where
 the Eyes review gate sits in phases 4 and 8.
 
+**Q11b — Compatibility with per-dataset convolution and masks (E6, E7).** Each
+dataset keeps its own convolution scheme and its own mask pixel count; say how
+the joint Analysis loops over datasets under JAX and what that does to compile
+time for 2 to 8 exposures.
+
 **Q12 — Lifecycle vocabulary.** Likelihood family and model names for the
 profiling registry, the reference instrument, the mesh types and setups
 covered first, and the Pulse and Insight entries each new likelihood needs.
+
+**Q13 — Flux scale in the summed case (E4).** Shared amplitudes need every
+exposure on one zero point. Decide whether that is a loader responsibility
+only, or whether the joint Analysis also carries a per-dataset flux scale
+(fixed or free), and how that relates to the per-band flux scale of Q4.
 
 ## Deliverable
 
