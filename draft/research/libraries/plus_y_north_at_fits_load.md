@@ -49,6 +49,17 @@ This applies to essentially every user with real data, not only Euclid.
 - C. A per-dataset or global opt-in (e.g. a config or `from_fits` argument) defaulting to the current behaviour, with
   a deprecation path towards A.
 
+## Update 2026-12-11: interferometer already went north-up
+- PyAutoArray#735 (merged: Array#736, Galaxy#847, Lens#920; workspace PRs autolens_workspace#742,
+  autogalaxy_workspace#292 wait on the release) made interferometer data north-up, east-left (+y north, +x west) by
+  negating v in every transform kernel. That is option A's frame. Evidence and the known-answer test pattern (hand-written
+  sky-frame input, never a round trip) are in `active/interferometer_uv_sign_convention.md` and
+  `test_autoarray/operators/test_uv_sign_convention.py`.
+- Until imaging follows, an imaging fit and an interferometer fit of the same lens on real data report y centres and
+  angles with opposite signs; the interferometer release note says so. That mismatch now weighs on the A/B/C choice.
+- Human decision 2026-12-11: the imaging convention work comes straight after the interferometer task. Check whether the
+  "not before Euclid DR1 v1.0" gate above still holds, and ask the human if it does.
+
 ## Notes
 - Builds on the DR1 task's phase-1 conversion table (PyAutoLens native -> sky -> COOLEST -> lenstronomy -> herculens)
   and its phase-3 utilities; reuse them for the witness.
