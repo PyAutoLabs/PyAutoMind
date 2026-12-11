@@ -232,9 +232,12 @@
 ## results-site-multilens
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1850
 - session: ed8cc979-8b76-42c9-adee-514725ac6fcc
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1851
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/210
 - repos: PyAutoFit, autolens_assistant
 - branch: feature/results-site-multilens
 - worktree: ~/Code/PyAutoLabs-wt/results-site-multilens
 - epic: results-library (rolling publish out; found publishing slacs_bells_subhalo_grid 2026-12-11)
-- next: PyAutoFit text-path scrub + grid stages; hpc/sync RESULTS_SITE_HOOK; project scripts/site_hook.py; after merge RAL pull (approved 12-11) and republish
+- project: slacs_bells_subhalo_grid hpc/sync updated (33a7d73), results_site_hook.py (7d15804), sync.conf RESULTS_SITE_HOOK + RAL settings
+- next: human /prm PyAutoFit#1851 then autolens_assistant#210; then HPCPullPyAuto (approved 12-11), copy the new hpc/sync into the project, push results_site_hook.py to RAL, republish; check 0 leaks, one row per lens, one grid stage; close #1850
