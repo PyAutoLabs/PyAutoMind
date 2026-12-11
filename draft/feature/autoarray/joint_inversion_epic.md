@@ -79,6 +79,14 @@ Earlier plans:
   across exposures; design decision D2 deferred the literal joint solve to a
   follow-up prompt `multi_joint_stack_inversion`, which was never written.
   This epic is that follow-up, widened.
+- **`Science/active/euclid_detailed/wiki/project/2026-12-08-exposure-level-modelling-plan.md`
+  (2026-12-08, live).** Joint lens modelling on the individual Euclid VIS
+  exposures (2–8 long exposures per lens). Its phase 0 and phase 1 are done
+  with today's library (a factor graph, separate reconstructions); its
+  **phase 2 is this epic's phases 1–2** (a `JointInversion`, an
+  `AnalysisImaging` holding N datasets, a per-dataset linear astrometric map)
+  and its phase 3 science runs wait on it. Found after this epic was filed;
+  its measured findings are recorded as E1–E7 below.
 
 Code state (PyAutoArray paths under `autoarray/`):
 
@@ -191,6 +199,48 @@ profiling and inference campaigns. Fit-type cues go in legends only.
 scope from the start. Cross-channel regularization for interferometer
 datacubes uses the same machinery and is out of scope.
 
+## Findings from the euclid_detailed exposure plan (added 2026-12-11)
+
+Measured in that project on real VIS exposures. They are inputs to phase 0;
+where one changes a rule above, the change is the session's proposal and the
+human confirms it in the phase 0 sign-off.
+
+- **E1 — The summed solve already works by hand.**
+  `Science/scratch/exposure_joint_inversion/test_shared.py`: two simulated
+  exposures, offset and rotated 20 degrees, shared Delaunay mesh, summed
+  curvature matrices and data vectors, one solve.
+- **E2 — Border relocation breaks the shared mesh.** With `shared_preloads`
+  and border relocation on (the default), mesh vertices still differ between
+  exposures (49 of 362 in the test). Proposed addition to R5: the mesh is
+  relocated once, against the reference dataset's border, or not at all; each
+  dataset's data grid still relocates on its own.
+- **E3 — A rigid offset plus rotation is not enough for native VIS pixels.**
+  The pixels are not square or orthogonal and differ between exposures. A best
+  rigid map leaves 0.05–0.3 px across a 201-px cutout within one observation
+  and 1.1–2.8 px between observations; adding anisotropic `pixel_scales`
+  reaches a median 0.075 px within 3 arcsec; a full affine reaches 0.014 px or
+  better. Proposed change to R5.3–R5.4: `DatasetModel` gains a per-dataset
+  linear map (2×2 plus offset) applied to every grid, from the WCS Jacobian at
+  the lens. The rigid map is adequate for parameter recovery and matters for
+  evidence comparisons.
+- **E4 — Shared amplitudes need one flux scale.** Exposures carry their own
+  zero points and pixel areas (up to 3 % apart); whole observations can differ
+  by 12 %. The project's loader rescales to one zero point before fitting.
+- **E5 — The conventions have been checked once on real astrometry.**
+  `scripts/exposure_imaging_selftest.py` in that project: the true model
+  through `FitImaging` + `DatasetModel` gives chi-squared per pixel of
+  0.96–1.07 in every exposure; negating the rotation or the offset, or
+  dropping the up-down flip, gives 1.2–18. This is the model for the R5.6
+  witness.
+- **E6 — Per-dataset convolution.** The standard over-sampled convolution with
+  a native effective-PSF stamp applies the pixel box twice (11–12 % core
+  residuals); a "deboxed" 3× kernel reaches about 2 %. The joint Analysis must
+  let each dataset keep its own convolution scheme.
+- **E7 — Cost and JAX shape.** Masks differ in pixel count, so exposures are a
+  Python loop and compile time grows with N (3–8 is acceptable). On an A100
+  the factor-graph fit of 8 exposures costs 4–6 ms per likelihood (21 ms
+  deboxed) against 0.8 ms for the mosaic; JAX on CPU scales poorly.
+
 ## Open for phase 0
 
 Recommendations are the session's; the human decides.
@@ -228,7 +278,7 @@ shipping.
 | 6 | Multi-wavelength wiring, per-band parameters, colour figures | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | parity script; zero-coupling fit equals the `shared_preloads` factor graph | large |
 | 7 | `wavelength_dependence` examples and SLaM | autolens_workspace | examples run in smoke | medium |
 | 8 | Lifecycle, multi-wavelength and mixed: 8a figures + Eyes review, 8b profiling (decides the block-tridiagonal route), 8c inference | as phase 4 | as phase 4, per likelihood | medium to large, compute |
-| 9 | Real data: F814W frames, F814W + F160W, Euclid VIS + NISP | Cortex science projects, euclid_strong_lens_modeling_pipeline | recorded in Cortex, not here | separate |
+| 9 | Real data: Euclid VIS exposures (`euclid_detailed` phase 3, the first consumer), F814W frames, F814W + F160W, Euclid VIS + NISP | Cortex science projects, euclid_strong_lens_modeling_pipeline | recorded in Cortex, not here | separate |
 
 Phases 0 to 4 are a self-contained first deliverable with no new science.
 
@@ -262,3 +312,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-11 — Phase 0 issued as PyAutoArray#733 (prompt moved to
   `active/joint_inversion_p0_design.md`). Heart was RED at the door; the human
   authorized the development override for this design-only phase in chat.
+- 2026-12-11 — Found the live `euclid_detailed` exposure-level plan
+  (2026-12-08) after filing; the first survey searched Mind, Memory, Cortex
+  and GitHub but not the science projects. Findings E1–E7 added; E2 and E3
+  propose changes to R5 for the human to confirm at the phase 0 sign-off.
