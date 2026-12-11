@@ -1631,7 +1631,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_writer_one_task_per_root_cause.md">Maintenance writer: one task per root cause, caps from review-minutes-actual</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/854">issue #854</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_writer_one_task_per_root_cause.md">Maintenance writer: one task per root cause, caps from review-minutes-actual</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/854">issue #854</a> — issued 2026-12-11 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/855">PyAutoBrain#855</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_writer_one_task_per_root_cause.md
