@@ -8,6 +8,7 @@
   - PyAutoGalaxy: feature/cluster-visualization-hessians (PR https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846, merge first)
   - PyAutoLens: feature/cluster-visualization-hessians (PR https://github.com/PyAutoLabs/PyAutoLens/pull/919)
 - coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files: interferometer fit/plots vs cluster Hessians/visualization)
+- coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files: interferometer test values vs lens_calc/point analysis/conftest)
 - prompt: active/cluster_usability_p4d_visualization_hessian_reuse.md
 - heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
 - next: human /prm PyAutoGalaxy#846 then PyAutoLens#919. Part A bit-identical; Part B within 1e-11 abs (misses plan's 1e-10 per-element relative on near-zero components; PNGs identical). Laptop cold tutorial completes in 1784 s (fit 1123 s, hessian 365 s). Evidence Science/scratch/cluster_usability_timing/p4d/impl/RESULTS.md
@@ -261,6 +262,8 @@
 - prompt: active/interferometer_uv_sign_convention.md
 - repos:
   - PyAutoArray: feature/interferometer-uv-sign-convention
+  - PyAutoGalaxy: feature/interferometer-uv-sign-convention
+  - PyAutoLens: feature/interferometer-uv-sign-convention
   - autolens_workspace (workspace phase, after the library)
   - autogalaxy_workspace (workspace phase, after the library)
 - next: library-dev 2026-12-11 — negate v via one helper at every transform kernel + known-answer tests (Hannah's test_sky_orientation); Heart RED overridden by human; supervised, human /prm. pyuvimage must drop V_SIGN in the same release — Hannah agreed 2026-12-11 (via Jammy, Slack). Release note also flags imaging-vs-interferometer y/angle sign mismatch until imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md) lands — human: that work comes next.
