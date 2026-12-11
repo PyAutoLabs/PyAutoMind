@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 28 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 315 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1737,6 +1737,14 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
+<details><summary>📋 <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/738">issue #738</a> — issued 2026-12-11 — library-dev</summary>
+
+```
+Use the start-dev skill. active/north_up_imaging_staged.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — awaiting-input</summary>
 
 ```
@@ -1876,7 +1884,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 244 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 243 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1927,7 +1935,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 50</summary>
+<summary><b>feature</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2109,14 +2117,6 @@ Use the start-dev skill. draft/feature/pyautobrain/unblock_table_in_digest_and_a
 
 ```
 Use the start-dev skill. draft/feature/pyautoheart/release_validation_check_howto_stored_fit_result.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autoarray/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — autoarray · large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autoarray/north_up_imaging_staged.md
 ```
 
 </details>
@@ -3520,7 +3520,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-11 | issued | <a href="active/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
-| 2026-12-11 | filed | <a href="draft/feature/autoarray/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first…</a> |
+| 2026-12-11 | issued | <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first…</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the…</a> |
