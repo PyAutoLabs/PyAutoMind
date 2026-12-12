@@ -1,3 +1,15 @@
+Shipped and released 2026-12-12 in **2026.12.12.1**. Human `/prm` merged both workspace PRs after the release.
+
+- Libraries (merged 2026-12-11, released 2026.12.12.1): PyAutoArray#736, PyAutoGalaxy#847, PyAutoLens#920. The MeasurementSet uv convention is adopted, with v negated in every transform kernel, so interferometer images are no longer flipped north–south. `uv_wavelengths` stay stored exactly as a MeasurementSet holds them; `transformer_util.uv_wavelengths_sky_frame_from` converts to the image frame.
+- Workspaces: autolens_workspace#742 (10240c94) and autogalaxy_workspace#292 (b154e19e), docs only: casa_reduction exports UVW unchanged. The SDP.81 new frame was checked by eye by Jammy.
+- Missed test-suite repins were fixed in autolens_workspace_test#388 (task autolens-test-smoke-repins): nufft.py's independent recipe uses −v, and rectangular_dspl was repinned.
+
+Follow-ups (not done here):
+- Reply to Hannah on https://github.com/PyAutoLabs/.github/discussions/47 through `/community` (Ears).
+- Imaging +y-north at FITS load (`draft/research/libraries/plus_y_north_at_fits_load.md`).
+
+## Original prompt
+
 # Interferometer images are flipped north-south: adopt the MeasurementSet uv convention (negate v in the library)
 
 Type: bug

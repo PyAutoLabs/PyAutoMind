@@ -1,3 +1,15 @@
+Shipped and released 2026-12-12 in **2026.12.12.1**. Human `/prm` merged the workspace PR after the release.
+
+- Libraries (merged 2026-12-11, released 2026.12.12.1): PyAutoArray#734, PyAutoGalaxy#845, PyAutoLens#918. Interferometer dirty noise, S/N and residual maps are now in natural-weighting units; plots use Jy; HilbertSNR defaults to `peak=0.15, peak_power=4` (the human's more_peak choice, hilbert-snr-high-snr / PyAutoArray#732).
+- Workspace: autolens_workspace#741 (merge a6af81fd): interferometer adapt images match imaging (S/N per beam, no dirty-beam clip).
+- Test repins for the new HilbertSNR default: autogalaxy_workspace_test#145, autolens_workspace_test#386.
+
+Follow-ups (not done here):
+- SLACS/BELLS refits with the more_peak default.
+- The workspace imaging SLaM scripts still use an S/N-3-capped adapt map rather than HilbertSNR.
+
+## Original prompt
+
 # Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless; plots label Jy data as e-/s
 
 Type: bug

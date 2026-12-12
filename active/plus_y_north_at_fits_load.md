@@ -54,7 +54,7 @@ This applies to essentially every user with real data, not only Euclid.
 - PyAutoArray#735 (merged: Array#736, Galaxy#847, Lens#920; workspace PRs autolens_workspace#742,
   autogalaxy_workspace#292 wait on the release) made interferometer data north-up, east-left (+y north, +x west) by
   negating v in every transform kernel. That is option A's frame. Evidence and the known-answer test pattern (hand-written
-  sky-frame input, never a round trip) are in `active/interferometer_uv_sign_convention.md` and
+  sky-frame input, never a round trip) are in `complete/2026/12/interferometer-uv-sign-convention.md` and
   `test_autoarray/operators/test_uv_sign_convention.py`.
 - Until imaging follows, an imaging fit and an interferometer fit of the same lens on real data report y centres and
   angles with opposite signs; the interferometer release note says so. That mismatch now weighs on the A/B/C choice.

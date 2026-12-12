@@ -90,27 +90,6 @@
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
 
-## interferometer-dirty-map-noise
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/724
-- issued: 2026-12-03
-- user-facing: true
-- community: https://github.com/PyAutoLabs/.github/discussions/47
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/741
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/734, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845, https://github.com/PyAutoLabs/PyAutoLens/pull/918
-- worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
-- coordination: small-datasets-covariance-cap (2026-12-12; this task's PyAutoArray PR #734 is merged; disjoint files)
-- coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
-- coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray and the workspaces; this task's library PRs are merged; disjoint files; same release)
-- coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
-- prompt: active/interferometer_dirty_maps_noise_units.md
-- repos:
-  - PyAutoArray: feature/interferometer-dirty-map-noise
-  - PyAutoGalaxy: feature/interferometer-dirty-map-noise
-  - PyAutoLens: feature/interferometer-dirty-map-noise
-  - autolens_workspace: feature/interferometer-dirty-map-noise
-- next: workspace PR open 2026-12-11 (autolens_workspace#741; smoke 7/7; Consequence judge -> human /prm, after the library release). Library merged (PyAutoArray#734, PyAutoGalaxy#845, PyAutoLens#918). After release: SLACS/BELLS refits with the more_peak default. Note: workspace imaging SLaM scripts still use an S/N-3-capped adapt map, not HilbertSNR
-
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
 - issued: 2026-12-03
@@ -220,31 +199,6 @@
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
 - next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Added scaled_both (snr_noise+snr_soft scale with peak): constant clustering, best uniform chi2 (51 vs 183 at 1000), mixed on compact clump. HUMAN CHOSE more_peak 2026-12-11 (replaces scaled_soft): HilbertSNR default peak=0.15, peak_power=4 for imaging+interferometer; redo SLACS/BELLS fits. Next: library change via start_dev. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
-
-## interferometer-uv-sign-convention
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/735
-- issued: 2026-12-11
-- user-facing: true
-- community: https://github.com/PyAutoLabs/.github/discussions/47
-- session: Claude Code desktop (Code tab); session ID unavailable
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/742
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/292
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/736
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/920
-- worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
-- coordination: small-datasets-covariance-cap (2026-12-12; this task's library PRs are merged; disjoint files)
-- coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
-- coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
-- prompt: active/interferometer_uv_sign_convention.md
-- repos:
-  - PyAutoArray: feature/interferometer-uv-sign-convention
-  - PyAutoGalaxy: feature/interferometer-uv-sign-convention
-  - PyAutoLens: feature/interferometer-uv-sign-convention
-  - autolens_workspace: feature/interferometer-uv-sign-convention
-  - autogalaxy_workspace: feature/interferometer-uv-sign-convention
-- next: workspace PRs open 2026-12-11 (autolens_workspace#742, autogalaxy_workspace#292; docs only; smoke autogalaxy+autolens PASS; SDP.81 new frame checked by eye by Jammy). Human /prm after the library release. Libraries merged (Array#736, Galaxy#847, Lens#920). After release: reply to Hannah on discussions/47; then imaging +y-north (draft/research/libraries/plus_y_north_at_fits_load.md).
 
 ## plus-y-north-at-fits-load
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/737
