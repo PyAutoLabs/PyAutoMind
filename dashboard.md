@@ -1791,7 +1791,7 @@ Use the start-dev skill. active/route_a_star_selection_on_wfc3_ir.md
 
 </details>
 
-<details><summary>📋 <a href="active/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance matrix full-size</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/739">issue #739</a> — issued 2026-12-12 — library-dev</summary>
+<details><summary>📋 <a href="active/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance matrix full-size</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/739">issue #739</a> — issued 2026-12-12 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/741">PyAutoArray#741</a></summary>
 
 ```
 Use the start-dev skill. active/small_datasets_cap_covariance_uncropped.md
