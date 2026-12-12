@@ -297,7 +297,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/738
 - issued: 2026-12-11
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/226, https://github.com/PyAutoLabs/PyAutoArray/pull/740
 - epic: north-up imaging, stage 1 phase 1 of 5 (stage 2 = default switch); decision PyAutoArray#737
 - worktree: ~/Code/PyAutoLabs-wt/north-up-import
 - heart-override: Heart RED overridden by human 2026-12-11 (development only; unrelated PyAutoFit CI / workspace smoke)
@@ -307,5 +308,5 @@
 - repos:
   - PyAutoNerves: feature/north-up-import
   - PyAutoArray: feature/north-up-import
-- next: 2026-12-12 all review findings fixed (4 Astra rounds); Nerves 390 / Array 2805 pass; smoke 7/7; scoped Heart GREEN; default loads byte-identical to HEAD. COMMITTED LOCALLY, NOT PUSHED: Nerves b6c9348, Array 42c66119. Round-5 Astra blocked by Codex usage limit. Human 2026-12-12 13:12: WAIT for round-5 Astra (Codex limit resets 15:12; ready: ~/Code/PyAutoLabs-wt/north-up-import/astra_round5/run.sh), only then ship_library (Nerves then Array), stop at PR-open. Stacked: small-datasets-covariance-cap (#739).
+- next: 2026-12-12 round-5 Astra (gpt-6.3) CLEAN; its one minor docstring point fixed (Array 40b3a56b). Shipped: Nerves#226 then Array#740 (merge Nerves first); Nerves 390 / Array 2805 pass; scoped Heart GREEN. Awaiting human /prm. Stacked: small-datasets-covariance-cap (#739) PR targets feature/north-up-import; retarget to main after #740 merges.
 - tier: judge — merge mode: human /prm
