@@ -224,6 +224,7 @@ only while a brief is open (`policy/shift_watcher.md`).
   - token-budget: <n>                # tokens the shift may spend, all sessions
   - max-workers: 4                   # optional: concurrent workers (default 4)
   - max-sessions: 8                  # optional: sessions this shift, all told (default 8)
+  - support-backend: claude          # review, close-out, update and attention
   - worker-backend: claude           # optional: claude (default) | codex
   - worker-mode: auto                # optional: auto (default) | dontAsk | acceptEdits — never bypassPermissions
   - sandbox: no                      # optional: yes marks a test shift
@@ -447,9 +448,11 @@ or automatic hook trust is enabled.
 Codex workers use the same task, proof and question contracts. Their local
 supervisor supplies liveness; unavailable/corrupt state holds the lease rather
 than declaring a crash. `/kill` targets that supervisor; the existing retry
-and `/drop` rules remain unchanged. Codex's pre-ship review runs in a fresh
-Opus CLI session through the accounted review helper, and close-outs remain
-Opus. Thus **both CLI logins are required even with `merge-cap: 0`**. Reviews
+and `/drop` rules remain unchanged. The optional `support-backend:` defaults to `claude`
+for pre-ship review, close-out, updates and attention. This mixed mode requires
+both logins even with `merge-cap: 0`. With Codex workers only, selecting
+`support-backend: codex` runs each role in a separate Codex session using
+the declared model and effort. The reviewer is read-only. Reviews
 are included in the worker's token accounting; live/incomplete usage retains
 its reservation. Backend identity is stored per lease, so old sessions are
 observed using their own backend. Preparation and the explicit no-op smoke
