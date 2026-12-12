@@ -2,7 +2,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/739
 - issued: 2026-12-12
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/741
+- next: 2026-12-12 PR #741 open, base feature/north-up-import (stacked on #740); 2810 tests pass, smoke 7/7 with this branch. Merge after Nerves#226 and Array#740; confirm #741 retargets to main before merging (GitHub only auto-closes #739 on a main merge). Awaiting human /prm.
 - worktree: ~/Code/PyAutoLabs-wt/small-datasets-covariance-cap
 - prompt: active/small_datasets_cap_covariance_uncropped.md
 - repos:
