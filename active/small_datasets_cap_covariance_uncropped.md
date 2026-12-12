@@ -9,7 +9,8 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
+Issued: 2026-12-12
 Consequence: judge
 Witness: With PYAUTO_SMALL_DATASETS=1, a default `Imaging.from_fits` of an 18x18 image with a full 324x324 diagonal covariance (variance = 1 + disk pixel id) returns a 256x256 covariance whose diagonal equals 1 + the retained data values; a covariance already built for the capped 16x16 pixels (256x256) is used as given; with the env var unset nothing changes; and an image narrower than the cap on one axis is cropped per axis, never with a negative slice.
 Review-minutes: 5

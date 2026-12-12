@@ -1,3 +1,17 @@
+## small-datasets-covariance-cap
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/739
+- issued: 2026-12-12
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/small-datasets-covariance-cap
+- prompt: active/small_datasets_cap_covariance_uncropped.md
+- repos:
+  - PyAutoArray: feature/small-datasets-covariance-cap
+- stacked-on: north-up-import (branch feature/north-up-import, local commit 42c66119; PR base feature/north-up-import, retarget to main after #738 merges)
+- note: bundle PyAutoNerves is a detached worktree at north-up Nerves b6c9348 (not claimed; no Nerves changes in this task)
+- tier: judge — merge mode: human /prm
+- next: tests (control-run first), then per-axis crop + default-load covariance crop
+
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
@@ -253,6 +267,7 @@
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/920
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-uv-sign-convention
+- coordination: small-datasets-covariance-cap (2026-12-12; this task's library PRs are merged; disjoint files)
 - coordination: interferometer-dirty-map-noise (human-approved 2026-12-11 to share PyAutoArray; disjoint files; same release)
 - coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
 - prompt: active/interferometer_uv_sign_convention.md
@@ -286,10 +301,11 @@
 - epic: north-up imaging, stage 1 phase 1 of 5 (stage 2 = default switch); decision PyAutoArray#737
 - worktree: ~/Code/PyAutoLabs-wt/north-up-import
 - heart-override: Heart RED overridden by human 2026-12-11 (development only; unrelated PyAutoFit CI / workspace smoke)
+- coordination: small-datasets-covariance-cap (human-approved 2026-12-12: stacked PR on feature/north-up-import, PyAutoArray dataset_util.py/imaging dataset.py; ships after #738)
 - coordination: interferometer-dirty-map-noise, interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray; their library PRs are merged; disjoint files)
 - prompt: active/north_up_imaging_staged.md
 - repos:
   - PyAutoNerves: feature/north-up-import
   - PyAutoArray: feature/north-up-import
-- next: PAUSED 2026-12-11 night. Code complete, uncommitted in worktree; tests Nerves 390 / Array 2774 pass; smoke 7/7 PASS. Remaining: re-run interrupted Astra review, show scoped Heart RED (PyAutoFit CI) + evidence, get live human ship override, ship_library (Nerves then Array), stop at PR-open. Resume notes: worktree PROGRESS_north_up_import.md.
+- next: 2026-12-12 all review findings fixed (4 Astra rounds); Nerves 390 / Array 2805 pass; smoke 7/7; scoped Heart GREEN; default loads byte-identical to HEAD. COMMITTED LOCALLY, NOT PUSHED: Nerves b6c9348, Array 42c66119. Round-5 Astra blocked by Codex usage limit. Awaiting human: ship now or after round 5 -> ship_library (Nerves then Array), stop at PR-open. Stacked: small-datasets-covariance-cap (#739).
 - tier: judge — merge mode: human /prm
