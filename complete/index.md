@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2660 records across 12 buckets.
+2661 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -258,6 +258,7 @@ markers; everything below GENERATED is rebuilt.
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
+- [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 - [xdist-test-isolation](2026/12/xdist-test-isolation.md)
