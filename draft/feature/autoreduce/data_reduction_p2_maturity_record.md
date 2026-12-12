@@ -89,10 +89,10 @@ Proposed starting values (under D1-strict; proposed, not ruled):
 
 The schema, reader, generator and `--check` depend on nothing and can start
 now; phases 0, 1, 1b, 3 and 4 are independent of it. The starting values need
-ruling D1 (OPEN; recorded in the epic ledger): recommended, a bar counts as
+ruling D1 (RULED 2026-12-12, strict; recorded in the epic ledger): a bar counts as
 passed only when code on PyAutoReduce main reproduces the result through the
-autoreduce_workspace script; the alternative counts project-script results.
-Until D1 is ruled, the seed values stay marked proposed. Phases 7 and 8 need
+autoreduce_workspace script. The seed values are proposed under that rule
+and the human rules them row by row in this phase. Phases 7 and 8 need
 this phase.
 
 ## Evidence

@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1573,7 +1573,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 18 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 19 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; eleven phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8, 9b) plus 6d (lens-centring) and 9a (release…</summary>
 
@@ -1723,6 +1723,14 @@ Use the start-dev skill. draft/release/pyautoreduce/data_reduction_p9b_ecosystem
 
 ```
 Use the start-dev skill. draft/release/pyautoreduce/pyautoreduce_release_induction.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce/f814w_exposures_research_wave.md">F814W exposures research wave</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce/f814w_exposures_research_wave.md
 ```
 
 </details>
@@ -2092,7 +2100,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 28 · ral 27 · wsl-data 26 · gpu 1
+Lanes: any 254 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>

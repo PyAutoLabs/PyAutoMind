@@ -265,9 +265,10 @@ The human's intent, 2026-12-12 (quotes verbatim):
 - **R8. FITS products follow the north-up imaging epic's contract** (phase
   1b).
 
-## Decisions (D1-D3 open: the human has not ruled; D4 ruled)
+## Decisions (D1-D4 ruled)
 
-- **D1. When does a bar count as passed? OPEN.** Recommended: only when code
+- **D1. When does a bar count as passed? RULED 2026-12-12: strict.** The
+  human, on the recommendation below: "tihs is good". Recommended (now the rule): only when code
   on PyAutoReduce main reproduces the result through the autoreduce_workspace
   script (strict). On that rule nothing has a tick today and F160W exposures
   is nearest. Alternative: count project-script results (ticks F160W
@@ -280,17 +281,26 @@ The human's intent, 2026-12-12 (quotes verbatim):
   Follow-up: once phase 9a has shipped the first release, phase 9b puts to
   the human whether the test tightens from "code on PyAutoReduce main" to
   "released code".
-- **D2. Commit a small star-stamp evidence dataset? OPEN.** Commit a small
+- **D2. Commit a small star-stamp evidence dataset? RULED 2026-12-12: yes.**
+  The human: "yes do this". Commit a small
   star-stamp evidence dataset per researched instrument to
   autoreduce_workspace (a few hundred KB), reversing the `.gitignore` FITS
   ban for that folder, so star-residual sections run offline and in smoke
   tests. Recommended: yes. Blocks: phase 7.
 - **D3. F814W individual exposures: write up as untested, or run a research
-  wave first? OPEN.** The evidence does not show exposures are better for
+  wave first? RULED 2026-12-12 (below).** The evidence does not show exposures are better for
   F814W (T7: drizzling helps stars, 0.64-0.72); B's project expects a gain in
   lens cores but nobody measured it. Recommended: write up as "mosaic
   validated on stars to the level stated; exposures untested", and open a
   Cortex research wave separately. Blocks: phase 7 (F814W text).
+  **RULED 2026-12-12: the recommendation.** The human: "yes do ecommended
+  … This will act as a good example of us using the system we build in this
+  task". So phase 7 writes F814W as "mosaic validated on stars to the level
+  stated; exposures untested", and the F814W exposures research wave is filed
+  as its own prompt
+  (`draft/research/autoreduce/f814w_exposures_research_wave.md`), run as a
+  worked example of the research ladder (phase 3) and the library star tests
+  (phase 4) once they exist.
 - **D4. Does PyAutoReduce adopt PyAutoNerves? RULED 2026-12-12.** The
   human: "yes reduce uses nerves". Decision: PyAutoReduce and
   autoreduce_workspace adopt `autonerves` for layered config, the workspace
@@ -576,3 +586,7 @@ project. Both wait on the human.
   `cortex drift` clean for reduce_hst_f160w; reduce_hst_f814w keeps
   `category_status` while the human keeps it active until 421147 and 422307
   finish.
+- 2026-12-12: D1, D2, D3 RULED by the human, each as recommended (D1 "tihs
+  is good"; D2 "yes do this"; D3 "yes do ecommended", with the F814W
+  exposures research wave as a worked example of the system this epic
+  builds). Phase 1 and 1b started next.

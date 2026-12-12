@@ -82,8 +82,8 @@ is filed and unstarted).
 ## Dependencies
 
 Needs phase 2 (the maturity record and its reader), phase 7 (the write-ups
-the assistant answers from) and ruling D1 (OPEN in the epic ledger: when a
-bar counts as passed; recommended, only when code on PyAutoReduce main
+the assistant answers from) and ruling D1 (RULED 2026-12-12 in the epic ledger: when a
+bar counts as passed; strict, only when code on PyAutoReduce main
 reproduces the result through the autoreduce_workspace script, with the
 assistant going public only after a release). The release itself is phase
 9a (`draft/release/pyautoreduce/pyautoreduce_release_induction.md`); going

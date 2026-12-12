@@ -90,7 +90,7 @@ The findings to write up (science projects A =
   back. No reduction prose is duplicated there. Per-dataset precedent:
   `autolens_workspace/dataset/multi_galaxy/sdssj1011+0143/` (README.md,
   info.json, prep.py).
-- If D2 is ruled yes: the committed star-stamp dataset and the smoke-test
+- D2 is ruled yes (2026-12-12): the committed star-stamp dataset and the smoke-test
   entries it enables.
 
 ## Out of scope
@@ -104,7 +104,8 @@ The findings to write up (science projects A =
 ## Dependencies
 
 Needs phases 1 (separation), 2 (maturity record), 5 (per-dataset record) and
-6 (promoted routes), and two rulings, both OPEN in the epic ledger:
+6 (promoted routes), and two rulings, both RULED 2026-12-12 as recommended
+(epic ledger):
 
 - D2: commit a small star-stamp evidence dataset per researched instrument
   (a few hundred KB), reversing the `.gitignore` FITS ban for that folder, so
