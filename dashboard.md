@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 327 |
+| [Backlog](#backlog) | 328 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1565,12 +1565,12 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record</b> — 12 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 14 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; ten phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8) and the lens-centring prompt adopted as 6d; D1-D3 open…</summary>
+<details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; eleven phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8, 9b) plus 6d (lens-centring) and 9a (release…</summary>
 
 ```
-Continue the 'Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record' epic. Its canonical state lives in draft/feature/autoreduce/data_reduction_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b.
+Continue the 'Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem' epic. Its canonical state lives in draft/feature/autoreduce/data_reduction_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1) → 9 release (9a) and ecosystem induction (9b; needs 1, 1b, 2, 4, 5, 6, 7, 8); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b; precedent cti-upkeep for phase 9.
 ```
 
 </details>
@@ -1667,6 +1667,22 @@ Use the start-dev skill. draft/feature/autoreduce/data_reduction_p1b_fits_contra
 
 ```
 Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/release/pyautoreduce/data_reduction_p9b_ecosystem_induction.md">Data reduction phase 9b: induct PyAutoReduce, autoreduce_workspace and autoreduce_assistant into the whole…</a> — pyautoreduce · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/release/pyautoreduce/data_reduction_p9b_ecosystem_induction.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/release/pyautoreduce/pyautoreduce_release_induction.md">Induct PyAutoReduce into the PyAutoHands release machinery (date versioning)</a> — pyautoreduce · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/release/pyautoreduce/pyautoreduce_release_induction.md
 ```
 
 </details>
@@ -2028,7 +2044,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 249 · local-dev 28 · ral 27 · wsl-data 25 · gpu 1
+Lanes: any 250 · local-dev 28 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3619,19 +3635,6 @@ Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
 
 ```
 Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_with_real_group_members.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><b>release</b> — 1</summary>
-
-<details><summary>📋 <a href="draft/release/pyautoreduce/pyautoreduce_release_induction.md">Induct PyAutoReduce into the PyAutoHands release machinery (date versioning)</a> — pyautoreduce · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/release/pyautoreduce/pyautoreduce_release_induction.md
 ```
 
 </details>

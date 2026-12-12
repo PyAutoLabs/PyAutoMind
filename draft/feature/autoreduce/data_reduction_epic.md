@@ -1,7 +1,20 @@
-# Data reduction, formalised around PyAutoReduce: research write-ups, maturity bars, a per-dataset record and an assistant
+# Data reduction, formalised around PyAutoReduce: research write-ups, maturity bars, a per-dataset record, an assistant, a first release and ecosystem induction
 
 Type: feature
 Target: PyAutoReduce
+Themes:
+- reduce
+- release
+Difficulty: too-large
+Autonomy: human-required
+Priority: normal
+Status: campaign map: phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
+Consequence: judge
+Review-minutes: 30
+Unattended: needs-slicing
+Lane: any
+Epic: data-reduction
+Filed: 2026-12-12
 Repos:
 - PyAutoReduce
 - autoreduce_workspace
@@ -13,18 +26,18 @@ Repos:
 - PyAutoBrain
 - PyAutoBroca
 - autoreduce_assistant
-Themes:
-- reduce
-Difficulty: too-large
-Autonomy: human-required
-Priority: normal
-Status: campaign map: phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
-Consequence: judge
-Review-minutes: 30
-Unattended: needs-slicing
-Lane: any
-Epic: data-reduction
-Filed: 2026-12-12
+- PyAutoHeart
+- PyAutoHands
+- PyAutoDNA
+- PyAutoNerves
+- PyAutoEyes
+- PyAutoPulse
+- PyAutoMemory
+- PyAutoEars
+- PyAutoGut
+- PyAutoScientist
+- pyautolabs.github.io
+- autolens_assistant
 
 ## Brief
 
@@ -71,6 +84,9 @@ The human's intent, 2026-12-12 (quotes verbatim):
   north-up imaging epic (`active/north_up_imaging_staged.md`, active.md slug
   `north-up-imaging-staged`, PyAutoArray#737), which grew out of
   `active/sky_orientation_euclid_dr1_and_library.md`. Phase 1b carries it.
+- Added later the same day: "update plan to end with a PyAutoReduce release
+  and formal induction into the whole PyAuto ecosystem". Phase 9 carries it
+  and closes the epic.
 
 ## What already exists (surveyed 2026-12-12, four read-only Opus surveys)
 
@@ -260,6 +276,9 @@ The human's intent, 2026-12-12 (quotes verbatim):
   `draft/release/pyautoreduce/pyautoreduce_release_induction.md` ships; the
   recommendation therefore says "main", and the assistant going public should
   wait for a release. Blocks: phase 2 starting values, phase 8 gating.
+  Follow-up: once phase 9a has shipped the first release, phase 9b puts to
+  the human whether the test tightens from "code on PyAutoReduce main" to
+  "released code".
 - **D2. Commit a small star-stamp evidence dataset? OPEN.** Commit a small
   star-stamp evidence dataset per researched instrument to
   autoreduce_workspace (a few hundred KB), reversing the `.gitignore` FITS
@@ -271,6 +290,16 @@ The human's intent, 2026-12-12 (quotes verbatim):
   lens cores but nobody measured it. Recommended: write up as "mosaic
   validated on stars to the level stated; exposures untested", and open a
   Cortex research wave separately. Blocks: phase 7 (F814W text).
+- **D4. Does PyAutoReduce adopt PyAutoNerves? OPEN.** PyAutoNerves
+  (`autonerves`: layered config, workspace version handshake, test_mode).
+  The human's separation rule names autolens and autogalaxy; rule R2 also
+  lists autoarray and autofit; none of them names autonerves. For: one
+  config / version-handshake / test-mode convention across every workspace,
+  which the Heart smoke runner already speaks. Against: PyAutoReduce's base
+  install is PyAuto-free today and its CI clones no PyAuto chain.
+  Recommended: decide at the 9b census, after seeing what the smoke and
+  version-skew checks actually require; until then no autonerves import.
+  Blocks: the Nerves row of phase 9b only.
 
 ## Proposed starting values for the maturity record (proposed, not ruled)
 
@@ -291,12 +320,13 @@ One prompt per phase; each routes through /start_dev on its own, library
 first where a phase spans library and workspace. This ledger is never issued.
 Phases 0, 1, 1b, 2, 3 and 4 have no dependency on each other and can run in
 parallel; 5 needs 4; 6 needs 4; 7 needs 1, 2, 5, 6 and rulings D2, D3; 8
-needs 2, 7 and ruling D1.
+needs 2, 7 and ruling D1; 9 (9a, then 9b) needs 1, 1b, 2, 4, 5, 6, 7 and 8,
+and is the last phase: it closes the epic.
 
 - **Phase 0, close the loop on the two finished projects** (maintenance,
   small): file every unfiled finding from B's handoff and A's wrap-up
-  through intake (mapping F2, F3, F4 to phase 6 and F5 to phase 4 instead of
-  duplicating), write A's missing handoff file, fix the Cortex rows and
+  through intake (mapping F2, F3, F4, B3, B4 to phase 6 and F5 to phase 4
+  instead of duplicating), write A's missing handoff file, fix the Cortex rows and
   refresh A's stale `state.md`. Prompt
   `draft/maintenance/pyautomind/data_reduction_p0_close_the_loop.md`.
   Depends on nothing. Witness: every handoff row and wrap-up item has a
@@ -378,18 +408,46 @@ needs 2, 7 and ruling D1.
   Needs phases 2, 7 and ruling D1. Witness: discovery publishes exactly the
   general skills plus the passed-row instrument skills, a fixture flip
   publishes or hides the matching skill, and the assistant answers "should I
-  drizzle F160W?" from the record.
+  drizzle F160W?" from the record. The assistant is born private; it goes
+  public in phase 9b.
+- **Phase 9a, release-train wiring and the first PyAutoReduce release**
+  (release, medium): the existing prompt
+  `draft/release/pyautoreduce/pyautoreduce_release_induction.md` (filed
+  2026-08-24), adopted as a member. Its blocker PyAutoReduce#71 (PyPI name)
+  has shipped; at pick-up it re-surveys PyAutoHands against the CTI
+  release-train record (`complete/2026/11/cti-release-train-wiring.md`).
+  The human's answers in it stand (nightly cadence, family date version,
+  PyPI token from the Jammy2211 account then narrowed). The first live
+  publish is a human step: the first upload needs the human at the keyboard
+  for the PyPI token. Needs phases 1, 1b, 2, 4, 5, 6, 7 and 8. Witness (its
+  "Done when"): a `pyautoreduce` release runs end to end through
+  `release.yml`, TestPyPI then live, with a family-shaped `YYYY.M.D.N`
+  version, and every omission from the release machinery is commented.
+- **Phase 9b, ecosystem induction** (release, too-large, human-required;
+  slice at pick-up, one organ or surface per slice): a census of every organ
+  and surface that enumerates libraries, workspaces or assistants, written
+  as a table in this ledger, then one slice per organ or surface (Mind,
+  Hands, Heart, DNA, Nerves per D4, Eyes, Pulse, Insight as a deliberate
+  omission, Memory, Ears, Broca, Gut, Cortex, Brain, public front doors,
+  downstream pointers), autoreduce_assistant going public, the D1
+  follow-up, and the close-out. Prompt
+  `draft/release/pyautoreduce/data_reduction_p9b_ecosystem_induction.md`.
+  Needs 9a. Witness: `pip install pyautoreduce` installs a family-shaped
+  date version and the nightly includes the repo; Heart's readiness verdict
+  covers the library and its workspace; the census table has one row per
+  organ and surface, each "inducted" with its PR or "deliberately omitted"
+  with the reason; autoreduce_assistant is public with its Heart newborn
+  legs passed.
 
 ## Finding mapping for phase 0
 
 Findings from the two projects that later phases cover are mapped here rather
 than filed again: F2 (library PSF route) -> phase 6a; F3 (exposure-level
 product) -> phase 6c; F4 (per-exposure sky) -> phase 6b; F5 (star aliasing
-test) -> phase 4. Phase 0 completes this table for every remaining row. Note
-for phase 0: phase 6e also names B3 (TweakReg trigger) and B4 (IR driz_cr
-clipping), which phase 0's list says to file; by phase 0's own rule (a finding
-a later phase covers is mapped, not duplicated), phase 0 records how they
-relate to 6e here.
+test) -> phase 4; B3 (TweakReg trigger not wired) and B4 (IR driz_cr clips
+star cores) -> phase 6e, which owns the fix for both, so phase 0 files no
+duplicate prompt for either. Phase 0 completes this table for every
+remaining row.
 
 ## Linked epics
 
@@ -402,6 +460,14 @@ relate to 6e here.
   its phase 1c (`draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`,
   the frames manifest Jacobian and roll) stays in that epic and is cited by
   phases 1b and 6c here.
+- **`cti-upkeep`** (`draft/maintenance/autocti/cti_upkeep_epic.md`): the
+  precedent for phase 9. Its phase 1 "release-train wiring + first modern
+  release" (record `complete/2026/11/cti-release-train-wiring.md`) and its
+  later phases (integration parity, profiling birth, figures / assistant /
+  docs currency) wired a sixth library through Hands LIB_PROJECTS /
+  release.yml / python_matrix / pre_build / COLAB_PROJECTS, Nerves
+  setup_colab, Heart release_gate + integrate / validation / docs-build
+  rows, wiki-currency and the release dispatch.
 
 ## Related prompts (not moved or re-filed)
 
@@ -410,8 +476,9 @@ relate to 6e here.
   `Phase: 6d`).
 - `draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`:
   member of `joint-inversion` (phase 1c); cited by 1b and 6c.
-- `draft/release/pyautoreduce/pyautoreduce_release_induction.md`: related;
-  gates the assistant going public (see D1).
+- `draft/release/pyautoreduce/pyautoreduce_release_induction.md`: adopted as
+  member phase 9a (`Epic: data-reduction`, `Phase: 9a`); gates the assistant
+  going public (see D1 and phase 9b).
 - `draft/research/pyautoreduce/legacy_flux_scale_parity.md`: related, low
   priority.
 - Active task `route-a-star-selection-wfc3-ir` (PyAutoReduce#97,
@@ -428,3 +495,8 @@ relate to 6e here.
   R1-R8 approved by the human; D1-D3 open; ten phase prompts filed (0, 1,
   1b, 2, 3, 4, 5, 6, 7, 8) and the lens-centring prompt adopted as 6d.
   Nothing started.
+- 2026-12-12: phase 9 added on the human's instruction ("update plan to end
+  with a PyAutoReduce release and formal induction into the whole PyAuto
+  ecosystem"). The existing release-induction prompt was adopted as 9a and a
+  new 9b prompt (ecosystem induction) was filed; open decision D4 (PyAutoNerves)
+  added; B3 and B4 mapped to phase 6e. Nothing started.

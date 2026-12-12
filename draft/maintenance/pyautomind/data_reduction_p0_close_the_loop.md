@@ -50,8 +50,7 @@ still lists wave 2 runs as open.
 ## Scope
 
 - File through intake every unfiled finding from B's
-  `wiki/project/handoff_pyautoreduce.md` and `wiki/project/drafts/`: B3
-  TweakReg trigger, B4 IR driz_cr clipping, B5, F2 library PSF route, F3
+  `wiki/project/handoff_pyautoreduce.md` and `wiki/project/drafts/`: B5, F2 library PSF route, F3
   exposure-level product, F4 per-exposure sky, F5 star aliasing test, F6
   detector-angle weight test for IR, and L1 exposure-level modelling
   requirements (to be filed with Euclid phase 2, as the handoff says). Also
@@ -59,8 +58,10 @@ still lists wave 2 runs as open.
   QA checks.
 - Where a finding is covered by a later phase of this epic (F2, F3, F4 ->
   phase 6; F5 -> phase 4), do not file a duplicate: record the mapping in
-  the epic ledger ("Finding mapping for phase 0") instead. Phase 6e also
-  names B3 and B4; record how they relate to it by the same rule.
+  the epic ledger ("Finding mapping for phase 0") instead. B3 (TweakReg
+  trigger not wired) and B4 (IR driz_cr clips star cores) map to phase 6e,
+  which owns the fix for both: file no duplicate prompt for either; the
+  ledger already records the mapping.
 - `result` and `lesson` Cortex ledger entries are written only in the
   human's words (Cortex `REFERENCE.md:32,60-63`), so findings go in as Mind
   prompts, not as Cortex results.

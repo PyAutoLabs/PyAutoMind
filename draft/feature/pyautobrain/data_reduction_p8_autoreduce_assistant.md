@@ -54,7 +54,8 @@ is filed and unstarted).
 - Birth through the Clone Agent's `lightweight-seed` from autolens_assistant;
   add a reduction entry to the clone rename table's `DOMAIN_NOUNS`. Born
   private; public only after its Heart newborn legs pass and PyAutoReduce has
-  a release.
+  a release. Going public is done in phase 9b
+  (`draft/release/pyautoreduce/data_reduction_p9b_ecosystem_induction.md`).
 - Always-available layer: general reduction skills (`ar_` prefix: reduce a
   target, read a dataset's `reduction.md` / `reduction.png`, judge a PSF with
   the star tests, choose mosaic or exposures from pixels per FWHM, noise
@@ -73,8 +74,8 @@ is filed and unstarted).
 
 ## Out of scope
 
-- Making the assistant public before PyAutoReduce has a release and the
-  Heart newborn legs pass.
+- Making the assistant public: phase 9b does that, after the first release
+  (phase 9a) and once the Heart newborn legs pass.
 - Ruling maturity rows (phase 2 and the human).
 - Euclid skills.
 
@@ -84,8 +85,10 @@ Needs phase 2 (the maturity record and its reader), phase 7 (the write-ups
 the assistant answers from) and ruling D1 (OPEN in the epic ledger: when a
 bar counts as passed; recommended, only when code on PyAutoReduce main
 reproduces the result through the autoreduce_workspace script, with the
-assistant going public only after a release). The release itself is
-`draft/release/pyautoreduce/pyautoreduce_release_induction.md`.
+assistant going public only after a release). The release itself is phase
+9a (`draft/release/pyautoreduce/pyautoreduce_release_induction.md`); going
+public is phase 9b
+(`draft/release/pyautoreduce/data_reduction_p9b_ecosystem_induction.md`).
 
 ## Evidence
 

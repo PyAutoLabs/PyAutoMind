@@ -20,6 +20,23 @@ Review-minutes: 20
 Unattended: never
 Lane: any
 Filed: 2026-08-24
+Epic: data-reduction
+Phase: 9a
+
+Note (2026-12-12): adopted into the `data-reduction` epic as phase 9a
+(ledger `draft/feature/autoreduce/data_reduction_epic.md`). Its blocker
+PyAutoReduce#71 (PyPI name) has shipped
+(`complete/2026/08/autoreduce-pypi-name-collision.md`), so the remaining gate
+is the epic's phase order: phase 9 needs phases 1, 1b, 2, 4, 5, 6, 7 and 8.
+The scope list below was written in August. At pick-up, re-survey PyAutoHands
+against the CTI release-train record
+(`complete/2026/11/cti-release-train-wiring.md`), which wired a sixth library
+through the same machinery after this prompt was written (LIB_PROJECTS,
+python_matrix, COLAB_PROJECTS, Heart release_gate rows), and extend the scope
+to whatever that record shows is now required. The human's three answers below
+(nightly cadence, family date version, PyPI token from the Jammy2211 account
+then narrowed) stand. The first upload needs the human at the keyboard for the
+PyPI token.
 
 ## Original request (verbatim)
 
