@@ -12,7 +12,6 @@
 - stacked-on: north-up-import (branch feature/north-up-import, local commit 42c66119; PR base feature/north-up-import, retarget to main after #738 merges)
 - note: bundle PyAutoNerves is a detached worktree at north-up Nerves b6c9348 (not claimed; no Nerves changes in this task)
 - tier: judge — merge mode: human /prm
-- next: tests (control-run first), then per-axis crop + default-load covariance crop
 
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
