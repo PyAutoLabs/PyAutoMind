@@ -2,13 +2,14 @@
 ## cluster-likelihood-retrace
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1852
 - issued: 2026-12-11
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-likelihood-retrace
 - repos:
   - PyAutoFit: feature/cluster-likelihood-retrace
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1853
 - prompt: active/cluster_usability_p4e_likelihood_retrace.md
-- heart: RED override (development only) invoked by human 2026-12-11; ack needed at ship
-- next: worker: baseline PyAutoFit test failures on main, F1 (summary timing on the compiled objective), F2(a) if trace reuse confirmed, identity + trace-count checks, timing
+- heart: RED override (development only) invoked by human 2026-12-11; dev ship gate GREEN for PyAutoFit 2026-12-12 after rerunning flaky test_fit_status main job
+- next: human /prm on PyAutoFit#1853 (pending-release); traces 3->1 on Pandora, results bit-identical
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa
