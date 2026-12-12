@@ -1843,7 +1843,7 @@ Use the start-dev skill. active/data_reduction_p1_separation.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p1b_fits_contract.md">Data reduction phase 1b: PyAutoReduce FITS output standard, linked to the north-up…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/103">issue #103</a> — issued 2026-12-12 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p1b_fits_contract.md">Data reduction phase 1b: PyAutoReduce FITS output standard, linked to the north-up…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/103">issue #103</a> — issued 2026-12-12 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/105">PyAutoReduce#105</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/13">autoreduce_workspace#13</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p1b_fits_contract.md
