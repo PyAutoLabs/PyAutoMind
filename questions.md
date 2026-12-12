@@ -26,6 +26,76 @@ the ruling on the prompt.
 
 ## Open
 
+### Q54. joint_inversion_p1_joint_inversion — `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray i…
+- task: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
+- kind: ruling
+- gate: claimed
+- ask: `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray is claimed by `interferometer-dirty-map-noise` in active.md with no coordination line naming it.
+- options: (a) wait for interferometer-dirty-map-noise to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q55. joint_inversion_epic — `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `c…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: claimed
+- ask: `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
+- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q56. joint_inversion_epic — `joint_inversion_epic` is Unattended: needs-slicing, so no shift star…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: unattended
+- ask: `joint_inversion_epic` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q57. joint_inversion_epic — `joint_inversion_epic` is Autonomy: human-required, so a shift worker…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: human-required
+- ask: `joint_inversion_epic` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q58. results_library_p6_project_results_website — `results_library_p6_project_results_website` cannot start: repo PyAut…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: claimed
+- ask: `results_library_p6_project_results_website` cannot start: repo PyAutoFit is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
+- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q59. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Unattended: needs-sli…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: unattended
+- ask: `results_library_p6_project_results_website` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
+### Q60. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Autonomy: human-requi…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: human-required
+- ask: `results_library_p6_project_results_website` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
