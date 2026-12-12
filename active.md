@@ -1,29 +1,4 @@
 
-## fit-status-clock-test
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1854
-- issued: 2026-12-12
-- status: library-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/fit-status-clock-test
-- repos:
-  - PyAutoFit: feature/fit-status-clock-test
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1855
-- coordination: PyAutoFit also held by cluster-likelihood-retrace (#1853, awaiting merge); test-only edit in test_fit_status.py, no shared files
-- next: human /prm on PyAutoFit#1855 (test-only; ticking-clock control fails on main, passes on branch)
-- tier: judge — merge mode: human /prm
-
-## cluster-likelihood-retrace
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1852
-- issued: 2026-12-11
-- status: library-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-likelihood-retrace
-- repos:
-  - PyAutoFit: feature/cluster-likelihood-retrace
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1853
-- prompt: active/cluster_usability_p4e_likelihood_retrace.md
-- heart: RED override (development only) invoked by human 2026-12-11; dev ship gate GREEN for PyAutoFit 2026-12-12 after rerunning flaky test_fit_status main job
-- next: human /prm on PyAutoFit#1853 (pending-release); traces 3->1 on Pandora, results bit-identical
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02

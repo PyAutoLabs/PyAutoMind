@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2655 records across 12 buckets.
+2657 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -136,6 +136,7 @@ markers; everything below GENERATED is rebuilt.
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
+- [cluster-likelihood-retrace](2026/12/cluster-likelihood-retrace.md) — cluster usability 4e
 - [cluster-mass-param-print-draw](2026/12/cluster-mass-param-print-draw.md)
 - [cluster-pandora-image-plane-timing](2026/12/cluster-pandora-image-plane-timing.md)
 - [cluster-pandora-profiling](2026/12/cluster-pandora-profiling.md)
@@ -154,6 +155,7 @@ markers; everything below GENERATED is rebuilt.
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [factor-graph-fallback](2026/12/factor-graph-fallback.md)
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
+- [fit-status-clock-test](2026/12/fit-status-clock-test.md)
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…

@@ -1,3 +1,31 @@
+# Stop retracing the JAX likelihood for preflight and summary timing (cluster usability 4e)
+
+- Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1852
+- PRs:
+  - https://github.com/PyAutoLabs/PyAutoFit/pull/1853 (merged 2026-12-12, `c3dfa1bfe`)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1853
+- Epic: cluster-usability, phase 4e. Built under the human's development-only Heart RED override (2026-12-11); the dev ship gate for PyAutoFit was GREEN at ship after rerunning a flaky main test (fixed by PyAutoFit#1855).
+
+## Why
+After 4d, about 205 s per Pandora run of "eager" JAX Hessians remained. They were not eager: all 21 came from three full traces of the 7-source likelihood. Only the search's first jitted batch needs one. The preflight `jax.eval_shape` trace (~80 s) was thrown away, and `SearchUpdater._profile_and_summarize` timed `call_wrap` at a new (1, n) shape (~275 s), which recompiled and then reported the compile as one evaluation (86–167 s, "Expected Time" of hours). Evidence: `Science/scratch/cluster_usability_timing/p4e/eager_hessian_sites.md`.
+
+## What shipped
+- **F1:** `Fitness.time_figure_of_merit` times the objective the search already compiled; fallback is sampler time per sample, else the timing lines are omitted. NumPy and history-storing fitnesses keep the old path.
+- **F2(a):** the preflight traces the search's real Fitness at its batch width, and the search reuses that trace. The named preflight error is kept.
+
+## Results
+- Traces main → branch: Pandora 3 → 1; toy Nautilus 3 → 1, Dynesty 2 → 1, LBFGS 3 → 2.
+- Samples, results and summary (apart from timing) bit-identical on toy searches and a seeded Pandora run.
+- Pandora summary evaluation time 166.96 s → 0.000405 s.
+- Cold laptop run 1784 → 1756 s; `perform_update` 584 → 389 s. The laptop was slower that day, so a same-day pair is needed for the true saving.
+
+## Open
+- On a resumed fit, a non-traceable likelihood now fails with JAX's error before the named preflight message.
+- "Speed Up Factor" reads ~0.0005 now; correct by definition but odd wording.
+- Next for the epic: MACS J0416 profiling, or making the one remaining likelihood trace cheaper.
+
+## Original prompt
+
 ---
 type: feature
 target: autofit
