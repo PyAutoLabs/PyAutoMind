@@ -318,5 +318,5 @@
 - repos:
   - PyAutoNerves: feature/north-up-import
   - PyAutoArray: feature/north-up-import
-- next: 2026-12-12 all review findings fixed (4 Astra rounds); Nerves 390 / Array 2805 pass; smoke 7/7; scoped Heart GREEN; default loads byte-identical to HEAD. COMMITTED LOCALLY, NOT PUSHED: Nerves b6c9348, Array 42c66119. Round-5 Astra blocked by Codex usage limit. Awaiting human: ship now or after round 5 -> ship_library (Nerves then Array), stop at PR-open. Stacked: small-datasets-covariance-cap (#739).
+- next: 2026-12-12 all review findings fixed (4 Astra rounds); Nerves 390 / Array 2805 pass; smoke 7/7; scoped Heart GREEN; default loads byte-identical to HEAD. COMMITTED LOCALLY, NOT PUSHED: Nerves b6c9348, Array 42c66119. Round-5 Astra blocked by Codex usage limit. Human 2026-12-12 13:12: WAIT for round-5 Astra (Codex limit resets 15:12; ready: ~/Code/PyAutoLabs-wt/north-up-import/astra_round5/run.sh), only then ship_library (Nerves then Array), stop at PR-open. Stacked: small-datasets-covariance-cap (#739).
 - tier: judge — merge mode: human /prm
