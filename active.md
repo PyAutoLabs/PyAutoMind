@@ -327,7 +327,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/103
 - issued: 2026-12-12
 - session: Claude Code desktop (this session; Opus 5.5 worker does the edits)
-- status: library-dev
+- status: workspace-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/data-reduction-p1b-fits-contract
 - repos:
   - PyAutoReduce: feature/data-reduction-p1b-fits-contract
@@ -336,6 +336,8 @@
 - epic: data-reduction (phase 1b)
 - coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1-separation (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases)
 - tier: supervised — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/105
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/13
 
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
