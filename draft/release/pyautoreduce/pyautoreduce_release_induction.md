@@ -36,7 +36,8 @@ python_matrix, COLAB_PROJECTS, Heart release_gate rows), and extend the scope
 to whatever that record shows is now required. The human's three answers below
 (nightly cadence, family date version, PyPI token from the Jammy2211 account
 then narrowed) stand. The first upload needs the human at the keyboard for the
-PyPI token.
+PyPI token. By ruling D4 `autonerves` is a dependency of `pyautoreduce`, so it
+is released after PyAutoNerves in the train.
 
 ## Original request (verbatim)
 

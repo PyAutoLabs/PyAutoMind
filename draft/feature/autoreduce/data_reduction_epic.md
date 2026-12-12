@@ -240,7 +240,8 @@ The human's intent, 2026-12-12 (quotes verbatim):
   script per instrument that links back to autoreduce_workspace.
 - **R2. No PyAuto modelling imports.** PyAutoReduce and autoreduce_workspace
   never import autolens, autogalaxy, autoarray or autofit. A CI check in each
-  repo enforces it.
+  repo enforces it. `autonerves` is the one PyAuto dependency they may have,
+  by the D4 ruling.
 - **R3. One maturity record, shipped inside the PyAutoReduce package.** Row
   key: instrument x filter x product, product in {mosaic, exposures}. Each
   row carries bar 1 and bar 2, each with a status (unresearched |
@@ -264,7 +265,7 @@ The human's intent, 2026-12-12 (quotes verbatim):
 - **R8. FITS products follow the north-up imaging epic's contract** (phase
   1b).
 
-## Open decisions (the human has not ruled)
+## Decisions (D1-D3 open: the human has not ruled; D4 ruled)
 
 - **D1. When does a bar count as passed? OPEN.** Recommended: only when code
   on PyAutoReduce main reproduces the result through the autoreduce_workspace
@@ -290,16 +291,29 @@ The human's intent, 2026-12-12 (quotes verbatim):
   lens cores but nobody measured it. Recommended: write up as "mosaic
   validated on stars to the level stated; exposures untested", and open a
   Cortex research wave separately. Blocks: phase 7 (F814W text).
-- **D4. Does PyAutoReduce adopt PyAutoNerves? OPEN.** PyAutoNerves
-  (`autonerves`: layered config, workspace version handshake, test_mode).
-  The human's separation rule names autolens and autogalaxy; rule R2 also
-  lists autoarray and autofit; none of them names autonerves. For: one
-  config / version-handshake / test-mode convention across every workspace,
-  which the Heart smoke runner already speaks. Against: PyAutoReduce's base
-  install is PyAuto-free today and its CI clones no PyAuto chain.
-  Recommended: decide at the 9b census, after seeing what the smoke and
-  version-skew checks actually require; until then no autonerves import.
-  Blocks: the Nerves row of phase 9b only.
+- **D4. Does PyAutoReduce adopt PyAutoNerves? RULED 2026-12-12.** The
+  human: "yes reduce uses nerves". Decision: PyAutoReduce and
+  autoreduce_workspace adopt `autonerves` for layered config, the workspace
+  version handshake and test_mode. What was weighed: the human's separation
+  rule names autolens and autogalaxy, and R2 also lists autoarray and
+  autofit, but none of them names autonerves; for, one config /
+  version-handshake / test-mode convention across every workspace, which the
+  Heart smoke runner already speaks; against, PyAutoReduce's base install was
+  PyAuto-free and its CI cloned no PyAuto chain. (The session had recommended
+  deciding at the 9b census.) Consequences:
+  - (a) Phase 1's import check bans autolens, autogalaxy, autoarray and
+    autofit, and permits autonerves.
+  - (b) `autonerves` becomes a declared dependency of `pyautoreduce`, so
+    PyAutoReduce's CI installs or clones PyAutoNerves, and the release order
+    in phase 9a places PyAutoReduce after PyAutoNerves.
+  - (c) The adoption itself (config layout, version handshake between the
+    workspace and the library, test_mode for smoke runs) is the Nerves row of
+    phase 9b. If phase 7's smoke-test entries need test_mode before then,
+    that part is pulled forward as its own prompt at that point; that is not
+    decided now.
+  - (d) The "What already exists" facts that PyAutoReduce's base install is
+    PyAuto-free and its CI clones no PyAuto chain are true today and change
+    when the adoption lands.
 
 ## Proposed starting values for the maturity record (proposed, not ruled)
 
@@ -427,7 +441,7 @@ and is the last phase: it closes the epic.
   slice at pick-up, one organ or surface per slice): a census of every organ
   and surface that enumerates libraries, workspaces or assistants, written
   as a table in this ledger, then one slice per organ or surface (Mind,
-  Hands, Heart, DNA, Nerves per D4, Eyes, Pulse, Insight as a deliberate
+  Hands, Heart, DNA, Nerves (adoption, ruled D4), Eyes, Pulse, Insight as a deliberate
   omission, Memory, Ears, Broca, Gut, Cortex, Brain, public front doors,
   downstream pointers), autoreduce_assistant going public, the D1
   follow-up, and the close-out. Prompt
@@ -500,3 +514,8 @@ remaining row.
   ecosystem"). The existing release-induction prompt was adopted as 9a and a
   new 9b prompt (ecosystem induction) was filed; open decision D4 (PyAutoNerves)
   added; B3 and B4 mapped to phase 6e. Nothing started.
+- 2026-12-12: D4 RULED by the human ("yes reduce uses nerves"):
+  PyAutoReduce and autoreduce_workspace adopt `autonerves`. R2 now names
+  autonerves as the one permitted PyAuto dependency; consequences recorded
+  under D4; phase 1, 9a and 9b prompts updated. D1-D3 stay open. Nothing
+  started.

@@ -75,7 +75,8 @@ Library (PyAutoReduce):
   acceptance test" passage as bar 2, measured downstream.
 - Add a test that fails if any file under `autoreduce/`, `scripts/`,
   `test_autoreduce/` or `prototypes/` imports autolens, autogalaxy,
-  autoarray or autofit.
+  autoarray or autofit. `autonerves` is permitted by ruling D4 (2026-12-12)
+  and is not adopted in this phase.
 
 Workspace (autoreduce_workspace):
 

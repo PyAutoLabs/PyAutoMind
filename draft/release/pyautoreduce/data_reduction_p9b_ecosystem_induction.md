@@ -95,7 +95,10 @@ The candidates are a starting list to verify, not a finished design:
   (drizzlepac, drizzle, astropy, photutils, astroquery, crds, jwst, pykoa,
   deepCR, starred, matplotlib once phase 5 adds it), the environment
   inventory, and the dependency-cap audit.
-- **Nerves:** decided by ruling D4 (below).
+- **Nerves:** the adoption ruled in D4 (below): `autonerves` layered config,
+  the version handshake between autoreduce_workspace and the library, and
+  test_mode for smoke runs, plus Nerves `setup_colab` coverage as the CTI
+  precedent had.
 - **Eyes:** whether the star-test figures and `reduction.png` sheets become
   a gallery with a `gallery/viz_manifest.yaml` (an `autoreduce_visualization`
   instance in the Eyes registry), re-rendered each release.
@@ -131,18 +134,16 @@ The candidates are a starting list to verify, not a finished design:
 - **Close-out:** every phase has a `complete/` record; the ledger's status
   begins COMPLETE so `lifecycle.py epics --retire` archives the epic.
 
-## Open decision D4 (the human has not ruled)
+## Decision D4: RULED 2026-12-12
 
 Does PyAutoReduce adopt PyAutoNerves (`autonerves`: layered config,
-workspace version handshake, test_mode)? The human's separation rule names
-autolens and autogalaxy; the epic's rule R2 also lists autoarray and
-autofit; none of them names autonerves. For: one config / version-handshake
-/ test-mode convention across every workspace, which the Heart smoke runner
-already speaks. Against: PyAutoReduce's base install is PyAuto-free today
-and its CI clones no PyAuto chain. Recommended: decide at this phase's
-census, after seeing what the smoke and version-skew checks actually
-require; until then no autonerves import. Blocks: the Nerves row of this
-phase only.
+workspace version handshake, test_mode)? The human: "yes reduce uses
+nerves". PyAutoReduce and autoreduce_workspace adopt `autonerves`;
+`autonerves` is a declared dependency of `pyautoreduce` (released after
+PyAutoNerves, phase 9a), and it is the one PyAuto dependency rule R2
+permits. The adoption is this phase's Nerves row. If phase 7's smoke-test
+entries need test_mode earlier, that part is pulled forward as its own
+prompt at that point.
 
 ## Out of scope
 
@@ -152,8 +153,8 @@ phase only.
 ## Dependencies
 
 Needs phase 9a (the first release) and, through it, phases 1, 1b, 2, 4, 5,
-6, 7 and 8. Rulings: D2 (smoke rows for autoreduce_workspace), D4 (the
-Nerves row), and D1's follow-up once a release exists. `autoreduce_assistant`
+6, 7 and 8. Rulings: D2 (smoke rows for autoreduce_workspace), D4 (ruled:
+the Nerves row is the adoption), and D1's follow-up once a release exists. `autoreduce_assistant`
 does not exist until phase 8 births it.
 
 ## Evidence
