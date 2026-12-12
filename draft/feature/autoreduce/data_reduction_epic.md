@@ -342,7 +342,7 @@ and is the last phase: it closes the epic.
   through intake (mapping F2, F3, F4, B3, B4 to phase 6 and F5 to phase 4
   instead of duplicating), write A's missing handoff file, fix the Cortex rows and
   refresh A's stale `state.md`. Prompt
-  `draft/maintenance/pyautomind/data_reduction_p0_close_the_loop.md`.
+  `active/data_reduction_p0_close_the_loop.md`.
   Depends on nothing. Witness: every handoff row and wrap-up item has a
   prompt, issue or phase against it in this ledger, and the `cortex` drift
   check is clean for both projects.

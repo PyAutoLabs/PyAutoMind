@@ -20,6 +20,7 @@ Lane: wsl-data
 Epic: data-reduction
 Phase: 0
 Filed: 2026-12-12
+Issued: 2026-12-12
 
 Phase 0 of the `data-reduction` epic (ledger:
 `draft/feature/autoreduce/data_reduction_epic.md`). The epic formalises data

@@ -302,3 +302,15 @@
   - PyAutoMind: feature/orchestrator-agent-portability
 - prompt: active/orchestrator_agent_portability.md
 - tier: judge — merge mode: human /prm
+
+## data-reduction-p0-close-the-loop
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/635
+- issued: 2026-12-12
+- session: Claude Code desktop (this session)
+- status: in-progress (Mind + Cortex writes via temporary worktrees on origin/main)
+- prompt: active/data_reduction_p0_close_the_loop.md
+- epic: data-reduction (phase 0)
+- repos:
+  - PyAutoMind: claude/p0-close-loop
+  - PyAutoCortex: claude/run-reduce-hst-p0
+- tier: supervised — merge mode: human /prm (Cortex projects.yaml PR only)
