@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 327 |
+| [Backlog](#backlog) | 333 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1488,7 +1488,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 8 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 9 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1502,6 +1502,14 @@ Continue the 'Joint inversions across datasets — same-wavelength multi-image (
 
 ```
 Use the start-dev skill. draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md">Joint inversion requirements from WFC3/IR F160W: exposure-level modelling of undersampled HST data</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md
 ```
 
 </details>
@@ -1565,7 +1573,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 13 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 18 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; eleven phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8, 9b) plus 6d (lens-centring) and 9a (release…</summary>
 
@@ -1639,6 +1647,22 @@ Use the start-dev skill. draft/feature/pyautobrain/data_reduction_p8_autoreduce_
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md">PyAutoReduce: <code>final_scale_source</code> is recorded only by <code>reduce_target</code></a> — autoreduce · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/autolens_workspace_data_preparation_residual_dia.md">autolens_workspace data preparation: residual diagnostics of a model fit for judging…</a> — autolens_workspace · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/autolens_workspace_data_preparation_residual_dia.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_epic.md">Data reduction, formalised around PyAutoReduce: research write-ups, maturity bars, a per-dataset record…</a> — autoreduce · too-large · human-required · normal</summary>
 
 ```
@@ -1651,6 +1675,30 @@ Use the start-dev skill. draft/feature/autoreduce/data_reduction_epic.md
 
 ```
 Use the start-dev skill. draft/feature/autoreduce/data_reduction_p1b_fits_contract.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/pyautoreduce_compare_a_reduction_against_a_refer.md">PyAutoReduce: compare a reduction against a reference dataset</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_compare_a_reduction_against_a_refer.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/pyautoreduce_optional_output_grid_centre_final_r.md">PyAutoReduce: optional output grid centre (<code>final_ra</code> / <code>final_dec</code>)</a> — autoreduce · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_optional_output_grid_centre_final_r.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/pyautoreduce_run_the_detector_angle_weight_test.md">PyAutoReduce: run the detector-angle weight test for WFC3/IR as well as ACS</a> — autoreduce · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_run_the_detector_angle_weight_test.md
 ```
 
 </details>
@@ -2052,7 +2100,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 250 · local-dev 28 · ral 27 · wsl-data 24 · gpu 1
+Lanes: any 254 · local-dev 28 · ral 27 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>

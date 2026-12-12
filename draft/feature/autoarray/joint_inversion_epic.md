@@ -388,3 +388,8 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   closed, record `complete/2026/12/joint-inversion-p0-design.md`. The epic
   ledger is queued in `queue.md` at the human's request, so a shift takes
   phase 1 next.
+- 2026-12-12: requirements from reduce_hst_f160w (L1-L3: shared source,
+  registration fitted with the lens centre pinned, 4x deboxed PSF and rotated
+  non-square pixels) filed as a member for phase 9,
+  `draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md`,
+  by the human's placement in `data-reduction` phase 0 (PyAutoMind#635).

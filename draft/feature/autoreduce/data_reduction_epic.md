@@ -460,8 +460,58 @@ than filed again: F2 (library PSF route) -> phase 6a; F3 (exposure-level
 product) -> phase 6c; F4 (per-exposure sky) -> phase 6b; F5 (star aliasing
 test) -> phase 4; B3 (TweakReg trigger not wired) and B4 (IR driz_cr clips
 star cores) -> phase 6e, which owns the fix for both, so phase 0 files no
-duplicate prompt for either. Phase 0 completes this table for every
-remaining row.
+duplicate prompt for either.
+
+Completed by phase 0 (PyAutoMind#635, 2026-12-12). Every row of B's
+`Science/development/reduce_hst_f160w/wiki/project/handoff_pyautoreduce.md`
+and every numbered item of A's
+`Science/complete/reduce_hst_f814w/wiki/project/2026-12-12-wrap-up-lessons-for-pyautoreduce.md`
+(written up as A's `wiki/project/handoff_pyautoreduce.md`, ids A1-A13) has
+one route. "New prompt" rows were filed through intake by phase 0.
+
+### B = reduce_hst_f160w handoff
+
+| Id | Finding | Route |
+|---|---|---|
+| B1 | `TargetSpec.final_scale` defaulted to 0.05" for WFC3/IR | fixed, PyAutoReduce#100 / #101 (`complete/2026/12/targetspec-final-scale.md`) |
+| B2 | Route A star selection on WFC3/IR | PyAutoReduce#97 (active task `route-a-star-selection-wfc3-ir`) |
+| B3 | TweakReg trigger not wired | phase 6e |
+| B4 | IR driz_cr clips star cores | phase 6e |
+| B5 | `final_scale_source` written only by `reduce_target` | new prompt `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md` |
+| F1 | Lens-centring check | phase 6d (`draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`) |
+| F2 | Library PSF route for WFC3/IR | phase 6a |
+| F3 | Exposure-level product | phase 6c |
+| F4 | Per-exposure sky | phase 6b |
+| F5 | Star aliasing test | phase 4 |
+| F6 | Detector-angle weight test for IR | new prompt `draft/feature/autoreduce/pyautoreduce_run_the_detector_angle_weight_test.md` |
+| L1 | Shared source across exposures | new prompt in the `joint-inversion` epic (human, 2026-12-12): `draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md` |
+| L2 | Fit registration with the lens centre pinned | as L1 (same prompt) |
+| L3 | 4x library PSF, deboxed; rotated non-square pixels | as L1 (same prompt) |
+| guidance | The "autoreduce_assistant: guidance and checks" bullets | phase 8 (its prompt names them as the first general content) |
+
+### A = reduce_hst_f814w wrap-up
+
+| Id | Finding | Route |
+|---|---|---|
+| A1 | Focus-matched STScI library PSF (STDPBF) route | phase 6a |
+| A2 | ePSF star-stamp background | fixed, PyAutoReduce#98 (`complete/2026/12/epsf-local-background.md`) |
+| A3 | Sky pedestal in the Poisson term | fixed, PyAutoReduce#95 (`complete/2026/12/residual-sky-pedestal-noise.md`) |
+| A4 | Provenance in `reduction.json` | fixed, PyAutoReduce#93 (`complete/2026/12/record-calibration-state.md`); the "drizzle grid used" tail -> phase 5 |
+| A5 | Detector-column weight stripes | fixed, PyAutoReduce#91 (`complete/2026/12/local-weight-deficit-detector-angle.md`) |
+| A6 | Output grid centre option | new prompt `draft/feature/autoreduce/pyautoreduce_optional_output_grid_centre_final_r.md` |
+| A7 | Held-out-star chi-squared per PSF route | phase 4 |
+| A8 | Blank-sky statistics | phase 5 |
+| A9 | Comparison against a reference dataset | new prompt `draft/feature/autoreduce/pyautoreduce_compare_a_reduction_against_a_refer.md` |
+| A10 | Residual diagnostics on a model fit (needs a lens fit, R1) | new prompt `draft/feature/autolens_workspace/autolens_workspace_data_preparation_residual_dia.md` |
+| A11 | Compare evidence only on identical data and noise | phase 8 |
+| A12 | Reseed run as the yardstick for dlogZ scatter | phase 8 |
+| A13 | Operational traps | phase 8 |
+| (noise) | Empirical noise calibration | fixed, PyAutoReduce#85 / PR #86 (`complete/2026/12/noise-empirical-calibration.md`) |
+
+Not routed by phase 0, on purpose: A's "Deferred until after the
+formalisation" list (runs 421147 and 422307, exposure-level F814W modelling,
+which is D3's question, and the formal PSF default) and retiring either Cortex
+project. Both wait on the human.
 
 ## Linked epics
 
@@ -519,3 +569,6 @@ remaining row.
   autonerves as the one permitted PyAuto dependency; consequences recorded
   under D4; phase 1, 9a and 9b prompts updated. D1-D3 stay open. Nothing
   started.
+- 2026-12-12: phase 0 (PyAutoMind#635): finding mapping completed for every
+  row of B's handoff and A's wrap-up; six new prompts filed through intake
+  (B5, F6, A6, A9, A10, and L1-L3 into `joint-inversion`). D1-D3 stay open.
