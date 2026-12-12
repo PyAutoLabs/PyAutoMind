@@ -1,4 +1,16 @@
 
+## autolens-test-smoke-repins
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/387
+- issued: 2026-12-12
+- session: Claude Code desktop (Code tab), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/autolens-test-smoke-repins
+- repos:
+  - autolens_workspace_test: feature/autolens-test-smoke-repins
+- prompt: active/autolens_test_interferometer_uv_sign_repins.md
+- coordination: interferometer-uv-sign-convention (its pending-release libraries carry the change these repins follow; this should merge before that release; no shared files)
+- tier: supervised — merge mode: human /prm
+
 ## cluster-shared-family-tracing
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
 - issued: 2026-12-12
