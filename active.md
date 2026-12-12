@@ -290,3 +290,15 @@
 - repos:
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
 - next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1: draft/feature/autoarray/north_up_typed_writers.md. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.
+
+## orchestrator-agent-portability
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/856
+- issued: 2026-12-12
+- session: OpenAI Codex desktop
+- status: library-dev
+- worktree: /mnt/c/Users/Jammy/.codex/worktrees/orchestrator-agent-portability
+- repos:
+  - PyAutoBrain: feature/orchestrator-agent-portability
+  - PyAutoMind: feature/orchestrator-agent-portability
+- prompt: active/orchestrator_agent_portability.md
+- tier: judge — merge mode: human /prm
