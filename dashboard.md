@@ -1751,7 +1751,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/738">issue #738</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/738">issue #738</a> — issued 2026-12-11 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoNerves/pull/226">PyAutoNerves#226</a>, <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/740">PyAutoArray#740</a></summary>
 
 ```
 Use the start-dev skill. active/north_up_imaging_staged.md
