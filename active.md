@@ -308,7 +308,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/102
 - issued: 2026-12-12
 - session: Claude Code desktop (this session; Opus 5.5 worker does the edits)
-- status: library-dev
+- status: workspace-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/data-reduction-p1-separation
 - repos:
   - PyAutoReduce: feature/data-reduction-p1-separation
@@ -316,7 +316,11 @@
   - autolens_workspace_test: feature/data-reduction-p1-separation
 - prompt: active/data_reduction_p1_separation.md
 - epic: data-reduction (phase 1)
-- coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1b-fits-contract (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases). autolens_workspace_test shared with autolens-test-smoke-repins (this task adds new files under scripts/imaging/data_preparation/reduce_parity/ only; no shared files)
+- coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1b-fits-contract (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases). autolens_workspace_test shared with autolens-test-smoke-repins (this task adds new files under scripts/imaging/data_preparation/reduce_parity/ plus one OPTIONAL-DEP line in config/build/no_run.yaml; rebase if the other task also edits that file)
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/104
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/12
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/389
+- release-gate: PyAutoArray
 - tier: supervised — merge mode: human /prm
 
 ## data-reduction-p1b-fits-contract
