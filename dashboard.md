@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 28 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 315 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -222,7 +222,7 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 69
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1791,6 +1791,14 @@ Use the start-dev skill. active/route_a_star_selection_on_wfc3_ir.md
 
 </details>
 
+<details><summary>📋 <a href="active/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance matrix full-size</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/739">issue #739</a> — issued 2026-12-12 — library-dev</summary>
+
+```
+Use the start-dev skill. active/small_datasets_cap_covariance_uncropped.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — issued 2026-12-09 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/80">autolens_inference#80</a></summary>
 
 ```
@@ -1898,7 +1906,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 244 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 243 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2346,7 +2354,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 53</summary>
+<summary><b>bug</b> — 52</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2472,14 +2480,6 @@ Use the start-dev skill. draft/bug/autolens_workspace/start_here_multistart_comp
 
 ```
 Use the start-dev skill. draft/bug/autofit/visualization_warmup_swallowed_exception.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance matrix full-size</a> — autoarray · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/small_datasets_cap_covariance_uncropped.md
 ```
 
 </details>
@@ -3541,7 +3541,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-12 | filed | <a href="draft/bug/autoarray/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance…</a> |
+| 2026-12-12 | issued | <a href="active/small_datasets_cap_covariance_uncropped.md">Small-datasets cap crops imaging data but leaves the noise covariance…</a> |
 | 2026-12-11 | issued | <a href="active/plus_y_north_at_fits_load.md">Should PyAutoArray flip FITS rows at load so +y is north</a> |
 | 2026-12-11 | issued | <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first…</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
@@ -3687,7 +3687,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+57 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3714,7 +3714,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
 - `draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md — unknown theme keyword(s): jax`
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md — unknown theme keyword(s): performance, delaunay`
-- `draft/bug/autoarray/small_datasets_cap_covariance_uncropped.md — unknown theme keyword(s): testing`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
