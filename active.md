@@ -336,3 +336,14 @@
 - epic: data-reduction (phase 1b)
 - coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1-separation (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases)
 - tier: supervised — merge mode: human /prm
+
+## dr1-campaign-sed-status-root
+- issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
+- issued: 2026-12-12
+- session: shift worker 2026-12-12-pm (codex:312f50f0d73e448a83e098402f0b4217)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/dr1-campaign-sed-status-root
+- repos:
+  - euclid_strong_lens_modeling_pipeline: feature/dr1-campaign-sed-status-root
+- prompt: active/dr1_campaign_sed_status_root.md
+- tier: glance — worker stops at PR-open

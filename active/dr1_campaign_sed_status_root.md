@@ -15,6 +15,7 @@ Consequence: glance
 Witness: `python -m autofit.campaign validate hpc/campaign/dr1.yaml` passes against a PyAutoFit that carries per-stage `status_root`, with `status_root: output_sed` on the `sed` stage; a `status` run over a small fixture tree (one SED task with a failed `*.status.json` under `output_sed/`) shows that task's recorded failure class instead of a plain `failed`; the "Known gap" comment in `dr1.yaml` and the `output_sed/` caveat in `hpc/README.md` step 7 are gone
 Review-minutes: 3
 Unattended: ready
+Issued: 2026-12-12
 Verified: 2026-12-12 7ee94dfd (euclid_strong_lens_modeling_pipeline)
 Lane: any
 Unblocked: 2026-12-10 — per-stage `status_root:` merged into PyAutoFit main (PyAutoFit#1847; record `complete/2026/12/campaign-per-stage-status-root.md`); not yet in a PyAutoFit release
