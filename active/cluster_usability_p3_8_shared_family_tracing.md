@@ -3,6 +3,7 @@ type: feature
 target: autolens
 epic: cluster-usability
 phase: 3.8
+issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
 ---
 
 # Cluster usability 3.8: trace all point families through the lens model once

@@ -13,6 +13,19 @@
 - note: bundle PyAutoNerves is a detached worktree at north-up Nerves b6c9348 (not claimed; no Nerves changes in this task)
 - tier: judge — merge mode: human /prm
 
+## cluster-shared-family-tracing
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
+- issued: 2026-12-12
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-shared-family-tracing
+- repos:
+  - PyAutoLens: feature/cluster-shared-family-tracing
+  - PyAutoFit: feature/cluster-shared-family-tracing
+- prompt: active/cluster_usability_p3_8_shared_family_tracing.md
+- coordination: PyAutoGalaxy/PyAutoLens also held by interferometer-dirty-map-noise and interferometer-uv-sign-convention; their branches touch no point/tracer/solver/lens_calc files
+- next: worker: family context + shared source plane + batched certified image plane via AnalysisPoint.shared_state_from; identity + gradient tests; family-count scaling incl. MACS 88; separate scratch worker: Lenstool-style local search comparison
+- tier: judge — merge mode: human /prm
+
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
