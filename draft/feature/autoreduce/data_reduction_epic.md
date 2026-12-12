@@ -609,3 +609,14 @@ project. Both wait on the human.
   autofit; autoreduce_workspace may use autoarray (still not autolens,
   autogalaxy or autofit). Phase 1 and 1b prompts updated; phase 1b's
   downstream load test moves to autoreduce_workspace.
+- 2026-12-12: phase 1 / 1b review decisions, the human ("Yes, all three", on
+  the session's recommendations): (1) keep the `reduce_parity` OPTIONAL-DEP
+  entry in autolens_workspace_test `config/build/no_run.yaml` for the moved
+  prototypes until phase 7's downstream scripts replace them; (2) merge
+  autoreduce_workspace#12 now, its `orientation="wcs"` loads needing the next
+  PyAutoArray release (release gate carried on the Mind row); (3) phase 1b's
+  NIRC2 finding (mosaic header claims north-up, pixels unrotated) filed as
+  `draft/bug/autoreduce/pyautoreduce_keck_nirc2_mosaics_are_not_north.md`
+  (phase 6); SDSS cutouts keep the survey's scan-aligned frame, colour
+  context only, no action.
+
