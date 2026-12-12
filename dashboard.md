@@ -1953,7 +1953,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/orchestrator_agent_portability.md">Issued: 2026-12-12</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/856">issue #856</a> — issued 2026-12-12 — library-dev</summary>
+<details><summary>📋 <a href="active/orchestrator_agent_portability.md">Issued: 2026-12-12</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/856">issue #856</a> — issued 2026-12-12 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/857">PyAutoBrain#857</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/636">PyAutoMind#636</a></summary>
 
 ```
 Use the start-dev skill. active/orchestrator_agent_portability.md
