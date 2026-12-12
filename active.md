@@ -127,6 +127,7 @@
 - release-gate: PyAutoLens
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/734, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845, https://github.com/PyAutoLabs/PyAutoLens/pull/918
 - worktree: ~/Code/PyAutoLabs-wt/interferometer-dirty-map-noise
+- coordination: small-datasets-covariance-cap (2026-12-12; this task's PyAutoArray PR #734 is merged; disjoint files)
 - coordination: cluster-visualization-hessians (human-approved 2026-12-11 to share PyAutoGalaxy and PyAutoLens; disjoint files)
 - coordination: interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray and the workspaces; this task's library PRs are merged; disjoint files; same release)
 - coordination: north-up-import (human-approved 2026-12-11 to share PyAutoArray; this task's library PRs are merged; disjoint files)
