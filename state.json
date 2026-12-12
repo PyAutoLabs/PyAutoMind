@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 25 in flight",
-  "updated": "2026-12-12T17:33:46Z",
+  "updated": "2026-12-12T17:35:30Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "autolens_workspace_test smoke repins: interferometer uv convention + point viz NumPy contract \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/388",
       "prompt": "Use the start-dev skill. active/autolens_test_interferometer_uv_sign_repins.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/104",
+      "prompt": "Use the start-dev skill. active/data_reduction_p1_separation.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#720 \u2014 convolver-blurring-image-warning",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/720",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#723 \u2014 delaunaynn-barycentric-fallback",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/723",
       "prompt": null
     }
   ]

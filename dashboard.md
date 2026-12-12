@@ -1843,7 +1843,7 @@ Use the start-dev skill. active/cluster_usability_p3_8_shared_family_tracing.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p1_separation.md">Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/102">issue #102</a> — issued 2026-12-12 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p1_separation.md">Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/102">issue #102</a> — issued 2026-12-12 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/104">PyAutoReduce#104</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/12">autoreduce_workspace#12</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/389">autolens_workspace_test#389</a> — ⏸ waiting on PyAutoArray's release</summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p1_separation.md
@@ -3949,6 +3949,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#740](https://github.com/PyAutoLabs/PyAutoArray/pull/740) — `complete/2026/12/north-up-import.md`
 - [PyAutoArray#741](https://github.com/PyAutoLabs/PyAutoArray/pull/741) — `complete/2026/12/small-datasets-covariance-cap.md`
 - [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `complete/2026/12/source-clumps-robust-scale.md`
+- ⏸ waiting: [Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace](active/data_reduction_p1_separation.md)
 - ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
 - ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
 
