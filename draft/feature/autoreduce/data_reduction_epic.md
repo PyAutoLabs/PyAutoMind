@@ -374,7 +374,7 @@ and is the last phase: it closes the epic.
   the twelve workspace autolens blocks with autoarray (R2 as amended), add
   import checks in both repos' CI, fix the noise-text, notebooks and manifest-key
   inconsistencies. Prompt
-  `draft/refactor/autoreduce/data_reduction_p1_separation.md`. Depends on
+  `active/data_reduction_p1_separation.md`. Depends on
   nothing. Witness: the import grep returns nothing (all four in the library; autolens, autogalaxy and autofit in the workspace), the new
   tests enforce it, and the changed scripts print the same facts on a cached
   reduction.
@@ -384,7 +384,7 @@ and is the last phase: it closes the epic.
   conformance test and a downstream `orientation="wcs"` test in
   autoreduce_workspace, frame facts in
   `reduction.json`, the legacy `rot90` trap, and the reciprocal link.
-  Prompt `draft/feature/autoreduce/data_reduction_p1b_fits_contract.md`.
+  Prompt `active/data_reduction_p1b_fits_contract.md`.
   Depends on nothing in this epic; coordinates with north-up and
   joint-inversion 1c. Witness: conformance passes for ACS, WFC3/UVIS and
   WFC3/IR mosaics, the downstream load recovers the known star within a

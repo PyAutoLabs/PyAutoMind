@@ -317,3 +317,32 @@
   - PyAutoMind: feature/orchestrator-agent-portability
 - prompt: active/orchestrator_agent_portability.md
 - tier: judge — merge mode: human /prm
+
+## data-reduction-p1-separation
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/102
+- issued: 2026-12-12
+- session: Claude Code desktop (this session; Opus 5.5 worker does the edits)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/data-reduction-p1-separation
+- repos:
+  - PyAutoReduce: feature/data-reduction-p1-separation
+  - autoreduce_workspace: feature/data-reduction-p1-separation
+  - autolens_workspace_test: feature/data-reduction-p1-separation
+- prompt: active/data_reduction_p1_separation.md
+- epic: data-reduction (phase 1)
+- coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1b-fits-contract (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases). autolens_workspace_test shared with autolens-test-smoke-repins (this task adds new files under scripts/imaging/data_preparation/reduce_parity/ only; no shared files)
+- tier: supervised — merge mode: human /prm
+
+## data-reduction-p1b-fits-contract
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/103
+- issued: 2026-12-12
+- session: Claude Code desktop (this session; Opus 5.5 worker does the edits)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/data-reduction-p1b-fits-contract
+- repos:
+  - PyAutoReduce: feature/data-reduction-p1b-fits-contract
+  - autoreduce_workspace: feature/data-reduction-p1b-fits-contract
+- prompt: active/data_reduction_p1b_fits_contract.md
+- epic: data-reduction (phase 1b)
+- coordination: PyAutoReduce and autoreduce_workspace shared with data-reduction-p1-separation (human-approved parallel run 2026-12-12; overlap only in autoreduce_workspace scripts/guides/; second to merge rebases)
+- tier: supervised — merge mode: human /prm

@@ -19,6 +19,7 @@ Lane: any
 Epic: data-reduction
 Phase: 1b
 Filed: 2026-12-12
+Issued: 2026-12-12
 
 Phase 1b of the `data-reduction` epic (ledger:
 `draft/feature/autoreduce/data_reduction_epic.md`), rule R8: FITS products
