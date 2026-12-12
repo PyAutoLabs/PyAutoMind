@@ -1,3 +1,21 @@
+Phase 1 of the `data-reduction` epic (PyAutoReduce#102), merged 2026-12-12.
+
+- PyAutoReduce#104 (c0fca41): three lens-fit prototypes moved out; package description, README and
+  design docs reworded (bar 2 measured downstream); `test_no_modelling_imports.py` bans autolens,
+  autogalaxy, autoarray, autofit (autonerves allowed, not adopted).
+- autoreduce_workspace#12 (7e62225): twelve load blocks on `aa.Imaging.from_fits(..., orientation="wcs")`
+  / `aa.Interferometer` + `aa.TransformerNUFFT`; `config/build/check_imports.py` in CI (R2 as amended
+  2026-12-12); HST noise text, `notebooks/` claim and manifest-key mismatch fixed.
+- autolens_workspace_test#389 (64a9371): prototypes in `scripts/imaging/data_preparation/reduce_parity/`
+  with an OPTIONAL-DEP `no_run.yaml` entry (human: keep until phase 7 replaces them).
+- Witness: import grep clean; same printed facts before/after on the cached `j0252+0039_f390w`
+  (WFC3/UVIS only). Evidence `Science/scratch/data_reduction_p1/witness.md`.
+- Release gate (not a pending-release line: autoreduce_workspace is not a published library): the
+  workspace loads need `orientation=`, on PyAutoArray main only; users on PyPI autoarray 2026.12.3.1
+  hit a TypeError until the next PyAutoArray release (human: merge now).
+
+## Original prompt
+
 # Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace
 
 Type: refactor

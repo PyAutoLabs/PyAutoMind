@@ -108,7 +108,7 @@ The "KEEP the current conventions" bullet in phase 3 of `active/sky_orientation_
 ## Linked epics
 - `data-reduction` phase 1b is the producer side of this epic's FITS contract: PyAutoReduce writes the north-up FITS
   that the `orientation="wcs"` import consumes; its frame products are in the detector frame and need an agreed
-  declaration. Prompt: `active/data_reduction_p1b_fits_contract.md`. The contract is written in
+  declaration. Prompt: `complete/2026/12/data-reduction-p1b-fits-contract.md`. The contract is written in
   PyAutoReduce `docs/design/fits_contract.md` (PyAutoReduce#103, PR #105; workspace guide
   autoreduce_workspace#13), which cites this epic. PYROWS: PyAutoReduce never writes it (it marks
   PyAutoArray's own rows-in-memory-order files and would block the `orientation="wcs"` import);

@@ -373,8 +373,9 @@ and is the last phase: it closes the epic.
   prototypes to autolens_workspace_test, reword the coupling text, replace
   the twelve workspace autolens blocks with autoarray (R2 as amended), add
   import checks in both repos' CI, fix the noise-text, notebooks and manifest-key
-  inconsistencies. Prompt
-  `active/data_reduction_p1_separation.md`. Depends on
+  inconsistencies. **DONE 2026-12-12** (PyAutoReduce#104,
+  autoreduce_workspace#12, autolens_workspace_test#389); record
+  `complete/2026/12/data-reduction-p1-separation.md`. Depends on
   nothing. Witness: the import grep returns nothing (all four in the library; autolens, autogalaxy and autofit in the workspace), the new
   tests enforce it, and the changed scripts print the same facts on a cached
   reduction.
@@ -384,7 +385,8 @@ and is the last phase: it closes the epic.
   conformance test and a downstream `orientation="wcs"` test in
   autoreduce_workspace, frame facts in
   `reduction.json`, the legacy `rot90` trap, and the reciprocal link.
-  Prompt `active/data_reduction_p1b_fits_contract.md`.
+  **DONE 2026-12-12** (PyAutoReduce#105,
+  autoreduce_workspace#13); record `complete/2026/12/data-reduction-p1b-fits-contract.md`.
   Depends on nothing in this epic; coordinates with north-up and
   joint-inversion 1c. Witness: conformance passes for ACS, WFC3/UVIS and
   WFC3/IR mosaics, the downstream load recovers the known star within a
@@ -619,4 +621,7 @@ project. Both wait on the human.
   `draft/bug/autoreduce/pyautoreduce_keck_nirc2_mosaics_are_not_north.md`
   (phase 6); SDSS cutouts keep the survey's scan-aligned frame, colour
   context only, no action.
-
+- 2026-12-12: phases 1 and 1b DONE. PyAutoReduce#104, #105 (which also
+  fixed main's red tests), autoreduce_workspace#12, #13 and
+  autolens_workspace_test#389 merged. Open from them: the PyAutoArray
+  release gate on the workspace loads; the NIRC2 bug (phase 6).

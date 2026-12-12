@@ -65,7 +65,7 @@ field-star ePSF on the mosaic. The projects found:
   (joint-inversion 1c,
   `draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`) and
   the FITS contract (phase 1b,
-  `active/data_reduction_p1b_fits_contract.md`).
+  `complete/2026/12/data-reduction-p1b-fits-contract.md`).
 - **6d. Lens-centring check:** already filed as
   `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`,
   adopted as a member (`Phase: 6d`). Work it from that prompt.

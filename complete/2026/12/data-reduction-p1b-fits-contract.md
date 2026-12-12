@@ -1,3 +1,21 @@
+Phase 1b of the `data-reduction` epic (PyAutoReduce#103), merged 2026-12-12.
+
+- PyAutoReduce#105 (8565943): `docs/design/fits_contract.md` (mosaics north-up east-left, PYROWS
+  never written by PyAutoReduce, frame products declared by header WCS + joint-inversion 1c manifest
+  Jacobian/roll), `autoreduce/package/frame_facts.py`, `sky_frame` in `reduction.json`,
+  `test_fits_contract.py` (24 pass, 3 strict xfail). Also fixed main's red `TestFinalScaleResolution`
+  stub list (red since 2026-12-08).
+- autoreduce_workspace#13 (c7063fb): `scripts/guides/fits_contract.py` with the `orientation="wcs"`
+  load check (compact source recovered to well under a pixel on `j0252+0039_f390w`); PyAutoNerves +
+  PyAutoArray from source in smoke CI.
+- Adapters: ACS/UVIS/IR and NIRCam conform; Legacy Surveys and Pan-STARRS conform in practice
+  (pass-through); NIRC2 does not (filed `draft/bug/autoreduce/pyautoreduce_keck_nirc2_mosaics_are_not_north.md`,
+  phase 6); SDSS keeps the survey frame (colour context only, human 2026-12-12); Keck frame products
+  write no header WCS (phase 6c).
+- North-up epic ledger cites the contract (Mind 09a650aa1).
+
+## Original prompt
+
 # Data reduction phase 1b: PyAutoReduce FITS output standard, linked to the north-up imaging epic
 
 Type: feature
