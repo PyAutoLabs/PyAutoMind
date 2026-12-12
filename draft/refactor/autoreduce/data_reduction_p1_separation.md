@@ -13,7 +13,7 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: `grep -rE "^\s*(import|from) (autolens|autogalaxy|autoarray|autofit)"` over PyAutoReduce and autoreduce_workspace returns nothing and the new tests in both repos enforce it; every changed workspace script still runs to the same printed facts on a cached reduction (the laptop has `output/j0252+0039_f390w/`).
+Witness: `grep -rE "^\s*(import|from) (autolens|autogalaxy|autoarray|autofit)"` over PyAutoReduce, and the same grep without `autoarray` over autoreduce_workspace, return nothing and the new tests in both repos enforce it; every changed workspace script still runs to the same printed facts on a cached reduction (the laptop has `output/j0252+0039_f390w/`).
 Review-minutes: 20
 Unattended: ready
 Lane: wsl-data
@@ -32,9 +32,11 @@ The human, 2026-12-12: "PyAutoReduce and the autoreduce_workspace should not
 have autolens or autogalaxy as a dependency, they are purely going to use
 stars and standard data reduction things." Lensing findings belong in
 autogalaxy_workspace and autolens_workspace. "Separation of concerns is key."
-This is the epic's rule R2: PyAutoReduce and autoreduce_workspace never
-import autolens, autogalaxy, autoarray or autofit, and a CI check in each
-repo enforces it.
+This is the epic's rule R2, as amended by the human on 2026-12-12: the
+PyAutoReduce library never imports autolens, autogalaxy, autoarray or
+autofit; autoreduce_workspace never imports autolens, autogalaxy or autofit
+and may use autoarray to load and inspect products. A CI check in each repo
+enforces its own list.
 
 Where things stand (surveyed 2026-12-12; PyAutoReduce origin/main dbc6a7a,
 autoreduce_workspace main 8e17282):
@@ -80,11 +82,15 @@ Library (PyAutoReduce):
 
 Workspace (autoreduce_workspace):
 
-- Replace the ten `al.Imaging.from_fits` blocks with astropy loads that
-  print the same facts (shape, pixel scale from the WCS, units).
-- Replace the two ALMA dirty-image blocks with a numpy direct transform on a
-  small grid (no new dependency; say so if finufft is needed for size).
-- Add the same import check to the workspace's CI.
+- Replace the ten `al.Imaging.from_fits` blocks with
+  `aa.Imaging.from_fits(..., orientation="wcs")` loads that print the same
+  facts (shape, pixel scale, units), so each script also checks the product
+  against the north-up import (R2 amended 2026-12-12).
+- Replace the two ALMA dirty-image blocks' `al.` calls with
+  `aa.Interferometer` + `aa.TransformerNUFFT` (the same computation).
+- Add `autoarray` to the workspace requirements and CI install.
+- Add the workspace import check to its CI: bans autolens, autogalaxy and
+  autofit, permits autoarray and autonerves.
 - Keep one short "use this dataset in PyAutoLens" pointer per folder as
   prose with a link, no import.
 - Fix while there: the contradictory noise text

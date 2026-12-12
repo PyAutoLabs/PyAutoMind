@@ -238,10 +238,22 @@ The human's intent, 2026-12-12 (quotes verbatim):
   or galaxy fit lives downstream (autolens_workspace / autogalaxy_workspace
   `scripts/imaging/data_preparation/`, or a Cortex project), one concise
   script per instrument that links back to autoreduce_workspace.
-- **R2. No PyAuto modelling imports.** PyAutoReduce and autoreduce_workspace
-  never import autolens, autogalaxy, autoarray or autofit. A CI check in each
-  repo enforces it. `autonerves` is the one PyAuto dependency they may have,
-  by the D4 ruling.
+- **R2. No PyAuto modelling imports.** The PyAutoReduce library never
+  imports autolens, autogalaxy, autoarray or autofit; `autonerves` is its one
+  PyAuto dependency, by the D4 ruling. autoreduce_workspace never imports
+  autolens, autogalaxy or autofit, and may use autoarray to load and inspect
+  the products (amended 2026-12-12, below). A CI check in each repo enforces
+  its own list.
+  **Amended 2026-12-12 by the human** ("ok I support your plan", on the
+  proposal: library free of all four; workspace allowed autoarray). Why:
+  the human's own rule named only autolens and autogalaxy; autoarray's base
+  install is autonerves plus astropy, scipy, matplotlib, scikit-image,
+  scikit-learn, dill, decorator and tqdm, with no lensing; and
+  `aa.Imaging.from_fits(..., orientation="wcs")` in each workspace script
+  checks every product against the north-up import (phase 1b's consumer
+  side), while `aa.Interferometer` + `aa.TransformerNUFFT` keep the ALMA
+  dirty images. The library stays free so its dependencies, CI and release
+  order do not change.
 - **R3. One maturity record, shipped inside the PyAutoReduce package.** Row
   key: instrument x filter x product, product in {mosaic, exposures}. Each
   row carries bar 1 and bar 2, each with a status (unresearched |
@@ -311,8 +323,9 @@ The human's intent, 2026-12-12 (quotes verbatim):
   Heart smoke runner already speaks; against, PyAutoReduce's base install was
   PyAuto-free and its CI cloned no PyAuto chain. (The session had recommended
   deciding at the 9b census.) Consequences:
-  - (a) Phase 1's import check bans autolens, autogalaxy, autoarray and
-    autofit, and permits autonerves.
+  - (a) Phase 1's library import check bans autolens, autogalaxy, autoarray
+    and autofit, and permits autonerves (the workspace check permits
+    autoarray too: R2 as amended 2026-12-12).
   - (b) `autonerves` becomes a declared dependency of `pyautoreduce`, so
     PyAutoReduce's CI installs or clones PyAutoNerves, and the release order
     in phase 9a places PyAutoReduce after PyAutoNerves.
@@ -358,17 +371,18 @@ and is the last phase: it closes the epic.
   check is clean for both projects.
 - **Phase 1, separation** (refactor, medium): move the three autolens
   prototypes to autolens_workspace_test, reword the coupling text, replace
-  the twelve workspace autolens blocks with astropy / numpy, add import
-  checks in both repos' CI, fix the noise-text, notebooks and manifest-key
+  the twelve workspace autolens blocks with autoarray (R2 as amended), add
+  import checks in both repos' CI, fix the noise-text, notebooks and manifest-key
   inconsistencies. Prompt
   `draft/refactor/autoreduce/data_reduction_p1_separation.md`. Depends on
-  nothing. Witness: the import grep over both repos returns nothing, the new
+  nothing. Witness: the import grep returns nothing (all four in the library; autolens, autogalaxy and autofit in the workspace), the new
   tests enforce it, and the changed scripts print the same facts on a cached
   reduction.
 - **Phase 1b, FITS output standard linked to `north-up-imaging-staged`**
   (feature, medium): write PyAutoReduce's FITS contract (north-up mosaics,
   declared detector-frame products, `PYROWS` decision), a pure-astropy
-  conformance test and a downstream `orientation="wcs"` test, frame facts in
+  conformance test and a downstream `orientation="wcs"` test in
+  autoreduce_workspace, frame facts in
   `reduction.json`, the legacy `rot90` trap, and the reciprocal link.
   Prompt `draft/feature/autoreduce/data_reduction_p1b_fits_contract.md`.
   Depends on nothing in this epic; coordinates with north-up and
@@ -590,3 +604,8 @@ project. Both wait on the human.
   is good"; D2 "yes do this"; D3 "yes do ecommended", with the F814W
   exposures research wave as a worked example of the system this epic
   builds). Phase 1 and 1b started next.
+- 2026-12-12: R2 AMENDED by the human ("ok I support your plan"): the
+  PyAutoReduce library stays free of autolens, autogalaxy, autoarray and
+  autofit; autoreduce_workspace may use autoarray (still not autolens,
+  autogalaxy or autofit). Phase 1 and 1b prompts updated; phase 1b's
+  downstream load test moves to autoreduce_workspace.

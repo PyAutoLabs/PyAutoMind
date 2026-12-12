@@ -5,7 +5,6 @@ Target: PyAutoReduce
 Repos:
 - PyAutoReduce
 - autoreduce_workspace
-- autolens_workspace_test
 Themes:
 - reduce
 Difficulty: medium
@@ -13,7 +12,7 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: the PyAutoReduce conformance test passes for ACS, WFC3/UVIS and WFC3/IR mosaics; the downstream test in autolens_workspace_test loads one with `orientation="wcs"` without a refusal and recovers the known star position to within a pixel; the PyAutoReduce contract doc and the north-up epic ledger (`active/north_up_imaging_staged.md`) cite each other.
+Witness: the PyAutoReduce conformance test passes for ACS, WFC3/UVIS and WFC3/IR mosaics; the downstream test in autoreduce_workspace loads one with `orientation="wcs"` without a refusal and recovers the known star position to within a pixel; the PyAutoReduce contract doc and the north-up epic ledger (`active/north_up_imaging_staged.md`) cite each other.
 Review-minutes: 20
 Unattended: ready
 Lane: any
@@ -24,8 +23,8 @@ Filed: 2026-12-12
 Phase 1b of the `data-reduction` epic (ledger:
 `draft/feature/autoreduce/data_reduction_epic.md`), rule R8: FITS products
 follow the north-up imaging epic's contract. Library first: PyAutoReduce,
-then autoreduce_workspace, then the downstream test in
-autolens_workspace_test.
+then autoreduce_workspace (which holds the downstream load test, R2 amended
+2026-12-12).
 
 ## Why
 
@@ -70,8 +69,10 @@ epic.
   known RA/Dec lands on the expected pixel, north is up, east is left, for
   every product type and every adapter that writes mosaics. PyAutoReduce does
   not import autoarray to do this (rule R2).
-- A downstream test in `autolens_workspace_test` that loads a reduced product
-  with `orientation="wcs"` and asserts the same known answer.
+- A downstream test in `autoreduce_workspace` (R2 amended 2026-12-12: the
+  workspace may use autoarray) that loads a reduced product with
+  `aa.Imaging.from_fits(..., orientation="wcs")` and asserts the same known
+  answer.
 - Record the frame facts in `reduction.json` and show them in `reduction.md`
   (phase 5).
 - Cover the legacy trap from B's handoff
