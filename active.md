@@ -1,17 +1,3 @@
-## small-datasets-covariance-cap
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/739
-- issued: 2026-12-12
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/741
-- next: 2026-12-12 PR #741 open, base feature/north-up-import (stacked on #740); 2810 tests pass, smoke 7/7 with this branch. Merge after Nerves#226 and Array#740; confirm #741 retargets to main before merging (GitHub only auto-closes #739 on a main merge). Awaiting human /prm.
-- worktree: ~/Code/PyAutoLabs-wt/small-datasets-covariance-cap
-- prompt: active/small_datasets_cap_covariance_uncropped.md
-- repos:
-  - PyAutoArray: feature/small-datasets-covariance-cap
-- stacked-on: north-up-import (branch feature/north-up-import, local commit 42c66119; PR base feature/north-up-import, retarget to main after #738 merges)
-- note: bundle PyAutoNerves is a detached worktree at north-up Nerves b6c9348 (not claimed; no Nerves changes in this task)
-- tier: judge — merge mode: human /prm
 
 ## cluster-shared-family-tracing
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921

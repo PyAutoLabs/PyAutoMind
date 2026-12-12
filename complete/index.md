@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2659 records across 12 buckets.
+2660 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -255,6 +255,7 @@ markers; everything below GENERATED is rebuilt.
 - [shift-reliability-p4b-prm-wording](2026/12/shift-reliability-p4b-prm-wording.md) — the /prm close-out text now cites the `bin/worktree_regenerable.py` allowlist (rulings R9 + R9a). `skills/prm/…
 - [shift-reliability-p4b-regenerable](2026/12/shift-reliability-p4b-regenerable.md)
 - [shift-reliability-ral-worker-agent](2026/12/shift-reliability-ral-worker-agent.md)
+- [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)

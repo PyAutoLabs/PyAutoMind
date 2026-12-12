@@ -1,3 +1,15 @@
+Small-datasets cap now crops the noise covariance with the data, and crops each axis on its own. Merged 2026-12-12 as PyAutoArray#741 via human /prm, stacked on PyAutoArray#740 (north-up-import) and retargeted to main when #740 merged; issue PyAutoArray#739 closed.
+
+What shipped (behaviour under `PYAUTO_SMALL_DATASETS=1` only; with it unset nothing changes):
+- `Imaging.from_fits` crops a full-image `noise_covariance_matrix` to the pixels the data keeps on every load (before: only opt-in orientation loads, and never on main); any other shape, e.g. one already built for 16x16, is used as given.
+- `cap_array_2d_for_small_datasets` crops each axis only where it exceeds 16, centred (18x10 -> 16x10, was an off-centre 16x3). Masks and grids built in small-datasets mode are unchanged (still exactly 16x16).
+
+Gates: control run (4 behaviour tests failed on the old code, 2 guards passed); PyAutoArray 2810 passed; smoke 7/7 with the branch in small-datasets mode; PR CI green after a re-run (the first run paired the stacked branch with PyAutoNerves main before #226 merged).
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/741
+
+## Original prompt
+
 # Small-datasets cap crops imaging data but leaves the noise covariance matrix full-size
 
 Type: bug
