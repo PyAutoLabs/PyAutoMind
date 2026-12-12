@@ -43,6 +43,12 @@ The human's preference is a fast certified solver. It may not be feasible at MAC
 
 Compare the two on Simple, Pandora and a MACS subset: compiled size and memory against family count, warm time per call, agreement of log likelihoods, and which images each finds or misses.
 
+## Follow-on target: image-plane speed per call (after the compile/memory work)
+
+3.8's batching fixes compile time and memory, but not the certified solver's time per likelihood call (Pandora about 0.38 s clean; 0.71 s measured with the CPU shared). That cost sets how long image-plane inference takes: 10,000–50,000 evaluations is roughly 1–5 h of likelihood time. The Lenstool-style local search is 18–109 ms per call but misses the unobserved images, which carry about 75% of the χ² away from a good model, so it is not adopted (scratch `p38/lenstool/RESULTS.md`).
+
+The human's choice (2026-12-12): keep development simple. Pursue only **a cheaper certified solve during the fit**: fewer refinement levels or slots while sampling, the full settings for the final model. Measure time per call and agreement with the full certified χ² on Pandora and a MACS subset. Not now: warm-starting from the previous model's images, or a hybrid local search plus coarse image count. GPU may make the certified solver much faster per call, so measure it on GPU too before deciding how far to cut the CPU settings.
+
 ## Acceptance
 
 - Source-plane and image-plane log likelihoods identical (or within fp64 round-off, stated) to the per-family sum, on Simple, Pandora and a MACS subset.
