@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/autolens_test_interferometer_uv_sign_repins.md">autolens_workspace_test smoke repins: interferometer uv convention + point viz NumPy contract</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/387">issue #387</a> — issued 2026-12-12 — workspace-dev</summary>
+<details><summary>📋 <a href="active/autolens_test_interferometer_uv_sign_repins.md">autolens_workspace_test smoke repins: interferometer uv convention + point viz NumPy contract</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/387">issue #387</a> — issued 2026-12-12 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/388">autolens_workspace_test#388</a></summary>
 
 ```
 Use the start-dev skill. active/autolens_test_interferometer_uv_sign_repins.md

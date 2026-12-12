@@ -3,7 +3,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/387
 - issued: 2026-12-12
 - session: Claude Code desktop (Code tab), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/388
 - worktree: /home/jammy/Code/PyAutoLabs-wt/autolens-test-smoke-repins
 - repos:
   - autolens_workspace_test: feature/autolens-test-smoke-repins
