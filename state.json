@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-12T16:21:51Z",
+  "updated": "2026-12-12T16:23:34Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Interferometer images are flipped north-south: adopt the MeasurementSet uv convention\u2026 \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/736",
       "prompt": "Use the start-dev skill. active/interferometer_uv_sign_convention.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "North-up imaging, staged: opt-in orientation-resolving import first, default switch later \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/226",
-      "prompt": "Use the start-dev skill. active/north_up_imaging_staged.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#720 \u2014 convolver-blurring-image-warning",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/720",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#723 \u2014 delaunaynn-barycentric-fallback",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/723",
       "prompt": null
     }
   ]

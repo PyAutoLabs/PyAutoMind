@@ -307,20 +307,11 @@
 - next: DECIDED 2026-12-11 by human: A staged. Build epic active/north_up_imaging_staged.md (phase 1 = north-up-import, PyAutoArray#738) (stage 1 phases 1-5 opt-in, stage 2 default switch). Research deliverable complete; human to close #737 and this task.
 - tier: judge — merge mode: human /prm
 
-## north-up-import
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/738
+## north-up-imaging-staged
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/737
 - issued: 2026-12-11
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/226, https://github.com/PyAutoLabs/PyAutoArray/pull/740
-- epic: north-up imaging, stage 1 phase 1 of 5 (stage 2 = default switch); decision PyAutoArray#737
-- worktree: ~/Code/PyAutoLabs-wt/north-up-import
-- heart-override: Heart RED overridden by human 2026-12-11 (development only; unrelated PyAutoFit CI / workspace smoke)
-- coordination: small-datasets-covariance-cap (human-approved 2026-12-12: stacked PR on feature/north-up-import, PyAutoArray dataset_util.py/imaging dataset.py; ships after #738)
-- coordination: interferometer-dirty-map-noise, interferometer-uv-sign-convention (human-approved 2026-12-11 to share PyAutoArray; their library PRs are merged; disjoint files)
+- status: filed (umbrella epic; each phase is its own /start_dev at pick-up)
 - prompt: active/north_up_imaging_staged.md
 - repos:
-  - PyAutoNerves: feature/north-up-import
-  - PyAutoArray: feature/north-up-import
-- next: 2026-12-12 round-5 Astra (gpt-6.3) CLEAN; its one minor docstring point fixed (Array 40b3a56b). Shipped: Nerves#226 then Array#740 (merge Nerves first); Nerves 390 / Array 2805 pass; scoped Heart GREEN. Awaiting human /prm. Stacked: small-datasets-covariance-cap (#739) PR targets feature/north-up-import; retarget to main after #740 merges. Human 2026-12-12: RELEASE after Nerves#226, Array#740, Array#741 merge (stage 1 phases 2-5 NOT awaited; release also unblocks interferometer-uv-sign-convention and interferometer-dirty-map-noise workspace PRs). #741 CI red only until #226 is on main: re-run it after.
-- tier: judge — merge mode: human /prm
+  - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
+- next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1: draft/feature/autoarray/north_up_typed_writers.md. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.

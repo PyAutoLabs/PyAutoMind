@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 28 |
+| [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 315 |
+| [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1565,6 +1565,19 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, phase 1 remainder)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autoarray/north_up_typed_writers.md">North-up imaging: typed image and mask writers that declare their row order</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/north_up_typed_writers.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1759,7 +1772,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/738">issue #738</a> — issued 2026-12-11 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoNerves/pull/226">PyAutoNerves#226</a>, <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/740">PyAutoArray#740</a></summary>
+<details><summary>📋 <a href="active/north_up_imaging_staged.md">North-up imaging, staged: opt-in orientation-resolving import first, default switch later</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/737">issue #737</a> — issued 2026-12-11 — filed (umbrella epic; each phase is its own /start_dev at pick-up)</summary>
 
 ```
 Use the start-dev skill. active/north_up_imaging_staged.md
@@ -1914,7 +1927,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 244 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3646,13 +3659,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-127 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+128 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
 
 - `draft/feature/autoarray/adapt_linear_default_flip.md`
 - `draft/feature/autoarray/joint_inversion_epic.md`
+- `draft/feature/autoarray/north_up_typed_writers.md`
 - `draft/feature/autoarray/rectangular_multi_submesh.md`
 - `draft/feature/autofit/model_figures_epic.md`
 - `draft/feature/autofit/nautilus_parent_cpu_slowdown.md`
@@ -3690,8 +3704,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md`
 - `draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md`
 - `draft/bug/autoarray/rectangular_adaptive_zeroed_ring_guard_row_mismatch.md`
-- `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md`
-- _… and 87 more_
+- _… and 88 more_
 
 </details>
 
@@ -3771,6 +3784,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#723](https://github.com/PyAutoLabs/PyAutoArray/pull/723) — `complete/2026/11/delaunaynn-barycentric-fallback.md`
 - [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/hilbert-image-mesh-frame-independent.md`
 - [PyAutoArray#715](https://github.com/PyAutoLabs/PyAutoArray/pull/715) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
+- [PyAutoArray#740](https://github.com/PyAutoLabs/PyAutoArray/pull/740) — `complete/2026/12/north-up-import.md`
 - [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `complete/2026/12/source-clumps-robust-scale.md`
 - ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
 - ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
@@ -3857,6 +3871,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoNerves**
 
+- [PyAutoNerves#226](https://github.com/PyAutoLabs/PyAutoNerves/pull/226) — `complete/2026/12/north-up-import.md`
 - [PyAutoNerves#225](https://github.com/PyAutoLabs/PyAutoNerves/pull/225) — `complete/2026/12/pages-deploy-retry.md`
 
 

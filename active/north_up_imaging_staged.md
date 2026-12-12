@@ -42,6 +42,8 @@ way that depends on the angle (see the review, finding 4).
 ## Stage 1: additive and opt-in (nothing a user already has changes)
 
 ### Phase 1: orientation-resolving import and typed writers (PyAutoArray, PyAutoNerves)
+SHIPPED 2026-12-12 (PyAutoNerves#226, PyAutoArray#740; record `complete/2026/12/north-up-import.md`), except the
+typed writers: re-filed as `draft/feature/autoarray/north_up_typed_writers.md`. Follow-up fix shipped as PyAutoArray#741.
 - An explicit orientation step on import, e.g. an `orientation=` argument on `Imaging.from_fits` /
   `Array2D.from_fits` / `Mask2D.from_fits`, or an importer. It resolves the orientation from the WCS where present,
   with rotation and parity checks (euclid `scripts/tools/sky_frame.py` is a template), or from a value the user
