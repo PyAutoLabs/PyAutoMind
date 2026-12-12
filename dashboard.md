@@ -1841,7 +1841,7 @@ Use the start-dev skill. active/cluster_usability_p3_8_shared_family_tracing.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p0_close_the_loop.md">Data reduction phase 0: close the loop on the two finished HST…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/635">issue #635</a> — issued 2026-12-12 — in-progress (Mind + Cortex writes via temporary worktrees on origin/main)</summary>
+<details><summary>📋 <a href="active/data_reduction_p0_close_the_loop.md">Data reduction phase 0: close the loop on the two finished HST…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/635">issue #635</a> — issued 2026-12-12 — awaiting-merge (PyAutoCortex#115, projects.yaml; mapping, intake, A handoff, ledger runs all done)</summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p0_close_the_loop.md
