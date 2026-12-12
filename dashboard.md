@@ -120,7 +120,7 @@ _(no open questions)_
 
 **Shift** (2026-12-12-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 finished · tokens 0 of 250000 (1 session(s) unmeasured) · review-at 2026-12-12T17:52:12Z (as of 2026-12-12T17:38:50Z) · [shift issue #637](https://github.com/PyAutoLabs/PyAutoMind/issues/637#issuecomment-7656587343)
+Live: LIVE · 1 finished, 1 refusal reasons · tokens 0 of 250000 (1 session(s) unmeasured) · review-at 2026-12-12T17:52:12Z (as of 2026-12-12T17:40:53Z) · [shift issue #637](https://github.com/PyAutoLabs/PyAutoMind/issues/637#issuecomment-7656587343)
 
 _(nothing to review yet)_
 
