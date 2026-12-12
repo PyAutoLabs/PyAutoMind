@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1831,7 +1831,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p3_8_shared_family_tracing.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/921">issue #921</a> — issued 2026-12-12 — library-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p3_8_shared_family_tracing.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/921">issue #921</a> — issued 2026-12-12 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/922">PyAutoLens#922</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p3_8_shared_family_tracing.md
@@ -2090,7 +2090,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
+Lanes: any 256 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2141,7 +2141,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 48</summary>
+<summary><b>feature</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2499,6 +2499,30 @@ Use the start-dev skill. draft/feature/autoarray/adapt_linear_default_flip.md
 
 ```
 Use the start-dev skill. draft/feature/autoarray/matern_nu_gradient_via_bessel_k_order.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_certified_solve_speed.md">---</a> — autolens</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/cluster_usability_certified_solve_speed.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_p3_10_macs_full_rows.md">---</a> — autolens</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/cluster_usability_p3_10_macs_full_rows.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_p3_9_workspace_list_from.md">---</a> — autolens</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/cluster_usability_p3_9_workspace_list_from.md
 ```
 
 </details>
@@ -3795,11 +3819,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Hygiene
 
-6 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
+9 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
 
 <details>
 <summary>Headerless prompts</summary>
 
+- `draft/feature/autolens/cluster_usability_certified_solve_speed.md`
+- `draft/feature/autolens/cluster_usability_p3_10_macs_full_rows.md`
+- `draft/feature/autolens/cluster_usability_p3_9_workspace_list_from.md`
 - `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough_p2_greeting.md`
@@ -3809,7 +3836,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-130 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+133 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3823,6 +3850,9 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
 - `draft/feature/autolens/cluster_usability.md`
+- `draft/feature/autolens/cluster_usability_certified_solve_speed.md`
+- `draft/feature/autolens/cluster_usability_p3_10_macs_full_rows.md`
+- `draft/feature/autolens/cluster_usability_p3_9_workspace_list_from.md`
 - `draft/feature/autolens/magnification_maps_visualization.md`
 - `draft/feature/autolens/source_cluster_arc.md`
 - `draft/feature/autolens_profiling/delaunay_nn_numba_optimal_remeasure_after_677.md`
@@ -3851,10 +3881,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
-- `draft/feature/workspaces/model_figures_6_rollout.md`
-- `draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md`
-- `draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md`
-- _… and 90 more_
+- _… and 93 more_
 
 </details>
 
