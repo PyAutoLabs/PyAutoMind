@@ -1,3 +1,33 @@
+# Trace every point family through the lens model once (cluster usability 3.8)
+
+- Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
+- PRs:
+  - https://github.com/PyAutoLabs/PyAutoLens/pull/922 (merged 2026-12-12, `aeb10ddbb`)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/922
+- Epic: cluster-usability, phase 3.8.
+
+## Why
+A cluster fit sums one `AnalysisPoint` per family in a `FactorGraphModel` compiled as one function, so each family carried its own trace of the whole lens model and its `jacfwd` Jacobian. MACS J0416 (88 families, 222 dPIEs) could not compile: about 140 s and 6–8 GB per family (3.7, autolens_profiling#556).
+
+## What shipped
+- `al.AnalysisPoint.list_from(dataset_list, solver, fit_positions_cls=..., **kwargs)`: one analysis per family sharing a `PointFamilyContext` (`autolens/point/model/family.py`).
+- The lead factor's `shared_state_from` (existing PyAutoFit hook; no PyAutoFit change) evaluates the lens plane's deflections and Hessian once at every family's positions and rescales per family; image-plane fits with the certified solver solve every family in one batched `_solve_batch` call. Each factor seeds its slice into its fit's memo.
+- Per-family fallback, logged once per reason: NumPy, more than one mass plane, mass fields, differing models, tracer-structure mismatch, eager image-plane solves. Old construction unchanged.
+
+## Results
+- Identity: MACS first 8 families bit-identical; Pandora 1.1e-15 / 3.1e-15; Simple 3.8e-16 / 6.3e-15; forward gradients 2.7e-15 / 2.3e-11.
+- Pandora 7 families, per family → shared: source 205 → 23 s compile, 7.2 → 1.0 GB; image 262 → 38 s, 8.7 → 1.5 GB.
+- MACS 88 families, shared: source 28.6 MB HLO, 218 s, 6.3 GB, 19.6 ms; image 51.4 MB, 190 s, 17.6 GB, 58.8 s per call. Image sum NaN (11 flagged families); sum over the 77 solving −89316.881.
+- Tests: PyAutoLens 1341 passed; PyAutoFit 4529; smoke 4/4. CI first failed in `unittest-nojax` because the new JAX subprocess test didn't skip without jax; fixed with `pytest.importorskip("jax")`.
+
+## Lenstool comparison (research, not adopted)
+A JAX port of Lenstool's local image search (scratch `cluster_usability_timing/p38/lenstool/RESULTS.md`) is 18–109 ms per call on Pandora against the certified solver's ~0.3–0.7 s, but it never searches for unobserved images, which carry ~75% of the χ² away from a good model, and its not-found rule either zeroes or rejects. The human chose to keep the certified solver and pursue only a cheaper certified solve during fits (GPU first).
+
+## Follow-ups
+Drafts: `cluster_usability_p3_9_workspace_list_from.md`, `cluster_usability_p3_10_macs_full_rows.md`, `cluster_usability_certified_solve_speed.md`. Image-plane memory grows with family count (17.6 GB at 88); `lax.map` chunking is the lever if a GPU or batched search needs it.
+
+## Original prompt
+
 ---
 type: feature
 target: autolens

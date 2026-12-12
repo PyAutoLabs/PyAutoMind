@@ -1,17 +1,4 @@
 
-## cluster-shared-family-tracing
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
-- issued: 2026-12-12
-- status: library-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-shared-family-tracing
-- repos:
-  - PyAutoLens: feature/cluster-shared-family-tracing
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/922
-- prompt: active/cluster_usability_p3_8_shared_family_tracing.md
-- coordination: PyAutoGalaxy/PyAutoLens also held by interferometer-dirty-map-noise and interferometer-uv-sign-convention; their branches touch no point/tracer/solver/lens_calc files
-- next: human /prm on PyAutoLens#922 (pending-release; no PyAutoFit change needed). Follow-ups drafted: p3_9 workspace list_from, p3_10 MACS full rows, certified_solve_speed
-- tier: judge — merge mode: human /prm
-
 ## pyautolens-ii-case-studies
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
 - issued: 2026-11-12
