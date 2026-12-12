@@ -12,18 +12,6 @@
 - tier: judge — merge mode: human /prm
 - next: tests (control-run first), then per-axis crop + default-load covariance crop
 
-
-## cluster-macs-profiling
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/555
-- issued: 2026-12-12
-- status: workspace-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-macs-profiling
-- repos:
-  - autolens_profiling: feature/cluster-macs-profiling
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/556
-- next: human /prm on autolens_profiling#556 (fixture + family-scaling evidence; full rows wait on 3.8 draft)
-- tier: judge — merge mode: human /prm
-
 ## witt-wynne-b-norm-sky-pa
 - issue: none (PRs opened directly 2026-12-02; claim registered retroactively by /health cleanup 2026-12-03)
 - issued: 2026-12-02
