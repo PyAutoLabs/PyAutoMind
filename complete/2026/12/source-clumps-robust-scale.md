@@ -4,7 +4,6 @@ What shipped: `Inversion.source_clumps_from(..., scale="max", scale_percentile=9
 
 Gates at PR-open: PyAutoArray 91 passed; witness spike mesh [] at max, 10-px clump at p99; targeted smoke 1/1; independent Opus review CLEAN; Heart GREEN dev-ship. No change made to the PR before merge.
 
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/727
 
 ## Original prompt
 

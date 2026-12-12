@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/777
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780
 
 - **Root cause:** KK Eq. 4.1.2 in `_ci05` / `_ci05f` is (1/√ε)·log(znum/zden), i.e. ∞·log(1) at ε = 0, so `_ellip` clipped ε ≥ 1e-5. Below the clip the profile was a fixed 1e-5 ellipse whose angle followed `ell_comps`, which made the JAX `ell_comps` gradient at e = 0 about 1000× wrong.
 - **Fix (PyAutoGalaxy#780):** I* = −i(1−ε²)/2 · log1p(t)/t · v/zden with t = √ε·v/zden (new `_log1p_over_t`, `_v_over_zden`). It is regular at ε = 0 and exactly the circular PIE there; the lower clip is dropped. Accuracy: within 1e-15 of 60-digit mpmath for ε from 0 to 0.95. Values at ε ≥ 1e-5 are unchanged to 7e-14. The gradient at e = 0 matches finite differences to 1e-8.

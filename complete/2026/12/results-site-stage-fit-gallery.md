@@ -10,7 +10,6 @@ Results-library phase 6 follow-on, from the human's request on 2026-12-10. Each 
 - The human checked it live on the sdssj0946_subhalo_v2 pilot, republished from the branch, and approved it.
 - Possible follow-up, offered but not asked for: shorter parameter names (the last two segments). The shared-prefix trim rarely fires because `galaxies.` and `fields.` share nothing.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1842
 
 ## Original prompt
 

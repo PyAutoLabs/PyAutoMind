@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791
 - completed: 2026-11-30
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 4 of 8)
 - summary: New `autogalaxy/profiles/radial.py` with `sersic`, `sersic_constant`, `sersic_core`, `sersic_core_intensity_prime`, `gaussian` and `chameleon`. The light/standard and mass/stellar Sersic, SersicMultipole, SersicGradient, SersicCore, Gaussian and Chameleon profiles call them, multiplying by their amplitude in today's order. The stellar Sersic exposes `convergence_amplitude()` (M × I), used by its CSE path and SersicGradient's CSE and MGE functions. Decision D1 (human, keep exact): the cored-Sersic mass `convergence_func` and the stellar Sersic `convergence_func` are kept as written, with comments. Removed the unreachable light `AbstractSersic.image_2d_via_radii_from`. Merged as 8c61dac4.
 - witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on ae21baef); main-vs-branch sweep of 336 arrays bit-identical (8 Sersic indices, with and without ellipticity, Gaussian and Chameleon variants); full suite 2528 passed; PyAutoLens 1161 passed; CI green.

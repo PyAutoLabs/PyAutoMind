@@ -21,7 +21,6 @@ From the 2026-12-10-pm shift review (`Science/scratch/shift_review_2026-12-10/`)
 - Trap: the comment copied from PyAutoBrain#851 carried a Brain-only statistic ("4 of 8 runs"); it was reworded before the push.
 - Trap: a task spanning nine organs held 42 backlog drafts by its claims for the two hours it was open.
 
-- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/225
 
 ## Original prompt
 

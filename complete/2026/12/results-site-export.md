@@ -12,7 +12,6 @@
 - pilot: sdssj0946_subhalo_v2, 36 fits → 114 MB / 386 files, first build 41.6 s, warm 15–39 s (/mnt/c stats);
   site at Science/scratch/results_site_p6a/.
 - built by a delegated Opus worker, reviewed in-session; stage-order follow-up in-session.
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1836
 
 ## Original prompt
 

@@ -16,7 +16,6 @@
   `autofit.campaign submit --help`; the dry run went through the library's submit(dry_run=True) with no scheduler.
 - not done: no RAL run; R2 upload from a compute node waits on 6d's bucket and token.
 - built by a delegated Opus worker, reviewed and amended in-session.
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1838
 
 ## Original prompt
 

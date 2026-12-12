@@ -6,7 +6,6 @@ What shipped (behaviour under `PYAUTO_SMALL_DATASETS=1` only; with it unset noth
 
 Gates: control run (4 behaviour tests failed on the old code, 2 guards passed); PyAutoArray 2810 passed; smoke 7/7 with the branch in small-datasets mode; PR CI green after a re-run (the first run paired the stacked branch with PyAutoNerves main before #226 merged).
 
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/741
 
 ## Original prompt
 

@@ -15,7 +15,7 @@
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 5 |
+| [Pending release](#pending-release) | 0 |
 
 > ⚠️ **Needs lifecycle reconciliation** — these draft prompts record a fix PR in their body: the work looks done, but the prompt never advanced, so it still renders as backlog:
 
@@ -1903,7 +1903,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/741">autolens_workspace#741</a> — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
+<details><summary>📋 <a href="active/interferometer_dirty_maps_noise_units.md">Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/724">issue #724</a> — issued 2026-12-03 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/734">PyAutoArray#734</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/845">PyAutoGalaxy#845</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/918">PyAutoLens#918</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/741">autolens_workspace#741</a></summary>
 
 ```
 Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
@@ -1911,7 +1911,7 @@ Use the start-dev skill. active/interferometer_dirty_maps_noise_units.md
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/736">PyAutoArray#736</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847">PyAutoGalaxy#847</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/920">PyAutoLens#920</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/742">autolens_workspace#742</a>, <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/292">autogalaxy_workspace#292</a> — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
+<details><summary>📋 <a href="active/interferometer_uv_sign_convention.md">Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/735">issue #735</a> — issued 2026-12-11 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/736">PyAutoArray#736</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847">PyAutoGalaxy#847</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/920">PyAutoLens#920</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/742">autolens_workspace#742</a>, <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/292">autogalaxy_workspace#292</a></summary>
 
 ```
 Use the start-dev skill. active/interferometer_uv_sign_convention.md
@@ -3951,105 +3951,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Pending release
 
-**PyAutoArray**
-
-- [PyAutoArray#736](https://github.com/PyAutoLabs/PyAutoArray/pull/736) — `active/interferometer_uv_sign_convention.md`
-- [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
-- [PyAutoArray#717](https://github.com/PyAutoLabs/PyAutoArray/pull/717) — `complete/2026/11/adapt-mesh-weighting-library.md`
-- [PyAutoArray#720](https://github.com/PyAutoLabs/PyAutoArray/pull/720) — `complete/2026/11/convolver-blurring-image-warning.md`
-- [PyAutoArray#723](https://github.com/PyAutoLabs/PyAutoArray/pull/723) — `complete/2026/11/delaunaynn-barycentric-fallback.md`
-- [PyAutoArray#718](https://github.com/PyAutoLabs/PyAutoArray/pull/718) — `complete/2026/11/hilbert-image-mesh-frame-independent.md`
-- [PyAutoArray#715](https://github.com/PyAutoLabs/PyAutoArray/pull/715) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
-- [PyAutoArray#740](https://github.com/PyAutoLabs/PyAutoArray/pull/740) — `complete/2026/12/north-up-import.md`
-- [PyAutoArray#741](https://github.com/PyAutoLabs/PyAutoArray/pull/741) — `complete/2026/12/small-datasets-covariance-cap.md`
-- [PyAutoArray#727](https://github.com/PyAutoLabs/PyAutoArray/pull/727) — `complete/2026/12/source-clumps-robust-scale.md`
-- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
-- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
-
-**PyAutoFit**
-
-- [PyAutoFit#1806](https://github.com/PyAutoLabs/PyAutoFit/pull/1806) — `complete/2026/11/grid-search-cores-auto.md`
-- [PyAutoFit#1800](https://github.com/PyAutoLabs/PyAutoFit/pull/1800) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
-- [PyAutoFit#1801](https://github.com/PyAutoLabs/PyAutoFit/pull/1801) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
-- [PyAutoFit#1838](https://github.com/PyAutoLabs/PyAutoFit/pull/1838) — `complete/2026/12/campaign-publish-stage.md`
-- [PyAutoFit#1825](https://github.com/PyAutoLabs/PyAutoFit/pull/1825) — `complete/2026/12/certified-point-solver.md`
-- [PyAutoFit#1853](https://github.com/PyAutoLabs/PyAutoFit/pull/1853) — `complete/2026/12/cluster-likelihood-retrace.md`
-- [PyAutoFit#1831](https://github.com/PyAutoLabs/PyAutoFit/pull/1831) — `complete/2026/12/colab-latest-release-branch.md`
-- [PyAutoFit#1827](https://github.com/PyAutoLabs/PyAutoFit/pull/1827) — `complete/2026/12/factor-graph-fallback.md`
-- [PyAutoFit#1829](https://github.com/PyAutoLabs/PyAutoFit/pull/1829) — `complete/2026/12/fork-safe-test-pools.md`
-- [PyAutoFit#1840](https://github.com/PyAutoLabs/PyAutoFit/pull/1840) — `complete/2026/12/results-findings-feed.md`
-- [PyAutoFit#1844](https://github.com/PyAutoLabs/PyAutoFit/pull/1844) — `complete/2026/12/results-site-6e.md`
-- [PyAutoFit#1845](https://github.com/PyAutoLabs/PyAutoFit/pull/1845) — `complete/2026/12/results-site-6e.md`
-- [PyAutoFit#1836](https://github.com/PyAutoLabs/PyAutoFit/pull/1836) — `complete/2026/12/results-site-export.md`
-- [PyAutoFit#1851](https://github.com/PyAutoLabs/PyAutoFit/pull/1851) — `complete/2026/12/results-site-multilens.md`
-- [PyAutoFit#1842](https://github.com/PyAutoLabs/PyAutoFit/pull/1842) — `complete/2026/12/results-site-stage-fit-gallery.md`
-- [PyAutoFit#1817](https://github.com/PyAutoLabs/PyAutoFit/pull/1817) — `complete/2026/12/search-warning-empty-message.md`
-- [PyAutoFit#1832](https://github.com/PyAutoLabs/PyAutoFit/pull/1832) — `complete/2026/12/sensitivity-test-mode-grid.md`
-- [PyAutoFit#1834](https://github.com/PyAutoLabs/PyAutoFit/pull/1834) — `complete/2026/12/xdist-test-isolation.md`
-
-**PyAutoGalaxy**
-
-- [PyAutoGalaxy#847](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/847) — `active/interferometer_uv_sign_convention.md`
-- [PyAutoGalaxy#763](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
-- [PyAutoGalaxy#781](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781) — `complete/2026/11/jax-trace-mass-profiles.md`
-- [PyAutoGalaxy#782](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782) — `complete/2026/11/jax-trace-mass-profiles.md`
-- [PyAutoGalaxy#760](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
-- [PyAutoGalaxy#761](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
-- [PyAutoGalaxy#772](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772) — `complete/2026/11/mass-profile-centres-p3.md`
-- [PyAutoGalaxy#775](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775) — `complete/2026/11/mass-profile-centres-p3b.md`
-- [PyAutoGalaxy#770](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770) — `complete/2026/11/mass-profile-centres.md`
-- [PyAutoGalaxy#780](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/780) — `complete/2026/11/piemass-e0-exact.md`
-- [PyAutoGalaxy#784](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784) — `complete/2026/11/profiles-declare-once-s0-pin.md`
-- [PyAutoGalaxy#786](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/786) — `complete/2026/11/profiles-declare-once-s1-derive.md`
-- [PyAutoGalaxy#788](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788) — `complete/2026/11/profiles-declare-once-s2-lmp.md`
-- [PyAutoGalaxy#790](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790) — `complete/2026/11/profiles-declare-once-s3-fixed.md`
-- [PyAutoGalaxy#792](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792) — `complete/2026/11/profiles-declare-once-s4-radial.md`
-- [PyAutoGalaxy#794](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794) — `complete/2026/11/profiles-declare-once-s5-mge-cse.md`
-- [PyAutoGalaxy#797](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797) — `complete/2026/11/profiles-declare-once-s6-dark.md`
-- [PyAutoGalaxy#799](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799) — `complete/2026/11/profiles-declare-once-s7-sum-priors.md`
-- [PyAutoGalaxy#765](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765) — `complete/2026/11/remove-r6-sweep-pins.md`
-- [PyAutoGalaxy#779](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/779) — `complete/2026/11/sersic-cse-qr.md`
-- [PyAutoGalaxy#829](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829) — `complete/2026/12/chameleon-precision.md`
-- [PyAutoGalaxy#843](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/843) — `complete/2026/12/cluster-critical-curve-speed.md`
-- [PyAutoGalaxy#846](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846) — `complete/2026/12/cluster-visualization-hessians.md`
-- [PyAutoGalaxy#840](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840) — `complete/2026/12/colab-latest-release-branch.md`
-- [PyAutoGalaxy#827](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827) — `complete/2026/12/dpie-hessian-off-centre.md`
-- [PyAutoGalaxy#820](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820) — `complete/2026/12/elliptical-singular-deflections.md`
-- [PyAutoGalaxy#838](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/838) — `complete/2026/12/nfw-centre-clip.md`
-- [PyAutoGalaxy#832](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832) — `complete/2026/12/nfw-jvp-second-order.md`
-- [PyAutoGalaxy#833](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833) — `complete/2026/12/nfw-jvp-second-order.md`
-- [PyAutoGalaxy#831](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/831) — `complete/2026/12/nfw-shear-foci.md`
-- [PyAutoGalaxy#818](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/818) — `complete/2026/12/objfunclist-regularization-default.md`
-- [PyAutoGalaxy#828](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/828) — `complete/2026/12/power-law-broken-ell-comps-jax.md`
-- [PyAutoGalaxy#822](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822) — `complete/2026/12/power-law-broken-high-ellipticity.md`
-- [PyAutoGalaxy#816](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/816) — `complete/2026/12/profile-identity-py314-union-repr.md`
-- [PyAutoGalaxy#841](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841) — `complete/2026/12/profile-prior-constant-cosmology.md`
-- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
-- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
-
-**PyAutoLens**
-
-- [PyAutoLens#920](https://github.com/PyAutoLabs/PyAutoLens/pull/920) — `active/interferometer_uv_sign_convention.md`
-- [PyAutoLens#897](https://github.com/PyAutoLabs/PyAutoLens/pull/897) — `complete/2026/11/adapt-mesh-weighting-galaxy.md`
-- [PyAutoLens#894](https://github.com/PyAutoLabs/PyAutoLens/pull/894) — `complete/2026/11/likelihood-lifecycle-r6-default-auto.md`
-- [PyAutoLens#896](https://github.com/PyAutoLabs/PyAutoLens/pull/896) — `complete/2026/11/likelihood-lifecycle-r6d-prerelease-fixes.md`
-- [PyAutoLens#904](https://github.com/PyAutoLabs/PyAutoLens/pull/904) — `complete/2026/11/mass-profile-centres-p3.md`
-- [PyAutoLens#903](https://github.com/PyAutoLabs/PyAutoLens/pull/903) — `complete/2026/11/mass-profile-centres.md`
-- [PyAutoLens#913](https://github.com/PyAutoLabs/PyAutoLens/pull/913) — `complete/2026/12/certified-point-solver.md`
-- [PyAutoLens#910](https://github.com/PyAutoLabs/PyAutoLens/pull/910) — `complete/2026/12/certified-point-solver.md`
-- [PyAutoLens#914](https://github.com/PyAutoLabs/PyAutoLens/pull/914) — `complete/2026/12/certified-point-solver.md`
-- [PyAutoLens#914](https://github.com/PyAutoLabs/PyAutoLens/pull/914) — `complete/2026/12/certified-solver-lattice-small-datasets.md`
-- [PyAutoLens#917](https://github.com/PyAutoLabs/PyAutoLens/pull/917) — `complete/2026/12/cluster-critical-curve-speed.md`
-- [PyAutoLens#919](https://github.com/PyAutoLabs/PyAutoLens/pull/919) — `complete/2026/12/cluster-visualization-hessians.md`
-- [PyAutoLens#915](https://github.com/PyAutoLabs/PyAutoLens/pull/915) — `complete/2026/12/colab-latest-release-branch.md`
-- [PyAutoLens#912](https://github.com/PyAutoLabs/PyAutoLens/pull/912) — `complete/2026/12/point-fit-caching.md`
-- ⏸ waiting: [Interferometer dirty S/N, chi-squared, noise and normalised-residual maps are unnormalised or meaningless…](active/interferometer_dirty_maps_noise_units.md)
-- ⏸ waiting: [Interferometer images are flipped north-south: adopt the MeasurementSet uv convention…](active/interferometer_uv_sign_convention.md)
-
-**PyAutoNerves**
-
-- [PyAutoNerves#226](https://github.com/PyAutoLabs/PyAutoNerves/pull/226) — `complete/2026/12/north-up-import.md`
-- [PyAutoNerves#225](https://github.com/PyAutoLabs/PyAutoNerves/pull/225) — `complete/2026/12/pages-deploy-retry.md`
+_(nothing pending release)_
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

@@ -3,7 +3,6 @@
 - Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1852
 - PRs:
   - https://github.com/PyAutoLabs/PyAutoFit/pull/1853 (merged 2026-12-12, `c3dfa1bfe`)
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1853
 - Epic: cluster-usability, phase 4e. Built under the human's development-only Heart RED override (2026-12-11); the dev ship gate for PyAutoFit was GREEN at ship after rerunning a flaky main test (fixed by PyAutoFit#1855).
 
 ## Why

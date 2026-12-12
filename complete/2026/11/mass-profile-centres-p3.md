@@ -3,8 +3,6 @@
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/904
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/772
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/904
 - scope recorded: PR 1 of 2 (#771 plan steps 1–9, 14–15). PR 2 was re-filed as `draft/bug/autogalaxy/mass_profile_centres_phase3_pr2.md`.
 
 - **PR 1 (PyAutoGalaxy#772):** exact centre behaviour for the total, sheet and point profiles, using the #769 convention and #770's safe-radius helpers.

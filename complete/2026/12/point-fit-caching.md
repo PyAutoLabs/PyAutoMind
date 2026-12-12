@@ -16,7 +16,6 @@ unchanged.
 - Parked follow-up (pre-existing, PyAutoArray): `AbstractFit` caches `log_likelihood` / `chi_squared` as pytree
   aux data, which leaks a tracer on a `jax.jit(fit_from)` round trip.
 
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/912
 
 ## Original prompt
 

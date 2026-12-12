@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1805
 - completed: 2026-11-26
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1806
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1806
 - epic: likelihood-lifecycle (R6 follow-up)
 
 `GridSearch` now defaults to `number_of_cores="auto"`. The hang R6 avoided was in the `Process` job pool (shared with Sensitivity):

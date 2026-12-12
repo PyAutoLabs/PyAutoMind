@@ -4,9 +4,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1801
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/896
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1801
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/761
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/896
 - epic: likelihood-lifecycle (R6 pre-release fixes)
 - follow-up: draft/feature/autolens_workspace/remove_r6_sweep_pins_after_release.md
 

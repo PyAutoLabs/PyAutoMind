@@ -3,8 +3,6 @@
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/781
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/782
 
 - **Outcome:** no mass profile is NumPy-only any more. The witness `NUMPY_ONLY` set is deleted.
 - **PR 1 (#781), PowerLawCore / IsothermalCore:** the quad loops are replaced by `_quadrature_integrals_from`, a two-panel Gauss-Legendre rule (split at u = 0.25; 40 + 24 nodes). The inner panel absorbs the (s²+u r²)^(−(γ−1)/2) weight by an expm1/log1p change of variable; the outer panel grades nodes towards u = 1 on the q² scale.

@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/787
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/788
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 2 of 8)
 - summary: `light_and_mass_profiles.py` and `light_linear_and_mass_profiles.py` are now one declaration per class (1407 → 280 lines). The classes that call both a light and a mass constructor declare `init_from=(light, mass), signature_from=mass`; the Sph, Exponential and DevVaucouleurs classes declare `fixed=`. Every class keeps its bases, including the repeated `LightMassProfile`. `lmp.Chameleon` keeps `core_radius_1=0.005` via `defaults=`. `lmp_mapping_dict` is replaced by a same-name lookup in `light_and_mass_profiles`. The documentation test now covers lp, lp_linear, lp_snr, mp, lmp and lmp_linear. Merged as 6779e480.
 - witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on 8ec186e5); test_derive 74 passed; full suite 2487 passed; PyAutoLens 1161 passed against the branch; CI 3.12, 3.13, nojax and docs-build green.

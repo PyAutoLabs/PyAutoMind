@@ -20,8 +20,6 @@ Notes for later:
 - The project's `sync.conf` needs `HPC_ENV` to export `PYAUTO_HPC_BASE`, and the RAL rclone paths.
 - A campaign `kind: publish` stage does not update `projects.json`, so each project runs `hpc/sync publish` once.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1844
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1845
 
 ## Original prompt
 

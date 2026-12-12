@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798
 - completed: 2026-11-30
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 7 of 8, the last)
 - summary: `autogalaxy/profiles/mass/abstract/profile_sum.py` (`deflections_yx_2d_sum_from` through `deflections_memo`, `convergence_2d_sum_from`, `potential_2d_sum_from`) replaces the separate sums in `Basis` (over its whole `profile_list`, as before) and `MassProfileAggregate` (`Galaxy`, `MassField`). The variant prior configs (light/linear, light/operated, light/linear_operated) went from 131 parameter entries to 21, with 9 empty files deleted. The check was greedy (whole classes, then single parameters), keeping a removal only if all 2,846 (class, parameter) resolutions through `JSONPriorConfig.for_class_and_suffix_path` stay identical, raw config included. Kept because they differ: the truncated ell_comps of lp_linear/lp_operated Sersic, sigma of the operated and linear-operated Gaussians, and the linear shapelets. Merged as c56da9ae.
 - witness: identity golden unchanged; 2,846 prior resolutions identical; numeric compare 0; full suite 2537 passed; PyAutoLens 1161 passed; CI green.

@@ -3,7 +3,6 @@
 - completed: 2026-11-28
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/723
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/377
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/723
 
 - `log_det_sparse_spd_from` raises `LinAlgError` on NaN/inf before SuperLU, which occasionally segfaulted on NaN `AdaptSplit` matrices and killed Nautilus workers on RAL (jobs 417110, 417112, 417100, 417195).
 - Failed Sibson rows (cavity cap, neighbour cap, degenerate) take the barycentric weights of their own simplex instead of NaN, identically on the NumPy reference, numba prange + serial builds and JAX (jit/vmap, finite gradients); rows inside the caps bit-for-bit unchanged. Reverses the deliberate NaN choice of PyAutoArray#629.

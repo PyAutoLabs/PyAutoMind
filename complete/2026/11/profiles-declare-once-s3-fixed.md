@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/789
 - completed: 2026-11-30
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 3 of 8)
 - summary: 40 fixed-parameter classes in `light/standard` and `mass/` (Sph `ell_comps`; `sersic_index`; `slope=2.0`; `core_radius=0.0`; `scatter_sigma=0.0`) are now class-statement derivations, keeping their methods and class docstrings (net −921 lines in those packages). Declared defaults: `radius_break=0.01` on lp.SersicCoreSph and lp.ExponentialCore; `ra=0.1`, `b0=1.0` on mp.dPIEMassB0Sph. `_derive` now yields one `Parameters` section when a class docstring has its own (the class's entries are preferred and `References` is kept after it). Parameter docs were added to the four scatter MCR parents and PowerLawBroken. Merged as ae21baef.
 - witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on 6779e480); full suite 2528 passed; PyAutoLens 1161 passed against the branch; CI 3.12, 3.13, nojax and docs-build green.

@@ -3,8 +3,6 @@
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/903
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/770
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/903
 - scope recorded: phases 1–2 of 3. Phase 3 was re-filed as `draft/bug/autogalaxy/mass_profile_centres_phase3.md`.
 
 - **Phase 1 (audit):** `centre_audit.py` and the parametrised witness `test_centre_behaviour.py` cover all 65 `ag.mp` profiles: finite at r = 0, finite and non-zero at 1e-12″ to 1e-3″, and `jax.grad` w.r.t. the centre, in both NumPy and JAX. It started at 242 passed / 83 strict xfail. The findings are in #769 comment 7247141999.

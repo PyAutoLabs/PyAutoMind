@@ -6,10 +6,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/894
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/373
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/715
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1800
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/760
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/894
 - epic: likelihood-lifecycle (R6 phase A)
 - remainder re-filed: draft/feature/autolens_workspace/likelihood_lifecycle_r6b_workspace_use_jax_sweep.md (phase B, gated on the release)
 

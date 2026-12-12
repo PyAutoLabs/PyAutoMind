@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1828
 - completed: 2026-12-07
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1829
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1829
 
 - PyAutoFit unit tests no longer fork the pytest process after JAX has started (the cause of the PyAutoFit#1827 3.12 CI hang). Full suite 4,440 passed; popen_fork multi-threaded warnings 120 -> 0 (1,896 before #1827). Test-only.
 - New `fresh_interpreter` fixture (`test_autofit/conftest.py`): runs a function in a spawned interpreter, re-raises its traceback, fails at once with the exit code if the child dies, and SIGKILLs a hung child's process group (os.setsid in the child), plus `process.kill()` for a child that hung before setsid.

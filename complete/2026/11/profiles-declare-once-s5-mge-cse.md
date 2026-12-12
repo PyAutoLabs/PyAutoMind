@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/793
 - completed: 2026-11-30
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/794
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 5 of 8)
 - summary: MGE: `MGESpec` and `MassProfile.mge_spec(quantity)`, with engine methods (`deflections_2d_via_mge_from` public and undecorated; `_convergence_2d_via_mge_from` and `_potential_2d_via_mge_from` undecorated; public methods keep their decorators). The 13 `MGEDecomposer` constructions and 11 sigma grids (Sersic, SersicCore, cNFW, cNFWSph, gNFW, dPIEPotential(Sph)) are now specs; cNFWSph and dPIEPotentialSph inherit instead of copying. CSE: `CSESpec` and `MassProfileCSE.cse_spec`; the two decorated wrappers and `decompose_convergence_via_cse` are written once; the `super(MassProfileCSE, self).__init__()` calls are removed, so NFW is a declaration (`fixed={"inner_slope": 1.0}`). D2 (pass xp): the Sersic-family CSE convergence decomposes on JAX (≤ 7.6e-12 relative; NumPy unchanged). Merged as c5c862b3.
 - witness: identity golden unchanged; numeric compare 0 on NumPy and JAX (baseline on 8c61dac4); main-vs-branch MGE/CSE sweep: 512 common entries bit-identical except the 20 D2 cases; full suite 2529 passed; PyAutoLens 1161 passed; CI green.

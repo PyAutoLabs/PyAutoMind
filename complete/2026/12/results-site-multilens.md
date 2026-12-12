@@ -24,4 +24,3 @@ Found by publishing slacs_bells_subhalo_grid to the private results site on 2026
 
 **Follow-up.** `publish` uploads with `rclone copy`, so pages that a rebuild no longer produces stay in the bucket. That includes leaks that were since fixed. Scoping a `sync` to `<project>/site` would remove them. That is a deliberate exception to "copy, never sync", which is about bucket roots.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1851

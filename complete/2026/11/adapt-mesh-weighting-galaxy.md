@@ -4,9 +4,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/718
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/897
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/718
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/763
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/897
 - heart-red-override: authorized by the live human 2026-11-26 ("Override, proceed") but not exercised: the scoped dev gate was GREEN for every repo at PR-open; merged on the human's /prm ("prm all three") with every check green.
 - what shipped: the S/N-map adapt API settled with the human — `ag/al.galaxy_snr_maps_from`, `soft_snr_maps_from`, `AdaptImages.from_result(result, image_mesh={"source": ...})`, short galaxy keys ("source", "galaxies.source"; ambiguous raises, unknown ignored as before), `galaxy_name_image_dict_via_result_from(minimum_percent=)` flooring a copy; PyAutoArray `HilbertSNR(background=, peak=, max_per_pixel=8, frame_independent=True, edge_pixels=0)`, `edge_pixels=` on Hilbert/Overlay, `Hilbert(frame_independent=False)` opt-in, `image_mesh.soft_snr_map_from`. Hilbert and AdaptSplit unchanged (BC, as the human asked).
 - evidence: PyAutoArray 2632, PyAutoGalaxy 1692, PyAutoLens 1184 passed; test-mode SLaM fit with AdaptImages.from_result equals the science project's reference (0.0); cap: no points within 0.05 px on 20 datasets (was 539 on the faintest), median source share 0.71 -> 0.70; frame: same mesh in any frame to 1e-9 (was up to 6-9 px). Science project: `Science/development/adapt_snr_cap` (`wiki/project/state.md`, `results/snr_range/`).

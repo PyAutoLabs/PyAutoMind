@@ -1,7 +1,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/817
 - completed: 2026-12-02
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/818
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/818
 - summary: `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:`), so the default was a typing object, not None. Now `regularization: Optional[aa.reg.Regularization] = None`. The only library caller (`galaxy/to_inversion.py`) always passes it, so fits are unchanged; six tests that used the default now get None and pass. Follow-up from PyAutoGalaxy#815/#816.
 - witness: new test__regularization__defaults_to_none; test_abstract.py 22 passed; identity golden regenerated — one line (that class's signature), identifier unchanged; full test_autogalaxy 2553 passed on 3.13; CI green.
 

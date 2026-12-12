@@ -5,9 +5,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1831
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/915
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1831
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/840
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/915
 - heart-ack: RED at the start_dev door (release integrate; PyAutoPulse); human development-only override; dev-ship scoped readiness GREEN
 
 - Option 1 chosen: library Colab links point at `.../blob/latest-release/...`. `release_workspaces` moves `latest-release` in the 7 Colab-linked workspaces to each new tag with a plain (fast-forward-only) push; rehearsals never move it.

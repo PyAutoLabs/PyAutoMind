@@ -7,8 +7,6 @@ Values are within 3.3e-15 of #820, with the same accuracy against mpmath. A jaxp
 
 Validation: PyAutoGalaxy 2798 passed; PyAutoLens point 359 passed. #833 was merged after main (#831) was merged into it to clear GitHub's conflict flag.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/832
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/833
 
 ## Original prompt
 

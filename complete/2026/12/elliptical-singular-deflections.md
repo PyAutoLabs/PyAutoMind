@@ -13,7 +13,6 @@ Results:
 
 Follow-ups queued: `draft/bug/autogalaxy/dpie_pie_analytical_hessian_nan_at_off_centre_points.md`, `draft/bug/autogalaxy/nfw_elliptical_analytic_shear_wrong_at_foci.md`, `draft/bug/autogalaxy/power_law_broken_deflections_wrong_at_high_ellipticity.md` (found by the elliptical-profile scan).
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820
 
 ## Original prompt
 

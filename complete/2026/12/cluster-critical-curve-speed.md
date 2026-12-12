@@ -1,5 +1,3 @@
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/843
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/917
 
 Phase 4b of the cluster usability epic. The author chose fix 1 of the 4b draft: compute the lensing Hessian once per critical-curve figure.
 

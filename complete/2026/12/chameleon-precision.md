@@ -9,7 +9,6 @@ Validation: PyAutoGalaxy 2699 passed.
 
 Left: the `lmp.ChameleonSph` light profile keeps its own clamp (2.8e-7 bias); a zero-core potential is NaN (already the case before).
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/829
 
 ## Original prompt
 

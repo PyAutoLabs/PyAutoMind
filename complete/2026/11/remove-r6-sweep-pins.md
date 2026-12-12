@@ -6,7 +6,6 @@
 - workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/286
 - workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/142
 - workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/198
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/765
 - epic: likelihood-lifecycle (post-R6 release follow-up)
 
 After release 2026.11.26.1 the temporary R6 phase B pins came out: analyses in the mixed factor-graph examples (autolens imaging+point, imaging+interferometer; autogalaxy imaging+interferometer, pixelization) no longer pass `use_jax=True` (the graph's own `FactorGraphModel(use_jax=True)`, from July, stays and defaulted analyses adopt it), and the weak scripts drop `use_jax=False` and the #614 notes. `weak/features/strong_lensing/modeling.py` keeps its July-era imaging `use_jax=False`; the weak factor adopts NumPy.

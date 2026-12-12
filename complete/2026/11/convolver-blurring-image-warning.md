@@ -6,7 +6,6 @@ Decision taken (accepted at /prm): the prompt asked for a workspace bug prompt, 
 
 Follow-up filed: draft/bug/autolens/deflections_simulator_no_psf_padding.md.
 
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/720
 
 ## Original prompt
 

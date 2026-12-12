@@ -8,7 +8,6 @@ Accuracy is about 6e-14 relative down to q = 0.1 (|ell_comps| 0.818), checked ag
 
 Validation: PyAutoGalaxy 2710 passed; smoke 5/5 workspaces passed. CI ran after the 2026-12-02 GitHub Actions outage, once the PR was closed and reopened to re-trigger it.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822
 
 ## Original prompt
 

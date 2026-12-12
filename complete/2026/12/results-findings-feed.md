@@ -21,7 +21,6 @@ assistant gained the finding template and the drafting / confirming rules.
   Whether they go into the project is the human's call.
 - Follow-ups: 6d hosting (human decisions), 6e assistant wiring of `al_build_results_library`.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1840
 
 ## Original prompt
 

@@ -3,7 +3,6 @@
 - completed: 2026-12-07
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1827
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/736
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1827
 
 - `FactorGraphModel.fallback_analysis()` returns a copy of the graph whose factors wrap each factor analysis's fallback, or `None` when no factor has one; the original graph is untouched. JAX factor-graph fits (every cluster script) now reach the CertifiedPointSolver rescue hook from PyAutoFit#1825 / PyAutoLens#913.
 - Pilot, cluster/simple image-plane, 3,000 likelihood calls: 193 of 266 flagged rows rescued, 73 resampled; peak RSS 2.03 -> 3.11 GB (about 1.5x).

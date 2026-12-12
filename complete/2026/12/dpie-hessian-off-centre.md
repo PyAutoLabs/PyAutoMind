@@ -8,7 +8,6 @@ Validation: PyAutoGalaxy 2711 passed. The workspace smoke ran on main after the 
 
 Found, not fixed: the `dPIEMassB0Sph` Hessian cancels near the centre; `analytical_magnification_2d_from` raises on `Grid2DIrregular`.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/827
 
 ## Original prompt
 

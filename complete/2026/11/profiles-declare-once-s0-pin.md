@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/783
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/784
 - epic: pyautogalaxy-profiles-declare-each-profile-once (slice 0 of 8)
 - summary: Added `test_autogalaxy/profiles/test_profile_identity.py` and the golden file `test_autogalaxy/profiles/files/profile_identity.json`. For each of the 184 public names in ag.lp, lp_linear, lp_operated, lp_linear_operated, lp_snr, lp_basis, mp, lmp, lmp_linear and ps, they pin class path, full MRO, signature, every default prior with its parameters (`prior.dict()` without `id`), and the model identifier (146) or today's model error. They also pin `standard_lp_parent` of the 41 linear classes. Merged as 78cff709; test-only, no library source changed.
 - witness: 185 tests pass in about 1.6 s. The snapshot under pytest equals the one outside pytest and matches the intake baseline at 800806ef apart from the stricter fields. Mutation checks (a linear prior's sigma, the default of lp.Sersic, the base order of lmp.Sersic, one lmp_mapping_dict entry) each fail the test. Full suite 2413 passed, 11 skipped. CI: 3.12, 3.13 and nojax green.

@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1833
 - completed: 2026-12-08
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1834
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1834
 
 - Cause: the autouse `do_remove_output` in `test_autofit/conftest.py` emptied the shared `test_autofit/output` after each test, so under `pytest -n 4` one worker deleted another worker's fit mid-write. That hit about a dozen files, not only test_gradient_mode and test_atomic_write.
 - Fix: each xdist worker writes to `test_autofit/output/xdist_<worker>` (git-ignored, removed at session end); serial runs are unchanged. No library code changed.

@@ -10,8 +10,6 @@ Gates: five Astra review rounds (3-5 on gpt-6.3 medium), round 5 CLEAN; 52 orien
 
 Not shipped from phase 1: typed writers (the card is stamped on any array `output_to_fits` writes, including external pixels; a later `"wcs"` load refuses rather than mirrors), re-filed as `draft/feature/autoarray/north_up_typed_writers.md`. Follow-up: small-datasets covariance crop on default loads, PyAutoArray#739 / PR #741. Human decision 2026-12-12: release after these merges without waiting for stage 1 phases 2-5. NEXT in the epic (`active/north_up_imaging_staged.md`): phase 2, frame in results, identifiers and aggregator.
 
-- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/226
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/740
 
 ## Original prompt
 

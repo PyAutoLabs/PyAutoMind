@@ -7,7 +7,6 @@ Under any `PYAUTO_TEST_MODE`, `af.Sensitivity.run` now fits only the unmasked ce
 - All five autolens_workspace sensitivity scripts finish under release-profile settings with no script edits (laptop: group 596 s, was >1800 s; imaging 260 s, was >1200 s). The 300 s witness on the Release Integrate runner is checked on the next release run.
 - Shipped under the human Heart RED development-only override (health chat, "Override for both").
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1832
 
 ## Original prompt
 

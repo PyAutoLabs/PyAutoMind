@@ -9,7 +9,6 @@ Made `H0`, `Om0`, `redshift_object` and `redshift_source` `Constant` at the cons
 - Shipped under the human Heart RED development-only override (health chat, "Override for both").
 - Follow-up: `draft/bug/autolens_workspace/align_autolens_workspace_prior_configs_with_cons.md` (workspace prior configs still free the redshifts for 7 profiles).
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/841
 
 ## Original prompt
 

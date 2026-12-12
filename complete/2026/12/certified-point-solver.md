@@ -9,10 +9,6 @@ Ported the point_solver_robust certified image finder into PyAutoLens as `Certif
 - PyAutoLabs/PyAutoLens#914: lattice keeps full size under PYAUTO_SMALL_DATASETS (found by the phase 3 smoke).
 - PyAutoLabs/autolens_workspace#735: phase 3, cluster scripts.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1825
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/913
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/910
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/914
 
 ## Follow-ups
 - Factor-graph fits (all workspace cluster scripts) have no `fallback_analysis`, so they resample and never rescue: draft/feature/autofit/factor_graph_fallback_analysis.md.

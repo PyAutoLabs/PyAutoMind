@@ -7,7 +7,6 @@
 
 Validation: PyAutoGalaxy 2714 passed.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/828
 
 ## Original prompt
 

@@ -5,7 +5,6 @@
 ## PRs
 - PyAutoLabs/PyAutoLens#914 (merged 2265c25c), part of PyAutoLabs/PyAutoLens#909 phase 3.
 
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/914
 
 ## Original prompt
 

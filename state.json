@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-12T19:15:37Z",
+  "updated": "2026-12-12T20:55:19Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -99,34 +99,34 @@
       "prompt": "Walk me through the completed work described in `draft/human_review/autolens_workspace/scaling_relation_slam_parks_review.md` so I can sign it off.\n\n1. Read the prompt: what was asked, and what it claims shipped.\n2. Find the evidence \u2014 the merged PR(s), the commits, the `complete/` record \u2014\n   and read the actual diff, not the description of it.\n3. Report what changed, what it does NOT cover, and anything you would have\n   done differently. Call out behaviour changes and test gaps explicitly.\n\nChange nothing while reviewing. When I sign it off, retire the prompt from the\nPyAutoMind checkout (`python3 scripts/lifecycle.py record <slug> --date\n<YYYY-MM-DD> --from-file <body> --apply`, then `git rm` the prompt) and\nregenerate the dashboard. If I do not sign it off, file the follow-up with\n`/intake` instead.\n"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#736 \u2014 Interferometer images are flipped north-south: adopt the MeasurementSet uv convention\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/736",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/docs/autolens_assistant/ai_options_page_autolens_leg.md",
+      "prompt": "Use the start-dev skill. draft/docs/autolens_assistant/ai_options_page_autolens_leg.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#718 \u2014 adapt-mesh-weighting-galaxy",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/718",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
+      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#717 \u2014 adapt-mesh-weighting-library",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/717",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: Phase B: send HPC temp files to the shared disk (TMPDIR)\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md",
+      "prompt": "Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#720 \u2014 convolver-blurring-image-warning",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/720",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
+      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#723 \u2014 delaunaynn-barycentric-fallback",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/723",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
+      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
     }
   ]
 }

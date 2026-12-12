@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/774
 - completed: 2026-11-29
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/775
 
 - **Last PR of the mass-profile centre work** (#769/#770 → #771/#772 + PyAutoLens#903/#904 → #774/#775). The witness `test_centre_behaviour.py` has an empty KNOWN_FAILURES (27 → 0). The NumPy-only profiles (IsothermalCore, PowerLawCore, KaplinghatCoredNFW*, YangSIDM*) skip their JAX cases with a reason pointing to the traceability draft.
 - **Fixes:**

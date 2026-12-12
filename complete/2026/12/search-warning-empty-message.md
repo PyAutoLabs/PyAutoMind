@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1816
 - completed: 2026-12-01
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1817
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1817
 - summary: `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning("")` it used to raise beside the logged multiprocessing hint. The hint is unchanged. The two tests that caught `SearchWarning` now check the log (`caplog`), and a new test asserts that no empty-message warning is raised (it fails on base). `af.exc.SearchWarning` stays as a class, although nothing raises it any more.
 - decision: the human ruled on 2026-12-01 to drop the empty warning rather than move the hint into the warning. The hint stays covered by Brain's noise_expected.yaml (log.WARNING entry), so no Brain change was needed.
 - traps: `pytest -n 4` over test_autofit races on test_aggregate_fits.py (two workers writing one FITS file). Run the suite serially for a clean verdict.

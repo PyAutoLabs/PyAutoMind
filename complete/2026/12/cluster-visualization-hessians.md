@@ -4,8 +4,6 @@
 - PRs:
   - https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846 (merged 2026-12-11, `0f729cf95`): Part A, a content-keyed `LensCalc.hessian_from` cache
   - https://github.com/PyAutoLabs/PyAutoLens/pull/919 (merged 2026-12-11, `8d8a2c0fa`): Part B, `AnalysisPoint.fit_for_visualization` with `xp=np`, plus the conftest cache clear
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/846
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/919
 - Epic: cluster-usability, phase 4d. Built under the human's development-only Heart RED override (2026-12-11).
 
 ## Why
