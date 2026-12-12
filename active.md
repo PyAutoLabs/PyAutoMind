@@ -2,12 +2,13 @@
 ## fit-status-clock-test
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1854
 - issued: 2026-12-12
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/fit-status-clock-test
 - repos:
   - PyAutoFit: feature/fit-status-clock-test
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1855
 - coordination: PyAutoFit also held by cluster-likelihood-retrace (#1853, awaiting merge); test-only edit in test_fit_status.py, no shared files
-- next: pin record._now in the checkpoint-flush test; run status tests repeatedly + full suite
+- next: human /prm on PyAutoFit#1855 (test-only; ticking-clock control fails on main, passes on branch)
 - tier: judge — merge mode: human /prm
 
 ## cluster-likelihood-retrace
