@@ -1,3 +1,19 @@
+Shipped 2026-12-12 by human `/prm`: autolens_workspace_test#388 (merge 49f1fb83), closing autolens_workspace_test#387.
+
+Three autolens_workspace_test scripts failed Heart's Workspace Smoke (cloud#48998392754). Two library changes had been made on purpose without updating the test scripts:
+
+- `interferometer/nufft.py`: the independent nufftax recipe (forward and adjoint) now maps MeasurementSet v to the image-frame frequency −v, as PyAutoArray#736 does. It is written out rather than imported, so it still checks the library independently. Parity is 2.8e-14 relative against an unchanged bound of 1e-9.
+- `interferometer/jax_likelihood/rectangular_dspl.py`: both likelihood pins are repinned to −3149.71110427 (was −3152.02922491), measured on a freshly simulated dataset with `noise_seed=1`.
+- `point_source/visualization/modeling_visualization_jit.py`: PyAutoLens#919 moved `fit_for_visualization` onto NumPy. Part 1 now asserts the NumPy fit, a JAX `fit_from` and their agreement (about 4e-15; this covers the image-plane re-solve #919 left unchecked). Part 2 is unchanged.
+
+Learning: a local workspace_test dataset simulated before a library change gives the wrong pin. dspl from 2026-08-06 gave −3151.698, and autogalaxy `jax_test` from 2026-08-29 failed hilbert_snr. Re-simulate before repinning, since CI always simulates fresh.
+
+Validation: all three scripts pass through `PyAutoHands/autohands/run_python.py` locally; PR smoke 3.12 and 3.13 are green; dev-ship readiness was GREEN.
+
+Follow-up: the Heart workspace-validation finding clears on the next nightly Workspace Smoke. This unblocks the pending release of the interferometer-uv-sign-convention libraries (PyAutoArray#736, PyAutoGalaxy#847, PyAutoLens#920) as far as these scripts are concerned.
+
+## Original prompt
+
 # autolens_workspace_test smoke repins: interferometer uv convention + point viz NumPy contract
 
 Type: bug
