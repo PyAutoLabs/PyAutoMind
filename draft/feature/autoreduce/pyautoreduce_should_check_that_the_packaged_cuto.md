@@ -15,6 +15,8 @@ Witness: reducing slacs1430+4105 (WFC3/IR F160W, program 11202) from its catalog
 Review-minutes: 2
 Unattended: ready
 Lane: wsl-data
+Epic: data-reduction
+Phase: 6d
 
 # PyAutoReduce should check that the packaged cutout is centred on the lens
 

@@ -1,0 +1,430 @@
+# Data reduction, formalised around PyAutoReduce: research write-ups, maturity bars, a per-dataset record and an assistant
+
+Type: feature
+Target: PyAutoReduce
+Repos:
+- PyAutoReduce
+- autoreduce_workspace
+- autolens_workspace
+- autogalaxy_workspace
+- autolens_workspace_test
+- PyAutoMind
+- PyAutoCortex
+- PyAutoBrain
+- PyAutoBroca
+- autoreduce_assistant
+Themes:
+- reduce
+Difficulty: too-large
+Autonomy: human-required
+Priority: normal
+Status: campaign map: phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
+Consequence: judge
+Review-minutes: 30
+Unattended: needs-slicing
+Lane: any
+Epic: data-reduction
+Filed: 2026-12-12
+
+## Brief
+
+Data reduction with PyAutoReduce is about to become a large, repeated body of
+work (HST ACS F814W and WFC3/IR F160W so far, with JWST, Keck, ALMA and Euclid
+to follow). Today the knowledge it produces lives in two science projects'
+journals and scripts, and nothing in the library or the workspace says which
+reductions have been tested or how well. This epic formalises the process so
+that the knowledge is retained, separates star-based reduction evidence from
+lensing evidence, records how mature each reduction is, gives every reduced
+dataset a two-file record, and ends with an assistant that only supports
+reductions that have passed the star-residual bar.
+
+The human's intent, 2026-12-12 (quotes verbatim):
+
+- "we are going to do a hell of a lot of work like this over the next few
+  months, and we need to formalise the process so that knowledge is
+  retained."
+- Research and the reasons for decisions belong in `autoreduce_workspace`:
+  "priortize research and explanations of why we do things a certain way
+  being the core purpose of start_here.py and anything else just being API
+  stuff." One resource per instrument where the human can reduce, optimally,
+  both a drizzled version and the individual exposures, see the optimal PSF
+  and other methods, "and visually see the limitations of the mosaic".
+- "PyAutoReduce and the autoreduce_workspace should not have autolens or
+  autogalaxy as a dependency, they are purely going to use stars and standard
+  data reduction things." Lensing findings belong in autogalaxy_workspace and
+  autolens_workspace, as dedicated concise per-instrument scripts that link to
+  autoreduce_workspace. "Separation of concerns is key."
+- Build "science research -> autoreduce_workspace write up when polished"
+  into the development workflow.
+- Do not delete ALMA / Keck / JWST support, but have "a notion of what has
+  undergone thorough research". Maturity has two bars: (1) "really good
+  residuals on stars or other objects"; (2) "using it successfully in
+  PyAutoLens (e.g. it passing lensing metrics)". Do not touch Euclid yet.
+- Build an `autoreduce_assistant` that "should only support data reductions
+  which are at the good residuals on stars maturity gate": general skills and
+  papers always; instrument-specific skills only after that gate.
+- A structured per-dataset record: "I should be able to open at most 2 files
+  (one image, one text based) to understand how its data was reduced, how
+  good the PSF fit to stars was, other steps and choices."
+- Added after approval: "also link it to the Euclid DR1 FITS library epic on
+  going to ensure .fits standards are part of PyAutoReduce". Read as the
+  north-up imaging epic (`active/north_up_imaging_staged.md`, active.md slug
+  `north-up-imaging-staged`, PyAutoArray#737), which grew out of
+  `active/sky_orientation_euclid_dr1_and_library.md`. Phase 1b carries it.
+
+## What already exists (surveyed 2026-12-12, four read-only Opus surveys)
+
+### Library (PyAutoReduce origin/main at dbc6a7a)
+
+- No PyAuto import anywhere under `autoreduce/`, `scripts/`,
+  `test_autoreduce/`, `docs/`; `AGENTS.md:23-24` forbids it;
+  `.github/workflows/main.yml:19` clones no PyAuto chain; `pyproject.toml`
+  lists none. Only `prototypes/slacs1430_parity_fit.py`,
+  `prototypes/b1938_lens_fit.py` and `prototypes/alma_g09v140_spike.py`
+  import autolens. Wording still couples: `pyproject.toml:14` and
+  `README.md:3` ("for PyAutoLens and PyAutoGalaxy");
+  `docs/design/hst_acs_pipeline.md:423-426`, `keck_ao.md:63`, `alma.md:109`
+  name a PyAutoLens fit as the acceptance test.
+- `reduction.json` (`autoreduce/package/provenance.py`) already records
+  software, the full TargetSpec, acquire (exposures, exposure_facts), align,
+  drizzle, calibration, noise, psf, bad_pixel_policy, package, frames. The
+  library writes no image and no human-readable report (no matplotlib
+  anywhere).
+- Nothing refits the PSF to individual stars; the design promised "fit
+  residuals go into reduction.json" (`hst_acs_pipeline.md:279`).
+  `autoreduce/validation/parity.py` has registration/parity statistics only.
+- STScI library PSFs (STDPSF / STDPBF) are not implemented. The HST tier-2
+  PSF is a stub (`psf/fallback.py:21-31`). The default PSF is the field-star
+  ePSF on the mosaic.
+- Frame products (`frame_products=True`) exist for HST, JWST, Keck; WFC3/IR
+  frames run but have no validation. No formal maturity field exists
+  anywhere; `docs/design/roadmap.md` marks WFC3, JWST, Keck, ALMA and surveys
+  all "in progress".
+- PyAutoReduce has never been released;
+  `draft/release/pyautoreduce/pyautoreduce_release_induction.md` is filed
+  and unstarted.
+- Minor: `work/` drizzle intermediates stay inside the dataset folder
+  (inferred from `pipeline.py:945`); `alma.md:105` cites a prototype file
+  under the wrong name.
+
+### Workspace (autoreduce_workspace main at 8e17282)
+
+- 12 scripts import autolens, all try/except-guarded. Ten only call
+  `al.Imaging.from_fits` and print a shape (`start_here.py:358-382`;
+  `hst_acs/start_here.py:343-368`; `hst_acs/individual.py:359-382`;
+  `hst_wfc3_ir/start_here.py:293-315`; `hst_wfc3_uvis/start_here.py:287-308`;
+  `jwst_nircam/start_here.py:394-415`; `jwst_nircam/individual.py:282-306`;
+  `jwst_nircam/multi_band.py:252-276`; `keck_nirc2/start_here.py:405-421`;
+  `guides/output_contract.py:264-283`). `alma/start_here.py:448-488` and
+  `alma/simulator.py:283-318` use `al.Interferometer.from_fits` +
+  `al.TransformerNUFFT` for a dirty image. No autogalaxy import. Simulators
+  build their injected arc in pure numpy. `requirements.txt` has only
+  `pyautoreduce[hst]`.
+- No script states a verdict on mosaic versus individual exposures for F814W
+  (`hst_acs/individual.py:387-390`: "Which to use is a modeling decision").
+  `hst_wfc3_ir` has only `start_here.py` and `step_by_step.py`: no
+  individual, psf, dials or simulator script, and no statement that F160W
+  needs individual exposures. No star-residual or mosaic-limitation figure
+  exists in any script.
+- Contradictory noise text: `hst_acs/start_here.py:223-232,270`,
+  `guides/output_contract.py:75,126-127` and `keck_nirc2/start_here.py:416`
+  still say the Casertano R factor is applied; `start_here.py`,
+  `guides/noise_maps.py` and `hst_acs/dials.py` say the empirical calibration
+  is the default.
+- No maturity labels in `README.md`, `AGENTS.md` or `llms.txt`. Natural
+  homes: the README "Find Your Examples" table (`README.md:19-27`),
+  `llms.txt:24-31`, each folder README.
+- Every `smoke_tests.txt` entry is commented out (archive network + heavy
+  stacks). No small reduced dataset is committed; `.gitignore:12-15` bans
+  FITS. `AGENTS.md:21-22` cites a `notebooks/` folder that does not exist.
+  `guides/output_contract.py:240` reads `manifest_version` while
+  `hst_acs/individual.py:166` reads `version`.
+
+### Science projects
+
+- A = `Science/complete/reduce_hst_f814w` (ACS F814W; SLACS 0946, 1430,
+  0252). B = `Science/development/reduce_hst_f160w` (WFC3/IR F160W; same
+  lenses).
+- F814W settled recipe: PyAutoReduce defaults (0.05", pixfrac 0.8, square,
+  driz_cr, default bits) with `noise_calibration="empirical"` (k = 1.134 /
+  1.167 / 1.099; PyAutoReduce#86). No formal PSF default was made. Held-out
+  bright-star chi-squared: focus-matched STDPBF library 5.02 / 13.61 / 8.12,
+  legacy 10.8 / 18.2 / 17.8, STARRED 9.8 / 14.2 / 39.9. Route A ePSF: 34-61%
+  flat pedestal, excluded until fixed. Star test T7: drizzled/native residual
+  0.64-0.72, so drizzling helps F814W stars. Exposure-level modelling of
+  F814W was never run. The 1430 PSF misfit (13.6) is present in single
+  exposures too. Lens evidence: 0946 subhalo dlogZ 84.3 (empirical) / 81.1
+  (STDPBF), reseed scatter ~12; Einstein radius within 0.5%. Open: formal PSF
+  default, the 1430 core excess (central chi-squared 1.54 against 0.44), blur
+  test 422307.
+- F160W: 1.31 pixels per PSF FWHM. Star core RMS 0.8% of peak on the
+  exposures against 3.6-5.0% on every drizzle from 0.065" to 0.13". STDPSF
+  library drizzled at the lens (FWHM 0.175-0.184") beats route A
+  (0.26-0.31") by 4-7 times in chi-squared on stars. Registration ~0.1
+  native pixel rms. `MDRIZSKY` holds 0.00-0.10 e-/s against a true sky of
+  0.44-0.54 e-/s. driz_cr clips 1-2 core pixels of bright stars.
+  Exposure-level route (`scripts/flt_imaging.py`, registration fitted with
+  the lens centre pinned) gives lens cores of 0.6-1.2% of peak, 1.7-3.0
+  sigma. No mass slope or subhalo result at exposure level yet.
+- B's `wiki/project/handoff_pyautoreduce.md` is the only handoff file; A has
+  none (its lessons are in a wrap-up journal). Unfiled from B: B3 (TweakReg
+  trigger not wired; draft exists), B4 (IR driz_cr clips star cores; draft
+  exists), L1 (exposure-level modelling requirements; draft exists), F2-F6
+  (not drafted), B5 (minor). From A's wrap-up: STDPBF route, grid-centre
+  option, QA checks: proposals with no filing. A's `state.md` is stale (lists
+  merged bugs as not started).
+- Prototype scripts to promote (none import PyAuto unless noted): B
+  `scripts/stdpsf_drizzled.py` (270 lines), `star_aliasing_test.py` (295),
+  `star_registration_test.py` (107), `flt_imaging.py` (280; lazily imports
+  autolens in its loader); A `scripts/stdpbf_focus.py` (270),
+  `stdpbf_pert.py` (186), `t6_psf_routes.py` (282, held-out-star
+  chi-squared), `t7_native_vs_drizzled.py` (164).
+- Star-only figures and tables: B `results/report/aliasing_report.pdf`,
+  `results/figures/aliasing_star_test.png`, `star_concentration.png`,
+  `psf_0946.png`, `noise_blocks.png`, `results/tables/aliasing/*.csv`; A
+  `results/tables/psf_routes/residual_stacks.png`,
+  `results/figures/t1_noise.png`, `t3_bits.png`.
+- Provenance today: the F160W 1430 modelling dataset needs five sources to
+  reconstruct (a `provenance.json`, a `reduction.json`, a `stdpsf.json`, a
+  journal, a build script). No QA image in any dataset folder.
+
+### Machinery
+
+- Cortex: both projects are registered on origin/main
+  (`projects.yaml:576-599`), both `status: active`, both
+  `assistant: autolens_assistant`, both `local_path` under `development/`.
+  The F814W folder is in `complete/`; its ledger still lists wave 2 runs as
+  open. No Cortex or Brain step prompts a write-up.
+- Closest ladder precedent: Brain `skills/sampler_pipeline/reference.md`
+  (ingest, prototype, profile, promote, with one human gate). Closest
+  registry precedent: PyAutoPulse `decisions.yaml` (human-only decisions with
+  linked pages) generating `PyAutoArray/autoarray/config/setup_rules.yaml`;
+  the samplers faculty's explicit promotion criteria; Heart's STALE status
+  for expired evidence.
+- Assistants: the Clone Agent's `lightweight-seed` is the only live birth
+  mode (`organs/PyAutoBrain/agents/conductors/clone/`); its `DOMAIN_NOUNS`
+  table has no reduction entry. Skills are published by
+  `organs/PyAutoBrain/bin/project_discovery.py:68-110` with no gating of any
+  kind. Registration: `organs/PyAutoMind/repos.yaml` (`category: assistant`),
+  `PyAutoBroca/assistants.json`, the Cortex `assistant:` field.
+- Downstream homes for lensing-side examples:
+  `autolens_workspace/scripts/imaging/data_preparation/` and the same folder
+  in `autogalaxy_workspace`. Per-dataset precedent:
+  `autolens_workspace/dataset/multi_galaxy/sdssj1011+0143/` (README.md,
+  info.json, prep.py).
+- Mind: no PyAutoReduce epic existed before this one. Related prompts are
+  listed below.
+
+## Design rules
+
+- **R1. Evidence is split by what it needs.** Star and blank-sky evidence
+  lives in PyAutoReduce and autoreduce_workspace. Anything that needs a lens
+  or galaxy fit lives downstream (autolens_workspace / autogalaxy_workspace
+  `scripts/imaging/data_preparation/`, or a Cortex project), one concise
+  script per instrument that links back to autoreduce_workspace.
+- **R2. No PyAuto modelling imports.** PyAutoReduce and autoreduce_workspace
+  never import autolens, autogalaxy, autoarray or autofit. A CI check in each
+  repo enforces it.
+- **R3. One maturity record, shipped inside the PyAutoReduce package.** Row
+  key: instrument x filter x product, product in {mosaic, exposures}. Each
+  row carries bar 1 and bar 2, each with a status (unresearched |
+  in_research | passed | failed), a date and an evidence link. "failed" is a
+  finding (F160W mosaic fails bar 1) and is surfaced, not hidden. Every other
+  surface (workspace README status column, folder READMEs, llms.txt, the
+  per-dataset report, assistant skill gating) reads this record and is
+  generated from it; none is edited by hand.
+- **R4. A bar's verdict is the human's,** recorded with its evidence (the
+  Pulse `decisions.yaml` pattern). Metrics are fixed and measured by library
+  code; thresholds are not automatic at this stage (two data points exist).
+- **R5. Bar 1 is measured by the library's own star tests** (phase 4), so it
+  is measured the same way for every instrument and lands in every dataset's
+  record.
+- **R6. Each reduced dataset folder holds `reduction.json`** (machine record,
+  exists) plus two human files generated from it: `reduction.png` and
+  `reduction.md`. A dataset comes from one call and one record; composites
+  assembled from several folders are what this replaces.
+- **R7. Nothing is deleted.** Unresearched instruments keep their code and
+  scripts and gain a status.
+- **R8. FITS products follow the north-up imaging epic's contract** (phase
+  1b).
+
+## Open decisions (the human has not ruled)
+
+- **D1. When does a bar count as passed? OPEN.** Recommended: only when code
+  on PyAutoReduce main reproduces the result through the autoreduce_workspace
+  script (strict). On that rule nothing has a tick today and F160W exposures
+  is nearest. Alternative: count project-script results (ticks F160W
+  exposures now, but the workspace would describe a reduction users cannot
+  run). Note for the ruling: PyAutoReduce has never been released, so
+  "released code" cannot be the test until
+  `draft/release/pyautoreduce/pyautoreduce_release_induction.md` ships; the
+  recommendation therefore says "main", and the assistant going public should
+  wait for a release. Blocks: phase 2 starting values, phase 8 gating.
+- **D2. Commit a small star-stamp evidence dataset? OPEN.** Commit a small
+  star-stamp evidence dataset per researched instrument to
+  autoreduce_workspace (a few hundred KB), reversing the `.gitignore` FITS
+  ban for that folder, so star-residual sections run offline and in smoke
+  tests. Recommended: yes. Blocks: phase 7.
+- **D3. F814W individual exposures: write up as untested, or run a research
+  wave first? OPEN.** The evidence does not show exposures are better for
+  F814W (T7: drizzling helps stars, 0.64-0.72); B's project expects a gain in
+  lens cores but nobody measured it. Recommended: write up as "mosaic
+  validated on stars to the level stated; exposures untested", and open a
+  Cortex research wave separately. Blocks: phase 7 (F814W text).
+
+## Proposed starting values for the maturity record (proposed, not ruled)
+
+Under D1-strict, for the human to rule row by row in phase 2:
+
+| Instrument x filter x product | Bar 1 (stars) | Bar 2 (lensing) |
+|---|---|---|
+| ACS F814W mosaic | in_research (library has no library-PSF route; 1430 misfit open) | in_research (0946 subhalo recovered; PSF default and core excess open) |
+| ACS F814W exposures | unresearched | unresearched |
+| WFC3/IR F160W mosaic | failed | failed ("not for publication" by the project's own words) |
+| WFC3/IR F160W exposures | in_research (passes with project scripts: 0.8% core RMS; not yet with library code) | in_research |
+| WFC3/UVIS, NIRCam, NIRC2, ALMA, surveys | unresearched | unresearched |
+| Euclid | out of scope, no row yet | out of scope |
+
+## Phase map
+
+One prompt per phase; each routes through /start_dev on its own, library
+first where a phase spans library and workspace. This ledger is never issued.
+Phases 0, 1, 1b, 2, 3 and 4 have no dependency on each other and can run in
+parallel; 5 needs 4; 6 needs 4; 7 needs 1, 2, 5, 6 and rulings D2, D3; 8
+needs 2, 7 and ruling D1.
+
+- **Phase 0, close the loop on the two finished projects** (maintenance,
+  small): file every unfiled finding from B's handoff and A's wrap-up
+  through intake (mapping F2, F3, F4 to phase 6 and F5 to phase 4 instead of
+  duplicating), write A's missing handoff file, fix the Cortex rows and
+  refresh A's stale `state.md`. Prompt
+  `draft/maintenance/pyautomind/data_reduction_p0_close_the_loop.md`.
+  Depends on nothing. Witness: every handoff row and wrap-up item has a
+  prompt, issue or phase against it in this ledger, and the `cortex` drift
+  check is clean for both projects.
+- **Phase 1, separation** (refactor, medium): move the three autolens
+  prototypes to autolens_workspace_test, reword the coupling text, replace
+  the twelve workspace autolens blocks with astropy / numpy, add import
+  checks in both repos' CI, fix the noise-text, notebooks and manifest-key
+  inconsistencies. Prompt
+  `draft/refactor/autoreduce/data_reduction_p1_separation.md`. Depends on
+  nothing. Witness: the import grep over both repos returns nothing, the new
+  tests enforce it, and the changed scripts print the same facts on a cached
+  reduction.
+- **Phase 1b, FITS output standard linked to `north-up-imaging-staged`**
+  (feature, medium): write PyAutoReduce's FITS contract (north-up mosaics,
+  declared detector-frame products, `PYROWS` decision), a pure-astropy
+  conformance test and a downstream `orientation="wcs"` test, frame facts in
+  `reduction.json`, the legacy `rot90` trap, and the reciprocal link.
+  Prompt `draft/feature/autoreduce/data_reduction_p1b_fits_contract.md`.
+  Depends on nothing in this epic; coordinates with north-up and
+  joint-inversion 1c. Witness: conformance passes for ACS, WFC3/UVIS and
+  WFC3/IR mosaics, the downstream load recovers the known star within a
+  pixel, and the contract doc and north-up ledger cite each other.
+- **Phase 2, the maturity record** (feature, small):
+  `autoreduce/maturity.yaml`, a reader, a schema test, decision pages, a
+  generator with `--check` for the workspace status surfaces, seeded with the
+  proposed values above, retiring the roadmap's "in progress" headers. Prompt
+  `draft/feature/autoreduce/data_reduction_p2_maturity_record.md`. The schema
+  depends on nothing; the starting values need D1. Witness: the record
+  validates, the surfaces regenerate and `--check` passes, and an
+  unresearched folder README says so in one sentence.
+- **Phase 3, the research ladder** (feature, medium): a Brain skill (research
+  -> handoff -> promote -> write-up -> gate), a Cortex `writeup:` field with
+  retire and drift-check warnings, the handoff template in the project birth
+  template, the `reduce_<instrument>_<filter>` naming rule. Prompt
+  `draft/feature/pyautobrain/data_reduction_p3_research_ladder.md`. Depends
+  on nothing (its dry-run witness reads cleanly once phase 0 is done).
+  Witness: a dry run on `reduce_hst_f160w` routes every handoff row and
+  `cortex` warns on a fixture project with no handoff.
+- **Phase 4, star tests in the library** (feature, large): star aliasing
+  test, held-out-star chi-squared, native against drizzled ratio, pixels per
+  FWHM, written into `reduction.json`, with synthetic unit tests and a
+  real-data control. Prompt
+  `draft/feature/autoreduce/data_reduction_p4_star_tests.md`. Depends on
+  nothing. Witness: unit tests pass with no heavy stack and the integration
+  run reproduces the projects' numbers within scatter or explains the
+  difference.
+- **Phase 5, the per-dataset record** (feature, medium): `reduction.png` and
+  `reduction.md` generated from `reduction.json`, `autoreduce.report(path)`,
+  the pair for frame products, `work/` cleaned up or documented,
+  `guides/output_contract.py` rewritten. Prompt
+  `draft/feature/autoreduce/data_reduction_p5_dataset_record.md`. Needs
+  phase 4. Witness: for one ACS and one WFC3/IR reduction a reader of the
+  two files alone answers the listed questions, and an older dataset
+  regenerates.
+- **Phase 6, promote the validated routes** (feature, too-large; slice at
+  pick-up, one PR each): 6a STScI library PSF backend, 6b per-exposure sky,
+  6c WFC3/IR exposure-level product, 6d lens-centring check (existing prompt
+  `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`,
+  adopted as a member), 6e alignment refinement and IR cosmic-ray handling.
+  Prompt `draft/feature/autoreduce/data_reduction_p6_promote_routes.md`.
+  Needs phase 4. Witness per slice: the phase-4 star tests on the projects'
+  data match or beat the project-script numbers.
+- **Phase 7, the research write-ups** (docs, large): rewrite
+  `hst_acs/start_here.py` and `hst_wfc3_ir/start_here.py` as research
+  write-ups, move API detail to the other scripts, make the top-level
+  `start_here.py` the map, add the downstream lensing scripts, and (if D2 is
+  yes) the star-stamp dataset and smoke entries. Prompt
+  `draft/docs/autoreduce_workspace/data_reduction_p7_research_writeups.md`.
+  Needs phases 1, 2, 5, 6 and rulings D2, D3. Witness: a reader of each
+  `start_here.py` alone can say whether to drizzle and why, both run end to
+  end on library code.
+- **Phase 8, autoreduce_assistant** (feature, large, human-required): birth
+  through the Clone Agent's `lightweight-seed`, general `ar_` skills and a
+  literature wiki, instrument skills gated by `requires_maturity:` in
+  `project_discovery.py`, registration in Mind, Broca and Cortex. Prompt
+  `draft/feature/pyautobrain/data_reduction_p8_autoreduce_assistant.md`.
+  Needs phases 2, 7 and ruling D1. Witness: discovery publishes exactly the
+  general skills plus the passed-row instrument skills, a fixture flip
+  publishes or hides the matching skill, and the assistant answers "should I
+  drizzle F160W?" from the record.
+
+## Finding mapping for phase 0
+
+Findings from the two projects that later phases cover are mapped here rather
+than filed again: F2 (library PSF route) -> phase 6a; F3 (exposure-level
+product) -> phase 6c; F4 (per-exposure sky) -> phase 6b; F5 (star aliasing
+test) -> phase 4. Phase 0 completes this table for every remaining row. Note
+for phase 0: phase 6e also names B3 (TweakReg trigger) and B4 (IR driz_cr
+clipping), which phase 0's list says to file; by phase 0's own rule (a finding
+a later phase covers is mapped, not duplicated), phase 0 records how they
+relate to 6e here.
+
+## Linked epics
+
+- **`north-up-imaging-staged`** (`active/north_up_imaging_staged.md`,
+  PyAutoArray#737): phase 1b of this epic is the producer side of its FITS
+  contract. PyAutoReduce writes the north-up FITS that the
+  `orientation="wcs"` import consumes; frame products are in the detector
+  frame and need an agreed declaration.
+- **`joint-inversion`** (`draft/feature/autoarray/joint_inversion_epic.md`):
+  its phase 1c (`draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`,
+  the frames manifest Jacobian and roll) stays in that epic and is cited by
+  phases 1b and 6c here.
+
+## Related prompts (not moved or re-filed)
+
+- `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`:
+  lens-centring check; adopted as member phase 6d (`Epic: data-reduction`,
+  `Phase: 6d`).
+- `draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`:
+  member of `joint-inversion` (phase 1c); cited by 1b and 6c.
+- `draft/release/pyautoreduce/pyautoreduce_release_induction.md`: related;
+  gates the assistant going public (see D1).
+- `draft/research/pyautoreduce/legacy_flux_scale_parity.md`: related, low
+  priority.
+- Active task `route-a-star-selection-wfc3-ir` (PyAutoReduce#97,
+  awaiting-input): related to 6a; its prompt is not edited here.
+- `active/north_up_imaging_staged.md`: linked epic (phase 1b); a reciprocal
+  "Linked epics" line was added.
+- `active/sky_orientation_euclid_dr1_and_library.md`: origin of the north-up
+  epic; cited, not edited.
+
+## Log
+
+- 2026-12-12: FILED from a Fable planning session with four Opus read-only
+  surveys (library, workspace, science projects, machinery). Design rules
+  R1-R8 approved by the human; D1-D3 open; ten phase prompts filed (0, 1,
+  1b, 2, 3, 4, 5, 6, 7, 8) and the lens-centring prompt adopted as 6d.
+  Nothing started.

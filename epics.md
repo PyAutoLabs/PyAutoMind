@@ -158,3 +158,9 @@ epic, never picked standalone.
 - ledger: draft/feature/autoarray/joint_inversion_epic.md
 - status: PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human). Prompts filed for phases 1, 1b, 1c, 2a–2c, 7b, 8d. Next: phase 1 (PyAutoArray joint inversion, summed case).
 - notes: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.
+
+## data-reduction
+- title: Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record
+- ledger: draft/feature/autoreduce/data_reduction_epic.md
+- status: FILED 2026-12-12; ten phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8) and the lens-centring prompt adopted as 6d; D1-D3 open; next: phases 0, 1, 1b, 2, 3, 4 have no mutual dependency
+- notes: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b.

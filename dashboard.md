@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 29 |
+| [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 327 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -222,7 +222,7 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 69
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 68
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1565,6 +1565,115 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record</b> — 12 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; ten phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8) and the lens-centring prompt adopted as 6d; D1-D3 open…</summary>
+
+```
+Continue the 'Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract and an autoreduce_assistant gated by the record' epic. Its canonical state lives in draft/feature/autoreduce/data_reduction_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/pyautomind/data_reduction_p0_close_the_loop.md">Data reduction phase 0: close the loop on the two finished HST…</a> — pyautomind · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/maintenance/pyautomind/data_reduction_p0_close_the_loop.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autoreduce/data_reduction_p1_separation.md">Data reduction phase 1: no autolens or autogalaxy in PyAutoReduce or autoreduce_workspace</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autoreduce/data_reduction_p1_separation.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_p2_maturity_record.md">Data reduction phase 2: the maturity record in PyAutoReduce and its generated…</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_p2_maturity_record.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/data_reduction_p3_research_ladder.md">Data reduction phase 3: the research ladder…</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/data_reduction_p3_research_ladder.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_p4_star_tests.md">Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)</a> — autoreduce · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_p4_star_tests.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_p5_dataset_record.md">Data reduction phase 5: the per-dataset record (reduction.png and reduction.md)</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_p5_dataset_record.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_p6_promote_routes.md">Data reduction phase 6: promote the validated reduction routes into PyAutoReduce…</a> — autoreduce · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_p6_promote_routes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/docs/autoreduce_workspace/data_reduction_p7_research_writeups.md">Data reduction phase 7: the research write-ups for HST F814W and F160W…</a> — autoreduce_workspace · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/docs/autoreduce_workspace/data_reduction_p7_research_writeups.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/data_reduction_p8_autoreduce_assistant.md">Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity…</a> — pyautobrain · large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/data_reduction_p8_autoreduce_assistant.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_epic.md">Data reduction, formalised around PyAutoReduce: research write-ups, maturity bars, a per-dataset record…</a> — autoreduce · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_p1b_fits_contract.md">Data reduction phase 1b: PyAutoReduce FITS output standard, linked to the north-up…</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/data_reduction_p1b_fits_contract.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the lens</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>active/north_up_imaging_staged.md (stage 1, phase 1 remainder)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/feature/autoarray/north_up_typed_writers.md">North-up imaging: typed image and mask writers that declare their row order</a> — autoarray · medium · supervised · normal</summary>
@@ -1919,7 +2028,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 244 · local-dev 28 · ral 27 · wsl-data 19 · gpu 1
+Lanes: any 249 · local-dev 28 · ral 27 · wsl-data 25 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1970,7 +2079,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 49</summary>
+<summary><b>feature</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2120,14 +2229,6 @@ Use the start-dev skill. draft/feature/autolens/pointsolver_figure_source_plane_
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/joss_cluster_benchmark_tuning.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the lens</a> — autoreduce · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md
 ```
 
 </details>
@@ -3651,7 +3752,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-128 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+129 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3671,6 +3772,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
 - `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
 - `draft/feature/autolens_workspace/pointsolver_grid_extent_per_package.md`
+- `draft/feature/autoreduce/data_reduction_epic.md`
 - `draft/feature/cortex/output_summary.md`
 - `draft/feature/jax_substructure/5_prng_key_vmap_noise.md`
 - `draft/feature/jax_substructure/6_deflection_equivalence_test.md`
@@ -3695,8 +3797,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/workspaces/model_figures_6_rollout.md`
 - `draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md`
 - `draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md`
-- `draft/bug/autoarray/rectangular_adaptive_zeroed_ring_guard_row_mismatch.md`
-- _… and 88 more_
+- _… and 89 more_
 
 </details>
 

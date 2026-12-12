@@ -104,3 +104,8 @@ One release with a version note, migration instructions and an Eyes re-render of
 
 ## Supersedes
 The "KEEP the current conventions" bullet in phase 3 of `active/sky_orientation_euclid_dr1_and_library.md`.
+
+## Linked epics
+- `data-reduction` phase 1b is the producer side of this epic's FITS contract: PyAutoReduce writes the north-up FITS
+  that the `orientation="wcs"` import consumes; its frame products are in the detector frame and need an agreed
+  declaration. Prompt: `draft/feature/autoreduce/data_reduction_p1b_fits_contract.md`.
