@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2661 records across 12 buckets.
+2662 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -149,6 +149,7 @@ markers; everything below GENERATED is rebuilt.
 - [colab-url-check-advice](2026/12/colab-url-check-advice.md)
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
 - [cti-smoke-fpa-database-load-once](2026/12/cti-smoke-fpa-database-load-once.md)
+- [data-reduction-p0-close-the-loop](2026/12/data-reduction-p0-close-the-loop.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)

@@ -1,3 +1,27 @@
+Phase 0 of the `data-reduction` epic (PyAutoMind#635), closed 2026-12-12.
+
+- Finding mapping completed in `draft/feature/autoreduce/data_reduction_epic.md`: B1-B5, F1-F6,
+  L1-L3, B's guidance bullets and A1-A13 each have a route (phase, merged issue or prompt).
+- Six prompts filed through intake: B5 `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md`,
+  F6 `draft/feature/autoreduce/pyautoreduce_run_the_detector_angle_weight_test.md`,
+  A6 `draft/feature/autoreduce/pyautoreduce_optional_output_grid_centre_final_r.md`,
+  A9 `draft/feature/autoreduce/pyautoreduce_compare_a_reduction_against_a_refer.md`,
+  A10 `draft/feature/autolens_workspace/autolens_workspace_data_preparation_residual_dia.md`,
+  L1-L3 `draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md`
+  (joint-inversion phase 9, the human's placement).
+- A's `wiki/project/handoff_pyautoreduce.md` written (A1-A13, STAR / LENS tags); A's `state.md`
+  bug list refreshed against `complete/2026/12/`.
+- Cortex: ledger runs fixed (18016bc: F814W wave 2 runs closed, 421147 / 422307 running; F160W GPU
+  aliasing arrays 421632 / 421694 / 421935 / 422308 recorded); PyAutoCortex#115 (F814W `local_path`
+  to `complete/`, F160W `partition: both`, dashboard regenerated).
+- Witness: mapping holds. `cortex drift` clean for `reduce_hst_f160w`; `reduce_hst_f814w` keeps
+  `category_status` and a `ral_category` warning because the human kept the row `active`
+  (2026-12-12) until 421147 and 422307 finish. Retiring it is the human's step.
+- Not routed on purpose: A's "Deferred until after the formalisation" list (exposure-level F814W
+  is D3), retiring either project. No Cortex `result` / `lesson` entries; D1-D4 untouched.
+
+## Original prompt
+
 # Data reduction phase 0: close the loop on the two finished HST reduction projects
 
 Type: maintenance

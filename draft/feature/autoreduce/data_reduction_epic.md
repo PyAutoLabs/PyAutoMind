@@ -341,8 +341,8 @@ and is the last phase: it closes the epic.
   small): file every unfiled finding from B's handoff and A's wrap-up
   through intake (mapping F2, F3, F4, B3, B4 to phase 6 and F5 to phase 4
   instead of duplicating), write A's missing handoff file, fix the Cortex rows and
-  refresh A's stale `state.md`. Prompt
-  `active/data_reduction_p0_close_the_loop.md`.
+  refresh A's stale `state.md`. **DONE 2026-12-12** (PyAutoMind#635,
+  PyAutoCortex#115); record `complete/2026/12/data-reduction-p0-close-the-loop.md`.
   Depends on nothing. Witness: every handoff row and wrap-up item has a
   prompt, issue or phase against it in this ledger, and the `cortex` drift
   check is clean for both projects.
@@ -572,3 +572,7 @@ project. Both wait on the human.
 - 2026-12-12: phase 0 (PyAutoMind#635): finding mapping completed for every
   row of B's handoff and A's wrap-up; six new prompts filed through intake
   (B5, F6, A6, A9, A10, and L1-L3 into `joint-inversion`). D1-D3 stay open.
+- 2026-12-12: phase 0 DONE (PyAutoMind#635 closed, PyAutoCortex#115 merged).
+  `cortex drift` clean for reduce_hst_f160w; reduce_hst_f814w keeps
+  `category_status` while the human keeps it active until 421147 and 422307
+  finish.
