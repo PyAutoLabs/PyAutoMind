@@ -16,11 +16,12 @@
 ## cluster-macs-profiling
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/555
 - issued: 2026-12-12
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/cluster-macs-profiling
 - repos:
   - autolens_profiling: feature/cluster-macs-profiling
-- next: worker: macs_j0416_cluster fixture (download + sha256, 4 free dispersions, 210.4 chi2 witness), driver entry, laptop pilot 8/22/44 families; then laptop-or-RAL decision for 88
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/556
+- next: human /prm on autolens_profiling#556 (fixture + family-scaling evidence; full rows wait on 3.8 draft)
 - tier: judge — merge mode: human /prm
 
 ## witt-wynne-b-norm-sky-pa

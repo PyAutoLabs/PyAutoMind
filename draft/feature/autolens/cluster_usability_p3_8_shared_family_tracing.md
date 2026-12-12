@@ -50,4 +50,4 @@ Compare the two on Simple, Pandora and a MACS subset: compiled size and memory a
 
 ## Also open from 3.7
 
-At the published MACS model, image-plane family `point_1` returns NaN in both eager and JIT, even with the fallback solver settings: the certified solve is flagged and finds 6 images for 3 observed. Check how many other families do the same before the full rows.
+At the published MACS model, the eager per-family image-plane solve (all 88 families, full model, autolens_profiling#556) completes for 77 families. 11 are flagged and return NaN: 12.3, 12.6, 14.1, 14.2, 16.1, 16.2, 19.1, 19.2, 19.3, 23 and 110; 16.1, 16.2 and 23 stay flagged after `fallback()`. A JIT image-plane likelihood over all 88 would therefore be NaN at the published model, whichever route 3.8 takes. Many complete families also predict 3 images where 2 are observed (log L −6905 for 210.4), not yet investigated. (An earlier "point_1 NaN" came from a family-subset normalisation bug, fixed in #556.)
