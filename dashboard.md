@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -114,15 +114,19 @@ _LIVE · 0 in progress_
 10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred, 7 rulings — [`questions.md`](questions.md))
 
-_(no open questions)_
+- Q54 — `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray is claimed by `interferometer-dirty-map-noise` in active.md with no coordination line naming it. (ruling claimed, today)
+- Q55 — `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it. (ruling claimed, today)
+- Q56 — `joint_inversion_epic` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, today)
+- Q57 — `joint_inversion_epic` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, today)
+- Q58 — `results_library_p6_project_results_website` cannot start: repo PyAutoFit is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it. (ruling claimed, today)
+- Q59 — `results_library_p6_project_results_website` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, today)
+- Q60 — `results_library_p6_project_results_website` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, today)
 
-**Shift** (2026-12-12-pm · Growth (dev orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 1 finished, 1 refusal reasons · tokens 0 of 250000 (1 session(s) unmeasured) · review-at 2026-12-12T17:52:12Z (as of 2026-12-12T17:40:53Z) · [shift issue #637](https://github.com/PyAutoLabs/PyAutoMind/issues/637#issuecomment-7656587343)
-
-_(nothing to review yet)_
+_(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](https://github.com/PyAutoLabs/PyAutoMind/issues/637))_
 
 ## Start here
 
