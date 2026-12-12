@@ -309,5 +309,5 @@
 - repos:
   - PyAutoNerves: feature/north-up-import
   - PyAutoArray: feature/north-up-import
-- next: 2026-12-12 round-5 Astra (gpt-6.3) CLEAN; its one minor docstring point fixed (Array 40b3a56b). Shipped: Nerves#226 then Array#740 (merge Nerves first); Nerves 390 / Array 2805 pass; scoped Heart GREEN. Awaiting human /prm. Stacked: small-datasets-covariance-cap (#739) PR targets feature/north-up-import; retarget to main after #740 merges.
+- next: 2026-12-12 round-5 Astra (gpt-6.3) CLEAN; its one minor docstring point fixed (Array 40b3a56b). Shipped: Nerves#226 then Array#740 (merge Nerves first); Nerves 390 / Array 2805 pass; scoped Heart GREEN. Awaiting human /prm. Stacked: small-datasets-covariance-cap (#739) PR targets feature/north-up-import; retarget to main after #740 merges. Human 2026-12-12: RELEASE after Nerves#226, Array#740, Array#741 merge (stage 1 phases 2-5 NOT awaited; release also unblocks interferometer-uv-sign-convention and interferometer-dirty-map-noise workspace PRs). #741 CI red only until #226 is on main: re-run it after.
 - tier: judge — merge mode: human /prm
