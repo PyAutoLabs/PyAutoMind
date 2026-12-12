@@ -295,7 +295,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/856
 - issued: 2026-12-12
 - session: OpenAI Codex desktop
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/857
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/636
+- next: Human /prm for both PRs. Update the watcher checkout before a Codex-only live pilot. Three isolated shadow rehearsals proposed dr1_campaign_sed_status_root, zero workers.
 - worktree: /mnt/c/Users/Jammy/.codex/worktrees/orchestrator-agent-portability
 - repos:
   - PyAutoBrain: feature/orchestrator-agent-portability
