@@ -16,6 +16,8 @@ Status: draft
 Consequence: judge
 Epic: active/north_up_imaging_staged.md (stage 1, phase 1 remainder)
 Filed: 2026-12-12
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/742
 
 Remainder of north-up stage 1 phase 1 (PyAutoArray#738, shipped 2026-12-12 as PyAutoNerves#226 and
 PyAutoArray#740; record `complete/2026/12/north-up-import.md`), accepted as a known limitation in its review
