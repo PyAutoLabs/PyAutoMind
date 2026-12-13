@@ -395,7 +395,8 @@ and is the last phase: it closes the epic.
   `autoreduce/maturity.yaml`, a reader, a schema test, decision pages, a
   generator with `--check` for the workspace status surfaces, seeded with the
   proposed values above, retiring the roadmap's "in progress" headers. Prompt
-  `draft/feature/autoreduce/data_reduction_p2_maturity_record.md`. The schema
+  `active/data_reduction_p2_maturity_record.md`; **SHIPPED 2026-12-13, awaiting /prm**
+  (PyAutoReduce#106, PRs PyAutoReduce#107, autoreduce_workspace#14). The schema
   depends on nothing; the starting values need D1. Witness: the record
   validates, the surfaces regenerate and `--check` passes, and an
   unresearched folder README says so in one sentence.
@@ -625,3 +626,11 @@ project. Both wait on the human.
   fixed main's red tests), autoreduce_workspace#12, #13 and
   autolens_workspace_test#389 merged. Open from them: the PyAutoArray
   release gate on the workspace loads; the NIRC2 bug (phase 6).
+- 2026-12-13: phase 2 SHIPPED to PRs (PyAutoReduce#107, autoreduce_workspace#14;
+  issue PyAutoReduce#106), awaiting /prm. The human ruled all nine seeded rows
+  as proposed ("Rule all as seeded"); decision pages for the F814W mosaic, F160W
+  mosaic and F160W exposures. F160W evidence cites the PyAutoReduce#97 comment
+  (no Cortex ledger yet): follow-up filed as
+  `draft/maintenance/pyautocortex/register_reduce_hst_f160w_in_cortex.md`. Heart
+  gate stale only because it does not poll the reduce repos (phase 9b); shipped
+  with the human's OK, as 1b was.

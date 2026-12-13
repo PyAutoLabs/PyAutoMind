@@ -238,7 +238,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/106
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev
+- status: awaiting-merge (library + workspace PRs open; merge library first)
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/107
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/14
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p2-maturity-record
 - repos:
   - PyAutoReduce: feature/data-reduction-p2-maturity-record
