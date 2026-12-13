@@ -76,8 +76,8 @@ field-star ePSF on the mosaic. The projects found:
 
 ## Related, not members
 
-- PyAutoReduce#97 (route A star selection on WFC3/IR; active task
-  `route-a-star-selection-wfc3-ir`, awaiting-input): related to 6a.
+- PyAutoReduce#97 (route A star selection on WFC3/IR): fixed by phase 4a
+  (PyAutoReduce#109, Gaia prior and anchored locus); related to 6a.
 - The detector-angle weight test for IR (handoff F6).
 
 ## Out of scope

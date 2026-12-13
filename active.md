@@ -122,14 +122,6 @@
 - epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 2 of 3)
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
 
-## route-a-star-selection-wfc3-ir
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
-- issued: 2026-12-08
-- session: shift worker 2026-12-08-pm (0bc258fa-6c8f-400f-87ad-04aec3d999ce)
-- status: folded into data-reduction-p4-star-tests (PyAutoReduce#108, wave 4a) on the human's ruling 2026-12-13; closes when 4a merges
-- prompt: active/route_a_star_selection_on_wfc3_ir.md
-- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
-
 ## source-label-switching
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
 - issued: 2026-12-09
@@ -270,17 +262,3 @@
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/557
 - release-gate: PyAutoLens
 - next: PRs open 2026-12-13; all four scripts pass in test mode. Pandora cold laptop: first batch (compile) 256.4 -> 44.2 s, whole script 1749 -> 1779 s (host slower in after run). #744/#144 merge after a PyAutoLens release with #922; #557 can merge any time. Human /prm.
-
-## data-reduction-p4-star-tests
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
-- issued: 2026-12-13
-- session: Claude Code desktop (this session)
-- status: awaiting-merge (4a #109 then 4b #110, stacked; merge in that order)
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/109
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/110
-- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p4-star-tests
-- repos:
-  - PyAutoReduce: feature/data-reduction-p4-star-tests, feature/data-reduction-p4b-star-tests
-- prompt: active/data_reduction_p4_star_tests.md
-- folds: route-a-star-selection-wfc3-ir (PyAutoReduce#97)
-- tier: supervised — merge mode: human /prm

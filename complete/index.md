@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2670 records across 12 buckets.
+2672 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -155,6 +155,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-p1-separation](2026/12/data-reduction-p1-separation.md)
 - [data-reduction-p1b-fits-contract](2026/12/data-reduction-p1b-fits-contract.md)
 - [data-reduction-p2-maturity-record](2026/12/data-reduction-p2-maturity-record.md)
+- [data-reduction-p4-star-tests](2026/12/data-reduction-p4-star-tests.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
@@ -246,6 +247,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-site-multilens](2026/12/results-site-multilens.md) — PyAutoFit#1850
 - [results-site-prune](2026/12/results-site-prune.md) — autolens_assistant#211
 - [results-site-stage-fit-gallery](2026/12/results-site-stage-fit-gallery.md)
+- [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)

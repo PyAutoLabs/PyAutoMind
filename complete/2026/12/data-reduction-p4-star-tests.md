@@ -1,3 +1,30 @@
+Data-reduction epic phase 4: star tests (bar 1), with PyAutoReduce#97 folded in on the human's ruling.
+
+Wave 4a (PyAutoReduce#109): `autoreduce/psf/star_identity.py`, which provides a Gaia DR3 star-identity prior
+(cached `gaia_dr3.ecsv`, quiet offline fallback), a locus anchored on the new adapter field
+`expected_psf_fwhm_arcsec` with a >30% guard, up-the-ramp saturation from DQ (WFC3/IR,
+NIRCam), ring-aware crowding, and `psf.star_selection` in `reduction.json`. F160W: all 7 Gaia
+G17-20 stars are selected (before: 0); route A FWHM 0.26-0.31" → 0.19-0.20" (library
+0.175-0.182"). The witness passes on 1430 and 0252; 0946 was accepted as an explained fail
+(driz_cr thins its Gaia stars' cores). ACS slacs1430: 114 → 69 stars, 0.1285" → 0.1015".
+
+Wave 4b (PyAutoReduce#110): `autoreduce/validation/star_tests.py` (aliasing, held-out
+chi-squared, native/drizzled ratio, pixels per FWHM) and `star_validation.py`, with a pipeline
+`_validate` stage writing `reduction.json["validation"]`. By default the mosaic side runs
+(3-5 s); the exposure side is opt-in (`validate_exposures`). Pixels per FWHM is recorded both
+drizzled and native. Control: with the projects' STScI PSFs, library code reproduces F160W
+(0.82% exposures; 3.55-5.00% drizzles) and F814W T7 (0.64-0.68) exactly, and T6 within
+0.7-3.4% (a noise-map fix landed after T6 ran).
+
+Follow-ups filed: `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`
+(phase 6), `draft/research/autoreduce/recheck_slacs1430_f814w_psf_after_star_identity.md`.
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/109
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/110
+
+## Original prompt
+
 # Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)
 
 Type: feature

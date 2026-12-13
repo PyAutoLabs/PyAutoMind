@@ -1,3 +1,14 @@
+Folded into data-reduction phase 4 (PyAutoReduce#108) on the human's ruling (2026-12-13), and
+fixed by wave 4a, PyAutoReduce#109 (merged 2026-12-13). Gaia DR3 star-identity prior on every
+adapter, anchored locus fallback with a guard, up-the-ramp saturation from DQ. See
+`complete/2026/12/data-reduction-p4-star-tests.md` for the witness numbers. The separate
+`psf_star_pass="no_cr"` follow-up stays open.
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/109
+
+## Original prompt
+
 # Route A star selection on WFC3/IR rejects the real stars and keeps…
 
 Type: bug

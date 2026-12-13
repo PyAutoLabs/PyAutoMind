@@ -412,8 +412,8 @@ and is the last phase: it closes the epic.
   test, held-out-star chi-squared, native against drizzled ratio, pixels per
   FWHM, written into `reduction.json`, with synthetic unit tests and a
   real-data control. Prompt
-  `active/data_reduction_p4_star_tests.md`; **STARTED 2026-12-13** (PyAutoReduce#108,
-  folds #97). Depends on
+  **DONE 2026-12-13** (PyAutoReduce#109, #110; folded #97); record
+  `complete/2026/12/data-reduction-p4-star-tests.md`. Depends on
   nothing. Witness: unit tests pass with no heavy stack and the integration
   run reproduces the projects' numbers within scatter or explains the
   difference.
@@ -502,7 +502,7 @@ one route. "New prompt" rows were filed through intake by phase 0.
 | Id | Finding | Route |
 |---|---|---|
 | B1 | `TargetSpec.final_scale` defaulted to 0.05" for WFC3/IR | fixed, PyAutoReduce#100 / #101 (`complete/2026/12/targetspec-final-scale.md`) |
-| B2 | Route A star selection on WFC3/IR | PyAutoReduce#97 (active task `route-a-star-selection-wfc3-ir`) |
+| B2 | Route A star selection on WFC3/IR | PyAutoReduce#97, fixed in phase 4a (PyAutoReduce#109) |
 | B3 | TweakReg trigger not wired | phase 6e |
 | B4 | IR driz_cr clips star cores | phase 6e |
 | B5 | `final_scale_source` written only by `reduce_target` | new prompt `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md` |
@@ -573,8 +573,8 @@ project. Both wait on the human.
   going public (see D1 and phase 9b).
 - `draft/research/pyautoreduce/legacy_flux_scale_parity.md`: related, low
   priority.
-- Active task `route-a-star-selection-wfc3-ir` (PyAutoReduce#97,
-  awaiting-input): related to 6a; its prompt is not edited here.
+- PyAutoReduce#97 (route A star selection): folded into phase 4 and fixed by
+  PyAutoReduce#109; record `complete/2026/12/route-a-star-selection-wfc3-ir.md`.
 - `active/north_up_imaging_staged.md`: linked epic (phase 1b); a reciprocal
   "Linked epics" line was added.
 - `active/sky_orientation_euclid_dr1_and_library.md`: origin of the north-up
@@ -648,3 +648,5 @@ project. Both wait on the human.
   `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`. Rulings:
   mosaic-side star tests by default, exposure side opt-in; pixels per FWHM recorded
   both native and drizzled.
+- 2026-12-13: phase 4 DONE. PyAutoReduce#109 (4a, closes #97) and #110 (4b,
+  closes #108) merged. Phases 5 and 6 are now unblocked; phase 3 remains open.
