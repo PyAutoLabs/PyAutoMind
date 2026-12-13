@@ -213,35 +213,7 @@
 - prompt: active/north_up_imaging_staged.md
 - repos:
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
-- next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1 (typed writers) SHIPPED 2026-12-13 (complete/2026/12/north-up-typed-writers.md; Nerves#227, Array#743, Galaxy#848, Lens#923); phase 1 complete. Follow-up bug PyAutoGalaxy#849 (active/adapt_image_cache_always_misses_when_fits.md); phase 2 split 2a-2d, 2a PyAutoFit#1856 in dev. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.
-
-## adapt-cache-zoom-miss
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/849
-- issued: 2026-12-13
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/adapt-cache-zoom-miss
-- repos:
-  - PyAutoGalaxy: feature/adapt-cache-zoom-miss
-- prompt: active/adapt_image_cache_always_misses_when_fits.md
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850
-- next: human /prm; no workspace impact (internal cache)
-- tier: supervised — merge mode: human /prm
-
-## north-up-p2a-fit-identifier
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1856
-- issued: 2026-12-13
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-p2a-fit-identifier
-- repos:
-  - PyAutoFit: feature/north-up-p2a-fit-identifier
-- prompt: active/north_up_p2a_frame_in_fit_identifier.md
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1857
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1857
-- next: human /prm; no workspace impact; unblocks 2b
-- tier: supervised — merge mode: human /prm
+- next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1 (typed writers) SHIPPED 2026-12-13 (complete/2026/12/north-up-typed-writers.md; Nerves#227, Array#743, Galaxy#848, Lens#923); phase 1 complete. Follow-up bug fixed (Galaxy#850, complete/2026/12/adapt-cache-zoom-miss.md); phase 2 split 2a-2d, 2a SHIPPED (Fit#1857, complete/2026/12/north-up-p2a-fit-identifier.md); next 2b/2c. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.
 
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149

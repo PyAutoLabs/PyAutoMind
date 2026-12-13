@@ -1,3 +1,13 @@
+North-up stage 1, phase 2, piece 2a (PyAutoFit): opt-in `Analysis.identifier_tag()` (default None). A set tag enters the fit identifier through an unambiguous encoding, is recorded (`files/analysis_tag.json` / database), and is checked against the output folder and its zip before `restore()` and again after, so a resume or reload under another tag raises `AnalysisTagMismatch` before anything is written. Untagged identifiers are byte-for-byte unchanged (pinned to main). Forwarded by `with_model` and analysis factors; factor graphs must agree positionally; grid-search parents check and record the tag and scrape by the tagged id; database checks create no rows.
+
+Shipped: PyAutoFit#1857 (issue #1856). Tests: 39 in `test_analysis_tag.py`, each failing without its fix; `test_autofit` 4567, `test_autogalaxy` 2858, `test_autolens` 1344. Astra code review: 1 blocker + 6 majors, all fixed before merge. Rulings (human 2026-12-13): bare `af.Model.from_json` across tags unchecked (phase 3 helper is the route); no identifier-version bump. Behaviour note: every fit opens its own output zip read-only before restore to read the tag record.
+
+Next: 2b (`draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md`) supplies the tag from the dataset sky frame; 2c independent; 2d needs the marker-migration ruling.
+
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1857
+
+## Original prompt
+
 # North-up phase 2a: an opt-in analysis tag in the fit identifier, recorded and checked on resume (PyAutoFit)
 
 Type: feature

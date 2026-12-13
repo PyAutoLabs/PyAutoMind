@@ -1,3 +1,11 @@
+The adapt-image cache missed on every lookup under `fits_are_zoomed: true`: the writer stored `native_for_fits` (zoomed arrays and a cropped mask), which never equalled `result.mask`. It now always stores full-frame native arrays and the full mask. Cache version 2 marks that layout; any older file is a miss when validated against a result or mask, which also closes the Astra-found collision where a legacy zoomed file could load shifted images after a dataset change.
+
+Shipped: PyAutoGalaxy#850 (issue #849). Tests: zoom-cropped mask hits the cache (fails on old main); legacy zoomed-cache collision is a miss (25/25 pixels shifted without the fix); `test_autogalaxy` 2861 passed. Astra code review: 1 major, fixed. Found while shipping the north-up typed writers (complete/2026/12/north-up-typed-writers.md).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850
+
+## Original prompt
+
 # Adapt-image cache always misses when fits_are_zoomed is true
 
 Type: bug

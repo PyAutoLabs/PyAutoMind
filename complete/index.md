@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2675 records across 12 buckets.
+2677 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -122,6 +122,7 @@ markers; everything below GENERATED is rebuilt.
 ## 2026/12
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
+- [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
@@ -206,6 +207,7 @@ markers; everything below GENERATED is rebuilt.
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [north-up-import](2026/12/north-up-import.md)
+- [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
