@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 30 |
+| [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1744,6 +1744,19 @@ Use the start-dev skill. draft/research/autoreduce/rerun_p6a_witness_gaia_online
 </details>
 
 <details>
+<summary><b>active/north_up_imaging_staged.md (piece B; human ruling 2026-12-13: one convention)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autoarray/north_up_b_default_switch.md">North-up B: switch the default FITS load to north-up (orientation="wcs")</a> — autoarray · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/north_up_b_default_switch.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -2090,7 +2103,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · wsl-data 29 · local-dev 28 · ral 28 · gpu 1
+Lanes: any 256 · wsl-data 29 · local-dev 28 · ral 28 · gpu 1
 
 <a id="human-review"></a>
 <details>
