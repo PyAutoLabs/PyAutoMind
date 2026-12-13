@@ -650,3 +650,11 @@ project. Both wait on the human.
   both native and drizzled.
 - 2026-12-13: phase 4 DONE. PyAutoReduce#109 (4a, closes #97) and #110 (4b,
   closes #108) merged. Phases 5 and 6 are now unblocked; phase 3 remains open.
+- 2026-12-13: independent Astra review (gpt-6.3-astra) of phases 0-4: 15 findings
+  (2 blocker, 9 important, 4 minor), 6 verified by the session. Human: "Fix A and C
+  first" -> PyAutoReduce#111 (findings 1-4, 7, 8, 10-15). Group B (5: T7 ratio
+  sampling-dependent; 6: aliasing summary compares different star sets; 9: maturity
+  validator cannot enforce D1-strict) awaits a ruling. Phase 2's "no F160W Cortex
+  ledger" was wrong (projects/reduce_hst_f160w.md exists); the registration prompt
+  was retired. Review and triage:
+  Science/scratch/data_reduction_astra_review_p0_p4/.
