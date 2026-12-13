@@ -98,7 +98,8 @@ instances stay uncatchable.
 ### B. Switch the default to north-up (PyAutoArray, PyAutoNerves, PyAutoGalaxy, PyAutoLens, euclid, workspaces, docs)
 Gate: A is done.
 - FITS image loads resolve to north-up by default; `orientation="native"` stays as the escape hatch and reproduces the old
-  layout exactly. Consider a config default (Nerves layered config) so a user can keep native loads with one line.
+  layout exactly. Decided (human 2026-12-13): a config option (Nerves layered config, one line in the user's config)
+  makes `"native"` the default load again with no script edits; it ships **off**, so the default is north-up.
 - Decide card-less files without a WCS (simulated datasets written by older versions): flip by FITS convention or
   refuse with a pointer to `orientation="native"`.
 - Interferometer: checkpoint reads stay as they are; the external primary-beam load follows the default.
