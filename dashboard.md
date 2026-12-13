@@ -1847,7 +1847,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p4_star_tests.md">Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/108">issue #108</a> — issued 2026-12-13 — library-dev (wave 4a PR open, awaiting /prm; wave 4b star tests next, stacked on 4a) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/109">PyAutoReduce#109</a></summary>
+<details><summary>📋 <a href="active/data_reduction_p4_star_tests.md">Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/108">issue #108</a> — issued 2026-12-13 — awaiting-merge (4a #109 then 4b #110, stacked; merge in that order) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/109">PyAutoReduce#109</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/110">PyAutoReduce#110</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p4_star_tests.md
