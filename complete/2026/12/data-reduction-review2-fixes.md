@@ -1,3 +1,29 @@
+Blockers and group A of the second Astra review of the data-reduction epic (review fixes, group B,
+phase 5, phase 6a), ruled "fix blockers and A" by the human on 2026-12-13.
+
+- Blocker 1: the library PSF (stdpsf) now injects a common count rate (x EXPTIME for electron arrays)
+  and reproduces the science IVM weights. Measured: AstroDrizzle IVM never reads ERR; it is
+  flat^2/(dark + sky*flat + RN^2) x EXPTIME^2/scale^4, and globalmin+match uses the global-minimum sky.
+- Blocker 2: the ACS focus fit uses the star-fit DQ policy (saturated cores refused).
+- Group A: full-WCS grid check, absolute drizzle paths, safe library download/cache, footprint panel,
+  held-out vs in-sample report labels, applied vs measured k, stale frames on reruns, matched-fit
+  minimums, Gaia cache validation, weight type per backend, focus record; workspace: ACS walkthrough
+  after work/ cleanup, WFC3 PSF default text, UVIS legends. The human added: S/N panel starts at 0.
+
+Witness: slacs0946 F814W stdpsf kernel within 1.1e-3 of the 6a kernel; held-out 1.403 vs 1.402.
+598 tests pass. CI was red once (a new test imported drizzlepac); fixed by a skip (8082f72).
+
+Open: group B (findings 5 mixed SM3/SM4, 12 maturity note text, 13 reproduction-evidence checks)
+awaits a ruling. Also filed this session: north-up switch follow-ups
+(`draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md`,
+`draft/docs/autoreduce/orientation_wording_when_north_up_default_ships.md`).
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/119
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/120
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/18
+
+## Original prompt
+
 # Data reduction: fix the second Astra review's blockers and group A
 
 Type: bug

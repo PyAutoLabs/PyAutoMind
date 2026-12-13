@@ -673,3 +673,6 @@ project. Both wait on the human.
   (`docs/maturity/psf_default_hst.md`). Next: second Astra review (fixes, group B, p5, 6a), then 6b-6e.
 - 2026-12-13: second Astra review (fixes, group B, p5, 6a): 19 findings, 2 blockers in stdpsf.
   Human: fix blockers + group A (PyAutoReduce#119); group B (5, 12, 13) awaits a ruling.
+- 2026-12-13: review-2 blockers + group A DONE (PyAutoReduce#120, autoreduce_workspace#18). Group B of
+  review 2 (5, 12, 13) awaits a ruling. North-up switch: NIRC2 honest WCS must ship before north-up B
+  (draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md).
