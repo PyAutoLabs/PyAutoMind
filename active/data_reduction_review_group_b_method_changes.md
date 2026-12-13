@@ -17,6 +17,8 @@ Unattended: ready
 Lane: any
 Epic: data-reduction
 Filed: 2026-12-13
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/113
 
 From the independent Astra review of data-reduction phases 0-4 (2026-12-13). Groups A and C
 shipped in PyAutoReduce#112 and autoreduce_workspace#15
