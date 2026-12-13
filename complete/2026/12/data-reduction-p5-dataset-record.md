@@ -1,3 +1,26 @@
+Phase 5 of the data-reduction epic: the per-dataset record.
+
+Every reduced dataset folder now holds `reduction.png` (one QA sheet) and `reduction.md` (maturity
+status first, then one section per stage, settings against defaults, warnings, frame facts and
+software versions), both generated from `reduction.json`. `autoreduce.report(path)` regenerates
+them for older datasets. Human review of the witness sheets added `weight.fits` as a mosaic product,
+legend-only route cues, and an asinh S/N stretch (linear within ±3, up to the 99.5th percentile).
+`work/` is deleted after success unless `TargetSpec.keep_work=True`; matplotlib is a base
+dependency, loaded only when a report is made. The workspace output guide is rewritten around the pair.
+
+Witness: fresh ACS F814W and WFC3/IR F160W reductions of slacs0946 answer every witness question
+from the two files; older SLACS reductions regenerate and say what their records lack.
+531 library tests pass.
+
+Open threads: the witness runs were offline (stars from the locus, not Gaia); the IR held-out
+bright-half reduced chi-squared is 43 against a median of 1.14 (undersampling; phase 6/7).
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/115
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/116
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/16
+
+## Original prompt
+
 # Data reduction phase 5: the per-dataset record (reduction.png and reduction.md)
 
 Type: feature
