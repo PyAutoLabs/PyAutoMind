@@ -671,3 +671,5 @@ project. Both wait on the human.
 - 2026-12-13: phase 6 slice 6a STARTED (PyAutoReduce#117).
 - 2026-12-13: 6a DONE (PyAutoReduce#118, autoreduce_workspace#17): stdpsf is the HST default by ruling
   (`docs/maturity/psf_default_hst.md`). Next: second Astra review (fixes, group B, p5, 6a), then 6b-6e.
+- 2026-12-13: second Astra review (fixes, group B, p5, 6a): 19 findings, 2 blockers in stdpsf.
+  Human: fix blockers + group A (PyAutoReduce#119); group B (5, 12, 13) awaits a ruling.
