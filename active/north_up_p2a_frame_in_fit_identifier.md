@@ -10,6 +10,8 @@ Priority: normal
 Status: draft
 Consequence: judge
 Lane: any
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1856
 Epic: active/north_up_imaging_staged.md (stage 1, phase 2, piece 2a of 2a-2d)
 Filed: 2026-12-13
 Witness: an Analysis whose `identifier_tag()` returns None produces exactly today's identifier (an existing output folder resumes unchanged); a tag changes the identifier; resuming an output folder whose recorded tag differs from the analysis tag raises before any metadata is rewritten.

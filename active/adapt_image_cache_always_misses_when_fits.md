@@ -15,6 +15,9 @@ Witness: with `fits_are_zoomed: true` and a mask that the zoom does crop (larger
 Review-minutes: 9
 Unattended: ready
 Lane: any
+Filed: 2026-12-13
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/849
 
 With `fits_are_zoomed: true` (the PyAutoGalaxy test config sets it; the library default is false), the adapt-image
 cache in `autogalaxy/analysis/adapt_images/adapt_images.py` writes a zoomed mask to the cached FITS. On the next

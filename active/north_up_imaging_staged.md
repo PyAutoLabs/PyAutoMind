@@ -46,7 +46,7 @@ SHIPPED 2026-12-12 (PyAutoNerves#226, PyAutoArray#740; record `complete/2026/12/
 typed writers: re-filed and shipped 2026-12-13 (record `complete/2026/12/north-up-typed-writers.md`). Follow-up fix shipped as PyAutoArray#741.
 Typed writers: PyAutoArray#742, PRs PyAutoNerves#227, PyAutoArray#743, PyAutoGalaxy#848, PyAutoLens#923 merged 2026-12-13
 (release Nerves -> Array -> Galaxy -> Lens, replacing the `TODO(release)` floors). **Phase 1 is complete.** Follow-up bug found there:
-`draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md` (adapt cache always misses under `fits_are_zoomed`;
+`active/adapt_image_cache_always_misses_when_fits.md` (PyAutoGalaxy#849; adapt cache always misses under `fits_are_zoomed`;
 unblocked, #848 merged).
 - An explicit orientation step on import, e.g. an `orientation=` argument on `Imaging.from_fits` /
   `Array2D.from_fits` / `Mask2D.from_fits`, or an importer. It resolves the orientation from the WCS where present,
@@ -65,7 +65,7 @@ unblocked, #848 merged).
 
 ### Phase 2: frame in results, identifiers and aggregator (PyAutoFit, PyAutoGalaxy, PyAutoLens)
 Split 2026-12-13 into four prompts (human approved; no workspace edits in 2a-2c):
-2a `draft/feature/autofit/north_up_p2a_frame_in_fit_identifier.md` (PyAutoFit, first) ->
+2a `active/north_up_p2a_frame_in_fit_identifier.md` (PyAutoFit#1856, in dev) ->
 2b `draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md` (Array/Galaxy/Lens, needs 2a);
 2c `draft/feature/autogalaxy/north_up_p2c_interferometer_checkpoint_layout.md` (Galaxy/Array, independent);
 2d `draft/feature/autoarray/north_up_p2d_should_simulate_positive_marker.md` (Array; marker-migration ruling open).
