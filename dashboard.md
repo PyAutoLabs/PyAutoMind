@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 30 |
+| [Epics](#epics) | 34 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 340 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1736,6 +1736,19 @@ Use the start-dev skill. draft/research/autoreduce/recheck_slacs1430_f814w_psf_a
 </details>
 
 <details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, phase 2, piece 2d of 2a-2d)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autoarray/north_up_p2d_should_simulate_positive_marker.md">North-up phase 2d: should_simulate deletes only datasets positively marked as simulations (PyAutoArray)</a> — autoarray · medium · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/north_up_p2d_should_simulate_positive_marker.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1750,6 +1763,45 @@ Use the start-dev skill. draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_like
 
 ```
 Use the start-dev skill. draft/feature/autofit/certified_solver_batched_guard_c2.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, phase 2, piece 2a of 2a-2d)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autofit/north_up_p2a_frame_in_fit_identifier.md">North-up phase 2a: an opt-in analysis tag in the fit identifier, recorded…</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autofit/north_up_p2a_frame_in_fit_identifier.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, phase 2, piece 2b of 2a-2d)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md">North-up phase 2b: dataset sky frame feeds the fit identifier; aggregator restores…</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, phase 2, piece 2c of 2a-2d; review finding 8)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/north_up_p2c_interferometer_checkpoint_layout.md">North-up phase 2c: declare the interferometer checkpoint layout; orient the external primary…</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/north_up_p2c_interferometer_checkpoint_layout.md
 ```
 
 </details>
@@ -2082,7 +2134,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
+Lanes: any 259 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
