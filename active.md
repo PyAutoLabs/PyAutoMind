@@ -254,7 +254,7 @@
 ## cluster-list-from
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/743
 - issued: 2026-12-13
-- status: workspace-dev
+- status: awaiting-merge
 - prompt: active/cluster_usability_p3_9_workspace_list_from.md
 - epic: cluster-usability (phase 3.9)
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
@@ -264,7 +264,11 @@
   - HowToLens: feature/cluster-list-from
   - autolens_profiling: feature/cluster-list-from
 - tier: human-required — merge mode: human /prm
-- next: before timing of start_here (cold, laptop), then edits; workspace PRs merge after a release containing PyAutoLens#922
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/744
+- workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/144
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/557
+- release-gate: PyAutoLens
+- next: PRs open 2026-12-13; all four scripts pass in test mode. Pandora cold laptop: first batch (compile) 256.4 -> 44.2 s, whole script 1749 -> 1779 s (host slower in after run). #744/#144 merge after a PyAutoLens release with #922; #557 can merge any time. Human /prm.
 
 ## data-reduction-p4-star-tests
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
