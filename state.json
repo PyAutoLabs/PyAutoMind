@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 24 in flight",
-  "updated": "2026-12-13T15:41:02Z",
+  "updated": "2026-12-13T15:54:43Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "Adapt-image cache always misses when fits_are_zoomed is true \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": "Use the start-dev skill. active/adapt_image_cache_always_misses_when_fits.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "--- \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/559",
+      "prompt": "Use the start-dev skill. active/cluster_usability_p3_10_macs_full_rows.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#848 \u2014 north-up-typed-writers",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#922 \u2014 Why",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/922",
       "prompt": null
     }
   ]

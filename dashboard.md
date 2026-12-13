@@ -1857,7 +1857,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p3_10_macs_full_rows.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/558">issue #558</a> — issued 2026-12-13 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p3_10_macs_full_rows.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/558">issue #558</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/559">autolens_profiling#559</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p3_10_macs_full_rows.md
