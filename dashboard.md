@@ -1831,7 +1831,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p3_9_workspace_list_from.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/743">issue #743</a> — issued 2026-12-13 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p3_9_workspace_list_from.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/743">issue #743</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/744">autolens_workspace#744</a>, <a href="https://github.com/PyAutoLabs/HowToLens/pull/144">HowToLens#144</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/557">autolens_profiling#557</a> — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
@@ -3945,6 +3945,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
+- ⏸ waiting: [---](active/cluster_usability_p3_9_workspace_list_from.md)
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)
