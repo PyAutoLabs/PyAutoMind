@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2682 records across 12 buckets.
+2683 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -210,6 +210,7 @@ markers; everything below GENERATED is rebuilt.
 - [no-run-cluster-visualization](2026/12/no-run-cluster-visualization.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
+- [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
 - [north-up-import](2026/12/north-up-import.md)
 - [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
 - [north-up-p2b-dataset-frame](2026/12/north-up-p2b-dataset-frame.md)

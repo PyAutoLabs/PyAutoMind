@@ -1,3 +1,9 @@
+North-up imaging epic, piece A1 (autolens_workspace#745, PR #746). Stamped `PYROWS='NATIVE'` on every HDU of cosmos_web_ring (top level, 4 bands, masks), sdssj1011+0143 and slacs1430+4105 (headers only; rotated about 20, 71 and 90 degrees, so they load as stored before and after the switch), with README frame notes; added a north-up TAN WCS to the group 102021990 dataset (positions and extra-galaxy centre land on the image under the `wcs` load); the smacs0723 cut-out writer no longer reverses columns and keeps the RELICS WCS (the downloaded `data.fits` is gitignored, so old local copies stay wrong until deleted); slacs1430 pixel scale 0.03 -> 0.05 in `scripts/guides/plot/visuals.py`. Default loads byte-identical to main (witness); smoke passed locally and in CI.
+
+Scope merged is A1 only. The remainder (A2: coordinate-file conversion, euclid simulator stamp, HowToLens re-runs) is re-filed as `draft/feature/autolens_workspace/north_up_a2_coordinate_conversion.md`, to land with B. B must load `PYROWS='NATIVE'` files as stored under its `wcs` default.
+
+## Original prompt
+
 # North-up A: audit shipped real datasets and convert shipped coordinate files
 
 Type: feature

@@ -83,7 +83,8 @@ instances go in a weak identity registry, and one check runs at the start of `_f
 instances stay uncatchable.
 
 ### A. Dataset audit and coordinate-file conversion (workspaces, HowTos, euclid fixtures)
-Audit done; A1 in dev (`active/north_up_a_dataset_audit.md`, autolens_workspace#745); A2 lands with B.
+Audit done; A1 SHIPPED 2026-12-13 `complete/2026/12/north-up-a1-dataset-stamps.md` (autolens_workspace#746); A2
+`draft/feature/autolens_workspace/north_up_a2_coordinate_conversion.md` lands with B.
 - Audit every shipped real dataset one by one:
   - sdssj1011+0143 is already stored row-reversed (`prep.py:300-310`);
   - check which frame the rxj1131 literature positions (Suyu et al. 2013) are in;

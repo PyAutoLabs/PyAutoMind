@@ -217,21 +217,7 @@
 - prompt: active/north_up_imaging_staged.md
 - repos:
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
-- next: one convention (human 2026-12-13); phase 1, 2a, 2b shipped (pending release); A audit done, A1 in dev (autolens_workspace#745); then B (switch the default) with A2
-
-## north-up-a1-dataset-stamps
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/745
-- issued: 2026-12-13
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: workspace-shipped, awaiting-merge
-- worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-a1-dataset-stamps
-- repos:
-  - autolens_workspace: feature/north-up-a1-dataset-stamps
-- prompt: active/north_up_a_dataset_audit.md
-- epic: north-up-imaging-staged (piece A1)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/746
-- smoke: autolens PASS (all scripts and notebooks) on the branch 2026-12-13
-- tier: supervised — merge mode: human /prm
+- next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b shipped (pending release); A1 shipped (autolens_workspace#746); next B (switch the default) with A2
 
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
