@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 24 in flight",
-  "updated": "2026-12-13T14:30:28Z",
+  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
+  "updated": "2026-12-13T14:46:43Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/744",
       "prompt": "Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Astra review group B: star-test method changes that need the human's ruling \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/114",
-      "prompt": "Use the start-dev skill. active/data_reduction_review_group_b_method_changes.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#922 \u2014 Why",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/922",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#923 \u2014 north-up-typed-writers",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/923",
       "prompt": null
     }
   ]

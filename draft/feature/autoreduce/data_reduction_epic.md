@@ -660,4 +660,7 @@ project. Both wait on the human.
   Science/scratch/data_reduction_astra_review_p0_p4/.
 - 2026-12-13: review fixes DONE (PyAutoReduce#112, autoreduce_workspace#15; record
   `complete/2026/12/data-reduction-review-fixes.md`). Group B filed for the human's
-  ruling: `active/data_reduction_review_group_b_method_changes.md` (PyAutoReduce#113).
+  ruling: `complete/2026/12/data-reduction-review-group-b.md` (PyAutoReduce#113, #114).
+- 2026-12-13: review group B DONE (PyAutoReduce#114): matched-aperture ratio, common-star
+  aliasing headline, maturity schema 2 (structured pass evidence). All 15 Astra findings
+  resolved. Next: phase 5 (per-dataset record); phases 3 and 6 also open.

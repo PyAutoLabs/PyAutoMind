@@ -1,3 +1,24 @@
+Group B of the Astra review of data-reduction phases 0-4, ruled by the human on 2026-12-13 (each as proposed).
+
+- 5: `native_vs_drizzled_ratio` refits each grid over a matched angular aperture with an
+  area-normalised residual, R = sqrt(Σ resid² · A_native / A_pix) / flux. `ratio_matched` is the
+  headline; `ratio_t7_equal_scale` is set only within 2% of equal scale; the T7 keys are kept.
+  (The plan's `· A_pix` was wrong for residuals in flux per pixel; the worker corrected it.)
+- 6: the aliasing summary is `{headline: common, common, pooled}`, with each star's exposures
+  aggregated before the medians over stars fitted on both sides.
+- 9: `maturity.yaml` schema 2: `passed` needs `reproduction: {script, pyautoreduce_revision,
+  result}`; decision pages carry `Bar N verdict:` lines, checked against the YAML.
+
+Control rerun: every pooled/T7 project number reproduces unchanged. The F814W matched ratio is
+0.640 / 0.627 / 0.621 on the project stars and 0.322 / 0.446 / 0.291 on the library routes.
+514 tests pass. All 15 Astra findings are now resolved (A and C in
+`complete/2026/12/data-reduction-review-fixes.md`).
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/113
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/114
+
+## Original prompt
+
 # Astra review group B: star-test method changes that need the human's ruling
 
 Type: feature
