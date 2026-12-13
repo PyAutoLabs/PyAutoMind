@@ -15,6 +15,8 @@ Consequence: judge
 Lane: any
 Epic: active/north_up_imaging_staged.md (piece A; human ruling 2026-12-13: one convention)
 Filed: 2026-12-13
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/745
 Witness: every shipped real dataset has a recorded frame verdict (native today -> what the north-up default will load, with the WCS evidence), and every shipped coordinate file and hard-coded y value is listed with its conversion; converted files and scripts land together with B (switch the default) so loads and coordinates always agree.
 
 Two steps. (1) Read-only audit, findings to the human in Science/scratch/north_up_dataset_audit/:
@@ -28,3 +30,4 @@ Two steps. (1) Read-only audit, findings to the human in Science/scratch/north_u
 (2) Conversion (after the human reviews the audit): workspace branches with the converted files and script edits, held to merge with B.
 
 Step 1 done 2026-12-13 (`Science/scratch/north_up_dataset_audit/AUDIT.md`); rulings recorded in the epic.
+A1 approved 2026-12-13 (autolens_workspace#745): stamps, group WCS, smacs0723 and pixel-scale fixes; A2 lands with B.
