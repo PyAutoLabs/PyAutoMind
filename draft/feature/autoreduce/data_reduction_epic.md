@@ -412,7 +412,8 @@ and is the last phase: it closes the epic.
   test, held-out-star chi-squared, native against drizzled ratio, pixels per
   FWHM, written into `reduction.json`, with synthetic unit tests and a
   real-data control. Prompt
-  `draft/feature/autoreduce/data_reduction_p4_star_tests.md`. Depends on
+  `active/data_reduction_p4_star_tests.md`; **STARTED 2026-12-13** (PyAutoReduce#108,
+  folds #97). Depends on
   nothing. Witness: unit tests pass with no heavy stack and the integration
   run reproduces the projects' numbers within scatter or explains the
   difference.
@@ -636,3 +637,7 @@ project. Both wait on the human.
   with the human's OK, as 1b was.
 - 2026-12-13: phase 2 DONE. PyAutoReduce#107 and autoreduce_workspace#14 merged,
   issue PyAutoReduce#106 closed. Phases 3 and 4 remain unblocked; 7 now needs 5 and 6.
+- 2026-12-13: phase 4 STARTED (PyAutoReduce#108). The human ruled to fold
+  PyAutoReduce#97 (route A star selection) into it: wave 4a star identity (Gaia
+  DR3 prior, anchored locus fallback, IR saturation fix), wave 4b star tests. The
+  tests take the PSF as input; the control uses the projects' STScI PSFs.

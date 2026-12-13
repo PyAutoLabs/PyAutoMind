@@ -126,7 +126,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/97
 - issued: 2026-12-08
 - session: shift worker 2026-12-08-pm (0bc258fa-6c8f-400f-87ad-04aec3d999ce)
-- status: awaiting-input (parked before the first edit: point-source reference for the IR star test; question on the issue)
+- status: folded into data-reduction-p4-star-tests (PyAutoReduce#108, wave 4a) on the human's ruling 2026-12-13; closes when 4a merges
 - prompt: active/route_a_star_selection_on_wfc3_ir.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
 
@@ -263,3 +263,15 @@
   - autolens_profiling: feature/cluster-list-from
 - tier: human-required — merge mode: human /prm
 - next: before timing of start_here (cold, laptop), then edits; workspace PRs merge after a release containing PyAutoLens#922
+
+## data-reduction-p4-star-tests
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
+- issued: 2026-12-13
+- session: Claude Code desktop (this session)
+- status: library-dev (wave 4a: star identity, folds PyAutoReduce#97)
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p4-star-tests
+- repos:
+  - PyAutoReduce: feature/data-reduction-p4-star-tests
+- prompt: active/data_reduction_p4_star_tests.md
+- folds: route-a-star-selection-wfc3-ir (PyAutoReduce#97)
+- tier: supervised — merge mode: human /prm

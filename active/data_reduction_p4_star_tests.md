@@ -18,6 +18,8 @@ Lane: wsl-data
 Epic: data-reduction
 Phase: 4
 Filed: 2026-12-12
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
 
 Phase 4 of the `data-reduction` epic (ledger:
 `draft/feature/autoreduce/data_reduction_epic.md`). One repo: PyAutoReduce.
