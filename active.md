@@ -261,6 +261,7 @@
 - workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/144
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/557
 - release-gate: PyAutoLens
+- coordination: cluster-macs-full-rows (autolens_profiling#558) also works in autolens_profiling from 2026-12-13; file sets are disjoint (this task: cluster_scripts harness + likelihood_breakdown census range; that task: cluster_standard.py and cluster result rows)
 - next: PRs open 2026-12-13; all four scripts pass in test mode. Pandora cold laptop: first batch (compile) 256.4 -> 44.2 s, whole script 1749 -> 1779 s (host slower in after run). #744/#144 merge after a PyAutoLens release with #922; #557 can merge any time. Human /prm.
 
 ## data-reduction-review-fixes
@@ -274,3 +275,18 @@
   - autoreduce_workspace: feature/data-reduction-review-fixes
 - prompt: active/data_reduction_review_fixes_p0_p4.md
 - tier: supervised — merge mode: human /prm
+
+## cluster-macs-full-rows
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/558
+- issued: 2026-12-13
+- status: workspace-dev
+- prompt: active/cluster_usability_p3_10_macs_full_rows.md
+- epic: cluster-usability (phase 3.10)
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- worktree: ~/Code/PyAutoLabs-wt/cluster-macs-full-rows
+- repos:
+  - autolens_profiling: feature/cluster-macs-full-rows
+- coordination: cluster-list-from (autolens_profiling#557) shares autolens_profiling; disjoint files
+- tier: human-required — merge mode: human /prm
+- decision: MACS image-plane headline = full 88-family sum (NaN with reason) plus finite-family sum alongside (human 2026-12-13)
+- next: driver to list_from + NaN fields, then MACS/Pandora/Simple rows under a 30 GB guard

@@ -5,6 +5,8 @@ epic: cluster-usability
 phase: 3.10
 ---
 
+Issued: 2026-12-13
+
 # Cluster usability 3.10: MACS J0416 full 88-family profiling rows
 
 After PyAutoLens#922 (3.8) merges, give MACS J0416 its headline rows in `autolens_profiling` using the 3.7 fixture (`macs_j0416_cluster/`) and `--instrument macs_j0416`, with the driver building its analyses through `al.AnalysisPoint.list_from`.
