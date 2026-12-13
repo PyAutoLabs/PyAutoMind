@@ -217,7 +217,23 @@
 - prompt: active/north_up_imaging_staged.md
 - repos:
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
-- next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b shipped (pending release); A1 shipped (autolens_workspace#746); next B (switch the default) with A2
+- next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b pending release; A1 shipped; B in library dev (PyAutoArray#745), then workspaces + A2 and euclid
+
+## north-up-b-default-switch
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/745
+- issued: 2026-12-13
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-b-default-switch
+- repos:
+  - PyAutoNerves: feature/north-up-b-default-switch
+  - PyAutoArray: feature/north-up-b-default-switch
+  - PyAutoGalaxy: feature/north-up-b-default-switch
+  - PyAutoLens: feature/north-up-b-default-switch
+- prompt: active/north_up_b_default_switch.md
+- epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
+- release-gate: draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md must land before the PyAutoArray PR merges
+- tier: supervised — merge mode: human /prm
 
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149

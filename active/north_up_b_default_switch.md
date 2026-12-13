@@ -19,6 +19,8 @@ Consequence: judge
 Lane: any
 Epic: active/north_up_imaging_staged.md (piece B; human ruling 2026-12-13: one convention)
 Filed: 2026-12-13
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/745
 Witness: with no orientation argument, a standard north-up FITS (CD1_1<0, CD2_2>0) loads +y north, +x west; a library-written file (`PYROWS='NATIVE'`) loads as stored; a user's WCS-less, card-less file is refused with a pointer to `orientation="native"`; `orientation="native"` and the native config option reproduce today's arrays byte for byte; the shipped workspace datasets and coordinate files agree under the default (A2 lands in the same release).
 
 Same release as A2 (`draft/feature/autolens_workspace/north_up_a2_coordinate_conversion.md`). Epic section B, verbatim:
@@ -42,3 +44,4 @@ Gate: A is done.
 - One release with a version note ("re-run fits from earlier versions; use `orientation=\"native\"` for old datasets"),
   plus the usual Eyes re-render.
 
+Approved plan 2026-12-13 (on the issue). Rulings: config `fits: default_orientation: wcs` in PyAutoArray `general.yaml`; keyword `data=`; explicit "wcs" equals the default; PYROWS beats WCS; euclid native pin first; HowToLens re-runs dropped (witness); merge gate: NIRC2 mosaic bug lands before the PyAutoArray PR merges.

@@ -110,6 +110,7 @@ load; they need no conversion), smacs0723 cut-out column flip (`scripts/cluster/
 euclid simulator writes memory order under a north-up WCS.
 
 ### B. Switch the default to north-up (PyAutoArray, PyAutoNerves, PyAutoGalaxy, PyAutoLens, euclid, workspaces, docs)
+In library dev: `active/north_up_b_default_switch.md` (PyAutoArray#745), plan and rulings approved 2026-12-13.
 Gate: A is done.
 - FITS image loads resolve to north-up by default; `orientation="native"` stays as the escape hatch and reproduces the old
   layout exactly. Decided (human 2026-12-13): a config option (Nerves layered config, one line in the user's config)
