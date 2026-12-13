@@ -1873,7 +1873,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p6a_stdpsf_backend.md">Data reduction phase 6a: the STScI library PSF as a psf_backend</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/117">issue #117</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p6a_stdpsf_backend.md">Data reduction phase 6a: the STScI library PSF as a psf_backend</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/117">issue #117</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/118">PyAutoReduce#118</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/17">autoreduce_workspace#17</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p6a_stdpsf_backend.md
