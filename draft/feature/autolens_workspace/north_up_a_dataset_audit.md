@@ -26,3 +26,5 @@ Two steps. (1) Read-only audit, findings to the human in Science/scratch/north_u
 - for each: does the FITS carry a WCS, what the orientation import resolves it to (or refuses), and what the default switch would do.
 - coordinate files: about 10 JSON files in autolens_workspace (group 102021990, sdssj1011, rxj1131), 5 stored HowToLens outputs, 16 euclid test fixtures, hard-coded y values in real-data `start_here` scripts; confirm the list and which need y -> -y.
 (2) Conversion (after the human reviews the audit): workspace branches with the converted files and script edits, held to merge with B.
+
+Step 1 done 2026-12-13 (`Science/scratch/north_up_dataset_audit/AUDIT.md`); rulings recorded in the epic.

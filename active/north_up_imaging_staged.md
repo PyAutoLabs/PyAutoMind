@@ -95,6 +95,18 @@ instances stay uncatchable.
   test fixtures, and the hard-coded y values in the real-data `start_here` scripts. Lands together with B (the files
   must match the default they are loaded with).
 
+Audit done 2026-12-13: `Science/scratch/north_up_dataset_audit/AUDIT.md`. Rulings (human 2026-12-13, as recommended):
+1. cosmos_web_ring (rotated ~20 deg), sdssj1011 (71 deg detector frame) and slacs1430 (rotated 90 deg) are shipped as stored
+   and stamped `PYROWS='NATIVE'` (load exactly as today, frame "unknown", documented as not north-up); slacs1430's plotting
+   guide gets the right pixel scale (0.05).
+2. a2744 keeps its east-positive frame (never goes through `from_fits`), documented.
+3. B's default is `orientation="wcs"`: library-written (`PYROWS`) files load as stored; a WCS-less mask loaded with its
+   data follows the data's resolved frame; users' own WCS-less card-less files are refused with a pointer to "native".
+4. HowToLens stored outputs are re-run after B (every north-up fit's identifier changes).
+Audit also found current bugs fixed in A: group/rxj1131 coordinate files are already north-up (mirrored against today's
+load; they need no conversion), smacs0723 cut-out column flip (`scripts/cluster/lenstool/data.py:439`) is wrong, and the
+euclid simulator writes memory order under a north-up WCS.
+
 ### B. Switch the default to north-up (PyAutoArray, PyAutoNerves, PyAutoGalaxy, PyAutoLens, euclid, workspaces, docs)
 Gate: A is done.
 - FITS image loads resolve to north-up by default; `orientation="native"` stays as the escape hatch and reproduces the old
