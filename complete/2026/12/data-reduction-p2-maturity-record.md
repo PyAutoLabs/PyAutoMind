@@ -1,3 +1,29 @@
+Data-reduction epic phase 2: the maturity record.
+
+PyAutoReduce now ships `autoreduce/maturity.yaml`, one row per instrument x filter x
+product with a stars bar and a lensing bar (status, ruled, date, evidence, note), read by
+`autoreduce.maturity(...)` and validated by `test_autoreduce/test_maturity.py`.
+`docs/maturity/` holds the rules and decision pages for the three researched rows.
+`roadmap.md` lost its per-instrument "in progress" labels. autoreduce_workspace generates
+its README Status column, folder banners and `llms.txt` status lines from the record with
+`tools/maturity_surfaces.py`; Smoke Tests CI runs `--check`.
+
+Rulings (the human, 2026-12-13, "Rule all as seeded"): ACS F814W mosaic in_research /
+in_research; ACS F814W exposures unresearched; WFC3/IR F160W mosaic failed / failed;
+WFC3/IR F160W exposures in_research / in_research; UVIS, NIRCam, NIRC2, ALMA, surveys
+unresearched. F160W evidence cites PyAutoReduce#97 (issuecomment-7527414879) until Cortex
+has a reduce_hst_f160w ledger (follow-up
+`draft/maintenance/pyautocortex/register_reduce_hst_f160w_in_cortex.md`).
+
+Heart dev gate was stale only because Heart does not poll the reduce repos (phase 9b);
+shipped with the human's OK. CI green on both PRs (unittest-nojax leg skipped on #107).
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/106
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/107
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/14
+
+## Original prompt
+
 # Data reduction phase 2: the maturity record in PyAutoReduce and its generated workspace surfaces
 
 Type: feature

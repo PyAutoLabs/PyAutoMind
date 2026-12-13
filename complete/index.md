@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2669 records across 12 buckets.
+2670 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -154,6 +154,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-p0-close-the-loop](2026/12/data-reduction-p0-close-the-loop.md)
 - [data-reduction-p1-separation](2026/12/data-reduction-p1-separation.md)
 - [data-reduction-p1b-fits-contract](2026/12/data-reduction-p1b-fits-contract.md)
+- [data-reduction-p2-maturity-record](2026/12/data-reduction-p2-maturity-record.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)

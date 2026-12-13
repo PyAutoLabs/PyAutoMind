@@ -395,7 +395,7 @@ and is the last phase: it closes the epic.
   `autoreduce/maturity.yaml`, a reader, a schema test, decision pages, a
   generator with `--check` for the workspace status surfaces, seeded with the
   proposed values above, retiring the roadmap's "in progress" headers. Prompt
-  `active/data_reduction_p2_maturity_record.md`; **SHIPPED 2026-12-13, awaiting /prm**
+  **DONE 2026-12-13**; record `complete/2026/12/data-reduction-p2-maturity-record.md`
   (PyAutoReduce#106, PRs PyAutoReduce#107, autoreduce_workspace#14). The schema
   depends on nothing; the starting values need D1. Witness: the record
   validates, the surfaces regenerate and `--check` passes, and an
@@ -634,3 +634,5 @@ project. Both wait on the human.
   `draft/maintenance/pyautocortex/register_reduce_hst_f160w_in_cortex.md`. Heart
   gate stale only because it does not poll the reduce repos (phase 9b); shipped
   with the human's OK, as 1b was.
+- 2026-12-13: phase 2 DONE. PyAutoReduce#107 and autoreduce_workspace#14 merged,
+  issue PyAutoReduce#106 closed. Phases 3 and 4 remain unblocked; 7 now needs 5 and 6.
