@@ -641,3 +641,10 @@ project. Both wait on the human.
   PyAutoReduce#97 (route A star selection) into it: wave 4a star identity (Gaia
   DR3 prior, anchored locus fallback, IR saturation fix), wave 4b star tests. The
   tests take the PSF as input; the control uses the projects' STScI PSFs.
+- 2026-12-13: wave 4a PR open (PyAutoReduce#109, closes #97); 0946 witness
+  accepted as an explained fail and the ring-aware crowding kept (human). Wave 4b
+  control reproduces the projects' numbers with library code; the frame ePSF route
+  is weak, filed under phase 6 as
+  `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`. Rulings:
+  mosaic-side star tests by default, exposure side opt-in; pixels per FWHM recorded
+  both native and drizzled.
