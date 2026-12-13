@@ -660,4 +660,4 @@ project. Both wait on the human.
   Science/scratch/data_reduction_astra_review_p0_p4/.
 - 2026-12-13: review fixes DONE (PyAutoReduce#112, autoreduce_workspace#15; record
   `complete/2026/12/data-reduction-review-fixes.md`). Group B filed for the human's
-  ruling: `draft/feature/autoreduce/data_reduction_review_group_b_method_changes.md`.
+  ruling: `active/data_reduction_review_group_b_method_changes.md` (PyAutoReduce#113).
