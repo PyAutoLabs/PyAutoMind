@@ -223,7 +223,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/851
 - issued: 2026-12-13
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-p2b-dataset-frame
 - repos:
   - PyAutoFit: feature/north-up-p2b-dataset-frame
@@ -231,6 +231,15 @@
   - PyAutoGalaxy: feature/north-up-p2b-dataset-frame
   - PyAutoLens: feature/north-up-p2b-dataset-frame
 - prompt: active/north_up_p2b_dataset_frame_and_aggregator.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1858
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/744
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/924
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1858
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/744
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/924
+- next: Astra review, then human /prm (order Fit -> Array -> Galaxy -> Lens); no workspace impact
 - tier: supervised — merge mode: human /prm
 
 ## dr1-campaign-sed-status-root
