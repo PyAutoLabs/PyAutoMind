@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 29 |
+| [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 335 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 1 |
 
@@ -1800,6 +1800,19 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 </details>
 
+<details>
+<summary><b>active/north_up_imaging_staged.md (stage 1, follow-up to the phase 1 typed writers)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md">Adapt-image cache always misses when fits_are_zoomed is true</a> — autogalaxy · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md
+```
+
+</details>
+
+</details>
+
 ## In flight
 
 <details><summary>📋 <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/725">issue #725</a> — issued 2026-12-08 — parked (waiting on slice 1's arms question on PyAutoArray#725; no edits made)</summary>
@@ -1930,7 +1943,7 @@ Use the start-dev skill. active/north_up_imaging_staged.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_typed_writers.md">North-up imaging: typed image and mask writers that declare their row order</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/742">issue #742</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/north_up_typed_writers.md">North-up imaging: typed image and mask writers that declare their row order</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/742">issue #742</a> — issued 2026-12-13 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoNerves/pull/227">PyAutoNerves#227</a>, <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/743">PyAutoArray#743</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848">PyAutoGalaxy#848</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/923">PyAutoLens#923</a></summary>
 
 ```
 Use the start-dev skill. active/north_up_typed_writers.md
@@ -2077,7 +2090,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
+Lanes: any 255 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>

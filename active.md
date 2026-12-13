@@ -227,7 +227,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/742
 - issued: 2026-12-13
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-typed-writers
 - repos:
   - PyAutoNerves: feature/north-up-typed-writers
@@ -235,6 +235,8 @@
   - PyAutoGalaxy: feature/north-up-typed-writers
   - PyAutoLens: feature/north-up-typed-writers
 - prompt: active/north_up_typed_writers.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/227, https://github.com/PyAutoLabs/PyAutoArray/pull/743, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848, https://github.com/PyAutoLabs/PyAutoLens/pull/923
+- next: human /prm (library-first order Nerves -> Array -> Galaxy -> Lens); no workspace migration expected; floors carry TODO(release); follow-up draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md
 - note: plan revised after Astra review (all 9 findings accepted; evidence Science/scratch/north_up_typed_writers_astra_review/). Release order Nerves -> Array -> Galaxy -> Lens with raised floors.
 - tier: supervised — merge mode: human /prm
 

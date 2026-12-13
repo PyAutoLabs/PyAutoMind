@@ -44,6 +44,10 @@ way that depends on the angle (see the review, finding 4).
 ### Phase 1: orientation-resolving import and typed writers (PyAutoArray, PyAutoNerves)
 SHIPPED 2026-12-12 (PyAutoNerves#226, PyAutoArray#740; record `complete/2026/12/north-up-import.md`), except the
 typed writers: re-filed as `draft/feature/autoarray/north_up_typed_writers.md`. Follow-up fix shipped as PyAutoArray#741.
+Typed writers: PyAutoArray#742, PRs PyAutoNerves#227, PyAutoArray#743, PyAutoGalaxy#848, PyAutoLens#923 open 2026-12-13
+(await /prm; release Nerves -> Array -> Galaxy -> Lens, replacing the `TODO(release)` floors). Follow-up bug found there:
+`draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md` (adapt cache always misses under `fits_are_zoomed`;
+start after #848 merges).
 - An explicit orientation step on import, e.g. an `orientation=` argument on `Imaging.from_fits` /
   `Array2D.from_fits` / `Mask2D.from_fits`, or an importer. It resolves the orientation from the WCS where present,
   with rotation and parity checks (euclid `scripts/tools/sky_frame.py` is a template), or from a value the user
