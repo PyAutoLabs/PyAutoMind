@@ -1863,7 +1863,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_review2_group_b.md">Data reduction: second Astra review, group B (findings 5, 12, 13)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/121">issue #121</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_review2_group_b.md">Data reduction: second Astra review, group B (findings 5, 12, 13)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/121">issue #121</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/122">PyAutoReduce#122</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_review2_group_b.md
