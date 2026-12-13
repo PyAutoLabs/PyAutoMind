@@ -21,7 +21,7 @@ Priority: normal
 Status: active
 Issued: 2026-12-11
 Consequence: judge
-Witness: Stage 1 is done when all of these hold. A north-up FITS (CD1_1<0, CD2_2>0) imported with the new orientation step gives +y = north, +x = west, with assertions (known-answer test, not a round trip, asymmetric PSF and mask). A save and reload through every image/mask writer keeps data, noise, PSF, mask, covariance and over-sampling registered. Resuming or chaining across frames raises an error. The migration helper reproduces the old-frame image to machine precision on reflected grids for every profile family and angle branch. Existing user files and scripts behave exactly as before unless the user opts in.
+Witness: Stage 1 is done when all of these hold. A north-up FITS (CD1_1<0, CD2_2>0) imported with the new orientation step gives +y = north, +x = west, with assertions (known-answer test, not a round trip, asymmetric PSF and mask). A save and reload through every image/mask writer keeps data, noise, PSF, mask, covariance and over-sampling registered. Resuming or chaining across frames raises an error. Existing user files and scripts behave exactly as before unless the user opts in.
 Review-minutes: 20
 Unattended: needs-slicing
 Lane: any
@@ -80,22 +80,20 @@ Rulings: bare `af.Model.from_json` across frames unchecked (phase 3 helper is th
 - `should_simulate` regenerates only datasets positively identified as reproducible simulations. It never deletes on
   the mere absence of a card.
 
-### Phase 3: migration and interop helpers (PyAutoGalaxy, PyAutoLens)
-- A helper that moves an instance, `model.json`, samples, positions JSON and point-dataset CSVs between frames.
-  Each profile family must be verified numerically on reflected grids at several angle branches, not by a sign
-  list. It must cover:
-  - shapelets (Cartesian, polar, exponential) and light multipoles;
-  - `grid_rotation_angle` and the y of `grid_offset`;
-  - `ExternalPotential` `tau_2` and `delta_2`;
-  - ellipse `scaled_multipole_comps`;
-  - input deflection fields;
-  - mesh vertices, keeping each brightness attached to its vertex ID (finding 5).
-- Sky-frame utilities: PA east of north, east/north offsets, and a lenstronomy x-mirror conversion. This takes over
-  the additive part of phase 3 of the sky-orientation epic.
+### Phase 3: sky-frame utilities only (PyAutoGalaxy, PyAutoLens)
+Human ruling 2026-12-13: results are started fresh after the switch, so there is **no general migration helper** (no
+conversion of instances, `model.json`, priors or samples between frames, and no per-family reflected-grid test matrix;
+the 2026-12 research on shapelet and light-multipole angle branches stays in `Science/scratch/plus_y_north_research_2026-12/`
+if a converter is ever wanted). What remains:
+- Sky-frame utilities: PA east of north <-> model angle (model angle = 90 + PA under north-up), east/north offsets, and a
+  lenstronomy x-mirror conversion. This takes over the additive part of phase 3 of the sky-orientation epic.
 
 ### Phase 4: workspaces, HowTos, docs
 - Opt-in examples.
 - The WCS reader guide (phase 4 of the sky-orientation epic) describes both frames and the import step.
+- One-off conversion of the shipped coordinate files with the simple y -> -y rule (they hold only centres and positions):
+  about 10 JSON files in autolens_workspace (group 102021990, sdssj1011, rxj1131), 5 stored HowToLens outputs, 16 euclid
+  test fixtures, and the hard-coded y values in the real-data `start_here` scripts.
 - Audit every shipped real dataset one by one:
   - sdssj1011+0143 is already stored row-reversed (`prep.py:300-310`);
   - check which frame the rxj1131 literature positions (Suyu et al. 2013) are in;
@@ -111,7 +109,9 @@ Rulings: bare `af.Model.from_json` across frames unchecked (phase 3 helper is th
 - DR1 products stay frozen.
 
 ## Stage 2: switch the default to north-up
-Gate: stage 1 is shipped, the migration tests pass for every profile family, and the phase-4 dataset audit is done.
+Gate: stage 1 is shipped and the phase-4 dataset audit and coordinate-file conversion are done (no migration-test gate:
+human ruling 2026-12-13, results before the switch are re-run, and the release note says so). Euclid DR1 models stay in
+the old frame unless DR1 is re-run; the catalogue must say they are mirrored in y relative to post-switch fits.
 One release with a version note, migration instructions and an Eyes re-render of real-data figures.
 
 ## Supersedes
