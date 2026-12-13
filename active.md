@@ -293,7 +293,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/115
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/116
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/16
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p5-dataset-record
 - repos:
   - PyAutoReduce: feature/data-reduction-p5-dataset-record
