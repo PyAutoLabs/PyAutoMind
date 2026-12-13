@@ -288,3 +288,15 @@
 - tier: human-required — merge mode: human /prm
 - decision: MACS image-plane headline = full 88-family sum (NaN with reason) plus finite-family sum alongside (human 2026-12-13)
 - next: driver to list_from + NaN fields, then MACS/Pandora/Simple rows under a 30 GB guard
+
+## data-reduction-p5-dataset-record
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/115
+- issued: 2026-12-13
+- session: Claude Code desktop (this session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p5-dataset-record
+- repos:
+  - PyAutoReduce: feature/data-reduction-p5-dataset-record
+  - autoreduce_workspace: feature/data-reduction-p5-dataset-record
+- prompt: active/data_reduction_p5_dataset_record.md
+- tier: supervised — merge mode: human /prm

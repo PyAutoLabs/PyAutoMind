@@ -421,7 +421,7 @@ and is the last phase: it closes the epic.
   `reduction.md` generated from `reduction.json`, `autoreduce.report(path)`,
   the pair for frame products, `work/` cleaned up or documented,
   `guides/output_contract.py` rewritten. Prompt
-  `draft/feature/autoreduce/data_reduction_p5_dataset_record.md`. Needs
+  `active/data_reduction_p5_dataset_record.md`; **STARTED 2026-12-13** (PyAutoReduce#115). Needs
   phase 4. Witness: for one ACS and one WFC3/IR reduction a reader of the
   two files alone answers the listed questions, and an older dataset
   regenerates.
@@ -664,3 +664,4 @@ project. Both wait on the human.
 - 2026-12-13: review group B DONE (PyAutoReduce#114): matched-aperture ratio, common-star
   aliasing headline, maturity schema 2 (structured pass evidence). All 15 Astra findings
   resolved. Next: phase 5 (per-dataset record); phases 3 and 6 also open.
+- 2026-12-13: phase 5 STARTED (PyAutoReduce#115).
