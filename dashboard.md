@@ -1661,7 +1661,7 @@ Use the start-dev skill. draft/feature/autoreduce/data_reduction_epic.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_review_group_b_method_changes.md">Astra review group B: star-test method changes that need the human's ruling</a> — autoreduce · medium · human-required · normal</summary>
+<details><summary>📋 <a href="draft/feature/autoreduce/data_reduction_review_group_b_method_changes.md">Astra review group B: star-test method changes that need the human's ruling</a> — autoreduce · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/autoreduce/data_reduction_review_group_b_method_changes.md
