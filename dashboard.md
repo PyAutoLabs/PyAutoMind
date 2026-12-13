@@ -1938,7 +1938,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_a_dataset_audit.md">North-up A: audit shipped real datasets and convert shipped coordinate files</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/745">issue #745</a> — issued 2026-12-13 — workspace-dev</summary>
+<details><summary>📋 <a href="active/north_up_a_dataset_audit.md">North-up A: audit shipped real datasets and convert shipped coordinate files</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/745">issue #745</a> — issued 2026-12-13 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/746">autolens_workspace#746</a></summary>
 
 ```
 Use the start-dev skill. active/north_up_a_dataset_audit.md
