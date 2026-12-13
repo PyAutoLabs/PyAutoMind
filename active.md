@@ -223,6 +223,21 @@
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
 - next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1: draft/feature/autoarray/north_up_typed_writers.md. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.
 
+## north-up-typed-writers
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/742
+- issued: 2026-12-13
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-typed-writers
+- repos:
+  - PyAutoNerves: feature/north-up-typed-writers
+  - PyAutoArray: feature/north-up-typed-writers
+  - PyAutoGalaxy: feature/north-up-typed-writers
+  - PyAutoLens: feature/north-up-typed-writers
+- prompt: active/north_up_typed_writers.md
+- note: plan revised after Astra review (all 9 findings accepted; evidence Science/scratch/north_up_typed_writers_astra_review/). Release order Nerves -> Array -> Galaxy -> Lens with raised floors.
+- tier: supervised — merge mode: human /prm
+
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
 - issued: 2026-12-12
