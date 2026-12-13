@@ -277,7 +277,7 @@
 ## cluster-macs-full-rows
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/558
 - issued: 2026-12-13
-- status: workspace-dev
+- status: awaiting-merge
 - prompt: active/cluster_usability_p3_10_macs_full_rows.md
 - epic: cluster-usability (phase 3.10)
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
@@ -287,7 +287,8 @@
 - coordination: cluster-list-from (autolens_profiling#557) shares autolens_profiling; disjoint files
 - tier: human-required — merge mode: human /prm
 - decision: MACS image-plane headline = full 88-family sum (NaN with reason) plus finite-family sum alongside (human 2026-12-13)
-- next: driver to list_from + NaN fields, then MACS/Pandora/Simple rows under a 30 GB guard
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/559
+- next: PR open 2026-12-13, all lint steps + pytest pass locally. MACS source 24.6 ms (compile 264 s); MACS image fallback 65.2 s/call, headline NaN (11 flagged even on fallback settings), finite 77-family sum -89316.88, peak 39.3 GB; Pandora source 9.76 -> 2.07 ms. Human /prm. Follow-up: draft/feature/autolens/cluster_usability_certified_solve_flags.md
 
 ## data-reduction-p5-dataset-record
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/115
