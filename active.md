@@ -263,3 +263,14 @@
 - tier: human-required — merge mode: human /prm
 - decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
 - next: realign Simple cluster family, then Simple/Pandora laptop runs, MACS source sizing + RAL proposal
+
+## data-reduction-review2-group-b
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/121
+- issued: 2026-12-13
+- session: Claude Code desktop (this session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-review2-group-b
+- repos:
+  - PyAutoReduce: feature/data-reduction-review2-group-b
+- prompt: active/data_reduction_review2_group_b.md
+- tier: supervised — merge mode: human /prm

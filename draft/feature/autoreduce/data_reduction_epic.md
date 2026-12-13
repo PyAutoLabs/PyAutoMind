@@ -676,3 +676,5 @@ project. Both wait on the human.
 - 2026-12-13: review-2 blockers + group A DONE (PyAutoReduce#120, autoreduce_workspace#18). Group B of
   review 2 (5, 12, 13) awaits a ruling. North-up switch: NIRC2 honest WCS must ship before north-up B
   (draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md).
+- 2026-12-13: review-2 group B ruled (5 refuse mixed epochs, 12 refresh note, 13 path/revision checks);
+  started (PyAutoReduce#121).
