@@ -236,7 +236,8 @@
   - PyAutoLens: feature/north-up-typed-writers
 - prompt: active/north_up_typed_writers.md
 - library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/227, https://github.com/PyAutoLabs/PyAutoArray/pull/743, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848, https://github.com/PyAutoLabs/PyAutoLens/pull/923
-- next: human /prm (library-first order Nerves -> Array -> Galaxy -> Lens); no workspace migration expected; floors carry TODO(release); follow-up draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md
+- smoke: 8/8 workspaces PASS 2026-12-13 (autogalaxy/autolens re-run serially after a parallel env-build race)
+- next: human /prm (library-first order Nerves -> Array -> Galaxy -> Lens); no workspace impact; floors carry TODO(release); follow-up draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md
 - note: plan revised after Astra review (all 9 findings accepted; evidence Science/scratch/north_up_typed_writers_astra_review/). Release order Nerves -> Array -> Galaxy -> Lens with raised floors.
 - tier: supervised — merge mode: human /prm
 
