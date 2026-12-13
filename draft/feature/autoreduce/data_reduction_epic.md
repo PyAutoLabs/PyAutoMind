@@ -678,3 +678,5 @@ project. Both wait on the human.
   (draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md).
 - 2026-12-13: review-2 group B ruled (5 refuse mixed epochs, 12 refresh note, 13 path/revision checks);
   started (PyAutoReduce#121).
+- 2026-12-13: review-2 group B DONE (PyAutoReduce#122). Both Astra reviews fully addressed. Next: 6b-6e,
+  phase 3; NIRC2 honest WCS before north-up B. Open ruling: F160W exposures bar-1 criterion vs 6a.

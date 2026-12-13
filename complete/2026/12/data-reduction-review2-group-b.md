@@ -1,3 +1,23 @@
+Group B of the second Astra review of the data-reduction epic, ruled by the human on 2026-12-13:
+"5. refuse for now, 12. refresh it, 13. path revision checks only".
+
+- 5: the ACS library-PSF route picks SM3/SM4 per exposure; undated exposures and mixed-epoch stacks are
+  refused before any download or drizzle (split by epoch or use psf_backend="epsf").
+- 12: stale ACS F814W mosaic (stars, lensing) and F160W exposures (stars) notes and decision-page bullets
+  refreshed after 6a; statuses, dates, evidence unchanged.
+- 13: a passed bar's reproduction.script must be a relative scripts/...py path and pyautoreduce_revision
+  a 40-hex SHA; no repository lookups.
+
+610 tests pass; workspace maturity drift check rc 0. Open for the human: the F160W exposures page's
+"what would move it" criterion (phase 4 star test with library code) is roughly met by 6a.
+
+Both Astra reviews of the epic are now fully addressed.
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/121
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/122
+
+## Original prompt
+
 # Data reduction: second Astra review, group B (findings 5, 12, 13)
 
 Type: feature
