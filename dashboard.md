@@ -1881,7 +1881,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_review_group_b_method_changes.md">Astra review group B: star-test method changes that need the human's ruling</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/113">issue #113</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_review_group_b_method_changes.md">Astra review group B: star-test method changes that need the human's ruling</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/113">issue #113</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/114">PyAutoReduce#114</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_review_group_b_method_changes.md
