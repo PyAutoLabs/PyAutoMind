@@ -250,7 +250,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/111
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev
+- status: awaiting-merge (library first)
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/112
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/15
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-review-fixes
 - repos:
   - PyAutoReduce: feature/data-reduction-review-fixes
