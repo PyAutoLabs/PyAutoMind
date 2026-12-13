@@ -1873,7 +1873,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p5_dataset_record.md">Data reduction phase 5: the per-dataset record (reduction.png and reduction.md)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/115">issue #115</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p5_dataset_record.md">Data reduction phase 5: the per-dataset record (reduction.png and reduction.md)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/115">issue #115</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/116">PyAutoReduce#116</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/16">autoreduce_workspace#16</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p5_dataset_record.md
