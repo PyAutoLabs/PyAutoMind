@@ -11,13 +11,13 @@ Consequence: judge
 
 ## Why
 
-The `CertifiedPointSolver` flags a solve when a final cell stays unresolved, and the image-plane likelihood then returns NaN. Host-side searches (Nautilus, emcee, dynesty) re-score a flagged sample once through `AnalysisPoint.fallback_analysis` (twice the slots, a quarter of the stop scale) and resample what is still flagged; device-loop searches resample directly. At MACS J0416's published model, 11 of 88 families are flagged at the default settings (12.3, 12.6, 14.1, 14.2, 16.1, 16.2, 19.1, 19.2, 19.3, 23, 110; every cause "N unresolved final cell(s)", every family predicting more images than observed) and 3 stay flagged after `fallback()` (16.1, 16.2, 23). Evidence: `autolens_profiling/results/cluster/image_plane/macs_j0416/.../experiments/family_scaling/solve_status.json` (3.7, autolens_profiling#556).
+The `CertifiedPointSolver` flags a solve when a final cell stays unresolved, and the image-plane likelihood then returns NaN. Host-side searches (Nautilus, emcee, dynesty) re-score a flagged sample once through `AnalysisPoint.fallback_analysis` (twice the slots, a quarter of the stop scale) and resample what is still flagged; device-loop searches resample directly. At MACS J0416's published model, 11 of 88 families are flagged **even with the fallback settings as the primary solver** (stop scale 0.0025″, slot rule R7B): 12.3, 12.6, 14.1, 14.2, 16.1, 16.2, 19.1, 19.2, 19.3, 23, 110; every cause "N unresolved final cell(s)", every family predicting more images than observed. Only a second, finer fallback (stop scale ÷ 16 of the default) certifies 8 of them, leaving 16.1, 16.2 and 23. A real fit never reaches that second step: `AnalysisPoint.fallback_analysis` returns `None` once the solver is already a fallback (R7B), and the default solver's fallback is these settings. So at the published model all 11 families would be NaN in a fit. Evidence: 3.7 `experiments/family_scaling/solve_status.json` and the 3.10 row `results/cluster/image_plane/macs_j0416/jax_cpu_na_fp64/local_laptop/certified_fallback/runtime.json` (`configuration.certified_solve_status`; autolens_profiling#558). (Corrected 2026-12-13: an earlier reading said the fit's fallback rescues 8.)
 
 The likely consequences at cluster scale have not been measured:
 
 1. **Posterior truncation.** Resampling treats a flagged model as impossible. Failures concentrate where a source sits near a caustic, so a whole region is cut out, not random points: the published best model itself would be rejected.
 2. **Fallback cost.** A factor graph cannot say which family flagged, so one flag re-scores all 88 families on the fallback solver, which may undo much of the 3.8 shared-tracing gain.
-3. **Memory.** The fallback is a second compiled copy of the whole graph's likelihood (the image plane alone peaked at 17.6 GB in 3.8).
+3. **Memory.** The fallback is a second compiled copy of the whole graph's likelihood. The 3.10 MACS image-plane row (fallback settings, vmap batch 3) peaked at 39.3 GB in-process on the 39 GB laptop; one call takes ~65 s on the laptop CPU.
 
 ## Phase A: measure (do first)
 
