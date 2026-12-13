@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-13T13:36:55Z",
+  "updated": "2026-12-13T13:38:44Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/744",
       "prompt": "Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Fix the Astra review findings on data-reduction phases 0-4\u2026 \u2014 awaiting-merge (library first)",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/112",
+      "prompt": "Use the start-dev skill. active/data_reduction_review_fixes_p0_p4.md"
     },
     {
       "severity": "yellow",
@@ -121,12 +127,6 @@
       "text": "pick: autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/docs/autolens_assistant/ai_options_page_autolens_leg.md",
       "prompt": "Use the start-dev skill. draft/docs/autolens_assistant/ai_options_page_autolens_leg.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
-      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
     }
   ]
 }

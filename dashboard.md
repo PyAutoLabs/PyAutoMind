@@ -1847,7 +1847,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_review_fixes_p0_p4.md">Fix the Astra review findings on data-reduction phases 0-4…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/111">issue #111</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_review_fixes_p0_p4.md">Fix the Astra review findings on data-reduction phases 0-4…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/111">issue #111</a> — issued 2026-12-13 — awaiting-merge (library first) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/112">PyAutoReduce#112</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/15">autoreduce_workspace#15</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_review_fixes_p0_p4.md
