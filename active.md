@@ -276,7 +276,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/117
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/118
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/17
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6a-stdpsf-backend
 - repos:
   - PyAutoReduce: feature/data-reduction-p6a-stdpsf-backend
