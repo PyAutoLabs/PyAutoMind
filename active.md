@@ -233,6 +233,7 @@
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
 - release-gate: draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md must land before the PyAutoArray PR merges
+- resume (2026-12-13 night): library work done and pushed as WIP commits on feature/north-up-b-default-switch (Nerves c7a2d16, Array 2e000492, Galaxy 30f0542c, Lens 77a7baeeb); Astra review FINDINGS fixed (5 of 6), full suites green; NO PRs yet. Next: add PyAutoCTI (human approved 2026-12-13): pass orientation="native" in autocti/charge_injection/imaging/imaging.py:245/259/274 (worktree slot is a symlink to canonical; replace with a real worktree on the same branch), run test_autocti, then Heart gate and open 5 PRs. Merge gates: CTI PR + NIRC2 bug before the Array PR merges. Review: Science/scratch/north_up_b_astra_review/
 - tier: supervised — merge mode: human /prm
 
 ## dr1-campaign-sed-status-root
