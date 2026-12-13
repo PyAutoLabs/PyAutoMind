@@ -1855,7 +1855,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p5_inference_tiers.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/84">issue #84</a> — issued 2026-12-13 — workspace-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_p5_inference_tiers.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/84">issue #84</a> — issued 2026-12-13 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
