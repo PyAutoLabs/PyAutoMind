@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 29 |
+| [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 335 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1749,6 +1749,19 @@ Use the start-dev skill. draft/feature/autofit/certified_solver_batched_guard_c2
 </details>
 
 <details>
+<summary><b>active/north_up_imaging_staged.md (piece A; human ruling 2026-12-13: one convention)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/north_up_a_dataset_audit.md">North-up A: audit shipped real datasets and convert shipped coordinate files</a> — autolens_workspace · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/north_up_a_dataset_audit.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>autonomous-orchestrators (programme M3.4 companion)</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/feature/pyautobrain/questions_inbox_bulk_answering.md">Questions inbox: parked questions wait in one list the human works through…</a> — pyautobrain · medium · supervised · high</summary>
@@ -2069,7 +2082,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
+Lanes: any 255 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
