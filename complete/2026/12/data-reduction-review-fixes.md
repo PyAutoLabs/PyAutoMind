@@ -1,3 +1,35 @@
+Fixes for an independent Astra review (gpt-6.3-astra, 2026-12-13) of data-reduction phases 0-4,
+groups A and C on the human's ruling ("Fix A and C first").
+
+Library (PyAutoReduce#112):
+- 1 (blocker): shared JWST-safe exposure identity in validation; duplicates are rejected.
+- 4: native-frame star selection on up-the-ramp detectors uses DQ saturation.
+- 7: Gaia caches must cover the footprint and carry DR3 ra/dec.
+- 8: Gaia queries are bounded on a daemon thread.
+- 11: star fits always exclude saturated and unusable DQ pixels.
+- 12: `chi2_nu` is over the fit region (`core_chi2` kept separately).
+- 13: positions are averaged in the tangent plane.
+- 14: the NIRC2 xfail now asserts only the final contract.
+- 15: the F160W evidence links point at the Cortex ledger.
+
+Workspace (autoreduce_workspace#15):
+- 2 (blocker): the Keck tutorial loads detector-native unless the product conforms.
+- 3: ACS and NIRCam frame products load native.
+- 10: maturity surfaces are built from a fixed inventory, with deletion and duplicate checks.
+
+Library tests went from 479 to 501 passed; every new test fails on the old code.
+
+Not done: carrying confirmed star identities through the exposure WCS (finding 4's second
+suggestion). The edited tutorials compile but were not run end to end. Group B (findings 5,
+6, 9) awaits the human's ruling. Review and triage:
+Science/scratch/data_reduction_astra_review_p0_p4/.
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/111
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/112
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/15
+
+## Original prompt
+
 # Fix the Astra review findings on data-reduction phases 0-4 (groups A and C)
 
 Type: bug
