@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2672 records across 12 buckets.
+2673 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -204,6 +204,7 @@ markers; everything below GENERATED is rebuilt.
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [north-up-import](2026/12/north-up-import.md)
+- [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
