@@ -7,13 +7,13 @@ Repos:
 Themes:
 - reduce
 Difficulty: medium
-Autonomy: human-required
+Autonomy: supervised
 Priority: normal
-Status: awaiting-ruling
+Status: formalised
 Consequence: judge
 Witness: each of findings 5, 6 and 9 is ruled by the human, and the ruled change ships with a test; until then no maturity row is promoted on star-test evidence.
 Review-minutes: 15
-Unattended: needs-ruling
+Unattended: ready
 Lane: any
 Epic: data-reduction
 Filed: 2026-12-13
@@ -36,3 +36,14 @@ numbers mean, so they wait for the human. Review and triage:
   Proposed: require structured reproduction evidence for `passed` (workspace script, library
   revision, result reference) and check that the decision page agrees with the verdict. The
   human still decides.
+
+## Rulings (the human, 2026-12-13, each as proposed)
+
+- 5: matched apertures. Keep the historical T7 number for equal-scale project controls; the
+  pipeline's headline ratio compares residuals over the same angular aperture, normalised by
+  pixel area.
+- 6: common stars. The headline is computed on the stars fitted on both sides, with exposures
+  aggregated per star first; the pooled number stays alongside for project reproduction.
+- 9: structured evidence. A `passed` bar requires a `reproduction:` block (workspace script,
+  PyAutoReduce revision, result reference), and the validator checks that the decision page
+  states the same verdict. The human still decides.
