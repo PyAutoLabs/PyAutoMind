@@ -5,6 +5,8 @@ epic: cluster-usability
 phase: 3.9
 ---
 
+Issued: 2026-12-13
+
 # Cluster usability 3.9: build the cluster tutorial's analyses with `AnalysisPoint.list_from`
 
 After PyAutoLens#922 (3.8) merges and is released (or pinned), switch `autolens_workspace/scripts/cluster/start_here.py` (analysis list around lines 444–458) and any other cluster scripts that build one `AnalysisPoint` per family to `al.AnalysisPoint.list_from(dataset_list=..., solver=..., fit_positions_cls=...)`. The factor graph, results and visualization stay per family.
