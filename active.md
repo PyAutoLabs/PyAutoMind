@@ -275,11 +275,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev (wave 4a PR open, awaiting /prm; wave 4b star tests next, stacked on 4a)
+- status: awaiting-merge (4a #109 then 4b #110, stacked; merge in that order)
 - library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/109
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/110
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p4-star-tests
 - repos:
-  - PyAutoReduce: feature/data-reduction-p4-star-tests
+  - PyAutoReduce: feature/data-reduction-p4-star-tests, feature/data-reduction-p4b-star-tests
 - prompt: active/data_reduction_p4_star_tests.md
 - folds: route-a-star-selection-wfc3-ir (PyAutoReduce#97)
 - tier: supervised — merge mode: human /prm
