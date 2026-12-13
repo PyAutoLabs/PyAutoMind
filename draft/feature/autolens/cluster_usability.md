@@ -128,3 +128,12 @@ The author chose fix 1 of the 4b draft. [PyAutoGalaxy #843](https://github.com/P
 One `subplot_tracer` now computes 2 Hessians instead of 11. Simple's figure went from 245 s to 44 s and Pandora's from 2183 s to 264 s, and every array, curve, caustic and PNG is bit-identical (671 checks on Pandora). The cluster simulator went from 232 s to 71 s with byte-identical outputs.
 
 The cold Pandora tutorial fit now finishes in 1351 s, within the 30-minute cap. Part of that gain is a faster JAX compile, 162 s against 324 s in 4a, which 4b does not touch. The closing result figures still did not finish within the cap; seven are extrapolated at about 28 min, against 3.5 h before. Evidence: `Science/scratch/cluster_usability_timing/p4b/`. Phase 4c (`complete/2026/12/cluster-script-timings.md`, merged 2026-12-11) moved the run times into autolens_profiling and Pulse; on RAL CPU the cached tutorial fit takes 1005 s and the result figures are still capped, with 75 `LensCalc.hessian_from` calls costing 1191 s.
+
+### 2026-12-13 — item 5, first cut: autolens_inference#85
+
+- Simple converges in both planes on the laptop and recovers the truth (source ~2 min, image ~5 min per seed).
+- Pandora source plane does not converge: seeds disagree and parameters sit on x5 prior-box edges; `main_0` loses its mass to the members. Unverified reading: the 11-parameter cell (fixed host mass, fixed member scalings) is too rigid for Abell 2744. Next for Pandora is a model decision (free host mass?), then a re-run.
+- Pandora image plane is not laptop-sized (9,050 calls in 90 min, far from converged). First flag rate in a real fit: 19% of calls flagged, the fallback rescued 63% of those, 7% of all calls resampled. Feeds `cluster_usability_certified_solve_flags` phase A.
+- New item: Pandora post-fit visuals take ~30 min per run against 4-8 min of sampling.
+- MACS J0416 is still refused by the inference family; porting it and sizing its source plane is a follow-up.
+

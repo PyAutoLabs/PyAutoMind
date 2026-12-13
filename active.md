@@ -268,7 +268,8 @@
 ## cluster-inference-tiers
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13
-- status: workspace-dev
+- status: awaiting-merge
+- pr: https://github.com/PyAutoLabs/autolens_inference/pull/85
 - prompt: active/cluster_usability_p5_inference_tiers.md
 - epic: cluster-usability (item 5, inference)
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
@@ -278,7 +279,8 @@
 - coordination: shares autolens_inference with nautilus-ring-latent-placement, multi-galaxy-hard-pixelized, source-label-switching and fixed-stage-problems-2b (human 2026-12-13); cluster files only
 - tier: human-required — merge mode: human /prm
 - decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
-- next: realign Simple cluster family, then Simple/Pandora laptop runs, MACS source sizing + RAL proposal
+- decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
+- next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
 ## data-reduction-review2-group-b
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/121
