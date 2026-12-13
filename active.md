@@ -219,11 +219,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/849
 - issued: 2026-12-13
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/adapt-cache-zoom-miss
 - repos:
   - PyAutoGalaxy: feature/adapt-cache-zoom-miss
 - prompt: active/adapt_image_cache_always_misses_when_fits.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850
+- next: human /prm; no workspace impact (internal cache)
 - tier: supervised — merge mode: human /prm
 
 ## north-up-p2a-fit-identifier
