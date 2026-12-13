@@ -284,7 +284,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/121
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/122
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-review2-group-b
 - repos:
   - PyAutoReduce: feature/data-reduction-review2-group-b
