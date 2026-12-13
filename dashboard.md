@@ -13,7 +13,7 @@
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 1 |
 
@@ -1571,7 +1571,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 17 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 18 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; eleven phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8, 9b) plus 6d (lens-centring) and 9a (release…</summary>
 
@@ -1717,6 +1717,14 @@ Use the start-dev skill. draft/research/autoreduce/f814w_exposures_research_wave
 
 </details>
 
+<details><summary>📋 <a href="draft/research/autoreduce/recheck_slacs1430_f814w_psf_after_star_identity.md">Re-check the slacs1430 F814W "broad, focus-like PSF" reading against the corrected star…</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce/recheck_slacs1430_f814w_psf_after_star_identity.md
+```
+
+</details>
+
 </details>
 
 <details>
@@ -1818,7 +1826,7 @@ Use the start-dev skill. active/cluster_usability_p3_9_workspace_list_from.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p4_star_tests.md">Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/108">issue #108</a> — issued 2026-12-13 — library-dev (wave 4a: star identity, folds PyAutoReduce#97)</summary>
+<details><summary>📋 <a href="active/data_reduction_p4_star_tests.md">Data reduction phase 4: star tests in PyAutoReduce (the bar-1 measurements)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/108">issue #108</a> — issued 2026-12-13 — library-dev (wave 4a PR open, awaiting /prm; wave 4b star tests next, stacked on 4a) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/109">PyAutoReduce#109</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p4_star_tests.md
@@ -2069,7 +2077,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 28 · ral 28 · wsl-data 25 · gpu 1
+Lanes: any 254 · local-dev 28 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>
