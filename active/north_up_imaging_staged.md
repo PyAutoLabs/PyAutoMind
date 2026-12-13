@@ -66,9 +66,11 @@ unblocked, #848 merged).
 ### Phase 2: frame in results, identifiers and aggregator (PyAutoFit, PyAutoGalaxy, PyAutoLens)
 Split 2026-12-13 into four prompts (human approved; no workspace edits in 2a-2c):
 2a SHIPPED 2026-12-13 `complete/2026/12/north-up-p2a-fit-identifier.md` (PyAutoFit#1857) ->
-2b `draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md` (Array/Galaxy/Lens, needs 2a);
+2b `active/north_up_p2b_dataset_frame_and_aggregator.md` (PyAutoGalaxy#851, in dev; Fit/Array/Galaxy/Lens);
 2c `draft/feature/autogalaxy/north_up_p2c_interferometer_checkpoint_layout.md` (Galaxy/Array, independent);
-2d `draft/feature/autoarray/north_up_p2d_should_simulate_positive_marker.md` (Array; marker-migration ruling open).
+2d `draft/feature/autoarray/north_up_p2d_should_simulate_positive_marker.md` (Array; marker-migration ruling open);
+2e `draft/feature/autogalaxy/north_up_p2e_chaining_frame_check.md` (chaining without adapt images; deferred from 2b ruling R2).
+2b rulings: joint graphs mixing tagged/untagged refused in stage 1; `PYFRAME` honoured only by the aggregator for now.
 Rulings: bare `af.Model.from_json` across frames unchecked (phase 3 helper is the route); no identifier_version bump.
 - Add the frame to the result metadata and the fit identifier, so a resume, a SLaM chain or a `model.json` prior
   across frames raises an error (finding 9).

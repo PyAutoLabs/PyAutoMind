@@ -219,6 +219,20 @@
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
 - next: stage 1 phase 1 SHIPPED 2026-12-12 (complete/2026/12/north-up-import.md; Nerves#226, Array#740). Remainder of phase 1 (typed writers) SHIPPED 2026-12-13 (complete/2026/12/north-up-typed-writers.md; Nerves#227, Array#743, Galaxy#848, Lens#923); phase 1 complete. Follow-up bug fixed (Galaxy#850, complete/2026/12/adapt-cache-zoom-miss.md); phase 2 split 2a-2d, 2a SHIPPED (Fit#1857, complete/2026/12/north-up-p2a-fit-identifier.md); next 2b/2c. NEXT: phase 2 (frame in results, identifiers, aggregator; PyAutoFit/Galaxy/Lens). Human 2026-12-12: release now, not after all of stage 1.
 
+## north-up-p2b-dataset-frame
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/851
+- issued: 2026-12-13
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-p2b-dataset-frame
+- repos:
+  - PyAutoFit: feature/north-up-p2b-dataset-frame
+  - PyAutoArray: feature/north-up-p2b-dataset-frame
+  - PyAutoGalaxy: feature/north-up-p2b-dataset-frame
+  - PyAutoLens: feature/north-up-p2b-dataset-frame
+- prompt: active/north_up_p2b_dataset_frame_and_aggregator.md
+- tier: supervised — merge mode: human /prm
+
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
 - issued: 2026-12-12

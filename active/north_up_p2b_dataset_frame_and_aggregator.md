@@ -14,6 +14,8 @@ Consequence: judge
 Lane: any
 Epic: active/north_up_imaging_staged.md (stage 1, phase 2, piece 2b of 2a-2d)
 Filed: 2026-12-13
+Issued: 2026-12-13
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/851
 Witness: an imaging fit on a north-up-loaded dataset gets a distinct identifier and records its frame; resuming it with the same data loaded `orientation="native"` raises; a fit on default-loaded data keeps today's identifier; an aggregator-rebuilt dataset carries the recorded frame and refits to the same identifier.
 
 Needs 2a (`Analysis.identifier_tag`, recorded tag and resume check) merged. Survey 2026-12-13:
@@ -24,3 +26,5 @@ Needs 2a (`Analysis.identifier_tag`, recorded tag and resume check) merged. Surv
 
 From 2a (PyAutoFit#1857), open for 2b: an output with no `analysis_tag` record (untagged or pre-2a) resumed by a tagged analysis is not refused; `pre_fit_output` then writes the record, so the folder holds a mixed fit labelled tagged. Only reachable with a custom `identifier=` or `is_identifier_in_paths=False`. Decide whether 2b warns or refuses when such a folder already holds samples.
 Pre-existing (not 2a): a fit with a custom `identifier=` string fails in `save_all` (`'str' object has no attribute 'description'`, `save_identifier` expects an `Identifier`).
+
+Approved plan 2026-12-13 (on the issue). Rulings: R1 joint graphs mixing tagged and untagged analyses refused in stage 1; R2 chaining without adapt images deferred to 2e (`draft/feature/autogalaxy/north_up_p2e_chaining_frame_check.md`); R3 `PYFRAME` honoured only by the aggregator for now.
