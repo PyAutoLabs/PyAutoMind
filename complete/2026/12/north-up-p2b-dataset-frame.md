@@ -1,3 +1,20 @@
+North-up imaging stage 1, phase 2, piece 2b (PyAutoLabs/PyAutoGalaxy#851). The dataset's sky frame feeds PyAutoFit's opt-in analysis tag (2a): imaging and ellipse fits on north-up-loaded data get `sky_frame=north_up`, distinct identifiers, and a resume with native-loaded data raises `AnalysisTagMismatch`. Masks and datasets carry `sky_frame`; adapt images must match the dataset frame; `dataset.fits`, `adapt_images.fits` and the adapt cache carry `PYFRAME`; the aggregator restores frames and checks rebuilt datasets and adapt images (per child) against the recorded tag. PyAutoFit also refuses a tagged resume of an untagged folder holding a fit, persists custom `identifier=` strings literally (`.custom_identifier`) and refuses a scrape that would reuse another fit's database row.
+
+Default-loaded data is unchanged: frame "unknown", no tag, identifiers pinned from main (Galaxy `8426725b660c7698a25720dd0bab64d6`, Lens `379bbc458ed97d4a33ec47e5e92f4faa`), default mask dicts and resizes as on main.
+
+Rulings (human, 2026-12-13): joint graphs mixing tagged and untagged analyses refused in stage 1; chaining via `result.instance` without adapt images deferred to 2e (`draft/feature/autogalaxy/north_up_p2e_chaining_frame_check.md`); `PYFRAME` honoured only by the aggregator.
+
+Review: two Astra rounds (9 + 7 findings), all fixed; left by design — the scraper does not check generated child rows against an existing custom row (main re-creates child rows on rescrape), and a database-store north-up retry leaves a stale directory `dataset.fits` (that store reads its own row). Known gap: about 47 derived-mask constructions (blurring, padded convolver) still drop the frame; nothing reads it from them yet.
+
+Tests: Fit 4591, Array 2859, Galaxy 2898, Lens 1351 passed.
+
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1858
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/744
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/924
+
+## Original prompt
+
 # North-up phase 2b: dataset sky frame feeds the fit identifier; aggregator restores the recorded frame (Array, Galaxy, Lens)
 
 Type: feature
