@@ -1,3 +1,26 @@
+Slice 6a of data-reduction phase 6: the STScI library PSF as `psf_backend="stdpsf"`.
+
+Anderson's STDPSF grids (and the focus-diverse STDPBF for ACS, focus fitted per exposure on the
+build-half stars) evaluated at the target in each exposure, rendered into blank copies and drizzled
+with the science run's settings. Library files are cached with checksums; offline with no copy is a
+clear stop. Human ruling 2026-12-13: stdpsf is the default for ACS/WFC, WFC3/IR and WFC3/UVIS
+(decision page `docs/maturity/psf_default_hst.md`); route A stays available, JWST/Keck unchanged.
+
+Witness: the F160W kernel equals the project's; F814W held-out bright-half chi2 5.22 / 14.01 / 7.97
+against the project's 5.05 / 14.07 / 8.14; in the pipeline it beats route A on every star test
+(exposure core RMS 0.6-1.2% against 25-40%). 558 tests pass. The workspace fix caught a KeyError
+the new default would have caused in the ACS start_here / step_by_step scripts.
+
+Open: Gaia was down during the witness and the real download was only HEAD-checked; rerun filed as
+`draft/research/autoreduce/rerun_p6a_witness_gaia_online_real_download.md`. UVIS included by ruling,
+not witnessed. Per-frame products still use the field-star PSF.
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/117
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/118
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/17
+
+## Original prompt
+
 # Data reduction phase 6a: the STScI library PSF as a psf_backend
 
 Type: feature

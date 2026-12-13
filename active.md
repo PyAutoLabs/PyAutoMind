@@ -272,20 +272,6 @@
 - release-gate: PyAutoLens
 - next: PRs open 2026-12-13; all four scripts pass in test mode. Pandora cold laptop: first batch (compile) 256.4 -> 44.2 s, whole script 1749 -> 1779 s (host slower in after run). #744/#144 merge after a PyAutoLens release with #922; #557 can merge any time. Human /prm.
 
-## data-reduction-p6a-stdpsf-backend
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/117
-- issued: 2026-12-13
-- session: Claude Code desktop (this session)
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/118
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/17
-- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6a-stdpsf-backend
-- repos:
-  - PyAutoReduce: feature/data-reduction-p6a-stdpsf-backend
-  - autoreduce_workspace: feature/data-reduction-p6a-stdpsf-backend
-- prompt: active/data_reduction_p6a_stdpsf_backend.md
-- tier: supervised — merge mode: human /prm
-
 ## cluster-inference-tiers
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13
