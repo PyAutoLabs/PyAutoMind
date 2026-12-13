@@ -233,3 +233,15 @@
   - euclid_strong_lens_modeling_pipeline: feature/dr1-campaign-sed-status-root
 - prompt: active/dr1_campaign_sed_status_root.md
 - tier: glance — worker stops at PR-open
+
+## data-reduction-p2-maturity-record
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/106
+- issued: 2026-12-13
+- session: Claude Code desktop (this session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p2-maturity-record
+- repos:
+  - PyAutoReduce: feature/data-reduction-p2-maturity-record
+  - autoreduce_workspace: feature/data-reduction-p2-maturity-record
+- prompt: active/data_reduction_p2_maturity_record.md
+- tier: supervised — merge mode: human /prm
