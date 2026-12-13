@@ -668,3 +668,4 @@ project. Both wait on the human.
 - 2026-12-13: phase 5 DONE (PyAutoReduce#116, autoreduce_workspace#16): reduction.png + reduction.md
   per dataset, autoreduce.report, weight.fits product, work/ removed by default. Open: IR held-out
   bright-half chi2 43 (undersampling) for phase 6/7. Next: phases 3 and 6.
+- 2026-12-13: phase 6 slice 6a STARTED (PyAutoReduce#117; `active/data_reduction_p6a_stdpsf_backend.md`).
