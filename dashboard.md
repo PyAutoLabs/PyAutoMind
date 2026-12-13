@@ -1841,7 +1841,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adapt_image_cache_always_misses_when_fits.md">Adapt-image cache always misses when fits_are_zoomed is true</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/849">issue #849</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/adapt_image_cache_always_misses_when_fits.md">Adapt-image cache always misses when fits_are_zoomed is true</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/849">issue #849</a> — issued 2026-12-13 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850">PyAutoGalaxy#850</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/adapt_image_cache_always_misses_when_fits.md
@@ -3981,6 +3981,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `active/adapt_image_cache_always_misses_when_fits.md`
 - [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
 
 **PyAutoLens**
