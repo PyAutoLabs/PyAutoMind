@@ -1,6 +1,6 @@
-# North-up phase 2d: should_simulate deletes only datasets positively marked as simulations (PyAutoArray)
+# `should_simulate` can delete dataset folders that are not marked as simulations
 
-Type: feature
+Type: bug
 Target: autoarray
 Repos:
 - PyAutoArray
@@ -10,7 +10,7 @@ Priority: normal
 Status: draft
 Consequence: judge
 Lane: any
-Epic: active/north_up_imaging_staged.md (stage 1, phase 2, piece 2d of 2a-2d)
+Origin: split out of the north-up imaging epic 2026-12-13 (was piece 2d); not part of that epic any more
 Filed: 2026-12-13
 Witness: a dataset directory with no simulation marker is never deleted (clear "cannot verify, delete manually" message instead); a marked stale simulation is regenerated; PYROWS and frame cards never feed the predicate.
 

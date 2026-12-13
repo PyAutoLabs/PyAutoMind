@@ -217,7 +217,7 @@
 - prompt: active/north_up_imaging_staged.md
 - repos:
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
-- next: phase 1 complete; phase 2: 2a and 2b shipped 2026-12-13 (pending release); next 2c (interferometer checkpoint layout) or 2e (chaining check); 2d needs the marker-migration ruling
+- next: human ruling 2026-12-13: one convention, descoped; phase 1, 2a, 2b shipped (pending release); next A (dataset audit + coordinate-file conversion), then B (switch the default)
 
 ## dr1-campaign-sed-status-root
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
