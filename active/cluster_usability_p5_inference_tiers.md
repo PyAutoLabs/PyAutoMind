@@ -6,6 +6,7 @@ phase: 5
 ---
 
 Filed: 2026-12-13
+Issued: 2026-12-13
 Consequence: judge
 
 # Cluster usability 5: cluster inference on the three tiers (source plane first; image plane where it solves)

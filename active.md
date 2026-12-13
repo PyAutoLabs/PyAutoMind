@@ -46,6 +46,7 @@
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): feature/nautilus-ring-latent-placement has no diff from main (last commit 2026-11-25), so the file sets cannot collide
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm
+- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
 
 ## intake-memory-workspace-root
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/723
@@ -89,6 +90,7 @@
 - tier: judge — merge mode: human /prm
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
+- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
@@ -135,6 +137,7 @@
 - coordination: autolens_inference shared with multi-galaxy-hard-pixelized and nautilus-ring-latent-placement by human override 2026-12-09 (was queued in planned.md); pixelized also rewrites build_model_realistic, second to merge rebases
 - conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
 - tier: judge — merge mode: human /prm (effective level supervised)
+- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
 
 ## fixed-stage-problems-2b
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
@@ -161,6 +164,7 @@
   - red-reasons: PyAutoFit unit test test_fit_status.py::test_sigusr1_then_sigterm_in_a_fitting_process failing on main after PyAutoFit#1842 (parent-reported); local snapshot: PyAutoFit 13 / PyAutoArray 5 / PyAutoGalaxy 4 / PyAutoLens 2 commits behind origin, euclid pipeline open PR 8d, release validation incomplete, push credential check stale
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
+- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
 
 ## interferometer-adapt-candidates
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/731
@@ -256,3 +260,18 @@
   - autoreduce_workspace: feature/data-reduction-p6a-stdpsf-backend
 - prompt: active/data_reduction_p6a_stdpsf_backend.md
 - tier: supervised — merge mode: human /prm
+
+## cluster-inference-tiers
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
+- issued: 2026-12-13
+- status: workspace-dev
+- prompt: active/cluster_usability_p5_inference_tiers.md
+- epic: cluster-usability (item 5, inference)
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- worktree: ~/Code/PyAutoLabs-wt/cluster-inference-tiers
+- repos:
+  - autolens_inference: feature/cluster-inference-tiers
+- coordination: shares autolens_inference with nautilus-ring-latent-placement, multi-galaxy-hard-pixelized, source-label-switching and fixed-stage-problems-2b (human 2026-12-13); cluster files only
+- tier: human-required — merge mode: human /prm
+- decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
+- next: realign Simple cluster family, then Simple/Pandora laptop runs, MACS source sizing + RAL proposal
