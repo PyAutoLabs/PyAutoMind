@@ -268,7 +268,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108
 - issued: 2026-12-13
 - session: Claude Code desktop (this session)
-- status: library-dev (wave 4a: star identity, folds PyAutoReduce#97)
+- status: library-dev (wave 4a PR open, awaiting /prm; wave 4b star tests next, stacked on 4a)
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/109
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p4-star-tests
 - repos:
   - PyAutoReduce: feature/data-reduction-p4-star-tests
