@@ -1969,7 +1969,7 @@ Use the start-dev skill. active/north_up_imaging_staged.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_p2b_dataset_frame_and_aggregator.md">North-up phase 2b: dataset sky frame feeds the fit identifier; aggregator restores…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/851">issue #851</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/north_up_p2b_dataset_frame_and_aggregator.md">North-up phase 2b: dataset sky frame feeds the fit identifier; aggregator restores…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/851">issue #851</a> — issued 2026-12-13 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1858">PyAutoFit#1858</a>, <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/744">PyAutoArray#744</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852">PyAutoGalaxy#852</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/924">PyAutoLens#924</a> — ⏳ pending release: PyAutoFit — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/north_up_p2b_dataset_frame_and_aggregator.md
@@ -3961,19 +3961,23 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#744](https://github.com/PyAutoLabs/PyAutoArray/pull/744) — `active/north_up_p2b_dataset_frame_and_aggregator.md`
 - [PyAutoArray#743](https://github.com/PyAutoLabs/PyAutoArray/pull/743) — `complete/2026/12/north-up-typed-writers.md`
 
 **PyAutoFit**
 
+- [PyAutoFit#1858](https://github.com/PyAutoLabs/PyAutoFit/pull/1858) — `active/north_up_p2b_dataset_frame_and_aggregator.md`
 - [PyAutoFit#1857](https://github.com/PyAutoLabs/PyAutoFit/pull/1857) — `complete/2026/12/north-up-p2a-fit-identifier.md`
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `active/north_up_p2b_dataset_frame_and_aggregator.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
 
 **PyAutoLens**
 
+- [PyAutoLens#924](https://github.com/PyAutoLabs/PyAutoLens/pull/924) — `active/north_up_p2b_dataset_frame_and_aggregator.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#923](https://github.com/PyAutoLabs/PyAutoLens/pull/923) — `complete/2026/12/north-up-typed-writers.md`
 - ⏸ waiting: [---](active/cluster_usability_p3_9_workspace_list_from.md)
