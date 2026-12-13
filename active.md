@@ -233,11 +233,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1856
 - issued: 2026-12-13
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-p2a-fit-identifier
 - repos:
   - PyAutoFit: feature/north-up-p2a-fit-identifier
 - prompt: active/north_up_p2a_frame_in_fit_identifier.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1857
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1857
+- next: human /prm; no workspace impact; unblocks 2b
 - tier: supervised — merge mode: human /prm
 
 ## dr1-campaign-sed-status-root

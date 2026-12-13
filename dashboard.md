@@ -15,7 +15,7 @@
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 337 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 4 |
+| [Pending release](#pending-release) | 5 |
 
 > ⚠️ **Needs lifecycle reconciliation** — these draft prompts record a fix PR in their body: the work looks done, but the prompt never advanced, so it still renders as backlog:
 
@@ -1985,7 +1985,7 @@ Use the start-dev skill. active/north_up_imaging_staged.md
 
 </details>
 
-<details><summary>📋 <a href="active/north_up_p2a_frame_in_fit_identifier.md">North-up phase 2a: an opt-in analysis tag in the fit identifier, recorded…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1856">issue #1856</a> — issued 2026-12-13 — library-dev</summary>
+<details><summary>📋 <a href="active/north_up_p2a_frame_in_fit_identifier.md">North-up phase 2a: an opt-in analysis tag in the fit identifier, recorded…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1856">issue #1856</a> — issued 2026-12-13 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1857">PyAutoFit#1857</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/north_up_p2a_frame_in_fit_identifier.md
@@ -3978,6 +3978,10 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#743](https://github.com/PyAutoLabs/PyAutoArray/pull/743) — `complete/2026/12/north-up-typed-writers.md`
+
+**PyAutoFit**
+
+- [PyAutoFit#1857](https://github.com/PyAutoLabs/PyAutoFit/pull/1857) — `active/north_up_p2a_frame_in_fit_identifier.md`
 
 **PyAutoGalaxy**
 
