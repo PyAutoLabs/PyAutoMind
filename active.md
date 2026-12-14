@@ -291,10 +291,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/127
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/skymatch-fallback
 - prompt: active/skymatch_broken_globalmin_match_silently_runs_globalmin.md
 - repos:
   - PyAutoReduce: feature/skymatch-fallback
 - heart-override: Heart RED at the door 2026-12-14 (autolens_workspace_test smoke, Mind Lifecycle Drift from another row); human overrode
 - tier: supervised — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/128
+- ship (2026-12-14): Heart dev-ship STALE (PyAutoReduce not polled); shipped with the human's OK; tweakwcs<0.9.1 cap approved. PyAuto313 venv pinned (spherical_geometry 1.3.5, tweakwcs 0.9.0). No workspace impact.

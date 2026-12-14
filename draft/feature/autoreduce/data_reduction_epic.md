@@ -693,3 +693,6 @@ project. Both wait on the human.
 - 2026-12-14: 6b DONE (PyAutoReduce#126, autoreduce_workspace#20 merged; issue #125 closed); record
   `complete/2026/12/data-reduction-p6b-exposure-sky.md`. Next: 6c, 6d, 6e, phase 3, and the two 6b follow-ups.
 - 2026-12-14: 6b follow-up STARTED: sky matching silently falls back to globalmin (PyAutoReduce#127).
+- 2026-12-14: skymatch fix SHIPPED to PR (PyAutoReduce#128), awaiting /prm. Pins spherical_geometry<1.4 and
+  tweakwcs<0.9.1 (human-approved); drizzles now stop on a match fallback. DNA record filed as
+  `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md`.
