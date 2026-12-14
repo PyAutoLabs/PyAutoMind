@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-14T18:44:57Z",
+  "updated": "2026-12-14T19:11:45Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Hands release.yml fires the visualization re-render dispatches \u2014 shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/354",
       "prompt": "Use the start-dev skill. active/release_fires_visualization_dispatch.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix\u2026 \u2014 shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_visualization/pull/24",
+      "prompt": "Use the start-dev skill. active/rerender_galleries_north_up_release.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
       "prompt": null
     }
   ]

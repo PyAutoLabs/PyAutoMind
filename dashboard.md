@@ -1967,7 +1967,7 @@ Use the start-dev skill. active/release_fires_visualization_dispatch.md
 
 </details>
 
-<details><summary>📋 <a href="active/rerender_galleries_north_up_release.md">Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix…</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/23">issue #23</a> — issued 2026-12-14 — workspace-dev</summary>
+<details><summary>📋 <a href="active/rerender_galleries_north_up_release.md">Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix…</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/23">issue #23</a> — issued 2026-12-14 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/24">autolens_visualization#24</a>, <a href="https://github.com/PyAutoLabs/autogalaxy_visualization/pull/8">autogalaxy_visualization#8</a></summary>
 
 ```
 Use the start-dev skill. active/rerender_galleries_north_up_release.md
