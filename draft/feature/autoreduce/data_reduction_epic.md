@@ -692,3 +692,4 @@ project. Both wait on the human.
   (reduce repos not polled) shipped with the human's OK. Next: 6c, 6d, 6e, phase 3; 6b follow-ups filed.
 - 2026-12-14: 6b DONE (PyAutoReduce#126, autoreduce_workspace#20 merged; issue #125 closed); record
   `complete/2026/12/data-reduction-p6b-exposure-sky.md`. Next: 6c, 6d, 6e, phase 3, and the two 6b follow-ups.
+- 2026-12-14: 6b follow-up STARTED: sky matching silently falls back to globalmin (PyAutoReduce#127).
