@@ -217,10 +217,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/129
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/stdpsf-ivm-sky
 - prompt: active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md
 - repos:
   - PyAutoReduce: feature/stdpsf-ivm-sky
   - autoreduce_workspace: feature/stdpsf-ivm-sky
 - tier: supervised — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/130
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/21
+- ship (2026-12-14): Heart dev-ship STALE (reduce repos not polled); shipped with the human's OK. Merge order (human /prm): PyAutoReduce#130 then autoreduce_workspace#21.

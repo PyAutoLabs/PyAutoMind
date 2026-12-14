@@ -702,3 +702,4 @@ project. Both wait on the human.
 - 2026-12-14: #129 re-measured the IVM sky: each chip uses its own subtracted sky (global min + match offset),
   and the drizzle writes it back into MDRIZSKY; the bug was the collapse to the minimum. 6b wording corrected.
   Filed `draft/bug/autoreduce/relative_cache_root_drops_flat_field_in_drizzle.md`.
+- 2026-12-14: stdpsf IR IVM sky fix SHIPPED to PRs (PyAutoReduce#130, autoreduce_workspace#21), awaiting /prm.
