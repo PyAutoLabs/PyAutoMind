@@ -243,6 +243,7 @@
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/746
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/926
+- prm (2026-12-14): CTI#135 MERGED (7e9aaff3). Held: Nerves#228 (green, docs ship with Array), Array#746 (NIRC2 bug still draft), Galaxy#853 + Lens#926 (after Array). Re-run /prm once NIRC2 lands.
 - resume (2026-12-14): CTI native pin added (PyAutoCTI 92379af6, test_autocti 279 passed); Heart dev-ship GREEN after tick; 5 PRs opened (CTI#135, Nerves#228, Array#746, Galaxy#853, Lens#926), bodies checked, issue #745 stays open. Merge order (human /prm): CTI#135 first; NIRC2 bug must land before Array#746; then Nerves, Array, Galaxy, Lens. Next: workspaces (autolens/autogalaxy_workspace, HowToLens) + A2 + euclid via /start_workspace in the same release.
 - tier: supervised — merge mode: human /prm
 
