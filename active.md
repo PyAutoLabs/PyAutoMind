@@ -259,3 +259,15 @@
 - workspace-pr: https://github.com/PyAutoLabs/autogalaxy_visualization/pull/8
 - finding: render.yml never fired on a release because nothing sent the dispatch (fix PyAutoHands#354); the gallery's card-less simulated datasets were refused by the north-up default and re-simulated (PYROWS=NATIVE); figures human-reviewed 2026-12-14
 - next: human /prm; PyAutoEyes refreshes on its nightly cron (03:50 UTC) or `gh workflow run dashboard_refresh.yml -R PyAutoLabs/PyAutoEyes`
+
+## wcs-orientation-guide
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/748
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/wcs-orientation-guide
+- prompt: active/wcs_orientation_reader_guide.md
+- repos:
+  - autolens_workspace: feature/wcs-orientation-guide
+  - autogalaxy_workspace: feature/wcs-orientation-guide
+- tier: supervised — merge mode: human /prm

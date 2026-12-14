@@ -16,6 +16,7 @@ Consequence: judge
 Lane: any
 Epic: north-up-imaging-staged (left over at the epic's close, 2026-12-14; record `complete/2026/12/north-up-imaging-staged.md`)
 Filed: 2026-12-14
+Issued: 2026-12-14
 Witness: one guide script per workspace (mirrored content: lens vs galaxy examples) runs in test mode, and its worked example shows the same source position from a north-up FITS image loaded with the default, from MeasurementSet-convention visibilities through the dirty image, and from `ag.convert.east_north_from` / `model_angle_from_pa`, all agreeing (as checked 2026-12-14: a source 2" east, 1" north lands at (y, x) = (+1, -2) in both).
 
 ## Why
