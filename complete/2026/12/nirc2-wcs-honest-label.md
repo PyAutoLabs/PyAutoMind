@@ -1,3 +1,15 @@
+## nirc2-wcs-honest-label
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/123
+- completed: 2026-12-14
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/124
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/19
+- summary: NIRC2 narrow mosaics no longer claim north-up. The mosaic WCS is rotated by the rotator PA (ROTPOSN − INSTANGL + narrow-camera offset 0.252° pre-2015-04-13 / 0.262° after, same boundary as the distortion files), pixels unchanged; fallback (keywords missing, ROTMODE not "position angle", frames disagree >0.01°) writes no celestial WCS on delivered data/noise/weight with the reason in reduction.json. PyAutoArray refuses rotated or WCS-less files, so real NIRC2 products load with orientation="native". Gate for north-up B (PyAutoArray#746) cleared.
+- tests: test_autoreduce 619 passed, 3 skipped, 3 xfailed; CD convention checked against the image (3 mas at 0°/30°/−50°); PyAutoArray load behaviour checked out of repo (R2 bans autoarray imports in test_autoreduce).
+- gates: Heart STALE (repos not polled), PRs opened on human OK; ci-verdict GREEN (nojax leg skipped by design, as on main).
+- unverified on real data: ROTMODE spelling "position angle" (if wrong, every reduction falls back to no WCS), offset sign (tests use the same formula). inject/keck.py placement still assumes PA 0 — belongs with draft/bug/autoreduce/pyautoreduce_keck_nirc2_mosaics_are_not_north.md (resample north-up).
+
+## Original prompt
+
 # NIRC2 mosaics must stop claiming north-up before the north-up default switch
 
 Type: bug
