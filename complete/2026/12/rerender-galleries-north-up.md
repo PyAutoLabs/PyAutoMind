@@ -1,3 +1,13 @@
+Both galleries are re-rendered with the released stack (autolens 2026.12.14.1; the manifests previously recorded 2026.8.17.1).
+
+Why `render.yml` never fired on a release: nothing sent its `repository_dispatch`. The sender is PyAutoLabs/PyAutoHands#354 (task release-viz-dispatch).
+
+The tracked simulated datasets were written by older versions with no WCS and no PYROWS card. The north-up default refused them, and the interferometer visibilities no longer matched the MeasurementSet uv convention of 2026.12.12.1 (the fit showed ±25σ structured residuals). They were re-simulated through `scripts/misc/simulators/` (now carrying PYROWS=NATIVE), and every producer passes. Interferometer figures show the north–south fix, Jy units and a meaningful dirty S/N map; imaging figures change only by noise realisation and plot updates since August. The human reviewed every changed figure (97) on 2026-12-14. autofit_visualization and autocti_visualization are unaffected (no sky images; PyAutoCTI pins native).
+
+PyAutoEyes picks up the new manifests on its nightly refresh.
+
+## Original prompt
+
 # Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix the release trigger
 
 Type: maintenance

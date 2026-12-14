@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-14T19:47:34Z",
+  "headline": "RED \u2014 23 picks \u00b7 19 in flight",
+  "updated": "2026-12-14T20:51:06Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,21 +46,9 @@
     },
     {
       "severity": "yellow",
-      "text": "Update PyAutoReduce and autoreduce_workspace orientation wording when the north-up default ships \u2014 shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/131",
-      "prompt": "Use the start-dev skill. active/orientation_wording_when_north_up_default_ships.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Hands release.yml fires the visualization re-render dispatches \u2014 shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/354",
       "prompt": "Use the start-dev skill. active/release_fires_visualization_dispatch.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix\u2026 \u2014 shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_visualization/pull/24",
-      "prompt": "Use the start-dev skill. active/rerender_galleries_north_up_release.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +114,18 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
       "prompt": null
     }
   ]

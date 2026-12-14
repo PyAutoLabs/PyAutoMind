@@ -213,24 +213,6 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
-## orientation-wording-north-up
-- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/22
-- issued: 2026-12-14
-- session: Claude Code desktop (Opus 5.5)
-- status: shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/orientation-wording-north-up
-- prompt: active/orientation_wording_when_north_up_default_ships.md
-- repos:
-  - PyAutoReduce: feature/orientation-wording-north-up
-  - autoreduce_workspace: feature/orientation-wording-north-up
-  - autolens_workspace_test: feature/orientation-wording-north-up
-- coordination: shares PyAutoReduce and autoreduce_workspace with stdpsf-ivm-sky (human 2026-12-14); docs/wording only, no overlapping hunks
-- tier: supervised — merge mode: human /prm
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/131
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/23
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/391
-- next: human /prm, PyAutoReduce#131 first (docs only); full reduce_parity fits not run (archive data absent)
-
 ## release-viz-dispatch
 - issue: https://github.com/PyAutoLabs/PyAutoHands/issues/353
 - issued: 2026-12-14
@@ -243,22 +225,6 @@
 - tier: supervised — merge mode: human /prm
 - library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/354
 - next: human /prm; live check at the next release (render.yml repository_dispatch runs); stale autocti render.yml header comment noted
-
-## rerender-galleries-north-up
-- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/23
-- issued: 2026-12-14
-- session: Claude Code desktop (Opus 5.5)
-- status: shipped, awaiting-merge
-- worktree: ~/Code/PyAutoLabs-wt/rerender-galleries-north-up
-- prompt: active/rerender_galleries_north_up_release.md
-- repos:
-  - autolens_visualization: feature/rerender-galleries-north-up
-  - autogalaxy_visualization: feature/rerender-galleries-north-up
-- tier: supervised — merge mode: human /prm
-- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/24
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_visualization/pull/8
-- finding: render.yml never fired on a release because nothing sent the dispatch (fix PyAutoHands#354); the gallery's card-less simulated datasets were refused by the north-up default and re-simulated (PYROWS=NATIVE); figures human-reviewed 2026-12-14
-- next: human /prm; PyAutoEyes refreshes on its nightly cron (03:50 UTC) or `gh workflow run dashboard_refresh.yml -R PyAutoLabs/PyAutoEyes`
 
 ## wcs-orientation-guide
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/748

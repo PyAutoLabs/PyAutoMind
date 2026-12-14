@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2694 records across 12 buckets.
+2696 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -227,6 +227,7 @@ markers; everything below GENERATED is rebuilt.
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
 - [orchestrator-agent-portability](2026/12/orchestrator-agent-portability.md) — Added explicit Codex support sessions for independent review, close-out, branch updates and attention. Legacy …
+- [orientation-wording-north-up](2026/12/orientation-wording-north-up.md)
 - [pages-deploy-retry](2026/12/pages-deploy-retry.md)
 - [physiology-life-attention-live](2026/12/physiology-life-attention-live.md)
 - [physiology-life-p1](2026/12/physiology-life-p1.md)
@@ -258,6 +259,7 @@ markers; everything below GENERATED is rebuilt.
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
+- [rerender-galleries-north-up](2026/12/rerender-galleries-north-up.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
 - [results-findings-feed](2026/12/results-findings-feed.md)
 - [results-library-p5c-dr1-census](2026/12/results-library-p5c-dr1-census.md)

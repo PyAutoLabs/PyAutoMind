@@ -1,3 +1,11 @@
+The PyAutoReduce design doc and the autoreduce_workspace guides now describe north-up (`orientation="wcs"`) as PyAutoArray's default `.fits` load since 2026.12.14.1. Mosaic loads keep `orientation="wcs"` explicit with a comment, so the scripts also work with the `fits: default_orientation: native` config option. Frame products, NIRC2 and standalone PSF kernels load with an explicit `orientation="native"`, and the standalone-kernel refusal rule is documented. The two autolens_workspace_test reduce_parity scripts were refused by the new default (WCS-less, card-less files), so they now pin `orientation="native"` and compare both reductions in on-disk rows.
+
+Verified: `guides/fits_contract.py` runs (synthetic and real j0252 sections); the legacy slacs1430 load is refused without the pin and loads with it. The full parity fits were not run (archive data not on the laptop).
+
+Shared PyAutoReduce and autoreduce_workspace with stdpsf-ivm-sky (human 2026-12-14); no overlapping hunks.
+
+## Original prompt
+
 # Update PyAutoReduce and autoreduce_workspace orientation wording when the north-up default ships
 
 Type: docs
