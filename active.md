@@ -246,3 +246,26 @@
 - workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/23
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/391
 - next: human /prm, PyAutoReduce#131 first (docs only); full reduce_parity fits not run (archive data absent)
+
+## release-viz-dispatch
+- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/353
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/release-viz-dispatch
+- prompt: active/release_fires_visualization_dispatch.md
+- repos:
+  - PyAutoHands: feature/release-viz-dispatch
+- tier: supervised — merge mode: human /prm
+
+## rerender-galleries-north-up
+- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/23
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/rerender-galleries-north-up
+- prompt: active/rerender_galleries_north_up_release.md
+- repos:
+  - autolens_visualization: feature/rerender-galleries-north-up
+  - autogalaxy_visualization: feature/rerender-galleries-north-up
+- tier: supervised — merge mode: human /prm

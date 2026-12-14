@@ -17,6 +17,7 @@ Consequence: judge
 Lane: any
 Epic: north-up-imaging-staged (left over at the epic's close, 2026-12-14; record `complete/2026/12/north-up-imaging-staged.md`)
 Filed: 2026-12-14
+Issued: 2026-12-14
 Witness: both galleries' `gallery/viz_manifest.yaml` record the 2026.12.14.1 (or later) stack, every figure is re-rendered, imaging figures show the north-up layout and interferometer figures the north-south fix of 2026.12.12.1, and PyAutoEyes' board shows the new set; a note says why `render.yml` stopped firing on releases and the fix.
 
 ## Why
