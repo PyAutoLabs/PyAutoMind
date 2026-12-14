@@ -24,4 +24,4 @@ matching offsets (cbq = 0). The science drizzle actually subtracted 0.450 e-/s (
 skymatch bug), so the library-PSF weights on IR likely use the wrong sky. ACS MDRIZSKY (MAST localmin)
 is close to the true sky, so ACS is probably fine. Use the sky the science run used (from its log or
 the 6b measured sky), check how the IVM weight depends on it, and rerun the 6a witness.
-Related: `draft/bug/autoreduce/skymatch_broken_globalmin_match_silently_runs_globalmin.md`.
+Related: `active/skymatch_broken_globalmin_match_silently_runs_globalmin.md (PyAutoReduce#127)`.
