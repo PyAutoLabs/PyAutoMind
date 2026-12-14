@@ -1871,7 +1871,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p6b_exposure_sky.md">Data reduction phase 6b: measure the sky per exposure</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/125">issue #125</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p6b_exposure_sky.md">Data reduction phase 6b: measure the sky per exposure</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/125">issue #125</a> — issued 2026-12-14 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/126">PyAutoReduce#126</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/20">autoreduce_workspace#20</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p6b_exposure_sky.md

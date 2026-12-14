@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-14T15:35:14Z",
+  "updated": "2026-12-14T15:36:27Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Data reduction phase 6b: measure the sky per exposure \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/126",
+      "prompt": "Use the start-dev skill. active/data_reduction_p6b_exposure_sky.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#853 \u2014 North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853",
       "prompt": null
     }
   ]
