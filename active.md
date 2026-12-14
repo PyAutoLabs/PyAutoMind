@@ -248,10 +248,14 @@
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/23
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: workspace-dev
+- status: shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/rerender-galleries-north-up
 - prompt: active/rerender_galleries_north_up_release.md
 - repos:
   - autolens_visualization: feature/rerender-galleries-north-up
   - autogalaxy_visualization: feature/rerender-galleries-north-up
 - tier: supervised — merge mode: human /prm
+- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/24
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_visualization/pull/8
+- finding: render.yml never fired on a release because nothing sent the dispatch (fix PyAutoHands#354); the gallery's card-less simulated datasets were refused by the north-up default and re-simulated (PYROWS=NATIVE); figures human-reviewed 2026-12-14
+- next: human /prm; PyAutoEyes refreshes on its nightly cron (03:50 UTC) or `gh workflow run dashboard_refresh.yml -R PyAutoLabs/PyAutoEyes`
