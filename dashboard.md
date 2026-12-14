@@ -1943,7 +1943,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md">NIRC2 mosaics must stop claiming north-up before the north-up default switch</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/123">issue #123</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md">NIRC2 mosaics must stop claiming north-up before the north-up default switch</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/123">issue #123</a> — issued 2026-12-14 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/124">PyAutoReduce#124</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/19">autoreduce_workspace#19</a></summary>
 
 ```
 Use the start-dev skill. active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md
