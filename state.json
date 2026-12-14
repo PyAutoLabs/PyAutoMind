@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-14T16:47:02Z",
+  "updated": "2026-12-14T17:17:01Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "North-up B: switch the default FITS load to north-up (orientation=\"wcs\") \u2014 library-shipped, workspace-pending",
       "url": "https://github.com/PyAutoLabs/PyAutoCTI/pull/135",
       "prompt": "Use the start-dev skill. active/north_up_b_default_switch.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Sky matching is broken: every globalmin+match drizzle silently runs globalmin \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/128",
+      "prompt": "Use the start-dev skill. active/skymatch_broken_globalmin_match_silently_runs_globalmin.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#853 \u2014 North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     }
   ]

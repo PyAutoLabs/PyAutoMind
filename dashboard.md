@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1571,7 +1571,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 20 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 21 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6a, 6b (2026-12-14) and both Astra reviews; D1-D4 ruled; next: 6c, 6d, 6e, phase 3, and the 6b…</summary>
 
@@ -1697,6 +1697,14 @@ Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_run_the_detector_
 
 ```
 Use the start-dev skill. draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md">Record the spherical_geometry / tweakwcs pin for PyAutoReduce sky matching in PyAutoDNA</a> — pyautodna · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md
 ```
 
 </details>
@@ -1983,7 +1991,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/skymatch_broken_globalmin_match_silently_runs_globalmin.md">Sky matching is broken: every globalmin+match drizzle silently runs globalmin</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/127">issue #127</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/skymatch_broken_globalmin_match_silently_runs_globalmin.md">Sky matching is broken: every globalmin+match drizzle silently runs globalmin</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/127">issue #127</a> — issued 2026-12-14 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/128">PyAutoReduce#128</a></summary>
 
 ```
 Use the start-dev skill. active/skymatch_broken_globalmin_match_silently_runs_globalmin.md
@@ -2098,7 +2106,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 256 · local-dev 28 · ral 28 · wsl-data 28 · gpu 1
+Lanes: any 257 · local-dev 28 · ral 28 · wsl-data 28 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3891,7 +3899,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-59 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3943,6 +3951,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/release/arcticpy/upstream_packaging_pr.md — unknown theme keyword(s): install, upstream`
 - `draft/maintenance/autocti/cti_upkeep_epic.md — unknown theme keyword(s): infrastructure`
 - `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md — unknown theme keyword(s): euclid, simulation`
+- `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md — unknown theme keyword(s): dependencies`
 - `draft/maintenance/pyautoheart/arcticpy_pin_bump_after_upstream_release.md — unknown theme keyword(s): install`
 - `draft/maintenance/pyautomind/witness_backfill_scan.md — unknown theme keyword(s): autonomy`
 - `draft/research/autofit/hpc_campaign_epic.md — unknown theme keyword(s): hpc, euclid, carbon`
