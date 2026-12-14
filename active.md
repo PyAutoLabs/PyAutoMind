@@ -219,18 +219,6 @@
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
 - next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b pending release; A1 shipped; B in library dev (PyAutoArray#745), then workspaces + A2 and euclid
 
-## dr1-campaign-sed-status-root
-- issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/149
-- issued: 2026-12-12
-- session: shift worker 2026-12-12-pm (codex:312f50f0d73e448a83e098402f0b4217)
-- status: workspace-dev
-- worktree: /home/jammy/Code/PyAutoLabs-wt/dr1-campaign-sed-status-root
-- repos:
-  - euclid_strong_lens_modeling_pipeline: feature/dr1-campaign-sed-status-root
-- prompt: active/dr1_campaign_sed_status_root.md
-- coordination: euclid_strong_lens_modeling_pipeline shared with north-up-b-default-switch (human OK 2026-12-14): that task pins config/general.yaml + hpc/config/general.yaml to fits default_orientation native; this task's unpushed commit f2188a2 touches only hpc/README.md + hpc/campaign/dr1.yaml (disjoint).
-- tier: glance — worker stops at PR-open
-
 ## cluster-inference-tiers
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13

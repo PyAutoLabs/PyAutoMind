@@ -1,3 +1,9 @@
+The DR1 campaign's `sed` stage writes to `output_sed/`; `hpc/campaign/dr1.yaml` now gives it `status_root: output_sed`, so `hpc/sync status` sees SED fits' own status records (failure class, timeouts) instead of a generic `failed`. The known-gap notes in `dr1.yaml` and `hpc/README.md` are removed. Relies on PyAutoFit's per-stage `status_root` (bcccca21a), released in 2026.12.14.1.
+
+Merged: PyAutoLabs/euclid_strong_lens_modeling_pipeline#152 (2026-12-14; the shift worker's commit f2188a2, rebased onto main as cbd862d, was never pushed until then). CI green at merge.
+
+## Original prompt
+
 # dr1.yaml: give the sed stage its own status_root (output_sed/) and drop the known-gap caveat
 
 Type: feature

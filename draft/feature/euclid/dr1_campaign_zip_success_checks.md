@@ -28,7 +28,7 @@ The DR1 campaign ships with no zip success checks. A fit's zip is named after it
 1. Add `success: {zip_complete: <stage's fit directory>, members: [files/samples_summary.json]}` to each stage, in the form the PyAutoFit change documents (glob or directory). Use `output_sed/...` for `sed`.
 2. Replace the "Success checks" comment block with a short note on what the checks catch. Keep the line about the seed guards being load-bearing after a purged dependency.
 3. Update `hpc/README.md` where it describes per-lens success, if it does.
-4. No RAL submit, for the same reason as `dr1_campaign_sed_status_root.md`: the shared RAL install is the human's call.
+4. No RAL submit, for the same reason as the SED status_root task (`complete/2026/12/dr1-campaign-sed-status-root.md`): the shared RAL install is the human's call.
 
 ## Answers from the human
 - Q22 (2026-11-26, ruling blocked-by, shift 2026-11-20-am): (a) wait for campaign_zip_complete_pattern; blocker promoted to the top of the autopilot queue.

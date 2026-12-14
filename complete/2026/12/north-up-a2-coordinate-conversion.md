@@ -1,3 +1,12 @@
+North-up A2, shipped inside the north-up B task (`complete/2026/12/north-up-b-default-switch.md`) and released with 2026.12.14.1.
+
+- PyAutoLabs/autolens_workspace#747 (5e96a1bd): group 102021990 `scaling_galaxies.csv` y flipped (S/N at the entries 0-1 before, 10-21 after under the north-up load). `positions.json`, `extra_galaxies_centres.json` and `main_lens_centres.json` already matched the north-up image (the second main-lens centre sits 0.01" from the image peak, so no re-centroid). rxj1131 needed nothing.
+- PyAutoLabs/euclid_strong_lens_modeling_pipeline#151 (55b4a2c1): the simulator stamps `PYROWS='NATIVE'` on every 2D HDU; the committed `dataset/simulated/euclid_dr1_like/` was re-stamped with pixels unchanged.
+- HowToLens stored outputs: no re-run needed (fit identifiers do not depend on the sky frame, human ruling 2026-12-14).
+- euclid positions-gate fixtures left native; their conversion belongs to `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md`.
+
+## Original prompt
+
 # North-up A2: coordinate-file conversion and euclid simulator stamp (lands with B, the default switch)
 
 Type: feature

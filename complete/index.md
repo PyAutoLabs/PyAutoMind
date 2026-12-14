@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2689 records across 12 buckets.
+2691 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -167,6 +167,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review2-fixes](2026/12/data-reduction-review2-fixes.md)
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
+- [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
@@ -215,6 +216,7 @@ markers; everything below GENERATED is rebuilt.
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
+- [north-up-a2-coordinate-conversion](2026/12/north-up-a2-coordinate-conversion.md)
 - [north-up-b-default-switch](2026/12/north-up-b-default-switch.md)
 - [north-up-import](2026/12/north-up-import.md)
 - [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
