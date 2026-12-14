@@ -15,6 +15,8 @@ Consequence: judge
 Witness: on slacs1430+4105 F160W the stdpsf drizzle's IVM sky equals the sky the science drizzle subtracted (0.450 e-/s), and the phase-4 star tests match or beat the 6a numbers.
 Epic: data-reduction
 Filed: 2026-12-14
+Issued: 2026-12-14
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/129
 
 Found during data-reduction slice 6b (PyAutoReduce#125). `autoreduce/psf/stdpsf.py` `_set_ivm_sky`
 copies each chip's header MDRIZSKY (minimum over exposures for globalmin) into the blank PSF copies as

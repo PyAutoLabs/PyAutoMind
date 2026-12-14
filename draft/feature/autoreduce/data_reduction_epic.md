@@ -698,3 +698,4 @@ project. Both wait on the human.
   `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md`.
 - 2026-12-14: skymatch fix DONE (PyAutoReduce#128 merged, #127 closed); record
   `complete/2026/12/skymatch-fallback.md`. Next: stdpsf IR IVM sky bug (now has a matched sky), 6c, 6d, 6e, phase 3, DNA pin record.
+- 2026-12-14: stdpsf IR IVM sky fix STARTED (PyAutoReduce#129); Heart GREEN at the door.

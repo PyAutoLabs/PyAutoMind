@@ -212,3 +212,14 @@
 - decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
+
+## stdpsf-ivm-sky
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/129
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/stdpsf-ivm-sky
+- prompt: active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md
+- repos:
+  - PyAutoReduce: feature/stdpsf-ivm-sky
+- tier: supervised — merge mode: human /prm
