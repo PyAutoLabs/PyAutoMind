@@ -232,6 +232,7 @@
   - PyAutoLens: feature/north-up-b-default-switch
   - PyAutoCTI: feature/north-up-b-default-switch
   - autolens_workspace_test: feature/north-up-b-default-switch
+  - euclid_strong_lens_modeling_pipeline: feature/north-up-b-default-switch
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
 - note: NIRC2 merge gate cleared 2026-12-14 (PyAutoReduce#124 merged; complete/2026/12/nirc2-wcs-honest-label.md)
@@ -260,6 +261,7 @@
 - repos:
   - euclid_strong_lens_modeling_pipeline: feature/dr1-campaign-sed-status-root
 - prompt: active/dr1_campaign_sed_status_root.md
+- coordination: euclid_strong_lens_modeling_pipeline shared with north-up-b-default-switch (human OK 2026-12-14): that task pins config/general.yaml + hpc/config/general.yaml to fits default_orientation native; this task's unpushed commit f2188a2 touches only hpc/README.md + hpc/campaign/dr1.yaml (disjoint).
 - tier: glance — worker stops at PR-open
 
 ## cluster-list-from
