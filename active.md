@@ -306,3 +306,16 @@
 - decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
+
+## data-reduction-p6b-exposure-sky
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/125
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6b-exposure-sky
+- prompt: active/data_reduction_p6b_exposure_sky.md
+- repos:
+  - PyAutoReduce: feature/data-reduction-p6b-exposure-sky
+  - autoreduce_workspace: feature/data-reduction-p6b-exposure-sky
+- heart-override: Heart RED at the door 2026-12-14 (autolens_workspace_test smoke, PyAutoHands Dashboard); human overrode
+- tier: supervised — merge mode: human /prm

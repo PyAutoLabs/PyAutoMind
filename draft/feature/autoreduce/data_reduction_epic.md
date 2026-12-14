@@ -682,3 +682,5 @@ project. Both wait on the human.
   started (PyAutoReduce#121).
 - 2026-12-13: review-2 group B DONE (PyAutoReduce#122). Both Astra reviews fully addressed. Next: 6b-6e,
   phase 3; NIRC2 honest WCS before north-up B. Open ruling: F160W exposures bar-1 criterion vs 6a.
+- 2026-12-14: phase 6 slice 6b STARTED (PyAutoReduce#125): measure the sky per exposure; Heart RED
+  overridden by the human (not in the reduce repos).
