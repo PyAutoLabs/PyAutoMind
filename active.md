@@ -219,6 +219,20 @@
   - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
 - next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b pending release; A1 shipped; B in library dev (PyAutoArray#745), then workspaces + A2 and euclid
 
+## nirc2-wcs-honest-label
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/123
+- issued: 2026-12-14
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/nirc2-wcs-honest-label
+- repos:
+  - PyAutoReduce: feature/nirc2-wcs-honest-label
+  - autoreduce_workspace: feature/nirc2-wcs-honest-label
+- prompt: active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md
+- epic: data-reduction (gate for north-up-b-default-switch: must land before PyAutoArray#746 merges)
+- next: option A approved 2026-12-14 (honest rotated WCS from ROTPOSN-INSTANGL + narrow offset; fallback no celestial claim). Build, test, ship library then workspace.
+- tier: supervised — merge mode: human /prm
+
 ## north-up-b-default-switch
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/745
 - issued: 2026-12-13
@@ -233,7 +247,7 @@
   - PyAutoCTI: feature/north-up-b-default-switch
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
-- release-gate: draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md must land before the PyAutoArray PR merges
+- release-gate: active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md (PyAutoReduce#123) must land before the PyAutoArray PR merges
 - library-pr: https://github.com/PyAutoLabs/PyAutoCTI/pull/135
 - library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/228
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/746

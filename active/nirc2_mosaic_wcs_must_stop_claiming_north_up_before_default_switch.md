@@ -11,12 +11,14 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: formalised
+Status: active
 Consequence: judge
 Witness: a NIRC2 narrow reduction's data.fits/noise_map.fits carry a WCS whose celestial matrix matches the pixels' real orientation (rotator angle applied to the label, pixels unchanged); PyAutoArray's orientation="wcs" import refuses it as rotated, and orientation="native" loads it as today.
 Lane: wsl-data
 Epic: data-reduction
 Filed: 2026-12-13
+Issued: 2026-12-14
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/123
 
 ## Why
 
