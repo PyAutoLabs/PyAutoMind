@@ -696,3 +696,5 @@ project. Both wait on the human.
 - 2026-12-14: skymatch fix SHIPPED to PR (PyAutoReduce#128), awaiting /prm. Pins spherical_geometry<1.4 and
   tweakwcs<0.9.1 (human-approved); drizzles now stop on a match fallback. DNA record filed as
   `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md`.
+- 2026-12-14: skymatch fix DONE (PyAutoReduce#128 merged, #127 closed); record
+  `complete/2026/12/skymatch-fallback.md`. Next: stdpsf IR IVM sky bug (now has a matched sky), 6c, 6d, 6e, phase 3, DNA pin record.
