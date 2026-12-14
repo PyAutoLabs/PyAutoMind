@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-14T18:41:04Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-14T18:41:18Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Library PSF weight map uses MAST's MDRIZSKY as the science sky\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/130",
-      "prompt": "Use the start-dev skill. active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#848 \u2014 north-up-typed-writers",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848",
       "prompt": null
     }
   ]

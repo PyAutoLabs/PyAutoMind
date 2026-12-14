@@ -703,3 +703,6 @@ project. Both wait on the human.
   and the drizzle writes it back into MDRIZSKY; the bug was the collapse to the minimum. 6b wording corrected.
   Filed `draft/bug/autoreduce/relative_cache_root_drops_flat_field_in_drizzle.md`.
 - 2026-12-14: stdpsf IR IVM sky fix SHIPPED to PRs (PyAutoReduce#130, autoreduce_workspace#21), awaiting /prm.
+- 2026-12-14: stdpsf IR IVM sky fix DONE (PyAutoReduce#130, autoreduce_workspace#21 merged; #129 closed); record
+  `complete/2026/12/stdpsf-ivm-sky.md`. All 6b follow-ups done except the DNA pin record. Next: relative cache-root
+  flat bug, DNA pin record, 6c, 6d, 6e, phase 3.
