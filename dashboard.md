@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 337 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1571,7 +1571,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 19 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 21 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — FILED 2026-12-12; eleven phase prompts filed (0, 1, 1b, 2, 3, 4, 5, 6, 7, 8, 9b) plus 6d (lens-centring) and 9a (release…</summary>
 
@@ -1633,6 +1633,22 @@ Use the start-dev skill. draft/feature/pyautobrain/data_reduction_p8_autoreduce_
 
 ```
 Use the start-dev skill. draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/skymatch_broken_globalmin_match_silently_runs_globalmin.md">Sky matching is broken: every globalmin+match drizzle silently runs globalmin</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/skymatch_broken_globalmin_match_silently_runs_globalmin.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md">Library PSF weight map uses MAST's MDRIZSKY as the science sky…</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md
 ```
 
 </details>
@@ -2098,7 +2114,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 28 · ral 28 · wsl-data 28 · gpu 1
+Lanes: any 257 · local-dev 28 · ral 28 · wsl-data 28 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3891,7 +3907,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3932,6 +3948,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autolens/deflections_simulator_no_psf_padding.md — unknown theme keyword(s): correctness`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
 - `draft/bug/autolens_workspace/start_here_multistart_compile_time.md — unknown theme keyword(s): jax, compile-time, first-contact`
+- `draft/bug/autoreduce/skymatch_broken_globalmin_match_silently_runs_globalmin.md — unknown theme keyword(s): dependencies`
+- `draft/bug/autoreduce/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md — unknown theme keyword(s): psf`
 - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md — unknown theme keyword(s): jax`
