@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-14T09:02:20Z",
+  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
+  "updated": "2026-12-14T09:24:29Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -94,6 +94,12 @@
     },
     {
       "severity": "yellow",
+      "text": "waiting on (PyAutoReduce#123)'s release: North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/745",
+      "prompt": "Use the start-dev skill. active/north_up_b_default_switch.md"
+    },
+    {
+      "severity": "yellow",
       "text": "waiting on PR's release: North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/745",
       "prompt": "Use the start-dev skill. active/north_up_b_default_switch.md"
@@ -121,12 +127,6 @@
       "text": "waiting on PyAutoArray's release: North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/745",
       "prompt": "Use the start-dev skill. active/north_up_b_default_switch.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1857 \u2014 north-up-p2a-fit-identifier",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1857",
-      "prompt": null
     }
   ]
 }
