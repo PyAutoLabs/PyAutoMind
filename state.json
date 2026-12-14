@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-14T20:51:06Z",
+  "headline": "RED \u2014 23 picks \u00b7 17 in flight",
+  "updated": "2026-12-14T21:05:03Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,21 +46,9 @@
     },
     {
       "severity": "yellow",
-      "text": "Hands release.yml fires the visualization re-render dispatches \u2014 shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/354",
-      "prompt": "Use the start-dev skill. active/release_fires_visualization_dispatch.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Workspace guide: sky orientation and WCS (north-up, one frame) for autolens_workspace\u2026 \u2014 shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/749",
-      "prompt": "Use the start-dev skill. active/wcs_orientation_reader_guide.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +114,18 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#848 \u2014 north-up-typed-writers",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#922 \u2014 Why",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/922",
       "prompt": null
     }
   ]

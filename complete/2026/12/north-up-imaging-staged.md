@@ -15,6 +15,8 @@ Moved out at close (human, 2026-12-14):
 - The euclid conversion: `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md`.
 - The reply to HRSAstro on discussion #47 goes through `/community`.
 
+Leftovers shipped 2026-12-14: the WCS guide (`complete/2026/12/wcs-orientation-guide.md`), the gallery re-render (`complete/2026/12/rerender-galleries-north-up.md`) and its release trigger (`complete/2026/12/release-viz-dispatch.md`), the reduce wording (`complete/2026/12/orientation-wording-north-up.md`); the reply to HRSAstro was posted and the discussion closed as answered. The euclid conversion is still open.
+
 ## Original prompt
 
 # North-up imaging: one convention (opt-in import shipped; next audit the data, then switch the default)

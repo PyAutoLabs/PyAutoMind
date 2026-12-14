@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2696 records across 12 buckets.
+2698 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -259,6 +259,7 @@ markers; everything below GENERATED is rebuilt.
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
+- [release-viz-dispatch](2026/12/release-viz-dispatch.md)
 - [rerender-galleries-north-up](2026/12/rerender-galleries-north-up.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
 - [results-findings-feed](2026/12/results-findings-feed.md)
@@ -293,6 +294,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
+- [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
 - [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)

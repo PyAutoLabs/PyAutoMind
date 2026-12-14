@@ -1,3 +1,11 @@
+PyAutoHands `release.yml` now has a `dispatch_visualization_renders` job after `wait_for_released_stack` (skipped on rehearsals). It mints a pyautolabs-bot App token for the four `*_visualization` repos and sends `pyautolens-release`, `pyautogalaxy-release`, `pyautofit-release` and `pyautocti-release`, each with `client_payload.version`. Event names match PyAutoEyes `registry.yaml`, and every `render.yml` reads that payload. The send step is `continue-on-error`, so a failed dispatch only warns; the mint stays fatal.
+
+Root cause, found 2026-12-14 while re-rendering for the north-up release: nothing had ever sent these events, so `render.yml` only ever ran by hand (last run 2026-10-23).
+
+`tests/test_release_visualization_dispatch.py` checks the job's needs, guard, token scope and the pairs by shape (repo names stay out of organ code for the tenant firewall). Not yet seen live: verify at the next release (`gh run list -R PyAutoLabs/autolens_visualization -w render.yml` shows a `repository_dispatch` run). It also assumes the App is installed on the four visualization repos. Leftover: autocti_visualization's `render.yml` header comment still says the sender is not wired.
+
+## Original prompt
+
 # Hands release.yml fires the visualization re-render dispatches
 
 Type: feature

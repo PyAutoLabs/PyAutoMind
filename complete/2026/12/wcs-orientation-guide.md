@@ -1,3 +1,11 @@
+New guide `scripts/guides/units/sky_orientation.py` in autolens_workspace and autogalaxy_workspace (mirrored; galaxy examples in the latter). It covers WCS basics and refusals, the north-up default and `orientation="native"`, the config line, `PYROWS`, `orientation="north_up"`, angles, `ell_comps` and shear, the MeasurementSet/CASA `UVW` visibility convention V = exp(+2πi(u·dRA + v·dDec)), the `convert` PA and east/north helpers, centres to RA/Dec, COOLEST, lenstronomy and herculens, and upgrading.
+
+The worked example asserts that a source 2" east and 1" north lands at (y, x) = (+1, -2) from a north-up FITS loaded with the default, from the dirty image of MS-convention visibilities, from the helpers and, in the autolens guide, from the COOLEST export (phi = PA). Both scripts run on the released 2026.12.14.1 stack, normally and in test mode. The navigator catalogue was regenerated for both workspaces.
+
+While authoring, the brief stated the visibility phase with a minus sign; the worker's check failed and it stopped. The library's documented and tclean-verified convention (PyAutoArray#735) is the plus sign, and the guide uses it. HowToLens/HowToGalaxy follow-up (sky_orientation phase 5) stays out of scope.
+
+## Original prompt
+
 # Workspace guide: sky orientation and WCS (north-up, one frame) for autolens_workspace and autogalaxy_workspace
 
 Type: docs
