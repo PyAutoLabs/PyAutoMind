@@ -1,3 +1,18 @@
+North-up B (PyAutoArray#745): `.fits` image loads are north-up by default (`orientation="wcs"`); `orientation="native"` and the config option `fits: default_orientation: native` restore the old layout; files with `PYROWS='NATIVE'` load as stored; files with neither a WCS nor the card are refused. Released in **2026.12.14.1** (PyAutoHands run 49324368641); the Array and Lens release pages carry an Upgrading note.
+
+Human rulings: fit identifiers do not depend on the sky frame (`SKY_FRAME_IN_IDENTIFIER = False`, tagging code kept); the PyAutoFit resume likelihood check covers frame changes.
+
+Merged:
+- Libraries: PyAutoLabs/PyAutoNerves#228, PyAutoLabs/PyAutoArray#746, PyAutoLabs/PyAutoGalaxy#853, PyAutoLabs/PyAutoLens#926, PyAutoLabs/PyAutoCTI#135 (CTI loaders pinned native).
+- Gate: PyAutoLabs/PyAutoReduce#124 (NIRC2 mosaics write an honest rotated WCS; separate record).
+- Downstream: PyAutoLabs/euclid_strong_lens_modeling_pipeline#150 (native pin, config/ and hpc/config), PyAutoLabs/autolens_workspace_test#390 (cluster fixture stamped).
+- A2: PyAutoLabs/autolens_workspace#747 (group 102021990 scaling_galaxies.csv y flipped), PyAutoLabs/euclid_strong_lens_modeling_pipeline#151 (simulator stamps PYROWS, simulated dataset re-stamped).
+- Release fixes caught by integration: PyAutoLabs/PyAutoGalaxy#854 (database combined-fit adapt images used child.model = None, regression from #852), PyAutoLabs/PyAutoHeart#401 (Colab check ran candidates on the released workspace tag).
+
+Not done here, moved on: the euclid pipeline stays on the native pin for DR1 v1 (frozen); its north-up conversion is `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md` (human ruling 2026-12-14: v2 gives up v1 compatibility).
+
+## Original prompt
+
 # North-up B: switch the default FITS load to north-up (orientation="wcs")
 
 Type: feature
