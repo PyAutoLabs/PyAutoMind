@@ -264,10 +264,13 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/748
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: workspace-dev
+- status: shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/wcs-orientation-guide
 - prompt: active/wcs_orientation_reader_guide.md
 - repos:
   - autolens_workspace: feature/wcs-orientation-guide
   - autogalaxy_workspace: feature/wcs-orientation-guide
 - tier: supervised — merge mode: human /prm
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/749
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/293
+- next: human /prm; HowToLens/HowToGalaxy follow-up (sky_orientation phase 5) stays out of scope
