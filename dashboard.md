@@ -1959,7 +1959,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/release_fires_visualization_dispatch.md">Hands release.yml fires the visualization re-render dispatches</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/353">issue #353</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/release_fires_visualization_dispatch.md">Hands release.yml fires the visualization re-render dispatches</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/353">issue #353</a> — issued 2026-12-14 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/354">PyAutoHands#354</a></summary>
 
 ```
 Use the start-dev skill. active/release_fires_visualization_dispatch.md

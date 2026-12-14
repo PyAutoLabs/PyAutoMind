@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-14T18:41:18Z",
+  "updated": "2026-12-14T18:44:57Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Update PyAutoReduce and autoreduce_workspace orientation wording when the north-up default ships \u2014 shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/131",
       "prompt": "Use the start-dev skill. active/orientation_wording_when_north_up_default_ships.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Hands release.yml fires the visualization re-render dispatches \u2014 shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/354",
+      "prompt": "Use the start-dev skill. active/release_fires_visualization_dispatch.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#848 \u2014 north-up-typed-writers",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848",
       "prompt": null
     }
   ]
