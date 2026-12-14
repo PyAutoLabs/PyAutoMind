@@ -1978,7 +1978,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 
 </details>
 
-<details><summary>📋 <a href="active/wcs_orientation_reader_guide.md">Workspace guide: sky orientation and WCS (north-up, one frame) for autolens_workspace…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/748">issue #748</a> — issued 2026-12-14 — workspace-dev</summary>
+<details><summary>📋 <a href="active/wcs_orientation_reader_guide.md">Workspace guide: sky orientation and WCS (north-up, one frame) for autolens_workspace…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/748">issue #748</a> — issued 2026-12-14 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/749">autolens_workspace#749</a>, <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/293">autogalaxy_workspace#293</a></summary>
 
 ```
 Use the start-dev skill. active/wcs_orientation_reader_guide.md
