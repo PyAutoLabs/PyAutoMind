@@ -223,17 +223,27 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/745
 - issued: 2026-12-13
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, workspace-pending
 - worktree: /home/jammy/Code/PyAutoLabs-wt/north-up-b-default-switch
 - repos:
   - PyAutoNerves: feature/north-up-b-default-switch
   - PyAutoArray: feature/north-up-b-default-switch
   - PyAutoGalaxy: feature/north-up-b-default-switch
   - PyAutoLens: feature/north-up-b-default-switch
+  - PyAutoCTI: feature/north-up-b-default-switch
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
 - release-gate: draft/bug/autoreduce/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md must land before the PyAutoArray PR merges
-- resume (2026-12-13 night): library work done and pushed as WIP commits on feature/north-up-b-default-switch (Nerves c7a2d16, Array 2e000492, Galaxy 30f0542c, Lens 77a7baeeb); Astra review FINDINGS fixed (5 of 6), full suites green; NO PRs yet. Next: add PyAutoCTI (human approved 2026-12-13): pass orientation="native" in autocti/charge_injection/imaging/imaging.py:245/259/274 (worktree slot is a symlink to canonical; replace with a real worktree on the same branch), run test_autocti, then Heart gate and open 5 PRs. Merge gates: CTI PR + NIRC2 bug before the Array PR merges. Review: Science/scratch/north_up_b_astra_review/
+- library-pr: https://github.com/PyAutoLabs/PyAutoCTI/pull/135
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/228
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/746
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/926
+- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/228
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/746
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/926
+- resume (2026-12-14): CTI native pin added (PyAutoCTI 92379af6, test_autocti 279 passed); Heart dev-ship GREEN after tick; 5 PRs opened (CTI#135, Nerves#228, Array#746, Galaxy#853, Lens#926), bodies checked, issue #745 stays open. Merge order (human /prm): CTI#135 first; NIRC2 bug must land before Array#746; then Nerves, Array, Galaxy, Lens. Next: workspaces (autolens/autogalaxy_workspace, HowToLens) + A2 + euclid via /start_workspace in the same release.
 - tier: supervised — merge mode: human /prm
 
 ## dr1-campaign-sed-status-root
