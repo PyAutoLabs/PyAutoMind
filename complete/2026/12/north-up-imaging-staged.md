@@ -1,3 +1,22 @@
+North-up imaging epic: one convention. Every `.fits` image loads north-up (+y north, +x west) by default since **2026.12.14.1**, the same frame as the interferometer since 2026.12.12.1 (PyAutoArray#735), so imaging and interferometer fits of the same lens report the same signs. This was checked on the released code 2026-12-14: a source 2" east and 1" north gives (y, x) = (+1, -2) from a north-up FITS loaded with the default and from the dirty image of MeasurementSet-convention visibilities, and the forward model matches those visibilities to 6e-17 (mirrored in y: 2.0).
+
+Origin: HRSAstro's report on PyAutoLabs/.github discussion #47 (interferometer images upside down, dirty S/N maps, units). All five of its points shipped: PyAutoArray#735 (2026.12.12.1) and PyAutoArray#724.
+
+Pieces:
+- Phase 1, import and typed writers: `complete/2026/12/north-up-import.md`, `north-up-typed-writers.md`.
+- Phase 2a/2b, frame in identifiers and aggregator: `north-up-p2a-fit-identifier.md`, `north-up-p2b-dataset-frame.md`. 2c and 2e were cut by the 2026-12-13 ruling.
+- A1, dataset stamps: `north-up-a1-dataset-stamps.md`. A2, coordinate files: `north-up-a2-coordinate-conversion.md`.
+- B, the default switch: `north-up-b-default-switch.md`, including the sky-frame helpers `ag.convert.model_angle_from_pa` / `pa_from_model_angle` / `east_north_from` / `yx_from_east_north`.
+- Research: `plus-y-north-at-fits-load.md` (PyAutoArray#737).
+
+Moved out at close (human, 2026-12-14):
+- The workspace WCS orientation guide: `draft/docs/autolens_workspace/wcs_orientation_reader_guide.md`.
+- The visualization re-render and its broken release trigger: `draft/maintenance/autolens_visualization/rerender_galleries_north_up_release.md`.
+- The euclid conversion: `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md`.
+- The reply to HRSAstro on discussion #47 goes through `/community`.
+
+## Original prompt
+
 # North-up imaging: one convention (opt-in import shipped; next audit the data, then switch the default)
 
 Type: feature

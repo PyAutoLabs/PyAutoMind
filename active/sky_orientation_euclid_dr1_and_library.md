@@ -99,7 +99,7 @@ wcs.csv) must be monitored carefully:
   thumbnails/previews.
 - AGREED: the old rgb-flip bug draft (draft/bug/euclid/euclid_dr1_flip_rgb_jpg_upside_down.md) is superseded by this task.
 - OPEN, after DR1: whether the library should flip rows at load so +y = north
-  (draft/research/libraries/plus_y_north_at_fits_load.md). Out of scope here.
+  (complete/2026/12/plus-y-north-at-fits-load.md). Out of scope here.
 - Fit PNG re-render requirement (phase 2) restated: flip the image arrays AND negate y on every overlay (critical curves,
   caustics, positions, centres, mask), source-plane panels too, sky-frame axis labels and an N/E compass. Never pixel-flip
   an existing PNG, and never switch only imshow_origin (labels and model y would disagree).
@@ -159,7 +159,7 @@ wcs.csv) must be monitored carefully:
 
 ## Phase 3 — library-wide (PyAutoArray / PyAutoGalaxy / PyAutoLens / HowToLens, all users)
 - SUPERSEDED IN PART (human, 2026-12-11, PyAutoArray#737): the library moves to +y north, +x west, staged; see
-  draft/feature/autoarray/north_up_imaging_staged.md. The "KEEP the current conventions" bullet below no longer holds;
+  complete/2026/12/north-up-imaging-staged.md. The "KEEP the current conventions" bullet below no longer holds;
   the additive sky-frame utilities move into that epic's phase 3.
 - KEEP the current conventions (no row flip at load, angles and ell_comps unchanged, (y, x) mapping unchanged):
   no source change to rotations or coordinate conventions. Make the frame explicit instead.

@@ -110,5 +110,5 @@ Line numbers are from that commit; re-check before editing.
 ## Links
 
 - PyAutoArray#745 / `complete/2026/12/north-up-b-default-switch.md`: the library switch, the euclid pin (euclid#150) and the simulator stamp (euclid#151).
-- Epic `active/north_up_imaging_staged.md` piece B ("DR1 products stay frozen").
+- Epic `complete/2026/12/north-up-imaging-staged.md` piece B ("DR1 products stay frozen").
 - `active/sky_orientation_euclid_dr1_and_library.md`: v1 sky-frame work and the JSON hard rule.

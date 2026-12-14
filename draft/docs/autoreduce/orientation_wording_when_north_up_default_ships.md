@@ -18,7 +18,7 @@ Lane: wsl-data
 Epic: data-reduction
 Filed: 2026-12-13
 
-Do this **with** north-up task B (PyAutoMind `active/north_up_imaging_staged.md`), in the same release.
+North-up task B shipped in 2026.12.14.1 (record `complete/2026/12/north-up-b-default-switch.md`) without this, so the wording is stale now: do it next.
 Today every mosaic load in the workspace passes `orientation="wcs"` explicitly, so nothing breaks;
 only text describing the default goes stale.
 

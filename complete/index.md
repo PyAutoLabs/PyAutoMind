@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2691 records across 12 buckets.
+2693 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -218,6 +218,7 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
 - [north-up-a2-coordinate-conversion](2026/12/north-up-a2-coordinate-conversion.md)
 - [north-up-b-default-switch](2026/12/north-up-b-default-switch.md)
+- [north-up-imaging-staged](2026/12/north-up-imaging-staged.md)
 - [north-up-import](2026/12/north-up-import.md)
 - [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
 - [north-up-p2b-dataset-frame](2026/12/north-up-p2b-dataset-frame.md)
@@ -238,6 +239,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p6b-one-loop-budgets](2026/12/physiology-life-p6b-one-loop-budgets.md)
 - [physiology-life-p6c-shift-door](2026/12/physiology-life-p6c-shift-door.md)
 - [physiology-life-p7a-intervention-evidence](2026/12/physiology-life-p7a-intervention-evidence.md)
+- [plus-y-north-at-fits-load](2026/12/plus-y-north-at-fits-load.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)

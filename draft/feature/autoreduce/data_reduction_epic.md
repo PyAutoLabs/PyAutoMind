@@ -81,7 +81,7 @@ The human's intent, 2026-12-12 (quotes verbatim):
   good the PSF fit to stars was, other steps and choices."
 - Added after approval: "also link it to the Euclid DR1 FITS library epic on
   going to ensure .fits standards are part of PyAutoReduce". Read as the
-  north-up imaging epic (`active/north_up_imaging_staged.md`, active.md slug
+  north-up imaging epic (`complete/2026/12/north-up-imaging-staged.md`, active.md slug
   `north-up-imaging-staged`, PyAutoArray#737), which grew out of
   `active/sky_orientation_euclid_dr1_and_library.md`. Phase 1b carries it.
 - Added later the same day: "update plan to end with a PyAutoReduce release
@@ -543,7 +543,7 @@ project. Both wait on the human.
 
 ## Linked epics
 
-- **`north-up-imaging-staged`** (`active/north_up_imaging_staged.md`,
+- **`north-up-imaging-staged`** (`complete/2026/12/north-up-imaging-staged.md`,
   PyAutoArray#737): phase 1b of this epic is the producer side of its FITS
   contract. PyAutoReduce writes the north-up FITS that the
   `orientation="wcs"` import consumes; frame products are in the detector
@@ -575,7 +575,7 @@ project. Both wait on the human.
   priority.
 - PyAutoReduce#97 (route A star selection): folded into phase 4 and fixed by
   PyAutoReduce#109; record `complete/2026/12/route-a-star-selection-wfc3-ir.md`.
-- `active/north_up_imaging_staged.md`: linked epic (phase 1b); a reciprocal
+- `complete/2026/12/north-up-imaging-staged.md`: linked epic (phase 1b); a reciprocal
   "Linked epics" line was added.
 - `active/sky_orientation_euclid_dr1_and_library.md`: origin of the north-up
   epic; cited, not edited.

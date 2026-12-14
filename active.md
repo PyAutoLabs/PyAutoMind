@@ -196,29 +196,6 @@
 - next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Added scaled_both (snr_noise+snr_soft scale with peak): constant clustering, best uniform chi2 (51 vs 183 at 1000), mixed on compact clump. HUMAN CHOSE more_peak 2026-12-11 (replaces scaled_soft): HilbertSNR default peak=0.15, peak_power=4 for imaging+interferometer; redo SLACS/BELLS fits. Next: library change via start_dev. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
 
-## plus-y-north-at-fits-load
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/737
-- issued: 2026-12-11
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: research (no claim/worktree; evidence in Science/scratch/plus_y_north_research_2026-12/)
-- prompt: active/plus_y_north_at_fits_load.md
-- repos:
-  - PyAutoArray (no branch — research, read-only)
-  - PyAutoGalaxy (no branch — research, read-only)
-  - PyAutoLens (no branch — research, read-only)
-- note: full A/B/C comparison chosen by human 2026-12-11 (expects A or whatever the research points to, building on A). Heart RED overridden by human 2026-12-11 (development only). Euclid DR1 shipped, gate cleared. Follow-up build prompts filed only after the human judges decision.md.
-- next: DECIDED 2026-12-11 by human: A staged. Build epic active/north_up_imaging_staged.md (phase 1 = north-up-import, PyAutoArray#738) (stage 1 phases 1-5 opt-in, stage 2 default switch). Research deliverable complete; human to close #737 and this task.
-- tier: judge — merge mode: human /prm
-
-## north-up-imaging-staged
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/737
-- issued: 2026-12-11
-- status: filed (umbrella epic; each phase is its own /start_dev at pick-up)
-- prompt: active/north_up_imaging_staged.md
-- repos:
-  - PyAutoArray (no branch — umbrella; each phase claims at its own /start_dev)
-- next: one convention (human 2026-12-13); phase 1 released 2026.12.13.1; 2a, 2b pending release; A1 shipped; B in library dev (PyAutoArray#745), then workspaces + A2 and euclid
-
 ## cluster-inference-tiers
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13

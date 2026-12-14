@@ -1,3 +1,7 @@
+Research for +y north at FITS load (PyAutoArray#737). Comparing options A, B and C, the human chose A, staged (2026-12-11). This became the epic `complete/2026/12/north-up-imaging-staged.md`, which shipped the north-up default in 2026.12.14.1. Evidence is in Science/scratch/plus_y_north_research_2026-12/.
+
+## Original prompt
+
 # Should PyAutoArray flip FITS rows at load so +y is north? (after Euclid DR1)
 
 Type: research

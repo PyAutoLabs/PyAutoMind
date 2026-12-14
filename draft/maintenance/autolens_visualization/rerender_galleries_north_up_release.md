@@ -1,0 +1,33 @@
+# Re-render the visualization galleries for the north-up release (2026.12.14.1), and fix the release trigger
+
+Type: maintenance
+Target: autolens_visualization
+Repos:
+- autolens_visualization
+- autogalaxy_visualization
+- PyAutoEyes
+Themes:
+- visualization
+- sky-orientation
+Difficulty: small
+Autonomy: supervised
+Priority: medium
+Status: formalised
+Consequence: judge
+Lane: any
+Epic: north-up-imaging-staged (left over at the epic's close, 2026-12-14; record `complete/2026/12/north-up-imaging-staged.md`)
+Filed: 2026-12-14
+Witness: both galleries' `gallery/viz_manifest.yaml` record the 2026.12.14.1 (or later) stack, every figure is re-rendered, imaging figures show the north-up layout and interferometer figures the north-south fix of 2026.12.12.1, and PyAutoEyes' board shows the new set; a note says why `render.yml` stopped firing on releases and the fix.
+
+## Why
+
+The north-up default (2026.12.14.1) and the interferometer uv fix (2026.12.12.1, PyAutoArray#735) change how images are oriented. Piece B promised "the usual Eyes re-render". `render.yml` in autolens_visualization and autogalaxy_visualization is meant to re-render on every PyAutoLens release, but its last runs were 2026-10-23 (manual dispatch). Neither 2026.12.12.1 nor 2026.12.14.1 triggered it.
+
+## Steps
+
+1. Find why `render.yml` did not run on the November and December releases: the trigger event, the dispatch from PyAutoHands' release workflow, or token permissions. Fix it, or record why it is manual now.
+2. Re-render both galleries with the released stack, through `/eyes`: the Eyes conductor, the gallery harness, scratch review in `$PYAUTO_EYES_SCRATCH`.
+3. Review the changed figures with the human. Expect flips of the imaging figures for real-data domains (simulated ones are unchanged, `PYROWS`), and of the interferometer domains. Then commit through each repo's PR flow.
+4. Check that PyAutoEyes refreshed (`eyes-refresh`).
+
+autofit_visualization and autocti_visualization have no sky images: check, and skip them if unaffected.
