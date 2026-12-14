@@ -222,4 +222,5 @@
 - prompt: active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md
 - repos:
   - PyAutoReduce: feature/stdpsf-ivm-sky
+  - autoreduce_workspace: feature/stdpsf-ivm-sky
 - tier: supervised — merge mode: human /prm

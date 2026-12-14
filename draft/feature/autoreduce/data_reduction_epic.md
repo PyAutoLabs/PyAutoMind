@@ -699,3 +699,6 @@ project. Both wait on the human.
 - 2026-12-14: skymatch fix DONE (PyAutoReduce#128 merged, #127 closed); record
   `complete/2026/12/skymatch-fallback.md`. Next: stdpsf IR IVM sky bug (now has a matched sky), 6c, 6d, 6e, phase 3, DNA pin record.
 - 2026-12-14: stdpsf IR IVM sky fix STARTED (PyAutoReduce#129); Heart GREEN at the door.
+- 2026-12-14: #129 re-measured the IVM sky: each chip uses its own subtracted sky (global min + match offset),
+  and the drizzle writes it back into MDRIZSKY; the bug was the collapse to the minimum. 6b wording corrected.
+  Filed `draft/bug/autoreduce/relative_cache_root_drops_flat_field_in_drizzle.md`.
