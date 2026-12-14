@@ -231,10 +231,12 @@
   - PyAutoGalaxy: feature/north-up-b-default-switch
   - PyAutoLens: feature/north-up-b-default-switch
   - PyAutoCTI: feature/north-up-b-default-switch
+  - autolens_workspace_test: feature/north-up-b-default-switch
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
 - note: NIRC2 merge gate cleared 2026-12-14 (PyAutoReduce#124 merged; complete/2026/12/nirc2-wcs-honest-label.md)
 - library-pr: https://github.com/PyAutoLabs/PyAutoCTI/pull/135
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/390
 - library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/228
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/746
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
@@ -243,6 +245,7 @@
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/746
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/926
+- downstream (2026-12-14): library PRs all green but HELD — euclid + autolens_workspace_test CI test against library main and their committed FITS lack card+WCS. autolens_workspace_test#390 stamps cluster/test fixture (pixels identical). Euclid native pin blocked by claim dr1-campaign-sed-status-root (stalled local commit, disjoint files) — awaiting human OK to coordinate. autolens_workspace/HowToLens tracked data already stamped (A1); A2 waits on cluster-list-from.
 - identifier (2026-12-14, human): fit identifier must not depend on sky frame; SKY_FRAME_IN_IDENTIFIER=False switch added, tag code kept (Galaxy b160ddf6, Lens 11b3579a4; suites 2905/1351 passed). NIRC2 gate PR: PyAutoReduce#124.
 - prm (2026-12-14): CTI#135 MERGED (7e9aaff3). Held: Nerves#228 (green, docs ship with Array), Array#746 (NIRC2 bug still draft), Galaxy#853 + Lens#926 (after Array). Re-run /prm once NIRC2 lands.
 - resume (2026-12-14): CTI native pin added (PyAutoCTI 92379af6, test_autocti 279 passed); Heart dev-ship GREEN after tick; 5 PRs opened (CTI#135, Nerves#228, Array#746, Galaxy#853, Lens#926), bodies checked, issue #745 stays open. Merge order (human /prm): CTI#135 first; NIRC2 bug must land before Array#746; then Nerves, Array, Galaxy, Lens. Next: workspaces (autolens/autogalaxy_workspace, HowToLens) + A2 + euclid via /start_workspace in the same release.
