@@ -223,14 +223,16 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/123
 - issued: 2026-12-14
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: /home/jammy/Code/PyAutoLabs-wt/nirc2-wcs-honest-label
 - repos:
   - PyAutoReduce: feature/nirc2-wcs-honest-label
   - autoreduce_workspace: feature/nirc2-wcs-honest-label
 - prompt: active/nirc2_mosaic_wcs_must_stop_claiming_north_up_before_default_switch.md
 - epic: data-reduction (gate for north-up-b-default-switch: must land before PyAutoArray#746 merges)
-- next: option A approved 2026-12-14 (honest rotated WCS from ROTPOSN-INSTANGL + narrow offset; fallback no celestial claim). Build, test, ship library then workspace.
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/124
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/19
+- next (2026-12-14): built (Reduce 6d5cdd5, workspace 12019df), test_autoreduce 619 passed; Heart STALE (not polled), PRs opened on human OK. Unverified on real data: ROTMODE spelling, offset sign. Human /prm: Reduce#124 then workspace#19; then /prm the held north-up B PRs.
 - tier: supervised — merge mode: human /prm
 
 ## north-up-b-default-switch
@@ -257,6 +259,7 @@
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/746
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/926
+- identifier (2026-12-14, human): fit identifier must not depend on sky frame; SKY_FRAME_IN_IDENTIFIER=False switch added, tag code kept (Galaxy b160ddf6, Lens 11b3579a4; suites 2905/1351 passed). NIRC2 gate PR: PyAutoReduce#124.
 - prm (2026-12-14): CTI#135 MERGED (7e9aaff3). Held: Nerves#228 (green, docs ship with Array), Array#746 (NIRC2 bug still draft), Galaxy#853 + Lens#926 (after Array). Re-run /prm once NIRC2 lands.
 - resume (2026-12-14): CTI native pin added (PyAutoCTI 92379af6, test_autocti 279 passed); Heart dev-ship GREEN after tick; 5 PRs opened (CTI#135, Nerves#228, Array#746, Galaxy#853, Lens#926), bodies checked, issue #745 stays open. Merge order (human /prm): CTI#135 first; NIRC2 bug must land before Array#746; then Nerves, Array, Galaxy, Lens. Next: workspaces (autolens/autogalaxy_workspace, HowToLens) + A2 + euclid via /start_workspace in the same release.
 - tier: supervised — merge mode: human /prm
