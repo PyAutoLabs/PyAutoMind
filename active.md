@@ -233,7 +233,7 @@
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/22
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/orientation-wording-north-up
 - prompt: active/orientation_wording_when_north_up_default_ships.md
 - repos:
@@ -242,3 +242,7 @@
   - autolens_workspace_test: feature/orientation-wording-north-up
 - coordination: shares PyAutoReduce and autoreduce_workspace with stdpsf-ivm-sky (human 2026-12-14); docs/wording only, no overlapping hunks
 - tier: supervised — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/131
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/391
+- next: human /prm, PyAutoReduce#131 first (docs only); full reduce_parity fits not run (archive data absent)
