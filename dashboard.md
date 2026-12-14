@@ -1964,7 +1964,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/orientation_wording_when_north_up_default_ships.md">Update PyAutoReduce and autoreduce_workspace orientation wording when the north-up default ships</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/22">issue #22</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/orientation_wording_when_north_up_default_ships.md">Update PyAutoReduce and autoreduce_workspace orientation wording when the north-up default ships</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/22">issue #22</a> — issued 2026-12-14 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/131">PyAutoReduce#131</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/23">autoreduce_workspace#23</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/391">autolens_workspace_test#391</a></summary>
 
 ```
 Use the start-dev skill. active/orientation_wording_when_north_up_default_ships.md
