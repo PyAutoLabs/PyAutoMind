@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-14T17:20:07Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-14T17:21:45Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,12 +46,6 @@
     },
     {
       "severity": "yellow",
-      "text": "North-up B: switch the default FITS load to north-up (orientation=\"wcs\") \u2014 library-shipped, workspace-pending",
-      "url": "https://github.com/PyAutoLabs/PyAutoCTI/pull/135",
-      "prompt": "Use the start-dev skill. active/north_up_b_default_switch.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
@@ -88,12 +82,6 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#746 \u2014 North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/746",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#744 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/744",
       "prompt": null
@@ -118,14 +106,26 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#853 \u2014 North-up B: switch the default FITS load to north-up (orientation=\"wcs\")",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/853",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#848 \u2014 north-up-typed-writers",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#922 \u2014 Why",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/922",
       "prompt": null
     }
   ]
