@@ -684,3 +684,7 @@ project. Both wait on the human.
   phase 3; NIRC2 honest WCS before north-up B. Open ruling: F160W exposures bar-1 criterion vs 6a.
 - 2026-12-14: phase 6 slice 6b STARTED (PyAutoReduce#125): measure the sky per exposure; Heart RED
   overridden by the human (not in the reduce repos).
+- 2026-12-14: 6b witness ruled by the human ("Accept and ship"): library sky 0.8-1.3% below the
+  project's (source masking + full chip; project recipe reproduced exactly). IR frame products'
+  leftover sky 0.45 -> ~0.007 e-/s. Two follow-ups filed: skymatch silently falls back to globalmin
+  (skypac/spherical_geometry), and stdpsf IVM sky uses MAST MDRIZSKY on IR.
