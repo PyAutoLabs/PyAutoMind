@@ -688,3 +688,5 @@ project. Both wait on the human.
   project's (source masking + full chip; project recipe reproduced exactly). IR frame products'
   leftover sky 0.45 -> ~0.007 e-/s. Two follow-ups filed: skymatch silently falls back to globalmin
   (skypac/spherical_geometry), and stdpsf IVM sky uses MAST MDRIZSKY on IR.
+- 2026-12-14: 6b SHIPPED to PRs (PyAutoReduce#126, autoreduce_workspace#20), awaiting /prm; Heart STALE
+  (reduce repos not polled) shipped with the human's OK. Next: 6c, 6d, 6e, phase 3; 6b follow-ups filed.

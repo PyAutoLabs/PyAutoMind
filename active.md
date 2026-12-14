@@ -311,7 +311,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/125
 - issued: 2026-12-14
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6b-exposure-sky
 - prompt: active/data_reduction_p6b_exposure_sky.md
 - repos:
@@ -319,3 +319,6 @@
   - autoreduce_workspace: feature/data-reduction-p6b-exposure-sky
 - heart-override: Heart RED at the door 2026-12-14 (autolens_workspace_test smoke, PyAutoHands Dashboard); human overrode
 - tier: supervised — merge mode: human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/126
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/20
+- ship (2026-12-14): Heart dev-ship STALE (reduce repos not polled); shipped with the human's OK. Merge order (human /prm): PyAutoReduce#126 then autoreduce_workspace#20.
