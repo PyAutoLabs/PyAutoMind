@@ -270,26 +270,6 @@
 - coordination: euclid_strong_lens_modeling_pipeline shared with north-up-b-default-switch (human OK 2026-12-14): that task pins config/general.yaml + hpc/config/general.yaml to fits default_orientation native; this task's unpushed commit f2188a2 touches only hpc/README.md + hpc/campaign/dr1.yaml (disjoint).
 - tier: glance — worker stops at PR-open
 
-## cluster-list-from
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/743
-- issued: 2026-12-13
-- status: awaiting-merge
-- prompt: active/cluster_usability_p3_9_workspace_list_from.md
-- epic: cluster-usability (phase 3.9)
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- worktree: ~/Code/PyAutoLabs-wt/cluster-list-from
-- repos:
-  - autolens_workspace: feature/cluster-list-from
-  - HowToLens: feature/cluster-list-from
-  - autolens_profiling: feature/cluster-list-from
-- coordination: autolens_workspace and HowToLens shared with north-up-b-default-switch (human OK 2026-12-14) for A2: that task edits dataset/group/* coordinate files only (and euclid); this task's PRs touch scripts/cluster/* and notebooks/cluster/* (autolens_workspace#744) and the HowToLens chapter 4 cluster tutorial (HowToLens#144) — disjoint.
-- tier: human-required — merge mode: human /prm
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/744
-- workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/144
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/557 (MERGED 2026-12-13, 7f5350d0e)
-- release-gate: PyAutoLens
-- next: PRs open 2026-12-13; all four scripts pass in test mode. Pandora cold laptop: first batch (compile) 256.4 -> 44.2 s, whole script 1749 -> 1779 s (host slower in after run). #744/#144 merge after a PyAutoLens release with #922; #557 can merge any time. Human /prm.
-
 ## cluster-inference-tiers
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13

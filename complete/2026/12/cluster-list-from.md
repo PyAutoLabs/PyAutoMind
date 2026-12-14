@@ -1,3 +1,9 @@
+Cluster usability 3.9: the cluster scripts in autolens_workspace and the HowToLens chapter 4 cluster tutorial build one `AnalysisPoint` per family with `al.AnalysisPoint.list_from(dataset_list=..., solver=..., fit_positions_cls=...)`; the factor graph, results and visualization stay per family. autolens_profiling's cluster script was switched too.
+
+Merged: PyAutoLabs/autolens_profiling#557 (2026-12-13), PyAutoLabs/autolens_workspace#744 and PyAutoLabs/HowToLens#144 (2026-12-14, after PyAutoLabs/PyAutoLens#922 shipped in 2026.12.14.1). All four cluster scripts passed in test mode; both PRs' CI green at merge.
+
+## Original prompt
+
 ---
 type: feature
 target: autolens_workspace
