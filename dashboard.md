@@ -1988,7 +1988,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md">Library PSF weight map uses MAST's MDRIZSKY as the science sky…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/129">issue #129</a> — issued 2026-12-14 — library-dev</summary>
+<details><summary>📋 <a href="active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md">Library PSF weight map uses MAST's MDRIZSKY as the science sky…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/129">issue #129</a> — issued 2026-12-14 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/130">PyAutoReduce#130</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/21">autoreduce_workspace#21</a></summary>
 
 ```
 Use the start-dev skill. active/stdpsf_ivm_sky_uses_mast_mdrizsky_on_ir.md
