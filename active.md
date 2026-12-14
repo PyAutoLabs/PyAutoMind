@@ -227,3 +227,18 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/130
 - workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/21
 - ship (2026-12-14): Heart dev-ship STALE (reduce repos not polled); shipped with the human's OK. Merge order (human /prm): PyAutoReduce#130 then autoreduce_workspace#21.
+- coordination: shares PyAutoReduce and autoreduce_workspace with orientation-wording-north-up (human 2026-12-14); no overlapping hunks
+
+## orientation-wording-north-up
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/22
+- issued: 2026-12-14
+- session: Claude Code desktop (Opus 5.5)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/orientation-wording-north-up
+- prompt: active/orientation_wording_when_north_up_default_ships.md
+- repos:
+  - PyAutoReduce: feature/orientation-wording-north-up
+  - autoreduce_workspace: feature/orientation-wording-north-up
+  - autolens_workspace_test: feature/orientation-wording-north-up
+- coordination: shares PyAutoReduce and autoreduce_workspace with stdpsf-ivm-sky (human 2026-12-14); docs/wording only, no overlapping hunks
+- tier: supervised — merge mode: human /prm

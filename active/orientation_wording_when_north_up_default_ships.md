@@ -17,6 +17,7 @@ Witness: no PyAutoReduce doc or workspace guide says the default load is "native
 Lane: wsl-data
 Epic: data-reduction
 Filed: 2026-12-13
+Issued: 2026-12-14
 
 North-up task B shipped in 2026.12.14.1 (record `complete/2026/12/north-up-b-default-switch.md`) without this, so the wording is stale now: do it next.
 Today every mosaic load in the workspace passes `orientation="wcs"` explicitly, so nothing breaks;
