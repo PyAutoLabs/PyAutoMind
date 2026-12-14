@@ -233,6 +233,7 @@
   - PyAutoCTI: feature/north-up-b-default-switch
   - autolens_workspace_test: feature/north-up-b-default-switch
   - euclid_strong_lens_modeling_pipeline: feature/north-up-b-default-switch
+  - autolens_workspace: feature/north-up-b-default-switch
 - prompt: active/north_up_b_default_switch.md
 - epic: north-up-imaging-staged (piece B; workspaces and euclid follow once their claims clear)
 - note: NIRC2 merge gate cleared 2026-12-14 (PyAutoReduce#124 merged; complete/2026/12/nirc2-wcs-honest-label.md)
@@ -278,6 +279,7 @@
   - autolens_workspace: feature/cluster-list-from
   - HowToLens: feature/cluster-list-from
   - autolens_profiling: feature/cluster-list-from
+- coordination: autolens_workspace and HowToLens shared with north-up-b-default-switch (human OK 2026-12-14) for A2: that task edits dataset/group/* coordinate files only (and euclid); this task's PRs touch scripts/cluster/* and notebooks/cluster/* (autolens_workspace#744) and the HowToLens chapter 4 cluster tutorial (HowToLens#144) — disjoint.
 - tier: human-required — merge mode: human /prm
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/744
 - workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/144
