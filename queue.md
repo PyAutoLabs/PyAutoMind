@@ -82,51 +82,61 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
+## 1. Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
+- kind: prompt
+- ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
+- note: Prioritise the existing four phases in order. Verify the P1-inv model used by the EP project against the prototype before the HST shear analysis.
+
+## 2. Effective line-of-sight shear for lens modelling and simulations
+- kind: prompt
+- ref: draft/feature/autolens/effective_los_shear.md
+- note: Second HST prerequisite. Include both simulated and fitted images and test the ExternalShear limit.
+
+## 3. Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
 - note: Phase 1 of the joint-inversion epic, queued on its own so it goes before the smaller phase 1b and 1c items (the planner takes one phase task per epic per batch and picked 1b). Human asked in chat 2026-12-11 for phase 1 to be taken next.
 
-## 2. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
+## 4. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_epic.md
 - note: Epic queued by the human in chat 2026-12-11 after the phase 0 sign-off; next phase is 1 (PyAutoArray joint inversion, summed case).
 
-## 3. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+## 5. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 4. autofit.campaign: zip_complete success check accepts a glob pattern
+## 6. autofit.campaign: zip_complete success check accepts a glob pattern
 - kind: prompt
 - ref: draft/feature/autofit/campaign_zip_complete_pattern.md
 - note: blocker of dr1_campaign_zip_success_checks (Q22)
 
-## 5. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
+## 7. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
 
-## 6. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
+## 8. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
 - kind: prompt
 - ref: draft/research/autofit/hpc_campaign_epic.md
 
-## 7. Results library — index, complete, export and ship thousands of PyAutoFit results
+## 9. Results library — index, complete, export and ship thousands of PyAutoFit results
 - kind: prompt
 - ref: draft/feature/autofit/results_library_epic.md
 
-## 8. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
+## 10. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 
-## 9. Cluster usability — from the first plot to a paper-scale fit
+## 11. Cluster usability — from the first plot to a paper-scale fit
 - kind: prompt
 - ref: draft/feature/autolens/cluster_usability.md
 
-## 10. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
+## 12. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
 - kind: prompt
 - ref: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
 
-## 11. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
+## 13. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
