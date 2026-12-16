@@ -1,3 +1,16 @@
+## Shipped
+
+Concurrent targeted smoke runs no longer overwrite each other's script list: PyAutoLabs/PyAutoHeart#403 (issue PyAutoLabs/PyAutoHeart#402).
+
+- Two `pyauto-heart smoke --targeted` runs of one workspace shared one list file, so one ran the other's scripts and could still exit 0. Each run now has its own folder, `smoke-runtime/<workspace>/runs/<run>/`, for its list, report and `--jobs` log, kept 14 days.
+- A run fails and names the scripts when those that ran are not those it selected, or when there is no report. With `--jobs` the parent checks this too.
+- Paths changed: targeted reports left `<workspace>/test-results/targeted/`, and `--jobs` logs left `smoke-runtime/<workspace>/smoke.log`.
+- PyAutoHeart suite 1788 passed; CI green on 3.12 and 3.13; two overlapping real runs on `autofit_workspace` each ran their own selection.
+
+Not covered: a run can still rebuild the cached environment, or wipe `output/`, while another is using it. Filed as `draft/bug/pyautoheart/smoke_env_rebuild_and_output_wipe_under_running_run.md`.
+
+## Original prompt
+
 # Heart: concurrent targeted smoke runs overwrite each other's script list and can pass on the wrong scripts
 
 Type: bug

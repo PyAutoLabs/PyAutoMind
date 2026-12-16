@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2716 records across 12 buckets.
+2718 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -193,6 +193,7 @@ markers; everything below GENERATED is rebuilt.
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)
 - [group-subhalo-sensitivity](2026/12/group-subhalo-sensitivity.md)
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
+- [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1

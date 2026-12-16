@@ -240,18 +240,6 @@
 - repos:
   - autolens_workspace: feature/mass-sheet-frame-example
 
-## heart-targeted-smoke-race
-- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/402
-- issued: 2026-12-16
-- session: claude-code desktop (WSL), session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/403
-- worktree: ~/Code/PyAutoLabs-wt/heart-targeted-smoke-race
-- repos:
-  - PyAutoHeart: feature/heart-targeted-smoke-race
-- prompt: active/targeted_smoke_shared_list_race.md
-- tier: supervised — merge mode: human /prm
-
 ## f160w-write-up
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/27
 - issued: 2026-12-16
