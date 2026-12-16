@@ -728,6 +728,6 @@ project. Both wait on the human.
 - 2026-12-16: phase 6 PRs OPEN, merge in order: PyAutoReduce 140 (residuals), 141 (6e), 142 (6c), 143 (6d), 144 (WFC3/IR default), then autoreduce_workspace 25.
 - 2026-12-16: Keck NIRC2 sky angle fixed, PyAutoReduce 146 OPEN (independent of the stack). North-up resampling and CRVAL stay open.
 - 2026-12-16: PyAutoReduce 140-144 MERGED (main 536a4f5). Closed: residuals, 6c, 6e. Open: 6d until autoreduce_workspace 25 merges; keck-sky-angle (146).
-  Filed from 6c: `draft/feature/autoreduce/f160w_exposure_star_numbers_from_a_workspace_script.md`.
+  Filed from 6c: `active/f160w_exposure_star_numbers_from_a_workspace_script.md`.
 - 2026-12-16: autoreduce_workspace 25 and PyAutoReduce 146 MERGED. Phase 6a to 6e are all shipped. Open in phase 6: the F160W star script, Keck
   north-up resampling and CRVAL, and the two other phase 6 drafts (epsf route, promote routes).

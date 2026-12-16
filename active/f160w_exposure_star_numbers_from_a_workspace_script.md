@@ -26,3 +26,5 @@ bar reads passed, so the row still says "in research".
 
 Report the two worse stars rather than dropping them: 3.5% (slacs0252) and 4.6% (the slacs0946 G = 18.9 star, central pixel
 low, cause not known). Needs the cached SLACS F160W exposures and network access for Gaia.
+
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/147
