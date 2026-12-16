@@ -1929,7 +1929,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/keck_nirc2_sky_angle_sign.md">The Keck NIRC2 sky angle has the wrong offset sign</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/145">issue #145</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/keck_nirc2_sky_angle_sign.md">The Keck NIRC2 sky angle has the wrong offset sign</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/145">issue #145</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/146">PyAutoReduce#146</a></summary>
 
 ```
 Use the start-dev skill. active/keck_nirc2_sky_angle_sign.md

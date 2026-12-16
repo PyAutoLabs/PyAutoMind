@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 26 in flight",
-  "updated": "2026-12-16T12:46:54Z",
+  "updated": "2026-12-16T12:47:50Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -64,6 +64,12 @@
     },
     {
       "severity": "yellow",
+      "text": "The Keck NIRC2 sky angle has the wrong offset sign \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/146",
+      "prompt": "Use the start-dev skill. active/keck_nirc2_sky_angle_sign.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Latent smoke scripts fail since the MassSheetFrame latents \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/392",
       "prompt": "Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md"
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#743 \u2014 north-up-typed-writers",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/743",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1857 \u2014 north-up-p2a-fit-identifier",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1857",
       "prompt": null
     }
   ]
