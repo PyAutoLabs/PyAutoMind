@@ -1817,6 +1817,14 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
+<details><summary>📋 <a href="active/data_reduction_p7_1_f160w_write_up.md">Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/27">issue #27</a> — issued 2026-12-16 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/927">issue #927</a> — issued 2026-12-16 — library-shipped, awaiting-merge (merge PyAutoGalaxy#865 first, then this straight after) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/929">PyAutoLens#929</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
@@ -1845,14 +1853,6 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 ```
 Use the start-dev skill. active/fixed_stage_comparison_problems_phase2b_pixelized.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/gnfw_m200_ignores_inner_slope.md">M200, r200 and concentration of a gNFW ignore its inner slope</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863">issue #863</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867">PyAutoGalaxy#867</a> — ⏳ pending release: PyAutoGalaxy</summary>
-
-```
-Use the start-dev skill. active/gnfw_m200_ignores_inner_slope.md
 ```
 
 </details>
@@ -3716,9 +3716,9 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> |
-| 2026-12-16 | issued | <a href="active/gnfw_m200_ignores_inner_slope.md">M200, r200 and concentration of a gNFW ignore its inner slope</a> |
 | 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> |
 | 2026-12-16 | issued | <a href="active/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script…</a> |
+| 2026-12-16 | issued | <a href="active/data_reduction_p7_1_f160w_write_up.md">Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-13 | issued | <a href="active/cluster_usability_p5_inference_tiers.md">---</a> |
@@ -3941,9 +3941,9 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `active/gnfw_m200_ignores_inner_slope.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#868](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868) — `complete/2026/12/deflections-memo-numpy-grid.md`
+- [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `complete/2026/12/gnfw-m200-inner-slope.md`
 - [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `complete/2026/12/lens-calc-jacobian-rotation.md`
 - [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoGalaxy#862](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862) — `complete/2026/12/mge-clamp-ell-comps-gradient.md`

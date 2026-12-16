@@ -1,3 +1,17 @@
+## Shipped
+
+M200, r200 and the concentration of a gNFW now use its inner slope: PyAutoLabs/PyAutoGalaxy#867 (issue PyAutoLabs/PyAutoGalaxy#863).
+
+- `AbstractgNFW.concentration` solved the NFW relation for every inner slope. `gNFW` now solves with its own enclosed mass, by bracketing. `inner_slope = 1` uses the NFW solver, so NFW values are bit-identical.
+- The input mass of `gNFWVirialMassConcSph` is recovered to 1e-6 at slopes 0.2 to 1.9, and M200 equals a direct integral at slopes up to 2.4.
+- PyAutoGalaxy suite, run serially, 3134 passed, 4 skipped; PyAutoLens 1351 passed, 1 xfailed, on a checkout two commits behind main; CI green.
+
+Not covered: `cNFW` also uses the NFW relation and ignores its core. M200 is 0.1% too high for the default 0.01 arcsec core and 4.7% too high for a 0.5 arcsec core (`kappa_s = 0.06`, `scale_radius = 10`).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
+
+## Original prompt
+
 # M200, r200 and concentration of a gNFW ignore its inner slope
 
 Type: bug

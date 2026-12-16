@@ -228,26 +228,12 @@
 - repos:
   - PyAutoLens: feature/effective-los-shear
 
-## gnfw-m200-inner-slope
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
-- conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- prompt: active/gnfw_m200_ignores_inner_slope.md
-- tier: supervised — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/gnfw-m200-inner-slope
-- repos:
-  - PyAutoGalaxy: feature/gnfw-m200-inner-slope
-
 ## mass-sheet-frame-example
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
 - status: workspace-dev
-- note: waits for gnfw-m200-inner-slope to merge first
+- note: upstream M200 fix merged 2026-12-16 (PyAutoGalaxy#867)
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame-example

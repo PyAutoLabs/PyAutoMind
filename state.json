@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-16T14:04:11Z",
+  "updated": "2026-12-16T14:05:49Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Line-of-sight shear fields with ray tracing \u2014 library-shipped, awaiting-merge (merge PyAutoGalaxy#865 first, then this straight after)",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/929",
       "prompt": "Use the start-dev skill. active/effective_los_shear_s1_line_of_sight_fields.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "M200, r200 and concentration of a gNFW ignore its inner slope \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
-      "prompt": "Use the start-dev skill. active/gnfw_m200_ignores_inner_slope.md"
     },
     {
       "severity": "yellow",
@@ -118,14 +112,20 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 M200, r200 and concentration of a gNFW ignore its inner slope",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#868 \u2014 deflections-memo-numpy-grid",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
       "prompt": null
     }
   ]
