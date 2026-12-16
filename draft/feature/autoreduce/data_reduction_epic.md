@@ -720,3 +720,6 @@ project. Both wait on the human.
   bug with 6c; also open: DNA pin record, 6d, 6e, phase 3.
 - 2026-12-16: rest of phase 6 STARTED under --auto on the human's "do everything left in phase 6 autonomously": registration residuals, 6e, 6c, 6d
   (one stack, PRs on the human's go); Keck north-up assessed after them.
+- 2026-12-16: registration residuals, 6e, 6c and 6d BUILT and reviewed (local stack, not pushed). Review caught chance cosmic-ray pairs
+  passing as a registration on ACS/UVIS; fixed. For the human: F160W bar-1 ruling; default `cr_method` for WFC3/IR. Keck north-up NOT done:
+  first Gaia check shows the sky angle of the label is about 0.66 deg off (see the prompt); needs a ruling on the offset and on CRVAL.

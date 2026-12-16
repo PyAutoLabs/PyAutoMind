@@ -34,4 +34,23 @@ Evidence: `docs/design/fits_contract.md` (non-conforming products), `test_autore
 (NIRC2 strict xfail), the finding comment on PyAutoReduce#103. Related: Keck frame products write no
 header WCS at all (deferred to phase 6c by the contract doc).
 
+## First astrometric numbers (2026-12-16, data-reduction phase 6 session)
+
+The rotator angle was checked against Gaia DR3 on eight public KOA frames of M5, M92 and M15
+(rotator 0, 45 and 90 degrees; 9 to 21 stars each; 4 to 5 mas residuals):
+
+- Parity and direction of rotation of the #123 label are right.
+- The angle is not. After 2015 the label is off by -0.66 degrees on average (-0.61 to -0.74, seven
+  frames): the offset that fits is about -0.40, where the code adds +0.262. The one earlier frame
+  fits -0.256, the published 0.252 with its sign reversed.
+- The distortion correction does not explain it (on, off and reversed all agree).
+- Open: why the later offset is -0.40 and not -0.26. Settle this before resampling north-up,
+  because resampling would bake the error into the pixels.
+- Header pointing was 2 to 9 arcsec off, so CRVAL must come from sources in the field.
+
+Table, limits and the one-off solver: laptop `Science/scratch/keck_nirc2_orientation_2026-12-16/`.
+
+Needs the human: which offset to adopt, and what CRVAL is tied to in a 10 arcsec field with no
+catalogue star.
+
 <!-- formalised by the Intake (Conception) Agent on 2026-12-12 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/023a84ab-0df3-4ef6-8b1a-35839f47e92b/scratchpad/intake/nirc2.md -->

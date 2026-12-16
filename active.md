@@ -249,6 +249,7 @@
 - prompt: active/frame_registration_residuals_wrong_but_reliable.md
 - repos:
   - PyAutoReduce: feature/frame-registration-residuals
+- progress: built, tested and independently reviewed 2026-12-16; local commits only, waiting for the human's OK to push (Heart does not poll the reduce repos)
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -261,6 +262,7 @@
 - prompt: active/data_reduction_p6e_align_and_ir_cosmic_rays.md
 - repos:
   - PyAutoReduce: feature/data-reduction-p6e-align-cr
+- progress: built, tested and independently reviewed 2026-12-16; local commits only, waiting for the human's OK to push (Heart does not poll the reduce repos)
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -273,6 +275,7 @@
 - prompt: active/data_reduction_p6c_wfc3ir_exposure_product.md
 - repos:
   - PyAutoReduce: feature/data-reduction-p6c-exposures
+- progress: built, tested and independently reviewed 2026-12-16; local commits only, waiting for the human's OK to push (Heart does not poll the reduce repos)
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -285,6 +288,8 @@
 - prompt: active/pyautoreduce_should_check_that_the_packaged_cuto.md
 - repos:
   - PyAutoReduce: feature/data-reduction-p6d-centring
+  - autoreduce_workspace: feature/data-reduction-p6-rest
+- progress: built, tested and independently reviewed 2026-12-16; local commits only, waiting for the human's OK to push (Heart does not poll the reduce repos)
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: glance — merge mode: human /prm
 
