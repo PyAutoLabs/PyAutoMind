@@ -236,3 +236,14 @@
   - PyAutoReduce: feature/frames-manifest-jacobian
   - autoreduce_workspace: feature/frames-manifest-jacobian
 - tier: supervised — merge mode: human /prm
+
+## codex-shift-crash-reporting
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/858
+- issued: 2026-12-16
+- session: Codex desktop
+- location: github-api-only (no local task worktree)
+- status: library-dev
+- prompt: active/codex_shift_crash_reporting.md
+- repos:
+  - PyAutoBrain: feature/codex-shift-crash-reporting
+- tier: human-required — merge mode: human /prm
