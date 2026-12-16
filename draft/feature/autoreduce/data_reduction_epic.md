@@ -701,7 +701,7 @@ project. Both wait on the human.
 - 2026-12-14: stdpsf IR IVM sky fix STARTED (PyAutoReduce#129); Heart GREEN at the door.
 - 2026-12-14: #129 re-measured the IVM sky: each chip uses its own subtracted sky (global min + match offset),
   and the drizzle writes it back into MDRIZSKY; the bug was the collapse to the minimum. 6b wording corrected.
-  Filed `active/relative_cache_root_drops_flat_field_in_drizzle.md`.
+  Filed `complete/2026/12/relative-cache-root-flat.md`.
 - 2026-12-14: stdpsf IR IVM sky fix SHIPPED to PRs (PyAutoReduce#130, autoreduce_workspace#21), awaiting /prm.
 - 2026-12-14: stdpsf IR IVM sky fix DONE (PyAutoReduce#130, autoreduce_workspace#21 merged; #129 closed); record
   `complete/2026/12/stdpsf-ivm-sky.md`. All 6b follow-ups done except the DNA pin record. Next: relative cache-root
@@ -709,3 +709,5 @@ project. Both wait on the human.
 - 2026-12-16: relative cache-root flat fix STARTED (PyAutoReduce#132). Next after it: joint-inversion 1c, then 6c.
 - 2026-12-16: relative cache-root flat fix SHIPPED to PR (PyAutoReduce#133), awaiting /prm; Heart STALE (reduce repos not polled)
   shipped with the human's OK. Next: joint-inversion 1c, then 6c.
+- 2026-12-16: relative cache-root flat fix DONE (PyAutoReduce#133 merged, #132 closed); record
+  `complete/2026/12/relative-cache-root-flat.md`. Next: joint-inversion 1c, then 6c; also open: DNA pin record, 6d, 6e, phase 3.
