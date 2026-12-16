@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 25 |
+| [In flight](#in-flight) | 26 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 337 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -132,15 +132,7 @@ _(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 23
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 22
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -226,6 +218,14 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> — autolens · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/effective_los_shear.md
 ```
 
 </details>
@@ -1937,6 +1937,14 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
+<details><summary>📋 <a href="active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860">issue #860</a> — issued 2026-12-16 — library-dev</summary>
+
+```
+Use the start-dev skill. active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/544">issue #544</a> — issued 2026-12-04 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/548">autolens_profiling#548</a></summary>
 
 ```
@@ -2100,7 +2108,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 30 · ral 28 · wsl-data 26 · gpu 1
+Lanes: any 254 · local-dev 30 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2564,15 +2572,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 55</summary>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
-```
-
-</details>
+<summary><b>bug</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3768,7 +3768,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md">The mass-sheet frame</a> |
 | 2026-12-16 | issued | <a href="active/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the…</a> |
 | 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> |
-| 2026-12-16 | filed | <a href="draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> |
+| 2026-12-16 | issued | <a href="active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> |
 | 2026-12-16 | issued | <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> |
 | 2026-12-16 | issued | <a href="active/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged…</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
@@ -3909,7 +3909,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-59 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3944,7 +3944,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
 - `draft/bug/autogalaxy/lmp_chameleon_light_clamp_biases_deflections.md — unknown theme keyword(s): mass-profiles, light-profiles`
-- `draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md — unknown theme keyword(s): jax, mass-profiles`
 - `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
