@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-16T14:02:38Z",
+  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
+  "updated": "2026-12-16T14:04:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,12 +43,6 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Galaxy deflections crash in JAX when the grid is an ordinary NumPy\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
-      "prompt": "Use the start-dev skill. active/deflections_memo_jax_fold_numpy_grid.md"
     },
     {
       "severity": "yellow",
@@ -124,8 +118,14 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#868 \u2014 Galaxy deflections crash in JAX when the grid is an ordinary NumPy\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 M200, r200 and concentration of a gNFW ignore its inner slope",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     }
   ]

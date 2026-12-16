@@ -237,7 +237,6 @@
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
 - conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/gnfw_m200_ignores_inner_slope.md
-- conflict-override: deflections-memo-numpy-grid (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/gnfw-m200-inner-slope
 - repos:
@@ -254,21 +253,6 @@
 - worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame-example
 - repos:
   - autolens_workspace: feature/mass-sheet-frame-example
-
-## deflections-memo-numpy-grid
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868
-- conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- conflict-override: gnfw-m200-inner-slope (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- prompt: active/deflections_memo_jax_fold_numpy_grid.md
-- tier: judge — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/deflections-memo-numpy-grid
-- repos:
-  - PyAutoGalaxy: feature/deflections-memo-numpy-grid
 
 ## heart-targeted-smoke-race
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/402
