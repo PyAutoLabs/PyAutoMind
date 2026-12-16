@@ -229,7 +229,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/928
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/928
 - conflict-override: effective-los-shear (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
 - conflict-override: mge-clamp-ell-comps-gradient (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md
