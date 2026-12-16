@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 335 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -132,7 +132,7 @@ _(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 22
+**Highest priority** (filed as `high`) — showing 12 of 23
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -146,6 +146,14 @@ Use the start-dev skill. draft/docs/autolens_assistant/ai_options_page_autolens_
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautoheart/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script list…</a> — pyautoheart · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautoheart/targeted_smoke_shared_list_race.md
 ```
 
 </details>
@@ -218,14 +226,6 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> — autolens · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/effective_los_shear.md
 ```
 
 </details>
@@ -1897,14 +1897,6 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/lens_calc_critical_curves_ignore_jacobian_rotation.md">LensCalc critical curves are wrong for multi-plane lenses</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/864">issue #864</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865">PyAutoGalaxy#865</a> — ⏳ pending release: PyAutoGalaxy</summary>
-
-```
-Use the start-dev skill. active/lens_calc_critical_curves_ignore_jacobian_rotation.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -2060,7 +2052,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 32 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 253 · local-dev 33 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2524,12 +2516,20 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 55</summary>
+<summary><b>bug</b> — 56</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautoheart/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script list…</a> — pyautoheart · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautoheart/targeted_smoke_shared_list_race.md
 ```
 
 </details>
@@ -3726,7 +3726,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> |
 | 2026-12-16 | issued | <a href="active/gnfw_m200_ignores_inner_slope.md">M200, r200 and concentration of a gNFW ignore its inner slope</a> |
 | 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> |
-| 2026-12-16 | issued | <a href="active/lens_calc_critical_curves_ignore_jacobian_rotation.md">LensCalc critical curves are wrong for multi-plane lenses</a> |
+| 2026-12-16 | filed | <a href="draft/bug/pyautoheart/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script…</a> |
 | 2026-12-16 | issued | <a href="active/deflections_memo_jax_fold_numpy_grid.md">Galaxy deflections crash in JAX when the grid is an ordinary NumPy…</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
@@ -3950,8 +3950,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoGalaxy**
 
 - [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `active/gnfw_m200_ignores_inner_slope.md`
-- [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `active/lens_calc_critical_curves_ignore_jacobian_rotation.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
+- [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `complete/2026/12/lens-calc-jacobian-rotation.md`
 - [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoGalaxy#862](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862) — `complete/2026/12/mge-clamp-ell-comps-gradient.md`
 - [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`

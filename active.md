@@ -213,23 +213,6 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
-## lens-calc-jacobian-rotation
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/864
-- issued: 2026-12-16
-- session: Claude Code desktop; session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865
-- note: effective-los-shear (PyAutoLens#929) depends on this; merge this first, then PyAutoLens#929 straight after: two PyAutoLens tests fail on main in between
-- conflict-override: mge-clamp-ell-comps-gradient (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- conflict-override: gnfw-m200-inner-slope (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- prompt: active/lens_calc_critical_curves_ignore_jacobian_rotation.md
-- conflict-override: deflections-memo-numpy-grid (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- tier: judge — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/lens-calc-jacobian-rotation
-- repos:
-  - PyAutoGalaxy: feature/lens-calc-jacobian-rotation
-
 ## effective-los-shear
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 - issued: 2026-12-16

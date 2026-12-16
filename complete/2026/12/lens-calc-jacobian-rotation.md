@@ -1,3 +1,16 @@
+## lens-calc-jacobian-rotation
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/864
+- completed: 2026-12-16
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865
+- summary: |
+    Merged 86830a4f on the human's command in chat; CI was green. `LensCalc` assumed a symmetric lensing Jacobian, so critical curves were slightly wrong for lenses with mass in two or more planes. `eigen_value_from` now gives the general eigenvalues, 1 - kappa -/+ sqrt(gamma^2 - omega^2), on the NumPy and JAX paths.
+    With two deflector planes, the median determinant on the drawn tangential curve fell from 1.0e-2 to 1.2e-4. Single-plane results are unchanged to finite-difference noise.
+    Two PyAutoLens tests hold the old formula and fail on its main until PyAutoLens#929 merges.
+    Follow-up filed: `draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md`.
+
+## Original prompt
+
 # LensCalc critical curves are wrong for multi-plane lenses
 
 Type: bug
