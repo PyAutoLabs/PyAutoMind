@@ -1945,7 +1945,7 @@ Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s4_workspace_e
 
 </details>
 
-<details><summary>📋 <a href="active/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script list…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/402">issue #402</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/targeted_smoke_shared_list_race.md">Heart: concurrent targeted smoke runs overwrite each other's script list…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/402">issue #402</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/403">PyAutoHeart#403</a></summary>
 
 ```
 Use the start-dev skill. active/targeted_smoke_shared_list_race.md
