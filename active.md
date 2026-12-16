@@ -311,3 +311,26 @@
 - repos:
   - PyAutoReduce: feature/keck-sky-angle
 - tier: judge — merge mode: human /prm
+
+## gnfw-m200-inner-slope
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/gnfw_m200_ignores_inner_slope.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/gnfw-m200-inner-slope
+- repos:
+  - PyAutoGalaxy: feature/gnfw-m200-inner-slope
+
+## mass-sheet-frame-example
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: workspace-dev
+- note: waits for gnfw-m200-inner-slope to merge first
+- prompt: active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame-example
+- repos:
+  - autolens_workspace: feature/mass-sheet-frame-example
