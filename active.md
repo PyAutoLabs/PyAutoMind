@@ -231,6 +231,7 @@
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
 - status: workspace-dev
 - worktree: ~/Code/PyAutoLabs-wt/f160w-write-up
+- checkpoint 2026-12-16: paused for a laptop shutdown; WIP pushed, no PR. Resume notes: Science/scratch/f160w_write_up/RESUME.md
 - prompt: active/data_reduction_p7_1_f160w_write_up.md
 - repos:
   - autoreduce_workspace: feature/f160w-write-up
