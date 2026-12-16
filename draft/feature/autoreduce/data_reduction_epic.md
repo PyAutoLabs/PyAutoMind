@@ -713,3 +713,6 @@ project. Both wait on the human.
   `complete/2026/12/relative-cache-root-flat.md`. Next: joint-inversion 1c, then 6c; also open: DNA pin record, 6d, 6e, phase 3.
 - 2026-12-16: joint-inversion 1c (frames-manifest Jacobian and roll, needed by 6c) STARTED (PyAutoReduce#134). Witness restated: a linear map
   is good to 0.02 px (F160W) / 0.06 px (F814W) within 3.5", not at the cutout corners (0.22 / 0.82 px).
+- 2026-12-16: joint-inversion 1c SHIPPED to PRs (PyAutoReduce#135, autoreduce_workspace#24), awaiting /prm; Heart STALE (reduce repos not
+  polled) shipped with the human's OK. Found: frame registration residuals of up to 3.7 px (F160W) / 8.0 px (F814W) flagged
+  reliable; filed `draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md`, to fix with or before 6c. Next: 6c.
