@@ -1,25 +1,27 @@
-# Line-of-sight shear fields
+# Line-of-sight shear fields with ray tracing
 
 Type: feature
-Target: PyAutoGalaxy
+Target: PyAutoLens
 Repos:
-- PyAutoGalaxy
+- PyAutoLens
 Autonomy: supervised
 Priority: high
 Status: draft
 Consequence: judge
 Epic: effective-los-shear
 Phase: 1
-Witness: plane deflections of both fields match independent matrix arithmetic to 1e-12 for an off-centre elliptical lens, and the minimal field with only shear_los is bit-identical to ExternalShear.
+Witness: traced grids of both fields match independent matrix arithmetic to 1e-12 for an off-centre elliptical lens; the difference from full multi-plane ray tracing falls as the square of the shear; the minimal field with only shear_los is bit-identical to ExternalShear.
 Lane: local-dev
 Filed: 2026-12-16
-Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
+Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 Issued: 2026-12-16
 
-`LineOfSightField` (one shear for each of the three sight lines) and `LineOfSightMinimalField` (the reduced model: two free parameters by default, five for Hogg's minimal model), passed through the existing `fields` input, with the tidal-matrix maths in `autogalaxy/util/line_of_sight.py`. The human approved this API in chat on 2026-12-16.
+`LineOfSightField` (one shear for each of the three sight lines) and `LineOfSightMinimalField` (the reduced model: two free parameters by default, five for Hogg's minimal model), passed through the existing `fields` input, in their own package `autolens/lens/line_of_sight/`, with the `Tracer` evaluating the lens plane through them. The human approved this API in chat on 2026-12-16.
 
 The exact line-of-sight matrix is A_od^T inv(A_ds) A_os. The parent prompt omits the transpose, which matters once A_od contains a rotation.
 
+The human moved this from PyAutoGalaxy to PyAutoLens on 2026-12-16 (PyAutoGalaxy#859 closed unmerged).
+
 ## Seam
 
-Slice 1 of 3 of `draft/feature/autolens/effective_los_shear.md` (epic `effective-los-shear`): owns PyAutoGalaxy; first, nothing before it; before slice 2.
+Slice 1 of 3 of `draft/feature/autolens/effective_los_shear.md` (epic `effective-los-shear`): owns PyAutoLens; first, nothing before it; before slice 2.

@@ -226,19 +226,17 @@
   - PyAutoLens: feature/mass-sheet-frame
 
 ## effective-los-shear
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
-- status: library-shipped, awaiting-merge (phase 1 of 3; next is draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md)
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859
-- conflict-override: stars-gnfw-building-blocks (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file is autogalaxy/config/notation.yaml
-- conflict-override: mass-sheet-frame (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
+- status: library-dev
+- note: moved from PyAutoGalaxy to PyAutoLens by the human on 2026-12-16; PyAutoGalaxy#859 closed unmerged, issue transferred from PyAutoGalaxy#857. Includes the tracer support that was slice 2.
+- conflict-override: mass-sheet-frame (human 2026-12-16, in chat, for PyAutoGalaxy; the human then moved this task to PyAutoLens): separate branches of PyAutoLens; mass-sheet-frame edits analysis/ and mock_tracer.py, and docs/api/mass.rst may be shared, second to merge rebases
 - prompt: active/effective_los_shear_s1_line_of_sight_fields.md
 - tier: judge — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/effective-los-shear
 - repos:
-  - PyAutoGalaxy: feature/effective-los-shear
+  - PyAutoLens: feature/effective-los-shear
 
 ## codex-shift-crash-reporting
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/858
