@@ -235,6 +235,10 @@
 - repos:
   - PyAutoBrain: feature/codex-shift-crash-reporting
 - tier: human-required — merge mode: human /prm
+- summary: |
+    Brain bc050e58408dd78f5336ed5e09e8ceeccb505a39 on GitHub. 16 new and 22 existing targeted tests passed with Windows path/process shims. The existing late attention budget test needs Python 3.9+ (removeprefix). No PR, merge or live pilot. Heart GREY and WSL access denied.
+    Resume in Linux/WSL on this branch. Inspect the private 2026-12-12-pm session codex:312f50f0d73e448a83e098402f0b4217 for exit status, usage events and review completion before attributing the cause. The Euclid task is already merged (#152). Do not repeat it.
+    Run the full Brain suite including test_shift_crash_reporting.py, scoped Heart readiness and independent review. Validate on a fresh eligible fixture with one Codex worker, max-sessions 1, 20 min, 250000 tokens and merge cap 0. Check the retry allowance before launch as a redispatch may exceed max-sessions. Require a separate review verdict and proof packet.
 
 ## pytree-sub-model-classification
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1859
