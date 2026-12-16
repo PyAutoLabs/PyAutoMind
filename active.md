@@ -247,3 +247,14 @@
 - repos:
   - PyAutoBrain: feature/codex-shift-crash-reporting
 - tier: human-required — merge mode: human /prm
+
+## pytree-sub-model-classification
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1859
+- issued: 2026-12-16
+- session: claude-code local (desktop Code tab), started from the "Hogg line of sight shear" session
+- status: library-dev
+- prompt: active/register_model_first_classification_leaks_sub_model_tracers.md
+- worktree: ~/Code/PyAutoLabs-wt/pytree-sub-model-classification
+- repos:
+  - PyAutoFit: feature/pytree-sub-model-classification
+- tier: judge — merge mode: human /prm (plan approved by the human 2026-12-16, in chat)

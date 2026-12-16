@@ -11,6 +11,7 @@ Status: formalised
 Consequence: judge
 Witness: a test registering a model with an optional argument fixed or None, then one with it as a sub-model, fails on main and passes after, in both registration orders, and a fixed redshift stays a static float
 Filed: 2026-12-16
+Issued: 2026-12-16
 
 ## Request (verbatim, 2026-12-16)
 
