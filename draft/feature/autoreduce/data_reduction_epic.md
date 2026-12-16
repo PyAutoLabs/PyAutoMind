@@ -723,3 +723,5 @@ project. Both wait on the human.
 - 2026-12-16: registration residuals, 6e, 6c and 6d BUILT and reviewed (local stack, not pushed). Review caught chance cosmic-ray pairs
   passing as a registration on ACS/UVIS; fixed. For the human: F160W bar-1 ruling; default `cr_method` for WFC3/IR. Keck north-up NOT done:
   first Gaia check shows the sky angle of the label is about 0.66 deg off (see the prompt); needs a ruling on the offset and on CRVAL.
+- 2026-12-16: HUMAN RULINGS: F160W exposure star numbers accepted for bar 1 (formal pass waits for a workspace script run from main);
+  F160W mosaic stays failed; WFC3/IR defaults to `cr_method="none"` (built, local branch). Keck offset: no view; recommendation on the prompt.

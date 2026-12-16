@@ -261,7 +261,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
 - prompt: active/data_reduction_p6e_align_and_ir_cosmic_rays.md
 - repos:
-  - PyAutoReduce: feature/data-reduction-p6e-align-cr
+  - PyAutoReduce: feature/data-reduction-p6e-align-cr (+ feature/data-reduction-p6-wfc3ir-cr-default, top of the stack)
 - progress: built, tested and independently reviewed 2026-12-16; local commits only, waiting for the human's OK to push (Heart does not poll the reduce repos)
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm

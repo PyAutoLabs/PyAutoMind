@@ -44,13 +44,16 @@ The rotator angle was checked against Gaia DR3 on eight public KOA frames of M5,
   frames): the offset that fits is about -0.40, where the code adds +0.262. The one earlier frame
   fits -0.256, the published 0.252 with its sign reversed.
 - The distortion correction does not explain it (on, off and reversed all agree).
-- Open: why the later offset is -0.40 and not -0.26. Settle this before resampling north-up,
-  because resampling would bake the error into the pixels.
+- Explained by the literature: the offset is subtracted (arXiv:2607.28720, arXiv:2612.13874), and
+  2019-2022 data carry a further 0.118 degrees (arXiv:2512.05191, appendix A). Together -0.37 to
+  -0.40, as measured. When the extra turn began, between 2015 and 2019, is not known.
+- Recommended: subtract the offset, add 0.118 from 2019 on, flag 2015-2018 as uncertain. Fix this
+  before resampling north-up, because resampling would bake the error into the pixels.
 - Header pointing was 2 to 9 arcsec off, so CRVAL must come from sources in the field.
 
 Table, limits and the one-off solver: laptop `Science/scratch/keck_nirc2_orientation_2026-12-16/`.
 
-Needs the human: which offset to adopt, and what CRVAL is tied to in a 10 arcsec field with no
+The human had no view on the offset (2026-12-16), so it needs only a yes to the recommendation. Also open: what CRVAL is tied to in a 10 arcsec field with no
 catalogue star.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-12 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/023a84ab-0df3-4ef6-8b1a-35839f47e92b/scratchpad/intake/nirc2.md -->
