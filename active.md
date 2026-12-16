@@ -224,6 +224,7 @@
 - conflict-override: mge-clamp-ell-comps-gradient (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - conflict-override: gnfw-m200-inner-slope (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/lens_calc_critical_curves_ignore_jacobian_rotation.md
+- conflict-override: deflections-memo-numpy-grid (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - tier: judge — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/lens-calc-jacobian-rotation
 - repos:
@@ -261,6 +262,7 @@
 - status: library-dev
 - conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/gnfw_m200_ignores_inner_slope.md
+- conflict-override: deflections-memo-numpy-grid (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/gnfw-m200-inner-slope
 - repos:
@@ -289,3 +291,16 @@
   - PyAutoReduce: feature/f160w-exposure-stars
   - autoreduce_workspace: feature/f160w-exposure-stars
 - tier: judge — merge mode: human /prm
+
+## deflections-memo-numpy-grid
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
+- conflict-override: gnfw-m200-inner-slope (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
+- prompt: active/deflections_memo_jax_fold_numpy_grid.md
+- tier: judge — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/deflections-memo-numpy-grid
+- repos:
+  - PyAutoGalaxy: feature/deflections-memo-numpy-grid

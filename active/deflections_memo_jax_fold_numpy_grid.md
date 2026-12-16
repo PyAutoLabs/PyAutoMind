@@ -12,6 +12,8 @@ Consequence: judge
 Witness: in a fresh process `Galaxy`, `Galaxies`, `Basis` and `MassSheetFrame` return deflections for a NumPy-backed `Grid2D` and `Grid2DIrregular` with `xp=jax.numpy`, equal to the result with the memo disabled to 1e-12; `test_centre_behaviour.py` and the full suite pass with and without `-n 4`.
 Lane: local-dev
 Filed: 2026-12-16
+Issued: 2026-12-16
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866
 
 ## Request
 
