@@ -1924,7 +1924,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/relative_cache_root_drops_flat_field_in_drizzle.md">A relative cache_root silently drizzles without the flat field</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/132">issue #132</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/relative_cache_root_drops_flat_field_in_drizzle.md">A relative cache_root silently drizzles without the flat field</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/132">issue #132</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/133">PyAutoReduce#133</a></summary>
 
 ```
 Use the start-dev skill. active/relative_cache_root_drops_flat_field_in_drizzle.md
