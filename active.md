@@ -292,7 +292,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
 - issued: 2026-12-16
 - session: claude-code desktop (WSL), Opus 5.5
-- status: workspace-dev
+- status: awaiting-merge
+- pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/393
 - worktree: ~/Code/PyAutoLabs-wt/latent-smoke-mass-sheet-frame
 - repos:
   - autolens_workspace_test: feature/latent-smoke-mass-sheet-frame
