@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-16T09:55:38Z",
+  "updated": "2026-12-16T09:56:42Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "PyAutoReduce: record the per-frame local Jacobian and roll in the frames manifest \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/135",
+      "prompt": "Use the start-dev skill. active/joint_inversion_manifest_jacobian_roll.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#852 \u2014 north-up-p2b-dataset-frame",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852",
       "prompt": null
     }
   ]

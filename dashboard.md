@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 339 |
+| [Backlog](#backlog) | 340 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1565,7 +1565,7 @@ Use the start-dev skill. draft/feature/workspaces/joint_inversion_p2c_workspace_
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 19 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 20 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6a, 6b (2026-12-14) and both Astra reviews; D1-D4 ruled; skymatch fallback fixed…</summary>
 
@@ -1619,6 +1619,14 @@ Use the start-dev skill. draft/docs/autoreduce_workspace/data_reduction_p7_resea
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/data_reduction_p8_autoreduce_assistant.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged reliable, on well-aligned exposures</a> — autoreduce · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md
 ```
 
 </details>
@@ -1921,7 +1929,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_manifest_jacobian_roll.md">PyAutoReduce: record the per-frame local Jacobian and roll in the frames manifest</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/134">issue #134</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_manifest_jacobian_roll.md">PyAutoReduce: record the per-frame local Jacobian and roll in the frames manifest</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/134">issue #134</a> — issued 2026-12-16 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/135">PyAutoReduce#135</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/24">autoreduce_workspace#24</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_manifest_jacobian_roll.md
@@ -2100,7 +2108,7 @@ Use the start-dev skill. draft/feature/autolens/effective_los_shear_s1_line_of_s
 
 ## Backlog
 
-Lanes: any 255 · local-dev 31 · ral 28 · wsl-data 27 · gpu 1
+Lanes: any 255 · local-dev 31 · ral 28 · wsl-data 28 · gpu 1
 
 <a id="human-review"></a>
 <details>
