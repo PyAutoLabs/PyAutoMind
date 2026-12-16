@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 20 |
+| [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 340 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -132,15 +132,7 @@ _(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 23
-
-<details><summary>📋 <a href="draft/bug/autofit/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model leaks tracers</a> — autofit · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/register_model_first_classification_leaks_sub_model_tracers.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 22
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -226,6 +218,14 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> — autolens · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/effective_los_shear.md
 ```
 
 </details>
@@ -1969,6 +1969,14 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
+<details><summary>📋 <a href="active/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model leaks tracers</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1859">issue #1859</a> — issued 2026-12-16 — library-dev</summary>
+
+```
+Use the start-dev skill. active/register_model_first_classification_leaks_sub_model_tracers.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/79">issue #79</a> — issued 2026-12-09 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/80">autolens_inference#80</a></summary>
 
 ```
@@ -2092,7 +2100,7 @@ Use the start-dev skill. draft/feature/autolens/effective_los_shear_s1_line_of_s
 
 ## Backlog
 
-Lanes: any 256 · local-dev 31 · ral 28 · wsl-data 27 · gpu 1
+Lanes: any 255 · local-dev 31 · ral 28 · wsl-data 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2556,15 +2564,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 55</summary>
-
-<details><summary>📋 <a href="draft/bug/autofit/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model leaks tracers</a> — autofit · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/register_model_first_classification_leaks_sub_model_tracers.md
-```
-
-</details>
+<summary><b>bug</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3754,7 +3754,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-16 | filed | <a href="draft/bug/autofit/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model…</a> |
+| 2026-12-16 | issued | <a href="active/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model…</a> |
 | 2026-12-16 | planned | <a href="planned.md#effective-los-shear">effective-los-shear</a> |
 | 2026-12-16 | issued | <a href="active/joint_inversion_manifest_jacobian_roll.md">PyAutoReduce: record the per-frame local Jacobian and roll in the…</a> |
 | 2026-12-16 | issued | <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> |
