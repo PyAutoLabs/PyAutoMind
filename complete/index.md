@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2708 records across 12 buckets.
+2710 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -164,6 +164,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-p6a-stdpsf-backend](2026/12/data-reduction-p6a-stdpsf-backend.md)
 - [data-reduction-p6b-exposure-sky](2026/12/data-reduction-p6b-exposure-sky.md)
 - [data-reduction-p6c-exposures](2026/12/data-reduction-p6c-exposures.md)
+- [data-reduction-p6d-centring](2026/12/data-reduction-p6d-centring.md)
 - [data-reduction-p6e-align-cr](2026/12/data-reduction-p6e-align-cr.md)
 - [data-reduction-review-fixes](2026/12/data-reduction-review-fixes.md)
 - [data-reduction-review-group-b](2026/12/data-reduction-review-group-b.md)
@@ -194,6 +195,7 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
+- [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)

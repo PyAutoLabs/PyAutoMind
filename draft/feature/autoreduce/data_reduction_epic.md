@@ -428,7 +428,7 @@ and is the last phase: it closes the epic.
 - **Phase 6, promote the validated routes** (feature, too-large; slice at
   pick-up, one PR each): 6a STScI library PSF backend, 6b per-exposure sky,
   6c WFC3/IR exposure-level product, 6d lens-centring check (existing prompt
-  `active/pyautoreduce_should_check_that_the_packaged_cuto.md`,
+  `complete/2026/12/data-reduction-p6d-centring.md`,
   adopted as a member), 6e alignment refinement and IR cosmic-ray handling.
   Prompt `draft/feature/autoreduce/data_reduction_p6_promote_routes.md`.
   Needs phase 4. Witness per slice: the phase-4 star tests on the projects'
@@ -506,7 +506,7 @@ one route. "New prompt" rows were filed through intake by phase 0.
 | B3 | TweakReg trigger not wired | phase 6e |
 | B4 | IR driz_cr clips star cores | phase 6e |
 | B5 | `final_scale_source` written only by `reduce_target` | new prompt `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md` |
-| F1 | Lens-centring check | phase 6d (`active/pyautoreduce_should_check_that_the_packaged_cuto.md`) |
+| F1 | Lens-centring check | phase 6d (`complete/2026/12/data-reduction-p6d-centring.md`) |
 | F2 | Library PSF route for WFC3/IR | phase 6a |
 | F3 | Exposure-level product | phase 6c |
 | F4 | Per-exposure sky | phase 6b |
@@ -563,7 +563,7 @@ project. Both wait on the human.
 
 ## Related prompts (not moved or re-filed)
 
-- `active/pyautoreduce_should_check_that_the_packaged_cuto.md`:
+- `complete/2026/12/data-reduction-p6d-centring.md`:
   lens-centring check; adopted as member phase 6d (`Epic: data-reduction`,
   `Phase: 6d`).
 - `complete/2026/12/frames-manifest-jacobian.md`:
@@ -729,3 +729,5 @@ project. Both wait on the human.
 - 2026-12-16: Keck NIRC2 sky angle fixed, PyAutoReduce 146 OPEN (independent of the stack). North-up resampling and CRVAL stay open.
 - 2026-12-16: PyAutoReduce 140-144 MERGED (main 536a4f5). Closed: residuals, 6c, 6e. Open: 6d until autoreduce_workspace 25 merges; keck-sky-angle (146).
   Filed from 6c: `draft/feature/autoreduce/f160w_exposure_star_numbers_from_a_workspace_script.md`.
+- 2026-12-16: autoreduce_workspace 25 and PyAutoReduce 146 MERGED. Phase 6a to 6e are all shipped. Open in phase 6: the F160W star script, Keck
+  north-up resampling and CRVAL, and the two other phase 6 drafts (epsf route, promote routes).

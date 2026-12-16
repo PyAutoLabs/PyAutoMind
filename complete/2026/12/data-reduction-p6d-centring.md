@@ -1,3 +1,23 @@
+# data-reduction-p6d-centring
+
+- shipped: 2026-12-16
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/139
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/143
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/25
+- epic: data-reduction phase 6d
+
+The lens-light centre is measured after the combine and its offset recorded (`reduction.json["centring"]`), with a warning above
+0.1" or one output pixel. `TargetSpec(recentre="light")` makes the cutouts, PSF and frames at the measured centre, and refuses
+when the measurement cannot be trusted. slacs1430 is 0.20" off and warns; slacs0252 (0.07") and slacs0946 (0.04") do not. 714 tests.
+
+**The 0.02" recentring target was missed:** slacs1430 ends 0.034" off, because the mosaic is cut on whole pixels. Known limit: an
+arc brighter than the lens, within 0.5", gives a steady centre on the arc.
+
+PR 25 also carries the workspace text for 6c, 6e, the registration residuals and the WFC3/IR `driz_cr` default. Its smoke
+scripts pass against main; the walkthroughs that need archive downloads were only compiled.
+
+## Original prompt
+
 # PyAutoReduce should check that the packaged cutout is centred on the lens
 
 Type: feature

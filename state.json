@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 24 in flight",
-  "updated": "2026-12-16T12:55:29Z",
+  "headline": "RED \u2014 23 picks \u00b7 22 in flight",
+  "updated": "2026-12-16T13:04:37Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,21 +46,9 @@
     },
     {
       "severity": "yellow",
-      "text": "The Keck NIRC2 sky angle has the wrong offset sign \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/146",
-      "prompt": "Use the start-dev skill. active/keck_nirc2_sky_angle_sign.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Latent smoke scripts fail since the MassSheetFrame latents \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/392",
       "prompt": "Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "PyAutoReduce should check that the packaged cutout is centred on the lens \u2014 library-shipped, workspace-pending",
-      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/143",
-      "prompt": "Use the start-dev skill. active/pyautoreduce_should_check_that_the_packaged_cuto.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +114,18 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#861 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#862 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862",
       "prompt": null
     }
   ]

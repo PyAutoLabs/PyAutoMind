@@ -240,23 +240,6 @@
 - repos:
   - PyAutoLens: feature/effective-los-shear
 
-## data-reduction-p6d-centring
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/139
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5), --auto
-- status: library-shipped, workspace-pending
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/143
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/25 (after all five library PRs)
-- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
-- prompt: active/pyautoreduce_should_check_that_the_packaged_cuto.md
-- repos:
-  - PyAutoReduce: feature/data-reduction-p6d-centring
-  - autoreduce_workspace: feature/data-reduction-p6-rest
-- library-merged: PyAutoReduce 140-144 all merged 2026-12-16; autoreduce_workspace 25 can merge once its CI is green
-- coordination: keck-sky-angle (human 2026-12-16, own small PR): edits the NIRC2 files only; shares just docs/design/fits_contract.md, in another section
-- note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
-- tier: glance — merge mode: human /prm
-
 ## latent-smoke-mass-sheet-frame
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
 - issued: 2026-12-16
@@ -267,18 +250,6 @@
 - repos:
   - autolens_workspace_test: feature/latent-smoke-mass-sheet-frame
 - prompt: active/latent_smoke_mass_sheet_frame_keys.md
-- tier: judge — merge mode: human /prm
-
-## keck-sky-angle
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/145
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/146 (independent of 140-144)
-- worktree: ~/Code/PyAutoLabs-wt/keck-sky-angle
-- prompt: active/keck_nirc2_sky_angle_sign.md
-- repos:
-  - PyAutoReduce: feature/keck-sky-angle
 - tier: judge — merge mode: human /prm
 
 ## gnfw-m200-inner-slope

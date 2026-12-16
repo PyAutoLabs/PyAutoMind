@@ -47,13 +47,13 @@ The rotator angle was checked against Gaia DR3 on eight public KOA frames of M5,
 - Explained by the literature: the offset is subtracted (arXiv:2607.28720, arXiv:2612.13874), and
   2019-2022 data carry a further 0.118 degrees relative to Service et al. 2016 (arXiv:2512.05191,
   appendix A). Together -0.380; measured -0.37 to -0.40. When the extra turn began, between 2015 and 2019, is not known.
-- The angle is fixed in PyAutoReduce#146 (issue 145), open 2026-12-16. Merge it before any north-up
-  resampling, which would bake the error into the pixels. What is left here: resampling, and CRVAL.
+- The angle is fixed: PyAutoReduce#146, merged 2026-12-16 (`complete/2026/12/keck-sky-angle.md`). What is left here:
+  resampling, CRVAL, and `autoreduce_workspace/scripts/keck_nirc2/start_here.py`, which still says the angle is unchecked.
 - Header pointing was 2 to 9 arcsec off, so CRVAL must come from sources in the field.
 
 Table, limits and the one-off solver: laptop `Science/scratch/keck_nirc2_orientation_2026-12-16/`.
 
-The human had no view on the offset (2026-12-16), so it needs only a yes to the recommendation. Also open: what CRVAL is tied to in a 10 arcsec field with no
+Needs the human: what CRVAL is tied to in a 10 arcsec field with no
 catalogue star.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-12 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/023a84ab-0df3-4ef6-8b1a-35839f47e92b/scratchpad/intake/nirc2.md -->
