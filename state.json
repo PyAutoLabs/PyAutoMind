@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 25 in flight",
-  "updated": "2026-12-16T12:45:08Z",
+  "headline": "RED \u2014 23 picks \u00b7 24 in flight",
+  "updated": "2026-12-16T12:45:55Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,12 +70,6 @@
     },
     {
       "severity": "yellow",
-      "text": "JAX gradient with respect to ell_comps is wrong near (0, 0)\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862",
-      "prompt": "Use the start-dev skill. active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md"
-    },
-    {
-      "severity": "yellow",
       "text": "PyAutoReduce should check that the packaged cutout is centred on the lens \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/143",
       "prompt": "Use the start-dev skill. active/pyautoreduce_should_check_that_the_packaged_cuto.md"
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#743 \u2014 north-up-typed-writers",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/743",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1857 \u2014 north-up-p2a-fit-identifier",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1857",
       "prompt": null
     }
   ]

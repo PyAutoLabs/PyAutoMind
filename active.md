@@ -213,20 +213,6 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
-## mge-clamp-ell-comps-gradient
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862
-- conflict-override: mass-sheet-frame (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
-- prompt: active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
-- tier: judge — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/mge-clamp-ell-comps-gradient
-- repos:
-  - PyAutoGalaxy: feature/mge-clamp-ell-comps-gradient
-
 ## effective-los-shear
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 - issued: 2026-12-16

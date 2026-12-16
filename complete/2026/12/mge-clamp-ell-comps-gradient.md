@@ -1,3 +1,19 @@
+## Shipped
+
+Correct JAX `ell_comps` gradients near (0, 0) for every MGE and Gaussian mass profile: PyAutoLabs/PyAutoGalaxy#862 (issue PyAutoLabs/PyAutoGalaxy#860).
+
+- Cause: the axis ratio was held at 0.9999 for |`ell_comps`| below 5e-5 while the position angle stayed live, so the gradient across `ell_comps` was too large by 5e-5 / |`ell_comps`|, a factor of 5000 at (0, 0).
+- Fix, JAX only: above an axis ratio of 0.9999 the deflections and potential are interpolated in ellipticity between the exact circular form and the ellipse at the clamp, with each Gaussian's mass conserved. Removing the clamp, as #777 did for `PIEMass`, does not work here (about 10% wrong at 1e-8).
+- Convention at exactly (0, 0): the limit along positive `ell_comps[1]`, as `NFW` already has.
+- NumPy values bit-identical; JAX values below 5e-5 move by up to 8.4e-5 relative, towards the truth. Largest remaining gradient error 1e-3, in the `SersicCore` potential 15 arcsec out.
+- 15 new tests, all failing on the old main. PyAutoGalaxy suite 3074 passed, 3 skipped; PyAutoLens 1351 passed, 1 xfailed; 11 workspace scripts pass; CI green on the merge with PyAutoGalaxy#861.
+
+Left: the Chameleon profiles have the same fault at about 300 to 500 times, in `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862
+
+## Original prompt
+
 # JAX gradient with respect to ell_comps is wrong near (0, 0) for every MGE and Gaussian mass profile
 
 Type: bug
