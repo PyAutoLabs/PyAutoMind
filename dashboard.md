@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/858">issue #858</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/858">issue #858</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/859">PyAutoBrain#859</a></summary>
 
 ```
 Use the start-dev skill. active/codex_shift_crash_reporting.md
