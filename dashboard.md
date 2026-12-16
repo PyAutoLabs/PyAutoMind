@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 23 |
+| [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 337 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1921,6 +1921,14 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
+<details><summary>📋 <a href="active/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/392">issue #392</a> — issued 2026-12-16 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -2084,7 +2092,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 30 · ral 28 · wsl-data 26 · gpu 1
+Lanes: any 254 · local-dev 30 · ral 28 · wsl-data 26 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2548,7 +2556,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 55</summary>
+<summary><b>bug</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2946,14 +2954,6 @@ Use the start-dev skill. draft/bug/autogalaxy/gnfw_mge_potential_gradient_drifts
 
 ```
 Use the start-dev skill. draft/bug/pyautolens/point_source_json_datasets_record_no_regime.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace_test/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> — autolens_workspace_test · small · supervised</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace_test/latent_smoke_mass_sheet_frame_keys.md
 ```
 
 </details>
@@ -3750,7 +3750,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-16 | issued | <a href="active/data_reduction_p6c_wfc3ir_exposure_product.md">WFC3/IR exposure-level product with the library PSF (data-reduction…</a> |
 | 2026-12-16 | issued | <a href="active/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the…</a> |
 | 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> |
-| 2026-12-16 | filed | <a href="draft/bug/autolens_workspace_test/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> |
+| 2026-12-16 | issued | <a href="active/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> |
 | 2026-12-16 | issued | <a href="active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> |
 | 2026-12-16 | issued | <a href="active/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged…</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
