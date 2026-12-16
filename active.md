@@ -287,3 +287,14 @@
   - PyAutoReduce: feature/data-reduction-p6d-centring
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: glance — merge mode: human /prm
+
+## latent-smoke-mass-sheet-frame
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
+- issued: 2026-12-16
+- session: claude-code desktop (WSL), Opus 5.5
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/latent-smoke-mass-sheet-frame
+- repos:
+  - autolens_workspace_test: feature/latent-smoke-mass-sheet-frame
+- prompt: active/latent_smoke_mass_sheet_frame_keys.md
+- tier: judge — merge mode: human /prm

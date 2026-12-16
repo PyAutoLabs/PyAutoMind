@@ -3,6 +3,8 @@
 Type: bug
 Target: @autolens_workspace_test
 Filed: 2026-12-16
+Issued: 2026-12-16
+Issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
 Lane: any
 Difficulty: small
 Autonomy: supervised
