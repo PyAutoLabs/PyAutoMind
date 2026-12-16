@@ -26,13 +26,13 @@
 
 3 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> — witness-exists — Witness names <code>validate</code>, defined in PyAutoBrain agents/conductors/batch/_digest.py:2047; added by 0c49f93 2026-12-12 Merge pull…</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> — witness-exists — Witness names <code>validate</code>, defined in PyAutoBrain agents/conductors/batch/_digest.py:2062; added by 6555b8b 2026-12-16 Merge pull…</summary>
 
 ```
 `draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
 
 Evidence (from `intake looks-shipped`):
-- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2047; added by 0c49f93 2026-12-12 Merge pull request #857 from PyAutoLabs/feature/orchestrator-agent-portability (Filed 2026-12-10)
+- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2062; added by 6555b8b 2026-12-16 Merge pull request #859 from PyAutoLabs/feature/codex-shift-crash-reporting (Filed 2026-12-10)
 
 1. Check each cited line: open the commit / definition / record and confirm it
    really is THIS draft's work, not a neighbour's.
