@@ -213,12 +213,25 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
+## mge-clamp-ell-comps-gradient
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- conflict-override: mass-sheet-frame (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
+- prompt: active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
+- tier: judge — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/mge-clamp-ell-comps-gradient
+- repos:
+  - PyAutoGalaxy: feature/mge-clamp-ell-comps-gradient
+
 ## mass-sheet-frame
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
 - status: library-dev
 - conflict-override: effective-los-shear (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
+- conflict-override: mge-clamp-ell-comps-gradient (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md
 - worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame
 - repos:

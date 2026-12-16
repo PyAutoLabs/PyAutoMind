@@ -10,7 +10,7 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: The JAX Jacobian of the deflections of gNFW (several slopes), cNFW, SersicCore and Gaussian with respect to ell_comps, at (0, 0) and at |e| from 1e-8 to 1e-3, agrees to 1e-3 relative with a direct quadrature of the same convergence that has no axis-ratio clamp; NumPy values are unchanged, and JAX values at axis ratio below 0.9999 are unchanged to round-off.
 Review-minutes: 10
@@ -18,6 +18,8 @@ Unattended: never
 Related: PyAutoGalaxy#631 / #634 / #774 / #856
 Split-from: item 3 of draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md
 Filed: 2026-12-16
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860
+Issued: 2026-12-16
 Lane: any
 
 ## Request (verbatim)
