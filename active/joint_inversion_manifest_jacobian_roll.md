@@ -19,6 +19,8 @@ Lane: any
 Epic: joint-inversion
 Phase: 1c
 Filed: 2026-12-11
+Issued: 2026-12-16
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/134
 
 A follow-up found by phase 0 of the `joint-inversion` epic (design note D8,
 https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949).

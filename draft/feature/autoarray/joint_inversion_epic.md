@@ -377,7 +377,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-11 — PHASE 0 SIGNED OFF by the human in chat. Prompts filed:
   `draft/feature/autoarray/joint_inversion_p1_joint_inversion.md`,
   `…/autoarray/joint_inversion_p1b_dataset_model_linear_map.md`,
-  `…/autoreduce/joint_inversion_manifest_jacobian_roll.md` (1c),
+  `active/joint_inversion_manifest_jacobian_roll.md` (1c),
   `…/autogalaxy/joint_inversion_p2a_galaxy.md`,
   `…/autolens/joint_inversion_p2b_lens.md`,
   `…/workspaces/joint_inversion_p2c_workspace_test.md`,

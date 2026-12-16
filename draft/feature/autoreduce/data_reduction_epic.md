@@ -549,7 +549,7 @@ project. Both wait on the human.
   `orientation="wcs"` import consumes; frame products are in the detector
   frame and need an agreed declaration.
 - **`joint-inversion`** (`draft/feature/autoarray/joint_inversion_epic.md`):
-  its phase 1c (`draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`,
+  its phase 1c (`active/joint_inversion_manifest_jacobian_roll.md`,
   the frames manifest Jacobian and roll) stays in that epic and is cited by
   phases 1b and 6c here.
 - **`cti-upkeep`** (`draft/maintenance/autocti/cti_upkeep_epic.md`): the
@@ -566,7 +566,7 @@ project. Both wait on the human.
 - `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`:
   lens-centring check; adopted as member phase 6d (`Epic: data-reduction`,
   `Phase: 6d`).
-- `draft/feature/autoreduce/joint_inversion_manifest_jacobian_roll.md`:
+- `active/joint_inversion_manifest_jacobian_roll.md`:
   member of `joint-inversion` (phase 1c); cited by 1b and 6c.
 - `draft/release/pyautoreduce/pyautoreduce_release_induction.md`: adopted as
   member phase 9a (`Epic: data-reduction`, `Phase: 9a`); gates the assistant
@@ -711,3 +711,5 @@ project. Both wait on the human.
   shipped with the human's OK. Next: joint-inversion 1c, then 6c.
 - 2026-12-16: relative cache-root flat fix DONE (PyAutoReduce#133 merged, #132 closed); record
   `complete/2026/12/relative-cache-root-flat.md`. Next: joint-inversion 1c, then 6c; also open: DNA pin record, 6d, 6e, phase 3.
+- 2026-12-16: joint-inversion 1c (frames-manifest Jacobian and roll, needed by 6c) STARTED (PyAutoReduce#134). Witness restated: a linear map
+  is good to 0.02 px (F160W) / 0.06 px (F814W) within 3.5", not at the cutout corners (0.22 / 0.82 px).
