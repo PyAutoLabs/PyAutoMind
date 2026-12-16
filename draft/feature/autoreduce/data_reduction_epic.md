@@ -726,3 +726,4 @@ project. Both wait on the human.
 - 2026-12-16: HUMAN RULINGS: F160W exposure star numbers accepted for bar 1 (formal pass waits for a workspace script run from main);
   F160W mosaic stays failed; WFC3/IR defaults to `cr_method="none"` (built, local branch). Keck offset: no view; recommendation on the prompt.
 - 2026-12-16: phase 6 PRs OPEN, merge in order: PyAutoReduce 140 (residuals), 141 (6e), 142 (6c), 143 (6d), 144 (WFC3/IR default), then autoreduce_workspace 25.
+- 2026-12-16: Keck NIRC2 sky angle fixed, PyAutoReduce 146 OPEN (independent of the stack). North-up resampling and CRVAL stay open.

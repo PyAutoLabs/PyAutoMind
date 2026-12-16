@@ -305,7 +305,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/145
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/146 (independent of 140-144)
 - worktree: ~/Code/PyAutoLabs-wt/keck-sky-angle
 - prompt: active/keck_nirc2_sky_angle_sign.md
 - repos:

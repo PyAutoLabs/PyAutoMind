@@ -45,10 +45,10 @@ The rotator angle was checked against Gaia DR3 on eight public KOA frames of M5,
   fits -0.256, the published 0.252 with its sign reversed.
 - The distortion correction does not explain it (on, off and reversed all agree).
 - Explained by the literature: the offset is subtracted (arXiv:2607.28720, arXiv:2612.13874), and
-  2019-2022 data carry a further 0.118 degrees (arXiv:2512.05191, appendix A). Together -0.37 to
-  -0.40, as measured. When the extra turn began, between 2015 and 2019, is not known.
-- Recommended: subtract the offset, add 0.118 from 2019 on, flag 2015-2018 as uncertain. Fix this
-  before resampling north-up, because resampling would bake the error into the pixels.
+  2019-2022 data carry a further 0.118 degrees relative to Service et al. 2016 (arXiv:2512.05191,
+  appendix A). Together -0.380; measured -0.37 to -0.40. When the extra turn began, between 2015 and 2019, is not known.
+- The angle is fixed in PyAutoReduce#146 (issue 145), open 2026-12-16. Merge it before any north-up
+  resampling, which would bake the error into the pixels. What is left here: resampling, and CRVAL.
 - Header pointing was 2 to 9 arcsec off, so CRVAL must come from sources in the field.
 
 Table, limits and the one-off solver: laptop `Science/scratch/keck_nirc2_orientation_2026-12-16/`.
