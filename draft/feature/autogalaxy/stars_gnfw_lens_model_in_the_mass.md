@@ -275,6 +275,23 @@ physical stellar mass, or mass-to-light ratio, for the stars.
    (M*, M200). *Repos:* autolens_workspace
    *Witness:* the example runs in smoke and recovers the input dark-matter fraction inside its 95% interval. *Depends:* 2, and the fix of `complete/2026/11/a-compound-prior-model-reloaded-from-model.md` (merged PyAutoFit#1810 on 2026-11-27, awaiting release)
 
+5. **Move everything user-facing to the split halo API.** Workspaces, docs, examples, tutorials and
+   the assistant use the shape + concentration form of slice 3 in place of the combination classes,
+   which stay importable for backwards compatibility. Detail: the slice's own prompt.
+   *Repos:* autolens_workspace, PyAutoGalaxy, PyAutoLens, HowToLens, autolens_assistant, autolens_workspace_test
+   *Witness:* no user-facing script or docs page uses a combination class outside a page on backwards compatibility, and the changed scripts pass smoke. *Depends:* 3
+
+## Decisions, 2026-12-16 (the human, in chat)
+
+- `NFWApertureMassSph` joins slice 1 (PyAutoGalaxy#855).
+- Elliptical `gNFWApertureMass` and `NFWApertureMass` follow straight after slice 1. They are wanted by
+  a different project, not one measuring radial slopes, so the halo ellipticity / shear degeneracy does
+  not hold them back.
+- The mass-concentration relation is split from the halo shape, in slice 3: one halo class per shape,
+  taking a concentration component, in place of one class per shape-relation pair.
+- The existing combination classes are kept for backwards compatibility. Workspaces, docs and examples
+  use the new API throughout, so that people use it and the old classes can be phased out (slice 5).
+
 ## Design questions for the plan
 
 - Free lens light: every project fit fixed the light to the truth. With free light, λ₀

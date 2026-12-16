@@ -19,4 +19,4 @@ The model shares `f_dm` through compound priors, so this slice also waits for th
 
 ## Seam
 
-Slice 4 of 4 of `draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md` (epic `stars-gnfw-lens-model-in-the-mass`): owns autolens_workspace; after slice 3 (Physical-units profiles); last; needs slice(s) 2 merged first. One unattended run; reviewed against its own witness; revertible on its own PR(s).
+Slice 4 of 5 of `draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md` (epic `stars-gnfw-lens-model-in-the-mass`): owns autolens_workspace; after slice 3 (Physical-units profiles); before slice 5 (User-facing migration); needs slice(s) 2 merged first. One unattended run; reviewed against its own witness; revertible on its own PR(s).
