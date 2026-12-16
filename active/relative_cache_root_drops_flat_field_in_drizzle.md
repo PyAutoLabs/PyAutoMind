@@ -14,6 +14,8 @@ Consequence: judge
 Witness: reduce_target with a relative cache_root logs no "Cannot find flat field file" and produces the same mosaic, weight map and noise map as the same run with an absolute cache_root; a test fails if the CRDS reference paths in the environment are relative.
 Epic: data-reduction
 Filed: 2026-12-14
+Issued: 2026-12-16
+Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/132
 
 Found during PyAutoReduce#129 (worker witness). `crds.configure_environment` puts a relative
 `iref`/`jref` path into the environment, and `combine` runs inside `chdir_scratch`, so drizzlepac
