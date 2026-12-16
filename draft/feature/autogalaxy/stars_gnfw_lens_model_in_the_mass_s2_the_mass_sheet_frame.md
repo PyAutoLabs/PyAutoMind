@@ -18,6 +18,8 @@ The general `MassSheetFrame` of the epic prompt's "Assessment" section (settled 
 
 The design question is closed: do not reassess it. Read the epic prompt's "Assessment" section first; it gives the algebra, where the object lives, what was checked numerically and what goes with the frame. The sketch it was checked with is `~/Science/Science/scratch/mass_sheet_frame_assessment/general_frame_check.py` (a sketch, not library code).
 
+Also list slice 1's new profiles in PyAutoLens `docs/api/mass.rst` (PyAutoGalaxy#856 could only update its own docs).
+
 ## Seam
 
 Slice 2 of 4 of `draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md` (epic `stars-gnfw-lens-model-in-the-mass`): owns PyAutoGalaxy, PyAutoLens; after slice 1 (Building blocks); before slice 3 (Physical-units profiles); needs slice(s) 1 merged first. One unattended run; reviewed against its own witness; revertible on its own PR(s).

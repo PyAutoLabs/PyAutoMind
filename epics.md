@@ -139,7 +139,7 @@ epic, never picked standalone.
 - title: Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
 - ledger: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
 - status: SLICED 2026-11-25 by `batch slice` into 4 children (active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md), plus draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md filed 2026-12-16; the parent is unchanged and stays the ledger
-- notes: phases in order: 1 Building blocks (PyAutoGalaxy) → 2 The mass-sheet frame (PyAutoGalaxy, PyAutoLens) → 3 Physical-units profiles (PyAutoGalaxy) → 4 Workspace example (autolens_workspace) → 5 User-facing migration to the split halo API (workspaces, docs, assistant; needs 3). Elliptical aperture-mass profiles follow slice 1; decisions of 2026-12-16 in the ledger
+- notes: phases in order: 1 Building blocks (PyAutoGalaxy) → 2 The mass-sheet frame (PyAutoGalaxy, PyAutoLens) → 3 Physical-units profiles (PyAutoGalaxy) → 4 Workspace example (autolens_workspace) → 5 User-facing migration to the split halo API (workspaces, docs, assistant; needs 3). Slice 1 and the elliptical aperture-mass profiles are in PyAutoGalaxy#856, awaiting merge; decisions of 2026-12-16 in the ledger
 
 ## adaptive-rectangular-meshes-repeat-the-adapt-ima
 - title: Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay

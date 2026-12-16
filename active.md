@@ -217,7 +217,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/855
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
-- status: library-shipped, awaiting-merge (elliptical aperture-mass profiles to be added to the same branch)
+- status: library-shipped, awaiting-merge (includes the elliptical aperture-mass profiles)
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md
