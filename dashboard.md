@@ -1985,7 +1985,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md">The mass-sheet frame</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858">issue #858</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md">The mass-sheet frame</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858">issue #858</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861">PyAutoGalaxy#861</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/928">PyAutoLens#928</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md
@@ -3973,6 +3973,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
@@ -3980,6 +3981,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#928](https://github.com/PyAutoLabs/PyAutoLens/pull/928) — `active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#924](https://github.com/PyAutoLabs/PyAutoLens/pull/924) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoLens#923](https://github.com/PyAutoLabs/PyAutoLens/pull/923) — `complete/2026/12/north-up-typed-writers.md`
