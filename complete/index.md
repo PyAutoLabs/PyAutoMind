@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2718 records across 12 buckets.
+2719 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -174,6 +174,7 @@ markers; everything below GENERATED is rebuilt.
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
+- [effective-los-shear](2026/12/effective-los-shear.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
