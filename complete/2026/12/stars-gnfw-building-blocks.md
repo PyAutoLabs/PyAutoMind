@@ -1,3 +1,19 @@
+## Shipped
+
+Slice 1 of the stars + gNFW lens model, merged as PyAutoLabs/PyAutoGalaxy#856 (issue PyAutoLabs/PyAutoGalaxy#855).
+
+- `mp.SersicApertureMass`, `lmp.SersicApertureMass`, `mp.gNFWApertureMass(Sph)` and `mp.NFWApertureMass(Sph)`: stellar and dark mass profiles normalised by their projected mass inside a circle of radius `theta_ap`. The elliptical halos were added at the human's request, for another project.
+- `profiles/mass/aperture.py`: `ring_mass_and_convergence_from` and `ring_mass_from`, the enclosed mass and ring convergence of any mass object from its deflections. The mass-sheet frame (slice 2) builds on them.
+- `gNFWVirialMassConcSph` works under `jax.jit` whichever of its parameters is traced.
+
+PyAutoGalaxy suite 3059 passed, 3 skipped; CI green on both Python versions, the no-JAX leg and the docs.
+
+Left for later: the wrong JAX gradient of `mp.gNFW` at zero ellipticity (its own task), the PyAutoLens API docs for these profiles (slice 2), the concentration split (slice 3), the workspace example (slice 4), the user-facing migration (slice 5).
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856
+
+## Original prompt
+
 # Building blocks
 
 Type: feature

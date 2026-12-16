@@ -22,7 +22,7 @@ Also list slice 1's new profiles in PyAutoLens `docs/api/mass.rst` (PyAutoGalaxy
 
 ## Approved plan (human, 2026-12-16)
 
-Approved in chat; do not re-plan. Effective level: supervised; merge mode: human /prm. PyAutoGalaxy PR first, then PyAutoLens. Starts once PyAutoGalaxy#856 is merged.
+Approved in chat; do not re-plan. Effective level: supervised; merge mode: human /prm. PyAutoGalaxy PR first, then PyAutoLens. PyAutoGalaxy#856 merged 2026-12-16.
 
 Names: `MassSheetFrame(profile_list, mass_offset, theta_ap)`; `mass_offset` is the epic prompt's `eps`.
 
@@ -40,6 +40,8 @@ PyAutoLens:
 - API docs: the frame and slice 1's new profiles.
 
 Docs: shear U(-0.6, 0.6) and source centre U(-3, 3) arcsec are in frame units; shear stays outside `profile_list`; fix one amplitude; power-law slope above about 1.2 (lambda_0 floor 0.02); fitted magnification is lambda_0^2 x physical; an `lmp` inside the frame gives the galaxy no light; how the frame differs from `MassSheet`; untested: pixelised sources, point-source fits, several lens planes, free lens light.
+
+Docs, time delays (from the human's question, 2026-12-16): the frame is not the internal mass-sheet freedom (lambda_0 is not lambda_int; it describes the same physical lenses), external convergence stays a `MassSheet` or a (1 - kappa_ext) correction, and time delays must come from the physical lens: those computed from the frame are 1 / lambda_0 too large. Pin the scaling with a test.
 
 Tests: the Witness, plus potential against deflections, save and load, a frame passed through `jit`, and both full unit suites. The stars + gNFW potential matches its deflections only to about 2e-3 (prototype; mostly the existing Sersic potential, it appears): set the tolerance for that and leave the Sersic alone.
 
