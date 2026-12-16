@@ -269,3 +269,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/deflections-memo-numpy-grid
 - repos:
   - PyAutoGalaxy: feature/deflections-memo-numpy-grid
+
+## heart-targeted-smoke-race
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/402
+- issued: 2026-12-16
+- session: claude-code desktop (WSL), session ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/heart-targeted-smoke-race
+- repos:
+  - PyAutoHeart: feature/heart-targeted-smoke-race
+- prompt: active/targeted_smoke_shared_list_race.md
+- tier: supervised — merge mode: human /prm

@@ -7,8 +7,9 @@ Repos:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Filed: 2026-12-16
+Issued: 2026-12-16
 Consequence: judge
 Witness: a test in which two overlapping `smoke --targeted` runs of one workspace each run exactly their own selection (it fails on the code before the fix), and a test in which a runner that reports different scripts from those selected makes the run exit non-zero
 Review-minutes: 10
