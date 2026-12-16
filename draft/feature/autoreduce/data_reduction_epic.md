@@ -725,3 +725,4 @@ project. Both wait on the human.
   first Gaia check shows the sky angle of the label is about 0.66 deg off (see the prompt); needs a ruling on the offset and on CRVAL.
 - 2026-12-16: HUMAN RULINGS: F160W exposure star numbers accepted for bar 1 (formal pass waits for a workspace script run from main);
   F160W mosaic stays failed; WFC3/IR defaults to `cr_method="none"` (built, local branch). Keck offset: no view; recommendation on the prompt.
+- 2026-12-16: phase 6 PRs OPEN, merge in order: PyAutoReduce 140 (residuals), 141 (6e), 142 (6c), 143 (6d), 144 (WFC3/IR default), then autoreduce_workspace 25.
