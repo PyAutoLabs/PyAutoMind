@@ -234,7 +234,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge (merge PyAutoGalaxy#865 first, then this straight after)
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/929
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/929
 - note: moved from PyAutoGalaxy to PyAutoLens by the human on 2026-12-16; PyAutoGalaxy#859 closed unmerged, issue transferred from PyAutoGalaxy#857. Includes the tracer support that was slice 2.
 - conflict-override: mass-sheet-frame (human 2026-12-16, in chat, for PyAutoGalaxy; the human then moved this task to PyAutoLens): separate branches of PyAutoLens; mass-sheet-frame edits analysis/ and mock_tracer.py, and docs/api/mass.rst may be shared, second to merge rebases
 - prompt: active/effective_los_shear_s1_line_of_sight_fields.md

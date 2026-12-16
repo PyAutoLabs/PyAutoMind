@@ -16,7 +16,7 @@ Filed: 2026-12-16
 Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 Issued: 2026-12-16
 
-`LineOfSightField` (one shear for each of the three sight lines) and `LineOfSightMinimalField` (the reduced model: two free parameters by default, five for Hogg's minimal model), passed through the existing `fields` input, in their own package `autolens/lens/line_of_sight/`, with the `Tracer` evaluating the lens plane through them. The human approved this API in chat on 2026-12-16.
+`LineOfSightField` (one shear for each of the three sight lines) and `LineOfSightMinimalField` (the reduced model: two free parameters by default, five for Hogg's minimal model), passed through the existing `fields` input, in their own package `autolens/lens/line_of_sight/`, with a lens plane that holds one computing its own deflections (`plane.py`). The human approved this API in chat on 2026-12-16.
 
 The exact line-of-sight matrix is A_od^T inv(A_ds) A_os. The parent prompt omits the transpose, which matters once A_od contains a rotation.
 
