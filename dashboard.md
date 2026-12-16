@@ -1737,7 +1737,7 @@ Use the start-dev skill. draft/feature/autofit/certified_solver_batched_guard_c2
 <details>
 <summary><b>effective-los-shear</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
-<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md">Ray tracing and shear prediction</a> — autolens · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md">Predict line-of-sight shears from perturbers</a> — autolens · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md
@@ -1857,7 +1857,7 @@ Use the start-dev skill. active/data_reduction_p6e_align_and_ir_cosmic_rays.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857">issue #857</a> — issued 2026-12-16 — library-shipped, awaiting-merge (phase 1 of 3; next is… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859">PyAutoGalaxy#859</a> — ⏳ pending release: PyAutoGalaxy</summary>
+<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/927">issue #927</a> — issued 2026-12-16 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_s1_line_of_sight_fields.md
@@ -3767,7 +3767,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-16 | issued | <a href="active/data_reduction_p6c_wfc3ir_exposure_product.md">WFC3/IR exposure-level product with the library PSF (data-reduction…</a> |
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md">The mass-sheet frame</a> |
 | 2026-12-16 | issued | <a href="active/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the…</a> |
-| 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> |
+| 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> |
 | 2026-12-16 | issued | <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> |
 | 2026-12-16 | issued | <a href="active/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged…</a> |
@@ -3990,7 +3990,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#859](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859) — `active/effective_los_shear_s1_line_of_sight_fields.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
