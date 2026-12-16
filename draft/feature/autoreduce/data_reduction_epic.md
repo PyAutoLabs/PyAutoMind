@@ -707,3 +707,5 @@ project. Both wait on the human.
   `complete/2026/12/stdpsf-ivm-sky.md`. All 6b follow-ups done except the DNA pin record. Next: relative cache-root
   flat bug, DNA pin record, 6c, 6d, 6e, phase 3.
 - 2026-12-16: relative cache-root flat fix STARTED (PyAutoReduce#132). Next after it: joint-inversion 1c, then 6c.
+- 2026-12-16: relative cache-root flat fix SHIPPED to PR (PyAutoReduce#133), awaiting /prm; Heart STALE (reduce repos not polled)
+  shipped with the human's OK. Next: joint-inversion 1c, then 6c.

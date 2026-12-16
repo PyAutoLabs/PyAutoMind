@@ -227,7 +227,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/132
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/133
 - worktree: ~/Code/PyAutoLabs-wt/relative-cache-root-flat
 - prompt: active/relative_cache_root_drops_flat_field_in_drizzle.md
 - repos:
