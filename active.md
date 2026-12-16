@@ -244,7 +244,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/402
 - issued: 2026-12-16
 - session: claude-code desktop (WSL), session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/403
 - worktree: ~/Code/PyAutoLabs-wt/heart-targeted-smoke-race
 - repos:
   - PyAutoHeart: feature/heart-targeted-smoke-race
