@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2703 records across 12 buckets.
+2704 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -207,6 +207,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea](2026/12/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md)
 - [maintenance-cap-report](2026/12/maintenance-cap-report.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
+- [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)

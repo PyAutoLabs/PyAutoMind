@@ -16,7 +16,7 @@ Filed: 2026-12-16
 
 Matched mocks with ordinary shear, effective shear and fixed nonzero foreground, using the same mapping to simulate and to fit, with full multi-plane ray tracing as the independent truth. Then the migration recipe for the Science projects `galaxy_sightlines` and `internal_shear`, including zero line-of-sight controls.
 
-The round trip with the stars + gNFW frame waits for `draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md`.
+The stars + gNFW frame has shipped (`complete/2026/12/mass-sheet-frame.md`), so the round trip with it no longer waits.
 
 ## Seam
 

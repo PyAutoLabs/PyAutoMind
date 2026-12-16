@@ -1,3 +1,22 @@
+## Shipped
+
+The mass-sheet frame, slice 2 of the stars + gNFW lens model: PyAutoLabs/PyAutoGalaxy#861 and PyAutoLabs/PyAutoLens#928 (issue PyAutoLabs/PyAutoGalaxy#858).
+
+- `mp.MassSheetFrame(profile_list, mass_offset, theta_ap)` wraps any list of mass profiles and fits their mass-sheet transform. `lambda0`, `mass_scale`, `m_ap_physical` and `physical` convert back.
+- `MassSheet.potential_2d_from` now respects `centre`; sheets at the origin are unchanged.
+- `PositionsLH` and `Result.positions_threshold_from` work in physical units for a lens with a frame. The traced separation is multiplied by lambda_0; dividing the threshold, as the project did, makes the penalty 1 / lambda_0 too large. Two frames in a tracer raise a `SetupException`, which stops a fit.
+- Latents `mass_sheet_frame_lambda0` and `mass_sheet_frame_m_ap_physical`, off by default.
+- A Nautilus fit of a simulated power law with shear gave slope 2.163 (3 sigma 2.136 to 2.190) for a truth of 2.15, with the centre and ellipticity of the lens fixed. No stars + gNFW fit has been run with the library version: that is slice 4.
+
+PyAutoGalaxy suite 3108 passed, 4 skipped; PyAutoLens 1367 passed, 1 xfailed; CI green on both.
+
+Known limit, documented: `PointSolver(magnification_threshold=...)` acts on the magnification of the fitted lens, lambda_0^2 times the physical one, so automatic positions from a frame fit can lose faint images.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/928
+
+## Original prompt
+
 # The mass-sheet frame
 
 Type: feature
