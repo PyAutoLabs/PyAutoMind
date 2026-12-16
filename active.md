@@ -263,3 +263,51 @@
 - repos:
   - PyAutoFit: feature/pytree-sub-model-classification
 - tier: judge — merge mode: human /prm (plan approved by the human 2026-12-16, in chat)
+
+## frame-registration-residuals
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/136
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), --auto
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
+- prompt: active/frame_registration_residuals_wrong_but_reliable.md
+- repos:
+  - PyAutoReduce: feature/frame-registration-residuals
+- note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
+- tier: judge — merge mode: human /prm
+
+## data-reduction-p6e-align-cr
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/137
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), --auto
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
+- prompt: active/data_reduction_p6e_align_and_ir_cosmic_rays.md
+- repos:
+  - PyAutoReduce: feature/data-reduction-p6e-align-cr
+- note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
+- tier: judge — merge mode: human /prm
+
+## data-reduction-p6c-exposures
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/138
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), --auto
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
+- prompt: active/data_reduction_p6c_wfc3ir_exposure_product.md
+- repos:
+  - PyAutoReduce: feature/data-reduction-p6c-exposures
+- note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
+- tier: judge — merge mode: human /prm
+
+## data-reduction-p6d-centring
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/139
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), --auto
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/data-reduction-p6-rest
+- prompt: active/pyautoreduce_should_check_that_the_packaged_cuto.md
+- repos:
+  - PyAutoReduce: feature/data-reduction-p6d-centring
+- note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
+- tier: glance — merge mode: human /prm

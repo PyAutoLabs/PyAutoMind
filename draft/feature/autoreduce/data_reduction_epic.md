@@ -428,7 +428,7 @@ and is the last phase: it closes the epic.
 - **Phase 6, promote the validated routes** (feature, too-large; slice at
   pick-up, one PR each): 6a STScI library PSF backend, 6b per-exposure sky,
   6c WFC3/IR exposure-level product, 6d lens-centring check (existing prompt
-  `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`,
+  `active/pyautoreduce_should_check_that_the_packaged_cuto.md`,
   adopted as a member), 6e alignment refinement and IR cosmic-ray handling.
   Prompt `draft/feature/autoreduce/data_reduction_p6_promote_routes.md`.
   Needs phase 4. Witness per slice: the phase-4 star tests on the projects'
@@ -506,7 +506,7 @@ one route. "New prompt" rows were filed through intake by phase 0.
 | B3 | TweakReg trigger not wired | phase 6e |
 | B4 | IR driz_cr clips star cores | phase 6e |
 | B5 | `final_scale_source` written only by `reduce_target` | new prompt `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md` |
-| F1 | Lens-centring check | phase 6d (`draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`) |
+| F1 | Lens-centring check | phase 6d (`active/pyautoreduce_should_check_that_the_packaged_cuto.md`) |
 | F2 | Library PSF route for WFC3/IR | phase 6a |
 | F3 | Exposure-level product | phase 6c |
 | F4 | Per-exposure sky | phase 6b |
@@ -563,7 +563,7 @@ project. Both wait on the human.
 
 ## Related prompts (not moved or re-filed)
 
-- `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`:
+- `active/pyautoreduce_should_check_that_the_packaged_cuto.md`:
   lens-centring check; adopted as member phase 6d (`Epic: data-reduction`,
   `Phase: 6d`).
 - `complete/2026/12/frames-manifest-jacobian.md`:
@@ -715,6 +715,8 @@ project. Both wait on the human.
   is good to 0.02 px (F160W) / 0.06 px (F814W) within 3.5", not at the cutout corners (0.22 / 0.82 px).
 - 2026-12-16: joint-inversion 1c SHIPPED to PRs (PyAutoReduce#135, autoreduce_workspace#24), awaiting /prm; Heart STALE (reduce repos not
   polled) shipped with the human's OK. Found: frame registration residuals of up to 3.7 px (F160W) / 8.0 px (F814W) flagged
-  reliable; filed `draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md`, to fix with or before 6c. Next: 6c.
+  reliable; filed `active/frame_registration_residuals_wrong_but_reliable.md`, to fix with or before 6c. Next: 6c.
 - 2026-12-16: joint-inversion 1c DONE (PyAutoReduce#135, autoreduce_workspace#24 merged; #134 closed). Next: the registration-residual
   bug with 6c; also open: DNA pin record, 6d, 6e, phase 3.
+- 2026-12-16: rest of phase 6 STARTED under --auto on the human's "do everything left in phase 6 autonomously": registration residuals, 6e, 6c, 6d
+  (one stack, PRs on the human's go); Keck north-up assessed after them.

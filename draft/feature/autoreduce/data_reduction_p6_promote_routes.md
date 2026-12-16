@@ -67,7 +67,7 @@ field-star ePSF on the mosaic. The projects found:
   the FITS contract (phase 1b,
   `complete/2026/12/data-reduction-p1b-fits-contract.md`).
 - **6d. Lens-centring check:** already filed as
-  `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`,
+  `active/pyautoreduce_should_check_that_the_packaged_cuto.md`,
   adopted as a member (`Phase: 6d`). Work it from that prompt.
 - **6e. Alignment refinement and IR cosmic-ray handling:** B3 (the TweakReg
   trigger is documented but not wired) and IR cosmic-ray handling that does
