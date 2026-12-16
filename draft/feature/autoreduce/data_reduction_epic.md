@@ -737,3 +737,4 @@ project. Both wait on the human.
 - 2026-12-16: PyAutoReduce 148 and autoreduce_workspace 26 MERGED: F160W exposures stars bar PASSED, the first pass in the record. Open in phase 6: Keck
   north-up resampling and CRVAL; drafts to rule on: the frame ePSF bug, and the phase 6 map (all of 6a to 6e shipped).
 - 2026-12-16: HUMAN retired the phase 6 map (all slices shipped) and the frame ePSF bug (superseded, not fixed). PHASE 6 DONE. Next: phase 7; phase 3 also open.
+- 2026-12-16: PHASE 7 STARTED, four slices: 1 F160W write-up (active/data_reduction_p7_1_f160w_write_up.md), 2 F814W write-up, 3 top-level map, 4 lensing scripts (own plan).

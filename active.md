@@ -264,3 +264,14 @@
   - PyAutoHeart: feature/heart-targeted-smoke-race
 - prompt: active/targeted_smoke_shared_list_race.md
 - tier: supervised — merge mode: human /prm
+
+## f160w-write-up
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/27
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/f160w-write-up
+- prompt: active/data_reduction_p7_1_f160w_write_up.md
+- repos:
+  - autoreduce_workspace: feature/f160w-write-up
+- tier: judge — merge mode: human /prm
