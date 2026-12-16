@@ -1873,7 +1873,7 @@ Use the start-dev skill. active/fixed_stage_comparison_problems_phase2b_pixelize
 
 </details>
 
-<details><summary>📋 <a href="active/gnfw_m200_ignores_inner_slope.md">M200, r200 and concentration of a gNFW ignore its inner slope</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863">issue #863</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/gnfw_m200_ignores_inner_slope.md">M200, r200 and concentration of a gNFW ignore its inner slope</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863">issue #863</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867">PyAutoGalaxy#867</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/gnfw_m200_ignores_inner_slope.md
@@ -3965,6 +3965,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `active/gnfw_m200_ignores_inner_slope.md`
 - [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `active/lens_calc_critical_curves_ignore_jacobian_rotation.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`

@@ -249,7 +249,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
 - conflict-override: lens-calc-jacobian-rotation (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
 - prompt: active/gnfw_m200_ignores_inner_slope.md
 - conflict-override: deflections-memo-numpy-grid (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; no shared files
