@@ -1929,7 +1929,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860">issue #860</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md">JAX gradient with respect to ell_comps is wrong near (0, 0)…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/860">issue #860</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862">PyAutoGalaxy#862</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md
@@ -3965,6 +3965,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#862](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862) — `active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`
