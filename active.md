@@ -212,3 +212,13 @@
 - decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
+
+## stars-gnfw-building-blocks
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/855
+- issued: 2026-12-16
+- session: Claude Code desktop; session ID unavailable
+- status: library-dev
+- prompt: active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md
+- worktree: ~/Code/PyAutoLabs-wt/stars-gnfw-building-blocks
+- repos:
+  - PyAutoGalaxy: feature/stars-gnfw-building-blocks
