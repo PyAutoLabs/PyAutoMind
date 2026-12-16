@@ -13,7 +13,7 @@
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 337 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1414,12 +1414,12 @@ Use the start-dev skill. draft/research/pyautobrain/first_shift_checks_attach_de
 </details>
 
 <details>
-<summary><b>Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)</b> — 3 queued prompt(s), in order</summary>
+<summary><b>Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)</b> — 4 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)</b> — ledger: <code>draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md</code> — SLICED 2026-11-25 by <code>batch slice</code> into 4 children (active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md…</summary>
 
 ```
-Continue the 'Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)' epic. Its canonical state lives in draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Building blocks (PyAutoGalaxy) → 2 The mass-sheet frame (PyAutoGalaxy, PyAutoLens) → 3 Physical-units profiles (PyAutoGalaxy) → 4 Workspace example (autolens_workspace)
+Continue the 'Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)' epic. Its canonical state lives in draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Building blocks (PyAutoGalaxy) → 2 The mass-sheet frame (PyAutoGalaxy, PyAutoLens) → 3 Physical-units profiles (PyAutoGalaxy) → 4 Workspace example (autolens_workspace) → 5 User-facing migration to the split halo API (workspaces, docs, assistant; needs 3). Elliptical aperture-mass profiles follow slice 1; decisions of 2026-12-16 in the ledger
 ```
 
 </details>
@@ -1444,6 +1444,14 @@ Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_m
 
 ```
 Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md">Move user-facing code to the split halo API</a> — autogalaxy · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md
 ```
 
 </details>
@@ -2047,7 +2055,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
+Lanes: any 256 · local-dev 28 · ral 28 · wsl-data 27 · gpu 1
 
 <a id="human-review"></a>
 <details>
