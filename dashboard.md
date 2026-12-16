@@ -1817,7 +1817,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/deflections_memo_jax_fold_numpy_grid.md">Galaxy deflections crash in JAX when the grid is an ordinary NumPy…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866">issue #866</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/deflections_memo_jax_fold_numpy_grid.md">Galaxy deflections crash in JAX when the grid is an ordinary NumPy…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866">issue #866</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868">PyAutoGalaxy#868</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/deflections_memo_jax_fold_numpy_grid.md
@@ -3949,6 +3949,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#868](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868) — `active/deflections_memo_jax_fold_numpy_grid.md`
 - [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `active/gnfw_m200_ignores_inner_slope.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `complete/2026/12/lens-calc-jacobian-rotation.md`
