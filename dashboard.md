@@ -1977,7 +1977,7 @@ Use the start-dev skill. active/pyautoreduce_should_check_that_the_packaged_cuto
 
 </details>
 
-<details><summary>📋 <a href="active/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model leaks tracers</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1859">issue #1859</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model leaks tracers</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1859">issue #1859</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1860">PyAutoFit#1860</a></summary>
 
 ```
 Use the start-dev skill. active/register_model_first_classification_leaks_sub_model_tracers.md
