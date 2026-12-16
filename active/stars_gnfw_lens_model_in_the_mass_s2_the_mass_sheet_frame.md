@@ -13,6 +13,8 @@ Phase: 2
 Witness: unit tests show, on NumPy and JAX, for the frame around stars + gNFW and around an elliptical power law: a grid traces to `centre + (source-plane grid of the physical lens - centre) / lambda_0` to 1e-10; the mean convergence inside `theta_ap` is `1 + mass_offset` and the ring convergence at `theta_ap` is zero at `mass_offset = 0`, both to 1e-6; a circular power law gives `lambda_0 = (slope - 1) / 2` to 1e-6; changing the power law's `einstein_radius` leaves the frame's deflections unchanged to 1e-10; and `PositionsLH` gives the same penalty for a frame lens as for its physical lens (the physical view, with the shear times `lambda_0`).
 Lane: any
 Filed: 2026-11-25
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858
+Issued: 2026-12-16
 
 The general `MassSheetFrame` of the epic prompt's "Assessment" section (settled 2026-11-26: a profile wrapping a list of mass profiles; the composite is not built), its λ₀ and `mass_scale`, the physical view and attributes, and the positions penalty evaluated in physical units (see the approved plan).
 

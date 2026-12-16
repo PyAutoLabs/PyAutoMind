@@ -213,12 +213,25 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
+## mass-sheet-frame
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/858
+- issued: 2026-12-16
+- session: Claude Code desktop; session ID unavailable
+- status: library-dev
+- conflict-override: effective-los-shear (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
+- prompt: active/stars_gnfw_lens_model_in_the_mass_s2_the_mass_sheet_frame.md
+- worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame
+- repos:
+  - PyAutoGalaxy: feature/mass-sheet-frame
+  - PyAutoLens: feature/mass-sheet-frame
+
 ## effective-los-shear
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
 - status: library-dev
 - conflict-override: stars-gnfw-building-blocks (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file is autogalaxy/config/notation.yaml
+- conflict-override: mass-sheet-frame (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
 - prompt: active/effective_los_shear_s1_line_of_sight_fields.md
 - tier: judge — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/effective-los-shear
