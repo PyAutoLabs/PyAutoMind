@@ -251,6 +251,7 @@
 - repos:
   - PyAutoReduce: feature/frame-registration-residuals
 - merge-order: PyAutoReduce 140, 141, 142, 143, 144, then autoreduce_workspace 25
+- coordination: keck-sky-angle (human 2026-12-16, own small PR): edits the NIRC2 files only; shares just docs/design/fits_contract.md, in another section
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -266,6 +267,7 @@
 - repos:
   - PyAutoReduce: feature/data-reduction-p6e-align-cr (+ feature/data-reduction-p6-wfc3ir-cr-default, top of the stack)
 - merge-order: PyAutoReduce 140, 141, 142, 143, 144, then autoreduce_workspace 25
+- coordination: keck-sky-angle (human 2026-12-16, own small PR): edits the NIRC2 files only; shares just docs/design/fits_contract.md, in another section
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -280,6 +282,7 @@
 - repos:
   - PyAutoReduce: feature/data-reduction-p6c-exposures
 - merge-order: PyAutoReduce 140, 141, 142, 143, 144, then autoreduce_workspace 25
+- coordination: keck-sky-angle (human 2026-12-16, own small PR): edits the NIRC2 files only; shares just docs/design/fits_contract.md, in another section
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: judge — merge mode: human /prm
 
@@ -296,6 +299,7 @@
   - PyAutoReduce: feature/data-reduction-p6d-centring
   - autoreduce_workspace: feature/data-reduction-p6-rest
 - merge-order: PyAutoReduce 140, 141, 142, 143, 144, then autoreduce_workspace 25
+- coordination: keck-sky-angle (human 2026-12-16, own small PR): edits the NIRC2 files only; shares just docs/design/fits_contract.md, in another section
 - note: one linear stack of four branches in one worktree: residuals -> 6e -> 6c -> 6d
 - tier: glance — merge mode: human /prm
 
@@ -309,4 +313,15 @@
 - repos:
   - autolens_workspace_test: feature/latent-smoke-mass-sheet-frame
 - prompt: active/latent_smoke_mass_sheet_frame_keys.md
+- tier: judge — merge mode: human /prm
+
+## keck-sky-angle
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/145
+- issued: 2026-12-16
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/keck-sky-angle
+- prompt: active/keck_nirc2_sky_angle_sign.md
+- repos:
+  - PyAutoReduce: feature/keck-sky-angle
 - tier: judge — merge mode: human /prm
