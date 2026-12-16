@@ -1,3 +1,22 @@
+# data-reduction-p6e-align-cr
+
+- shipped: 2026-12-16
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/137
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/141
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/144
+- epic: data-reduction phase 6e
+
+`alignment_tolerance_pix` is now read: an exposure more than 0.1 px from the visit mean is shifted by its measured offset, on
+working copies. The three SLACS F160W fields are refined (star scatter 0.120 to 0.020 px); the three F814W visits are not.
+`cr_method="none"` skips `driz_cr`, and by the human's ruling (2026-12-16) it is the WFC3/IR default (PR 144). It improved
+19 of 21 stars on aligned exposures and leaves 1 to 3 small artefacts per 18" cutout, none near the lenses.
+
+**The 2% core-residual target was missed:** 3.6% to 2.3% of peak at 0.13" pixels, 4.6% to 3.6% at 0.065". By the same ruling the
+F160W mosaic row stays failed and the exposures' star numbers are accepted. 718 tests. PR 144 was written after the
+independent review and had none of its own.
+
+## Original prompt
+
 # alignment refinement trigger and IR cosmic-ray handling (data-reduction 6e)
 
 Type: feature

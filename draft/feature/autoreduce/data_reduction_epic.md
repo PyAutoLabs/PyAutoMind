@@ -715,7 +715,7 @@ project. Both wait on the human.
   is good to 0.02 px (F160W) / 0.06 px (F814W) within 3.5", not at the cutout corners (0.22 / 0.82 px).
 - 2026-12-16: joint-inversion 1c SHIPPED to PRs (PyAutoReduce#135, autoreduce_workspace#24), awaiting /prm; Heart STALE (reduce repos not
   polled) shipped with the human's OK. Found: frame registration residuals of up to 3.7 px (F160W) / 8.0 px (F814W) flagged
-  reliable; filed `active/frame_registration_residuals_wrong_but_reliable.md`, to fix with or before 6c. Next: 6c.
+  reliable; filed `complete/2026/12/frame-registration-residuals.md`, to fix with or before 6c. Next: 6c.
 - 2026-12-16: joint-inversion 1c DONE (PyAutoReduce#135, autoreduce_workspace#24 merged; #134 closed). Next: the registration-residual
   bug with 6c; also open: DNA pin record, 6d, 6e, phase 3.
 - 2026-12-16: rest of phase 6 STARTED under --auto on the human's "do everything left in phase 6 autonomously": registration residuals, 6e, 6c, 6d
@@ -727,3 +727,5 @@ project. Both wait on the human.
   F160W mosaic stays failed; WFC3/IR defaults to `cr_method="none"` (built, local branch). Keck offset: no view; recommendation on the prompt.
 - 2026-12-16: phase 6 PRs OPEN, merge in order: PyAutoReduce 140 (residuals), 141 (6e), 142 (6c), 143 (6d), 144 (WFC3/IR default), then autoreduce_workspace 25.
 - 2026-12-16: Keck NIRC2 sky angle fixed, PyAutoReduce 146 OPEN (independent of the stack). North-up resampling and CRVAL stay open.
+- 2026-12-16: PyAutoReduce 140-144 MERGED (main 536a4f5). Closed: residuals, 6c, 6e. Open: 6d until autoreduce_workspace 25 merges; keck-sky-angle (146).
+  Filed from 6c: `draft/feature/autoreduce/f160w_exposure_star_numbers_from_a_workspace_script.md`.

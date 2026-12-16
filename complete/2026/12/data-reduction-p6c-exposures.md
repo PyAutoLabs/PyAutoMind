@@ -1,3 +1,22 @@
+# data-reduction-p6c-exposures
+
+- shipped: 2026-12-16
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/138
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/142
+- epic: data-reduction phase 6c
+
+HST frame products ship the STScI library PSF at the target, per chip, plus a copy at 4x sampling. WFC3/IR frames keep pixels
+flagged only as an IR blob or hot, as the drizzle does. Manifest version 5. On the 12 SLACS F160W exposures this matches
+the reduce_hst_f160w project's set: data to 4e-6 e-/s after the 0.4 to 1.3% sky difference, noise exactly, 4x PSF to 3e-5 of peak.
+
+Ten confirmed point sources have a median core residual of 0.82%; two are at 3.5% and 4.6%. The second is the slacs0946 G = 18.9
+star whose central pixel reads low, cause not known. The human accepted the numbers on 2026-12-16. 704 tests.
+
+Remainder: the maturity row needs a workspace script run from main before it can read passed, filed as
+`draft/feature/autoreduce/f160w_exposure_star_numbers_from_a_workspace_script.md`.
+
+## Original prompt
+
 # WFC3/IR exposure-level product with the library PSF (data-reduction 6c)
 
 Type: feature

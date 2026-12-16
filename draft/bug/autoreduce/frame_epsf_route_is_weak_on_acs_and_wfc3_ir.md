@@ -22,6 +22,9 @@ Filed: 2026-12-13
 Found by data-reduction phase 4b's control (PyAutoReduce#108, 2026-12-13); filed under
 phase 6 on the human's ruling.
 
+**2026-12-16:** PyAutoReduce#142 ships the STScI library PSF on the default HST frames, so this now only affects
+`psf_backend="epsf"` and `psf_from_frames=True`. The human may want to close it as documented instead.
+
 ## Defect (measured)
 
 `autoreduce/psf/frame_epsf.py` (per-frame native ePSF; also feeds

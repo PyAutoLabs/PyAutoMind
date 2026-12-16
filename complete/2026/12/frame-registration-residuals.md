@@ -1,3 +1,22 @@
+# frame-registration-residuals
+
+- shipped: 2026-12-16
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/136
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/140
+- epic: data-reduction phase 6
+
+Frame registration residuals now come from the compact sources two exposures share (new `autoreduce.align.source_match`),
+through the full distortion model. The old phase correlation returned the dither, up to 8 px, and called it reliable. On six
+real HST visits the largest is now 0.29 px. With too few common sources, or agreement no better than chance, the residual is null.
+Manifest version 4 adds `residual_error_px` and `n_registration_sources`.
+
+Evidence: 691 tests; 96 image arrays identical to main on 24 exposures; 0 false matches in 5,880 null trials; known shifts
+recovered to 0.001 px. The independent review found that chance cosmic-ray pairs passed as reliable; fixed before the PR.
+Not run on real JWST data. Known limit: several unflagged bright columns on a star-poor field can still pass (simulated only).
+Workspace text ships with data-reduction-p6d-centring.
+
+## Original prompt
+
 # Frame registration residuals are several pixels, and flagged reliable, on well-aligned exposures
 
 Type: bug
