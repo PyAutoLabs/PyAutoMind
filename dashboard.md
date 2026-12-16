@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 21 |
-| [Planned](#planned) | 11 |
-| [Backlog](#backlog) | 340 |
+| [In flight](#in-flight) | 22 |
+| [Planned](#planned) | 10 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1759,15 +1759,7 @@ Use the start-dev skill. draft/feature/autofit/certified_solver_batched_guard_c2
 </details>
 
 <details>
-<summary><b>effective-los-shear</b> — 3 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
-
-<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> — autolens · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/effective_los_shear_s1_line_of_sight_fields.md
-```
-
-</details>
+<summary><b>effective-los-shear</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md">Ray tracing and shear prediction</a> — autolens · supervised · high</summary>
 
@@ -1869,6 +1861,14 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 ```
 Use the start-dev skill. active/codex_shift_crash_reporting.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857">issue #857</a> — issued 2026-12-16 — library-dev</summary>
+
+```
+Use the start-dev skill. active/effective_los_shear_s1_line_of_sight_fields.md
 ```
 
 </details>
@@ -2014,7 +2014,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>11</b> task(s)</summary>
+<summary><b>10</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -2096,19 +2096,11 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 </details>
 
-<details><summary>📋 <b>effective-los-shear</b> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857">issue #857</a> — planned 2026-12-16</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/effective_los_shear_s1_line_of_sight_fields.md
-```
-
-</details>
-
 </details>
 
 ## Backlog
 
-Lanes: any 255 · local-dev 31 · ral 28 · wsl-data 28 · gpu 1
+Lanes: any 255 · local-dev 30 · ral 28 · wsl-data 28 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3763,8 +3755,8 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-16 | issued | <a href="active/register_model_first_classification_leaks_sub_model_tracers.md">register_model's first classification wins, so a later sub-model…</a> |
-| 2026-12-16 | planned | <a href="planned.md#effective-los-shear">effective-los-shear</a> |
 | 2026-12-16 | issued | <a href="active/joint_inversion_manifest_jacobian_roll.md">PyAutoReduce: record the per-frame local Jacobian and roll in the…</a> |
+| 2026-12-16 | issued | <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> |
 | 2026-12-16 | issued | <a href="active/codex_shift_crash_reporting.md">Issued: 2026-12-16</a> |
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md">Building blocks</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
