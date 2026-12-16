@@ -1857,7 +1857,7 @@ Use the start-dev skill. active/data_reduction_p6e_align_and_ir_cosmic_rays.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857">issue #857</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857">issue #857</a> — issued 2026-12-16 — library-shipped, awaiting-merge (phase 1 of 3; next is… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859">PyAutoGalaxy#859</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_s1_line_of_sight_fields.md
@@ -3981,6 +3981,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#859](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859) — `active/effective_los_shear_s1_line_of_sight_fields.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
