@@ -251,22 +251,6 @@
 - repos:
   - PyAutoLens: feature/effective-los-shear
 
-## codex-shift-crash-reporting
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/858
-- issued: 2026-12-16
-- session: Codex desktop WSL2
-- worktree: ~/.codex/worktrees/codex-shift-crash-reporting
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/859
-- prompt: active/codex_shift_crash_reporting.md
-- repos:
-  - PyAutoBrain: feature/codex-shift-crash-reporting
-- tier: human-required — merge mode: human /prm
-- summary: |
-    Brain 60d8a77. WSL Python 3.12 full suite 3872 passed, 3 skipped. Tenant firewall passed, independent review CLEAN and scoped Heart GREEN. No merge.
-    2026-12-12-pm Codex worker exited 1 on usage limit, turn.failed without turn.completed or .done. One incomplete review and one CLEAN result, no proof packet. Total usage unknown. Replay validates one crash and zero new merges. Euclid #152 already merged, never repeat it.
-    Human deferred live dispatch for usage headroom and will resume with Claude. See Science/scratch/brain_858_claude_pilot_2026-12-16/RESUME.md. Offline shift_crash_witness rehearsal passed. No live grant. Confirm providers and fresh Go first. One worker, one session, 20 minutes, 250000 dispatch tokens, no merges. Use isolated one-attempt guard on every tick because standard retries may exceed max-sessions. Require independent verdict and proof packet.
-
 ## pytree-sub-model-classification
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1859
 - issued: 2026-12-16
