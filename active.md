@@ -259,7 +259,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1859
 - issued: 2026-12-16
 - session: claude-code local (desktop Code tab), started from the "Hogg line of sight shear" session
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1860
 - prompt: active/register_model_first_classification_leaks_sub_model_tracers.md
 - worktree: ~/Code/PyAutoLabs-wt/pytree-sub-model-classification
 - repos:
