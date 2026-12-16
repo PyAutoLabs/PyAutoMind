@@ -243,18 +243,6 @@
 - repos:
   - PyAutoLens: feature/effective-los-shear
 
-## latent-smoke-mass-sheet-frame
-- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
-- issued: 2026-12-16
-- session: claude-code desktop (WSL), Opus 5.5
-- status: awaiting-merge
-- pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/393
-- worktree: ~/Code/PyAutoLabs-wt/latent-smoke-mass-sheet-frame
-- repos:
-  - autolens_workspace_test: feature/latent-smoke-mass-sheet-frame
-- prompt: active/latent_smoke_mass_sheet_frame_keys.md
-- tier: judge — merge mode: human /prm
-
 ## gnfw-m200-inner-slope
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/863
 - issued: 2026-12-16

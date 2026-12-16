@@ -1,3 +1,13 @@
+## latent-smoke-mass-sheet-frame
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/392
+- completed: 2026-12-16
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/393
+- summary: |
+    Merged 5c6eba5 on the human's command in chat. Three latent smoke scripts failed after PyAutoLens#928 added the latents `mass_sheet_frame_lambda0` and `mass_sheet_frame_m_ap_physical`. Both are now enabled in `config/latent.yaml`. `latent_variables_smoke.py` and `latent_integration_smoke_jax.py` fit a lens with a `MassSheetFrame` and require all 10 latents. `latent_integration_smoke.py` keeps its plain lens and checks that the two new keys are absent.
+    The four latent scripts passed on fresh clones, and CI was green.
+
+## Original prompt
+
 # Latent smoke scripts fail since the MassSheetFrame latents
 
 Type: bug

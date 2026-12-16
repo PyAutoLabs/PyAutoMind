@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2710 records across 12 buckets.
+2711 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -196,6 +196,7 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
+- [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
