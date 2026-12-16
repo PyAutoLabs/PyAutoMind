@@ -728,9 +728,11 @@ project. Both wait on the human.
 - 2026-12-16: phase 6 PRs OPEN, merge in order: PyAutoReduce 140 (residuals), 141 (6e), 142 (6c), 143 (6d), 144 (WFC3/IR default), then autoreduce_workspace 25.
 - 2026-12-16: Keck NIRC2 sky angle fixed, PyAutoReduce 146 OPEN (independent of the stack). North-up resampling and CRVAL stay open.
 - 2026-12-16: PyAutoReduce 140-144 MERGED (main 536a4f5). Closed: residuals, 6c, 6e. Open: 6d until autoreduce_workspace 25 merges; keck-sky-angle (146).
-  Filed from 6c: `active/f160w_exposure_star_numbers_from_a_workspace_script.md`.
+  Filed from 6c: `complete/2026/12/f160w-exposure-stars.md`.
 - 2026-12-16: autoreduce_workspace 25 and PyAutoReduce 146 MERGED. Phase 6a to 6e are all shipped. Open in phase 6: the F160W star script, Keck
   north-up resampling and CRVAL, and the two other phase 6 drafts (epsf route, promote routes).
 - 2026-12-16: F160W exposures stars bar reproduced from main (PyAutoReduce#138 comment 7772232844): 0.81% on the accepted ten, 0.73% on all 18 stars.
   The accepted list missed nine sources because the one-off script obeyed stale driz_cr flags (DQ 4096) in the cached exposures. PRs OPEN: PyAutoReduce 148,
   then autoreduce_workspace 26.
+- 2026-12-16: PyAutoReduce 148 and autoreduce_workspace 26 MERGED: F160W exposures stars bar PASSED, the first pass in the record. Open in phase 6: Keck
+  north-up resampling and CRVAL; drafts to rule on: the frame ePSF bug, and the phase 6 map (all of 6a to 6e shipped).

@@ -268,20 +268,6 @@
 - repos:
   - autolens_workspace: feature/mass-sheet-frame-example
 
-## f160w-exposure-stars
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/147
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/148
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/26 (after 148; red until then)
-- worktree: ~/Code/PyAutoLabs-wt/f160w-exposure-stars
-- prompt: active/f160w_exposure_star_numbers_from_a_workspace_script.md
-- repos:
-  - PyAutoReduce: feature/f160w-exposure-stars
-  - autoreduce_workspace: feature/f160w-exposure-stars
-- tier: judge — merge mode: human /prm
-
 ## deflections-memo-numpy-grid
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866
 - issued: 2026-12-16

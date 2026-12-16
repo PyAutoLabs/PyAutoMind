@@ -13,7 +13,7 @@ Ten confirmed point sources have a median core residual of 0.82%; two are at 3.5
 star whose central pixel reads low, cause not known. The human accepted the numbers on 2026-12-16. 704 tests.
 
 Remainder: the maturity row needs a workspace script run from main before it can read passed, filed as
-`active/f160w_exposure_star_numbers_from_a_workspace_script.md`.
+`complete/2026/12/f160w-exposure-stars.md`.
 
 ## Original prompt
 
