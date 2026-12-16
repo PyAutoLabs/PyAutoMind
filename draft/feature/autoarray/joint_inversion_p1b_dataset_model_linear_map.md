@@ -69,4 +69,4 @@ fields round-trips.
 
 The joint inversion itself (phase 1); anything in PyAutoGalaxy or PyAutoLens;
 workspace examples (phase 3); a free per-dataset flux scale; the PyAutoReduce
-manifest change (`active/joint_inversion_manifest_jacobian_roll.md`).
+manifest change (`complete/2026/12/frames-manifest-jacobian.md`).

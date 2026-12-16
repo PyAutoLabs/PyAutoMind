@@ -225,20 +225,6 @@
 - repos:
   - PyAutoGalaxy: feature/effective-los-shear
 
-## frames-manifest-jacobian
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/134
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5)
-- status: workspace-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/135
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/24
-- worktree: ~/Code/PyAutoLabs-wt/frames-manifest-jacobian
-- prompt: active/joint_inversion_manifest_jacobian_roll.md
-- repos:
-  - PyAutoReduce: feature/frames-manifest-jacobian
-  - autoreduce_workspace: feature/frames-manifest-jacobian
-- tier: supervised — merge mode: human /prm
-
 ## codex-shift-crash-reporting
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/858
 - issued: 2026-12-16

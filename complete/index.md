@@ -177,6 +177,7 @@ markers; everything below GENERATED is rebuilt.
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)
+- [frames-manifest-jacobian](2026/12/frames-manifest-jacobian.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [group-los-halos](2026/12/group-los-halos.md)
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)

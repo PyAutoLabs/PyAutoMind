@@ -1,3 +1,29 @@
+# frames-manifest-jacobian
+
+- shipped: 2026-12-16
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/134
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/135
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/24
+- epic: joint-inversion phase 1c; prerequisite of data-reduction 6c
+
+`frames/manifest.json` version 3: each frame's `registration` block gains `jacobian_arcsec_per_px`
+(`[[east/dx, east/dy], [north/dx, north/dy]]` at `target_pixel`, full distortion model), `jacobian_error_px` (largest
+error within 3.5" and at the cutout corners, native px) and `roll_deg` (change in position angle, east of north, from the
+reference frame; null if mirrored). Keck NIRC2 records null, because its WCS is untrusted. JWST gets the fields through
+the shared code, not checked on real data.
+
+The prompt's witness (0.01 px at the cutout corners on real data) cannot be met by a linear map; the human approved the
+restated one. Measured on 24 cached HST exposures: within 3.5" 0.02 px (F160W) and 0.08 px (F814W); at the corners of the
+default cutout 0.22 and 0.51 px. Within a visit the rolls are below 0.01 deg, and a rigid shift plus roll leaves at most
+0.04 px across a 9.1" half-width box. All 96 image arrays are identical to main's. 677 tests pass.
+
+Consumer: joint-inversion 1b (`aa.DatasetModel` linear map). Use the map near the target only.
+
+Found and filed: `draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md`. Heart was STALE at ship (reduce
+repos not polled); shipped with the human's OK.
+
+## Original prompt
+
 # PyAutoReduce: record the per-frame local Jacobian and roll in the frames manifest
 
 Type: feature

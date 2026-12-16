@@ -377,7 +377,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-11 — PHASE 0 SIGNED OFF by the human in chat. Prompts filed:
   `draft/feature/autoarray/joint_inversion_p1_joint_inversion.md`,
   `…/autoarray/joint_inversion_p1b_dataset_model_linear_map.md`,
-  `active/joint_inversion_manifest_jacobian_roll.md` (1c),
+  `complete/2026/12/frames-manifest-jacobian.md` (1c),
   `…/autogalaxy/joint_inversion_p2a_galaxy.md`,
   `…/autolens/joint_inversion_p2b_lens.md`,
   `…/workspaces/joint_inversion_p2c_workspace_test.md`,
@@ -393,3 +393,6 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   non-square pixels) filed as a member for phase 9,
   `draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md`,
   by the human's placement in `data-reduction` phase 0 (PyAutoMind#635).
+- 2026-12-16: phase 1c DONE (PyAutoReduce#135, autoreduce_workspace#24), record `complete/2026/12/frames-manifest-jacobian.md`.
+  The linear map is good to 0.02 px (F160W) / 0.08 px (F814W) within 3.5", but 0.22 / 0.51 px at the corners of the default
+  cutout, so phase 1b should use it near the lens only.

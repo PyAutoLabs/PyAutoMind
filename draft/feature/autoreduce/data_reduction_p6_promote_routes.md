@@ -63,7 +63,7 @@ field-star ePSF on the mosaic. The projects found:
   measured sky, a 4x library ePSF at the target, surface-brightness units,
   with the loader's autolens import removed. Align with the frames manifest
   (joint-inversion 1c,
-  `active/joint_inversion_manifest_jacobian_roll.md`) and
+  `complete/2026/12/frames-manifest-jacobian.md`) and
   the FITS contract (phase 1b,
   `complete/2026/12/data-reduction-p1b-fits-contract.md`).
 - **6d. Lens-centring check:** already filed as

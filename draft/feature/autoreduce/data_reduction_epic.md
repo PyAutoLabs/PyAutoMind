@@ -549,7 +549,7 @@ project. Both wait on the human.
   `orientation="wcs"` import consumes; frame products are in the detector
   frame and need an agreed declaration.
 - **`joint-inversion`** (`draft/feature/autoarray/joint_inversion_epic.md`):
-  its phase 1c (`active/joint_inversion_manifest_jacobian_roll.md`,
+  its phase 1c (`complete/2026/12/frames-manifest-jacobian.md`,
   the frames manifest Jacobian and roll) stays in that epic and is cited by
   phases 1b and 6c here.
 - **`cti-upkeep`** (`draft/maintenance/autocti/cti_upkeep_epic.md`): the
@@ -566,7 +566,7 @@ project. Both wait on the human.
 - `draft/feature/autoreduce/pyautoreduce_should_check_that_the_packaged_cuto.md`:
   lens-centring check; adopted as member phase 6d (`Epic: data-reduction`,
   `Phase: 6d`).
-- `active/joint_inversion_manifest_jacobian_roll.md`:
+- `complete/2026/12/frames-manifest-jacobian.md`:
   member of `joint-inversion` (phase 1c); cited by 1b and 6c.
 - `draft/release/pyautoreduce/pyautoreduce_release_induction.md`: adopted as
   member phase 9a (`Epic: data-reduction`, `Phase: 9a`); gates the assistant
@@ -716,3 +716,5 @@ project. Both wait on the human.
 - 2026-12-16: joint-inversion 1c SHIPPED to PRs (PyAutoReduce#135, autoreduce_workspace#24), awaiting /prm; Heart STALE (reduce repos not
   polled) shipped with the human's OK. Found: frame registration residuals of up to 3.7 px (F160W) / 8.0 px (F814W) flagged
   reliable; filed `draft/bug/autoreduce/frame_registration_residuals_wrong_but_reliable.md`, to fix with or before 6c. Next: 6c.
+- 2026-12-16: joint-inversion 1c DONE (PyAutoReduce#135, autoreduce_workspace#24 merged; #134 closed). Next: the registration-residual
+  bug with 6c; also open: DNA pin record, 6d, 6e, phase 3.
