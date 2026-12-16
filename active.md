@@ -229,7 +229,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
 - issued: 2026-12-16
 - session: Claude Code desktop; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge (phase 1 of 3; next is draft/feature/autolens/effective_los_shear_s2_ray_tracing_and_prediction.md)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/859
 - conflict-override: stars-gnfw-building-blocks (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file is autogalaxy/config/notation.yaml
 - conflict-override: mass-sheet-frame (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file expected is autogalaxy/config/notation.yaml, second to merge rebases
 - prompt: active/effective_los_shear_s1_line_of_sight_fields.md
