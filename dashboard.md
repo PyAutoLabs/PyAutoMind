@@ -1841,7 +1841,7 @@ Use the start-dev skill. active/deflections_memo_jax_fold_numpy_grid.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/927">issue #927</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_s1_line_of_sight_fields.md">Line-of-sight shear fields with ray tracing</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/927">issue #927</a> — issued 2026-12-16 — library-shipped, awaiting-merge (merge PyAutoGalaxy#865 first, then this straight after) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/929">PyAutoLens#929</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_s1_line_of_sight_fields.md
@@ -3975,6 +3975,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `active/effective_los_shear_s1_line_of_sight_fields.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#928](https://github.com/PyAutoLabs/PyAutoLens/pull/928) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoLens#924](https://github.com/PyAutoLabs/PyAutoLens/pull/924) — `complete/2026/12/north-up-p2b-dataset-frame.md`
