@@ -731,3 +731,6 @@ project. Both wait on the human.
   Filed from 6c: `active/f160w_exposure_star_numbers_from_a_workspace_script.md`.
 - 2026-12-16: autoreduce_workspace 25 and PyAutoReduce 146 MERGED. Phase 6a to 6e are all shipped. Open in phase 6: the F160W star script, Keck
   north-up resampling and CRVAL, and the two other phase 6 drafts (epsf route, promote routes).
+- 2026-12-16: F160W exposures stars bar reproduced from main (PyAutoReduce#138 comment 7772232844): 0.81% on the accepted ten, 0.73% on all 18 stars.
+  The accepted list missed nine sources because the one-off script obeyed stale driz_cr flags (DQ 4096) in the cached exposures. PRs OPEN: PyAutoReduce 148,
+  then autoreduce_workspace 26.
