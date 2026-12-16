@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2702 records across 12 buckets.
+2703 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -256,6 +256,7 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
+- [pytree-sub-model-classification](2026/12/pytree-sub-model-classification.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
 - [record-calibration-state](2026/12/record-calibration-state.md)
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima

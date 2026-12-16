@@ -1,3 +1,16 @@
+## pytree-sub-model-classification
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1859
+- completed: 2026-12-16
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1860
+- summary: |
+    Merged 0bb8ebc on the human's command in chat. `register_model` kept the first classification of each attribute for the life of the process, so a sub-model in a later model came back from jit as a leaked tracer, or had a silently zero gradient. A sub-model in any registered model is now traced whenever its value is a model instance, whatever the registration order, and `None` is no longer recorded as constant.
+    PyAutoFit suite 4608 passed. PyAutoGalaxy 2906 and PyAutoLens 1351 passed against the branch. Three chained Nautilus fits were identical to main. All CI legs green.
+- traps: |
+    "Dynamic if any model has it dynamic" was tried and rejected: a fixed redshift becomes a traced leaf and sorting galaxies by redshift inside jit fails.
+    Not fixed: an attribute that is a fixed number in one model and a prior in another still depends on registration order. Fixed number first gives a wrong gradient with respect to a concrete instance.
+
+## Original prompt
+
 # register_model's first classification wins, so a later sub-model leaks tracers
 
 Type: bug
