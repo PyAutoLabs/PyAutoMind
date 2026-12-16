@@ -222,8 +222,21 @@
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s1_building_blocks.md
 - worktree: ~/Code/PyAutoLabs-wt/stars-gnfw-building-blocks
+- conflict-override: effective-los-shear (human 2026-12-16, PyAutoGalaxy#857): shares PyAutoGalaxy on its own branch feature/effective-los-shear; the only shared file is autogalaxy/config/notation.yaml, second to merge rebases
 - repos:
   - PyAutoGalaxy: feature/stars-gnfw-building-blocks
+
+## effective-los-shear
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
+- issued: 2026-12-16
+- session: Claude Code desktop; session ID unavailable
+- status: library-dev
+- conflict-override: stars-gnfw-building-blocks (human 2026-12-16, in chat): shares PyAutoGalaxy on separate branches; the only shared file is autogalaxy/config/notation.yaml
+- prompt: active/effective_los_shear_s1_line_of_sight_fields.md
+- tier: judge — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/effective-los-shear
+- repos:
+  - PyAutoGalaxy: feature/effective-los-shear
 
 ## frames-manifest-jacobian
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/134

@@ -12,7 +12,6 @@
 - [interferometer-primary-beam-persistence-mirror](#interferometer-primary-beam-persistence-mirror)
 - [point-plots-yaml-keys-assistant](#point-plots-yaml-keys-assistant)
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
-- [effective-los-shear](#effective-los-shear)
 
 <!-- toc:end -->
 
@@ -150,15 +149,3 @@
   2. Submit autolens_profiling_p677/hpc/batch_cpu/submit_p1112_dnn_numba_remeasure_ral_cpu_hst_fp64 via `hpc/sync submit --cpu` from a copy of hpc/ whose sync.conf sets PROJECT_NAME=autolens_profiling_p677 (raw sbatch is hook-blocked). Risk: RAL venv jax 0.11.2 vs the release's jax floor.
   3. Ingest: old rows → results/imaging/delaunay_nn/hst/numba_cpu_sparse_fp64/hpc_ral_cpu/history/2026.10.23.1_2026-10-25/, new rows current; re-key catalogue/peak_rss_backfill.json to the history path; add the tag to catalogue/release_revisions.json; build_catalogue → build_dashboard (PYAUTO_BRAIN set) → coverage_matrix; commit all of dashboard/; PR closes #528.
   4. Pulse: update tasks/numba_num_threads_pin_and_delaunay_nn_remeasure.md (no longer blocked; day-zero rows were 2026.10.23.1 carried to .25.1). Frozen day_zero snapshot is never rewritten.
-
-## effective-los-shear
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/857
-- planned: 2026-12-16
-- classification: library
-- suggested-branch: feature/effective-los-shear
-- prompt: draft/feature/autolens/effective_los_shear_s1_line_of_sight_fields.md
-- worktree: ~/Code/PyAutoLabs-wt/effective-los-shear (phase 1 implemented and tested, uncommitted; full suite 2970 passed, 3 skipped)
-- blocked-by: stars-gnfw-building-blocks (using PyAutoGalaxy, PR PyAutoGalaxy#856); the only shared file is autogalaxy/config/notation.yaml
-- tier: judge — merge mode: human /prm
-- affected-repos:
-  - PyAutoGalaxy
