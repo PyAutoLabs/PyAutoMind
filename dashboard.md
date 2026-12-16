@@ -1921,7 +1921,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/392">issue #392</a> — issued 2026-12-16 — workspace-dev</summary>
+<details><summary>📋 <a href="active/latent_smoke_mass_sheet_frame_keys.md">Latent smoke scripts fail since the MassSheetFrame latents</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/392">issue #392</a> — issued 2026-12-16 — awaiting-merge</summary>
 
 ```
 Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md
