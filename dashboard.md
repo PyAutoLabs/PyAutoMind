@@ -1857,7 +1857,7 @@ Use the start-dev skill. active/ep_scaling_community_48.md
 
 </details>
 
-<details><summary>📋 <a href="active/f160w_exposure_star_numbers_from_a_workspace_script.md">Reproduce the F160W exposure star numbers from a workspace script</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/147">issue #147</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/f160w_exposure_star_numbers_from_a_workspace_script.md">Reproduce the F160W exposure star numbers from a workspace script</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/147">issue #147</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/148">PyAutoReduce#148</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/26">autoreduce_workspace#26</a></summary>
 
 ```
 Use the start-dev skill. active/f160w_exposure_star_numbers_from_a_workspace_script.md
