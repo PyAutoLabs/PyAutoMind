@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 24 in flight",
-  "updated": "2026-12-16T12:08:52Z",
+  "updated": "2026-12-16T12:42:59Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,6 +46,24 @@
     },
     {
       "severity": "yellow",
+      "text": "WFC3/IR exposure-level product with the library PSF (data-reduction 6c) \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/142",
+      "prompt": "Use the start-dev skill. active/data_reduction_p6c_wfc3ir_exposure_product.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "alignment refinement trigger and IR cosmic-ray handling (data-reduction 6e) \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/141",
+      "prompt": "Use the start-dev skill. active/data_reduction_p6e_align_and_ir_cosmic_rays.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Frame registration residuals are several pixels, and flagged reliable, on well-aligned exposures \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/140",
+      "prompt": "Use the start-dev skill. active/frame_registration_residuals_wrong_but_reliable.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Latent smoke scripts fail since the MassSheetFrame latents \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/392",
       "prompt": "Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md"
@@ -55,6 +73,12 @@
       "text": "JAX gradient with respect to ell_comps is wrong near (0, 0)\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862",
       "prompt": "Use the start-dev skill. active/mge_axis_ratio_clamp_wrong_ell_comps_gradient.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "PyAutoReduce should check that the packaged cutout is centred on the lens \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/143",
+      "prompt": "Use the start-dev skill. active/pyautoreduce_should_check_that_the_packaged_cuto.md"
     },
     {
       "severity": "yellow",
@@ -102,30 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#743 \u2014 north-up-typed-writers",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/743",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1857 \u2014 north-up-p2a-fit-identifier",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1857",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#862 \u2014 JAX gradient with respect to ell_comps is wrong near (0, 0)\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     }
   ]

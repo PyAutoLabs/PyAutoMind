@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p6c_wfc3ir_exposure_product.md">WFC3/IR exposure-level product with the library PSF (data-reduction 6c)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/138">issue #138</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p6c_wfc3ir_exposure_product.md">WFC3/IR exposure-level product with the library PSF (data-reduction 6c)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/138">issue #138</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/142">PyAutoReduce#142</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p6c_wfc3ir_exposure_product.md
@@ -1841,7 +1841,7 @@ Use the start-dev skill. active/data_reduction_p6c_wfc3ir_exposure_product.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p6e_align_and_ir_cosmic_rays.md">alignment refinement trigger and IR cosmic-ray handling (data-reduction 6e)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/137">issue #137</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p6e_align_and_ir_cosmic_rays.md">alignment refinement trigger and IR cosmic-ray handling (data-reduction 6e)</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/137">issue #137</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/141">PyAutoReduce#141</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p6e_align_and_ir_cosmic_rays.md
@@ -1881,7 +1881,7 @@ Use the start-dev skill. active/fixed_stage_comparison_problems_phase2b_pixelize
 
 </details>
 
-<details><summary>📋 <a href="active/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged reliable, on well-aligned exposures</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/136">issue #136</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/frame_registration_residuals_wrong_but_reliable.md">Frame registration residuals are several pixels, and flagged reliable, on well-aligned exposures</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/136">issue #136</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/140">PyAutoReduce#140</a></summary>
 
 ```
 Use the start-dev skill. active/frame_registration_residuals_wrong_but_reliable.md
@@ -1977,7 +1977,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the lens</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/139">issue #139</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/pyautoreduce_should_check_that_the_packaged_cuto.md">PyAutoReduce should check that the packaged cutout is centred on the lens</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/139">issue #139</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/143">PyAutoReduce#143</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/25">autoreduce_workspace#25</a></summary>
 
 ```
 Use the start-dev skill. active/pyautoreduce_should_check_that_the_packaged_cuto.md
