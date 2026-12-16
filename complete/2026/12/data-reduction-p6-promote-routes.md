@@ -1,3 +1,20 @@
+# data-reduction-p6-promote-routes
+
+- closed: 2026-12-16
+- type: phase map, retired by the human ("Yes, retire both"); it shipped no PR of its own
+- epic: data-reduction phase 6
+
+All five slices shipped, each with its own record: `complete/2026/12/data-reduction-p6a-stdpsf-backend.md`,
+`complete/2026/12/data-reduction-p6b-exposure-sky.md`, `complete/2026/12/data-reduction-p6c-exposures.md`,
+`complete/2026/12/data-reduction-p6d-centring.md` and `complete/2026/12/data-reduction-p6e-align-cr.md`.
+
+Outcome: the F160W exposures pass the stars bar (`complete/2026/12/f160w-exposure-stars.md`). Missed: drizzled F160W stars keep
+2.3% (0.13") and 3.6% (0.065") core residuals against a 2% target, and recentring reaches 0.034" against 0.02".
+
+Open elsewhere: Keck north-up resampling and CRVAL, in `draft/bug/autoreduce/pyautoreduce_keck_nirc2_mosaics_are_not_north.md`.
+
+## Original prompt
+
 # Data reduction phase 6: promote the validated reduction routes into PyAutoReduce (slice 6a-6e)
 
 Type: feature

@@ -1,3 +1,18 @@
+# frame-epsf-route-weak
+
+- closed: 2026-12-16
+- type: superseded, NOT fixed; retired by the human ("Yes, retire both")
+- epic: data-reduction phase 6
+
+The per-frame ePSF route is still weak: about 105% of peak on WFC3/IR F160W exposures and 6 to 8% on ACS F814W. It no longer
+matters by default. Since PyAutoReduce#142 the default HST frames ship the STScI library PSF, which gives 0.73% on F160W
+exposure stars.
+
+It still applies to `psf_backend="epsf"` and to `psf_from_frames=True` on HST. The likely cause, the DQ patch replacing
+pixels in star cores, was never confirmed. Reopen this if a filter without an STScI library needs a frame PSF.
+
+## Original prompt
+
 # The frame ePSF route is weak on ACS and WFC3/IR exposures
 
 Type: bug

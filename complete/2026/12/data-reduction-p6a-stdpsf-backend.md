@@ -45,7 +45,7 @@ Filed: 2026-12-13
 Issued: 2026-12-13
 Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/117
 
-Slice 6a of phase 6 (`draft/feature/autoreduce/data_reduction_p6_promote_routes.md`), filed
+Slice 6a of phase 6 (`complete/2026/12/data-reduction-p6-promote-routes.md`), filed
 when the human approved its plan on 2026-12-13.
 
 ## Plan (approved)
@@ -61,7 +61,7 @@ when the human approved its plan on 2026-12-13.
 - `psf/fallback.py`'s stub wired to the same code. JWST and Keck unchanged.
 - The default per instrument is not changed here: the witness measures it and the human rules.
 - The backend exposes its native per-exposure PSF so the opt-in exposure-side star tests can
-  score against it (narrows `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`).
+  score against it (narrows `complete/2026/12/frame-epsf-route-weak.md`).
 - Synthetic tests; R2 imports test. Workspace: a short `psf_backend="stdpsf"` example in the HST
   dials guide.
 

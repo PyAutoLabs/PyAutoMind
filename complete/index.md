@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2712 records across 12 buckets.
+2714 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -161,6 +161,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-p2-maturity-record](2026/12/data-reduction-p2-maturity-record.md)
 - [data-reduction-p4-star-tests](2026/12/data-reduction-p4-star-tests.md)
 - [data-reduction-p5-dataset-record](2026/12/data-reduction-p5-dataset-record.md)
+- [data-reduction-p6-promote-routes](2026/12/data-reduction-p6-promote-routes.md)
 - [data-reduction-p6a-stdpsf-backend](2026/12/data-reduction-p6a-stdpsf-backend.md)
 - [data-reduction-p6b-exposure-sky](2026/12/data-reduction-p6b-exposure-sky.md)
 - [data-reduction-p6c-exposures](2026/12/data-reduction-p6c-exposures.md)
@@ -182,6 +183,7 @@ markers; everything below GENERATED is rebuilt.
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)
+- [frame-epsf-route-weak](2026/12/frame-epsf-route-weak.md)
 - [frame-registration-residuals](2026/12/frame-registration-residuals.md)
 - [frames-manifest-jacobian](2026/12/frames-manifest-jacobian.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…

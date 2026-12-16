@@ -430,7 +430,7 @@ and is the last phase: it closes the epic.
   6c WFC3/IR exposure-level product, 6d lens-centring check (existing prompt
   `complete/2026/12/data-reduction-p6d-centring.md`,
   adopted as a member), 6e alignment refinement and IR cosmic-ray handling.
-  Prompt `draft/feature/autoreduce/data_reduction_p6_promote_routes.md`.
+  Prompt `complete/2026/12/data-reduction-p6-promote-routes.md`.
   Needs phase 4. Witness per slice: the phase-4 star tests on the projects'
   data match or beat the project-script numbers.
 - **Phase 7, the research write-ups** (docs, large): rewrite
@@ -645,7 +645,7 @@ project. Both wait on the human.
   accepted as an explained fail and the ring-aware crowding kept (human). Wave 4b
   control reproduces the projects' numbers with library code; the frame ePSF route
   is weak, filed under phase 6 as
-  `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`. Rulings:
+  `complete/2026/12/frame-epsf-route-weak.md`. Rulings:
   mosaic-side star tests by default, exposure side opt-in; pixels per FWHM recorded
   both native and drizzled.
 - 2026-12-13: phase 4 DONE. PyAutoReduce#109 (4a, closes #97) and #110 (4b,
@@ -736,3 +736,4 @@ project. Both wait on the human.
   then autoreduce_workspace 26.
 - 2026-12-16: PyAutoReduce 148 and autoreduce_workspace 26 MERGED: F160W exposures stars bar PASSED, the first pass in the record. Open in phase 6: Keck
   north-up resampling and CRVAL; drafts to rule on: the frame ePSF bug, and the phase 6 map (all of 6a to 6e shipped).
+- 2026-12-16: HUMAN retired the phase 6 map (all slices shipped) and the frame ePSF bug (superseded, not fixed). PHASE 6 DONE. Next: phase 7; phase 3 also open.

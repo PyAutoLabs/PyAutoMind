@@ -16,7 +16,7 @@ drizzled and native. Control: with the projects' STScI PSFs, library code reprod
 (0.82% exposures; 3.55-5.00% drizzles) and F814W T7 (0.64-0.68) exactly, and T6 within
 0.7-3.4% (a noise-map fix landed after T6 ran).
 
-Follow-ups filed: `draft/bug/autoreduce/frame_epsf_route_is_weak_on_acs_and_wfc3_ir.md`
+Follow-ups filed: `complete/2026/12/frame-epsf-route-weak.md`
 (phase 6), `draft/research/autoreduce/recheck_slacs1430_f814w_psf_after_star_identity.md`.
 
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/108

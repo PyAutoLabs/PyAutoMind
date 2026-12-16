@@ -52,7 +52,7 @@ Filed: 2026-12-14
 Issued: 2026-12-14
 Issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/125
 
-Slice 6b of phase 6 (`draft/feature/autoreduce/data_reduction_p6_promote_routes.md`), filed
+Slice 6b of phase 6 (`complete/2026/12/data-reduction-p6-promote-routes.md`), filed
 when the human approved its plan on 2026-12-14. Heart RED at the door (not in the reduce repos);
 the human overrode it.
 
