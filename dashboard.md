@@ -1921,7 +1921,7 @@ Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md
 
 </details>
 
-<details><summary>📋 <a href="active/lens_calc_critical_curves_ignore_jacobian_rotation.md">LensCalc critical curves are wrong for multi-plane lenses</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/864">issue #864</a> — issued 2026-12-16 — library-dev</summary>
+<details><summary>📋 <a href="active/lens_calc_critical_curves_ignore_jacobian_rotation.md">LensCalc critical curves are wrong for multi-plane lenses</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/864">issue #864</a> — issued 2026-12-16 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865">PyAutoGalaxy#865</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/lens_calc_critical_curves_ignore_jacobian_rotation.md
@@ -3973,6 +3973,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `active/lens_calc_critical_curves_ignore_jacobian_rotation.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoGalaxy#862](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862) — `complete/2026/12/mge-clamp-ell-comps-gradient.md`

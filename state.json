@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-16T13:12:48Z",
+  "updated": "2026-12-16T13:14:45Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Latent smoke scripts fail since the MassSheetFrame latents \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/392",
       "prompt": "Use the start-dev skill. active/latent_smoke_mass_sheet_frame_keys.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "LensCalc critical curves are wrong for multi-plane lenses \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865",
+      "prompt": "Use the start-dev skill. active/lens_calc_critical_curves_ignore_jacobian_rotation.md"
     },
     {
       "severity": "yellow",
@@ -112,20 +118,14 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#865 \u2014 LensCalc critical curves are wrong for multi-plane lenses",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#861 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#862 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862",
       "prompt": null
     }
   ]
