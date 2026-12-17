@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T10:03:47Z",
+  "updated": "2026-12-17T10:04:35Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -47,7 +47,7 @@
     {
       "severity": "yellow",
       "text": "Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up \u2014 awaiting-merge (https://github.com/PyAutoLabs/autoreduce_workspace/pull/28)",
-      "url": "https://github.com/PyAutoLabs/autoreduce_workspace/issues/27",
+      "url": "https://github.com/PyAutoLabs/autoreduce_workspace/pull/28",
       "prompt": "Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md"
     },
     {
