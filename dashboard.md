@@ -13,7 +13,7 @@
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 330 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -746,7 +746,7 @@ Use the start-dev skill. draft/research/autolens_profiling/cluster_point_solver_
 </details>
 
 <details>
-<summary><b>Expectation propagation (EP) campaign</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Expectation propagation (EP) campaign</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Expectation propagation (EP) campaign</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoInsight/blob/main/tasks/ep_campaign.md</code></summary>
 
@@ -764,10 +764,42 @@ Use the start-dev skill. draft/feature/autofit/ep_lbfgs_jax.md
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autofit/ep_accepts_maximum_likelihood_searches.md">EP accepts maximum-likelihood searches and returns wrong posteriors</a> — autofit · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_accepts_maximum_likelihood_searches.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/ep_log_evidence_without_factor_evidence.md">EP reports a log evidence when its searches estimate none</a> — autofit · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_log_evidence_without_factor_evidence.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/ep_moments_inner_transform_jacobian.md">Laplace moments leaves out the prior transform's Jacobian for inner variables</a> — autofit · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_moments_inner_transform_jacobian.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md">EP moments projection drifts a log-space (LogGaussian / TransformedMessage) scatter to log…</a> — autofit · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/ep_restores_another_models_results.md">EP returns another model's results from a shared output folder</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_restores_another_models_results.md
 ```
 
 </details>
@@ -1998,7 +2030,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 251 · local-dev 29 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 255 · local-dev 29 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
