@@ -199,10 +199,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/860
 - issued: 2026-12-17
 - session: Claude Code desktop (WSL), ~/Code/PyAutoLabs release check-in chat (Opus 5.5); plan approved in chat 2026-12-17
-- status: library-shipped, awaiting-merge
+- status: merged 2026-12-17, timer not deployed yet
 - library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/861
 - library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/355
-- next: human /prm (Brain first), then the human creates the token and deploys nightly_timer/; then record the token and its expiry in policy/github_tokens.md and refresh the cron comment in morning_health.yml
+- next: the human creates the token and deploys nightly_timer/; then record the token and its expiry in policy/github_tokens.md and refresh the cron comment in morning_health.yml
 - prompt: active/nightly_release_external_timer.md
 - worktree: ~/Code/PyAutoLabs-wt/nightly-release-timer
 - repos:
