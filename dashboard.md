@@ -1929,7 +1929,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/sersic_mge_potential_disagrees_with_deflections.md">Sersic potential disagrees with its own deflections at high Sersic index</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/871">issue #871</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/sersic_mge_potential_disagrees_with_deflections.md">Sersic potential disagrees with its own deflections at high Sersic index</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/871">issue #871</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/872">PyAutoGalaxy#872</a></summary>
 
 ```
 Use the start-dev skill. active/sersic_mge_potential_disagrees_with_deflections.md
