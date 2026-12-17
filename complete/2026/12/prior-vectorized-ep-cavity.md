@@ -1,3 +1,20 @@
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1861
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1862, https://github.com/PyAutoLabs/PyAutoFit/pull/1863
+- merged: 2026-12-17, on the human's "merge both PRs"
+
+### What shipped
+- `PriorVectorized` (Nautilus) maps a prior whose message EP replaced through that message; it used the original limits.
+- `EPOptimiser` updates each `PriorFactor` exactly. The Laplace update lost Uniform priors after one sweep; the first defect hid this.
+- `LogGaussianPrior` columns are filled in `PriorVectorized`. They were uninitialised in ordinary Nautilus fits too.
+- JAX `value_for`, prior densities and PyTree round trips follow the replaced message.
+- Two-factor toy, exact 1.520 +- 0.179: before 1.608 +- 0.206, after 1.533 +- 0.188 (NumPy) and 1.537 +- 0.180 (JAX).
+
+### Found on the way
+- EP log evidence wrong with three or more messages or damping: PyAutoFit#1864.
+
+## Original prompt
+
 # PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original prior
 
 Type: bug

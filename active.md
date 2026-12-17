@@ -230,25 +230,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
 - prompt: active/ep_log_evidence_three_or_more_sites.md
 - status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865 (stacked on PyAutoFit#1862; merge after it)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865 (based on main; PyAutoFit#1862 and #1863 merged 2026-12-17)
 - worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence
-- coordination: stacked on prior-vectorized-ep-cavity (PyAutoFit#1862), same human and session
 - repos:
   - PyAutoFit: feature/ep-log-evidence
-
-## prior-vectorized-ep-cavity
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1861
-- issued: 2026-12-17
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1862
-- library-pr-2: https://github.com/PyAutoLabs/PyAutoFit/pull/1863 (stacked; merge after part 1)
-- worktree: ~/Code/PyAutoLabs-wt/prior-vectorized-ep-cavity
-- prompt: active/prior_vectorized_ignores_ep_cavity.md
-- decision: JAX transforms and prior densities as a second PR after part 1 (human 2026-12-17)
-- part-2: branch feature/prior-message-jax, stacked on part 1, worktree ~/Code/PyAutoLabs-wt/prior-message-jax
-- repos:
-  - PyAutoFit: feature/prior-vectorized-ep-cavity
 
 ## cse-loop-jax-compile
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873

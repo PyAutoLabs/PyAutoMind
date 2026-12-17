@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T13:23:32Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-17T13:25:19Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "EP log evidence is wrong when three or more messages meet\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1865",
       "prompt": "Use the start-dev skill. active/ep_log_evidence_three_or_more_sites.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original\u2026 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1862",
-      "prompt": "Use the start-dev skill. active/prior_vectorized_ignores_ep_cavity.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#870 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
       "prompt": null
     }
   ]

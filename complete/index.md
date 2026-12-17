@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2729 records across 12 buckets.
+2730 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -273,6 +273,7 @@ markers; everything below GENERATED is rebuilt.
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
+- [prior-vectorized-ep-cavity](2026/12/prior-vectorized-ep-cavity.md)
 - [profile-identity-py314-union-repr](2026/12/profile-identity-py314-union-repr.md) — `test_profile_identity.py` recorded `str(inspect.signature(cls))`; Python 3.14 prints `Union[A, B]` as `A | B`…
 - [profile-prior-constant-cosmology](2026/12/profile-prior-constant-cosmology.md)
 - [profile-tests-parametrise-s3-mass-stellar](2026/12/profile-tests-parametrise-s3-mass-stellar.md) — `test_autogalaxy/profiles/mass/stellar/` parametrised in compact one-line rows: 2,167 → 1,703 lines, 98 → 56 f…
