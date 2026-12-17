@@ -739,3 +739,4 @@ project. Both wait on the human.
 - 2026-12-16: HUMAN retired the phase 6 map (all slices shipped) and the frame ePSF bug (superseded, not fixed). PHASE 6 DONE. Next: phase 7; phase 3 also open.
 - 2026-12-16: PHASE 7 STARTED, four slices: 1 F160W write-up (`complete/2026/12/f160w-write-up.md`), 2 F814W write-up, 3 top-level map, 4 lensing scripts (own plan).
 - 2026-12-17: PHASE 7 SLICE 1 DONE (autoreduce_workspace 28 merged, #27 closed): the F160W write-up recommends the exposures. Next: slice 2, F814W.
+- 2026-12-17: PHASE 7 SLICE 2 STARTED (autoreduce_workspace#31): F814W. A new star test favours the exposures on bright stars (0.83% against 2.69%), so D3's "untested" no longer holds for stars; the human approved recommending the mosaic for now.

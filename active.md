@@ -262,3 +262,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/sersic-cse-potential
 - repos:
   - PyAutoGalaxy: feature/sersic-cse-potential
+
+## f814w-write-up
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/31
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/f814w-write-up
+- prompt: active/data_reduction_p7_2_f814w_write_up.md
+- repos:
+  - autoreduce_workspace: feature/f814w-write-up
+- tier: judge — merge mode: human /prm
