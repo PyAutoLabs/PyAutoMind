@@ -240,7 +240,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/930
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/931
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/931
 - prompt: active/effective_los_shear_s2_ray_tracing_and_prediction.md
 - epic: effective-los-shear
 - tier: supervised — merge mode: human /prm
