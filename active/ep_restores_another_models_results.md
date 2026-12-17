@@ -10,7 +10,7 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: a unit test runs `factor_graph.optimise` twice with the same `paths` and a different shared prior, and the second result matches a run in an empty folder.
 Review-minutes: 10
@@ -18,6 +18,7 @@ Unattended: needs-slicing
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17
+Issued: 2026-12-17
 Parent: PyAutoFit#1868 (EP conformance suite)
 
 ## What happens

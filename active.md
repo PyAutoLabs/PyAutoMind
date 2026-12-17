@@ -227,3 +227,15 @@
   - PyAutoReduce: feature/hst-lensing-scripts
 - coordination: shares autolens_workspace with elliptical-power-law-multipoles (human 2026-12-17); overlap is the generated workspace_index.json and llms-full.txt only
 - tier: judge — merge mode: human /prm
+
+## ep-output-identity
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1870
+- issued: 2026-12-17
+- session: Claude Code desktop (WSL), started from ~/Science; plan approved in chat
+- status: library-dev
+- prompt: active/ep_restores_another_models_results.md
+- worktree: ~/Code/PyAutoLabs-wt/ep-output-identity
+- repos:
+  - PyAutoFit: feature/ep-output-identity
+  - autofit_workspace_test: feature/ep-output-identity
+- tier: supervised — merge mode: human /prm
