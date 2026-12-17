@@ -200,7 +200,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
 - issued: 2026-12-13
 - status: awaiting-merge
-- pr: https://github.com/PyAutoLabs/autolens_inference/pull/85
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/85
 - prompt: active/cluster_usability_p5_inference_tiers.md
 - epic: cluster-usability (item 5, inference)
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
