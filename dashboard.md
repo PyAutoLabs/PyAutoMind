@@ -1787,7 +1787,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p7_3_top_level_map.md">Data reduction phase 7, slice 3: the top-level start_here.py becomes the map</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/34">issue #34</a> — issued 2026-12-17 — workspace-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p7_3_top_level_map.md">Data reduction phase 7, slice 3: the top-level start_here.py becomes the map</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/34">issue #34</a> — issued 2026-12-17 — PRs open, awaiting human /prm (workspace first) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/153">PyAutoReduce#153</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/35">autoreduce_workspace#35</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p7_3_top_level_map.md
