@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2735 records across 12 buckets.
+2737 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -219,7 +219,9 @@ markers; everything below GENERATED is rebuilt.
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
 - [los-shear-matched-mocks](2026/12/los-shear-matched-mocks.md)
+- [los-shear-multi-plane](2026/12/los-shear-multi-plane.md)
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
+- [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…

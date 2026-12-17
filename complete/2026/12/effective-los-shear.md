@@ -7,7 +7,7 @@
     Merged d76bbafc on the human's command in chat; CI was green. Slice 1 of the line-of-sight shear model of Fleury, Larena & Uzan (2021) and Hogg et al. (arXiv:2501.16292): `al.LineOfSightField` (three sight-line shears) and `al.LineOfSightMinimalField` (reduced model, two parameters by default, five for Hogg's), passed through `Tracer(fields=...)`.
     The code is in `autolens/lens/line_of_sight/`; a lens plane holding such a field computes its own deflections. First built in PyAutoGalaxy (PyAutoGalaxy#859, closed unmerged), then moved and slimmed on the human's direction. Needed PyAutoGalaxy#865 first.
     Suite on the merged mains: 1431 passed, 1 xfailed. All 42 selected smoke scripts passed over two runs.
-    Next: slices 2 (distance ratios, predicted shears from perturbers) and 3 (workspace_test mocks and migration recipe). Follow-ups filed: `active/effective_los_shear_weak_lensing_minimal_frame.md`, `draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md`.
+    Next: slices 2 (distance ratios, predicted shears from perturbers) and 3 (workspace_test mocks and migration recipe). Follow-ups filed: `complete/2026/12/los-shear-weak-lensing.md`, `draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md`.
     Trap: CI clones a same-named branch of each dependency. The branch left over from PyAutoGalaxy#859 made PyAutoLens#929's CI test old code until it was deleted.
 
 ## Original prompt

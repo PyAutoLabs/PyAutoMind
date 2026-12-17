@@ -1,3 +1,20 @@
+## los-shear-multi-plane
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/932
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/934
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/934
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875
+- summary: |
+    Merged on the human's command in chat; CI was green. `LineOfSightPrediction.multi_plane_from` gives the exact convergence, shear, reduced shear and rotation of each sight line from a list of perturbers, with the multi-plane recursion of the light path and its Jacobians. The first-order results are unchanged.
+    Changed from the prompt: the bent path alone corrects the prediction for point masses but not for halos, where the lensing of one perturber by another is missing (error 2e-3 for a shear of 0.03 and a convergence of 0.11). The recursion includes both.
+    Evidence: agrees with finite differences of a multi-plane `Tracer` to 1e-9, and its `los` `reduced_shear` agrees with the image fits of autolens_workspace_test#395 to 1e-5. Full suite with PyAutoLens#935 merged in: 1509 passed, 1 xfailed.
+    The `MassSheetFrame` docs (PyAutoGalaxy#875) now give the extra term in the shear when there is a foreground shear.
+    Limits: redshifts must be numbers under JAX; the cost grows as the square of the number of different redshifts (40 took 0.6 s); perturber centres are true positions, not observed ones.
+    Fact: the exact A_LOS has no rotation, because the deflections of every plane are gradients. The omega_los of `minimal_field_from` is not zero, because `LineOfSightField` leaves out the rotations of its sight lines.
+
+## Original prompt
+
 # Predict line-of-sight shears along the bent light path, and document what a fit measures
 
 Type: feature

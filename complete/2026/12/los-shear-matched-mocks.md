@@ -9,7 +9,7 @@
     Found: the `MassSheetFrame` docs leave out a term when a foreground shear is fitted too. The script derives and tests the full relation.
     Migration recipe: `wiki/project/2026-12-17-los-shear-library-migration.md` in the Science project galaxy_sightlines. Nothing has to move for correctness. The human decided that internal_shear keeps a plain external shear for now.
     Limits: one noise seed; the frame was tested with an isothermal lens only.
-    Next: `active/effective_los_shear_bent_light_path.md`.
+    Next: `complete/2026/12/los-shear-multi-plane.md`.
 
 ## Original prompt
 

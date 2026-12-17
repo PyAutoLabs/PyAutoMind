@@ -1,3 +1,17 @@
+## los-shear-weak-lensing
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/933
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/935
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/935
+- summary: |
+    Merged on the human's command in chat; CI was green. `FitWeak` and `SimulatorShearYX` raise `LineOfSightException` for a tracer with a `LineOfSightMinimalField`, through the general `Tracer.has_true_source_plane`. `LineOfSightMinimalField.field_from(shear_ds)` returns the full field. This changes the behaviour of release 2026.12.17.1, which accepted the minimal field.
+    The offset is (1 - kappa)(gamma_od - gamma_ds) to first order, with kappa the convergence of the lens at the galaxy, so it is a constant only far from the lens.
+    Evidence: converting a field to its minimal form and back changes the shears only at third order. Full suite with PyAutoLens#934 merged in: 1509 passed, 1 xfailed.
+    Strong and weak lensing together can constrain all three shears, so the docs recommend the full field for joint fits. An `ExternalShear` used as gamma_LOS has the same offset and is documented only.
+    Limits: a minimal field in a hand-built `Galaxies` list is not caught by the simulator. With JAX, PyAutoFit wraps the error in a `SearchException` which adds unrelated advice.
+
+## Original prompt
+
 # Weak lensing is wrong by a constant shear for the minimal line-of-sight model
 
 Type: feature
