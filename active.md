@@ -213,6 +213,16 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
+## cnfw-mass-fix
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881
+- issued: 2026-12-17
+- status: filed
+- prompt: active/cnfw_mcr_encloses_more_than_mass_at_200.md
+- tier: supervised — merge mode: human /prm
+- notes: starts after PyAutoGalaxy 877 and 879 are merged (it reuses the integral 879 adds).
+- repos:
+  - PyAutoGalaxy (no branch — filed, not started)
+
 ## physical-units-profiles
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876
 - issued: 2026-12-17
