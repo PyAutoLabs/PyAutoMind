@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2722 records across 12 buckets.
+2724 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -136,6 +136,7 @@ markers; everything below GENERATED is rebuilt.
 - [certified-point-solver](2026/12/certified-point-solver.md)
 - [certified-solver-lattice-small-datasets](2026/12/certified-solver-lattice-small-datasets.md)
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)
+- [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
 - [cluster-likelihood-retrace](2026/12/cluster-likelihood-retrace.md) — cluster usability 4e
@@ -192,6 +193,7 @@ markers; everything below GENERATED is rebuilt.
 - [frames-manifest-pixel-scales](2026/12/frames-manifest-pixel-scales.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
+- [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
 - [group-los-halos](2026/12/group-los-halos.md)
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)
 - [group-subhalo-sensitivity](2026/12/group-subhalo-sensitivity.md)

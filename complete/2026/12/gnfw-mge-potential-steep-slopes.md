@@ -1,3 +1,14 @@
+## Shipped
+
+The MGE potential matches the deflections for steep inner slopes: PyAutoLabs/PyAutoGalaxy#870 (issue PyAutoLabs/PyAutoGalaxy#869), merged 2026-12-17 together with `complete/2026/12/chameleon-clamp-gnfw-potential.md`, which carries the pending-release line.
+
+- `MGEDecomposer.potential_2d_via_mge_from` spaces its nodes by the narrowest Gaussian width (t = (s / r) sinh(u asinh(r / s)), s = 10 sigma_min) and uses 30 of them, not 20. A spherical profile integrates its exact circular deflections.
+- Largest relative |grad psi - alpha| at 0.2 to 3 arcsec, scale radius 10: 8e-9 at inner slope 2.0 (9e-4 before), 2e-7 at 2.4 (6e-3), 4e-7 at 2.5 (1e-2).
+- Limit: beyond about 6 scale radii 30 nodes leave about 1e-4 for steep slopes, up to 3e-4 at scale radius 0.1. 40 nodes remove most of it, at twice the original cost.
+- Cost: elliptical about 40% slower to run and less than half the JAX compile time; spherical at least 10 times faster.
+
+## Original prompt
+
 # gNFW MGE potential gradient drifts from the deflections for steep inner slopes
 
 Type: bug

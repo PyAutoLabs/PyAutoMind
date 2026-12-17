@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-17T11:25:53Z",
+  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
+  "updated": "2026-12-17T11:33:28Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Matched mocks, a fit and the migration recipe \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/395",
       "prompt": "Use the start-dev skill. active/effective_los_shear_s3_matched_mocks_and_migration.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp, biasing its deflections \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
-      "prompt": "Use the start-dev skill. active/lmp_chameleon_light_clamp_biases_deflections.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     }
   ]
