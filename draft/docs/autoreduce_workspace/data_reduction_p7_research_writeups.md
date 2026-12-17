@@ -29,6 +29,11 @@ autogalaxy_workspace.
 Progress: slice 1 (F160W) shipped 2026-12-17, `complete/2026/12/f160w-write-up.md`. Left: 2 F814W, 3 the top-level map,
 4 the downstream lensing scripts (own plan).
 
+Since 2026-12-17 (autoreduce_workspace#30, `complete/2026/12/load-exposures-pixel-scales.md`)
+`hst_acs/individual.py` recommends the mosaic for ACS, because the skewed pixels leave 0.12" of position
+error when an exposure loads with two pixel scales. For slice 2: the closing list of
+`hst_acs/start_here.py` still says to "model the undrizzled frames", which conflicts with that.
+
 ## Why
 
 The human, 2026-12-12: research and the reasons for decisions belong in

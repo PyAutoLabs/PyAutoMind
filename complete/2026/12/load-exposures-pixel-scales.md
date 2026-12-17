@@ -1,3 +1,26 @@
+# load-exposures-pixel-scales
+
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/29
+- completed: 2026-12-17
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/30
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/150
+
+The four `autoreduce_workspace` scripts that load individual exposures read `pixel_scales_arcsec` from
+`frames/manifest.json`. `native_scale` is described as nominal.
+
+ACS pixels are skewed (axes 84.88 degrees apart on SLACS J0008-0004), so two scales still leave up to
+0.12" of error within 2.5" of the lens. `hst_acs/individual.py` now says so and recommends the mosaic
+for modelling, until the modelling libraries can apply the full Jacobian
+(`draft/feature/autoarray/joint_inversion_p1b_dataset_model_linear_map.md`).
+
+Checked on real exposures: the two WFC3/IR scripts and the ACS script. `jwst_nircam/individual.py` ran
+only on synthetic frames, from the manifest onwards, and has not been run on a real JWST exposure.
+
+Not changed: the closing list in `hst_acs/start_here.py` still says to "model the undrizzled frames",
+which conflicts with the new ACS advice. The F814W write-up (phase 7, slice 2) rewrites that script.
+
+## Original prompt
+
 # autoreduce_workspace: load exposures with the manifest's (y, x) pixel scales
 
 Type: docs
