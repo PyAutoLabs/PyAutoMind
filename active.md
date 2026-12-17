@@ -243,7 +243,9 @@
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/34
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: workspace-dev
+- status: PRs open, awaiting human /prm (workspace first)
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/35
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/153
 - worktree: ~/Code/PyAutoLabs-wt/top-level-map
 - prompt: active/data_reduction_p7_3_top_level_map.md
 - repos:
