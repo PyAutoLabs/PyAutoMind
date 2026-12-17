@@ -1953,7 +1953,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/750">issue #750</a> — issued 2026-12-16 — workspace-dev</summary>
+<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/750">issue #750</a> — issued 2026-12-16 — awaiting-merge — https://github.com/PyAutoLabs/autolens_workspace/pull/751 (human /prm)</summary>
 
 ```
 Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
