@@ -225,6 +225,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/los-shear-multi-plane
 - repos:
   - PyAutoLens: feature/los-shear-multi-plane
+  - PyAutoGalaxy: feature/los-shear-multi-plane
 
 ## los-shear-weak-lensing
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/933
