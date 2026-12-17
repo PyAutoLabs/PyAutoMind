@@ -225,6 +225,22 @@
 - repos:
   - PyAutoGalaxy: feature/physical-units-profiles
   - PyAutoLens: feature/physical-units-profiles
+- coordination: shares PyAutoGalaxy and PyAutoLens with elliptical-power-law-multipoles (human 2026-12-17); overlap is docs/api and profile_identity.json only
+
+## elliptical-power-law-multipoles
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/elliptical_power_law_multipoles.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/elliptical-power-law-multipoles
+- repos:
+  - PyAutoGalaxy: feature/elliptical-power-law-multipoles
+  - PyAutoLens: feature/elliptical-power-law-multipoles
+  - autolens_workspace: feature/elliptical-power-law-multipoles
+  - autolens_workspace_test: feature/elliptical-power-law-multipoles
+- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17)
 
 ## ep-conformance-suite
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868
