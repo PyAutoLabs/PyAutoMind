@@ -256,7 +256,8 @@
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/29
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/30
 - worktree: ~/Code/PyAutoLabs-wt/load-exposures-pixel-scales
 - prompt: active/load_exposures_with_manifest_pixel_scales.md
 - repos:

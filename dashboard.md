@@ -1873,7 +1873,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/load_exposures_with_manifest_pixel_scales.md">autoreduce_workspace: load exposures with the manifest's (y, x) pixel scales</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/29">issue #29</a> — issued 2026-12-17 — workspace-dev</summary>
+<details><summary>📋 <a href="active/load_exposures_with_manifest_pixel_scales.md">autoreduce_workspace: load exposures with the manifest's (y, x) pixel scales</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/29">issue #29</a> — issued 2026-12-17 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/30">autoreduce_workspace#30</a></summary>
 
 ```
 Use the start-dev skill. active/load_exposures_with_manifest_pixel_scales.md
