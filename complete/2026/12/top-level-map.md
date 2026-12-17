@@ -12,9 +12,10 @@
 `TargetSpec` becomes a dataset. The full HST reduction it held is `scripts/hst_acs/start_here.py`, which writes the same
 `output/slacs0008-0004/`; the guides point there. CI runs the map.
 
+Checked after the merge, 2026-12-17: the HST ACS script ran from an empty cache (MAST was down before), and `output_contract.py` and
+`noise_maps.py` both ran on its output.
+
 Still open:
-- `output_contract.py` and `noise_maps.py` were not run on a fresh reduction: MAST rejected every query on 2026-12-17. Only the script
-  name they point to changed, and the `TargetSpec` matches the old one apart from `validate_exposures`.
 - `pyautoreduce` is not on PyPI, so the `pip install` lines in the library README, `requirements.txt` and several scripts fail. The map
   installs from GitHub. Phase 9 publishes it; update the map's install lines then.
 - `step_by_step.py`'s parity section looks for a folder `dials.py` never writes, so it always skips.

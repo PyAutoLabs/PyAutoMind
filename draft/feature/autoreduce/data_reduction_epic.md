@@ -743,4 +743,4 @@ project. Both wait on the human.
 - 2026-12-17: PHASE 7 SLICE 2 DONE (autoreduce_workspace#32 merged, #31 closed): the F814W write-up recommends the mosaic for now. Bright stars: 0.83% exposures, 2.68% mosaic, 0.96% mosaic with the PSF drizzled at the star, so the single PSF is the cause. Next: slice 3, the top-level map.
 - 2026-12-17: HUMAN ruled F814W exposures "in research" on stars (PyAutoReduce#152, autoreduce_workspace#33); lensing stays unresearched.
 - 2026-12-17: PHASE 7 SLICE 3 STARTED (34 on autoreduce_workspace): the top-level map.
-- 2026-12-17: PHASE 7 SLICE 3 DONE (autoreduce_workspace#35, PyAutoReduce#153): the top-level map. Open: run the output guides on a fresh ACS reduction once MAST is back; phase 9 changes the map's install lines when PyPI is live. Next: slice 4, the lensing scripts.
+- 2026-12-17: PHASE 7 SLICE 3 DONE (autoreduce_workspace#35, PyAutoReduce#153): the top-level map. The output guides pass on a fresh ACS reduction. Open: phase 9 changes the map's install lines when PyPI is live. Next: slice 4, the lensing scripts.
