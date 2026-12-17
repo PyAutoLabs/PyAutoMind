@@ -10,12 +10,14 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: `jax.jit` of `LensCalc.einstein_radius_jit_from` for a lens with an `mp.Sersic` mass, all parameters traced, compiles in under 60 s on the laptop CPU (about 11 minutes before), and deflections and their gradients match the old ones to 1e-12 relative.
 Review-minutes: 10
 Lane: any
 Filed: 2026-12-17
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
+Issued: 2026-12-17
 Related: PyAutoGalaxy#871 (same file), autolens_workspace#751 (found there), draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md (a different fault)
 
 Human request (verbatim, 2026-12-17): "Do this task here: “Speed up Einstein radius compile for Sersic mass”"
