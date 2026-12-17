@@ -9,7 +9,9 @@ Themes:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/871
+Issued: 2026-12-17
 Consequence: judge
 Witness: for `mp.Sersic` with sersic_index 1, 4 and 8, the finite-difference gradient of `potential_2d_from` matches `deflections_yx_2d_from` to 1e-3 relative at 0.2 to 3 effective radii, and the test says which of the two was wrong against a direct integral of the convergence.
 Review-minutes: 10

@@ -251,3 +251,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/los-shear-matched-mocks
 - repos:
   - autolens_workspace_test: feature/los-shear-matched-mocks
+
+## sersic-cse-potential
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/871
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/sersic_mge_potential_disagrees_with_deflections.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/sersic-cse-potential
+- repos:
+  - PyAutoGalaxy: feature/sersic-cse-potential
