@@ -213,7 +213,8 @@
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/294
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (27ed1cb8-02ac-460a-bf24-22beb793c8cb)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/295
 - worktree: /home/jammy/Code/PyAutoLabs-wt/sky-orientation-config-ref
 - prompt: active/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md
 - repos:
@@ -231,3 +232,17 @@
   - PyAutoFit: feature/ep-log-evidence-without-factor-evidence
   - autofit_workspace_test: feature/ep-log-evidence-without-factor-evidence
 - tier: judge — merge mode: human /prm
+
+## joint-inversion-p1
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/747
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (7ddd6541-36e5-4f93-bdfb-a8c93d0537f8)
+- status: library-dev
+- prompt: active/joint_inversion_p1_joint_inversion.md
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p1
+- repos:
+  - PyAutoArray: feature/joint-inversion-p1
+- epic: joint-inversion (phase 1)
+- tier: supervised — merge mode: human /prm
+- heart-ack:
+  - [stale] release validation incomplete: no rehearsal for current source
