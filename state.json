@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-17T11:01:39Z",
+  "updated": "2026-12-17T11:06:56Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "severity": "yellow",
-      "text": "PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original\u2026 \u2014 library-shipped, awaiting-merge (part 1); part 2 library-dev",
+      "text": "PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1862",
       "prompt": "Use the start-dev skill. active/prior_vectorized_ignores_ep_cavity.md"
     },

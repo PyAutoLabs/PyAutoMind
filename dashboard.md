@@ -1921,7 +1921,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/prior_vectorized_ignores_ep_cavity.md">PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1861">issue #1861</a> — issued 2026-12-17 — library-shipped, awaiting-merge (part 1); part 2 library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1862">PyAutoFit#1862</a></summary>
+<details><summary>📋 <a href="active/prior_vectorized_ignores_ep_cavity.md">PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1861">issue #1861</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1862">PyAutoFit#1862</a></summary>
 
 ```
 Use the start-dev skill. active/prior_vectorized_ignores_ep_cavity.md
