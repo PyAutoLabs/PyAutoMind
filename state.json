@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T10:02:31Z",
+  "updated": "2026-12-17T10:03:47Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up \u2014 awaiting-merge (https://github.com/PyAutoLabs/autoreduce_workspace/pull/28)",
       "url": "https://github.com/PyAutoLabs/autoreduce_workspace/issues/27",
       "prompt": "Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Predict line-of-sight shears from perturbers \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/931",
+      "prompt": "Use the start-dev skill. active/effective_los_shear_s2_ray_tracing_and_prediction.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#868 \u2014 deflections-memo-numpy-grid",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
       "prompt": null
     }
   ]

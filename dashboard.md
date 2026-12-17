@@ -1817,7 +1817,7 @@ Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_s2_ray_tracing_and_prediction.md">Predict line-of-sight shears from perturbers</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/930">issue #930</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_s2_ray_tracing_and_prediction.md">Predict line-of-sight shears from perturbers</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/930">issue #930</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/931">PyAutoLens#931</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_s2_ray_tracing_and_prediction.md
@@ -3953,6 +3953,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#931](https://github.com/PyAutoLabs/PyAutoLens/pull/931) — `active/effective_los_shear_s2_ray_tracing_and_prediction.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
 - [PyAutoLens#928](https://github.com/PyAutoLabs/PyAutoLens/pull/928) — `complete/2026/12/mass-sheet-frame.md`
