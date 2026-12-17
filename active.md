@@ -224,3 +224,29 @@
 - worktree: ~/Code/PyAutoLabs-wt/cse-loop-jax-compile
 - repos:
   - PyAutoGalaxy: feature/cse-loop-jax-compile
+
+## los-shear-multi-plane
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/932
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/effective_los_shear_bent_light_path.md
+- epic: effective-los-shear
+- tier: supervised — merge mode: human /prm
+- coordination: shares PyAutoLens with los-shear-weak-lensing; disjoint files, both PRs approved by the human in one plan on 2026-12-17
+- worktree: ~/Code/PyAutoLabs-wt/los-shear-multi-plane
+- repos:
+  - PyAutoLens: feature/los-shear-multi-plane
+
+## los-shear-weak-lensing
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/933
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/effective_los_shear_weak_lensing_minimal_frame.md
+- epic: effective-los-shear
+- tier: supervised — merge mode: human /prm
+- coordination: shares PyAutoLens with los-shear-multi-plane; disjoint files, both PRs approved by the human in one plan on 2026-12-17
+- worktree: ~/Code/PyAutoLabs-wt/los-shear-weak-lensing
+- repos:
+  - PyAutoLens: feature/los-shear-weak-lensing

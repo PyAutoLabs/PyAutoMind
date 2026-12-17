@@ -14,6 +14,8 @@ Epic: effective-los-shear
 Witness: for the multi-plane mocks of `scripts/imaging/line_of_sight_shear.py` in autolens_workspace_test, the prediction along the bent path agrees with the exact line-of-sight shear better than the first-order prediction does, by a factor recorded in the PR; predictions on the straight path are unchanged.
 Lane: local-dev
 Filed: 2026-12-17
+Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/932
+Issued: 2026-12-17
 
 Follow-up to the three slices of `complete/2026/12/effective-los-shear-parent.md`, named in the plan of autolens_workspace_test#394 which the human approved on 2026-12-17.
 
@@ -23,6 +25,7 @@ A fit to an image measures the reduced shear gamma / (1 - kappa) of A_od^T inv(A
 
 ## Work
 
+0. **Corrected on 2026-12-17 (plan approved by the human).** Prototypes show that the bent path alone corrects the prediction for point masses (error 4e-4 to 1e-5) but not for halos (2e-3 before and after), where the lensing of one perturber by another is missing. The standard multi-plane recursion of the positions and Jacobians agrees with full ray tracing to 1e-11 for both. The plan adds it as `multi_plane_from` and leaves the first-order results unchanged. Item 1 is superseded by this.
 1. **Bent path.** Let the prediction evaluate each perturber where the central ray crosses its plane. The Science project `galaxy_sightlines` does this with `recentred` in `raytrace/render.py`. Decide in the plan whether this is an option or a new default, and whether the products of matrices are included too.
 2. **Document reduced shear** in `LineOfSightPrediction` and the line-of-sight fields: the prediction is unreduced, a fit gives the reduced shear, and `convergences_from` gives the kappa which relates them.
 3. **`MassSheetFrame` docs (PyAutoGalaxy).** They say the physical shear is lambda0 times that of the frame. With a foreground shear the relation is gamma = [lambda0 gamma'_los + 2 (1 - lambda0) gamma_od] / [1 + (1 - lambda0) |gamma_od|^2]. It is derived and tested in the script above. Leaving out the second term gave an error of 0.015 there.

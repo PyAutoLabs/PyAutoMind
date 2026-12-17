@@ -13,6 +13,8 @@ Epic: effective-los-shear
 Witness: for a lens with known shears on the three sight lines, the weak-lensing shear predicted from the minimal model matches that of the full model to second order in the shears, or an exception is raised; the full model and lenses without a line-of-sight field are unchanged.
 Lane: local-dev
 Filed: 2026-12-16
+Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/933
+Issued: 2026-12-17
 
 ## Request (verbatim, 2026-12-16)
 
@@ -27,6 +29,10 @@ Filed: 2026-12-16
 `LineOfSightField` (the full model) gives the right shears, up to a second-order rotation. An `ExternalShear` whose value is meant as gamma_LOS has the same offset as the minimal field, and has always been accepted.
 
 The human chose on 2026-12-16 to document this in PyAutoLens#929 and solve it properly here.
+
+## Decided (plan approved by the human, 2026-12-17)
+
+`FitWeak` and `SimulatorShearYX` raise for a `LineOfSightMinimalField` and point to the full field. `LineOfSightMinimalField.field_from(shear_ds)` converts to it. An `ExternalShear` is documentation only. Joint strong and weak fits should use the full field: strong lensing alone leaves two of its nine parameters unconstrained, and strong plus weak constrains all of them. The weak-lensing modules ask the tracer a general question and do not import line-of-sight fields.
 
 ## To decide in the plan
 
