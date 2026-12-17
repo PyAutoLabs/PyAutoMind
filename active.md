@@ -248,3 +248,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/los-shear-prediction
 - repos:
   - PyAutoLens: feature/los-shear-prediction
+
+## prior-vectorized-ep-cavity
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1861
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/prior-vectorized-ep-cavity
+- prompt: active/prior_vectorized_ignores_ep_cavity.md
+- decision: JAX transforms and prior densities in the same PR (human 2026-12-17)
+- repos:
+  - PyAutoFit: feature/prior-vectorized-ep-cavity

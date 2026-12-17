@@ -14,6 +14,7 @@ Autonomy: supervised
 Priority: high
 Status: draft
 Filed: 2026-12-13
+Issued: 2026-12-17
 Consequence: judge
 Witness: a two-factor EP fit (an informative first factor, a broader second factor, one shared UniformPrior, Nautilus factor searches) gives the second factor's search samples drawn from the cavity, not the flat prior, and the EP mean field of the shared variable matches the analytic posterior; and `PriorVectorized(model)(unit)` equals `model.vector_from_unit_vector(unit)` for every prior family carrying a replaced (cavity) message. Both fail on 618619f30.
 Review-minutes: 20
