@@ -118,8 +118,8 @@
 ## rectangular-fit-arms
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
 - issued: 2026-12-08
-- session: shift worker 2026-12-08-pm (292fd36e-0fd0-4340-95f8-19df786c9213)
-- status: parked (waiting on slice 1's arms question on PyAutoArray#725; no edits made)
+- session: shift worker 2026-12-17-pm (328f4c50-fcc0-4e6c-9d1c-463381943aff)
+- status: workspace-dev (resumed after Q52: 6 arms; edits are local commits on main of Science/development/adapt_snr_cap, no remote)
 - prompt: active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
 - epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 2 of 3)
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)

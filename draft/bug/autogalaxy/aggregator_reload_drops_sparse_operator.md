@@ -16,6 +16,7 @@ Consequence: glance
 Witness: a fit run with `dataset.apply_sparse_operator(...)` and reloaded through `al.agg` / `ag.agg` rebuilds a dataset whose `sparse_operator` is not `None` (or raises a clear error), and the reloaded fit's inversion class matches the original.
 Review-minutes: 3
 Unattended: ready
+Verified: 2026-12-17 a888d795 (PyAutoGalaxy)
 Lane: any
 
 Found 2026-09-30 in the Discussion #13 phase-2 survey. `autogalaxy/aggregator/interferometer/interferometer.py` `_interferometer_from`
