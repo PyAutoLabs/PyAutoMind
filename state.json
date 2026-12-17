@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-17T13:07:24Z",
+  "headline": "RED \u2014 23 picks \u00b7 22 in flight",
+  "updated": "2026-12-17T13:13:56Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1862",
       "prompt": "Use the start-dev skill. active/prior_vectorized_ignores_ep_cavity.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Sersic potential disagrees with its own deflections at high Sersic index \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/872",
-      "prompt": "Use the start-dev skill. active/sersic_mge_potential_disagrees_with_deflections.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
       "prompt": null
     }
   ]

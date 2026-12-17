@@ -6,7 +6,7 @@ Chameleon gradients at zero ellipticity and the gNFW potential for steep inner s
 - gNFW potential: see `complete/2026/12/gnfw-mge-potential-steep-slopes.md`.
 - 22 of the new tests fail on the old source. PyAutoGalaxy 3170 passed, 4 skipped; PyAutoLens 1475 passed, 1 xfailed; 4 autolens_workspace_test scripts pass; CI green.
 
-This also finishes item 2 of `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`; its dPIE and NFW items stay open. Found on the way: `draft/bug/autogalaxy/sersic_mge_potential_disagrees_with_deflections.md`.
+This also finishes item 2 of `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`; its dPIE and NFW items stay open. Found on the way: `complete/2026/12/sersic-cse-potential.md`.
 
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870
 
