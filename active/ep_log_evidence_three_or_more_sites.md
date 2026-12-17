@@ -12,6 +12,7 @@ Autonomy: supervised
 Priority: high
 Status: draft
 Filed: 2026-12-17
+Issued: 2026-12-17
 Consequence: judge
 Witness: with exactly updated 1-D Gaussian factors, `EPMeanField.log_evidence` equals the quadrature evidence for 2, 3 and 4 sites, undamped after one sweep and damped (delta 0.5) at convergence. On main 0bb8ebc4f 3 sites give 1.0346 against -1.7175, and 2 damped sites give 1.0155 against -1.0155.
 Review-minutes: 20

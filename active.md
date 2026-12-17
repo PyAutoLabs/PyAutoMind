@@ -225,6 +225,15 @@
 - repos:
   - autolens_workspace: feature/mass-sheet-frame-example
 
+## ep-log-evidence
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
+- prompt: active/ep_log_evidence_three_or_more_sites.md
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence
+- coordination: stacked on prior-vectorized-ep-cavity (PyAutoFit#1862), same human and session
+- repos:
+  - PyAutoFit: feature/ep-log-evidence
+
 ## prior-vectorized-ep-cavity
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1861
 - issued: 2026-12-17
