@@ -257,8 +257,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868
 - issued: 2026-12-17
 - session: Claude Code desktop (WSL), side session started from ~/Science; session ID unavailable
-- status: library-shipped, workspace-pending
+- status: shipped, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1869
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/121
 - pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1869
 - prompt: active/ep_conformance_suite.md
 - worktree: ~/Code/PyAutoLabs-wt/ep-conformance-suite
