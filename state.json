@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-17T10:05:10Z",
+  "headline": "RED \u2014 23 picks \u00b7 22 in flight",
+  "updated": "2026-12-17T10:10:12Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,12 +43,6 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up \u2014 awaiting-merge (https://github.com/PyAutoLabs/autoreduce_workspace/pull/28)",
-      "url": "https://github.com/PyAutoLabs/autoreduce_workspace/pull/28",
-      "prompt": "Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#868 \u2014 deflections-memo-numpy-grid",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
       "prompt": null
     }
   ]

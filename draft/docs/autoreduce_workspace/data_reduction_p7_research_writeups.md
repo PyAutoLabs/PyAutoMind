@@ -26,6 +26,9 @@ Phase 7 of the `data-reduction` epic (ledger:
 first, then the downstream scripts in autolens_workspace and
 autogalaxy_workspace.
 
+Progress: slice 1 (F160W) shipped 2026-12-17, `complete/2026/12/f160w-write-up.md`. Left: 2 F814W, 3 the top-level map,
+4 the downstream lensing scripts (own plan).
+
 ## Why
 
 The human, 2026-12-12: research and the reasons for decisions belong in
