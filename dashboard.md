@@ -1881,7 +1881,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp, biasing its deflections</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/869">issue #869</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/lmp_chameleon_light_clamp_biases_deflections.md">lmp.ChameleonSph light profile keeps the 0.99999 axis-ratio clamp, biasing its deflections</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/869">issue #869</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870">PyAutoGalaxy#870</a></summary>
 
 ```
 Use the start-dev skill. active/lmp_chameleon_light_clamp_biases_deflections.md
