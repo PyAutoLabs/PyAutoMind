@@ -252,7 +252,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/149
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/150
 - worktree: ~/Code/PyAutoLabs-wt/frames-manifest-pixel-scales
 - prompt: active/frames_manifest_pixel_scales.md
 - repos:
