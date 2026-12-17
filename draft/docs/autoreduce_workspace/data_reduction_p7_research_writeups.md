@@ -27,7 +27,8 @@ first, then the downstream scripts in autolens_workspace and
 autogalaxy_workspace.
 
 Progress: slice 1 (F160W) shipped 2026-12-17, `complete/2026/12/f160w-write-up.md`; slice 2 (F814W) shipped 2026-12-17,
-`complete/2026/12/f814w-write-up.md`. Left: 3 the top-level map, 4 the downstream lensing scripts (own plan).
+`complete/2026/12/f814w-write-up.md`. Slice 3 (the top-level map)
+shipped 2026-12-17, `complete/2026/12/top-level-map.md`. Left: 4 the downstream lensing scripts (own plan).
 
 ## Why
 
