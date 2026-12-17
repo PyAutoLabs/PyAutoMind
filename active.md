@@ -217,7 +217,14 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/936
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/936
+- notes: merge order PyAutoGalaxy#877, then the halo shapes PR (it contains the commit of #877, same worktree, branch feature/physical-units-halo-shapes), then PyAutoLens.
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md
 - epic: stars-gnfw-lens-model-in-the-mass
 - tier: supervised — merge mode: human /prm

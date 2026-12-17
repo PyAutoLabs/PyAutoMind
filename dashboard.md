@@ -1931,7 +1931,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md">Physical-units profiles</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876">issue #876</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md">Physical-units profiles</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876">issue #876</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877">PyAutoGalaxy#877</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879">PyAutoGalaxy#879</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/936">PyAutoLens#936</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md
@@ -3924,6 +3924,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#877](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877) — `active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md`
+- [PyAutoGalaxy#879](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879) — `active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#870](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870) — `complete/2026/12/chameleon-clamp-gnfw-potential.md`
 - [PyAutoGalaxy#874](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874) — `complete/2026/12/cse-loop-jax-compile.md`
@@ -3940,6 +3942,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#936](https://github.com/PyAutoLabs/PyAutoLens/pull/936) — `active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
 - [PyAutoLens#934](https://github.com/PyAutoLabs/PyAutoLens/pull/934) — `complete/2026/12/los-shear-multi-plane.md`
