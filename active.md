@@ -213,19 +213,6 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
-## mass-sheet-frame-example
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
-- issued: 2026-12-16
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: awaiting-merge (human /prm)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/751
-- note: upstream M200 fix merged 2026-12-16 (PyAutoGalaxy#867)
-- prompt: active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
-- tier: supervised — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/mass-sheet-frame-example
-- repos:
-  - autolens_workspace: feature/mass-sheet-frame-example
-
 ## cse-loop-jax-compile
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
 - issued: 2026-12-17

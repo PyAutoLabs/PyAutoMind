@@ -1,3 +1,15 @@
+## mass-sheet-frame-example
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
+- completed: 2026-12-17
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/751
+- summary: slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and its simulator: search 1 fits the lens light, search 2 fits stars + gNFW in a `MassSheetFrame` with a shared `f_dm`, then the result is converted to physical units with intervals.
+- witness: passed. Full run on a laptop CPU: f_dm 0.506 (95% 0.481 to 0.534) for 0.50; inner slope 1.23 (1.10 to 1.37) for 1.30; all ten quantities inside their 95% interval. One noise realisation. Targeted smoke passed, CI smoke green.
+- found: the `effective_einstein_radius` latent took about 11 minutes to compile for a `Sersic` mass. Cause and fix: PyAutoLabs/PyAutoGalaxy#873, PR PyAutoLabs/PyAutoGalaxy#874 (open at this close-out).
+- left: once that fix is released, shorten the `__Run Time__` note in the example, which tells users to expect the wait.
+- next in the epic: slice 3 (physical-units profiles), then slice 5 (user-facing migration).
+
+## Original prompt
+
 # Workspace example
 
 Type: feature

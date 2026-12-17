@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-17T14:21:13Z",
+  "headline": "RED \u2014 23 picks \u00b7 18 in flight",
+  "updated": "2026-12-17T14:24:01Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Workspace example \u2014 awaiting-merge (human /prm)",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/751",
-      "prompt": "Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#870 \u2014 Shipped",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
       "prompt": null
     }
   ]
