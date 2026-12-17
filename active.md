@@ -261,3 +261,14 @@
   - PyAutoFit: feature/ep-moments-transform-jacobian
   - autofit_workspace_test: feature/ep-moments-transform-jacobian
 - tier: judge — merge mode: human /prm
+
+## fit-caching-test-speed
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/940
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (0b720bf3-9c89-4547-b9d5-d6fdcd43be92)
+- status: library-dev
+- prompt: active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md
+- worktree: ~/Code/PyAutoLabs-wt/fit-caching-test-speed
+- repos:
+  - PyAutoLens: feature/fit-caching-test-speed
+- tier: judge — merge mode: human /prm
