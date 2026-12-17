@@ -240,7 +240,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/886
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (cc755b0c-5120-4af1-8e57-d393ce68d439)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887
 - prompt: active/aggregator_reload_drops_sparse_operator.md
 - worktree: ~/Code/PyAutoLabs-wt/aggregator-reload-sparse-operator
 - repos:
