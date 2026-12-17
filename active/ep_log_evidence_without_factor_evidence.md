@@ -15,6 +15,8 @@ Consequence: judge
 Witness: `test_no_total_evidence_from_mcmc` in `test_ep_conformance.py` passes with its xfail marker removed, and the Emcee, Zeus and BlackJAXNUTS scripts in `scripts/graphical/ep_conformance` pass with their known failures removed.
 Review-minutes: 10
 Unattended: ready
+Issued: 2026-12-17
+Verified: 2026-12-17 b329f639 (PyAutoFit), d4d7da29 (autofit_workspace_test)
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17

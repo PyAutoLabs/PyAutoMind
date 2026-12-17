@@ -14,6 +14,7 @@ Witness: the entry is gone from the repo's no_run.yaml and the script passes und
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Verified: 2026-12-17 d4d7da29 (autofit_workspace_test)
 Source-key: no_run:autofit_workspace_test/graphical/analytic_gaussian_priors.py
 
 **Re-check first.** Filed from the `census` source (board census rows, 0.7 h old). Before any work, re-read the no-run census (`batch maintain --dry-run --sources census`) and the repo's `no_run.yaml`: if the entry is gone, close this draft as already fixed and stop.

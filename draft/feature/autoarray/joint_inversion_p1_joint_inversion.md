@@ -17,6 +17,7 @@ Consequence: judge
 Witness: in PyAutoArray's unit tests, a `JointInversion` of one child equals that inversion to machine precision (≤ 1e-10 relative, every evidence term, on the mapping, sparse and numba-sparse imaging paths and the interferometer path); N summed children on one mesh equal one inversion on the stacked operated mapping matrix (≤ 1e-10); the independent route equals the sum of the single evidences (≤ 1e-10); all of these also hold under JAX (≤ 1e-8), and a jitted likelihood does not retrace as regularization coefficients vary.
 Review-minutes: 30
 Unattended: ready
+Verified: 2026-12-17 98b299d3 (PyAutoArray)
 Lane: any
 Epic: joint-inversion
 Phase: 1

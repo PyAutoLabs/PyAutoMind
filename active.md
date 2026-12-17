@@ -209,3 +209,25 @@
   - PyAutoBrain: feature/nightly-release-timer
   - PyAutoHands: feature/nightly-release-timer
 - tier: judge, human-required — merge mode: human /prm
+## sky-orientation-config-ref
+- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/294
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (27ed1cb8-02ac-460a-bf24-22beb793c8cb)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/sky-orientation-config-ref
+- prompt: active/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md
+- repos:
+  - autogalaxy_workspace: feature/sky-orientation-config-ref
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
+
+## ep-log-evidence-without-factor-evidence
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1874
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (7794392f-bc84-4baa-8e79-50c184567d88)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence-without-factor-evidence
+- prompt: active/ep_log_evidence_without_factor_evidence.md
+- repos:
+  - PyAutoFit: feature/ep-log-evidence-without-factor-evidence
+  - autofit_workspace_test: feature/ep-log-evidence-without-factor-evidence
+- tier: judge — merge mode: human /prm
