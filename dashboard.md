@@ -1809,7 +1809,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p7_1_f160w_write_up.md">Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/27">issue #27</a> — issued 2026-12-16 — workspace-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p7_1_f160w_write_up.md">Data reduction phase 7, slice 1: the WFC3/IR F160W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/27">issue #27</a> — issued 2026-12-16 — awaiting-merge (https://github.com/PyAutoLabs/autoreduce_workspace/pull/28)</summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p7_1_f160w_write_up.md
