@@ -1795,7 +1795,7 @@ Use the start-dev skill. active/data_reduction_p7_3_top_level_map.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_bent_light_path.md">Predict line-of-sight shears along the bent light path, and document…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/932">issue #932</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_bent_light_path.md">Predict line-of-sight shears along the bent light path, and document…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/932">issue #932</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/934">PyAutoLens#934</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875">PyAutoGalaxy#875</a> — ⏳ pending release: PyAutoLens — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_bent_light_path.md
@@ -1803,7 +1803,7 @@ Use the start-dev skill. active/effective_los_shear_bent_light_path.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_weak_lensing_minimal_frame.md">Weak lensing is wrong by a constant shear for the minimal line-of-sight…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/933">issue #933</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_weak_lensing_minimal_frame.md">Weak lensing is wrong by a constant shear for the minimal line-of-sight…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/933">issue #933</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/935">PyAutoLens#935</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_weak_lensing_minimal_frame.md
@@ -3896,6 +3896,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#875](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875) — `active/effective_los_shear_bent_light_path.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#870](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870) — `complete/2026/12/chameleon-clamp-gnfw-potential.md`
 - [PyAutoGalaxy#874](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874) — `complete/2026/12/cse-loop-jax-compile.md`
@@ -3911,6 +3912,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#934](https://github.com/PyAutoLabs/PyAutoLens/pull/934) — `active/effective_los_shear_bent_light_path.md`
+- [PyAutoLens#935](https://github.com/PyAutoLabs/PyAutoLens/pull/935) — `active/effective_los_shear_weak_lensing_minimal_frame.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
 - [PyAutoLens#931](https://github.com/PyAutoLabs/PyAutoLens/pull/931) — `complete/2026/12/los-shear-prediction.md`

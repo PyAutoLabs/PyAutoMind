@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-17T14:36:20Z",
+  "updated": "2026-12-17T14:49:10Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,18 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Predict line-of-sight shears along the bent light path, and document\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/934",
+      "prompt": "Use the start-dev skill. active/effective_los_shear_bent_light_path.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Weak lensing is wrong by a constant shear for the minimal line-of-sight\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/935",
+      "prompt": "Use the start-dev skill. active/effective_los_shear_weak_lensing_minimal_frame.md"
     },
     {
       "severity": "yellow",
@@ -112,20 +124,8 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#870 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#874 \u2014 cse-loop-jax-compile",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#875 \u2014 Predict line-of-sight shears along the bent light path, and document\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875",
       "prompt": null
     }
   ]
