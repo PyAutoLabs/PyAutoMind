@@ -250,7 +250,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/151
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), ruled in chat
-- status: library-dev
+- status: PRs open, awaiting human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/152
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/33
 - worktree: ~/Code/PyAutoLabs-wt/f814w-exposures-stars
 - prompt: active/f814w_exposures_stars_in_research.md
 - repos:
