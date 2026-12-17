@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2734 records across 12 buckets.
+2735 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -181,6 +181,7 @@ markers; everything below GENERATED is rebuilt.
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-log-evidence](2026/12/ep-log-evidence.md)
+- [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [f160w-exposure-stars](2026/12/f160w-exposure-stars.md)
