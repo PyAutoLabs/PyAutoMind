@@ -1775,7 +1775,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/aggregator_reload_drops_sparse_operator.md">Aggregator reload of an in-memory sparse-operator interferometer fit silently falls back…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/886">issue #886</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/aggregator_reload_drops_sparse_operator.md">Aggregator reload of an in-memory sparse-operator interferometer fit silently falls back…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/886">issue #886</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887">PyAutoGalaxy#887</a></summary>
 
 ```
 Use the start-dev skill. active/aggregator_reload_drops_sparse_operator.md
