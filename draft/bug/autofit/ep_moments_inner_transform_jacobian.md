@@ -14,7 +14,7 @@ Status: draft
 Consequence: judge
 Witness: `test_laplace_evidence[TruncatedGaussianPrior-moments]` in `test_ep_conformance.py` passes with its xfail marker removed, and a unit test with inner U(0, 20), LogUniform and LogGaussian priors matches quadrature to 0.15 in log evidence.
 Review-minutes: 10
-Unattended: needs-slicing
+Unattended: ready
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17
@@ -42,3 +42,6 @@ The Jacobian varies with the parameter, so the projected mean can shift too; che
 ## Related
 
 `ep_moments_loggaussian_transformed_scatter.md` is the same confusion on the outer variables, where the Jacobian is counted when it should not be. Fix the two together.
+
+## Answers from the human
+- 2026-12-17, at the launch of shift 2026-12-17-pm: fix both together. This task includes `draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md` (read its diagnosis and Witness); one PyAutoFit PR covers both bugs, and both Witnesses apply.

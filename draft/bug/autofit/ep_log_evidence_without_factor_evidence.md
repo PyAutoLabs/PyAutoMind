@@ -14,7 +14,7 @@ Status: draft
 Consequence: judge
 Witness: `test_no_total_evidence_from_mcmc` in `test_ep_conformance.py` passes with its xfail marker removed, and the Emcee, Zeus and BlackJAXNUTS scripts in `scripts/graphical/ep_conformance` pass with their known failures removed.
 Review-minutes: 10
-Unattended: needs-slicing
+Unattended: ready
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17
@@ -35,3 +35,6 @@ If any factor search gives no evidence, EP must not report a total as if it were
 ## To decide in the plan
 
 Return `None`, return `nan`, or raise. Check what reads `log_evidence`: `EPHistory(evidence_tol=...)`, `ep_history.csv` and the results text.
+
+## Answers from the human
+- 2026-12-17, at the launch of shift 2026-12-17-pm: return NaN when any factor search gives no evidence (not `None`, not an exception). It is the convention the EP code and `ep_history.csv` already use.
