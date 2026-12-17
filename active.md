@@ -243,7 +243,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/869
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870
 - prompt: active/lmp_chameleon_light_clamp_biases_deflections.md
 - also-closes: active/gnfw_mge_potential_gradient_drifts_for_steep_slopes.md and item 2 of draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md
 - tier: supervised — merge mode: human /prm
