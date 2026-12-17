@@ -1791,7 +1791,7 @@ Use the start-dev skill. active/aggregator_reload_drops_sparse_operator.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p7_4_lensing_scripts.md">Data reduction phase 7, slice 4: lensing scripts for HST F814W…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/753">issue #753</a> — issued 2026-12-17 — workspace-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p7_4_lensing_scripts.md">Data reduction phase 7, slice 4: lensing scripts for HST F814W…</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/753">issue #753</a> — issued 2026-12-17 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/154">PyAutoReduce#154</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/755">autolens_workspace#755</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/756">autolens_workspace#756</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/36">autoreduce_workspace#36</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/37">autoreduce_workspace#37</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p7_4_lensing_scripts.md
