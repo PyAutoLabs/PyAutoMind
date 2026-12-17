@@ -1789,7 +1789,7 @@ Use the start-dev skill. active/data_reduction_p7_4_lensing_scripts.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_accepts_maximum_likelihood_searches.md">EP accepts maximum-likelihood searches and returns wrong posteriors</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1872">issue #1872</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/ep_accepts_maximum_likelihood_searches.md">EP accepts maximum-likelihood searches and returns wrong posteriors</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1872">issue #1872</a> — issued 2026-12-17 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1873">PyAutoFit#1873</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/123">autofit_workspace_test#123</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/ep_accepts_maximum_likelihood_searches.md
@@ -3876,6 +3876,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1873](https://github.com/PyAutoLabs/PyAutoFit/pull/1873) — `active/ep_accepts_maximum_likelihood_searches.md`
 - [PyAutoFit#1869](https://github.com/PyAutoLabs/PyAutoFit/pull/1869) — `complete/2026/12/ep-conformance-suite.md`
 - [PyAutoFit#1865](https://github.com/PyAutoLabs/PyAutoFit/pull/1865) — `complete/2026/12/ep-log-evidence.md`
 - [PyAutoFit#1871](https://github.com/PyAutoLabs/PyAutoFit/pull/1871) — `complete/2026/12/ep-output-identity.md`
