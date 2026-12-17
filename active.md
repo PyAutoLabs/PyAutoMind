@@ -209,17 +209,6 @@
   - PyAutoBrain: feature/nightly-release-timer
   - PyAutoHands: feature/nightly-release-timer
 - tier: judge, human-required — merge mode: human /prm
-## sky-orientation-config-ref
-- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/294
-- issued: 2026-12-17
-- session: shift worker 2026-12-17-pm (27ed1cb8-02ac-460a-bf24-22beb793c8cb)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/295
-- worktree: /home/jammy/Code/PyAutoLabs-wt/sky-orientation-config-ref
-- prompt: active/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md
-- repos:
-  - autogalaxy_workspace: feature/sky-orientation-config-ref
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot
 
 ## ep-log-evidence-without-factor-evidence
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1874
@@ -246,3 +235,14 @@
 - tier: supervised — merge mode: human /prm
 - heart-ack:
   - [stale] release validation incomplete: no rehearsal for current source
+
+## certified-tables-artifact-false-positive
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/939
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (9ee82633-ad8a-41f0-8ccc-79c34decb826)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835
+- prompt: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
+- note: no repo claim, branch or worktree. The flagged npz is packaged runtime data (tables.py loads it; package-data ships it), so the prompt action would break CertifiedPointSolver. Proposed: fix the detector in PyAutoBrain instead.
+- next: on "A", claim PyAutoBrain and follow the issue plan (_hygiene_artifacts.py skips declared package data, with a test); PR for /prm
+- tier: judge — merge mode: human /prm

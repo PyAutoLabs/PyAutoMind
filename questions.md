@@ -26,6 +26,15 @@ the ruling on the prompt.
 
 ## Open
 
+### Q61. maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce — see the question on the issue
+- task: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835
+- kind: question
+- ask: see the question on the issue
+- shift: 2026-12-17-pm
+- asked: 2026-12-17T20:45Z
+- worker: 9ee82633
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->

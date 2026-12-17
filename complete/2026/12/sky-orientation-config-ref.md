@@ -1,3 +1,19 @@
+## Summary
+The sky orientation guide told users to set `fits: default_orientation: native` in `config/generag.yaml`, a file that does not exist. It now names `config/general.yaml`, which PyAutoArray reads the setting from. Merged 2026-12-17 in https://github.com/PyAutoLabs/autogalaxy_workspace/pull/295 (issue https://github.com/PyAutoLabs/autogalaxy_workspace/issues/294).
+
+## Changed
+- `scripts/guides/units/sky_orientation.py`: one file name in a docstring. No code changed.
+
+## Verification
+- Witness, run by an independent close-out session on PR head c906202390: a hygiene ledger day built from a local `refs` scan. The mode is complete and the key is absent. The same scan on `main` before the merge reported the key. The published ledger day clears at the next board run.
+- PR CI was green (8 of 8 checks). The scoped Heart dev-ship verdict was green.
+
+## Follow-up
+- `welcome.py:47` has the same typo (`config/visualize/generag.yaml`). It was outside this task's one-file limit, the `refs` scan does not read that file, and no prompt is filed for it.
+- `notebooks/guides/units/sky_orientation.ipynb` keeps the old name until the next release regenerates it.
+
+## Original prompt
+
 # Maintenance: dead or undocumented reference `config/generag.yaml` in autogalaxy_workspace/scripts/guide
 
 Type: maintenance
