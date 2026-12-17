@@ -251,7 +251,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1876
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (95320a77-240f-4962-b9cc-56ae58e99c9a)
-- status: library-dev
+- status: library-shipped, awaiting-merge (judge: human /prm; PyAutoFit first, then autofit_workspace_test)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1877
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/125
+- also-covers: draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md (retire it with this task)
 - worktree: ~/Code/PyAutoLabs-wt/ep-moments-transform-jacobian
 - prompt: active/ep_moments_inner_transform_jacobian.md
 - repos:
