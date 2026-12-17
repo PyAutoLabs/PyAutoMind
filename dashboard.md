@@ -1824,7 +1824,7 @@ Use the start-dev skill. active/data_reduction_p7_2_f814w_write_up.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1864">issue #1864</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1864">issue #1864</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1865">PyAutoFit#1865</a></summary>
 
 ```
 Use the start-dev skill. active/ep_log_evidence_three_or_more_sites.md

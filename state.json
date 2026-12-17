@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-17T13:19:25Z",
+  "updated": "2026-12-17T13:22:38Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "EP log evidence is wrong when three or more messages meet\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1865",
+      "prompt": "Use the start-dev skill. active/ep_log_evidence_three_or_more_sites.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#850 \u2014 adapt-cache-zoom-miss",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#870 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
       "prompt": null
     }
   ]
