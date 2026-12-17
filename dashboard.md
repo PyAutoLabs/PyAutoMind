@@ -1871,7 +1871,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p1_joint_inversion.md">Joint inversion phase 1: <code>aa.JointInversion</code> with the summed and independent routes</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/747">issue #747</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p1_joint_inversion.md">Joint inversion phase 1: <code>aa.JointInversion</code> with the summed and independent routes</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/747">issue #747</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/748">PyAutoArray#748</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p1_joint_inversion.md
@@ -3904,6 +3904,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#748](https://github.com/PyAutoLabs/PyAutoArray/pull/748) — `active/joint_inversion_p1_joint_inversion.md`
 - [PyAutoArray#744](https://github.com/PyAutoLabs/PyAutoArray/pull/744) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoArray#743](https://github.com/PyAutoLabs/PyAutoArray/pull/743) — `complete/2026/12/north-up-typed-writers.md`
 
