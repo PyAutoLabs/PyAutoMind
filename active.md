@@ -217,7 +217,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882
 - prompt: active/cnfw_mcr_encloses_more_than_mass_at_200.md
 - tier: supervised — merge mode: human /prm
 - coordination: shares PyAutoGalaxy with elliptical-power-law-multipoles, disjoint files (human 2026-12-17)

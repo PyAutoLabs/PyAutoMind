@@ -1811,7 +1811,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/cnfw_mcr_encloses_more_than_mass_at_200.md">Cored NFW halos enclose more than their M200</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881">issue #881</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/cnfw_mcr_encloses_more_than_mass_at_200.md">Cored NFW halos enclose more than their M200</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881">issue #881</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882">PyAutoGalaxy#882</a> — ⏳ pending release: PyAutoGalaxy</summary>
 
 ```
 Use the start-dev skill. active/cnfw_mcr_encloses_more_than_mass_at_200.md
@@ -3924,6 +3924,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#882](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882) — `active/cnfw_mcr_encloses_more_than_mass_at_200.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#870](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870) — `complete/2026/12/chameleon-clamp-gnfw-potential.md`
 - [PyAutoGalaxy#874](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874) — `complete/2026/12/cse-loop-jax-compile.md`
