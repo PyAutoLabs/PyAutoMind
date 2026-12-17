@@ -7,12 +7,13 @@ Repos:
 - PyAutoLens
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Epic: stars-gnfw-lens-model-in-the-mass
 Phase: 3
 Witness: unit tests show a Sérsic built from a stellar mass returns that total mass to 1e-8 and a gNFW built from M200 encloses M200 inside r200 to 1e-6, on NumPy and JAX.
 Lane: any
 Filed: 2026-11-25
+Issued: 2026-12-17
 
 A Sérsic normalised by physical stellar mass (or M/L) and a gNFW by M200, JAX-traceable, with the conversions also available as derived quantities (detail: the epic prompt's "Physical-units parameterisation" section).
 

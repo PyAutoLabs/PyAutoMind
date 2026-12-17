@@ -213,6 +213,19 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
+## physical-units-profiles
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md
+- epic: stars-gnfw-lens-model-in-the-mass
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/physical-units-profiles
+- repos:
+  - PyAutoGalaxy: feature/physical-units-profiles
+  - PyAutoLens: feature/physical-units-profiles
+
 ## top-level-map
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/34
 - issued: 2026-12-17
