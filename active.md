@@ -238,7 +238,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/880
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/937
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/752
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/396
 - prompt: active/elliptical_power_law_multipoles.md
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/elliptical-power-law-multipoles
