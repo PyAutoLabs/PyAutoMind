@@ -260,3 +260,15 @@
 - worktree: ~/Code/PyAutoLabs-wt/aggregator-reload-sparse-operator
 - repos:
   - PyAutoGalaxy: feature/aggregator-reload-sparse-operator
+
+## ep-moments-transform-jacobian
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1876
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (95320a77-240f-4962-b9cc-56ae58e99c9a)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/ep-moments-transform-jacobian
+- prompt: active/ep_moments_inner_transform_jacobian.md
+- repos:
+  - PyAutoFit: feature/ep-moments-transform-jacobian
+  - autofit_workspace_test: feature/ep-moments-transform-jacobian
+- tier: judge — merge mode: human /prm
