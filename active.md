@@ -232,7 +232,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1870
 - issued: 2026-12-17
 - session: Claude Code desktop (WSL), started from ~/Science; plan approved in chat
-- status: library-dev
+- status: shipped, awaiting-merge (human authorized merging both once CI is green, 2026-12-17)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1871
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/122 (merges first)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1871
 - prompt: active/ep_restores_another_models_results.md
 - worktree: ~/Code/PyAutoLabs-wt/ep-output-identity
 - repos:
