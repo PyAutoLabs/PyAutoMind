@@ -248,19 +248,6 @@
 - repos:
   - PyAutoFit: feature/prior-vectorized-ep-cavity
 
-## los-shear-matched-mocks
-- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/394
-- issued: 2026-12-17
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/395
-- prompt: active/effective_los_shear_s3_matched_mocks_and_migration.md
-- epic: effective-los-shear
-- tier: supervised — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/los-shear-matched-mocks
-- repos:
-  - autolens_workspace_test: feature/los-shear-matched-mocks
-
 ## f814w-write-up
 - issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/31
 - issued: 2026-12-17

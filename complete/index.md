@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2726 records across 12 buckets.
+2728 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -176,6 +176,7 @@ markers; everything below GENERATED is rebuilt.
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [effective-los-shear](2026/12/effective-los-shear.md)
+- [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
@@ -212,6 +213,7 @@ markers; everything below GENERATED is rebuilt.
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
+- [los-shear-matched-mocks](2026/12/los-shear-matched-mocks.md)
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…

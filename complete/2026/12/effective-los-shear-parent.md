@@ -1,3 +1,11 @@
+## effective-los-shear-parent
+- completed: 2026-12-17
+- summary: |
+    Parent prompt of the line-of-sight shear model, retired because its three slices have shipped. The work is in their records: `complete/2026/12/effective-los-shear.md` (the fields and ray tracing, PyAutoLens#929), `complete/2026/12/los-shear-prediction.md` (the prediction from perturbers, PyAutoLens#931) and `complete/2026/12/los-shear-matched-mocks.md` (matched mocks, fits and the migration recipe, autolens_workspace_test#395).
+    Two follow-ups are open: `draft/feature/autolens/effective_los_shear_bent_light_path.md` and `draft/feature/autolens/effective_los_shear_weak_lensing_minimal_frame.md`.
+
+## Original prompt
+
 # Effective line-of-sight shear for lens modelling and simulations
 
 Type: feature

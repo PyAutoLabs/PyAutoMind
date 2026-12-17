@@ -15,7 +15,7 @@ Witness: for the multi-plane mocks of `scripts/imaging/line_of_sight_shear.py` i
 Lane: local-dev
 Filed: 2026-12-17
 
-Follow-up to the three slices of `draft/feature/autolens/effective_los_shear.md`, named in the plan of autolens_workspace_test#394 which the human approved on 2026-12-17.
+Follow-up to the three slices of `complete/2026/12/effective-los-shear-parent.md`, named in the plan of autolens_workspace_test#394 which the human approved on 2026-12-17.
 
 ## Evidence
 
@@ -29,4 +29,4 @@ A fit to an image measures the reduced shear gamma / (1 - kappa) of A_od^T inv(A
 
 ## Seam
 
-Starts after autolens_workspace_test#394 has merged. Independent of `effective_los_shear_weak_lensing_minimal_frame.md`.
+Ready to start: autolens_workspace_test#394 merged on 2026-12-17. Independent of `effective_los_shear_weak_lensing_minimal_frame.md`.

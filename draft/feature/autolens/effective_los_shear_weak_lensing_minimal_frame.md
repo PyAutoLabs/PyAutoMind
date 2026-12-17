@@ -37,4 +37,4 @@ The human chose on 2026-12-16 to document this in PyAutoLens#929 and solve it pr
 
 ## Seam
 
-Follow-up to slice 1 of `draft/feature/autolens/effective_los_shear.md` (PyAutoLens#927); starts after it has merged. Independent of slices 2 and 3.
+Follow-up to slice 1 of `complete/2026/12/effective-los-shear-parent.md` (PyAutoLens#927), which has merged. Independent of slices 2 and 3.

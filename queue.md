@@ -87,11 +87,6 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
 - note: Prioritise the existing four phases in order. Verify the P1-inv model used by the EP project against the prototype before the HST shear analysis.
 
-## 2. Effective line-of-sight shear for lens modelling and simulations
-- kind: prompt
-- ref: draft/feature/autolens/effective_los_shear.md
-- note: Second HST prerequisite. Include both simulated and fitted images and test the ExternalShear limit.
-
 ## 3. Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
@@ -144,6 +139,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Effective line-of-sight shear for lens modelling and simulations
+- shipped-as: complete/2026/12/effective-los-shear-parent.md (2026-12-17)
+- note: Second HST prerequisite. Include both simulated and fitted images and test the ExternalShear limit. — retired by `lifecycle.py close`
 
 ### Rectangular mesh coverage page: show the source reconstructions
 - shipped-as: complete/2026/12/rectangular-coverage-reconstructions.md (2026-12-10)
