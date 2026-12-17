@@ -1808,7 +1808,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — issued 2026-12-17</summary>
+<details><summary>📋 <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873">issue #873</a> — issued 2026-12-17 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/cse_unrolled_loop_slow_jax_compile.md
@@ -1944,7 +1944,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/750">issue #750</a> — issued 2026-12-16 — awaiting-merge — https://github.com/PyAutoLabs/autolens_workspace/pull/751 (human /prm)</summary>
+<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/750">issue #750</a> — issued 2026-12-16 — awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/751">autolens_workspace#751</a></summary>
 
 ```
 Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
