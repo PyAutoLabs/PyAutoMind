@@ -230,6 +230,7 @@
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
 - status: awaiting-merge (https://github.com/PyAutoLabs/autoreduce_workspace/pull/28)
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/28
 - worktree: ~/Code/PyAutoLabs-wt/f160w-write-up
 - prompt: active/data_reduction_p7_1_f160w_write_up.md
 - repos:
