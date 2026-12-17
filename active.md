@@ -229,10 +229,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1861
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge (part 1); part 2 library-dev
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1862
 - worktree: ~/Code/PyAutoLabs-wt/prior-vectorized-ep-cavity
 - prompt: active/prior_vectorized_ignores_ep_cavity.md
-- decision: JAX transforms and prior densities in the same PR (human 2026-12-17)
+- decision: JAX transforms and prior densities as a second PR after part 1 (human 2026-12-17)
+- part-2: branch feature/prior-message-jax, stacked on part 1, worktree ~/Code/PyAutoLabs-wt/prior-message-jax
 - repos:
   - PyAutoFit: feature/prior-vectorized-ep-cavity
 
