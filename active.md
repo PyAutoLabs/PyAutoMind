@@ -185,12 +185,20 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/hst-lensing-scripts
 - prompt: active/data_reduction_p7_4_lensing_scripts.md
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/755 (F814W), https://github.com/PyAutoLabs/autolens_workspace/pull/756 (F160W, stacked on 755, closes the issue)
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/36 (F814W), https://github.com/PyAutoLabs/autoreduce_workspace/pull/37 (F160W, stacked on 36)
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/154 (F814W maturity text, pending-release)
+- merge order: autolens 755 -> autoreduce 36 -> autolens 756 -> autoreduce 37; PyAutoReduce 154 any time
+- results: J1430 F814W mosaic 1.464 (1.460-1.470), A100 16 min; F160W 4 exposures 1.453 (1.449-1.456), cores 0.4-0.7% of peak vs 1.4% mosaic, A100 48 min. RAL runs in /mnt/ral/jnightin/scratch/hst_lensing_scripts_2026-12-17 (jobs 422700, 422703, 422710)
+- finding: reduce_hst_f160w exposure fits (1.54) used positions mirrored N-S (core_fits.py passes north-up-frame positions to exposure frames); the project is not changed, its notes and core_fits.py still need correcting
 - repos:
   - autolens_workspace: feature/hst-lensing-scripts
   - autoreduce_workspace: feature/hst-lensing-scripts
+  - autolens_workspace (F160W): feature/hst-lensing-scripts-f160w
+  - autoreduce_workspace (F160W): feature/hst-lensing-scripts-f160w
   - PyAutoReduce: feature/hst-lensing-scripts
 - coordination: shares autolens_workspace with elliptical-power-law-multipoles (human 2026-12-17); overlap is the generated workspace_index.json and llms-full.txt only
 - notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 for a shift. autolens_workspace was claimed again the same day (guard clear, branch at origin/main) to write the two scripts. autogalaxy_workspace is held by sky-orientation-config-ref; only a link goes there, after that task.
