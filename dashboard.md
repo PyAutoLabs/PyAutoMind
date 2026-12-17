@@ -1811,7 +1811,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_conformance_suite.md">EP conformance suite over every prior family and every factor search</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1868">issue #1868</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/ep_conformance_suite.md">EP conformance suite over every prior family and every factor search</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1868">issue #1868</a> — issued 2026-12-17 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1869">PyAutoFit#1869</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/ep_conformance_suite.md
@@ -3906,6 +3906,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1869](https://github.com/PyAutoLabs/PyAutoFit/pull/1869) — `active/ep_conformance_suite.md`
 - [PyAutoFit#1865](https://github.com/PyAutoLabs/PyAutoFit/pull/1865) — `complete/2026/12/ep-log-evidence.md`
 - [PyAutoFit#1867](https://github.com/PyAutoLabs/PyAutoFit/pull/1867) — `complete/2026/12/ep-tied-prior-count.md`
 - [PyAutoFit#1857](https://github.com/PyAutoLabs/PyAutoFit/pull/1857) — `complete/2026/12/north-up-p2a-fit-identifier.md`
