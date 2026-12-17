@@ -35,6 +35,26 @@ the ruling on the prompt.
 - asked: 2026-12-17T20:45Z
 - worker: 9ee82633
 
+### Q62. stars_gnfw_lens_model_in_the_mass — `stars_gnfw_lens_model_in_the_mass` cannot start: repo autolens_works…
+- task: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
+- kind: ruling
+- gate: claimed
+- ask: `stars_gnfw_lens_model_in_the_mass` cannot start: repo autolens_workspace is claimed by `hst-lensing-scripts` in active.md with no coordination line naming it.
+- options: (a) wait for hst-lensing-scripts to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-17-pm
+- asked: 2026-12-17T21:33Z
+- worker: readiness pass
+
+### Q63. stars_gnfw_lens_model_in_the_mass — `stars_gnfw_lens_model_in_the_mass` is Unattended: needs-slicing, so…
+- task: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
+- kind: ruling
+- gate: unattended
+- ask: `stars_gnfw_lens_model_in_the_mass` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-17-pm
+- asked: 2026-12-17T21:33Z
+- worker: readiness pass
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
