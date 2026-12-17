@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-17T19:39:49Z",
+  "updated": "2026-12-17T19:45:44Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -41,7 +41,7 @@
     {
       "severity": "yellow",
       "text": "--- \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
+      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/85",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
     },
     {

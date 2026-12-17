@@ -1787,7 +1787,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_p5_inference_tiers.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/84">issue #84</a> — issued 2026-12-13 — awaiting-merge</summary>
+<details><summary>📋 <a href="active/cluster_usability_p5_inference_tiers.md">---</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/84">issue #84</a> — issued 2026-12-13 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/85">autolens_inference#85</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
