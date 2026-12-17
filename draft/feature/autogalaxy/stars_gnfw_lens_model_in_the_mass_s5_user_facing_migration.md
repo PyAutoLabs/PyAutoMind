@@ -26,7 +26,15 @@ Uses in Python files on 2026-12-16 (notebooks, markdown and config not counted):
 
 - The old classes stay importable and unchanged. Their docstrings and API pages name the replacement.
 - Keep regression coverage of the old classes in the test suites; do not convert those tests away.
-- Not decided: a deprecation warning, and when the classes are removed. Ask the human.
+- No deprecation warning for now (human, 2026-12-17): it would appear when an old result is loaded. Consider one after the workspaces have moved and been released. Not decided: when the classes are removed.
+
+Plan approved in outline on 2026-12-17, in three parts:
+
+1. PyAutoGalaxy and PyAutoLens: docstrings, API pages and the CSV fix (`stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md`).
+2. After the release: autolens_workspace (27 scripts, their notebooks, `dataset/cluster/a2744/mass.csv` and its `prep.py`) and HowToLens (2 scripts). `NFWMCRLudlowSph` becomes `NFWM200Sph`: same halo, free parameters and priors. A free scatter needs `c200=af.Model(al.mp.Ludlow16)`. The profiles guide needs a rewrite.
+3. After the release: the mass profile pages of autolens_assistant and autogalaxy_assistant.
+
+autolens_workspace_test keeps the old classes and gains a case for the new ones. autolens_profiling, autolens_inference, autolens_visualization and autolens_workspace_developer stay as they are, because their results are compared across versions.
 
 ## Seam
 
