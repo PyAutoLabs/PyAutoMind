@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-17T10:47:10Z",
+  "updated": "2026-12-17T10:54:49Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "PyAutoReduce: per-exposure (y, x) pixel scales in the frames manifest \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/150",
       "prompt": "Use the start-dev skill. active/frames_manifest_pixel_scales.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "PriorVectorized ignores the EP cavity, so Nautilus factor searches sample the original\u2026 \u2014 library-shipped, awaiting-merge (part 1); part 2 library-dev",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1862",
+      "prompt": "Use the start-dev skill. active/prior_vectorized_ignores_ep_cavity.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#868 \u2014 deflections-memo-numpy-grid",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#867 \u2014 Shipped",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867",
       "prompt": null
     }
   ]
