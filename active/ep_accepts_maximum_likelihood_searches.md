@@ -10,7 +10,7 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Consequence: judge
 Witness: the seven `test_maximum_likelihood_search_is_refused` cases in `test_ep_conformance.py` pass with their xfail markers removed, and `scripts/graphical/ep_conformance/ep_maximum_likelihood.py` in autofit_workspace_test passes with its known failures removed.
 Review-minutes: 10
@@ -18,6 +18,7 @@ Unattended: needs-slicing
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17
+Issued: 2026-12-17
 Parent: PyAutoFit#1868 (EP conformance suite)
 
 ## What happens

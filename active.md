@@ -227,3 +227,15 @@
   - PyAutoReduce: feature/hst-lensing-scripts
 - coordination: shares autolens_workspace with elliptical-power-law-multipoles (human 2026-12-17); overlap is the generated workspace_index.json and llms-full.txt only
 - tier: judge — merge mode: human /prm
+
+## ep-refuse-point-searches
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1872
+- issued: 2026-12-17
+- session: Claude Code desktop (WSL), started from ~/Science; plan approved in chat
+- status: library-dev
+- prompt: active/ep_accepts_maximum_likelihood_searches.md
+- worktree: ~/Code/PyAutoLabs-wt/ep-refuse-point-searches
+- repos:
+  - PyAutoFit: feature/ep-refuse-point-searches
+  - autofit_workspace_test: feature/ep-refuse-point-searches
+- tier: supervised — merge mode: human /prm
