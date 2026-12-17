@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2740 records across 12 buckets.
+2741 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -178,6 +178,7 @@ markers; everything below GENERATED is rebuilt.
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [effective-los-shear](2026/12/effective-los-shear.md)
 - [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
+- [elliptical-power-law-multipoles](2026/12/elliptical-power-law-multipoles.md) — Added `PowerLawMultipoleElliptical`, an m=1, 3 or 4 multipole that follows the elliptical contours of a `Power…
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)

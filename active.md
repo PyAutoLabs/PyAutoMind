@@ -227,25 +227,6 @@
 - repos:
   - PyAutoGalaxy: feature/cnfw-mass-fix
 
-## elliptical-power-law-multipoles
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878
-- issued: 2026-12-17
-- session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/880
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/937
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/752
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/396
-- prompt: active/elliptical_power_law_multipoles.md
-- tier: supervised — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/elliptical-power-law-multipoles
-- repos:
-  - PyAutoGalaxy: feature/elliptical-power-law-multipoles
-  - PyAutoLens: feature/elliptical-power-law-multipoles
-  - autolens_workspace: feature/elliptical-power-law-multipoles
-  - autolens_workspace_test: feature/elliptical-power-law-multipoles
-- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17); shares PyAutoGalaxy with cnfw-mass-fix, disjoint files (human 2026-12-17); shares autolens_workspace with hst-lensing-scripts (human 2026-12-17)
-
 ## hst-lensing-scripts
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753
 - issued: 2026-12-17
