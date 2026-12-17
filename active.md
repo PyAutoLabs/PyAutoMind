@@ -217,7 +217,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: workspace-dev
+- status: awaiting-merge — https://github.com/PyAutoLabs/autolens_workspace/pull/751 (human /prm)
 - note: upstream M200 fix merged 2026-12-16 (PyAutoGalaxy#867)
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
 - tier: supervised — merge mode: human /prm
