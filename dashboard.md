@@ -1808,7 +1808,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873">issue #873</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873">issue #873</a> — issued 2026-12-17 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874">PyAutoGalaxy#874</a></summary>
 
 ```
 Use the start-dev skill. active/cse_unrolled_loop_slow_jax_compile.md
