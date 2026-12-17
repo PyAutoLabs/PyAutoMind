@@ -30,7 +30,7 @@ Uses in Python files on 2026-12-16 (notebooks, markdown and config not counted):
 
 Plan approved in outline on 2026-12-17, in three parts:
 
-1. PyAutoGalaxy and PyAutoLens: docstrings, API pages and the CSV fix (`stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md`).
+1. PyAutoGalaxy and PyAutoLens: docstrings, API pages and the CSV fix (complete 2026-12-17: `complete/2026/12/halo-split-api-docs.md`).
 2. After the release: autolens_workspace (27 scripts, their notebooks, `dataset/cluster/a2744/mass.csv` and its `prep.py`) and HowToLens (2 scripts). `NFWMCRLudlowSph` becomes `NFWM200Sph`: same halo, free parameters and priors. A free scatter needs `c200=af.Model(al.mp.Ludlow16)`. The profiles guide needs a rewrite.
 3. After the release: the mass profile pages of autolens_assistant and autogalaxy_assistant.
 
