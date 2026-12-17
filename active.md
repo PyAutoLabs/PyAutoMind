@@ -245,3 +245,15 @@
 - worktree: ~/Code/PyAutoLabs-wt/cse-loop-jax-compile
 - repos:
   - PyAutoGalaxy: feature/cse-loop-jax-compile
+
+## f814w-exposures-stars
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/151
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5), ruled in chat
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/f814w-exposures-stars
+- prompt: active/f814w_exposures_stars_in_research.md
+- repos:
+  - PyAutoReduce: feature/f814w-exposures-stars
+  - autoreduce_workspace: feature/f814w-exposures-stars
+- tier: judge — merge mode: human /prm
