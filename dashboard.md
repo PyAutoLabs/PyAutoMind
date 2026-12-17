@@ -1811,7 +1811,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/cnfw_mcr_encloses_more_than_mass_at_200.md">Cored NFW halos enclose more than their M200</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881">issue #881</a> — issued 2026-12-17 — filed</summary>
+<details><summary>📋 <a href="active/cnfw_mcr_encloses_more_than_mass_at_200.md">Cored NFW halos enclose more than their M200</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881">issue #881</a> — issued 2026-12-17 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/cnfw_mcr_encloses_more_than_mass_at_200.md

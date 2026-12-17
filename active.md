@@ -216,12 +216,14 @@
 ## cnfw-mass-fix
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881
 - issued: 2026-12-17
-- status: filed
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
 - prompt: active/cnfw_mcr_encloses_more_than_mass_at_200.md
 - tier: supervised — merge mode: human /prm
-- notes: starts after PyAutoGalaxy 877 and 879 are merged (it reuses the integral 879 adds).
+- coordination: shares PyAutoGalaxy with elliptical-power-law-multipoles, disjoint files (human 2026-12-17)
+- worktree: ~/Code/PyAutoLabs-wt/cnfw-mass-fix
 - repos:
-  - PyAutoGalaxy (no branch — filed, not started)
+  - PyAutoGalaxy: feature/cnfw-mass-fix
 
 ## elliptical-power-law-multipoles
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878
@@ -240,7 +242,7 @@
   - PyAutoLens: feature/elliptical-power-law-multipoles
   - autolens_workspace: feature/elliptical-power-law-multipoles
   - autolens_workspace_test: feature/elliptical-power-law-multipoles
-- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17); shares autolens_workspace with hst-lensing-scripts (human 2026-12-17)
+- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17); shares PyAutoGalaxy with cnfw-mass-fix, disjoint files (human 2026-12-17); shares autolens_workspace with hst-lensing-scripts (human 2026-12-17)
 
 ## hst-lensing-scripts
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753
