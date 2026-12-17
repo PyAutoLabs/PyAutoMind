@@ -1,3 +1,16 @@
+## cse-loop-jax-compile
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874
+- summary: the sum over the 50 CSEs of a `Sersic`, `SersicCore` or `SersicGradient` mass was a Python loop, so JAX compiled 50 copies of the formula and the Einstein radius took about 11 minutes to compile. JAX now evaluates the CSEs as one array (`MassProfileCSE.sum_over_cses_from`), in the deflections, convergence and potential. NumPy keeps the loop: same values, and one CSE in memory at a time.
+- witness: passed. Einstein radius of a `Sersic` compiles in 4 to 5 s, `SersicCore` about 6 s; all latents of the stars + gNFW example compile and run in 37 s (654 s before, compile alone). Values match the loop to 1e-12 and gradients to 1e-10 of the largest.
+- trade-off: evaluating the potential on its own under JAX is about 5 times slower on 30000 points (4.5 to 21.5 ms per lens); its gradient is about 3 times faster. Deflections unchanged within the noise, their gradient uses 10% more memory. GPU not measured.
+- gotchas: stack the y and x components only after the matrix product (stacking first made batched deflections 2 to 3 times slower); `lax.scan` doubles the cost of the gradient; when timing patched variants call `jax.clear_caches()`, or JAX reuses the first trace for all of them.
+- left: after the release, shorten the `__Run Time__` note of `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` in autolens_workspace, which tells users to expect the 11 minutes.
+
+## Original prompt
+
 # CSE deflections unroll a loop that takes JAX minutes to compile
 
 Type: bug

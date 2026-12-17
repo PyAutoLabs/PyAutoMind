@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T14:31:44Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-17T14:32:14Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,12 +43,6 @@
       "text": "--- \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/84",
       "prompt": "Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "CSE deflections unroll a loop that takes JAX minutes to compile \u2014 library-shipped, awaiting-merge (human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874",
-      "prompt": "Use the start-dev skill. active/cse_unrolled_loop_slow_jax_compile.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#870 \u2014 Shipped",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#874 \u2014 cse-loop-jax-compile",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874",
       "prompt": null
     }
   ]

@@ -213,18 +213,6 @@
 - decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
 - next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
-## cse-loop-jax-compile
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
-- issued: 2026-12-17
-- session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-shipped, awaiting-merge (human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874
-- prompt: active/cse_unrolled_loop_slow_jax_compile.md
-- tier: supervised — merge mode: human /prm
-- worktree: ~/Code/PyAutoLabs-wt/cse-loop-jax-compile
-- repos:
-  - PyAutoGalaxy: feature/cse-loop-jax-compile
-
 ## los-shear-multi-plane
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/932
 - issued: 2026-12-17
