@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/fixed_stage_comparison_problems_phase2b_pixelize
 
 </details>
 
-<details><summary>📋 <a href="active/frames_manifest_pixel_scales.md">PyAutoReduce: per-exposure (y, x) pixel scales in the frames manifest</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/149">issue #149</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/frames_manifest_pixel_scales.md">PyAutoReduce: per-exposure (y, x) pixel scales in the frames manifest</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/149">issue #149</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/150">PyAutoReduce#150</a></summary>
 
 ```
 Use the start-dev skill. active/frames_manifest_pixel_scales.md
