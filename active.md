@@ -223,11 +223,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/747
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (7ddd6541-36e5-4f93-bdfb-a8c93d0537f8)
-- status: library-dev
+- status: library-shipped, awaiting-merge
 - prompt: active/joint_inversion_p1_joint_inversion.md
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p1
 - repos:
   - PyAutoArray: feature/joint-inversion-p1
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/748
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/748
 - epic: joint-inversion (phase 1)
 - tier: supervised — merge mode: human /prm
 - heart-ack:
