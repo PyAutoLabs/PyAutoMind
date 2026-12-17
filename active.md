@@ -261,3 +261,15 @@
 - decision: JAX transforms and prior densities in the same PR (human 2026-12-17)
 - repos:
   - PyAutoFit: feature/prior-vectorized-ep-cavity
+
+## chameleon-clamp-gnfw-potential
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/869
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- prompt: active/lmp_chameleon_light_clamp_biases_deflections.md
+- also-closes: active/gnfw_mge_potential_gradient_drifts_for_steep_slopes.md and item 2 of draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/chameleon-clamp-gnfw-potential
+- repos:
+  - PyAutoGalaxy: feature/chameleon-clamp-gnfw-potential

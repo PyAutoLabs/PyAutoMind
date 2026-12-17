@@ -10,7 +10,8 @@ Themes:
 Difficulty: small
 Autonomy: supervised
 Priority: low
-Status: draft
+Status: active
+Issued: 2026-12-17
 Consequence: judge
 Witness: `lmp.Chameleon` / `lmp.ChameleonSph` deflections at ell_comps = 0 match the exact circular limit to 1e-14 relative (as `mp.ChameleonSph` does after #829), and the light profile is exactly circular at ell_comps = 0; any change to light images is reported (expected ~5e-6 at q = 1).
 Review-minutes: 10

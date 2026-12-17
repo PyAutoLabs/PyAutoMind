@@ -7,7 +7,8 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: low
-Status: draft
+Status: active
+Issued: 2026-12-17
 Consequence: glance
 Witness: for an elliptical gNFW with inner_slope 0 to 2.5, the finite-difference gradient of potential_2d_from matches deflections_yx_2d_from to 1e-4 relative at radii 0.2 to 3 arcsec
 
