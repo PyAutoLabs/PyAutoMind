@@ -195,21 +195,6 @@
 - notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 (the human asked for the task to stop holding up a shift; no work had started in either). The branches and worktrees stay. Run the claim guard and add each repo back to `repos:` before editing it.
 - tier: judge — merge mode: human /prm
 
-## ep-refuse-point-searches
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1872
-- issued: 2026-12-17
-- session: Claude Code desktop (WSL), started from ~/Science; plan approved in chat
-- status: shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1873
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/123
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1873
-- prompt: active/ep_accepts_maximum_likelihood_searches.md
-- worktree: ~/Code/PyAutoLabs-wt/ep-refuse-point-searches
-- repos:
-  - PyAutoFit: feature/ep-refuse-point-searches
-  - autofit_workspace_test: feature/ep-refuse-point-searches
-- tier: supervised — merge mode: human /prm
-
 ## nightly-release-timer
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/860
 - issued: 2026-12-17

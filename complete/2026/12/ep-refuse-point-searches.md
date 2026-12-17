@@ -1,3 +1,22 @@
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1872 (closed)
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1873 — MERGED b329f639c3 on the human's word
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/123 — MERGED d4d7da291a on the human's word
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1873
+
+### What shipped
+
+- `EPOptimiser` raises `SearchException` when a factor's search has `posterior_kind = "point"`: Drawer, BFGS, LBFGS and the four MultiStart searches. It is raised when the optimiser is built, before any output is written.
+- It covers a search set on one factor. An unused point-search default is allowed.
+- The seven expected failures are gone from `test_ep_conformance.py` and from the workspace conformance scripts.
+
+### Traps
+
+- A search that declares no `posterior_kind` is still accepted.
+- Do not use Drawer as a quick stand-in in EP tests; use a small DynestyStatic fit.
+
+## Original prompt
+
 # EP accepts maximum-likelihood searches and returns wrong posteriors
 
 Type: bug
