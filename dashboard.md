@@ -1811,7 +1811,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/elliptical_power_law_multipoles.md">Elliptical power-law multipoles (m=1, 3, 4), NumPy and JAX</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878">issue #878</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/elliptical_power_law_multipoles.md">Elliptical power-law multipoles (m=1, 3, 4), NumPy and JAX</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878">issue #878</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/880">PyAutoGalaxy#880</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/937">PyAutoLens#937</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/752">autolens_workspace#752</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/396">autolens_workspace_test#396</a></summary>
 
 ```
 Use the start-dev skill. active/elliptical_power_law_multipoles.md
