@@ -42,6 +42,7 @@ Commits made with it are authored as `pyautolabs-bot[bot]` /
 | `PYAUTO_RELEASE_WEBHOOK_URL` | PyAutoBrain, PyAutoHands repo secrets | Brain `nightly-release`; Hands `release` | maintainer | webhook rotation, update both repos |
 | `HEART_NTFY_URL` | PyAutoHeart repo secret | Heart `heart-health` | maintainer | new ntfy topic, update secret |
 | `SLACK_WEBHOOK_URL` | org secret, visibility `all` (Slack `#builds`, channel `C03S98FEDK2`) | Heart reusable `lib-tests` / `smoke-tests` failure notify, via the caller's `secrets: inherit` | maintainer | webhook rotation (below) |
+| `GITHUB_TOKEN` (fine-grained PAT `nightly-release-timer`: PyAutoBrain only, Actions read and write) | Cloudflare secret on the Worker `nightly-release-timer`; not in GitHub | the 02:00 UTC start of Brain `nightly-release` (`nightly_timer/`, PyAutoBrain#860) | maintainer | expires about 2027-12-17; timer token rotation (below) |
 | `github.token` | per run | own-repo work: boards, Heart `url-check` and own-repo `heart-health` steps, Pulse/Insight `lint`, viz `render` and profiling `profile` checkouts | GitHub | automatic |
 
 `NIGHTLY_RELEASES` / `NIGHTLY_LAST_WINDOW_END` are PyAutoBrain repo variables
@@ -97,6 +98,11 @@ it on the installation.
 - **Webhook URLs** (`PYAUTO_*_WEBHOOK_URL`, `SLACK_WEBHOOK_URL`, `HEART_NTFY_URL`):
   regenerate at the provider, update the secret where the inventory row says
   it lives (org or repo), delete the old hook.
+- **Timer token:** regenerate `nightly-release-timer` in GitHub's fine-grained
+  token settings, then run `npx wrangler@4 secret put GITHUB_TOKEN` in Brain's
+  `nightly_timer/` and paste the value when asked. If it lapses, the backup
+  starts the nightly late and says so on Slack. It can start any PyAutoBrain
+  workflow at any ref, so revoke it at once if it is exposed.
 - **PyPI** (`PYPI`, `TEST_PYPI`): new project-scoped token on PyPI / TestPyPI,
   update the Hands secret, revoke the old one. Until trusted publishing lands.
 

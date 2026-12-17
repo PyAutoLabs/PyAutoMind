@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2748 records across 12 buckets.
+2749 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -252,6 +252,7 @@ markers; everything below GENERATED is rebuilt.
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
 - [nfw-shear-foci](2026/12/nfw-shear-foci.md)
+- [nightly-release-timer](2026/12/nightly-release-timer.md)
 - [nirc2-wcs-honest-label](2026/12/nirc2-wcs-honest-label.md) — NIRC2 narrow mosaics no longer claim north-up. The mosaic WCS is rotated by the rotator PA (ROTPOSN − INSTANGL…
 - [no-run-cluster-visualization](2026/12/no-run-cluster-visualization.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)

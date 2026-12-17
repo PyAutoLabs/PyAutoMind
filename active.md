@@ -196,21 +196,6 @@
 - notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 for a shift. autolens_workspace was claimed again the same day (guard clear, branch at origin/main) to write the two scripts. autogalaxy_workspace is held by sky-orientation-config-ref; only a link goes there, after that task.
 - tier: judge — merge mode: human /prm
 
-## nightly-release-timer
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/860
-- issued: 2026-12-17
-- session: Claude Code desktop (WSL), ~/Code/PyAutoLabs release check-in chat (Opus 5.5); plan approved in chat 2026-12-17
-- status: merged 2026-12-17, timer not deployed yet
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/861
-- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/355
-- next: the human creates the token and deploys nightly_timer/; then record the token and its expiry in policy/github_tokens.md and refresh the cron comment in morning_health.yml
-- prompt: active/nightly_release_external_timer.md
-- worktree: ~/Code/PyAutoLabs-wt/nightly-release-timer
-- repos:
-  - PyAutoBrain: feature/nightly-release-timer
-  - PyAutoHands: feature/nightly-release-timer
-- tier: judge, human-required — merge mode: human /prm
-
 ## ep-log-evidence-without-factor-evidence
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1874
 - issued: 2026-12-17
