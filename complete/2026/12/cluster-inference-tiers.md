@@ -1,3 +1,21 @@
+Shipped: cluster usability item 5, first cut. The cluster inference family fits the 11-parameter profiling cell with `CertifiedPointSolver` and `al.AnalysisPoint.list_from`, and Pandora is added from the profiling fixture. Closed by the human's /prm on 2026-12-17.
+
+## Merged
+- autolens_inference#85 (8efe18ae, 2026-12-17): `_cluster.py` rewritten to the profiling cell, sha256-pinned Simple and Pandora fixtures, Pandora leaves in both planes, and the new rows.
+
+## Results (laptop, JAX CPU FP64, Nautilus)
+- Simple converges in both planes and recovers the truth (source ~2 min, image ~5 min per seed).
+- Pandora source plane does not converge: seeds disagree and parameters sit on the x5 prior-box edges. Each row carries a `convergence_note`.
+- Pandora image plane timed out after 90 min (9,050 calls); 19% of calls flagged and the fallback rescued 63% of those.
+
+## Not shipped (re-filed)
+- MACS J0416 port and source-plane sizing, and the Pandora model decision: `draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md`.
+
+## At merge
+- Same lint failure as autolens_inference#80 (`walltime validation is stale`); fixed the same way after merging main (72d30e8). Local gate: 583 passed, 1 skipped.
+
+## Original prompt
+
 ---
 type: feature
 target: autolens_inference

@@ -1,3 +1,13 @@
+Shipped: the two same-redshift MGE sources in the `multi_galaxy_hard` N=40 cell no longer swap labels between runs. Closed by the human's /prm on 2026-12-17.
+
+## Merged
+- autolens_inference#80 (fa82416d, 2026-12-17): σ 0.1″ Gaussian priors on each source centre (`prior_policy: realistic_source_centres`), `relabel_sources()` in the row writer, and a one-off relabel of the two committed swapped rows (`nss_live500_del100_mcmc20/seed_1`, `nss_live500_del250_mcmc5/seed_1`); only their source entries moved. No runs were redone.
+
+## At merge
+- The PR's lint failed on `walltime validation is stale`: the exports were regenerated in the same commit as the results they stamp, so `producer_revision` could never match. Fixed by merging main and committing the regenerated exports separately (2826801); only `generated_at`, `producer_revision` and `source_commit` changed. Local gate: 580 passed, 1 skipped.
+
+## Original prompt
+
 # Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between…
 
 Type: bug

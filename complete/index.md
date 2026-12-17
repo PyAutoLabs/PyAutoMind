@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2744 records across 12 buckets.
+2746 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -139,6 +139,7 @@ markers; everything below GENERATED is rebuilt.
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
+- [cluster-inference-tiers](2026/12/cluster-inference-tiers.md)
 - [cluster-likelihood-retrace](2026/12/cluster-likelihood-retrace.md) — cluster usability 4e
 - [cluster-list-from](2026/12/cluster-list-from.md)
 - [cluster-macs-full-rows](2026/12/cluster-macs-full-rows.md) — cluster usability 3.10
@@ -336,6 +337,7 @@ markers; everything below GENERATED is rebuilt.
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
+- [source-label-switching](2026/12/source-label-switching.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)

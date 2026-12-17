@@ -124,21 +124,6 @@
 - epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 2 of 3)
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
 
-## source-label-switching
-- issue: https://github.com/PyAutoLabs/autolens_inference/issues/79
-- issued: 2026-12-09
-- session: Claude Code desktop (this session)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/80 (opened 2026-12-09, b84cd4b; merge mode human /prm)
-- prompt: active/source_label_switching_in_multi_galaxy_hard.md
-- worktree: /home/jammy/Code/PyAutoLabs-wt/source-label-switching
-- repos:
-  - autolens_inference: feature/source-label-switching
-- coordination: autolens_inference shared with multi-galaxy-hard-pixelized and nautilus-ring-latent-placement by human override 2026-12-09 (was queued in planned.md); pixelized also rewrites build_model_realistic, second to merge rebases
-- conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
-- tier: judge — merge mode: human /prm (effective level supervised)
-- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
-
 ## fixed-stage-problems-2b
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
 - issued: 2026-12-10
@@ -195,23 +180,6 @@
 - prompt: active/hilbert_snr_adaptivity_at_high_snr.md
 - next: offline study done 2026-12-11 (adapt_snr_cap hilbert_snr_high.py, results/hilbert_snr_high; witness met). scaled_soft (snr_soft=3*max(1,peak/50)) halves chi2-vs-truth at S/N>=250, identical below 50. Added scaled_both (snr_noise+snr_soft scale with peak): constant clustering, best uniform chi2 (51 vs 183 at 1000), mixed on compact clump. HUMAN CHOSE more_peak 2026-12-11 (replaces scaled_soft): HilbertSNR default peak=0.15, peak_power=4 for imaging+interferometer; redo SLACS/BELLS fits. Next: library change via start_dev. Human judges; library change via start_dev. Caveat: over-sampling 1 vs 4 floor
 - tier: supervised — merge mode: none (local commits in Science/development/adapt_snr_cap, no remote; no PR)
-
-## cluster-inference-tiers
-- issue: https://github.com/PyAutoLabs/autolens_inference/issues/84
-- issued: 2026-12-13
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/85
-- prompt: active/cluster_usability_p5_inference_tiers.md
-- epic: cluster-usability (item 5, inference)
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.5)
-- worktree: ~/Code/PyAutoLabs-wt/cluster-inference-tiers
-- repos:
-  - autolens_inference: feature/cluster-inference-tiers
-- coordination: shares autolens_inference with nautilus-ring-latent-placement, multi-galaxy-hard-pixelized, source-label-switching and fixed-stage-problems-2b (human 2026-12-13); cluster files only
-- tier: human-required — merge mode: human /prm
-- decision: no image-plane inference where the certified solve is NaN; MACS image plane waits for cluster_usability_certified_solve_flags (human 2026-12-13)
-- decision: Pandora recorded as unconverged, not re-modelled in this PR (human 2026-12-13)
-- next: human /prm on autolens_inference#85; MACS source-plane sizing deferred to a follow-up (the family still refuses MACS)
 
 ## hst-lensing-scripts
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753

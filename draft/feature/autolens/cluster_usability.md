@@ -136,4 +136,5 @@ The cold Pandora tutorial fit now finishes in 1351 s, within the 30-minute cap. 
 - Pandora image plane is not laptop-sized (9,050 calls in 90 min, far from converged). First flag rate in a real fit: 19% of calls flagged, the fallback rescued 63% of those, 7% of all calls resampled. Feeds `cluster_usability_certified_solve_flags` phase A.
 - New item: Pandora post-fit visuals take ~30 min per run against 4-8 min of sampling.
 - MACS J0416 is still refused by the inference family; porting it and sizing its source plane is a follow-up.
+- 2026-12-17: autolens_inference#85 merged (record `complete/2026/12/cluster-inference-tiers.md`). The MACS port and sizing and the Pandora model decision are re-filed as `draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md`.
 
