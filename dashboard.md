@@ -1811,7 +1811,7 @@ Use the start-dev skill. active/data_reduction_p7_4_lensing_scripts.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_restores_another_models_results.md">EP returns another model's results from a shared output folder</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1870">issue #1870</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/ep_restores_another_models_results.md">EP returns another model's results from a shared output folder</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1870">issue #1870</a> — issued 2026-12-17 — shipped, awaiting-merge (human authorized merging both once CI is green, 2026-12-17) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1871">PyAutoFit#1871</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/122">autofit_workspace_test#122</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/ep_restores_another_models_results.md
@@ -3898,6 +3898,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoFit**
 
+- [PyAutoFit#1871](https://github.com/PyAutoLabs/PyAutoFit/pull/1871) — `active/ep_restores_another_models_results.md`
 - [PyAutoFit#1869](https://github.com/PyAutoLabs/PyAutoFit/pull/1869) — `complete/2026/12/ep-conformance-suite.md`
 - [PyAutoFit#1865](https://github.com/PyAutoLabs/PyAutoFit/pull/1865) — `complete/2026/12/ep-log-evidence.md`
 - [PyAutoFit#1867](https://github.com/PyAutoLabs/PyAutoFit/pull/1867) — `complete/2026/12/ep-tied-prior-count.md`
