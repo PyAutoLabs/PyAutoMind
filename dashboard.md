@@ -38,9 +38,9 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-16 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply
+   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-17 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md — 2026-12-16 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md — 2026-12-17 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
@@ -60,9 +60,9 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-16 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply
+   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-17 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md — 2026-12-16 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md — 2026-12-17 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
@@ -82,9 +82,9 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-16 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply
+   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-17 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md — 2026-12-16 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md — 2026-12-17 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
