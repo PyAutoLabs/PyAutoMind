@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 333 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -131,15 +131,7 @@ _(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 22
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 21
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -225,6 +217,14 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md">Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes</a> — autolens_visualization · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md
 ```
 
 </details>
@@ -1808,6 +1808,14 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
+<details><summary>📋 <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — issued 2026-12-17</summary>
+
+```
+Use the start-dev skill. active/cse_unrolled_loop_slow_jax_compile.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/data_reduction_p7_2_f814w_write_up.md">Data reduction phase 7, slice 2: the ACS F814W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/31">issue #31</a> — issued 2026-12-17 — workspace-dev</summary>
 
 ```
@@ -2043,7 +2051,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 252 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2499,15 +2507,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 56</summary>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md
-```
-
-</details>
+<summary><b>bug</b> — 55</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3709,7 +3709,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-17 | issued | <a href="active/prior_vectorized_ignores_ep_cavity.md">PriorVectorized ignores the EP cavity, so Nautilus factor searches…</a> |
 | 2026-12-17 | issued | <a href="active/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> |
 | 2026-12-17 | issued | <a href="active/data_reduction_p7_2_f814w_write_up.md">Data reduction phase 7, slice 2: the ACS F814W research write-up</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> |
+| 2026-12-17 | issued | <a href="active/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> |
 | 2026-12-16 | filed | <a href="draft/bug/pyautoheart/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
@@ -3852,7 +3852,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-59 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3883,7 +3883,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
 - `draft/bug/autogalaxy/aggregator_reload_drops_sparse_operator.md — unknown theme keyword(s): sparse-operator, aggregator`
-- `draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
