@@ -254,3 +254,16 @@
   - PyAutoFit: feature/ep-output-identity
   - autofit_workspace_test: feature/ep-output-identity
 - tier: supervised — merge mode: human /prm
+
+## elliptical-power-law-multipoles
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/878
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5); session ID unavailable
+- status: library-dev
+- note: naming follow-up to the merged task, before its first release: amplitude a_m becomes k_m, "Galerkin" becomes "weighted Fourier series" (human approved 2026-12-17). Record: complete/2026/12/elliptical-power-law-multipoles.md
+- tier: supervised — merge mode: human /prm (merge on green approved in chat 2026-12-17)
+- worktree: ~/Code/PyAutoLabs-wt/elliptical-power-law-multipoles
+- repos:
+  - PyAutoGalaxy: feature/elliptical-power-law-multipoles-naming
+  - autolens_workspace: feature/elliptical-power-law-multipoles-naming
+  - autolens_workspace_test: feature/elliptical-power-law-multipoles-naming
