@@ -229,7 +229,8 @@
 ## ep-log-evidence
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
 - prompt: active/ep_log_evidence_three_or_more_sites.md
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865 (stacked on PyAutoFit#1862; merge after it)
 - worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence
 - coordination: stacked on prior-vectorized-ep-cavity (PyAutoFit#1862), same human and session
 - repos:
