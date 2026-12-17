@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 21 |
@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_12 queued · 1 question_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -115,15 +115,15 @@ _LIVE · 0 in progress_
 11. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 12. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (1 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (1 open, 0 deferred, 2 rulings — [`questions.md`](questions.md))
 
 - Q61 — see the question on the issue (https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835, today)
+- Q62 — `stars_gnfw_lens_model_in_the_mass` cannot start: repo autolens_workspace is claimed by `hst-lensing-scripts` in active.md with no coordination line naming it. (ruling claimed, today)
+- Q63 — `stars_gnfw_lens_model_in_the_mass` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, today)
 
-**Shift** (2026-12-17-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 4 running, 4 finished, 1 dropped, 2 refusal reasons · tokens unknown of 10000000 (2388882 measured) (close-outs 124992; cache-read 30278605; 1 session(s) unmeasured) · review-at 2026-12-17T21:33:00Z (as of 2026-12-17T21:21:59Z) · [shift issue #638](https://github.com/PyAutoLabs/PyAutoMind/issues/638#issuecomment-7820086113)
-
-_(nothing to review yet)_
+_(last shift 2026-12-17-pm — closed, nothing to review · [shift issue #638](https://github.com/PyAutoLabs/PyAutoMind/issues/638))_
 
 ## Start here
 
