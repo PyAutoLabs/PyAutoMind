@@ -115,15 +115,9 @@ _12 queued · 0 questions_
 11. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 12. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 
-**Questions** (0 open, 0 deferred, 7 rulings — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
-- Q54 — `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray is claimed by `interferometer-dirty-map-noise` in active.md with no coordination line naming it. (ruling claimed, 5 days)
-- Q55 — `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it. (ruling claimed, 5 days)
-- Q56 — `joint_inversion_epic` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 5 days)
-- Q57 — `joint_inversion_epic` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 5 days)
-- Q58 — `results_library_p6_project_results_website` cannot start: repo PyAutoFit is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it. (ruling claimed, 5 days)
-- Q59 — `results_library_p6_project_results_website` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, 5 days)
-- Q60 — `results_library_p6_project_results_website` is Autonomy: human-required, so a shift worker would park at ship. (ruling human-required, 5 days)
+_(no open questions)_
 
 **Shift**
 
