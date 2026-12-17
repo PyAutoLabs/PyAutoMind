@@ -200,7 +200,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1872
 - issued: 2026-12-17
 - session: Claude Code desktop (WSL), started from ~/Science; plan approved in chat
-- status: library-dev
+- status: shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1873
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/123
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1873
 - prompt: active/ep_accepts_maximum_likelihood_searches.md
 - worktree: ~/Code/PyAutoLabs-wt/ep-refuse-point-searches
 - repos:
