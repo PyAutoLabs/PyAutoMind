@@ -1816,7 +1816,7 @@ Use the start-dev skill. active/cse_unrolled_loop_slow_jax_compile.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p7_2_f814w_write_up.md">Data reduction phase 7, slice 2: the ACS F814W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/31">issue #31</a> — issued 2026-12-17 — workspace-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p7_2_f814w_write_up.md">Data reduction phase 7, slice 2: the ACS F814W research write-up</a> — <a href="https://github.com/PyAutoLabs/autoreduce_workspace/issues/31">issue #31</a> — issued 2026-12-17 — PR open, awaiting human /prm — PRs: <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/32">autoreduce_workspace#32</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p7_2_f814w_write_up.md
