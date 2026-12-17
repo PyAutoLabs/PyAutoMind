@@ -1832,7 +1832,7 @@ Use the start-dev skill. active/ep_scaling_community_48.md
 
 </details>
 
-<details><summary>📋 <a href="active/f814w_exposures_stars_in_research.md">F814W exposures: stars bar to "in research"</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/151">issue #151</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/f814w_exposures_stars_in_research.md">F814W exposures: stars bar to "in research"</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/151">issue #151</a> — issued 2026-12-17 — PRs open, awaiting human /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/152">PyAutoReduce#152</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/33">autoreduce_workspace#33</a></summary>
 
 ```
 Use the start-dev skill. active/f814w_exposures_stars_in_research.md
