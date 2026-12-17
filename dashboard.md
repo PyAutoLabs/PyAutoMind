@@ -1869,7 +1869,7 @@ Use the start-dev skill. active/nautilus_ring_latent_placement.md
 
 </details>
 
-<details><summary>📋 <a href="active/nightly_release_external_timer.md">Start the nightly release at 02:00 UTC with an external timer</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/860">issue #860</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/nightly_release_external_timer.md">Start the nightly release at 02:00 UTC with an external timer</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/860">issue #860</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/861">PyAutoBrain#861</a>, <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/355">PyAutoHands#355</a></summary>
 
 ```
 Use the start-dev skill. active/nightly_release_external_timer.md
