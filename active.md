@@ -215,7 +215,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1874
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (7794392f-bc84-4baa-8e79-50c184567d88)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1875
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/124
+- next: merge both together, library first (either alone fails the nightly Emcee/Zeus/NUTS conformance scripts)
 - worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence-without-factor-evidence
 - prompt: active/ep_log_evidence_without_factor_evidence.md
 - repos:
@@ -247,3 +250,13 @@
 - note: no repo claim, branch or worktree. The flagged npz is packaged runtime data (tables.py loads it; package-data ships it), so the prompt action would break CertifiedPointSolver. Proposed: fix the detector in PyAutoBrain instead.
 - next: on "A", claim PyAutoBrain and follow the issue plan (_hygiene_artifacts.py skips declared package data, with a test); PR for /prm
 - tier: judge — merge mode: human /prm
+
+## aggregator-reload-sparse-operator
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/886
+- issued: 2026-12-17
+- session: shift worker 2026-12-17-pm (cc755b0c-5120-4af1-8e57-d393ce68d439)
+- status: library-dev
+- prompt: active/aggregator_reload_drops_sparse_operator.md
+- worktree: ~/Code/PyAutoLabs-wt/aggregator-reload-sparse-operator
+- repos:
+  - PyAutoGalaxy: feature/aggregator-reload-sparse-operator
