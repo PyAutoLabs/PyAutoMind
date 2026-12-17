@@ -250,3 +250,15 @@
 - worktree: ~/Code/PyAutoLabs-wt/los-shear-weak-lensing
 - repos:
   - PyAutoLens: feature/los-shear-weak-lensing
+
+## top-level-map
+- issue: https://github.com/PyAutoLabs/autoreduce_workspace/issues/34
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/top-level-map
+- prompt: active/data_reduction_p7_3_top_level_map.md
+- repos:
+  - autoreduce_workspace: feature/top-level-map
+  - PyAutoReduce: feature/top-level-map
+- tier: judge — merge mode: human /prm
