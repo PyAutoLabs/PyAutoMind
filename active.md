@@ -189,10 +189,11 @@
 - worktree: ~/Code/PyAutoLabs-wt/hst-lensing-scripts
 - prompt: active/data_reduction_p7_4_lensing_scripts.md
 - repos:
+  - autolens_workspace: feature/hst-lensing-scripts
   - autoreduce_workspace: feature/hst-lensing-scripts
   - PyAutoReduce: feature/hst-lensing-scripts
 - coordination: shares autolens_workspace with elliptical-power-law-multipoles (human 2026-12-17); overlap is the generated workspace_index.json and llms-full.txt only
-- notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 (the human asked for the task to stop holding up a shift; no work had started in either). The branches and worktrees stay. Run the claim guard and add each repo back to `repos:` before editing it.
+- notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 for a shift. autolens_workspace was claimed again the same day (guard clear, branch at origin/main) to write the two scripts. autogalaxy_workspace is held by sky-orientation-config-ref; only a link goes there, after that task.
 - tier: judge — merge mode: human /prm
 
 ## nightly-release-timer
