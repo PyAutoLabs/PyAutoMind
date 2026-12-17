@@ -225,3 +225,15 @@
 - repos:
   - PyAutoGalaxy: feature/physical-units-profiles
   - PyAutoLens: feature/physical-units-profiles
+
+## ep-conformance-suite
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868
+- issued: 2026-12-17
+- session: Claude Code desktop (WSL), side session started from ~/Science; session ID unavailable
+- status: library-dev
+- prompt: active/ep_conformance_suite.md
+- worktree: ~/Code/PyAutoLabs-wt/ep-conformance-suite
+- repos:
+  - PyAutoFit: feature/ep-conformance-suite
+  - autofit_workspace_test: feature/ep-conformance-suite
+- tier: supervised — merge mode: human /prm
