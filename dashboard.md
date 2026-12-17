@@ -1887,7 +1887,7 @@ Use the start-dev skill. active/maint_artifacts_pyautolens_autolens_point_solver
 
 </details>
 
-<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/fit/test_fit_caching.py</code> (PyAutoLens; sl</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/940">issue #940</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/fit/test_fit_caching.py</code> (PyAutoLens; sl</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/940">issue #940</a> — issued 2026-12-17 — library-shipped, awaiting-merge (judge, decision-taken: in-process split dropped; human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/941">PyAutoLens#941</a></summary>
 
 ```
 Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md

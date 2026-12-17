@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-17T22:08:39Z",
+  "updated": "2026-12-17T22:14:23Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,6 +70,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Maintenance: [over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens; sl \u2014 library-shipped, awaiting-merge (judge, decision-taken: in-process split dropped; human /prm)",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/941",
+      "prompt": "Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md"
+    },
+    {
+      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Unblock table in the digest, and rulings answered on an issue\u2026 (witness-exists)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md",
       "prompt": "`draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2062; added by 6555b8b 2026-12-16 Merge pull request #859 from PyAutoLabs/feature/codex-shift-crash-reporting (Filed 2026-12-10)\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-17 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md \u2014 2026-12-17 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1869 \u2014 ep-conformance-suite",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1869",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1865 \u2014 ep-log-evidence",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1865",
       "prompt": null
     }
   ]
