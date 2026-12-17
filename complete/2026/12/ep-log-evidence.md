@@ -1,3 +1,24 @@
+# EP log evidence is right with three or more messages and damped updates
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1865
+
+`EPMeanField.log_evidence` was wrong wherever three or more messages met at a variable (any parameter shared by
+two or more datasets) and wherever updates were damped. Each update now stores the log scale of the message it
+keeps, and the evidence sums those scales and the per-variable terms.
+
+- **Witness held:** 2, 3 and 4 Gaussian sites match the exact evidence after one sweep, and damped (delta 0.5) at
+  convergence. A two-dataset toy with a shared UniformPrior and real Nautilus searches gives -7.647 and -7.649 at
+  1000 live points, exact -7.653; at 150 live points it is 0.04 to 0.15 low.
+- **Behaviour change:** `log_norm` on a factor's stored mean field, and `EPMeanField.factor_evidence`, hold the
+  message's log scale, not the evidence of the factor's fit. Evidences from earlier EP runs are not comparable.
+- **Not covered:** plate-subset EP drops `log_norm` when it rebuilds the full message; searches with no evidence
+  estimate (MCMC, maximum likelihood) still contribute 0.
+
+## Original prompt
+
 # EP log evidence is wrong when three or more messages meet at a variable, or updates are damped
 
 Type: bug

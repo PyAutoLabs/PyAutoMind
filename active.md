@@ -226,15 +226,6 @@
 - repos:
   - autolens_workspace: feature/mass-sheet-frame-example
 
-## ep-log-evidence
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
-- prompt: active/ep_log_evidence_three_or_more_sites.md
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865 (based on main; PyAutoFit#1862 and #1863 merged 2026-12-17)
-- worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence
-- repos:
-  - PyAutoFit: feature/ep-log-evidence
-
 ## cse-loop-jax-compile
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
 - issued: 2026-12-17
