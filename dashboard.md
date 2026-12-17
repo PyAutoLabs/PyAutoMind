@@ -3916,6 +3916,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#874](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874) — `complete/2026/12/cse-loop-jax-compile.md`
 - [PyAutoGalaxy#868](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868) — `complete/2026/12/deflections-memo-numpy-grid.md`
 - [PyAutoGalaxy#880](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/880) — `complete/2026/12/elliptical-power-law-multipoles.md`
+- [PyAutoGalaxy#884](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/884) — `complete/2026/12/elliptical-power-law-multipoles.md`
 - [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `complete/2026/12/gnfw-m200-inner-slope.md`
 - [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `complete/2026/12/lens-calc-jacobian-rotation.md`
 - [PyAutoGalaxy#875](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875) — `complete/2026/12/los-shear-multi-plane.md`
