@@ -217,7 +217,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/750
 - issued: 2026-12-16
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: awaiting-merge — https://github.com/PyAutoLabs/autolens_workspace/pull/751 (human /prm)
+- status: awaiting-merge (human /prm)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/751
 - note: upstream M200 fix merged 2026-12-16 (PyAutoGalaxy#867)
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md
 - tier: supervised — merge mode: human /prm
@@ -258,3 +259,14 @@
 - repos:
   - autoreduce_workspace: feature/f814w-write-up
 - tier: judge — merge mode: human /prm
+
+## cse-loop-jax-compile
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: library-dev
+- prompt: active/cse_unrolled_loop_slow_jax_compile.md
+- tier: supervised — merge mode: human /prm
+- worktree: ~/Code/PyAutoLabs-wt/cse-loop-jax-compile
+- repos:
+  - PyAutoGalaxy: feature/cse-loop-jax-compile
