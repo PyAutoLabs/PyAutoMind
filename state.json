@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T14:51:15Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-17T15:06:14Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -58,12 +58,6 @@
     },
     {
       "severity": "yellow",
-      "text": "EP starts priors tied across paths far too wide, so the first\u2026 \u2014 library-shipped, awaiting merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1867",
-      "prompt": "Use the start-dev skill. active/ep_tied_prior_count.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
@@ -114,6 +108,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1865 \u2014 ep-log-evidence",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1865",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1867 \u2014 ep-tied-prior-count",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1867",
       "prompt": null
     },
     {
