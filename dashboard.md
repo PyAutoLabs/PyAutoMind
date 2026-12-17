@@ -13,7 +13,7 @@
 | [Epics](#epics) | 30 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1711,7 +1711,15 @@ Use the start-dev skill. draft/feature/autofit/certified_solver_batched_guard_c2
 </details>
 
 <details>
-<summary><b>effective-los-shear</b> — 1 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+<summary><b>effective-los-shear</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
+
+<details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_bent_light_path.md">Predict line-of-sight shears along the bent light path, and document…</a> — autolens · medium · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/effective_los_shear_bent_light_path.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/feature/autolens/effective_los_shear_weak_lensing_minimal_frame.md">Weak lensing is wrong by a constant shear for the minimal line-of-sight…</a> — autolens · medium · supervised · medium</summary>
 
@@ -1801,7 +1809,7 @@ Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
 
 </details>
 
-<details><summary>📋 <a href="active/effective_los_shear_s3_matched_mocks_and_migration.md">Matched mocks, a fit and the migration recipe</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/394">issue #394</a> — issued 2026-12-17 — workspace-dev</summary>
+<details><summary>📋 <a href="active/effective_los_shear_s3_matched_mocks_and_migration.md">Matched mocks, a fit and the migration recipe</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/394">issue #394</a> — issued 2026-12-17 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/395">autolens_workspace_test#395</a></summary>
 
 ```
 Use the start-dev skill. active/effective_los_shear_s3_matched_mocks_and_migration.md
@@ -2052,7 +2060,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 252 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 252 · local-dev 32 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
