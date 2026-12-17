@@ -13,7 +13,7 @@
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 329 |
+| [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -758,7 +758,7 @@ Use the start-dev skill. draft/research/autolens_profiling/cluster_point_solver_
 </details>
 
 <details>
-<summary><b>Expectation propagation (EP) campaign</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Expectation propagation (EP) campaign</b> — 4 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Expectation propagation (EP) campaign</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoInsight/blob/main/tasks/ep_campaign.md</code></summary>
 
@@ -780,6 +780,22 @@ Use the start-dev skill. draft/feature/autofit/ep_lbfgs_jax.md
 
 ```
 Use the start-dev skill. draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/ep_moments_truncation_limit_outer_variables.md">EP moments projection: a distant truncation limit makes a variable an outer…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_moments_truncation_limit_outer_variables.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or LogUniform…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/ep_moments_uniform_scale_outer_window.md
 ```
 
 </details>
@@ -1799,7 +1815,7 @@ Use the start-dev skill. active/ep_log_evidence_without_factor_evidence.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_moments_inner_transform_jacobian.md">Laplace moments leaves out the prior transform's Jacobian for inner variables</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1876">issue #1876</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/ep_moments_inner_transform_jacobian.md">Laplace moments leaves out the prior transform's Jacobian for inner variables</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1876">issue #1876</a> — issued 2026-12-17 — library-shipped, awaiting-merge (judge: human /prm; PyAutoFit first, then autofit_workspace_test) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1877">PyAutoFit#1877</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/125">autofit_workspace_test#125</a></summary>
 
 ```
 Use the start-dev skill. active/ep_moments_inner_transform_jacobian.md
@@ -2018,7 +2034,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 250 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 252 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-17T21:36:26Z",
+  "updated": "2026-12-17T21:42:23Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "EP reports a log evidence when its searches estimate none \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1875",
       "prompt": "Use the start-dev skill. active/ep_log_evidence_without_factor_evidence.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Laplace moments leaves out the prior transform's Jacobian for inner variables \u2014 library-shipped, awaiting-merge (judge: human /prm; PyAutoFit first, then autofit_workspace_test)",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1877",
+      "prompt": "Use the start-dev skill. active/ep_moments_inner_transform_jacobian.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1873 \u2014 ep-refuse-point-searches",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1873",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1867 \u2014 ep-tied-prior-count",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1867",
       "prompt": null
     }
   ]
