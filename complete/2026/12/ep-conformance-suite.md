@@ -1,3 +1,41 @@
+## ep-conformance-suite
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868 (closed)
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1869 — MERGED 72f26789cf via human /prm
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/121 — MERGED 0a7d6e9299 via human /prm
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1869
+
+### What shipped
+
+- `test_autofit/graphical/functionality/test_ep_conformance.py`: every registered search is shown to sample the cavity for all five prior families, and EP is checked against a posterior and evidence known by quadrature. A search or prior class with no entry fails a test.
+- `scripts/graphical/ep_conformance/` in autofit_workspace_test: the same problem with real searches, run nightly (12 minutes in total, slowest script 112 s on a quiet laptop). `--full` runs the whole matrix.
+- The pass / evidence / unsupported table is on the issue.
+
+### Result
+
+- Posterior right for all eight sampling searches and Laplace, in every family run.
+- Failing causes, filed and not fixed: `ep_accepts_maximum_likelihood_searches`, `ep_log_evidence_without_factor_evidence`, `ep_moments_inner_transform_jacobian`. Each has a strict xfail or a `KNOWN_FAILURES` entry that the fix must remove.
+- Found on the way: `ep_restores_another_models_results`.
+
+### Human rulings (2026-12-17)
+
+- Maximum-likelihood searches are unsupported in EP and must raise.
+- If any factor search gives no evidence, EP must not report a total as if it were one.
+
+### Traps
+
+- EP runs that share an output folder return each other's results. The scripts give every cell its own temporary folder.
+- SMC's default 256 particles are too few for the tolerances: the mean of three factors scatters by a quarter of a width. The suite uses 2000. Raise a search's budget; do not loosen a tolerance.
+- `factor_step` catches `ValueError` and `RuntimeError`, so a refusal must be `af.exc.SearchException` or be raised when the optimiser is built.
+
+### Seen, not filed
+
+- Laplace `mode` with a truncated shared prior and a U(0, 20) unshared prior never updates one factor; EP warns and returns the result.
+- `nautilus_refuses_one_parameter_prior_factors_in_ep` looks fixed by PyAutoFit#1862: with Nautilus as the default search, all three prior factors update. Left open for the human.
+
+## Original prompt
+
 # EP conformance suite over every prior family and every factor search
 
 Type: feature

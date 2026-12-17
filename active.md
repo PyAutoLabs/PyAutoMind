@@ -253,21 +253,6 @@
   - autolens_workspace_test: feature/elliptical-power-law-multipoles
 - coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17); shares autolens_workspace with hst-lensing-scripts (human 2026-12-17)
 
-## ep-conformance-suite
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868
-- issued: 2026-12-17
-- session: Claude Code desktop (WSL), side session started from ~/Science; session ID unavailable
-- status: shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1869
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/121
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1869
-- prompt: active/ep_conformance_suite.md
-- worktree: ~/Code/PyAutoLabs-wt/ep-conformance-suite
-- repos:
-  - PyAutoFit: feature/ep-conformance-suite
-  - autofit_workspace_test: feature/ep-conformance-suite
-- tier: supervised — merge mode: human /prm
-
 ## hst-lensing-scripts
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753
 - issued: 2026-12-17
