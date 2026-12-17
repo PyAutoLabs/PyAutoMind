@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-17T14:49:10Z",
+  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
+  "updated": "2026-12-17T14:51:15Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Weak lensing is wrong by a constant shear for the minimal line-of-sight\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/935",
       "prompt": "Use the start-dev skill. active/effective_los_shear_weak_lensing_minimal_frame.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "EP starts priors tied across paths far too wide, so the first\u2026 \u2014 library-shipped, awaiting merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1867",
+      "prompt": "Use the start-dev skill. active/ep_tied_prior_count.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#875 \u2014 Predict line-of-sight shears along the bent light path, and document\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875",
       "prompt": null
     }
   ]
