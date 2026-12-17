@@ -230,7 +230,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/873
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874
 - prompt: active/cse_unrolled_loop_slow_jax_compile.md
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/cse-loop-jax-compile
