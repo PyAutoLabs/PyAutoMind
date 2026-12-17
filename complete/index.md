@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2731 records across 12 buckets.
+2732 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -184,6 +184,7 @@ markers; everything below GENERATED is rebuilt.
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [f160w-exposure-stars](2026/12/f160w-exposure-stars.md)
 - [f160w-write-up](2026/12/f160w-write-up.md)
+- [f814w-exposures-stars](2026/12/f814w-exposures-stars.md)
 - [f814w-write-up](2026/12/f814w-write-up.md)
 - [factor-graph-fallback](2026/12/factor-graph-fallback.md)
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)

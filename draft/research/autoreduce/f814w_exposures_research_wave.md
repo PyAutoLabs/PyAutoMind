@@ -20,7 +20,8 @@ act as a good example of us using the system we build in this task".
 
 **Since 2026-12-17** (`complete/2026/12/f814w-write-up.md`): the star test on the three lenses is done. Bright stars: 0.83% of peak on
 the exposures, 2.68% on the mosaic, 0.96% on the mosaic with the PSF drizzled at each star. T7 made its PSF at each star, which is why
-it favoured drizzling. Left for this wave: the lens-core comparison, and the human's ruling on the maturity row.
+it favoured drizzling. Left for this wave: the lens-core comparison, and any change to the maturity
+row, which the human ruled "in research" on stars (2026-12-17).
 
 Phase 7 writes F814W up as "mosaic validated on stars to the level stated; exposures untested". This
 task is the separate research wave that tests the exposures, and it is meant as the worked example
