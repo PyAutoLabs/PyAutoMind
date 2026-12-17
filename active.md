@@ -192,6 +192,7 @@
 - workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/36 (F814W), https://github.com/PyAutoLabs/autoreduce_workspace/pull/37 (F160W, stacked on 36)
 - library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/154 (F814W maturity text, pending-release)
 - merge order: autolens 755 -> autoreduce 36 -> autolens 756 -> autoreduce 37; PyAutoReduce 154 any time
+- merged 2026-12-17: autolens_workspace#755, autoreduce_workspace#36, PyAutoReduce#154 (human). Open: autolens_workspace#756, autoreduce_workspace#37. Branch feature/hst-lensing-scripts kept: the F160W branches start from it.
 - results: J1430 F814W mosaic 1.464 (1.460-1.470), A100 16 min; F160W 4 exposures 1.453 (1.449-1.456), cores 0.4-0.7% of peak vs 1.4% mosaic, A100 48 min. RAL runs in /mnt/ral/jnightin/scratch/hst_lensing_scripts_2026-12-17 (jobs 422700, 422703, 422710)
 - finding: reduce_hst_f160w exposure fits (1.54) used positions mirrored N-S (core_fits.py passes north-up-frame positions to exposure frames); the project is not changed, its notes and core_fits.py still need correcting
 - repos:
