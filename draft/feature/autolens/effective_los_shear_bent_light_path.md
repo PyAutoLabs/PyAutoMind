@@ -1,0 +1,32 @@
+# Predict line-of-sight shears along the bent light path, and document what a fit measures
+
+Type: feature
+Target: PyAutoLens
+Repos:
+- PyAutoLens
+- PyAutoGalaxy
+Difficulty: medium
+Autonomy: supervised
+Priority: medium
+Status: draft
+Consequence: judge
+Epic: effective-los-shear
+Witness: for the multi-plane mocks of `scripts/imaging/line_of_sight_shear.py` in autolens_workspace_test, the prediction along the bent path agrees with the exact line-of-sight shear better than the first-order prediction does, by a factor recorded in the PR; predictions on the straight path are unchanged.
+Lane: local-dev
+Filed: 2026-12-17
+
+Follow-up to the three slices of `draft/feature/autolens/effective_los_shear.md`, named in the plan of autolens_workspace_test#394 which the human approved on 2026-12-17.
+
+## Evidence
+
+A fit to an image measures the reduced shear gamma / (1 - kappa) of A_od^T inv(A_ds) A_os, with the matrices taken along the bent light path. It agrees with that exact value to 4e-5. `LineOfSightPrediction` evaluates every perturber at one `position`, on the straight path. Its error is of second order but can exceed the fit errors: about 0.002 for a shear of 0.029, against errors of 0.0002 to 0.0003. It does not shrink when the perturbers are further away, so it is not flexion.
+
+## Work
+
+1. **Bent path.** Let the prediction evaluate each perturber where the central ray crosses its plane. The Science project `galaxy_sightlines` does this with `recentred` in `raytrace/render.py`. Decide in the plan whether this is an option or a new default, and whether the products of matrices are included too.
+2. **Document reduced shear** in `LineOfSightPrediction` and the line-of-sight fields: the prediction is unreduced, a fit gives the reduced shear, and `convergences_from` gives the kappa which relates them.
+3. **`MassSheetFrame` docs (PyAutoGalaxy).** They say the physical shear is lambda0 times that of the frame. With a foreground shear the relation is gamma = [lambda0 gamma'_los + 2 (1 - lambda0) gamma_od] / [1 + (1 - lambda0) |gamma_od|^2]. It is derived and tested in the script above. Leaving out the second term gave an error of 0.015 there.
+
+## Seam
+
+Starts after autolens_workspace_test#394 has merged. Independent of `effective_los_shear_weak_lensing_minimal_frame.md`.
