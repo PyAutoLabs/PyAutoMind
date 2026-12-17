@@ -250,18 +250,6 @@
 - repos:
   - PyAutoGalaxy: feature/chameleon-clamp-gnfw-potential
 
-## frames-manifest-pixel-scales
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/149
-- issued: 2026-12-17
-- session: Claude Code desktop (Opus 5.5), plan approved in chat
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/150
-- worktree: ~/Code/PyAutoLabs-wt/frames-manifest-pixel-scales
-- prompt: active/frames_manifest_pixel_scales.md
-- repos:
-  - PyAutoReduce: feature/frames-manifest-pixel-scales
-- tier: judge — merge mode: human /prm
-
 ## los-shear-matched-mocks
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/394
 - issued: 2026-12-17

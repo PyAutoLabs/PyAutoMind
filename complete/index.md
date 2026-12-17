@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2721 records across 12 buckets.
+2722 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -189,6 +189,7 @@ markers; everything below GENERATED is rebuilt.
 - [frame-epsf-route-weak](2026/12/frame-epsf-route-weak.md)
 - [frame-registration-residuals](2026/12/frame-registration-residuals.md)
 - [frames-manifest-jacobian](2026/12/frames-manifest-jacobian.md)
+- [frames-manifest-pixel-scales](2026/12/frames-manifest-pixel-scales.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [group-los-halos](2026/12/group-los-halos.md)

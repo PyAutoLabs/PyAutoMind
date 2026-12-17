@@ -1,3 +1,24 @@
+# frames-manifest-pixel-scales
+
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/149
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/150
+
+Each entry of `frames/manifest.json` (now version 6) carries `pixel_scales_arcsec` ([y, x]) and
+`pixel_axes_angle_deg`, both derived from `registration.jacobian_arcsec_per_px` and null for Keck.
+`native_scale` is labelled nominal and not for loading a dataset.
+
+Largest position error within 2.5" of the lens, one scale against a scale per axis: WFC3/IR 0.14" and
+0.007"; ACS/WFC 0.17" and 0.12" (the skew remains, so ACS needs the full Jacobian). The table for every
+instrument is in `docs/design/fits_contract.md`. The NIRCam and NIRC2 numbers come from published
+geometry, not a real exposure.
+
+`docs/design/wfc3.md` now marks the July finding of 230 zero-weight pixels as not reproduced.
+
+Follow-up: the workspace scripts that load exposures, in `autoreduce_workspace`.
+
+## Original prompt
+
 # PyAutoReduce: per-exposure (y, x) pixel scales in the frames manifest
 
 Type: feature
