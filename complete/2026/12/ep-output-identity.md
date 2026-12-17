@@ -1,3 +1,29 @@
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1870 (closed)
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1871 — MERGED 2b68c81a1c on the human's word
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/122 — MERGED 4120698b69 (first, per the approved plan)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1871
+
+### What shipped
+
+- `ep_identity_from` (`expectation_propagation/identity.py`): an EP run's folder is named after each factor's model, which priors are shared, each factor's optimiser, the updater and whether prior factors are included. The same holds without `paths`, where every run used to share one folder.
+- `max_steps` and the stopping tolerances are left out, so a run can be extended.
+- `NonLinearSearch.check_completed_fit`: the first time EP reloads a factor's finished search, its best likelihood is recomputed, and a change raises `SearchException`. One likelihood per factor; switch `check_likelihood_function`.
+- Analysis tags reach the EP folder.
+
+### Traps
+
+- Existing EP output is not reloaded, because every folder name changed.
+- A custom updater with settings must override `ApproxUpdater.identity_from`, or its settings do not enter the name.
+- The graph orders prior factors by prior id, which varies between runs of one script. The identity numbers priors by first appearance instead.
+
+### Not done
+
+- A completed fit outside EP is still reloaded without a data check.
+- `test_script_mode_spawns_viewer_subprocess` fails when run alone, on `main` too: it patches `subprocess.Popen`, which breaks IPython's first import.
+
+## Original prompt
+
 # EP returns another model's results from a shared output folder
 
 Type: bug
