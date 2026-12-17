@@ -744,3 +744,4 @@ project. Both wait on the human.
 - 2026-12-17: HUMAN ruled F814W exposures "in research" on stars (PyAutoReduce#152, autoreduce_workspace#33); lensing stays unresearched.
 - 2026-12-17: PHASE 7 SLICE 3 STARTED (34 on autoreduce_workspace): the top-level map.
 - 2026-12-17: PHASE 7 SLICE 3 DONE (autoreduce_workspace#35, PyAutoReduce#153): the top-level map. The output guides pass on a fresh ACS reduction. Open: phase 9 changes the map's install lines when PyPI is live. Next: slice 4, the lensing scripts.
+- 2026-12-17: PHASE 7 SLICE 4 STARTED (autolens_workspace#753): lensing scripts on J1430, F814W first, then F160W. The human approved sharing autolens_workspace with elliptical-power-law-multipoles.

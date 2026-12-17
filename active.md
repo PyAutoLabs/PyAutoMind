@@ -251,7 +251,7 @@
   - PyAutoLens: feature/elliptical-power-law-multipoles
   - autolens_workspace: feature/elliptical-power-law-multipoles
   - autolens_workspace_test: feature/elliptical-power-law-multipoles
-- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17)
+- coordination: shares PyAutoGalaxy and PyAutoLens with physical-units-profiles (human 2026-12-17); shares autolens_workspace with hst-lensing-scripts (human 2026-12-17)
 
 ## ep-conformance-suite
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1868
@@ -267,3 +267,18 @@
   - PyAutoFit: feature/ep-conformance-suite
   - autofit_workspace_test: feature/ep-conformance-suite
 - tier: supervised — merge mode: human /prm
+
+## hst-lensing-scripts
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/753
+- issued: 2026-12-17
+- session: Claude Code desktop (Opus 5.5), plan approved in chat
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/hst-lensing-scripts
+- prompt: active/data_reduction_p7_4_lensing_scripts.md
+- repos:
+  - autolens_workspace: feature/hst-lensing-scripts
+  - autogalaxy_workspace: feature/hst-lensing-scripts
+  - autoreduce_workspace: feature/hst-lensing-scripts
+  - PyAutoReduce: feature/hst-lensing-scripts
+- coordination: shares autolens_workspace with elliptical-power-law-multipoles (human 2026-12-17); overlap is the generated workspace_index.json and llms-full.txt only
+- tier: judge — merge mode: human /prm
