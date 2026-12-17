@@ -1819,7 +1819,7 @@ Use the start-dev skill. active/elliptical_power_law_multipoles.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_conformance_suite.md">EP conformance suite over every prior family and every factor search</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1868">issue #1868</a> — issued 2026-12-17 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1869">PyAutoFit#1869</a> — ⏳ pending release: PyAutoFit</summary>
+<details><summary>📋 <a href="active/ep_conformance_suite.md">EP conformance suite over every prior family and every factor search</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1868">issue #1868</a> — issued 2026-12-17 — shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1869">PyAutoFit#1869</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/121">autofit_workspace_test#121</a> — ⏳ pending release: PyAutoFit</summary>
 
 ```
 Use the start-dev skill. active/ep_conformance_suite.md

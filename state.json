@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-17T16:51:25Z",
+  "updated": "2026-12-17T17:04:54Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "severity": "yellow",
-      "text": "EP conformance suite over every prior family and every factor search \u2014 library-shipped, workspace-pending",
+      "text": "EP conformance suite over every prior family and every factor search \u2014 shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1869",
       "prompt": "Use the start-dev skill. active/ep_conformance_suite.md"
     },
