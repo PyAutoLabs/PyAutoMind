@@ -2,6 +2,7 @@
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1862, https://github.com/PyAutoLabs/PyAutoFit/pull/1863
 - merged: 2026-12-17, on the human's "merge both PRs"
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1862, PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1863
 
 ### What shipped
 - `PriorVectorized` (Nautilus) maps a prior whose message EP replaced through that message; it used the original limits.
