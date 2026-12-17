@@ -15,6 +15,7 @@ Consequence: judge
 Witness: `test_laplace_evidence[TruncatedGaussianPrior-moments]` in `test_ep_conformance.py` passes with its xfail marker removed, and a unit test with inner U(0, 20), LogUniform and LogGaussian priors matches quadrature to 0.15 in log evidence.
 Review-minutes: 10
 Unattended: ready
+Verified: 2026-12-17 b329f639 (PyAutoFit), d4d7da29 (autofit_workspace_test)
 Lane: any
 Epic: graphical-ep
 Filed: 2026-12-17
