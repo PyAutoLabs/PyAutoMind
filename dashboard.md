@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
@@ -1805,14 +1805,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 ```
 Use the start-dev skill. active/cluster_usability_p5_inference_tiers.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/effective_los_shear_s2_ray_tracing_and_prediction.md">Predict line-of-sight shears from perturbers</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/930">issue #930</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/931">PyAutoLens#931</a> — ⏳ pending release: PyAutoLens</summary>
-
-```
-Use the start-dev skill. active/effective_los_shear_s2_ray_tracing_and_prediction.md
 ```
 
 </details>
@@ -3718,18 +3710,17 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-17 | issued | <a href="active/gnfw_mge_potential_gradient_drifts_for_steep_slopes.md">gNFW MGE potential gradient drifts from the deflections for steep…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_mge_potential_disagrees_with_deflections.md">Sersic potential disagrees with its own deflections at high Sersic…</a> |
 | 2026-12-17 | issued | <a href="active/prior_vectorized_ignores_ep_cavity.md">PriorVectorized ignores the EP cavity, so Nautilus factor searches…</a> |
-| 2026-12-17 | issued | <a href="active/effective_los_shear_s2_ray_tracing_and_prediction.md">Predict line-of-sight shears from perturbers</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-16 | issued | <a href="active/stars_gnfw_lens_model_in_the_mass_s4_workspace_example.md">Workspace example</a> |
 | 2026-12-16 | filed | <a href="draft/bug/pyautoheart/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
 | 2026-12-15 | filed | <a href="draft/feature/autolens/effective_los_shear.md">Effective line-of-sight shear for lens modelling and simulations</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
+| 2026-12-13 | issued | <a href="active/cluster_usability_p5_inference_tiers.md">---</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-13 | issued | <a href="active/cluster_usability_p5_inference_tiers.md">---</a> |
 | 2026-12-13 | filed | <a href="draft/feature/autolens/cluster_usability_certified_solve_flags.md">---</a> |
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
@@ -3739,12 +3730,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
+| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-10 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-09 | issued | <a href="active/source_label_switching_in_multi_galaxy_hard.md">Source label switching in multi_galaxy_hard: two same-redshift MGE…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
@@ -3754,12 +3745,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-03 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/bug/autogalaxy/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
@@ -3769,12 +3760,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
@@ -3784,6 +3775,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
 | 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
+| 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 
 </details>
 
@@ -3953,9 +3945,9 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
-- [PyAutoLens#931](https://github.com/PyAutoLabs/PyAutoLens/pull/931) — `active/effective_los_shear_s2_ray_tracing_and_prediction.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
+- [PyAutoLens#931](https://github.com/PyAutoLabs/PyAutoLens/pull/931) — `complete/2026/12/los-shear-prediction.md`
 - [PyAutoLens#928](https://github.com/PyAutoLabs/PyAutoLens/pull/928) — `complete/2026/12/mass-sheet-frame.md`
 - [PyAutoLens#924](https://github.com/PyAutoLabs/PyAutoLens/pull/924) — `complete/2026/12/north-up-p2b-dataset-frame.md`
 - [PyAutoLens#923](https://github.com/PyAutoLabs/PyAutoLens/pull/923) — `complete/2026/12/north-up-typed-writers.md`
