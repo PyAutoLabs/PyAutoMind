@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2739 records across 12 buckets.
+2740 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -264,6 +264,7 @@ markers; everything below GENERATED is rebuilt.
 - [orchestrator-agent-portability](2026/12/orchestrator-agent-portability.md) — Added explicit Codex support sessions for independent review, close-out, branch updates and attention. Legacy …
 - [orientation-wording-north-up](2026/12/orientation-wording-north-up.md)
 - [pages-deploy-retry](2026/12/pages-deploy-retry.md)
+- [physical-units-profiles](2026/12/physical-units-profiles.md) — slice 3 of stars-gnfw-lens-model-in-the-mass. Halos set by M200 with the concentration as a separate input `c2…
 - [physiology-life-attention-live](2026/12/physiology-life-attention-live.md)
 - [physiology-life-p1](2026/12/physiology-life-p1.md)
 - [physiology-life-p2](2026/12/physiology-life-p2.md)

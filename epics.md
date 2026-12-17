@@ -138,7 +138,7 @@ epic, never picked standalone.
 ## stars-gnfw-lens-model-in-the-mass
 - title: Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
 - ledger: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
-- status: SLICED 2026-11-25 by `batch slice` into 4 children (complete/2026/12/stars-gnfw-building-blocks.md, complete/2026/12/mass-sheet-frame.md, active/stars_gnfw_lens_model_in_the_mass_s3_physical_units_profiles.md, complete/2026/12/mass-sheet-frame-example.md), plus draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md filed 2026-12-16; the parent is unchanged and stays the ledger
+- status: SLICED 2026-11-25 by `batch slice` into 4 children (complete/2026/12/stars-gnfw-building-blocks.md, complete/2026/12/mass-sheet-frame.md, complete/2026/12/physical-units-profiles.md, complete/2026/12/mass-sheet-frame-example.md), plus draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md filed 2026-12-16; the parent is unchanged and stays the ledger
 - notes: phases in order: 1 Building blocks (PyAutoGalaxy) → 2 The mass-sheet frame (PyAutoGalaxy, PyAutoLens) → 3 Physical-units profiles (PyAutoGalaxy) → 4 Workspace example (autolens_workspace) → 5 User-facing migration to the split halo API (workspaces, docs, assistant; needs 3). Slice 1 and the elliptical aperture-mass profiles are in PyAutoGalaxy#856, awaiting merge; decisions of 2026-12-16 in the ledger Phase 1 complete 2026-12-16: complete/2026/12/stars-gnfw-building-blocks.md. Phase 2 complete 2026-12-16: complete/2026/12/mass-sheet-frame.md.
 
 ## adaptive-rectangular-meshes-repeat-the-adapt-ima

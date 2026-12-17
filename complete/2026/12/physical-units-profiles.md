@@ -1,3 +1,21 @@
+## physical-units-profiles
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/876
+- completed: 2026-12-17
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/936
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/936
+- summary: slice 3 of stars-gnfw-lens-model-in-the-mass. Halos set by M200 with the concentration as a separate input `c200` (r200 / scale radius: a number, a prior, `Ludlow16` or `Duffy08`), one class per shape: `NFWM200`, `gNFWM200`, `cNFWM200` and their `Sph` versions, `NFWTruncatedM200Sph`, `KaplinghatCoredNFWM200Sph`, `YangSIDMM200Sph`. `SersicStellarMass` is set by the total stellar mass. `MassSheetFrame.physical_profile_list` gives a fit's profiles in physical units.
+- witness: passed. A Sersic built from a stellar mass integrates to it to 1e-8 and a gNFW (and cored NFW) built from M200 encloses it inside r200 to 1e-6, on NumPy and JAX. The 18 combination classes give bit-identical parameters (162 cases).
+- gotchas: the argument is `c200` because the halo classes have a method called `concentration`; the deflections memo used constructor arguments only, so a halo set by its mass raised when given JAX values outside `jit` (fixed here); the deflections of a Sersic enclose up to 2% more or less than its exact total mass at index 6, because they come from a CSE fit.
+- found: the old cNFWMCR classes enclose more than their `mass_at_200` (https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881, task cnfw-mass-fix).
+- not done: a physical mass-to-light ratio (needs a photometric zero point and band); an aperture-mass halo whose scale radius follows a relation.
+- next: slice 5, moving everything user-facing to this API, after the release.
+
+## Original prompt
+
 # Physical-units profiles
 
 Type: feature
