@@ -210,3 +210,15 @@
   - PyAutoFit: feature/ep-refuse-point-searches
   - autofit_workspace_test: feature/ep-refuse-point-searches
 - tier: supervised — merge mode: human /prm
+
+## nightly-release-timer
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/860
+- issued: 2026-12-17
+- session: Claude Code desktop (WSL), ~/Code/PyAutoLabs release check-in chat (Opus 5.5); plan approved in chat 2026-12-17
+- status: library-dev
+- prompt: active/nightly_release_external_timer.md
+- worktree: ~/Code/PyAutoLabs-wt/nightly-release-timer
+- repos:
+  - PyAutoBrain: feature/nightly-release-timer
+  - PyAutoHands: feature/nightly-release-timer
+- tier: judge, human-required — merge mode: human /prm
