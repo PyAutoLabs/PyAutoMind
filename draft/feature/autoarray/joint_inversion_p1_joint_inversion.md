@@ -107,3 +107,6 @@ Changed:
 - Changes to today's `shared_preloads` behaviour (phase 2b, after the human confirms P1).
 - Padding-and-`scan` across datasets.
 - Workspace scripts and docs.
+
+## Answers from the human
+- Q54 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: interferometer-dirty-map-noise shipped and its PyAutoArray claim is released; phase 1 can start.

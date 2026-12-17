@@ -396,3 +396,8 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-16: phase 1c DONE (PyAutoReduce#135, autoreduce_workspace#24), record `complete/2026/12/frames-manifest-jacobian.md`.
   The linear map is good to 0.02 px (F160W) / 0.08 px (F814W) within 3.5", but 0.22 / 0.51 px at the corners of the default
   cutout, so phase 1b should use it near the lens only.
+
+## Answers from the human
+- Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.
+- Q56 (2026-12-17, ruling unattended, shift 2026-12-12-pm): (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
+- Q57 (2026-12-17, ruling human-required, shift 2026-12-12-pm): (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.

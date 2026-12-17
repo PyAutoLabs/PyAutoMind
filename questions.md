@@ -26,76 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q54. joint_inversion_p1_joint_inversion — `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray i…
-- task: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
-- kind: ruling
-- gate: claimed
-- ask: `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray is claimed by `interferometer-dirty-map-noise` in active.md with no coordination line naming it.
-- options: (a) wait for interferometer-dirty-map-noise to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q55. joint_inversion_epic — `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `c…
-- task: draft/feature/autoarray/joint_inversion_epic.md
-- kind: ruling
-- gate: claimed
-- ask: `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
-- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q56. joint_inversion_epic — `joint_inversion_epic` is Unattended: needs-slicing, so no shift star…
-- task: draft/feature/autoarray/joint_inversion_epic.md
-- kind: ruling
-- gate: unattended
-- ask: `joint_inversion_epic` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q57. joint_inversion_epic — `joint_inversion_epic` is Autonomy: human-required, so a shift worker…
-- task: draft/feature/autoarray/joint_inversion_epic.md
-- kind: ruling
-- gate: human-required
-- ask: `joint_inversion_epic` is Autonomy: human-required, so a shift worker would park at ship.
-- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q58. results_library_p6_project_results_website — `results_library_p6_project_results_website` cannot start: repo PyAut…
-- task: draft/feature/autofit/results_library_p6_project_results_website.md
-- kind: ruling
-- gate: claimed
-- ask: `results_library_p6_project_results_website` cannot start: repo PyAutoFit is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
-- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q59. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Unattended: needs-sli…
-- task: draft/feature/autofit/results_library_p6_project_results_website.md
-- kind: ruling
-- gate: unattended
-- ask: `results_library_p6_project_results_website` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
-### Q60. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Autonomy: human-requi…
-- task: draft/feature/autofit/results_library_p6_project_results_website.md
-- kind: ruling
-- gate: human-required
-- ask: `results_library_p6_project_results_website` is Autonomy: human-required, so a shift worker would park at ship.
-- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-12-12-pm
-- asked: 2026-12-12T17:53Z
-- worker: readiness pass
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -742,6 +672,54 @@ the ruling on the prompt.
 - answered: 2026-12-10T19:44Z by Jammy2211 (chat)
 - answer: (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
 
+### Q54. joint_inversion_p1_joint_inversion — `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray i…
+- task: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
+- kind: ruling
+- gate: claimed
+- ask: `joint_inversion_p1_joint_inversion` cannot start: repo PyAutoArray is claimed by `interferometer-dirty-map-noise` in active.md with no coordination line naming it.
+- options: (a) wait for interferometer-dirty-map-noise to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- answered: 2026-12-17T20:08Z by Jammy2211 (chat)
+- answer: (a) gate cleared: interferometer-dirty-map-noise shipped and its PyAutoArray claim is released; phase 1 can start.
+
+### Q55. joint_inversion_epic — `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `c…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: claimed
+- ask: `joint_inversion_epic` cannot start: repo PyAutoLens is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
+- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- answered: 2026-12-17T20:08Z by Jammy2211 (chat)
+- answer: (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.
+
+### Q56. joint_inversion_epic — `joint_inversion_epic` is Unattended: needs-slicing, so no shift star…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: unattended
+- ask: `joint_inversion_epic` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- answered: 2026-12-17T20:08Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
+
+### Q57. joint_inversion_epic — `joint_inversion_epic` is Autonomy: human-required, so a shift worker…
+- task: draft/feature/autoarray/joint_inversion_epic.md
+- kind: ruling
+- gate: human-required
+- ask: `joint_inversion_epic` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- answered: 2026-12-17T20:08Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
+
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 
 ### Q2. markdown_regeneration_sigma_min — The human answered "do 1" (real regeneration off the laptop) at 18:32…
@@ -753,3 +731,36 @@ the ruling on the prompt.
 - asked: 2026-11-14T20:23Z
 - worker: a8222e1a
 - dropped: 2026-11-16 by Jammy2211 — Lets retire this markdown feature (the human on autolens_workspace#669, 2026-11-16 09:13) (task shelved)
+
+### Q58. results_library_p6_project_results_website — `results_library_p6_project_results_website` cannot start: repo PyAut…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: claimed
+- ask: `results_library_p6_project_results_website` cannot start: repo PyAutoFit is claimed by `cluster-shared-family-tracing` in active.md with no coordination line naming it.
+- options: (a) wait for cluster-shared-family-tracing to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- dropped: 2026-12-17 by Jammy2211 — already shipped: results-library phase 6 slices 6a-6e are complete (6e on 2026-12-10) (task shelved)
+
+### Q59. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Unattended: needs-sli…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: unattended
+- ask: `results_library_p6_project_results_website` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- dropped: 2026-12-17 by Jammy2211 — already shipped: results-library phase 6 slices 6a-6e are complete (6e on 2026-12-10) (task shelved)
+
+### Q60. results_library_p6_project_results_website — `results_library_p6_project_results_website` is Autonomy: human-requi…
+- task: draft/feature/autofit/results_library_p6_project_results_website.md
+- kind: ruling
+- gate: human-required
+- ask: `results_library_p6_project_results_website` is Autonomy: human-required, so a shift worker would park at ship.
+- options: (a) lower it to supervised · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-12-pm
+- asked: 2026-12-12T17:53Z
+- worker: readiness pass
+- dropped: 2026-12-17 by Jammy2211 — already shipped: results-library phase 6 slices 6a-6e are complete (6e on 2026-12-10) (task shelved)
