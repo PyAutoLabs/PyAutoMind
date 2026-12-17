@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 30 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 335 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -132,7 +132,7 @@ _(last shift 2026-12-12-pm — closed, nothing to review · [shift issue #637](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 24
+**Highest priority** (filed as `high`) — showing 12 of 23
 
 <details><summary>📋 <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — autogalaxy · small · supervised · high</summary>
 
@@ -170,14 +170,6 @@ Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_pha
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/ep_log_evidence_three_or_more_sites.md
 ```
 
 </details>
@@ -226,6 +218,14 @@ Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_caus
 
 ```
 Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
 ```
 
 </details>
@@ -1825,6 +1825,14 @@ Use the start-dev skill. active/effective_los_shear_s3_matched_mocks_and_migrati
 
 </details>
 
+<details><summary>📋 <a href="active/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1864">issue #1864</a> — issued 2026-12-17 — library-dev</summary>
+
+```
+Use the start-dev skill. active/ep_log_evidence_three_or_more_sites.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2052,7 +2060,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 32 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 253 · local-dev 32 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2516,7 +2524,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 57</summary>
+<summary><b>bug</b> — 56</summary>
 
 <details><summary>📋 <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> — autogalaxy · small · supervised · high</summary>
 
@@ -2538,14 +2546,6 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/ep_log_evidence_three_or_more_sites.md
 ```
 
 </details>
@@ -3734,7 +3734,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | issued | <a href="active/prior_vectorized_ignores_ep_cavity.md">PriorVectorized ignores the EP cavity, so Nautilus factor searches…</a> |
 | 2026-12-17 | issued | <a href="active/effective_los_shear_s3_matched_mocks_and_migration.md">Matched mocks, a fit and the migration recipe</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autofit/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> |
+| 2026-12-17 | issued | <a href="active/ep_log_evidence_three_or_more_sites.md">EP log evidence is wrong when three or more messages meet…</a> |
 | 2026-12-17 | issued | <a href="active/data_reduction_p7_2_f814w_write_up.md">Data reduction phase 7, slice 2: the ACS F814W research write-up</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/cse_unrolled_loop_slow_jax_compile.md">CSE deflections unroll a loop that takes JAX minutes to compile</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
@@ -3877,7 +3877,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+59 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3905,7 +3905,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md — unknown theme keyword(s): performance, delaunay`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
-- `draft/bug/autofit/ep_log_evidence_three_or_more_sites.md — unknown theme keyword(s): evidence`
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
 - `draft/bug/autogalaxy/aggregator_reload_drops_sparse_operator.md — unknown theme keyword(s): sparse-operator, aggregator`
