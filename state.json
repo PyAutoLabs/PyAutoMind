@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-17T19:09:29Z",
+  "updated": "2026-12-17T19:20:04Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Source label switching in multi_galaxy_hard: two same-redshift MGE sources swap labels between\u2026 \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/80",
       "prompt": "Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Point the old halo classes to the M200 classes, and save relations\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885",
+      "prompt": "Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1857 \u2014 north-up-p2a-fit-identifier",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1857",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1858 \u2014 north-up-p2b-dataset-frame",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1858",
       "prompt": null
     }
   ]

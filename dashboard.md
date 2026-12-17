@@ -1915,7 +1915,7 @@ Use the start-dev skill. active/source_label_switching_in_multi_galaxy_hard.md
 
 </details>
 
-<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md">Point the old halo classes to the M200 classes, and save relations…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/883">issue #883</a> — issued 2026-12-17 — library-dev</summary>
+<details><summary>📋 <a href="active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md">Point the old halo classes to the M200 classes, and save relations…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/883">issue #883</a> — issued 2026-12-17 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885">PyAutoGalaxy#885</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/938">PyAutoLens#938</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md
@@ -3909,6 +3909,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
+- [PyAutoGalaxy#885](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885) — `active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md`
 - [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
 - [PyAutoGalaxy#870](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870) — `complete/2026/12/chameleon-clamp-gnfw-potential.md`
 - [PyAutoGalaxy#882](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882) — `complete/2026/12/cnfw-mass-fix.md`
@@ -3929,6 +3930,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#938](https://github.com/PyAutoLabs/PyAutoLens/pull/938) — `active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md`
 - [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
 - [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
 - [PyAutoLens#937](https://github.com/PyAutoLabs/PyAutoLens/pull/937) — `complete/2026/12/elliptical-power-law-multipoles.md`

@@ -3,7 +3,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/883
 - issued: 2026-12-17
 - session: Claude Code desktop (Opus 5.5); session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/938
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/938
 - prompt: active/stars_gnfw_lens_model_in_the_mass_s5a_library_docs_and_csv.md
 - tier: supervised — merge mode: human /prm
 - worktree: ~/Code/PyAutoLabs-wt/halo-split-api-docs
