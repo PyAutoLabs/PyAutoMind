@@ -280,6 +280,7 @@
 - prompt: active/interferometer_primary_beam_persistence_mirror.md
 - repos:
   - PyAutoLens: feature/interferometer-primary-beam-persistence-mirror
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/945
 
 ## jax-enable-x64-fp32-leg
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
