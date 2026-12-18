@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 26 |
@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_12 queued · 2 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -115,16 +115,16 @@ _LIVE · 0 in progress_
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 12. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
 
-**Questions** (2 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (2 open, 0 deferred, 2 rulings — [`questions.md`](questions.md))
 
 - Q64 — EP moments fix works, but the Witness 1e-6 holds only at n_quadrature&gt;=128 (default 64 gives &lt;=3e-4). Amend the Witness, or raise the default? (https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609, today)
 - Q65 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp32 row has x64 False). Close it, or add a PyAutoFit test pinning X64_WARNING's claim? (https://github.com/PyAutoLabs/PyAutoFit/issues/1879, today)
+- Q66 — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is claimed by `lp-sersic-elliptical-effective-radius` in active.md with no coordination line naming it. (ruling claimed, today)
+- Q67 — `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, today)
 
-**Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 14 finished, 2 refusal reasons · tokens 2456514 of 15000000 (close-outs 51048; cache-read 66677665) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:42:08Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
-
-_(nothing to review yet)_
+_(last shift 2026-12-18-am — closed, nothing to review · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641))_
 
 ## Start here
 
