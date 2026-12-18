@@ -13,7 +13,7 @@
 | [Epics](#epics) | 29 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 331 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -2032,7 +2032,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 252 · local-dev 30 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 253 · local-dev 30 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2083,7 +2083,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 51</summary>
+<summary><b>feature</b> — 52</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2257,6 +2257,14 @@ Use the start-dev skill. draft/feature/pyautobrain/unblock_table_in_digest_and_a
 
 ```
 Use the start-dev skill. draft/feature/pyautoheart/release_validation_check_howto_stored_fit_result.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/plot_a_north_arrow_on_every_data.md">Plot a north arrow on every data image (imaging, interferometer, point source)</a> — autoarray · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 ```
 
 </details>
