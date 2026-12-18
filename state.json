@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-18T09:59:02Z",
+  "updated": "2026-12-18T10:01:07Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -24,12 +24,6 @@
       "text": "EP moments projection refuses a scale variable with a Uniform or LogUniform\u2026 \u2014 awaiting-input (fix pushed on branch, no PR; Witness holds only at n_quadrature >= 128)",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/issues/1878",
       "prompt": "Use the start-dev skill. active/ep_moments_uniform_scale_outer_window.md"
-    },
-    {
-      "severity": "red",
-      "text": "Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/939",
-      "prompt": "Use the start-dev skill. active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md"
     },
     {
       "severity": "red",
@@ -127,6 +121,12 @@
       "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
       "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
+      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
     }
   ]
 }
