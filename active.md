@@ -258,7 +258,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/942
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (233a5e5d-06b5-4ed5-beab-68184be1c47e)
-- status: library-dev
+- status: pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/943
 - worktree: /home/jammy/Code/PyAutoLabs-wt/point-gradient-mode-test-speed
 - repos:
   - PyAutoLens: feature/point-gradient-mode-test-speed
