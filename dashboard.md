@@ -121,7 +121,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 7 finished, 1 refusal reasons · tokens 1197293 of 15000000 (close-outs 51048; cache-read 25123227) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T09:54:25Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 2 running, 8 finished, 1 refusal reasons · tokens unknown of 15000000 (1435685 measured) (close-outs 51048; cache-read 33579681; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T09:58:39Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
@@ -1937,7 +1937,7 @@ Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep
 
 </details>
 
-<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_mode</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/942">issue #942</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_mode</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/942">issue #942</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/943">PyAutoLens#943</a></summary>
 
 ```
 Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md
