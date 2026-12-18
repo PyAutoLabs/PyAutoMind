@@ -1,3 +1,21 @@
+## Summary
+Joint inversion phase 1, merged 2026-12-18. `aa.JointInversion` combines inversions of several datasets after each is built, reading only each one's `curvature_matrix` and `data_vector`, with two routes: `summed` (matrices added key by key) and `independent` (uncoupled groups solved separately, `jax.vmap` across identical groups under JAX). It implements the design note signed off on PyAutoArray#733 (D1, D2, D5, D6, D7b, D9, D10, D13).
+
+## Changed
+- PyAutoArray (PyAutoLabs/PyAutoArray#748): new `autoarray/inversion/inversion/joint/` package (`aa.JointInversion`, `aa.JointSolvePlan`); `mapped_reconstructed_data_dict_from` / `mapped_reconstructed_operated_data_dict_from` on every inversion; `AbstractMesh.interpolator_from(..., relocate_mesh_grid=True)`; `source_plane_mesh_grid_relocated` on the preloads. Additions only.
+
+## Verification
+- CI green on 80e1bd52 (3.12, 3.13, unittest-nojax). The first run failed unittest-nojax: two KNN cases of `test_relocate_mesh_grid.py` imported jax. Fixed in-session on 2026-12-18 by skipping only the KNN mapping cases without jax (12 pass, 2 skip with jax hidden; 14 pass with jax).
+- Merged by the human's /prm, 2026-12-18 (f2fc5152).
+
+## Follow-up
+- Decisions the PR flagged as `decision-taken` (diagonal floor carried once, `param_index_list` on `JointInversion`, flux scale in views, `settings=None` default, NumPy-only empty-`F` check, stricter key validation) stand as merged.
+- Next: epic joint-inversion phase 1b, `joint_inversion_p1b_dataset_model_linear_map`.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/748
+
+## Original prompt
+
 # Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
 
 Type: feature

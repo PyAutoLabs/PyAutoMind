@@ -87,11 +87,6 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
 - note: Prioritise the existing four phases in order. Verify the P1-inv model used by the EP project against the prototype before the HST shear analysis.
 
-## 2. Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
-- kind: prompt
-- ref: draft/feature/autoarray/joint_inversion_p1_joint_inversion.md
-- note: Phase 1 of the joint-inversion epic, queued on its own so it goes before the smaller phase 1b and 1c items (the planner takes one phase task per epic per batch and picked 1b). Human asked in chat 2026-12-11 for phase 1 to be taken next.
-
 ## 3. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_epic.md
@@ -144,6 +139,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
+- shipped-as: complete/2026/12/joint-inversion-p1.md (2026-12-18)
+- note: Phase 1 of the joint-inversion epic, queued on its own so it goes before the smaller phase 1b and 1c items (the planner takes one phase task per epic per batch and picked 1b). Human asked in chat 2026-12-11 for phase 1 to be taken next. — retired by `lifecycle.py close`
 
 ### Effective line-of-sight shear for lens modelling and simulations
 - shipped-as: complete/2026/12/effective-los-shear-parent.md (2026-12-17)

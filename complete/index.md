@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2756 records across 12 buckets.
+2758 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -218,12 +218,14 @@ markers; everything below GENERATED is rebuilt.
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
+- [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
+- [joint-inversion-p1](2026/12/joint-inversion-p1.md)
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
