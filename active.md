@@ -235,7 +235,8 @@
 - issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/126
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (dfb0e0e8-952f-4594-a403-2bf98e9ffc38)
-- status: workspace-dev
+- status: pr-open
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/127
 - worktree: ~/Code/PyAutoLabs-wt/ep-tutorial-converging-search
 - prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_py.md
 - heart-ack:
@@ -243,3 +244,12 @@
 - tier: judge — merge mode: human /prm (effective level: supervised)
 - repos:
   - autofit_workspace_test: feature/ep-tutorial-converging-search
+
+## joint-inversion-p1b
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/749
+- prompt: active/joint_inversion_p1b_dataset_model_linear_map.md
+- session: shift worker 2026-12-18-am (d7ab508b-8916-4d2c-b0c3-9857479d7b6d)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p1b
+- repos:
+  - PyAutoArray: feature/joint-inversion-p1b
