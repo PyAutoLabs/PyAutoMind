@@ -13,7 +13,7 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 26 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -2106,7 +2106,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 32 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 253 · local-dev 33 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2999,7 +2999,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 28</summary>
+<summary><b>research</b> — 29</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -3173,6 +3173,14 @@ Use the start-dev skill. draft/research/autoarray/interferometer_adapt_image_get
 
 ```
 Use the start-dev skill. draft/research/autolens_inference/prepared_problems_without_pickles_export_as_fits.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md">Model stars in real reduced data with PyAutoFit + PyAutoArray + DatasetModel…</a> — autoreduce_workspace · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md
 ```
 
 </details>
