@@ -1826,7 +1826,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/campaign_zip_complete_pattern.md">autofit.campaign: zip_complete success check accepts a glob pattern</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1880">issue #1880</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/campaign_zip_complete_pattern.md">autofit.campaign: zip_complete success check accepts a glob pattern</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1880">issue #1880</a> — issued 2026-12-18 — shipped — PR open, awaiting human /prm (decision-taken) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1881">PyAutoFit#1881</a></summary>
 
 ```
 Use the start-dev skill. active/campaign_zip_complete_pattern.md
