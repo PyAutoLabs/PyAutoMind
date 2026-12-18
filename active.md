@@ -285,3 +285,16 @@
 - repos:
   - PyAutoLens: feature/fit-caching-test-speed
 - tier: judge — merge mode: human /prm
+
+## release-clear-pending-release
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/639
+- issued: 2026-12-18
+- session: Claude Code desktop (WSL), ~/Code/PyAutoLabs release check-in chat (Opus 5.5); plan approved in chat 2026-12-18
+- status: library-dev
+- prompt: active/release_clear_pending_release.md
+- worktree: ~/Code/PyAutoLabs-wt/release-clear-pending-release
+- repos:
+  - PyAutoMind: feature/release-clear-pending-release
+  - PyAutoHands: feature/release-clear-pending-release
+  - PyAutoHeart: feature/release-clear-pending-release
+- tier: judge, human-required — merge mode: human /prm
