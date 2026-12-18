@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 24 |
@@ -160,7 +160,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_11 queued · 1 question_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -184,11 +184,9 @@ _LIVE · 0 in progress_
 
 - Q68 — Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms have not run on RAL, so there are no fits to compare. How to proceed? (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690, today)
 
-**Shift** (2026-12-18-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 13 finished, 1 refusal reasons · tokens 2636050 of 15000000 (close-outs 121626; cache-read 78562515) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T15:35:38Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
-
-_(nothing to review yet)_
+_(last shift 2026-12-18-pm — closed, nothing to review · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642))_
 
 ## Start here
 
