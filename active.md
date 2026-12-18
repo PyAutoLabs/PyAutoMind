@@ -256,6 +256,7 @@
 - session: shift worker 2026-12-18-am (d7ab508b-8916-4d2c-b0c3-9857479d7b6d)
 - status: library-dev
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p1b
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/750
 - repos:
   - PyAutoArray: feature/joint-inversion-p1b
 
