@@ -185,7 +185,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-pm (1a1dfacf-31a8-4be9-b9fb-43327ea75a51)
-- status: shipping (Q64 answered: Witness amended, branch ships as is, default n_quadrature stays 64)
+- status: pr-open (Q64 answered: Witness amended, branch shipped as is, default n_quadrature stays 64); merge at /prm (Consequence judge)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1882
 - worktree: ~/Code/PyAutoLabs-wt/ep-moments-uniform-scale-outer-window
 - prompt: active/ep_moments_uniform_scale_outer_window.md
 - repos:
