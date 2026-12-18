@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 19 in flight",
-  "updated": "2026-12-18T09:06:35Z",
+  "headline": "RED \u2014 23 picks \u00b7 18 in flight",
+  "updated": "2026-12-18T09:08:55Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/748",
       "prompt": "Use the start-dev skill. active/joint_inversion_p1_joint_inversion.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance: [over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens; sl \u2014 library-shipped, awaiting-merge (judge, decision-taken: in-process split dropped; human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/941",
-      "prompt": "Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: Phase B: send HPC temp files to the shared disk (TMPDIR)\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md",
       "prompt": "Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
+      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
     }
   ]
 }

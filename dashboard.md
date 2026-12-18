@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 31 |
-| [In flight](#in-flight) | 19 |
+| [In flight](#in-flight) | 18 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1928,14 +1928,6 @@ Use the start-dev skill. active/maint_artifacts_pyautolens_autolens_point_solver
 
 </details>
 
-<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/fit/test_fit_caching.py</code> (PyAutoLens; sl</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/940">issue #940</a> — issued 2026-12-17 — library-shipped, awaiting-merge (judge, decision-taken: in-process split dropped; human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/941">PyAutoLens#941</a></summary>
-
-```
-Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -2075,7 +2067,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 259 · local-dev 29 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 259 · local-dev 30 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3213,7 +3205,7 @@ Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_cal
 </details>
 
 <details>
-<summary><b>maintenance</b> — 21</summary>
+<summary><b>maintenance</b> — 22</summary>
 
 <details><summary>📋 <a href="draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> — workspaces · small · supervised · high</summary>
 
@@ -3243,6 +3235,14 @@ Use the start-dev skill. draft/maintenance/workspaces/issue_templates_route_bugs
 
 ```
 Use the start-dev skill. draft/maintenance/autocti/speed_up_autocti_smoke_and_release_runs.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity test (remainder of PyAutoLens#940)</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/maintenance/autolens/fit_caching_test_speed_remainder.md
 ```
 
 </details>
@@ -3737,10 +3737,10 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | issued | <a href="active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
-| 2026-12-17 | issued | <a href="active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | issued | <a href="active/joint_inversion_p1_joint_inversion.md">Joint inversion phase 1: <code>aa.JointInversion</code> with the summed and…</a> |
 | 2026-12-17 | issued | <a href="active/data_reduction_p7_4_lensing_scripts.md">Data reduction phase 7, slice 4: lensing scripts for HST F814W…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |

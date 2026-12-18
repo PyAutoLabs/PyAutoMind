@@ -1,3 +1,20 @@
+## Summary
+Partial fix, merged 2026-12-18. `test__jax_batched_parity_and_no_memo_crosses_a_trace` in `test_autolens/point/fit/test_fit_caching.py` now runs its subprocess JAX checks on a 2-step triangle solver instead of a 7-step one (`pixel_scale_precision` 0.001 → 0.025 on the same 0.1" grid). The test is about 20% faster on the laptop (54 s → 43 s, warm cache), still far over Heart's 5 s per-test budget, so the witness is **not met** and the Heart key stays. The remainder is re-filed as `draft/maintenance/autolens/fit_caching_test_speed_remainder.md`; PyAutoLens#940 stays open for it.
+
+## Changed
+- PyAutoLens (PyAutoLabs/PyAutoLens#941): the solver precision in that test, plus a comment explaining it. No library code changed.
+
+## Verification
+- Independent Opus adversary review, 2026-12-18: FINDINGS, only that the PR body's "Closes #940 in part" would close #940; fixed before merge (now "Part of #940"). Coverage held: at the true model 4 finite images at both precisions; the 4 batch rows give clearly different log-likelihoods in every config, so the rtol 1e-7 parity check still discriminates; the no-memo-across-trace checks are unchanged.
+- Timings (reviewer, laptop, warm cache): branch 43.98 s and 42.36 s; main 54.16 s. The PR's laptop figure (129 s → 43 s) did not reproduce at this load.
+- CI green. Merged by the human's /prm ("Fix and merge"), 2026-12-18.
+
+## Follow-up
+- Dropped by decision: moving the JAX checks in-process and splitting them per test (it breaks `test_solver_spurious_core.py` with an `UnexpectedTracerError`, per the worker; not reproduced by the reviewer).
+- Remainder re-filed (see Summary).
+
+## Original prompt
+
 # Maintenance: [over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens; sl
 
 Type: maintenance

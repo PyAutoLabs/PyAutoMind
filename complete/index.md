@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2755 records across 12 buckets.
+2756 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -200,6 +200,7 @@ markers; everything below GENERATED is rebuilt.
 - [f814w-write-up](2026/12/f814w-write-up.md)
 - [factor-graph-fallback](2026/12/factor-graph-fallback.md)
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
+- [fit-caching-test-speed](2026/12/fit-caching-test-speed.md)
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)

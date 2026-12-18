@@ -232,15 +232,3 @@
 - next: on "A", claim PyAutoBrain and follow the issue plan (_hygiene_artifacts.py skips declared package data, with a test); PR for /prm
 - tier: judge — merge mode: human /prm
 
-## fit-caching-test-speed
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/940
-- issued: 2026-12-17
-- session: shift worker 2026-12-17-pm (0b720bf3-9c89-4547-b9d5-d6fdcd43be92)
-- status: library-shipped, awaiting-merge (judge, decision-taken: in-process split dropped; human /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/941
-- note: partial speed-up (2-step solver); the Heart key likely stays. Follow-ups on #940: JAX cosmology distance cache (PyAutoGalaxy), pytree registration routes for Galaxy
-- prompt: active/maint_slow_unit_pyautolens_test_autolens_point_fit_test_fit_cachin.md
-- worktree: ~/Code/PyAutoLabs-wt/fit-caching-test-speed
-- repos:
-  - PyAutoLens: feature/fit-caching-test-speed
-- tier: judge — merge mode: human /prm
