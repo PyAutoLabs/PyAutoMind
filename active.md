@@ -202,3 +202,14 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
+
+## no-run-ep-deterministic
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/128
+- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md
+- session: shift worker 2026-12-18-pm (6d965212-b098-459b-b32d-1e1ef503b4bc)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/no-run-ep-deterministic
+- heart-ack:
+  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
+- repos:
+  - autofit_workspace_test: feature/no-run-ep-deterministic
