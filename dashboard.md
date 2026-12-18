@@ -122,7 +122,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 12 finished, 2 refusal reasons · tokens 1987236 of 15000000 (close-outs 51048; cache-read 49476412) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:15:36Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 2 running, 12 finished, 2 refusal reasons · tokens unknown of 15000000 (2188880 measured) (close-outs 51048; cache-read 55585681; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:27:16Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
