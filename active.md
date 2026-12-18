@@ -270,3 +270,12 @@
   - PyAutoLens: feature/point-gradient-mode-test-speed
 - prompt: active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md
 - tier: supervised — merge mode: human /prm
+
+## interferometer-primary-beam-persistence-mirror
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/944
+- session: shift worker 2026-12-18-am (0e8ce28c-0704-4168-84f9-ba4a61d57cd2)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/interferometer-primary-beam-persistence-mirror
+- prompt: active/interferometer_primary_beam_persistence_mirror.md
+- repos:
+  - PyAutoLens: feature/interferometer-primary-beam-persistence-mirror

@@ -12,6 +12,7 @@ Status: formalised
 Consequence: judge
 Witness: an `autofit_inference` `local_jax_cpu_fp32` row records `device.x64` False; the `preflight.py` `X64_WARNING` text matches the behaviour that actually ships, checked by a test.
 Unattended: ready
+Verified: 2026-12-18 81c63178 (PyAutoFit), 9df7b749 (PyAutoNerves), 91769899 (autofit_inference)
 Lane: any
 Filed: 2026-10-08
 
