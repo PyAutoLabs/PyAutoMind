@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_12 queued · 1 question_
+_12 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -115,9 +115,8 @@ _12 queued · 1 question_
 11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 12. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
 
-**Questions** (1 open, 0 deferred, 2 rulings — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred, 2 rulings — [`questions.md`](questions.md))
 
-- Q65 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp32 row has x64 False). Close it, or add a PyAutoFit test pinning X64_WARNING's claim? (https://github.com/PyAutoLabs/PyAutoFit/issues/1879, today)
 - Q66 — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is claimed by `lp-sersic-elliptical-effective-radius` in active.md with no coordination line naming it. (ruling claimed, today)
 - Q67 — `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so no shift starts it. (ruling unattended, today)
 
