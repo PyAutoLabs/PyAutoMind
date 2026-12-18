@@ -290,7 +290,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/639
 - issued: 2026-12-18
 - session: Claude Code desktop (WSL), ~/Code/PyAutoLabs release check-in chat (Opus 5.5); plan approved in chat 2026-12-18
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/640
+- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/356
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/405
+- next: human /prm in order Mind 640, Hands 356, Heart 405; then dispatch release_clear.yml (dry run, then real) against 2026.12.18.1
 - prompt: active/release_clear_pending_release.md
 - worktree: ~/Code/PyAutoLabs-wt/release-clear-pending-release
 - repos:

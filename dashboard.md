@@ -2016,7 +2016,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/release_clear_pending_release.md">Clear PyAutoMind's pending-release lines automatically after each release</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/639">issue #639</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/release_clear_pending_release.md">Clear PyAutoMind's pending-release lines automatically after each release</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/639">issue #639</a> — issued 2026-12-18 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/640">PyAutoMind#640</a>, <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/356">PyAutoHands#356</a>, <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/405">PyAutoHeart#405</a></summary>
 
 ```
 Use the start-dev skill. active/release_clear_pending_release.md

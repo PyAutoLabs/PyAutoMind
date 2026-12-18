@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 23 in flight",
-  "updated": "2026-12-18T08:39:38Z",
+  "updated": "2026-12-18T08:44:47Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,6 +76,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Clear PyAutoMind's pending-release lines automatically after each release \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/640",
+      "prompt": "Use the start-dev skill. active/release_clear_pending_release.md"
+    },
+    {
+      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Unblock table in the digest, and rulings answered on an issue\u2026 (witness-exists)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md",
       "prompt": "`draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2062; added by 6555b8b 2026-12-16 Merge pull request #859 from PyAutoLabs/feature/codex-shift-crash-reporting (Filed 2026-12-10)\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-17 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md \u2014 2026-12-17 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -121,12 +127,6 @@
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Phase B: send HPC temp files to the shared disk (TMPDIR)\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md",
-      "prompt": "Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md"
     }
   ]
 }
