@@ -1,3 +1,4 @@
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/945
 Interferometer primary-beam persistence mirrored in PyAutoLens (deferred step 4 of
 PyAutoGalaxy#654, merged as #655).
 

@@ -1,3 +1,4 @@
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/943
 Cut the compile and fit-output cost of the point gradient-mode tests
 (`test_autolens/point/model/test_analysis_point_gradient_mode.py`, over its 5 s unit budget).
 

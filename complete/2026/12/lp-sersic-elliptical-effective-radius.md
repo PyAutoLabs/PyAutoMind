@@ -1,3 +1,4 @@
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889
 `lp.Sersic.elliptical_effective_radius` no longer raises `NameError`.
 
 `AbstractSersic.elliptical_effective_radius` (light profiles) referenced an undefined `xp`. It is now

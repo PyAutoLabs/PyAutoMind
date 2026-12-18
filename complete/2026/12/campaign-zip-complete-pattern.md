@@ -1,3 +1,4 @@
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1881
 Campaign `zip_complete` success check accepts a glob or a directory (hpc-campaign phase 5e).
 
 A stage's `success: {zip_complete: ...}` opened one fixed path `<zip_complete>.zip`, but fits name their
