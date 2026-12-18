@@ -9,11 +9,11 @@
 | Where | Count |
 |-------|------:|
 | [Autopilot](#autopilot) | 0 |
-| [Start here](#start-here) | 23 |
+| [Start here](#start-here) | 22 |
 | [Epics](#epics) | 31 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 335 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -225,7 +225,7 @@ Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speedin
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 65
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 64
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -315,10 +315,10 @@ Use the start-dev skill. draft/refactor/autoarray/sparse_operator_int32_indexes.
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — autolens · small · safe · low</summary>
+<details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md
+Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
 ```
 
 </details>
@@ -1905,6 +1905,14 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
+<details><summary>📋 <a href="active/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/944">issue #944</a> — issued 2026-10-21 — library-dev</summary>
+
+```
+Use the start-dev skill. active/interferometer_primary_beam_persistence_mirror.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/749">issue #749</a> — issued 2026-12-11 — library-dev</summary>
 
 ```
@@ -2092,7 +2100,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 257 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 256 · local-dev 31 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2143,7 +2151,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 52</summary>
+<summary><b>feature</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — autogalaxy · medium · safe · high</summary>
 
@@ -2461,14 +2469,6 @@ Use the start-dev skill. draft/feature/jax_substructure/6_deflection_equivalence
 
 ```
 Use the start-dev skill. draft/feature/autogalaxy/dpie_sigma0_parameterization.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — autolens · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md
 ```
 
 </details>
