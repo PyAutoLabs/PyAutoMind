@@ -2031,7 +2031,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p2a_galaxy.md">Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/892">issue #892</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p2a_galaxy.md">Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/892">issue #892</a> — issued 2026-12-11 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/893">PyAutoGalaxy#893</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p2a_galaxy.md
