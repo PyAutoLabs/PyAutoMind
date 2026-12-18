@@ -122,7 +122,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 10 finished, 2 refusal reasons · tokens 1889584 of 15000000 (close-outs 51048; cache-read 44885711) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:11:24Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 2 running, 11 finished, 2 refusal reasons · tokens unknown of 15000000 (1911290 measured) (close-outs 51048; cache-read 47392621; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:13:29Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
@@ -1922,7 +1922,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/749">issue #749</a> — issued 2026-12-11 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/749">issue #749</a> — issued 2026-12-11 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/750">PyAutoArray#750</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p1b_dataset_model_linear_map.md
