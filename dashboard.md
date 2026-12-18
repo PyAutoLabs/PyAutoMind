@@ -186,7 +186,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 3 running, 6 finished, 1 refusal reasons · tokens 1074630 of 15000000 (cache-read 21783778) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:39:01Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
+Live: LIVE · 3 running, 7 finished, 1 refusal reasons · tokens unknown of 15000000 (1211680 measured) (cache-read 27800262; 1 session(s) unmeasured) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:41:07Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
 
 _(nothing to review yet)_
 
@@ -1959,7 +1959,7 @@ Use the start-dev skill. active/ep_conformance_stale_known_failure_truncated_gau
 
 </details>
 
-<details><summary>📋 <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or LogUniform…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1878">issue #1878</a> — issued 2026-12-18 — shipping (Q64 answered: Witness amended, branch ships as is, default n_quadrature stays 64)</summary>
+<details><summary>📋 <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or LogUniform…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1878">issue #1878</a> — issued 2026-12-18 — pr-open (Q64 answered: Witness amended, branch shipped as is, default n_quadrature stays 64); merge at /prm (Consequence judge) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1882">PyAutoFit#1882</a></summary>
 
 ```
 Use the start-dev skill. active/ep_moments_uniform_scale_outer_window.md
