@@ -184,9 +184,8 @@
 ## ep-moments-uniform-scale-outer-window
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878
 - issued: 2026-12-18
-- session: shift worker 2026-12-18-am (97e92762-538b-4004-9383-155cc8b49835)
-- status: awaiting-input (fix pushed on branch, no PR; Witness holds only at n_quadrature >= 128)
-- question: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609
+- session: shift worker 2026-12-18-pm (1a1dfacf-31a8-4be9-b9fb-43327ea75a51)
+- status: shipping (Q64 answered: Witness amended, branch ships as is, default n_quadrature stays 64)
 - worktree: ~/Code/PyAutoLabs-wt/ep-moments-uniform-scale-outer-window
 - prompt: active/ep_moments_uniform_scale_outer_window.md
 - repos:
@@ -238,3 +237,24 @@
 - repos:
   - autofit_workspace_test: feature/no-run-ep-deterministic
 - workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/130
+
+## dr1-campaign-zip-success-checks
+- issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/153
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-pm (dd1bdd8d-051f-49fe-903a-caa3c639b805)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/dr1-campaign-zip-success-checks
+- prompt: active/dr1_campaign_zip_success_checks.md
+- repos:
+  - euclid_strong_lens_modeling_pipeline: feature/dr1-campaign-zip-success-checks
+
+## rectangular-vs-delaunay-table
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-pm (c6d035d0-0f04-4b0e-bb0c-08b95c373b12)
+- status: parked (gate not met: slice 2 rectangular arms prepared, not run on RAL; no rect_* outputs pulled)
+- question: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690
+- prompt: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table.md
+- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 3 of 3)
+- note: no branch, worktree or edits. compare.py lives in Science/development/adapt_snr_cap (no remote), not autolens_workspace as the prompt says. Premise check unknown.
+- tier: judge — merge mode: none until re-scoped
