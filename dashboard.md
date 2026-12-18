@@ -2087,7 +2087,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/split_fitness_batch_size_lh_vs_latent.md">Split <code>Fitness.batch_size</code> into <code>lh_batch_size</code> and <code>latent_batch_size</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1884">issue #1884</a> — issued 2026-07-15 — library-dev</summary>
+<details><summary>📋 <a href="active/split_fitness_batch_size_lh_vs_latent.md">Split <code>Fitness.batch_size</code> into <code>lh_batch_size</code> and <code>latent_batch_size</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1884">issue #1884</a> — issued 2026-07-15 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1885">PyAutoFit#1885</a></summary>
 
 ```
 Use the start-dev skill. active/split_fitness_batch_size_lh_vs_latent.md

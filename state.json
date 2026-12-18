@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-18T15:17:01Z",
+  "updated": "2026-12-18T15:27:26Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "dr1.yaml: add zip_complete success checks per stage now that a pattern\u2026 \u2014 awaiting-merge (PR open, decision-taken: sed checks sersic_lens_model/vis; to /prm)",
       "url": "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/154",
       "prompt": "Use the start-dev skill. active/dr1_campaign_zip_success_checks.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Split `Fitness.batch_size` into `lh_batch_size` and `latent_batch_size` \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1885",
+      "prompt": "Use the start-dev skill. active/split_fitness_batch_size_lh_vs_latent.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1875 \u2014 Summary",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1875",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1877 \u2014 Summary",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1877",
       "prompt": null
     }
   ]
