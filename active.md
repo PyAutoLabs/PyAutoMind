@@ -60,8 +60,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1811
 - issued: 2026-11-26
 - session: shift worker 2026-12-18-pm (fa4d8f55-2c38-45a1-b390-8066b3246d2e)
-- status: library-dev
+- status: pr-open — awaiting close-out
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1883
 - worktree: ~/Code/PyAutoLabs-wt/vmap-jit-recompiles-per-nautilus-batch-length
 - repos:
   - PyAutoFit: feature/vmap-jit-recompiles-per-nautilus-batch-length
