@@ -67,7 +67,7 @@ PATs need org-owner approval.
 | Brain `branch_sweep_all` | owner-wide | contents write, pull-requests read |
 | Brain `branch_archive` | PyAutoGut + the source repo | contents write, workflows write |
 | Gut `void` (2 mints) | owner-wide | contents write |
-| Hands `release` (9 mints) | per matrix library / workspace; PyAutoLens; Mind + the five libraries; three assistants | contents read/write, issues write, pull-requests read/write (each mint only what its step uses) |
+| Hands `release` (11 mints) | per matrix library / workspace; PyAutoLens; Mind + the five libraries; Mind alone (dispatch `release_clear.yml`); three assistants | contents read/write, issues write, pull-requests read/write, actions write on Mind only (each mint only what its step uses) |
 | Heart `heart-health` | owner-wide | actions, contents, pull-requests read |
 | Heart `token_push_check` | the library repos | contents write (`git push --dry-run` proof) |
 | Memory `queue_filing` | PyAutoMemory | contents write, pull-requests write |

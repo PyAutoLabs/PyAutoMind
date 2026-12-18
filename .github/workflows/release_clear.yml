@@ -1,0 +1,112 @@
+name: Release Clear
+
+# Clears the `pending-release:` lines a published release contains, so the
+# dashboard's "Pending release" section lists only work that is still waiting.
+#
+# Before this workflow the lines were cleared only by `/review_release` step 6,
+# which a person runs by hand. Nightly releases never run it, so the lines piled
+# up: on 2026-12-18 Mind listed 42 lines from releases that had already
+# published (cleared by hand in 39e8fabb, PyAutoMind#639).
+#
+# Two starters:
+# - PyAutoHands' release workflow dispatches this straight after a live release
+#   publishes, with its version (`clear_pending_release_labels` job).
+# - A daily run against `latest` catches a release whose dispatch failed.
+#
+# Safe to repeat: `clear-released` removes only lines whose PR the release tag
+# CONTAINS (merge commit an ancestor of the tag), so a run with nothing to clear
+# commits nothing. A rehearsal makes no tag, so it can clear nothing. Labels are
+# not touched here; the Hands release job drops them.
+
+on:
+  schedule:
+    - cron: "47 5 * * *"   # daily 05:47 UTC backstop, after the 02:00 nightly; do not round (#396)
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Published release tag, e.g. 2026.12.18.1, or latest"
+        required: false
+        default: latest
+      dry_run:
+        description: "Print the plan only; change nothing"
+        type: boolean
+        required: false
+        default: false
+
+# contents: write for the push to main; actions: write to dispatch
+# pages_dashboard.yml, because a GITHUB_TOKEN push triggers no other workflow.
+permissions:
+  contents: write
+  actions: write
+
+# Two starters can overlap (a dispatch while the backstop runs); queue them.
+concurrency:
+  group: release-clear
+  cancel-in-progress: false
+
+jobs:
+  clear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: PyAutoMind
+      # The dashboard renderer lives with Brain's intake conductor.
+      - uses: actions/checkout@v4
+        with:
+          repository: PyAutoLabs/PyAutoBrain
+          path: PyAutoBrain
+      - name: Clear the released lines and push
+        working-directory: PyAutoMind
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || 'latest' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          set -o pipefail
+          BRAIN=../PyAutoBrain/agents/conductors/intake/_intake.py
+          {
+            echo "### Release Clear: ${VERSION}"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$DRY_RUN" = "true" ]; then
+            python3 scripts/lifecycle.py clear-released --version "$VERSION" \
+              | tee -a "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Each attempt rebuilds on the current tip of main, so a concurrent
+          # push (the usual cause of a rejected push) never needs a rebase.
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard FETCH_HEAD
+            python3 scripts/lifecycle.py clear-released --version "$VERSION" \
+              --apply --no-dashboard | tee -a "$GITHUB_STEP_SUMMARY"
+            if git diff --quiet; then
+              echo "nothing to clear" | tee -a "$GITHUB_STEP_SUMMARY"
+              echo '```' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            # Render here, not via clear-released, so a renderer failure fails
+            # the job instead of printing a warning.
+            python3 "$BRAIN" --mind . --apply dashboard
+            if ! python3 scripts/lifecycle.py check; then
+              echo "::error::the lifecycle check fails after the clear; nothing pushed"
+              exit 1
+            fi
+            git add -A active.md complete dashboard.md dashboard.html
+            if [ -f state.json ]; then git add state.json; fi
+            git commit -m "release: clear pending-release chain for ${VERSION}"
+            if git push origin HEAD:main; then
+              echo "pushed on attempt ${attempt}" | tee -a "$GITHUB_STEP_SUMMARY"
+              echo '```' >> "$GITHUB_STEP_SUMMARY"
+              gh workflow run pages_dashboard.yml --ref main \
+                || echo "::warning::could not dispatch pages_dashboard.yml; the Pages page will lag until its next trigger"
+              exit 0
+            fi
+            echo "push rejected (attempt ${attempt}); retrying on the new tip of main"
+          done
+          echo "::error::could not push the cleared lines after 3 attempts"
+          exit 1

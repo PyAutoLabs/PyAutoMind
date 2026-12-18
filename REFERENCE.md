@@ -779,9 +779,13 @@ The division of labour is deliberate and this is the whole of it:
 - `/prm` close-out carries any uncleared, well-formed `pending-release:` from
   the `active.md` row into the completion record, so the obligation outlives
   the row.
-- **`/review_release` step 6, the "Live run" branch, clears it** — that is the
-  one step in the organism that establishes a release actually published. It
-  runs one verb:
+- **`release_clear.yml` clears it after every live release.** PyAutoHands'
+  release workflow dispatches it with the version once the release has
+  published, and a daily run against `latest` catches a missed dispatch. Until
+  2026-12-18 only `/review_release` step 6 cleared it, which nightly releases
+  never run, so 42 released lines piled up (PyAutoMind#639). Step 6 now checks
+  the workflow ran, and is the place to clear by hand if it failed. Both run
+  one verb:
 
   ```bash
   python3 scripts/lifecycle.py clear-released --version <v>            # dry run
@@ -797,8 +801,9 @@ The division of labour is deliberate and this is the whole of it:
   labelled PRs the ledger never linked. `--apply` and `--remove-labels` are
   separate opt-ins; the default prints the plan and the `gh` commands. Nothing
   else may clear the key: a release that was dispatched is not a release that
-  published. (PyAutoHands' release workflow also runs the label half after a
-  successful publish; the Mind half stays with this step.)
+  published, and containment in the published tag is the proof. (PyAutoHands'
+  release workflow runs the label half itself; `release_clear.yml` runs the
+  Mind half, `--apply` without `--remove-labels`.)
 - `lifecycle.py check` **errors** on a `pending-release:` value that is not
   `<published-repo>@https://github.com/<owner>/<same-repo>/pull/<n>` — a
   malformed line, a placeholder, or a non-published repo can never be
@@ -816,7 +821,7 @@ only** — it never calls `gh` at render time, and it says so in its own blurb.
 The Brain board's live query stays the fresh view; the dashboard section is the
 view that works offline, in CI, and on a phone, and that says what the Mind
 *believes* rather than what GitHub *currently reports*. When the two disagree,
-GitHub is right and the ledger needs a `/review_release` pass.
+GitHub is right: run `release_clear.yml` (or the verb by hand) for that release.
 
 ### Task dates
 
@@ -898,8 +903,8 @@ and, appended by `lifecycle.py record`, the original prompt:
 - library-pr: <url> [, <url>]
 - workspace-pr: <url> [, <url>]
 - pending-release: <lib>@<pr-url>   # optional; carried from the active.md row by
-                                    # /prm, cleared by /review_release on a live
-                                    # run (see "The pending-release chain")
+                                    # /prm, cleared by release_clear.yml after a
+                                    # live release (see "The pending-release chain")
 - summary: <what landed, gotchas, follow-ups — free-form bullets>
 
 ## Original prompt

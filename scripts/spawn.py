@@ -233,6 +233,11 @@ MIND_RULES = [
     # neither unasked: an adopter re-adds it once they have a Brain and have
     # decided for themselves which of their paths are ledger.
     (".github/workflows/mind_ledger_merge.yml", "DROP"),
+    # 9c also: the post-release clear. Scheduled, checks out PyAutoLabs/PyAutoBrain
+    # for the dashboard render, pushes to main and reads the published set's
+    # release tags (dashboard_refresh.yml's failure mode, plus a fresh org has
+    # no releases to clear). PyAutoMind#639.
+    (".github/workflows/release_clear.yml", "DROP"),
     (".github/scripts/*", "DROP"),
     # NO `.github/*` catch-all, deliberately. A catch-all is fail-OPEN: a new
     # Mind workflow would ride it into the template carrying whatever schedule
