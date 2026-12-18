@@ -26,6 +26,16 @@ the ruling on the prompt.
 
 ## Open
 
+### Q64. ep_moments_uniform_scale_outer_window — EP moments fix works, but the Witness 1e-6 holds only at n_quadrature…
+- task: active/ep_moments_uniform_scale_outer_window.md
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609
+- kind: question
+- ask: EP moments fix works, but the Witness 1e-6 holds only at n_quadrature>=128 (default 64 gives <=3e-4). Amend the Witness, or raise the default?
+- options: (a) Amend the Witness to n_quadrature>=128 and ship the branch as is · (b) Raise the LaplaceOptimiser default n_quadrature from 64 to 128 · (c) Other: adaptive outer-rule refinement
+- shift: 2026-12-18-am
+- asked: 2026-12-18T09:50Z
+- worker: 97e92762
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->

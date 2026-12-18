@@ -210,7 +210,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (97e92762-538b-4004-9383-155cc8b49835)
-- status: library-dev
+- status: awaiting-input (fix pushed on branch, no PR; Witness holds only at n_quadrature >= 128)
+- question: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609
 - worktree: ~/Code/PyAutoLabs-wt/ep-moments-uniform-scale-outer-window
 - prompt: active/ep_moments_uniform_scale_outer_window.md
 - repos:
@@ -220,7 +221,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/890
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (0b805249-c4f9-4d08-8647-f50aa59d5297)
-- status: library-dev
+- status: library-dev (PR open; close-out merges)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/891
 - prompt: active/sersic_gradient_decompose_convergence_via_mge_missing_method.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/sersic-gradient-remove-dead-mge
 - repos:
@@ -228,3 +230,16 @@
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
 - heart-ack:
   - [stale] release validation incomplete: no rehearsal for current source
+
+## ep-tutorial-converging-search
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/126
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (dfb0e0e8-952f-4594-a403-2bf98e9ffc38)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/ep-tutorial-converging-search
+- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_py.md
+- heart-ack:
+  - [stale] release validation incomplete: no rehearsal for current source
+- tier: judge — merge mode: human /prm (effective level: supervised)
+- repos:
+  - autofit_workspace_test: feature/ep-tutorial-converging-search

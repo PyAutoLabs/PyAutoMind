@@ -14,6 +14,7 @@ Witness: the entry is gone from the repo's no_run.yaml and the script passes und
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Issued: 2026-12-18
 Verified: 2026-12-18 c82370da (autofit_workspace_test)
 Source-key: no_run:autofit_workspace_test/graphical/ep.py
 
