@@ -312,8 +312,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1880
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (7d2d49fd-7ff5-4647-bebb-05a3699f763b)
-- status: library-dev
+- status: shipped — PR open, awaiting human /prm (decision-taken)
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1881
 - prompt: active/campaign_zip_complete_pattern.md
+- next: human /prm on PyAutoFit#1881 (judge tier, decision-taken: resolution order, >1 match fails, from_campaign resolves at build). Then phase 5f draft/feature/euclid/dr1_campaign_zip_success_checks.md can use zip_complete: "output/{sample}/{tile}/initial_lens_model/vis_lp" (directory form) or a .../*.zip glob.
 - worktree: /home/jammy/Code/PyAutoLabs-wt/campaign-zip-complete-pattern
 - repos:
   - PyAutoFit: feature/campaign-zip-complete-pattern
