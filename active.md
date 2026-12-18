@@ -305,3 +305,14 @@
 - heart-ack:
   - [stale] release validation incomplete: no rehearsal for current source
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level: supervised)
+
+## campaign-zip-complete-pattern
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1880
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (7d2d49fd-7ff5-4647-bebb-05a3699f763b)
+- status: library-dev
+- prompt: active/campaign_zip_complete_pattern.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/campaign-zip-complete-pattern
+- repos:
+  - PyAutoFit: feature/campaign-zip-complete-pattern
+- tier: judge — merge mode: human /prm (effective level supervised)
