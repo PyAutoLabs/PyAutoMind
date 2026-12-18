@@ -253,3 +253,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p1b
 - repos:
   - PyAutoArray: feature/joint-inversion-p1b
+
+## point-gradient-mode-test-speed
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/942
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (233a5e5d-06b5-4ed5-beab-68184be1c47e)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/point-gradient-mode-test-speed
+- repos:
+  - PyAutoLens: feature/point-gradient-mode-test-speed
+- prompt: active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md
+- tier: supervised — merge mode: human /prm
