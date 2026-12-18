@@ -16,12 +16,11 @@ Witness: `python -m autofit.campaign validate hpc/campaign/dr1.yaml` passes agai
 Review-minutes: 3
 Unattended: ready
 Lane: any
-Blocked-by: draft/feature/autofit/campaign_zip_complete_pattern.md (`zip_complete` must accept a pattern in PyAutoFit first)
 Epic: hpc-campaign
 Phase: 5f
 Filed: 2026-11-20
 
-Source: step 4 of `draft/feature/autofit/campaign_zip_complete_pattern.md` (hpc-campaign phase 5e), split out on the human's request 2026-11-20 because it lands in a different repo from the PyAutoFit change. It is the revert path euclid_strong_lens_modeling_pipeline#133 names.
+Source: step 4 of `complete/2026/12/campaign-zip-complete-pattern.md` (hpc-campaign phase 5e; was `draft/feature/autofit/campaign_zip_complete_pattern.md`), split out on the human's request 2026-11-20 because it lands in a different repo from the PyAutoFit change. It is the revert path euclid_strong_lens_modeling_pipeline#133 names.
 
 The DR1 campaign ships with no zip success checks. A fit's zip is named after its search identifier (`output/<sample>/<dataset>/initial_lens_model/vis_lp/<hash>.zip`), and `zip_complete` checked one fixed path, so turning the check on flagged every finished task. Until now the per-lens checks are the `STAGE_SETUP` seed guards and the fits' own status records.
 
@@ -33,3 +32,4 @@ The DR1 campaign ships with no zip success checks. A fit's zip is named after it
 ## Answers from the human
 - Q22 (2026-11-26, ruling blocked-by, shift 2026-11-20-am): (a) wait for campaign_zip_complete_pattern; blocker promoted to the top of the autopilot queue.
 - Q24 (2026-11-26, ruling claimed, shift 2026-11-23-am2): (a) resolved: sed-waveband-search-cap shipped 2026-11-24 and its euclid pipeline claim cleared.
+- 2026-12-18 (/prm close-out): the blocker shipped — PyAutoFit#1881 merged, record `complete/2026/12/campaign-zip-complete-pattern.md`; `zip_complete` accepts a glob or a directory (e.g. `zip_complete: "output/{sample}/{tile}/initial_lens_model/vis_lp"` or a `.../*.zip` glob). Blocked-by removed. PyAutoFit#1881 is not yet in a PyAutoFit release.

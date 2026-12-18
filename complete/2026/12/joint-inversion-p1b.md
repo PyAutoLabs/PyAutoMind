@@ -1,3 +1,25 @@
+Joint inversion phase 1b: `DatasetModel` linear map, flux scale and `from_wcs`.
+
+Design notes D8 and D13 on PyAutoArray#733. The dataset-to-reference transform is now
+`p_ref = R(θ) L (p − o)` with a fixed 2×2 `grid_linear_map` `L` in `(y, x)` order; `grid_linear_map=None`
+reproduces today's grids bit for bit.
+
+- `DatasetModel.transformed_grid_from(grid, xp)` is the only code path applying the transform;
+  `FitDataset.grids` uses it for lp / pixelization / blurring grids and their over-sampled grids.
+  A fixed map stays a trace-time constant under JAX (`_shift_and_rotate_is_constant` checks `L`).
+- `Grid2D` / `Grid2DIrregular.subtracted_and_rotated_from(..., linear_map=None)`: `L` after the shift,
+  before the rotation.
+- `DatasetModel.from_wcs(jacobian_arcsec_per_px, target_pixel, shape_native, pixel_scales)` returns
+  `L = T J S⁻¹` and `o = S (t − c)` (PyAutoReduce frames-manifest Jacobian layout; 0-based `(x, y)` target).
+- `flux_scale` is stored only; phase 1's joint inversion reads it as `f_i`.
+
+CI green. Merged by the human's /prm, 2026-12-18 (decision-taken label).
+
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/749
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/750
+
+## Original prompt
+
 # Joint inversion phase 1b: a per-dataset linear map and flux scale on `DatasetModel`
 
 Type: feature

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2758 records across 12 buckets.
+2767 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -134,9 +134,11 @@ markers; everything below GENERATED is rebuilt.
 - [brief-unblock-table](2026/12/brief-unblock-table.md)
 - [campaign-per-stage-status-root](2026/12/campaign-per-stage-status-root.md)
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
+- [campaign-zip-complete-pattern](2026/12/campaign-zip-complete-pattern.md)
 - [certified-point-solver](2026/12/certified-point-solver.md)
 - [certified-solver-lattice-small-datasets](2026/12/certified-solver-lattice-small-datasets.md)
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)
+- [certified-tables-artifact-false-positive](2026/12/certified-tables-artifact-false-positive.md)
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
@@ -192,6 +194,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-output-identity](2026/12/ep-output-identity.md) — closed
 - [ep-refuse-point-searches](2026/12/ep-refuse-point-searches.md) — closed
 - [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
+- [ep-tutorial-converging-search](2026/12/ep-tutorial-converging-search.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [f160w-exposure-stars](2026/12/f160w-exposure-stars.md)
@@ -222,10 +225,12 @@ markers; everything below GENERATED is rebuilt.
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
+- [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [joint-inversion-p1](2026/12/joint-inversion-p1.md)
+- [joint-inversion-p1b](2026/12/joint-inversion-p1b.md)
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
@@ -236,6 +241,7 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-multi-plane](2026/12/los-shear-multi-plane.md)
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
+- [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
@@ -265,6 +271,7 @@ markers; everything below GENERATED is rebuilt.
 - [no-run-cluster-visualization](2026/12/no-run-cluster-visualization.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
+- [north-arrow-dataset-plots](2026/12/north-arrow-dataset-plots.md)
 - [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
 - [north-up-a2-coordinate-conversion](2026/12/north-up-a2-coordinate-conversion.md)
 - [north-up-b-default-switch](2026/12/north-up-b-default-switch.md)
@@ -293,6 +300,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p7a-intervention-evidence](2026/12/physiology-life-p7a-intervention-evidence.md)
 - [plus-y-north-at-fits-load](2026/12/plus-y-north-at-fits-load.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
+- [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
@@ -330,6 +338,7 @@ markers; everything below GENERATED is rebuilt.
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
 - [sersic-cse-potential](2026/12/sersic-cse-potential.md)
+- [sersic-gradient-remove-dead-mge](2026/12/sersic-gradient-remove-dead-mge.md)
 - [shift-launch-from-phone](2026/12/shift-launch-from-phone.md)
 - [shift-reliability-p1a-filing-text](2026/12/shift-reliability-p1a-filing-text.md)
 - [shift-reliability-p1a-remainder](2026/12/shift-reliability-p1a-remainder.md)

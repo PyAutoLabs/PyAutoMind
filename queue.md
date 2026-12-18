@@ -97,11 +97,6 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 5. autofit.campaign: zip_complete success check accepts a glob pattern
-- kind: prompt
-- ref: draft/feature/autofit/campaign_zip_complete_pattern.md
-- note: blocker of dr1_campaign_zip_success_checks (Q22)
-
 ## 6. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
@@ -139,6 +134,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### autofit.campaign: zip_complete success check accepts a glob pattern
+- shipped-as: complete/2026/12/campaign-zip-complete-pattern.md (2026-12-18)
+- note: blocker of dr1_campaign_zip_success_checks (Q22) — retired by `lifecycle.py close`
 
 ### Joint inversion phase 1: `aa.JointInversion` with the summed and independent routes
 - shipped-as: complete/2026/12/joint-inversion-p1.md (2026-12-18)

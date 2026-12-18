@@ -1,3 +1,19 @@
+Removed the dead `SersicGradient.decompose_convergence_via_mge`.
+
+It called `self._decompose_convergence_via_mge`, which no class defines, so it always raised
+`AttributeError`. Nothing calls it (PyAutoGalaxy, PyAutoLens, workspaces, HowTo, profiling repos and the
+Euclid pipeline searched). The only `decompose_convergence_via_mge` in use is `MGEDecomposer`'s own. The
+profile still decomposes through `cse_spec`, unchanged; declare-once slice 5 (MGE/CSE interface) can add
+an `mge_spec` later if wanted.
+
+Verification: reproduced the AttributeError on main; stellar + abstract mass tests 320 passed; targeted
+smoke PASS; independent Opus review CLEAN. CI green. Merged unchanged by the human's /prm, 2026-12-18.
+
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/890
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/891
+
+## Original prompt
+
 # `mp.SersicGradient.decompose_convergence_via_mge` calls a method that does not exist
 
 Type: bug

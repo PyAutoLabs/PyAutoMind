@@ -1,3 +1,19 @@
+Campaign `zip_complete` success check accepts a glob or a directory (hpc-campaign phase 5e).
+
+A stage's `success: {zip_complete: ...}` opened one fixed path `<zip_complete>.zip`, but fits name their
+zip by a hash, so turning the check on reported every finished task as failed. `zip_complete` can now
+name a glob or a directory; the fixed-path form keeps working. Decision taken: resolution order, more
+than one match fails, `from_campaign` resolves at build.
+
+CI green. Merged by the human's /prm, 2026-12-18. Unblocks phase 5f
+(`draft/feature/euclid/dr1_campaign_zip_success_checks.md`), which can use
+`zip_complete: "output/{sample}/{tile}/initial_lens_model/vis_lp"` (directory form) or a `.../*.zip` glob.
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1880
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1881
+
+## Original prompt
+
 # autofit.campaign: zip_complete success check accepts a glob pattern
 
 Type: feature

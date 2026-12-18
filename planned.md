@@ -9,7 +9,6 @@
 - [samples-parameter-paths](#samples-parameter-paths)
 - [piemass-potential](#piemass-potential)
 - [latent-nan-guard-honest-run](#latent-nan-guard-honest-run)
-- [interferometer-primary-beam-persistence-mirror](#interferometer-primary-beam-persistence-mirror)
 - [point-plots-yaml-keys-assistant](#point-plots-yaml-keys-assistant)
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
 
@@ -114,14 +113,6 @@
 - blocked-by: none — slow-skip-timeout-cap-doc shipped (autolens_workspace_test PR #194 merged 2026-07-22; complete/2026/07/slow-skip-timeout-cap-doc.md)
 - affected-repos:
   - autolens_workspace_test
-
-## interferometer-primary-beam-persistence-mirror
-- filed: 2026-10-21
-- prompt: draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md
-- status: ready — PyAutoLens claim released 2026-10-21 (point-dataset-positions-panel shipped, complete/2026/10/point-dataset-positions-panel.md); run /start_dev (docstring line + one round-trip test, no source change)
-- parent: complete/2026/10/interferometer-primary-beam-persistence.md
-- affected-repos:
-  - PyAutoLens
 
 ## point-plots-yaml-keys-assistant
 - status: unblocked 2026-10-23 — cosmos-web-ring-notebook merged (autolens_assistant#161, `complete/2026/10/cosmos-web-ring-notebook.md`); autolens_assistant free (sibling waiting on the same repo: `draft/docs/autolens_assistant/ai_options_page_autolens_leg.md`)

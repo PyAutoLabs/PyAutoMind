@@ -1,3 +1,21 @@
+Cut the compile and fit-output cost of the point gradient-mode tests
+(`test_autolens/point/model/test_analysis_point_gradient_mode.py`, over its 5 s unit budget).
+
+Test-only: no library change, no budget change, fixture and tolerances unchanged.
+- `Fitness.grad` is compiled and checked on the source-plane fit only (it is
+  `grad_from(self.call, <declared mode>)`, independent of the fit class); the image-plane fits keep their
+  forward-against-reverse check through `value_and_grad_from`.
+- The multi_start subprocess runs with `PYAUTO_SKIP_VISUALIZATION`, `PYAUTO_SKIP_FIT_OUTPUT` and
+  `PYAUTO_SKIP_LATENTS` (subprocess env only); same MODE / BEST / LOG_LIKELIHOOD lines, 20.2 s to 9.6 s on
+  the laptop (advisory).
+
+Independent review agreed no code path is removed. CI green. Merged by the human's /prm, 2026-12-18.
+
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/942
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/943
+
+## Original prompt
+
 # Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_mode
 
 Type: maintenance

@@ -1,3 +1,19 @@
+`lp.Sersic.elliptical_effective_radius` no longer raises `NameError`.
+
+`AbstractSersic.elliptical_effective_radius` (light profiles) referenced an undefined `xp`. It is now
+NumPy-side, identical to the stellar-mass Sersic: `self.effective_radius / np.sqrt(self.axis_ratio())`.
+Every light Sersic variant inherits the fix (standard, linear, operated, cored, multipole,
+Exponential/DevVaucouleurs, lmp).
+
+Verification: light + stellar profile modules 352 passed; witness PASS (1.2553940859557158 = 1/sqrt(q),
+equal to mp.Sersic); targeted smoke PASS; independent Opus review CLEAN. CI green. Merged unchanged by
+the human's /prm, 2026-12-18.
+
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889
+
+## Original prompt
+
 # `lp.Sersic().elliptical_effective_radius` raises NameError (`xp` undefined)
 
 Type: bug

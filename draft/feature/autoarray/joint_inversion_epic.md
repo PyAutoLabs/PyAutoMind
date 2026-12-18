@@ -376,7 +376,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   meshes ignore it.
 - 2026-12-11 — PHASE 0 SIGNED OFF by the human in chat. Prompts filed:
   `complete/2026/12/joint-inversion-p1.md` (phase 1, merged 2026-12-18, PyAutoArray#748),
-  `…/autoarray/joint_inversion_p1b_dataset_model_linear_map.md`,
+  `complete/2026/12/joint-inversion-p1b.md` (phase 1b, merged 2026-12-18, PyAutoArray#750),
   `complete/2026/12/frames-manifest-jacobian.md` (1c),
   `…/autogalaxy/joint_inversion_p2a_galaxy.md`,
   `…/autolens/joint_inversion_p2b_lens.md`,
@@ -398,6 +398,9 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   cutout, so phase 1b should use it near the lens only.
 - 2026-12-18: phase 1 DONE (PyAutoArray#748 merged by the human's /prm, f2fc5152, pending-release), record
   `complete/2026/12/joint-inversion-p1.md`: `aa.JointInversion` with the `summed` and `independent` routes. Next: phase 1b.
+- 2026-12-18: phase 1b DONE (PyAutoArray#750 merged by the human's /prm, 4453f8e5), record
+  `complete/2026/12/joint-inversion-p1b.md`: `DatasetModel` fixed `grid_linear_map` + `flux_scale`, `transformed_grid_from` as the
+  single transform path, `DatasetModel.from_wcs`. Next: phase 2a (`draft/feature/autogalaxy/joint_inversion_p2a_galaxy.md`).
 
 ## Answers from the human
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.

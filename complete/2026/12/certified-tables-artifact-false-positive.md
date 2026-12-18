@@ -1,3 +1,21 @@
+Hygiene `artifacts` detector skips files a repo declares as package data; the PyAutoLens certified
+point-solver tables are no longer flagged.
+
+The detector flagged every tracked `.npz`/`.npy`/... outside fixture folders, including
+`autolens/point/solver/certified/data/*.npz`. Those tables are runtime package data (`tables.py` loads
+them; `pyproject.toml` `[tool.setuptools.package-data]` ships them). The filed action
+(`git rm --cached` + `.gitignore`) would have broken `CertifiedPointSolver` (102 passed → 27 failed / 25
+errors without the file). The human answered Q61 with A: fix the detector in PyAutoBrain; PyAutoLens is
+untouched. Decision taken: `pyproject` package-data is the declaration; MANIFEST.in / setup.cfg are not read.
+
+CI green. Merged by the human's /prm, 2026-12-18; PyAutoLens#939 closed by hand at close-out (the PR is
+in PyAutoBrain). A fresh hygiene day should show the key absent.
+
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/939
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/862
+
+## Original prompt
+
 # Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look
 
 Type: maintenance

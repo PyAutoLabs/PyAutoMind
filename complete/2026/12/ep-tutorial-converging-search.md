@@ -1,3 +1,23 @@
+EP tutorial factor searches converge, so `graphical/ep.py` comes off `no_run`.
+
+- `scripts/graphical/ep.py`: per-factor `DynestyStatic` now `nlive=50, dlogz=0.5`, no `maxcall`/`maxiter`
+  cap (was `nlive=300, dlogz=1e-4, maxcall=maxiter=1000`).
+- `config/build/no_run.yaml`: the `graphical/ep.py` NEEDS_FIX line removed; the three sibling `ep_*`
+  entries stay.
+
+Why: the capped searches stopped long before converging, so each factor projected a near-delta message
+fed back as the next prior (23 real runs on main: every run hit divide-by-zero precision six times with a
+degenerate posterior). Decision taken: changed the tutorial's search budget rather than just un-parking a
+meaningless fit; real runs now take 18–85 s. The library-side zero-variance projection guard is not fixed
+here; it stays with PyAutoFit#1332 / #1338.
+
+CI green. Merged by the human's /prm, 2026-12-18.
+
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/126
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/127
+
+## Original prompt
+
 # Maintenance: NEEDS_FIX since 2026-08-03: EP not release-ready: the per-factor searches are truncated (m
 
 Type: maintenance

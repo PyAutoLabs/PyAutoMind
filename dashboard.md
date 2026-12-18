@@ -8,11 +8,11 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 12 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 26 |
-| [Planned](#planned) | 10 |
+| [In flight](#in-flight) | 17 |
+| [Planned](#planned) | 9 |
 | [Backlog](#backlog) | 338 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_12 queued · 0 questions_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -105,15 +105,14 @@ _12 queued · 0 questions_
 1. [Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)](draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md)
 2. [Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization](draft/feature/autoarray/joint_inversion_epic.md)
 3. [Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription](draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md)
-4. [autofit.campaign: zip_complete success check accepts a glob pattern](draft/feature/autofit/campaign_zip_complete_pattern.md)
-5. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
-6. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
-7. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
-8. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
-9. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
-10. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
-11. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
-12. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
+4. [Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood](draft/research/autolens_profiling/likelihood_lifecycle_epic.md)
+5. [HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon](draft/research/autofit/hpc_campaign_epic.md)
+6. [Results library — index, complete, export and ship thousands of PyAutoFit results](draft/feature/autofit/results_library_epic.md)
+7. [CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries](draft/maintenance/autocti/cti_upkeep_epic.md)
+8. [Cluster usability — from the first plot to a paper-scale fit](draft/feature/autolens/cluster_usability.md)
+9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
+10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
+11. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
 
 **Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
@@ -1661,7 +1660,7 @@ Use the start-dev skill. draft/research/autoreduce/rerun_p6a_witness_gaia_online
 <details>
 <summary><b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — 2 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — ledger: <code>draft/feature/autoarray/plot_a_north_arrow_on_every_data.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 3 children…</summary>
+<details><summary>📋 <b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — ledger: <code>draft/feature/autoarray/plot_a_north_arrow_on_every_data.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 3 children (s1 DONE 2026-12-18: PyAutoArray#752…</summary>
 
 ```
 Continue the 'Plot a north arrow on every data image (imaging, interferometer, point source)' epic. Its canonical state lives in draft/feature/autoarray/plot_a_north_arrow_on_every_data.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Arrow in the shared plotting layer, on dataset plots (PyAutoArray) → 2 Fit subplots show it on their data panel (PyAutoArray, PyAutoGalaxy, PyAutoLens) → 3 Point-source data plots (PyAutoLens)
@@ -1868,14 +1867,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/campaign_zip_complete_pattern.md">autofit.campaign: zip_complete success check accepts a glob pattern</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1880">issue #1880</a> — issued 2026-12-18 — shipped — PR open, awaiting human /prm (decision-taken) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1881">PyAutoFit#1881</a></summary>
-
-```
-Use the start-dev skill. active/campaign_zip_complete_pattern.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or LogUniform…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1878">issue #1878</a> — issued 2026-12-18 — awaiting-input (fix pushed on branch, no PR; Witness holds only at n_quadrature &gt;= 128)</summary>
 
 ```
@@ -1940,58 +1931,10 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/944">issue #944</a> — issued 2026-10-21 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/945">PyAutoLens#945</a></summary>
-
-```
-Use the start-dev skill. active/interferometer_primary_beam_persistence_mirror.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference leg runs fp64…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1879">issue #1879</a> — issued 2026-12-18 — awaiting-input</summary>
 
 ```
 Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/749">issue #749</a> — issued 2026-12-11 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/750">PyAutoArray#750</a></summary>
-
-```
-Use the start-dev skill. active/joint_inversion_p1b_dataset_model_linear_map.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code> undefined)</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888">issue #888</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889">PyAutoGalaxy#889</a></summary>
-
-```
-Use the start-dev skill. active/lp_sersic_elliptical_effective_radius_nameerror.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/939">issue #939</a> — issued 2026-12-17 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/862">PyAutoBrain#862</a></summary>
-
-```
-Use the start-dev skill. active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP not release-ready: the per-factor searches are truncated…</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/126">issue #126</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/127">autofit_workspace_test#127</a></summary>
-
-```
-Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_py.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_mode</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/942">issue #942</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/943">PyAutoLens#943</a></summary>
-
-```
-Use the start-dev skill. active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md
 ```
 
 </details>
@@ -2028,26 +1971,10 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md">Arrow in the shared plotting layer, on dataset plots</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/751">issue #751</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/752">PyAutoArray#752</a></summary>
-
-```
-Use the start-dev skill. active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147">issue #147</a> — issued 2026-11-12 — workspace-dev</summary>
 
 ```
 Use the start-dev skill. active/pyautolens_ii_case_studies.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that does not exist</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/890">issue #890</a> — issued 2026-12-18 — library-dev (PR open; close-out merges) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/891">PyAutoGalaxy#891</a></summary>
-
-```
-Use the start-dev skill. active/sersic_gradient_decompose_convergence_via_mge_missing_method.md
 ```
 
 </details>
@@ -2065,7 +1992,7 @@ Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>10</b> task(s)</summary>
+<summary><b>9</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -2119,14 +2046,6 @@ Use the start-dev skill. draft/feature/autogalaxy/piemass_potential.md
 
 ```
 Use the route skill. start the planned PyAutoMind task latent-nan-guard-honest-run — its record is in planned.md
-```
-
-</details>
-
-<details><summary>📋 <b>interferometer-primary-beam-persistence-mirror</b> — filed 2026-10-21 — ready — PyAutoLens claim released 2026-10-21 (point-dataset-positions-panel shipped…</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/interferometer_primary_beam_persistence_mirror.md
 ```
 
 </details>
@@ -3813,51 +3732,38 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-18 | issued | <a href="active/campaign_zip_complete_pattern.md">autofit.campaign: zip_complete success check accepts a glob pattern</a> |
-| 2026-12-18 | issued | <a href="active/sersic_gradient_decompose_convergence_via_mge_missing_method.md"><code>mp.SersicGradient.decompose_convergence_via_mge</code> calls a method that…</a> |
-| 2026-12-18 | issued | <a href="active/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code>…</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
 | 2026-12-18 | filed | <a href="draft/bug/autofit/workspace_sweep_red_50264623743.md">Workspace sweep red on main: run 50264623743</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
-| 2026-12-18 | issued | <a href="active/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis.md">Maintenance: [over budget] 4 unit tests in…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-18 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP not release-ready: the…</a> |
+| 2026-12-18 | issued | <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or…</a> |
+| 2026-12-18 | filed | <a href="draft/bug/pyautobrain/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> |
+| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
+| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
+| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-18 | issued | <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or…</a> |
-| 2026-12-18 | filed | <a href="draft/bug/pyautobrain/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> |
-| 2026-12-18 | issued | <a href="active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md">Arrow in the shared plotting layer, on dataset plots</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
-| 2026-12-17 | issued | <a href="active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
-| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
-| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-16 | filed | <a href="draft/bug/pyautoheart/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
+| 2026-12-13 | filed | <a href="draft/feature/autolens/cluster_usability_certified_solve_flags.md">---</a> |
+| 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
+| 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
+| 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-13 | filed | <a href="draft/feature/autolens/cluster_usability_certified_solve_flags.md">---</a> |
-| 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
-| 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
-| 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
-| 2026-12-11 | issued | <a href="active/joint_inversion_p1b_dataset_model_linear_map.md">Joint inversion phase 1b: a per-dataset linear map and flux scale…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
-
-<details><summary>… 10 more (20 left)</summary>
-
-| Date | Event | Task |
-|------|-------|------|
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
@@ -3866,13 +3772,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 
-<details><summary>… 10 more (10 left)</summary>
+<details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
@@ -3881,8 +3787,21 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
+
+<details><summary>… 10 more (10 left)</summary>
+
+| Date | Event | Task |
+|------|-------|------|
 | 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
+| 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
+| 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
+| 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
+| 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
+| 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
+| 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
+| 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
+| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 
 </details>
 
