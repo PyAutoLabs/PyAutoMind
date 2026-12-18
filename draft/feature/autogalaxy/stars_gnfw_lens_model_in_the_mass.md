@@ -335,3 +335,7 @@ The follow-up science project on HST data (a new Cortex project, to start once i
 shipped); an M/L gradient; any change to how many-lens results are combined.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-11-25 from file:/mnt/c/Users/Jammy/Workspace/Science/development/stars_dm_slope/wiki/project/upstream_prompt.md -->
+
+## Answers from the human
+- Q62 (2026-12-18, ruling claimed, shift 2026-12-17-pm): (a) wait for hst-lensing-scripts to ship.
+- Q63 (2026-12-18, ruling unattended, shift 2026-12-17-pm): (a) make it ready: slice or size it so a shift can start it (the next phase is stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration, which is needs-slicing).
