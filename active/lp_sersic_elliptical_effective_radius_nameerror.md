@@ -12,6 +12,7 @@ Consequence: glance
 Witness: `ag.lp.Sersic(ell_comps=(0.2, 0.1), effective_radius=1.0).elliptical_effective_radius` returns `effective_radius / sqrt(axis_ratio)` (matching `ag.mp.Sersic`'s property for the same parameters) instead of raising `NameError`, with a unit test covering an elliptical and a spherical light Sersic; the rest of the suite passes.
 Review-minutes: 3
 Unattended: ready
+Verified: 2026-12-18 b191673a (PyAutoGalaxy)
 Lane: any
 Filed: 2026-11-30
 

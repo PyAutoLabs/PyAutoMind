@@ -191,3 +191,16 @@
 - note: no repo claim, branch or worktree. The flagged npz is packaged runtime data (tables.py loads it; package-data ships it), so the prompt action would break CertifiedPointSolver. Proposed: fix the detector in PyAutoBrain instead.
 - next: on "A", claim PyAutoBrain and follow the issue plan (_hygiene_artifacts.py skips declared package data, with a test); PR for /prm
 - tier: judge — merge mode: human /prm
+
+## lp-sersic-elliptical-effective-radius
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (47b22c9b-20e4-4968-9747-ceae130d49ec)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/lp-sersic-elliptical-effective-radius
+- repos:
+  - PyAutoGalaxy: feature/lp-sersic-elliptical-effective-radius
+- prompt: active/lp_sersic_elliptical_effective_radius_nameerror.md
+- heart-ack:
+  - [stale] release validation incomplete: no rehearsal for current source
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level: supervised)
