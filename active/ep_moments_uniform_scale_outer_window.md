@@ -32,3 +32,6 @@ A scale variable (`scale_variables` of a hierarchical factor) whose message is a
 ## Fix direction
 
 Map only the finite end of the scale support, or clip the transformed ends to the base message's own support. A Uniform or LogUniform prior already keeps the value positive.
+
+## Answers from the human
+- Q64 (2026-12-18, shift 2026-12-18-am question on PyAutoFit#1878): (a) Amend the Witness to: moments match scipy quad to 1e-6 at n_quadrature >= 128, and SUCCESS at the default n_quadrature. Ship the branch as it is; the default stays 64. https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7838660955

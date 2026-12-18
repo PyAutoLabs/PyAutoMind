@@ -26,16 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q64. ep_moments_uniform_scale_outer_window — EP moments fix works, but the Witness 1e-6 holds only at n_quadrature…
-- task: active/ep_moments_uniform_scale_outer_window.md
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609
-- kind: question
-- ask: EP moments fix works, but the Witness 1e-6 holds only at n_quadrature>=128 (default 64 gives <=3e-4). Amend the Witness, or raise the default?
-- options: (a) Amend the Witness to n_quadrature>=128 and ship the branch as is · (b) Raise the LaplaceOptimiser default n_quadrature from 64 to 128 · (c) Other: adaptive outer-rule refinement
-- shift: 2026-12-18-am
-- asked: 2026-12-18T09:50Z
-- worker: 97e92762
-
 ### Q65. jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp…
 - task: active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
@@ -795,6 +785,19 @@ the ruling on the prompt.
 - answered: 2026-12-18T08:32Z by Jammy2211 (issue)
 - answer: A: teach the hygiene artifacts detector to skip files a repo declares as package data, with a test (one small PyAutoBrain PR); PyAutoLens is untouched.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7834770912
+
+### Q64. ep_moments_uniform_scale_outer_window — EP moments fix works, but the Witness 1e-6 holds only at n_quadrature…
+- task: active/ep_moments_uniform_scale_outer_window.md
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7836719609
+- kind: question
+- ask: EP moments fix works, but the Witness 1e-6 holds only at n_quadrature>=128 (default 64 gives <=3e-4). Amend the Witness, or raise the default?
+- options: (a) Amend the Witness to n_quadrature>=128 and ship the branch as is · (b) Raise the LaplaceOptimiser default n_quadrature from 64 to 128 · (c) Other: adaptive outer-rule refinement
+- shift: 2026-12-18-am
+- asked: 2026-12-18T09:50Z
+- worker: 97e92762
+- answered: 2026-12-18T11:12Z by Jammy2211 (chat)
+- answer: (a) Amend the Witness to: moments match scipy quad to 1e-6 at n_quadrature >= 128, and SUCCESS at the default n_quadrature. Ship the branch as it is; the default stays 64.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7838660955
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 
