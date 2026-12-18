@@ -186,7 +186,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 3 running, 7 finished, 1 refusal reasons · tokens unknown of 15000000 (1211680 measured) (cache-read 27800262; 1 session(s) unmeasured) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:41:07Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
+Live: LIVE · 2 running, 8 finished, 1 refusal reasons · tokens 1338141 of 15000000 (cache-read 31953114) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:43:11Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
 
 _(nothing to review yet)_
 
@@ -1943,7 +1943,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/dr1_campaign_zip_success_checks.md">dr1.yaml: add zip_complete success checks per stage now that a pattern…</a> — <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/153">issue #153</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/dr1_campaign_zip_success_checks.md">dr1.yaml: add zip_complete success checks per stage now that a pattern…</a> — <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/153">issue #153</a> — issued 2026-12-18 — awaiting-merge (PR open, decision-taken: sed checks sersic_lens_model/vis; to /prm) — PRs: <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/154">euclid_strong_lens_modeling_pipeline#154</a></summary>
 
 ```
 Use the start-dev skill. active/dr1_campaign_zip_success_checks.md
@@ -2087,7 +2087,7 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
-<details><summary>📋 <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch length</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1811">issue #1811</a> — issued 2026-11-26 — awaiting-input</summary>
+<details><summary>📋 <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch length</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1811">issue #1811</a> — issued 2026-11-26 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/vmap_jit_recompiles_per_nautilus_batch_length.md
