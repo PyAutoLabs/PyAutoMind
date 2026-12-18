@@ -12,6 +12,7 @@ Consequence: glance
 Witness: either `SersicGradient.decompose_convergence_via_mge` is removed (no caller in PyAutoGalaxy, PyAutoLens or the workspaces), or it returns a decomposition that a unit test checks against `convergence_func` to a stated tolerance; it no longer raises `AttributeError`.
 Review-minutes: 3
 Unattended: ready
+Verified: 2026-12-18 b191673a (PyAutoGalaxy)
 Lane: any
 Filed: 2026-11-30
 
