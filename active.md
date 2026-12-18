@@ -229,6 +229,8 @@
 - prompt: active/joint_inversion_p2a_galaxy.md
 - repos:
   - PyAutoGalaxy: feature/joint-inversion-p2a-galaxy
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/893
+- status-note: PR open with decision-taken; human /prm
 
 ## no-run-ep-deterministic
 - issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/128
