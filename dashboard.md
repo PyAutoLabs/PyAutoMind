@@ -186,7 +186,7 @@ _(no open questions)_
 
 **Shift** (2026-12-18-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 3 finished, 1 refusal reasons · tokens unknown of 15000000 (498320 measured) (cache-read 7669591; 1 session(s) unmeasured) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:34:48Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
+Live: LIVE · 4 running, 5 finished, 1 refusal reasons · tokens unknown of 15000000 (812253 measured) (cache-read 15732243; 2 session(s) unmeasured) · review-at 2026-12-18T16:50:00+00:00 (as of 2026-12-18T14:36:54Z) · [shift issue #642](https://github.com/PyAutoLabs/PyAutoMind/issues/642#issuecomment-7843456191)
 
 _(nothing to review yet)_
 
@@ -1951,7 +1951,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> / <code>TruncatedGaussian</code> known failure</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/129">issue #129</a> — issued 2026-12-18 — workspace-dev</summary>
+<details><summary>📋 <a href="active/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> / <code>TruncatedGaussian</code> known failure</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/129">issue #129</a> — issued 2026-12-18 — ready-to-ship — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/131">autofit_workspace_test#131</a></summary>
 
 ```
 Use the start-dev skill. active/ep_conformance_stale_known_failure_truncated_gaussian.md
@@ -2031,7 +2031,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p2a_galaxy.md">Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy</a> — issued 2026-12-11</summary>
+<details><summary>📋 <a href="active/joint_inversion_p2a_galaxy.md">Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/892">issue #892</a> — issued 2026-12-11 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p2a_galaxy.md
@@ -2039,7 +2039,7 @@ Use the start-dev skill. active/joint_inversion_p2a_galaxy.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/128">issue #128</a> — issued 2026-12-18 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/128">issue #128</a> — issued 2026-12-18 — workspace-pr-open — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/130">autofit_workspace_test#130</a></summary>
 
 ```
 Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md
