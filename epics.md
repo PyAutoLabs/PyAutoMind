@@ -164,3 +164,15 @@ epic, never picked standalone.
 - ledger: draft/feature/autoreduce/data_reduction_epic.md
 - status: ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6a, 6b (2026-12-14) and both Astra reviews; D1-D4 ruled; skymatch fallback fixed (PyAutoReduce#128), stdpsf IVM sky fixed (#130), relative cache-root flat fixed (#133); frames-manifest Jacobian done (#135); next: registration-residual bug with 6c, DNA pin record, 6d, 6e, phase 3
 - notes: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1) → 9 release (9a) and ecosystem induction (9b; needs 1, 1b, 2, 4, 5, 6, 7, 8); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b; precedent cti-upkeep for phase 9.
+
+## plot-a-north-arrow-on-every-data
+- title: Plot a north arrow on every data image (imaging, interferometer, point source)
+- ledger: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
+- status: SLICED 2026-12-18 by `batch slice` into 3 children (draft/feature/autoarray/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md, draft/feature/autoarray/plot_a_north_arrow_on_every_data_s2_fit_subplots_show_it_on.md, draft/feature/autoarray/plot_a_north_arrow_on_every_data_s3_point_source_data_plots.md); the parent is unchanged and stays the ledger
+- notes: phases in order: 1 Arrow in the shared plotting layer, on dataset plots (PyAutoArray) → 2 Fit subplots show it on their data panel (PyAutoArray, PyAutoGalaxy, PyAutoLens) → 3 Point-source data plots (PyAutoLens)
+
+## stars-gnfw-lens-model-in-the-mass-s5-user-facing-migration
+- title: Move user-facing code to the split halo API
+- ledger: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md
+- status: SLICED 2026-12-18 by `batch slice` into 4 children (draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s1_autolens_workspace_scripts_and_notebooks.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s2_howtolens_tutorials.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md); the parent is unchanged and stays the ledger
+- notes: phases in order: 1 autolens_workspace scripts and notebooks (autolens_workspace) → 2 HowToLens tutorials (HowToLens) → 3 Assistant mass-profile pages (autolens_assistant, autogalaxy_assistant) → 4 autolens_workspace_test keeps the old and gains the new (autolens_workspace_test)

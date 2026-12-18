@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 29 |
+| [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 332 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 5 |
 
@@ -1691,6 +1691,88 @@ Use the start-dev skill. draft/research/autoreduce/rerun_p6a_witness_gaia_online
 </details>
 
 <details>
+<summary><b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — 3 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — ledger: <code>draft/feature/autoarray/plot_a_north_arrow_on_every_data.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 3 children…</summary>
+
+```
+Continue the 'Plot a north arrow on every data image (imaging, interferometer, point source)' epic. Its canonical state lives in draft/feature/autoarray/plot_a_north_arrow_on_every_data.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Arrow in the shared plotting layer, on dataset plots (PyAutoArray) → 2 Fit subplots show it on their data panel (PyAutoArray, PyAutoGalaxy, PyAutoLens) → 3 Point-source data plots (PyAutoLens)
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md">Arrow in the shared plotting layer, on dataset plots</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/plot_a_north_arrow_on_every_data_s2_fit_subplots_show_it_on.md">Fit subplots show it on their data panel</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_data_s2_fit_subplots_show_it_on.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/plot_a_north_arrow_on_every_data_s3_point_source_data_plots.md">Point-source data plots</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_data_s3_point_source_data_plots.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>Move user-facing code to the split halo API</b> — 4 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Move user-facing code to the split halo API</b> — ledger: <code>draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 4 children…</summary>
+
+```
+Continue the 'Move user-facing code to the split halo API' epic. Its canonical state lives in draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 autolens_workspace scripts and notebooks (autolens_workspace) → 2 HowToLens tutorials (HowToLens) → 3 Assistant mass-profile pages (autolens_assistant, autogalaxy_assistant) → 4 autolens_workspace_test keeps the old and gains the new (autolens_workspace_test)
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s1_autolens_workspace_scripts_and_notebooks.md">autolens_workspace scripts and notebooks</a> — autogalaxy · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s1_autolens_workspace_scripts_and_notebooks.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s2_howtolens_tutorials.md">HowToLens tutorials</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s2_howtolens_tutorials.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md">Assistant mass-profile pages</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md">autolens_workspace_test keeps the old and gains the new</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -2032,7 +2114,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 30 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 260 · local-dev 30 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
