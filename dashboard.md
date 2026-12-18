@@ -122,7 +122,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 11 finished, 2 refusal reasons · tokens unknown of 15000000 (1911290 measured) (close-outs 51048; cache-read 47392621; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:13:29Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 1 running, 12 finished, 2 refusal reasons · tokens 1987236 of 15000000 (close-outs 51048; cache-read 49476412) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:15:36Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
@@ -1906,7 +1906,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/944">issue #944</a> — issued 2026-10-21 — library-dev</summary>
+<details><summary>📋 <a href="active/interferometer_primary_beam_persistence_mirror.md">PyAutoLens mirror of the interferometer primary-beam persistence (docstring + round-trip test)</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/944">issue #944</a> — issued 2026-10-21 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/945">PyAutoLens#945</a></summary>
 
 ```
 Use the start-dev skill. active/interferometer_primary_beam_persistence_mirror.md
