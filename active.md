@@ -292,3 +292,16 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
+
+## north-arrow-dataset-plots
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/751
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (acca26e2-7798-4a25-9295-58629d4bad31)
+- status: library-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/north-arrow-dataset-plots
+- repos:
+  - PyAutoArray: feature/north-arrow-dataset-plots
+- prompt: active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md
+- heart-ack:
+  - [stale] release validation incomplete: no rehearsal for current source
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level: supervised)
