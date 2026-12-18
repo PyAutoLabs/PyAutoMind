@@ -13,7 +13,7 @@ Consequence: judge
 Unattended: never
 Lane: local-dev
 Source-key: attention:early-close-held:shift
-Seen: 1
+Seen: 2
 
 Filed by an attention session of Autonomic (master orchestrator). A repeat of the same fault bumps `Seen:` instead of filing a second draft.
 
