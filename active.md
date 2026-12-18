@@ -279,3 +279,14 @@
 - prompt: active/interferometer_primary_beam_persistence_mirror.md
 - repos:
   - PyAutoLens: feature/interferometer-primary-beam-persistence-mirror
+
+## jax-enable-x64-fp32-leg
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (7422be3f-b3af-4287-9f4f-95b07288e8a6)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/PyAutoFit/issues/1879#issuecomment-7837247345
+- prompt: active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+- note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
+- next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
+- tier: supervised — merge mode: human /prm

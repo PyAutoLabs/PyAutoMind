@@ -36,6 +36,16 @@ the ruling on the prompt.
 - asked: 2026-12-18T09:50Z
 - worker: 97e92762
 
+### Q65. jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp…
+- task: active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
+- kind: question
+- ask: JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp32 row has x64 False). Close it, or add a PyAutoFit test pinning X64_WARNING's claim?
+- options: (a) Close as fixed by Nerves#223; retire the draft · (b) Small PyAutoFit PR: subprocess test pinning the env behaviour X64_WARNING describes (recommended) · (c) (b) plus an autofit_inference README note on pre-#223 fp32 legs
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:11Z
+- worker: 7422be3f
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
