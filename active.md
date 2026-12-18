@@ -290,3 +290,17 @@
   - PyAutoArray: feature/north-arrow-fit-subplots
   - PyAutoGalaxy: feature/north-arrow-fit-subplots
   - PyAutoLens: feature/north-arrow-fit-subplots
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/754
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/894
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/946
+
+## model-figure-tuple-relations
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1886
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-pm (03434fb2-a55b-4086-b54b-6a0dccbf4309)
+- status: library-dev
+- prompt: active/model_figure_tuple_component_relations.md
+- worktree: ~/Code/PyAutoLabs-wt/model-figure-tuple-relations
+- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - PyAutoFit: feature/model-figure-tuple-relations
