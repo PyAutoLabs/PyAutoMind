@@ -276,3 +276,16 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## north-arrow-fit-subplots
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/753
+- prompt: active/plot_a_north_arrow_on_every_data_s2_fit_subplots_show_it_on.md
+- session: shift worker 2026-12-18-pm (31e7d4f3)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/north-arrow-fit-subplots
+- heart-ack:
+  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
+- repos:
+  - PyAutoArray: feature/north-arrow-fit-subplots
+  - PyAutoGalaxy: feature/north-arrow-fit-subplots
+  - PyAutoLens: feature/north-arrow-fit-subplots
