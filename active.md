@@ -215,3 +215,16 @@
 - prompt: active/ep_moments_uniform_scale_outer_window.md
 - repos:
   - PyAutoFit: feature/ep-moments-uniform-scale-outer-window
+
+## sersic-gradient-remove-dead-mge
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/890
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (0b805249-c4f9-4d08-8647-f50aa59d5297)
+- status: library-dev
+- prompt: active/sersic_gradient_decompose_convergence_via_mge_missing_method.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/sersic-gradient-remove-dead-mge
+- repos:
+  - PyAutoGalaxy: feature/sersic-gradient-remove-dead-mge
+- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+- heart-ack:
+  - [stale] release validation incomplete: no rehearsal for current source
