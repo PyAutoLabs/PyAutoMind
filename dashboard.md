@@ -2039,7 +2039,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/model_figure_tuple_component_relations.md">Model figures: annotate relations on tuple components</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1886">issue #1886</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/model_figure_tuple_component_relations.md">Model figures: annotate relations on tuple components</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1886">issue #1886</a> — issued 2026-12-18 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1887">PyAutoFit#1887</a></summary>
 
 ```
 Use the start-dev skill. active/model_figure_tuple_component_relations.md
