@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 22 |
-| [Epics](#epics) | 31 |
+| [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 26 |
 | [Planned](#planned) | 10 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 338 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1733,6 +1733,51 @@ Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_m
 </details>
 
 <details>
+<summary><b>Model stars in real reduced data with PyAutoFit + PyAutoArray + DatasetModel…</b> — 4 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Model stars in real reduced data with PyAutoFit + PyAutoArray + DatasetModel…</b> — ledger: <code>draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 4 children…</summary>
+
+```
+Continue the 'Model stars in real reduced data with PyAutoFit + PyAutoArray + DatasetModel…' epic. Its canonical state lives in draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Birth `autoreduce_workspace_test` () → 2 Mosaic stars () → 3 Exposure stars with `DatasetModel` () → 4 Linear map and write-up ()
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s1_birth_autoreduce_workspace_test.md">Birth <code>autoreduce_workspace_test</code></a> — autoreduce_workspace · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s1_birth_autoreduce_workspace_test.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s2_mosaic_stars.md">Mosaic stars</a> — autoreduce_workspace · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s2_mosaic_stars.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s3_exposure_stars_with_datasetmodel.md">Exposure stars with <code>DatasetModel</code></a> — autoreduce_workspace · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s3_exposure_stars_with_datasetmodel.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s4_linear_map_and_write_up.md">Linear map and write-up</a> — autoreduce_workspace · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s4_linear_map_and_write_up.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -2106,7 +2151,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 33 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 253 · local-dev 37 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>

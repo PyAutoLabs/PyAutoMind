@@ -176,3 +176,9 @@ epic, never picked standalone.
 - ledger: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md
 - status: SLICED 2026-12-18 by `batch slice` into 4 children (draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s1_autolens_workspace_scripts_and_notebooks.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s2_howtolens_tutorials.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md); the parent is unchanged and stays the ledger
 - notes: phases in order: 1 autolens_workspace scripts and notebooks (autolens_workspace) → 2 HowToLens tutorials (HowToLens) → 3 Assistant mass-profile pages (autolens_assistant, autogalaxy_assistant) → 4 autolens_workspace_test keeps the old and gains the new (autolens_workspace_test)
+
+## model-stars-in-real-reduced-data-with
+- title: Model stars in real reduced data with PyAutoFit + PyAutoArray + DatasetModel…
+- ledger: draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md
+- status: SLICED 2026-12-18 by `batch slice` into 4 children (draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s1_birth_autoreduce_workspace_test.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s2_mosaic_stars.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s3_exposure_stars_with_datasetmodel.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s4_linear_map_and_write_up.md); the parent is unchanged and stays the ledger
+- notes: phases in order: 1 Birth `autoreduce_workspace_test` () → 2 Mosaic stars () → 3 Exposure stars with `DatasetModel` () → 4 Linear map and write-up ()
