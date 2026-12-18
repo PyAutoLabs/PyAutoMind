@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -190,7 +190,15 @@ _(last shift 2026-12-18-am — closed, nothing to review · [shift issue #641](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 22
+**Highest priority** (filed as `high`) — showing 12 of 23
+
+<details><summary>📋 <a href="draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> / <code>TruncatedGaussian</code> known failure</a> — autofit_workspace_test · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -280,15 +288,7 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 </details>
 
-<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 63
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 64
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -378,10 +378,10 @@ Use the start-dev skill. draft/refactor/autoarray/sparse_operator_int32_indexes.
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> / <code>TruncatedGaussian</code> known failure</a> — autofit_workspace_test · small · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
+Use the start-dev skill. draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md
 ```
 
 </details>
@@ -2136,7 +2136,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 37 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 254 · local-dev 37 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2600,7 +2600,15 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 53</summary>
+<summary><b>bug</b> — 54</summary>
+
+<details><summary>📋 <a href="draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> / <code>TruncatedGaussian</code> known failure</a> — autofit_workspace_test · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3804,15 +3812,16 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-18 | issued | <a href="active/ep_moments_uniform_scale_outer_window.md">EP moments projection refuses a scale variable with a Uniform or…</a> |
+| 2026-12-18 | filed | <a href="draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md">EP conformance: remove the stale <code>Laplace moments</code> /…</a> |
 | 2026-12-18 | filed | <a href="draft/bug/pyautobrain/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
-| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-16 | filed | <a href="draft/bug/pyautoheart/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
@@ -3822,12 +3831,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
 | 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
@@ -3837,12 +3846,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
@@ -3852,12 +3861,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-26 | issued | <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autolens/deflections_simulator_no_psf_padding.md">PyAutoLens <code>via_deflections_galaxies_from</code> simulates without PSF…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
-| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
@@ -3867,7 +3876,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
-| 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 
 </details>
 
@@ -3945,7 +3953,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-57 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+58 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3975,6 +3983,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
+- `draft/bug/autofit_workspace_test/ep_conformance_stale_known_failure_truncated_gaussian.md — unknown theme keyword(s): expectation-propagation, smoke`
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
