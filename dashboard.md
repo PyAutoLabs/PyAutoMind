@@ -122,7 +122,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 2 running, 12 finished, 2 refusal reasons · tokens unknown of 15000000 (2188880 measured) (close-outs 51048; cache-read 55585681; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:27:16Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 1 running, 13 finished, 2 refusal reasons · tokens 2419789 of 15000000 (close-outs 51048; cache-read 63661058) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T10:37:52Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
@@ -1986,7 +1986,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md">Arrow in the shared plotting layer, on dataset plots</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/751">issue #751</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md">Arrow in the shared plotting layer, on dataset plots</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/751">issue #751</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/752">PyAutoArray#752</a></summary>
 
 ```
 Use the start-dev skill. active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md
