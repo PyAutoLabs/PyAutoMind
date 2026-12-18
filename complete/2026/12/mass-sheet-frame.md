@@ -12,8 +12,6 @@ PyAutoGalaxy suite 3108 passed, 4 skipped; PyAutoLens 1367 passed, 1 xfailed; CI
 
 Known limit, documented: `PointSolver(magnification_threshold=...)` acts on the magnification of the fitted lens, lambda_0^2 times the physical one, so automatic positions from a frame fit can lose faint images.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/928
 
 ## Original prompt
 

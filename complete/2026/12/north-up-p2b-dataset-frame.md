@@ -8,10 +8,6 @@ Review: two Astra rounds (9 + 7 findings), all fixed; left by design — the scr
 
 Tests: Fit 4591, Array 2859, Galaxy 2898, Lens 1351 passed.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1858
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/744
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/924
 
 ## Original prompt
 

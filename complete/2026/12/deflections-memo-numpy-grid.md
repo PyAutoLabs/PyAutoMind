@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/866
 - completed: 2026-12-16
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868
 - summary: |
     Merged 68470ab4 on the human's /prm; CI was green. `Galaxy`, `Galaxies`, `Basis` and `MassSheetFrame` crashed with `xp=jnp` on a NumPy grid when the result was not already in the deflections memo. The JAX fold in `deflections_memo.py` evaluated on the grid's NumPy twin, which is None for a grid that is already NumPy; it now uses the grid itself.
     Present since 4550cc85 (2026-09-03), so released versions have it until the next release.

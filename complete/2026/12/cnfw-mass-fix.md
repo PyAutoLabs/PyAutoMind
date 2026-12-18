@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/881
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882
 - summary: `cNFWMCRLudlow(Sph)` and `cNFWMCRScatterLudlow(Sph)` enclose the `mass_at_200` they are given. They were too massive (7% at f_c 0.01, over 2x at 0.1, about 1e10 above about 0.2, where a clamp applied) because the mass integral divided by (1 + f_c)^2 instead of (1 - f_c)^2. The M200, r200 and concentration read back from any cored NFW account for its core.
 - witness: passed. The mass from a numerical integral of the density equals `mass_at_200` to 1e-6 for f_c from 1e-4 to 1 in six cored classes, on NumPy and JAX, and `mass_at_200_solar_masses` returns it. In 162 cases of the relation and virial-mass classes only `kappa_s` of the four cored classes changed.
 - results change: refit any model which used the four classes (releases up to and including 2026.12.17.1). Identifiers do not change, so restart an unfinished fit. No science project was found to use them (scripts and notes searched, not output folders).

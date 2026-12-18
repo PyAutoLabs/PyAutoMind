@@ -10,7 +10,6 @@ PyAutoGalaxy suite 3059 passed, 3 skipped; CI green on both Python versions, the
 
 Left for later: the wrong JAX gradient of `mp.gNFW` at zero ellipticity (its own task), the PyAutoLens API docs for these profiles (slice 2), the concentration split (slice 3), the workspace example (slice 4), the user-facing migration (slice 5).
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856
 
 ## Original prompt
 

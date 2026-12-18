@@ -3,8 +3,6 @@
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/938
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/938
 - summary: part 1 of slice 5 of stars-gnfw-lens-model-in-the-mass. The docstring of each of the 18 relation and virial-mass classes names the M200 class which gives the same halo, and the API pages list the M200 classes first. A cluster CSV file stores a mass-concentration relation as `Ludlow16(scatter_sigma=0.7)` and reads it back (it was written as `<... object at 0x...>`). No deprecation warning.
 - witness: passed. A halo with a default, numerical, Ludlow16 or Duffy08 concentration reads back from a CSV file as the same halo, and a test shows that the class named in each docstring gives the same halo to 1e-8.
 - gotchas: `test__potential_2d_from__zero_at_centre_and_basis_is_fast` (30 s limit) has failed twice while two suites ran at once; it takes about 22 s alone.

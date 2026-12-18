@@ -3,7 +3,6 @@
 - Issue: https://github.com/PyAutoLabs/PyAutoLens/issues/921
 - PRs:
   - https://github.com/PyAutoLabs/PyAutoLens/pull/922 (merged 2026-12-12, `aeb10ddbb`)
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/922
 - Epic: cluster-usability, phase 3.8.
 
 ## Why

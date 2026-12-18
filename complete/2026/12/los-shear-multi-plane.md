@@ -3,8 +3,6 @@
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/934
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/934
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875
 - summary: |
     Merged on the human's command in chat; CI was green. `LineOfSightPrediction.multi_plane_from` gives the exact convergence, shear, reduced shear and rotation of each sight line from a list of perturbers, with the multi-plane recursion of the light path and its Jacobians. The first-order results are unchanged.
     Changed from the prompt: the bent path alone corrects the prediction for point masses but not for halos, where the lensing of one perturber by another is missing (error 2e-3 for a shear of 0.03 and a convergence of 0.11). The recursion includes both.

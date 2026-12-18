@@ -3,7 +3,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1864
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1865
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1865
 
 `EPMeanField.log_evidence` was wrong wherever three or more messages met at a variable (any parameter shared by
 two or more datasets) and wherever updates were damped. Each update now stores the log scale of the message it

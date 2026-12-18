@@ -9,7 +9,6 @@ Sersic potential and SersicCore deflections from CSEs: PyAutoLabs/PyAutoGalaxy#8
 
 Not fixed: the CSE fit stops at about 7 arcsec, and the potential and `SersicCore` deflections now carry that drift. See `draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md`.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/872
 
 ## Original prompt
 

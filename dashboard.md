@@ -15,7 +15,7 @@
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 5 |
+| [Pending release](#pending-release) | 1 |
 
 > ⚠️ **Needs lifecycle reconciliation** — these draft prompts record a fix PR in their body: the work looks done, but the prompt never advanced, so it still renders as backlog:
 
@@ -3994,60 +3994,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#748](https://github.com/PyAutoLabs/PyAutoArray/pull/748) — `active/joint_inversion_p1_joint_inversion.md`
-- [PyAutoArray#744](https://github.com/PyAutoLabs/PyAutoArray/pull/744) — `complete/2026/12/north-up-p2b-dataset-frame.md`
-- [PyAutoArray#743](https://github.com/PyAutoLabs/PyAutoArray/pull/743) — `complete/2026/12/north-up-typed-writers.md`
-
-**PyAutoFit**
-
-- [PyAutoFit#1869](https://github.com/PyAutoLabs/PyAutoFit/pull/1869) — `complete/2026/12/ep-conformance-suite.md`
-- [PyAutoFit#1865](https://github.com/PyAutoLabs/PyAutoFit/pull/1865) — `complete/2026/12/ep-log-evidence.md`
-- [PyAutoFit#1871](https://github.com/PyAutoLabs/PyAutoFit/pull/1871) — `complete/2026/12/ep-output-identity.md`
-- [PyAutoFit#1873](https://github.com/PyAutoLabs/PyAutoFit/pull/1873) — `complete/2026/12/ep-refuse-point-searches.md`
-- [PyAutoFit#1867](https://github.com/PyAutoLabs/PyAutoFit/pull/1867) — `complete/2026/12/ep-tied-prior-count.md`
-- [PyAutoFit#1857](https://github.com/PyAutoLabs/PyAutoFit/pull/1857) — `complete/2026/12/north-up-p2a-fit-identifier.md`
-- [PyAutoFit#1858](https://github.com/PyAutoLabs/PyAutoFit/pull/1858) — `complete/2026/12/north-up-p2b-dataset-frame.md`
-- [PyAutoFit#1862](https://github.com/PyAutoLabs/PyAutoFit/pull/1862) — `complete/2026/12/prior-vectorized-ep-cavity.md`
-- [PyAutoFit#1863](https://github.com/PyAutoLabs/PyAutoFit/pull/1863) — `complete/2026/12/prior-vectorized-ep-cavity.md`
-
-**PyAutoGalaxy**
-
-- [PyAutoGalaxy#850](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/850) — `complete/2026/12/adapt-cache-zoom-miss.md`
-- [PyAutoGalaxy#870](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870) — `complete/2026/12/chameleon-clamp-gnfw-potential.md`
-- [PyAutoGalaxy#882](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/882) — `complete/2026/12/cnfw-mass-fix.md`
-- [PyAutoGalaxy#874](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/874) — `complete/2026/12/cse-loop-jax-compile.md`
-- [PyAutoGalaxy#868](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/868) — `complete/2026/12/deflections-memo-numpy-grid.md`
-- [PyAutoGalaxy#880](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/880) — `complete/2026/12/elliptical-power-law-multipoles.md`
-- [PyAutoGalaxy#884](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/884) — `complete/2026/12/elliptical-power-law-multipoles.md`
-- [PyAutoGalaxy#867](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867) — `complete/2026/12/gnfw-m200-inner-slope.md`
-- [PyAutoGalaxy#885](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/885) — `complete/2026/12/halo-split-api-docs.md`
-- [PyAutoGalaxy#865](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/865) — `complete/2026/12/lens-calc-jacobian-rotation.md`
-- [PyAutoGalaxy#875](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/875) — `complete/2026/12/los-shear-multi-plane.md`
-- [PyAutoGalaxy#861](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/861) — `complete/2026/12/mass-sheet-frame.md`
-- [PyAutoGalaxy#862](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862) — `complete/2026/12/mge-clamp-ell-comps-gradient.md`
-- [PyAutoGalaxy#852](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/852) — `complete/2026/12/north-up-p2b-dataset-frame.md`
-- [PyAutoGalaxy#848](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848) — `complete/2026/12/north-up-typed-writers.md`
-- [PyAutoGalaxy#877](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/877) — `complete/2026/12/physical-units-profiles.md`
-- [PyAutoGalaxy#879](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/879) — `complete/2026/12/physical-units-profiles.md`
-- [PyAutoGalaxy#872](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/872) — `complete/2026/12/sersic-cse-potential.md`
-- [PyAutoGalaxy#856](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/856) — `complete/2026/12/stars-gnfw-building-blocks.md`
-
-**PyAutoLens**
-
-- [PyAutoLens#922](https://github.com/PyAutoLabs/PyAutoLens/pull/922) — `complete/2026/12/cluster-shared-family-tracing.md`
-- [PyAutoLens#929](https://github.com/PyAutoLabs/PyAutoLens/pull/929) — `complete/2026/12/effective-los-shear.md`
-- [PyAutoLens#937](https://github.com/PyAutoLabs/PyAutoLens/pull/937) — `complete/2026/12/elliptical-power-law-multipoles.md`
-- [PyAutoLens#938](https://github.com/PyAutoLabs/PyAutoLens/pull/938) — `complete/2026/12/halo-split-api-docs.md`
-- [PyAutoLens#934](https://github.com/PyAutoLabs/PyAutoLens/pull/934) — `complete/2026/12/los-shear-multi-plane.md`
-- [PyAutoLens#931](https://github.com/PyAutoLabs/PyAutoLens/pull/931) — `complete/2026/12/los-shear-prediction.md`
-- [PyAutoLens#935](https://github.com/PyAutoLabs/PyAutoLens/pull/935) — `complete/2026/12/los-shear-weak-lensing.md`
-- [PyAutoLens#928](https://github.com/PyAutoLabs/PyAutoLens/pull/928) — `complete/2026/12/mass-sheet-frame.md`
-- [PyAutoLens#924](https://github.com/PyAutoLabs/PyAutoLens/pull/924) — `complete/2026/12/north-up-p2b-dataset-frame.md`
-- [PyAutoLens#923](https://github.com/PyAutoLabs/PyAutoLens/pull/923) — `complete/2026/12/north-up-typed-writers.md`
-- [PyAutoLens#936](https://github.com/PyAutoLabs/PyAutoLens/pull/936) — `complete/2026/12/physical-units-profiles.md`
-
-**PyAutoNerves**
-
-- [PyAutoNerves#227](https://github.com/PyAutoLabs/PyAutoNerves/pull/227) — `complete/2026/12/north-up-typed-writers.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

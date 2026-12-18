@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/927
 - completed: 2026-12-16
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/929
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/929
 - summary: |
     Merged d76bbafc on the human's command in chat; CI was green. Slice 1 of the line-of-sight shear model of Fleury, Larena & Uzan (2021) and Hogg et al. (arXiv:2501.16292): `al.LineOfSightField` (three sight-line shears) and `al.LineOfSightMinimalField` (reduced model, two parameters by default, five for Hogg's), passed through `Tracer(fields=...)`.
     The code is in `autolens/lens/line_of_sight/`; a lens plane holding such a field computes its own deflections. First built in PyAutoGalaxy (PyAutoGalaxy#859, closed unmerged), then moved and slimmed on the human's direction. Needed PyAutoGalaxy#865 first.

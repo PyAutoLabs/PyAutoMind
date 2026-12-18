@@ -4,7 +4,6 @@
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1867
 - merged: 2026-12-17, on the human's "Merge when green"
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1867
 
 ### What shipped
 - `AbstractDeclarativeFactor.prior_counts` counts a prior once per factor, not once per path. One centre shared by 20 Gaussians started with a cavity 4.47 times too wide (base space), and its first update raised `ProjectionException`.

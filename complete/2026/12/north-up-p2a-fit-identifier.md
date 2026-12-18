@@ -4,7 +4,6 @@ Shipped: PyAutoFit#1857 (issue #1856). Tests: 39 in `test_analysis_tag.py`, each
 
 Next: 2b (`draft/feature/autogalaxy/north_up_p2b_dataset_frame_and_aggregator.md`) supplies the tag from the dataset sky frame; 2c independent; 2d needs the marker-migration ruling.
 
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1857
 
 ## Original prompt
 

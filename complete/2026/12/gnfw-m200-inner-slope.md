@@ -8,7 +8,6 @@ M200, r200 and the concentration of a gNFW now use its inner slope: PyAutoLabs/P
 
 Not covered: `cNFW` also uses the NFW relation and ignores its core. M200 is 0.1% too high for the default 0.01 arcsec core and 4.7% too high for a 0.5 arcsec core (`kappa_s = 0.06`, `scale_radius = 10`).
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/867
 
 ## Original prompt
 

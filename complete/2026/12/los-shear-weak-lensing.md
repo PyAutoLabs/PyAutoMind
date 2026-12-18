@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/933
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/935
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/935
 - summary: |
     Merged on the human's command in chat; CI was green. `FitWeak` and `SimulatorShearYX` raise `LineOfSightException` for a tracer with a `LineOfSightMinimalField`, through the general `Tracer.has_true_source_plane`. `LineOfSightMinimalField.field_from(shear_ds)` returns the full field. This changes the behaviour of release 2026.12.17.1, which accepted the minimal field.
     The offset is (1 - kappa)(gamma_od - gamma_ds) to first order, with kappa the convergence of the lens at the galaxy, so it is a constant only far from the lens.

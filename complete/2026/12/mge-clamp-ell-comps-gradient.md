@@ -10,7 +10,6 @@ Correct JAX `ell_comps` gradients near (0, 0) for every MGE and Gaussian mass pr
 
 Left: the Chameleon profiles have the same fault at about 300 to 500 times, in `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/862
 
 ## Original prompt
 

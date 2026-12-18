@@ -11,10 +11,6 @@ Evidence: unit suites Nerves 399, Array 2828, Galaxy 2858 (+3 skipped), Lens 134
 Release: Nerves -> Array -> Galaxy -> Lens; replace the `TODO(release)` dependency floors with the tagged versions.
 Follow-up: draft/bug/autogalaxy/adapt_image_cache_always_misses_when_fits.md (adapt cache misses under `fits_are_zoomed`; unblocked now #848 merged).
 
-- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/227
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/743
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/848
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/923
 
 ## Original prompt
 

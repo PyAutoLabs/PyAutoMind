@@ -8,7 +8,6 @@ Chameleon gradients at zero ellipticity and the gNFW potential for steep inner s
 
 This also finishes item 2 of `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`; its dPIE and NFW items stay open. Found on the way: `complete/2026/12/sersic-cse-potential.md`.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/870
 
 ## Original prompt
 

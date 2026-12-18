@@ -2,7 +2,6 @@
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1873 — MERGED b329f639c3 on the human's word
 - workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/123 — MERGED d4d7da291a on the human's word
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1873
 
 ### What shipped
 

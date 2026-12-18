@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/930
 - completed: 2026-12-17
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/931
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/931
 - summary: |
     Merged on the human's command in chat; CI was green. Slice 2 of the line-of-sight shear model: `al.LineOfSightPrediction` predicts the shear and convergence of each sight line from a list of perturbers, to first order, and builds the matching full or minimal field. `tracer_from` refuses a perturber which is also in the galaxies.
     The code is `autolens/lens/line_of_sight/prediction.py`, with the distance ratios `shear_ratio_od_from` and `shear_ratio_ds_from`.
