@@ -203,22 +203,12 @@
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
 
-## no-run-ep-deterministic
-- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/128
-- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md
-- session: shift worker 2026-12-18-pm (6d965212-b098-459b-b32d-1e1ef503b4bc)
-- status: workspace-dev
-- worktree: ~/Code/PyAutoLabs-wt/no-run-ep-deterministic
-- heart-ack:
-  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
-- repos:
-  - autofit_workspace_test: feature/no-run-ep-deterministic
-
 ## ep-conformance-stale-known-failure
 - issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/129
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-pm (b075b4b4-6cd1-4371-9609-be352ede6e05)
-- status: workspace-dev
+- status: ready-to-ship
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/131
 - prompt: active/ep_conformance_stale_known_failure_truncated_gaussian.md
 - heart-ack:
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
@@ -227,3 +217,24 @@
   - autofit_workspace_test: feature/ep-conformance-stale-known-failure
 - summary: |
     Remove the stale Laplace moments / TruncatedGaussian KNOWN_FAILURES entry fixed by PyAutoFit#1877.
+
+## joint-inversion-p2a-galaxy
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/892
+- session: shift worker 2026-12-18-pm (1866fa4e)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p2a-galaxy
+- prompt: active/joint_inversion_p2a_galaxy.md
+- repos:
+  - PyAutoGalaxy: feature/joint-inversion-p2a-galaxy
+
+## no-run-ep-deterministic
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/128
+- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_deterministic_py.md
+- session: shift worker 2026-12-18-pm (6d965212-b098-459b-b32d-1e1ef503b4bc)
+- status: workspace-pr-open
+- worktree: ~/Code/PyAutoLabs-wt/no-run-ep-deterministic
+- heart-ack:
+  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
+- repos:
+  - autofit_workspace_test: feature/no-run-ep-deterministic
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/130

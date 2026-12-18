@@ -15,6 +15,7 @@ Consequence: glance
 Witness: `python -m autofit.campaign validate hpc/campaign/dr1.yaml` passes against a PyAutoFit whose `zip_complete` accepts a glob or directory, with a `success: {zip_complete: ..., members: [files/samples_summary.json]}` check on `vis_lp`, `vis_pix` and `sed`; a `status` run over a small fixture tree with one `<hash>.zip` per finished lens marks those tasks succeeded and flags a lens with no zip, two zips, or a zip missing `files/samples_summary.json`; the "Success checks ... left out for now" comment in `dr1.yaml` is replaced by the checks
 Review-minutes: 3
 Unattended: ready
+Verified: 2026-12-18 aab34ded (euclid_strong_lens_modeling_pipeline)
 Lane: any
 Epic: hpc-campaign
 Phase: 5f
