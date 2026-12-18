@@ -26,15 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q61. maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce — see the question on the issue
-- task: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835
-- kind: question
-- ask: see the question on the issue
-- shift: 2026-12-17-pm
-- asked: 2026-12-17T20:45Z
-- worker: 9ee82633
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -752,6 +743,18 @@ the ruling on the prompt.
 - worker: readiness pass
 - answered: 2026-12-18T08:22Z by Jammy2211 (chat)
 - answer: (a) make it ready: slice or size it so a shift can start it (the next phase is stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration, which is needs-slicing).
+
+### Q61. maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce — see the question on the issue
+- task: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835
+- kind: question
+- ask: see the question on the issue
+- shift: 2026-12-17-pm
+- asked: 2026-12-17T20:45Z
+- worker: 9ee82633
+- answered: 2026-12-18T08:32Z by Jammy2211 (issue)
+- answer: A: teach the hygiene artifacts detector to skip files a repo declares as package data, with a test (one small PyAutoBrain PR); PyAutoLens is untouched.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7834770912
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

@@ -45,3 +45,6 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: artifacts:PyAutoLens:autolens/point/solver/certified/data/certified_jax_tables.npz -->
 <!-- filed 2026-12-17 by the maintenance writer (PyAutoBrain#733) -->
+
+## Answers from the human
+- Q61 (2026-12-18, shift 2026-12-17-pm question on PyAutoLens#939): A: teach the hygiene artifacts detector to skip files a repo declares as package data, with a test (one small PyAutoBrain PR); PyAutoLens is untouched. https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7834770912
