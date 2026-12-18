@@ -26,26 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q66. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is…
-- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
-- kind: ruling
-- gate: claimed
-- ask: `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is claimed by `lp-sersic-elliptical-effective-radius` in active.md with no coordination line naming it.
-- options: (a) wait for lp-sersic-elliptical-effective-radius to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-18-am
-- asked: 2026-12-18T10:44Z
-- worker: readiness pass
-
-### Q67. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so n…
-- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
-- kind: ruling
-- gate: unattended
-- ask: `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so no shift starts it.
-- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
-- shift: 2026-12-18-am
-- asked: 2026-12-18T10:44Z
-- worker: readiness pass
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -801,6 +781,30 @@ the ruling on the prompt.
 - answered: 2026-12-18T11:13Z by Jammy2211 (chat)
 - answer: (b) One small PyAutoFit PR adding a subprocess test that pins the behaviour X64_WARNING describes: JAX_ENABLE_X64=0 gives x64 off after import autofit; unset gives x64 on.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoFit/issues/1879#issuecomment-7838675542
+
+### Q66. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is…
+- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
+- kind: ruling
+- gate: claimed
+- ask: `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is claimed by `lp-sersic-elliptical-effective-radius` in active.md with no coordination line naming it.
+- options: (a) wait for lp-sersic-elliptical-effective-radius to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:44Z
+- worker: readiness pass
+- answered: 2026-12-18T11:17Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: plot_a_north_arrow_on_every_data is the epic ledger; its phases come in through the epic (sliced 2026-12-18 into 3 children; phase 1 is PyAutoArray#752).
+
+### Q67. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so n…
+- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
+- kind: ruling
+- gate: unattended
+- ask: `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:44Z
+- worker: readiness pass
+- answered: 2026-12-18T11:17Z by Jammy2211 (chat)
+- answer: (b) keep for an attended session: plot_a_north_arrow_on_every_data is the epic ledger; its phases come in through the epic (sliced 2026-12-18 into 3 children; phase 1 is PyAutoArray#752).
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

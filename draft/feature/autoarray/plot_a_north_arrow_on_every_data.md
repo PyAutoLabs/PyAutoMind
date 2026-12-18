@@ -38,3 +38,7 @@ Since the north-up default switch (released 2026.12.14.1), a dataset loaded from
 - Whether the visualization repos (`autolens_visualization`, `autogalaxy_visualization`) need a re-render; they are re-rendered each release anyway.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-18 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/a3efdf12-7e9e-401d-b416-42ed566d8d79/scratchpad/north_arrow.md -->
+
+## Answers from the human
+- Q66 (2026-12-18, ruling claimed, shift 2026-12-18-am): (b) keep for an attended session: plot_a_north_arrow_on_every_data is the epic ledger; its phases come in through the epic (sliced 2026-12-18 into 3 children; phase 1 is PyAutoArray#752).
+- Q67 (2026-12-18, ruling unattended, shift 2026-12-18-am): (b) keep for an attended session: plot_a_north_arrow_on_every_data is the epic ledger; its phases come in through the epic (sliced 2026-12-18 into 3 children; phase 1 is PyAutoArray#752).
