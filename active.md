@@ -297,8 +297,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/751
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (acca26e2-7798-4a25-9295-58629d4bad31)
-- status: library-dev
+- status: pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/752
 - worktree: /home/jammy/Code/PyAutoLabs-wt/north-arrow-dataset-plots
+- next: human /prm on PyAutoArray#752 (label decision-taken: interferometer dirty image follows Interferometer.sky_frame, always unknown until north-up phase 2c, so no real interferometer plot shows the arrow yet); then slice 2 (Fit subplots pass north_arrow=True on their data panel)
 - repos:
   - PyAutoArray: feature/north-arrow-dataset-plots
 - prompt: active/plot_a_north_arrow_on_every_data_s1_arrow_in_the_shared_plotting.md
