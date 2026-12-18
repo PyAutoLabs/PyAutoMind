@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 337 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -290,7 +290,7 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 63
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2087,6 +2087,14 @@ Use the start-dev skill. active/pyautolens_ii_case_studies.md
 
 </details>
 
+<details><summary>📋 <a href="active/split_fitness_batch_size_lh_vs_latent.md">Split <code>Fitness.batch_size</code> into <code>lh_batch_size</code> and <code>latent_batch_size</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1884">issue #1884</a> — issued 2026-07-15 — library-dev</summary>
+
+```
+Use the start-dev skill. active/split_fitness_batch_size_lh_vs_latent.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/vmap_jit_recompiles_per_nautilus_batch_length.md">vmap(jit) likelihood recompiles once per distinct Nautilus batch length</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1811">issue #1811</a> — issued 2026-11-26 — pr-open — awaiting close-out — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1883">PyAutoFit#1883</a></summary>
 
 ```
@@ -2178,7 +2186,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 39 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 252 · local-dev 39 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3678,20 +3686,12 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 12</summary>
+<summary><b>refactor</b> — 11</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
 ```
 Use the start-dev skill. draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/refactor/autofit/split_fitness_batch_size_lh_vs_latent.md">Split <code>Fitness.batch_size</code> into <code>lh_batch_size</code> and <code>latent_batch_size</code></a> — autofit · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/refactor/autofit/split_fitness_batch_size_lh_vs_latent.md
 ```
 
 </details>
