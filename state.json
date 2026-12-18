@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 17 in flight",
-  "updated": "2026-12-18T13:22:50Z",
+  "updated": "2026-12-18T13:30:46Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -54,19 +54,37 @@
       "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Unblock table in the digest, and rulings answered on an issue\u2026 (witness-exists)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md",
-      "prompt": "`draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/batch/_digest.py:2062; added by 6555b8b 2026-12-16 Merge pull request #859 from PyAutoLabs/feature/codex-shift-crash-reporting (Filed 2026-12-10)\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-17 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md \u2014 2026-12-17 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+      "prompt": "`draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/community/_ears_feed.py:31; added by 829a60d 2026-12-18 Merge pull request #862 from PyAutoLabs/feature/certified-tables-artifact-false-positive (Filed 2026-12-10)\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-18 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: dead or undocumented reference `config/generag.yaml` in autogalaxy_workspace/scripts/guide (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md",
+      "prompt": "`draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/sky-orientation-config-ref.md `## Original prompt` matches this draft's title (1.00): \"Maintenance: dead or undocumented reference `config/generag.yaml` in autogalaxy_workspace/scripts/gu\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-refs-autogalaxy-workspace-scripts-guides-units-sky-orientati --date 2026-12-18 --from-file <record-body.md> --prompt draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: [over budget] 1 unit test in `test_autolens/point/model/test_analysis_point_family.py` (Py (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md",
+      "prompt": "`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/fit-caching-test-speed.md `## Original prompt` matches this draft's body (0.95): \"Maintenance: [over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens;\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-model-test-analysis-508b7680 --date 2026-12-18 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
     },
     {
       "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard \u2014 failure (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md",
-      "prompt": "`draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-17 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-17 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+      "prompt": "`draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-18 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health \u2014 failure (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md",
+      "prompt": "`draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/brain-board-deploy-retry.md `## Original prompt` matches this draft's body (0.82): \"Maintenance: [red] ci_status: PyAutoBrain/workflows/Brain Board \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoheart-heart-health --date 2026-12-18 --from-file <record-body.md> --prompt draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
     },
     {
       "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md",
-      "prompt": "`draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-17 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md \u2014 2026-12-17 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+      "prompt": "`draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-18 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md \u2014 2026-12-18 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
     },
     {
       "severity": "yellow",
@@ -108,24 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1875 \u2014 Summary",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1875",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1877 \u2014 Summary",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1877",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#887 \u2014 Summary",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#889 \u2014 lp-sersic-elliptical-effective-radius",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889",
       "prompt": null
     }
   ]
