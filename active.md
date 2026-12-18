@@ -213,3 +213,17 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - autofit_workspace_test: feature/no-run-ep-deterministic
+
+## ep-conformance-stale-known-failure
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/129
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-pm (b075b4b4-6cd1-4371-9609-be352ede6e05)
+- status: workspace-dev
+- prompt: active/ep_conformance_stale_known_failure_truncated_gaussian.md
+- heart-ack:
+  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
+- worktree: ~/Code/PyAutoLabs-wt/ep-conformance-stale-known-failure
+- repos:
+  - autofit_workspace_test: feature/ep-conformance-stale-known-failure
+- summary: |
+    Remove the stale Laplace moments / TruncatedGaussian KNOWN_FAILURES entry fixed by PyAutoFit#1877.

@@ -17,6 +17,7 @@ Consequence: judge
 Witness: PyAutoGalaxy unit tests show that `ag.AnalysisImagingJoint` with one dataset returns the same figure of merit as `ag.AnalysisImaging` (≤ 1e-10 relative, numpy; ≤ 1e-8 JAX), that a 3-exposure joint pixelized fit equals the phase 1 stacked-mapping-matrix reference, and that R5.1/R5.2 violations raise naming the prior path.
 Review-minutes: 30
 Unattended: ready
+Verified: 2026-12-18 c34b7131 (PyAutoGalaxy)
 Lane: any
 Epic: joint-inversion
 Phase: 2a
