@@ -14,6 +14,7 @@ Consequence: judge
 Witness: a unit test in `test_moment_projection.py` with a hierarchical scale whose cavity is a `UniformPrior(0, 20)` or `LogUniformPrior(0.1, 100)` message returns SUCCESS from `LaplaceOptimiser(projection="moments")`, and its tilted moments of the scale (in base space) match `scipy.integrate.quad` to 1e-6.
 Review-minutes: 10
 Unattended: ready
+Issued: 2026-12-18
 Verified: 2026-12-18 81c63178 (PyAutoFit)
 Lane: any
 Epic: graphical-ep

@@ -204,3 +204,13 @@
 - heart-ack:
   - [stale] release validation incomplete: no rehearsal for current source
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level: supervised)
+
+## ep-moments-uniform-scale-outer-window
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878
+- issued: 2026-12-18
+- session: shift worker 2026-12-18-am (97e92762-538b-4004-9383-155cc8b49835)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/ep-moments-uniform-scale-outer-window
+- prompt: active/ep_moments_uniform_scale_outer_window.md
+- repos:
+  - PyAutoFit: feature/ep-moments-uniform-scale-outer-window
