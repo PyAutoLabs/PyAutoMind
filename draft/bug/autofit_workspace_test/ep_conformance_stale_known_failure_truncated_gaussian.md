@@ -14,6 +14,7 @@ Status: formalised
 Consequence: glance
 Review-minutes: 2
 Unattended: ready
+Verified: 2026-12-18 5eb5e237 (autofit_workspace_test)
 Lane: any
 Witness: `python scripts/graphical/ep_conformance/ep_laplace.py` exits 0 with all 20 cells passing, and the Heart workspace smoke leg `autofit_test graphical` is green
 Filed: 2026-12-18
