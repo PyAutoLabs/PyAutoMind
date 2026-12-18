@@ -50,3 +50,6 @@ Found by the A3b witness (PyAutoFit#1678 / PR #1681, record `complete/2026/10/se
 - Mark or invalidate the existing `*_fp32` rows in `autofit_inference` (and their Insight ingest) instead of silently re-running over them.
 
 **Completion criterion:** the Witness above, plus a note in the `autofit_inference` README or catalogue saying that fp32 rows before the fix were fp64.
+
+## Answers from the human
+- Q65 (2026-12-18, shift 2026-12-18-am question on PyAutoFit#1879): (b) One small PyAutoFit PR adding a subprocess test that pins the behaviour X64_WARNING describes: JAX_ENABLE_X64=0 gives x64 off after import autofit; unset gives x64 on. https://github.com/PyAutoLabs/PyAutoFit/issues/1879#issuecomment-7838675542

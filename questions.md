@@ -26,16 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q65. jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp…
-- task: active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
-- kind: question
-- ask: JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp32 row has x64 False). Close it, or add a PyAutoFit test pinning X64_WARNING's claim?
-- options: (a) Close as fixed by Nerves#223; retire the draft · (b) Small PyAutoFit PR: subprocess test pinning the env behaviour X64_WARNING describes (recommended) · (c) (b) plus an autofit_inference README note on pre-#223 fp32 legs
-- shift: 2026-12-18-am
-- asked: 2026-12-18T10:11Z
-- worker: 7422be3f
-
 ### Q66. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is…
 - task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 - kind: ruling
@@ -798,6 +788,19 @@ the ruling on the prompt.
 - answered: 2026-12-18T11:12Z by Jammy2211 (chat)
 - answer: (a) Amend the Witness to: moments match scipy quad to 1e-6 at n_quadrature >= 128, and SUCCESS at the default n_quadrature. Ship the branch as it is; the default stays 64.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoFit/issues/1878#issuecomment-7838660955
+
+### Q65. jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64 — JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp…
+- task: active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
+- kind: question
+- ask: JAX_ENABLE_X64 fp32 bug no longer reproduces (Nerves#223 fixed it; fp32 row has x64 False). Close it, or add a PyAutoFit test pinning X64_WARNING's claim?
+- options: (a) Close as fixed by Nerves#223; retire the draft · (b) Small PyAutoFit PR: subprocess test pinning the env behaviour X64_WARNING describes (recommended) · (c) (b) plus an autofit_inference README note on pre-#223 fp32 legs
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:11Z
+- worker: 7422be3f
+- answered: 2026-12-18T11:13Z by Jammy2211 (chat)
+- answer: (b) One small PyAutoFit PR adding a subprocess test that pins the behaviour X64_WARNING describes: JAX_ENABLE_X64=0 gives x64 off after import autofit; unset gives x64 on.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoFit/issues/1879#issuecomment-7838675542
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 
