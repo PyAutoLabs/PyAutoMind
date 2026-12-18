@@ -46,6 +46,26 @@ the ruling on the prompt.
 - asked: 2026-12-18T10:11Z
 - worker: 7422be3f
 
+### Q66. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is…
+- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
+- kind: ruling
+- gate: claimed
+- ask: `plot_a_north_arrow_on_every_data` cannot start: repo PyAutoGalaxy is claimed by `lp-sersic-elliptical-effective-radius` in active.md with no coordination line naming it.
+- options: (a) wait for lp-sersic-elliptical-effective-radius to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:44Z
+- worker: readiness pass
+
+### Q67. plot_a_north_arrow_on_every_data — `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so n…
+- task: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
+- kind: ruling
+- gate: unattended
+- ask: `plot_a_north_arrow_on_every_data` is Unattended: needs-slicing, so no shift starts it.
+- options: (a) make it ready (slice or size it) · (b) keep it for an attended session · (c) drop it from the queue
+- shift: 2026-12-18-am
+- asked: 2026-12-18T10:44Z
+- worker: readiness pass
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
