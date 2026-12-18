@@ -15,6 +15,7 @@ Consequence: judge
 Witness: in PyAutoArray's unit tests, `DatasetModel.transformed_grid_from` with `grid_linear_map=None` is bit-identical to today's `Grid2D.subtracted_and_rotated_from` path on the lp, pixelization and blurring grids; `DatasetModel.from_wcs` on a synthetic header with known roll, anisotropic scales, skew and an up-down flip matches `astropy.wcs` on the cutout corners to better than 1e-6 arcsec; and the true model through `FitImaging` with a skewed, anisotropic map gives chi-squared per pixel in [0.9, 1.1] while the transposed map gives more than 1.5.
 Review-minutes: 20
 Unattended: ready
+Verified: 2026-12-18 f2fc5152 (PyAutoArray)
 Lane: any
 Epic: joint-inversion
 Phase: 1b
