@@ -1,3 +1,13 @@
+## Summary
+Retired as covered by `ep-moments-transform-jacobian` (PyAutoLabs/PyAutoFit#1877, PyAutoLabs/autofit_workspace_test#125). The shift worker on this task was dropped and stopped on 2026-12-17 because it overlapped that fix; the merged fix did this task's work.
+
+## Verification
+- First half of the witness held: on autofit_workspace_test main (after #125), `config/build/no_run.yaml` no longer lists `analytic_gaussian_priors`.
+- Second half: the script gives `PARITY: PASS (48/48)` in about 1.5 min (independent Opus adversary review, 2026-12-18), and PR #125's smoke CI passed. Whether it stays under the nightly smoke cap is shown by the next nightly run, not checked here.
+- Full record: `complete/2026/12/ep-moments-transform-jacobian.md`.
+
+## Original prompt
+
 # Maintenance: NEEDS_FIX since 2026-09-30: moments projection (PyAutoFit#1656) passes the gaussian and tr
 
 Type: maintenance

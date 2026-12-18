@@ -205,21 +205,6 @@
 - notes: the claims on autolens_workspace and autogalaxy_workspace were released on 2026-12-17 for a shift. autolens_workspace was claimed again the same day (guard clear, branch at origin/main) to write the two scripts. autogalaxy_workspace is held by sky-orientation-config-ref; only a link goes there, after that task.
 - tier: judge — merge mode: human /prm
 
-## ep-log-evidence-without-factor-evidence
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1874
-- issued: 2026-12-17
-- session: shift worker 2026-12-17-pm (7794392f-bc84-4baa-8e79-50c184567d88)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1875
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/124
-- next: merge both together, library first (either alone fails the nightly Emcee/Zeus/NUTS conformance scripts)
-- worktree: ~/Code/PyAutoLabs-wt/ep-log-evidence-without-factor-evidence
-- prompt: active/ep_log_evidence_without_factor_evidence.md
-- repos:
-  - PyAutoFit: feature/ep-log-evidence-without-factor-evidence
-  - autofit_workspace_test: feature/ep-log-evidence-without-factor-evidence
-- tier: judge — merge mode: human /prm
-
 ## joint-inversion-p1
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/747
 - issued: 2026-12-17
@@ -245,32 +230,6 @@
 - prompt: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
 - note: no repo claim, branch or worktree. The flagged npz is packaged runtime data (tables.py loads it; package-data ships it), so the prompt action would break CertifiedPointSolver. Proposed: fix the detector in PyAutoBrain instead.
 - next: on "A", claim PyAutoBrain and follow the issue plan (_hygiene_artifacts.py skips declared package data, with a test); PR for /prm
-- tier: judge — merge mode: human /prm
-
-## aggregator-reload-sparse-operator
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/886
-- issued: 2026-12-17
-- session: shift worker 2026-12-17-pm (cc755b0c-5120-4af1-8e57-d393ce68d439)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887
-- prompt: active/aggregator_reload_drops_sparse_operator.md
-- worktree: ~/Code/PyAutoLabs-wt/aggregator-reload-sparse-operator
-- repos:
-  - PyAutoGalaxy: feature/aggregator-reload-sparse-operator
-
-## ep-moments-transform-jacobian
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1876
-- issued: 2026-12-17
-- session: shift worker 2026-12-17-pm (95320a77-240f-4962-b9cc-56ae58e99c9a)
-- status: library-shipped, awaiting-merge (judge: human /prm; PyAutoFit first, then autofit_workspace_test)
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1877
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/125
-- also-covers: draft/bug/autofit/ep_moments_loggaussian_transformed_scatter.md (retire it with this task)
-- worktree: ~/Code/PyAutoLabs-wt/ep-moments-transform-jacobian
-- prompt: active/ep_moments_inner_transform_jacobian.md
-- repos:
-  - PyAutoFit: feature/ep-moments-transform-jacobian
-  - autofit_workspace_test: feature/ep-moments-transform-jacobian
 - tier: judge — merge mode: human /prm
 
 ## fit-caching-test-speed

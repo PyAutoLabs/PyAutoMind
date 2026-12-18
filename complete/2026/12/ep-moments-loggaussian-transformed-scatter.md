@@ -1,3 +1,12 @@
+## Summary
+Shipped inside `ep-moments-transform-jacobian` (PyAutoLabs/PyAutoFit#1877, PyAutoLabs/autofit_workspace_test#125), by the human's ruling at launch on 2026-12-17 to fix both bugs together. The outer variable's prior-transform Jacobian was counted twice in Laplace `moments`; removing the second count brings the LogGaussian scatter back to log sigma 1.82 against the closed form's 1.83.
+
+## Verification
+- `analytic_gaussian_priors.py`: `PARITY: PASS (48/48)` on the merged branch, FAIL 43/48 on main (independent Opus adversary review, 2026-12-18, CLEAN). The script is off `no_run.yaml`.
+- Full record: `complete/2026/12/ep-moments-transform-jacobian.md`.
+
+## Original prompt
+
 # EP moments projection drifts a log-space (LogGaussian / TransformedMessage) scatter to log sigma 3.28 against the closed form's 1.83
 
 Type: bug

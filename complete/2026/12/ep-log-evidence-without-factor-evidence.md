@@ -1,3 +1,21 @@
+## Summary
+EP's total log evidence is now NaN, with one warning naming the cause, when any factor search estimates no evidence (Emcee, Zeus, BlackJAXNUTS, and any search whose `samples.log_evidence` is `None`). Before, those factors silently counted as 0 and EP reported a meaningless total. Posteriors are unchanged. Human ruling at launch, 2026-12-17: NaN, not `None` and not an exception.
+
+## Changed
+- PyAutoFit (PyAutoLabs/PyAutoFit#1875): `search_factor_optimiser.py` passes NaN for a missing factor evidence; `ep_mean_field.py` names the cause; repeat warnings collapse to one per run; README §5.
+- autofit_workspace_test (PyAutoLabs/autofit_workspace_test#124): known failures removed from the Emcee, Zeus and BlackJAXNUTS conformance scripts.
+
+## Verification
+- Witness held: `test_no_total_evidence_from_mcmc` passes with its strict xfail removed; `ep_emcee.py` gives `EP CONFORMANCE: PASS (1/1)`, log Z nan.
+- Independent Opus adversary review, 2026-12-18: CLEAN. It re-ran `test_ep_conformance.py` (51 passed, 1 xfailed), `ep_emcee.py`, and `test_autofit/graphical` + `test_autofit/non_linear` (2482 passed). It checked that NaN reaches no posterior and that every evidence reader handles it.
+- CI green on both PRs. Merged by the human's /prm ("Review and merge"), 2026-12-18, library first.
+
+## Follow-up
+- With an MCMC factor, `evidence_tol` can no longer stop EP; `kl_tol` still can.
+- Review nits, unfiled: the code comment, `_NONFINITE_EVIDENCE_CAUSES`, README §5 and the PR body say "MCMC" where the rule covers every search without an evidence (maximum-likelihood searches too). A later NaN on a second factor is named only in `ep_diagnostics.results`, not in a second warning.
+
+## Original prompt
+
 # EP reports a log evidence when its searches estimate none
 
 Type: bug

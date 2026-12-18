@@ -1,3 +1,22 @@
+## Summary
+Laplace `moments` projection now handles prior transforms correctly in both directions. Inner variables with a transformed prior (Uniform, LogUniform, LogGaussian) are integrated in base space with the right Jacobian, so the log evidence matches quadrature when a truncated prior sends the factor down the quadrature path. The outer variable's Jacobian, which was counted twice, is counted once; this also fixes the LogGaussian scatter drift (log sigma 3.28 → 1.82 against the closed form's 1.83). Human ruling at launch: fix both bugs in one PR.
+
+## Changed
+- PyAutoFit (PyAutoLabs/PyAutoFit#1877): `moments.py` runs the inner Laplace step (mode, curvature, Gauss-Hermite points) in base space and maps points back for `project`; the outer `+log|dx/du|` term is removed; step narrowing (`MAX_STEP_FRACTION`, new public constant) applies only to transformed variables; the polish may take up to 20 steps from a non-concave point.
+- autofit_workspace_test (PyAutoLabs/autofit_workspace_test#125): `scripts/graphical/analytic_gaussian_priors.py` comes off `no_run.yaml`.
+
+## Verification
+- Witness 1 held: `test_laplace_evidence[TruncatedGaussianPrior-moments]` passes with its xfail removed; the new inner-variable test matches quadrature to 0.15 in log evidence for U(0,10), U(0,20), LogUniform and LogGaussian.
+- Witness 2 held (`ep_moments_loggaussian_transformed_scatter`): `analytic_gaussian_priors.py` gives `PARITY: PASS (48/48)` (main: FAIL 43/48); the log-space moment test matches `scipy.quad` to 1e-6.
+- Independent Opus adversary review, 2026-12-18: CLEAN. Control run with main's `moments.py`: the conformance case and all 9 new tests fail. `test_autofit/graphical` + `messages`: 566 passed, 1 xfailed.
+- CI green on both PRs. Merged by the human's /prm, 2026-12-18, after PyAutoFit#1875.
+
+## Follow-up
+- Not checked by the reviewer: the PR's 18-case stress sweep and unchanged-cost claim; that #1861 alone accounts for the prior-factor half.
+- Scope beyond the plan, accepted at merge: the polish climbs from non-concave points (up to 20 steps, was 5).
+
+## Original prompt
+
 # Laplace moments leaves out the prior transform's Jacobian for inner variables
 
 Type: bug

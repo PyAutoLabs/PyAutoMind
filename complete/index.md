@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2749 records across 12 buckets.
+2754 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -123,6 +123,7 @@ markers; everything below GENERATED is rebuilt.
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
+- [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
@@ -185,6 +186,9 @@ markers; everything below GENERATED is rebuilt.
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)
 - [ep-log-evidence](2026/12/ep-log-evidence.md)
+- [ep-log-evidence-without-factor-evidence](2026/12/ep-log-evidence-without-factor-evidence.md)
+- [ep-moments-loggaussian-transformed-scatter](2026/12/ep-moments-loggaussian-transformed-scatter.md)
+- [ep-moments-transform-jacobian](2026/12/ep-moments-transform-jacobian.md)
 - [ep-output-identity](2026/12/ep-output-identity.md) — closed
 - [ep-refuse-point-searches](2026/12/ep-refuse-point-searches.md) — closed
 - [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
@@ -230,6 +234,7 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
+- [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…
 - [maint-shift-rough-edges](2026/12/maint-shift-rough-edges.md) — Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. …
