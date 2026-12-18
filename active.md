@@ -196,7 +196,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-am (47b22c9b-20e4-4968-9747-ceae130d49ec)
-- status: library-dev
+- status: pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889
 - worktree: /home/jammy/Code/PyAutoLabs-wt/lp-sersic-elliptical-effective-radius
 - repos:
   - PyAutoGalaxy: feature/lp-sersic-elliptical-effective-radius
