@@ -15,7 +15,7 @@
 | [Planned](#planned) | 10 |
 | [Backlog](#backlog) | 338 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 1 |
+| [Pending release](#pending-release) | 3 |
 
 > ⚠️ **Needs lifecycle reconciliation** — these draft prompts record a fix PR in their body: the work looks done, but the prompt never advanced, so it still renders as backlog:
 
@@ -3954,6 +3954,15 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#748](https://github.com/PyAutoLabs/PyAutoArray/pull/748) — `active/joint_inversion_p1_joint_inversion.md`
+
+**PyAutoFit**
+
+- [PyAutoFit#1875](https://github.com/PyAutoLabs/PyAutoFit/pull/1875) — `complete/2026/12/ep-log-evidence-without-factor-evidence.md`
+- [PyAutoFit#1877](https://github.com/PyAutoLabs/PyAutoFit/pull/1877) — `complete/2026/12/ep-moments-transform-jacobian.md`
+
+**PyAutoGalaxy**
+
+- [PyAutoGalaxy#887](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887) — `complete/2026/12/aggregator-reload-sparse-operator.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

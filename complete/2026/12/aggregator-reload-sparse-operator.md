@@ -1,3 +1,4 @@
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/887
 ## Summary
 An in-memory interferometer fit with `dataset.apply_sparse_operator(...)` now reloads through `ag.agg` / `al.agg` with its sparse operator rebuilt, so the reloaded fit uses the same sparse inversion as the original instead of silently falling back to the dense path.
 
