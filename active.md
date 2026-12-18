@@ -302,5 +302,6 @@
 - prompt: active/model_figure_tuple_component_relations.md
 - worktree: ~/Code/PyAutoLabs-wt/model-figure-tuple-relations
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1887
 - repos:
   - PyAutoFit: feature/model-figure-tuple-relations
