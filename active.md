@@ -186,14 +186,15 @@
 - issued: 2026-12-17
 - session: shift worker 2026-12-17-pm (9ee82633-ad8a-41f0-8ccc-79c34decb826)
 - session: shift worker 2026-12-18-am (6a2737ec-8ed8-4b65-90f0-63e9295a614f)
-- status: library-dev
+- status: pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/862
 - question: https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835 (answered Q61: A)
 - worktree: /home/jammy/Code/PyAutoLabs-wt/certified-tables-artifact-false-positive
 - repos:
   - PyAutoBrain: feature/certified-tables-artifact-false-positive
 - prompt: active/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
 - note: the flagged npz is packaged runtime data (tables.py loads it; package-data ships it). Human chose A: fix the detector in PyAutoBrain; PyAutoLens untouched.
-- next: _hygiene_artifacts.py skips declared package data, with a test; PR for /prm
+- next: human /prm on PyAutoBrain#862 (label decision-taken: pyproject package-data is the declaration; MANIFEST.in/setup.cfg not read); after merge a fresh hygiene day should show the key absent; close PyAutoLens#939
 - tier: judge — merge mode: human /prm
 
 ## lp-sersic-elliptical-effective-radius
