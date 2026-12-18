@@ -121,7 +121,7 @@ _(no open questions)_
 
 **Shift** (2026-12-18-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 2 finished, 1 refusal reasons · tokens unknown of 15000000 (280121 measured) (cache-read 4252819; 2 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T09:38:31Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
+Live: LIVE · 4 running, 3 finished, 1 refusal reasons · tokens unknown of 15000000 (497508 measured) (cache-read 7772617; 1 session(s) unmeasured) · review-at 2026-12-18T11:50:00+00:00 (as of 2026-12-18T09:40:39Z) · [shift issue #641](https://github.com/PyAutoLabs/PyAutoMind/issues/641#issuecomment-7836467419)
 
 _(nothing to review yet)_
 
@@ -1929,7 +1929,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code> undefined)</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888">issue #888</a> — issued 2026-12-18 — library-dev</summary>
+<details><summary>📋 <a href="active/lp_sersic_elliptical_effective_radius_nameerror.md"><code>lp.Sersic().elliptical_effective_radius</code> raises NameError (<code>xp</code> undefined)</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/888">issue #888</a> — issued 2026-12-18 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/889">PyAutoGalaxy#889</a></summary>
 
 ```
 Use the start-dev skill. active/lp_sersic_elliptical_effective_radius_nameerror.md
