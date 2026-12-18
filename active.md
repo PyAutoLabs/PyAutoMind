@@ -270,7 +270,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1884
 - prompt: active/split_fitness_batch_size_lh_vs_latent.md
 - session: shift worker 2026-12-18-pm (adea12fc-40e9-4041-b350-fb12ccf54aaf)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1885
 - worktree: ~/Code/PyAutoLabs-wt/split-fitness-batch-size
 - heart-ack:
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
