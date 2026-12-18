@@ -94,7 +94,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_13 queued · 1 question_
+_13 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -116,9 +116,9 @@ _13 queued · 1 question_
 12. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 13. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
 
-**Questions** (1 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
-- Q61 — see the question on the issue (https://github.com/PyAutoLabs/PyAutoLens/issues/939#issuecomment-7820388835, 1 day)
+_(no open questions)_
 
 **Shift**
 
