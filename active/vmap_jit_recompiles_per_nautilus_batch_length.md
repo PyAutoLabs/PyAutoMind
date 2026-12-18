@@ -16,7 +16,7 @@ Witness: a Nautilus fit with use_jax_vmap=True over a likelihood whose call site
 Review-minutes: 3
 Unattended: ready
 Issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1811
-Verified: 2026-11-26 30822c6d (PyAutoFit)
+Verified: 2026-12-18 c777c191 (PyAutoFit)
 Lane: any
 Filed: 2026-09-17
 

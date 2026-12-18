@@ -59,10 +59,12 @@
 ## vmap-jit-recompiles-per-nautilus-batch-length
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1811
 - issued: 2026-11-26
-- session: shift worker 2026-11-26-pm2 (04ca20f9-79a0-4372-9b9b-1a21cf73502d)
-- status: awaiting-input
-- question: https://github.com/PyAutoLabs/PyAutoFit/issues/1811#issuecomment-7204076931
+- session: shift worker 2026-12-18-pm (fa4d8f55-2c38-45a1-b390-8066b3246d2e)
+- status: library-dev
 - prompt: active/vmap_jit_recompiles_per_nautilus_batch_length.md
+- worktree: ~/Code/PyAutoLabs-wt/vmap-jit-recompiles-per-nautilus-batch-length
+- repos:
+  - PyAutoFit: feature/vmap-jit-recompiles-per-nautilus-batch-length
 
 ## maintenance-scope-review
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/769
@@ -243,7 +245,8 @@
 - issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/153
 - issued: 2026-12-18
 - session: shift worker 2026-12-18-pm (dd1bdd8d-051f-49fe-903a-caa3c639b805)
-- status: library-dev
+- status: awaiting-merge (PR open, decision-taken: sed checks sersic_lens_model/vis; to /prm)
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/154
 - worktree: ~/Code/PyAutoLabs-wt/dr1-campaign-zip-success-checks
 - prompt: active/dr1_campaign_zip_success_checks.md
 - repos:
