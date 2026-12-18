@@ -14,7 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
-Verified: 2026-12-17 c37dfdf7 (PyAutoLens)
+Verified: 2026-12-18 d393d93e (PyAutoLens)
 Source-key: artifacts:PyAutoLens:autolens/point/solver/certified/data/certified_jax_tables.npz
 
 **Re-check first.** Filed from the `hygiene:artifacts` source (published hygiene ledger, day 2026-12-17, 20.5 h old). Before any work, re-read the hygiene ledger (`batch maintain --dry-run --sources hygiene`): if the key is absent from the latest day and that mode is complete, close this draft as already fixed and stop; if the mode reads partial, check the file by hand before any edit.
