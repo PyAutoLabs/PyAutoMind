@@ -26,16 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q68. adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table — Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms…
-- task: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table.md
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690
-- kind: question
-- ask: Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms have not run on RAL, so there are no fits to compare. How to proceed?
-- options: (a) Wait for slice-2 RAL runs, then re-queue; retarget prompt to Science/development/adapt_snr_cap (recommended) · (b) Build compare.py now; page lists every lens as rectangular-missing until runs are pulled · (c) Drop slice 3; judge rectangular fits by eye on the slice-1 coverage page
-- shift: 2026-12-18-pm
-- asked: 2026-12-18T14:39Z
-- worker: c6d035d0
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -815,6 +805,19 @@ the ruling on the prompt.
 - worker: readiness pass
 - answered: 2026-12-18T11:17Z by Jammy2211 (chat)
 - answer: (b) keep for an attended session: plot_a_north_arrow_on_every_data is the epic ledger; its phases come in through the epic (sliced 2026-12-18 into 3 children; phase 1 is PyAutoArray#752).
+
+### Q68. adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table — Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms…
+- task: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690
+- kind: question
+- ask: Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms have not run on RAL, so there are no fits to compare. How to proceed?
+- options: (a) Wait for slice-2 RAL runs, then re-queue; retarget prompt to Science/development/adapt_snr_cap (recommended) · (b) Build compare.py now; page lists every lens as rectangular-missing until runs are pulled · (c) Drop slice 3; judge rectangular fits by eye on the slice-1 coverage page
+- shift: 2026-12-18-pm
+- asked: 2026-12-18T14:39Z
+- worker: c6d035d0
+- answered: 2026-12-19T09:41Z by Jammy2211 (chat)
+- answer: (a) Wait for the slice-2 rectangular runs on RAL, then re-queue slice 3; retarget the prompt to Science/development/adapt_snr_cap.
+- answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7864809232
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

@@ -21,3 +21,6 @@ After the human's RAL runs of slice 2 are pulled, extend `scripts/compare.py` to
 ## Seam
 
 Slice 3 of 3 of `draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md` (epic `adaptive-rectangular-meshes-repeat-the-adapt-ima`): owns autolens_workspace; after slice 2 (Rectangular fit arms, prepared not submitted); last; needs slice(s) 1, 2 merged first. One unattended run; reviewed against its own witness; revertible on its own PR(s).
+
+## Answers from the human
+- Q68 (2026-12-19, shift 2026-12-18-pm question on PyAutoArray#725): (a) Wait for the slice-2 rectangular runs on RAL, then re-queue slice 3; retarget the prompt to Science/development/adapt_snr_cap. https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7864809232
