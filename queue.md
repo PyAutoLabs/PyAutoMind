@@ -87,48 +87,108 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
 - note: Prioritise the existing four phases in order. Verify the P1-inv model used by the EP project against the prototype before the HST shear analysis.
 
-## 3. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
+## 2. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_epic.md
 - note: Epic queued by the human in chat 2026-12-11 after the phase 0 sign-off; next phase is 1 (PyAutoArray joint inversion, summed case).
 
-## 4. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+## 3. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 6. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
+## 4. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
 
-## 7. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
+## 5. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
 - kind: prompt
 - ref: draft/research/autofit/hpc_campaign_epic.md
 
-## 8. Results library — index, complete, export and ship thousands of PyAutoFit results
+## 6. Results library — index, complete, export and ship thousands of PyAutoFit results
 - kind: prompt
 - ref: draft/feature/autofit/results_library_epic.md
 
-## 9. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
+## 7. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 
-## 10. Cluster usability — from the first plot to a paper-scale fit
+## 8. Cluster usability — from the first plot to a paper-scale fit
 - kind: prompt
 - ref: draft/feature/autolens/cluster_usability.md
 
-## 11. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
+## 9. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
 - kind: prompt
 - ref: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
 
-## 12. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
+## 10. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
-## 13. Plot a north arrow on every data image (imaging, interferometer, point source)
+## 11. Plot a north arrow on every data image (imaging, interferometer, point source)
 - kind: prompt
 - ref: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 - note: Epic sliced 2026-12-18 into 3 slices; queued by the human in chat
+
+## 12. Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…
+- kind: prompt
+- ref: draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 13. Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
+- kind: prompt
+- ref: draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 14. Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens
+- kind: prompt
+- ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 15. Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…
+- kind: prompt
+- ref: draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 16. Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate
+- kind: prompt
+- ref: draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 17. imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
+- kind: prompt
+- ref: draft/bug/autolens_workspace/start_here_multistart_compile_time.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 18. Which other searches need prior-support handling — coverage audit after Prodigy
+- kind: prompt
+- ref: draft/feature/autofit/prior_exit_sampler_coverage.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 19. COOLEST: export MGE lens light and pixelized sources as pixel grids
+- kind: prompt
+- ref: draft/feature/autolens/coolest_pixel_grid_export.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 20. Delaunay-family JAX modules never hit the persistent compilation cache
+- kind: prompt
+- ref: draft/research/autoarray/delaunay_callback_persistent_cache_miss.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 21. O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…
+- kind: prompt
+- ref: draft/research/autolens/o_riordan_m_max_to_virial_mass.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 22. Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
+- kind: prompt
+- ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
+
+## 23. Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)
+- kind: prompt
+- ref: draft/refactor/autoarray/sparse_operator_int32_indexes.md
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
 ## Retired
 
