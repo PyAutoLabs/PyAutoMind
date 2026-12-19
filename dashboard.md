@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 23 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 16 |
+| [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 333 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1929,6 +1929,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/863">issue #863</a> — issued 2026-12-19 — library-dev</summary>
+
+```
+Use the start-dev skill. active/autonomic_early_close_held_shift.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2124,7 +2132,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 248 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 248 · local-dev 37 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2588,7 +2596,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 52</summary>
+<summary><b>bug</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2754,14 +2762,6 @@ Use the start-dev skill. draft/bug/autofit/nautilus_refuses_one_parameter_prior_
 
 ```
 Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/pyautobrain/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> — pyautobrain · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/pyautobrain/autonomic_early_close_held_shift.md
 ```
 
 </details>
@@ -3770,12 +3770,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-19 | issued | <a href="active/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-18 | filed | <a href="draft/bug/pyautobrain/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
@@ -3868,7 +3868,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-133 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+132 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3913,7 +3913,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
 - `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 93 more_
+- _… and 92 more_
 
 </details>
 
