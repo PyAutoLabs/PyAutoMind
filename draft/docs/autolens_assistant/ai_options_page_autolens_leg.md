@@ -11,6 +11,7 @@ Filed: 2026-10-23
 Status: formalised
 Consequence: glance
 Lane: any
+Witness: `AI_OPTIONS.md` exists beside `AI_POLICY.md`; `docs/setup/opencode_cli.md`, `docs/evaluation/agent_evaluation.md`, `docs/archive/` and `.gemini/settings.json` are gone; no dangling links; wiki-currency and boundary CI green
 
 @autolens_assistant
 

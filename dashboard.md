@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 23 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 17 |
+| [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 332 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -455,7 +455,7 @@ Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_s
 Long-running multi-phase programmes. Each epic's 📋 prompt has the assistant read its ledger, work out where it stands, and continue from the next logical point. Members are worked in order through the epic's ledger — continue the epic rather than starting one standalone. Full record in [`epics.md`](epics.md).
 
 <details>
-<summary><b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — 3 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — ledger: <code>draft/feature/autofit/nautilus_fast_likelihood_development_epic.md</code> — Independent 30D matched-ESS check #35 complete. Phase 0b #37 found 110–156 calls per ESS from within-shell concentration and…</summary>
 
@@ -477,6 +477,14 @@ Use the start-dev skill. draft/feature/autofit/nautilus_fast_likelihood_developm
 
 ```
 Use the start-dev skill. draft/feature/autofit/nautilus_parent_cpu_slowdown.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_inference/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — autolens_inference</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_inference/nautilus_ring_latent_placement.md
 ```
 
 </details>
@@ -2017,26 +2025,10 @@ Use the start-dev skill. active/multi_galaxy_hard_pixelized.md
 
 </details>
 
-<details><summary>📋 <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/76">issue #76</a> — issued 2026-11-25 — workspace-dev</summary>
-
-```
-Use the start-dev skill. active/nautilus_ring_latent_placement.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — awaiting-input</summary>
 
 ```
 Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147">issue #147</a> — issued 2026-11-12 — workspace-dev</summary>
-
-```
-Use the start-dev skill. active/pyautolens_ii_case_studies.md
 ```
 
 </details>
@@ -2132,7 +2124,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 248 · local-dev 37 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 249 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3009,7 +3001,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 29</summary>
+<summary><b>research</b> — 30</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -3239,6 +3231,14 @@ Use the start-dev skill. draft/research/pyautoreduce/legacy_flux_scale_parity.md
 
 ```
 Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — autolens_workspace_developer</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md
 ```
 
 </details>
@@ -3833,13 +3833,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-25 | issued | <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> |
 | 2026-11-25 | issued | <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> |
 | 2026-11-25 | filed | <a href="draft/bug/autolens/dspl_slam_visualize_positions_inhomogeneous_shape.md">Double-source-plane SLaM fails in <code>visualize_before_fit</code>…</a> |
-| 2026-11-25 | issued | <a href="active/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU…</a> |
 | 2026-11-20 | issued | <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both…</a> |
 | 2026-11-18 | filed | <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the…</a> |
 | 2026-11-17 | filed | <a href="planned.md#issue-templates-route-bugs-to-hub">issue-templates-route-bugs-to-hub</a> |
 | 2026-11-16 | filed | <a href="draft/maintenance/pyautomind/witness_backfill_scan.md">Witness backfill: scan Mind drafts with no Witness: and propose one…</a> |
 | 2026-11-15 | filed | <a href="draft/bug/pyautoheart/unit_timing_run_speed_factor_jax.md">Heart: one runner-speed factor inflates compile-bound JAX unit tests</a> |
 | 2026-11-13 | filed | <a href="draft/bug/autolens/twins_provenance_versions.md">LensTwin provenance records dev metadata, not the code's real version</a> |
+| 2026-11-12 | filed | <a href="planned.md#hpc-keep-off-home-phase-b">hpc-keep-off-home-phase-b</a> |
 
 </details>
 

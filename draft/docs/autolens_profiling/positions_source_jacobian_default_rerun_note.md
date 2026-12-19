@@ -11,6 +11,7 @@ Filed: 2026-10-21
 Status: formalised
 Consequence: glance
 Lane: any
+Witness: `wiki/campaigns/point_source_source_plane.md` and `results/notes/point_source_source_plane_campaign.md` both carry a dated note naming PyAutoLens#792, and the eager-parity checks in `point_source_source/source_plane/*.py` and `cluster/source_plane/likelihood_breakdown.py` pass
 
 @autolens_profiling
 

@@ -1,16 +1,4 @@
 
-## pyautolens-ii-case-studies
-- issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/147
-- issued: 2026-11-12
-- session: OpenAI Codex desktop
-- status: workspace-dev
-- worktree: /home/jammy/Code/PyAutoLabs/.worktrees/pyautolens-ii-case-studies
-- repos:
-  - autolens_workspace_developer: feature/pyautolens-ii-case-studies
-- prompt: active/pyautolens_ii_case_studies.md
-- coordination: human approved PyAutoLens/paper_jax/paper.md-only edits alongside magnification-maps-wiring; no library code changes
-- next: validate JWST PSF/noise and export calibrated ALMA visibilities, then joint gradient check and bounded pilots
-- tier: judge — merge mode: human /prm
 
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
@@ -33,20 +21,6 @@
 - next: phases 1-3 shipped and released 2026-11-26 (records complete/2026/11/adapt-mesh-weighting-library.md, -galaxy.md, -workspaces.md; libraries 2026.11.26.1). Open follow-ups: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md (re-scope), rectangular meshes (draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md), interferometer (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md); human to judge whether this research task can close
 - tier: judge — merge mode: human /prm
 
-## nautilus-ring-latent-placement
-- issue: https://github.com/PyAutoLabs/autolens_inference/issues/76
-- issued: 2026-11-25
-- status: workspace-dev
-- prompt: active/nautilus_ring_latent_placement.md
-- worktree: /home/jammy/Code/PyAutoLabs/.worktrees/dev/nautilus-ring-latent-placement
-- repos:
-  - autolens_inference: feature/nautilus-ring-latent-placement
-- epic: nautilus-fast-likelihoods
-- conflict-override: multi-galaxy-hard-n40 (human 2026-12-02, autolens_profiling#540): adds new multi_galaxy_hard files in autolens_inference only — CLOSED 2026-12-07 (autolens_inference#78 merged; complete/2026/12/multi-galaxy-hard-n40.md)
-- conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): feature/nautilus-ring-latent-placement has no diff from main (last commit 2026-11-25), so the file sets cannot collide
-- conflict-override: fixed-stage-problems-2a (human 2026-12-09, autolens_inference#81): adds new fixed-problem files under scripts/misc/searches/ and a figures field in export_inference_summary.py on feature/fixed-stage-problems-2a; file sets are disjoint
-- tier: judge — merge mode: human /prm
-- conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
 
 ## intake-memory-workspace-root
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/723
@@ -184,16 +158,6 @@
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
 
-## rectangular-vs-delaunay-table
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/725
-- issued: 2026-12-18
-- session: shift worker 2026-12-18-pm (c6d035d0-0f04-4b0e-bb0c-08b95c373b12)
-- status: parked (gate not met: slice 2 rectangular arms prepared, not run on RAL; no rect_* outputs pulled)
-- question: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690
-- prompt: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima_s3_rectangular_vs_delaunay_comparison_table.md
-- epic: adaptive-rectangular-meshes-repeat-the-adapt-ima (slice 3 of 3)
-- note: no branch, worktree or edits. compare.py lives in Science/development/adapt_snr_cap (no remote), not autolens_workspace as the prompt says. Premise check unknown.
-- tier: judge — merge mode: none until re-scoped
 
 ## split-fitness-batch-size
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1884

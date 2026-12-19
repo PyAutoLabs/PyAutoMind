@@ -11,6 +11,7 @@ Autonomy: safe
 Priority: low
 Status: formalised
 Consequence: glance
+Lane: any
 Witness: A simulation from `SimulatorImaging.via_deflections_galaxies_from` matches `via_tracer_from` for the same lens to within noise at the image edges (padded, convolved, then trimmed), shown by a unit test in `test_autolens/imaging/test_simulator.py`.
 Filed: 2026-11-26
 

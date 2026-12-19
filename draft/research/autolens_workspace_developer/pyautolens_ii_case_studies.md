@@ -32,3 +32,12 @@ No library code changes, no merge authority. Full Euclid campaign remains gated.
 - Extend to staged SLaM after the parametric pilot is scientifically prepared.
 
 Tier: judge — merge mode: human /prm
+
+## Claim released (2026-12-19)
+
+The human released this claim in chat on 2026-12-19: it had held autolens_workspace_developer for
+36 days with no change since 2026-11-12. The uncommitted work (the `scripts/paper_ii/` JWST/ALMA and
+MACS0416 scripts and the `.gitignore` lines for `dataset/paper_ii/` and `output/paper_ii/`) is
+committed as `1c694a6` on `feature/pyautolens-ii-case-studies`, pushed to autolens_workspace_developer
+(no PR). Resume from that branch; last `next:` was "validate JWST PSF/noise and export calibrated ALMA
+visibilities, then joint gradient check and bounded pilots". Issue: autolens_workspace_developer#147.
