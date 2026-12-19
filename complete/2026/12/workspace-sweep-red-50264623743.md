@@ -1,3 +1,19 @@
+Retired as covered at the /prm close-out of `ep-conformance-stale-known-failure`, 2026-12-19.
+
+The red cloud workspace sweep https://github.com/PyAutoLabs/PyAutoHeart/actions/runs/50264623743 had one
+failing script, `autofit_test` `scripts/graphical/ep_conformance/ep_laplace.py`, which reported
+`EP CONFORMANCE: FAIL (18/20)`. No suspect PR regressed anything: PyAutoFit#1877 fixed the
+`ep_moments_inner_transform_jacobian` bug, so the two `Laplace moments / TruncatedGaussian` cells listed
+as known failures started to pass, and `ep_laplace.py` counts a passing known failure as a failure.
+autofit_workspace_test#131 removed the stale entry (`PASS (20/20)`, exit 0) and merged on 2026-12-19;
+the run is named in `complete/2026/12/ep-conformance-stale-known-failure.md`. The next green sweep on
+`main` clears the unattended-merge block.
+
+- covered-by: complete/2026/12/ep-conformance-stale-known-failure.md
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/131
+
+## Original prompt
+
 # Workspace sweep red on main: run 50264623743
 
 Type: bug

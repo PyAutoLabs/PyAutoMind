@@ -379,7 +379,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `complete/2026/12/joint-inversion-p1.md` (phase 1, merged 2026-12-18, PyAutoArray#748),
   `complete/2026/12/joint-inversion-p1b.md` (phase 1b, merged 2026-12-18, PyAutoArray#750),
   `complete/2026/12/frames-manifest-jacobian.md` (1c),
-  `…/autogalaxy/joint_inversion_p2a_galaxy.md`,
+  `complete/2026/12/joint-inversion-p2a-galaxy.md` (phase 2a, merged 2026-12-19, PyAutoGalaxy#893),
   `…/autolens/joint_inversion_p2b_lens.md`,
   `…/workspaces/joint_inversion_p2c_workspace_test.md`,
   `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
@@ -402,6 +402,10 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-18: phase 1b DONE (PyAutoArray#750 merged by the human's /prm, 4453f8e5), record
   `complete/2026/12/joint-inversion-p1b.md`: `DatasetModel` fixed `grid_linear_map` + `flux_scale`, `transformed_grid_from` as the
   single transform path, `DatasetModel.from_wcs`. Next: phase 2a (`draft/feature/autogalaxy/joint_inversion_p2a_galaxy.md`).
+- 2026-12-19: phase 2a DONE (PyAutoGalaxy#893 merged by the human's /prm, pending-release), record
+  `complete/2026/12/joint-inversion-p2a-galaxy.md`: `ag.FitImagingJoint`, `ag.AnalysisImagingJoint`,
+  `ag.ResultImagingJoint`, `ag.VisualizerImagingJoint` (Delaunay only). Next: phase 2b
+  (`draft/feature/autolens/joint_inversion_p2b_lens.md`).
 - 2026-12-19: research item 6r filed (after phase 6), from the human's review of PyAutoGalaxy#893: decide whether the single-dataset Analysis should become the N = 1 case of the joint one. The outcome is a decision, not an implementation.
 
 ## Answers from the human

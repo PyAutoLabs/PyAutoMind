@@ -1,3 +1,29 @@
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1887
+
+Model figures draw relations that sit on the components of a tuple parameter.
+
+An all-relation tuple (the lens cookbook's `mass.centre` with `centre_0 = bulge.centre.centre_0 + 0.1`
+and `centre_1 = bulge.centre.centre_1 + 0.1`) used to merge into one plain free `centre` pill; it now
+expands into two relation pills, each with its own expression. `_tuple_is_uniform` returns False
+whenever any component is a relation, and every pill expanded from a tuple keeps `dim2d=True`.
+
+Decision taken (decide-and-flag): the `2D` context is kept by the existing `2D` tag on each expanded
+slot, not a group label or pill names, so the renderer needs no new element; the mixed fixed/free
+expansion now shows `2D` on its slots too.
+
+Verification: `test_autofit/model_figure` + `graph_spec` 255 passed with two new tests; targeted smoke
+import check PASS; independent Opus review CLEAN (rendered the cookbook construct end to end; one
+advisory, the stale `TAG_2D` comment, fixed). CI green. Merged unchanged by the human's /prm,
+2026-12-19.
+
+Out of scope, needs a release first: a `test_autolens/model_figure` case for the cookbook construct and
+removing the "not yet annotated" caveat from PyAutoLens `model_cookbook.md` and the workspace prose.
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1886
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1887
+
+## Original prompt
+
 # Model figures: annotate relations on tuple components
 
 Type: feature

@@ -1,3 +1,28 @@
+`hpc/campaign/dr1.yaml` now declares a `zip_complete` success check on every stage: a completed task
+counts as succeeded only if its fit directory holds exactly one zip, and that zip holds `.completed`
+and `files/samples_summary.json`.
+
+- `vis_lp`: `output/{sample}/{dataset}/initial_lens_model/vis_lp`
+- `vis_pix`: `output/{sample}/{dataset}/initial_lens_model/vis_pix`
+- `sed`: `output_sed/{sample}/{dataset}/sersic_lens_model/vis` (decision taken: the SED chain's VIS
+  Sersic fit, the one SED folder every lens has; per-band folders are not covered)
+
+The "Success checks ... left out for now" comment is replaced; `hpc/README.md` rewritten; two new tests
+(every stage declares its check; a `collect` status run over a fixture tree flags no zip, two zips and
+a zip missing the summary in `failed_success_check.txt`).
+
+Witness: `python -m autofit.campaign validate hpc/campaign/dr1.yaml` valid against PyAutoFit main
+c777c19 (#1881) on a fixture-relocated copy; tests 40 passed; targeted smoke import check PASS;
+independent Opus review CLEAN after two prose fixes. Needs a PyAutoFit release carrying #1881 on RAL.
+No RAL submit. CI green. Merged unchanged by the human's /prm, 2026-12-19.
+
+Epic `hpc-campaign`: phase 5f done.
+
+- issue: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/issues/153
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/154
+
+## Original prompt
+
 # dr1.yaml: add zip_complete success checks per stage now that a pattern is accepted
 
 Type: feature

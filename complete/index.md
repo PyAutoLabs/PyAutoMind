@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2767 records across 12 buckets.
+2779 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -181,16 +181,19 @@ markers; everything below GENERATED is rebuilt.
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
+- [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
 - [effective-los-shear](2026/12/effective-los-shear.md)
 - [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
 - [elliptical-power-law-multipoles](2026/12/elliptical-power-law-multipoles.md) — Added `PowerLawMultipoleElliptical`, an m=1, 3 or 4 multipole that follows the elliptical contours of a `Power…
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
+- [ep-conformance-stale-known-failure](2026/12/ep-conformance-stale-known-failure.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)
 - [ep-log-evidence](2026/12/ep-log-evidence.md)
 - [ep-log-evidence-without-factor-evidence](2026/12/ep-log-evidence-without-factor-evidence.md)
 - [ep-moments-loggaussian-transformed-scatter](2026/12/ep-moments-loggaussian-transformed-scatter.md)
 - [ep-moments-transform-jacobian](2026/12/ep-moments-transform-jacobian.md)
+- [ep-moments-uniform-scale-outer-window](2026/12/ep-moments-uniform-scale-outer-window.md)
 - [ep-output-identity](2026/12/ep-output-identity.md) — closed
 - [ep-refuse-point-searches](2026/12/ep-refuse-point-searches.md) — closed
 - [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
@@ -231,6 +234,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [joint-inversion-p1](2026/12/joint-inversion-p1.md)
 - [joint-inversion-p1b](2026/12/joint-inversion-p1b.md)
+- [joint-inversion-p2a-galaxy](2026/12/joint-inversion-p2a-galaxy.md)
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
@@ -242,8 +246,10 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
+- [maint-ci-pyautoheart-workspace-smoke](2026/12/maint-ci-pyautoheart-workspace-smoke.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
+- [maint-script-autofit-test-graphical-ep-laplace](2026/12/maint-script-autofit-test-graphical-ep-laplace.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…
 - [maint-shift-rough-edges](2026/12/maint-shift-rough-edges.md) — Four rough edges from maintenance shift 2026-11-30-pm (PyAutoMind#617), fixed in one PR with one commit each. …
@@ -262,6 +268,7 @@ markers; everything below GENERATED is rebuilt.
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
+- [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
@@ -269,9 +276,11 @@ markers; everything below GENERATED is rebuilt.
 - [nightly-release-timer](2026/12/nightly-release-timer.md)
 - [nirc2-wcs-honest-label](2026/12/nirc2-wcs-honest-label.md) — NIRC2 narrow mosaics no longer claim north-up. The mosaic WCS is rotated by the rotator PA (ROTPOSN − INSTANGL…
 - [no-run-cluster-visualization](2026/12/no-run-cluster-visualization.md)
+- [no-run-ep-deterministic](2026/12/no-run-ep-deterministic.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [north-arrow-dataset-plots](2026/12/north-arrow-dataset-plots.md)
+- [north-arrow-fit-subplots](2026/12/north-arrow-fit-subplots.md)
 - [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
 - [north-up-a2-coordinate-conversion](2026/12/north-up-a2-coordinate-conversion.md)
 - [north-up-b-default-switch](2026/12/north-up-b-default-switch.md)
@@ -363,9 +372,12 @@ markers; everything below GENERATED is rebuilt.
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [top-level-map](2026/12/top-level-map.md)
+- [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
 - [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)
+- [workspace-sweep-red-50264623743](2026/12/workspace-sweep-red-50264623743.md)
+- [workspace-sweep-red-50308230156](2026/12/workspace-sweep-red-50308230156.md)
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 - [xdist-test-isolation](2026/12/xdist-test-isolation.md)
 

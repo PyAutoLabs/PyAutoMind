@@ -1,3 +1,20 @@
+`graphical/ep_deterministic.py` is off autofit_workspace_test's `config/build/no_run.yaml`.
+
+It was parked on 2026-08-03 only "alongside graphical/ep.py", whose truncated Dynesty factor searches
+projected zero-variance messages (PyAutoFit #1332 F10). `ep_deterministic.py` uses no sampler (exact
+Gaussian factors plus `af.LaplaceOptimiser` on the deterministic `z = x + y` factor), so that
+instability cannot reach it.
+
+Witness held: the entry is gone and the script passes under the smoke cap (`PYAUTO_TEST_MODE=2`, about
+1 s; also TEST_MODE 0 and 1). Eight repeat runs are bit-identical, and the result matches the closed
+form (z mean 2.99875, variance 0.0099875). Independent Opus review CLEAN; Heart scoped GREEN. CI green.
+Merged by the human's /prm, 2026-12-19 (Consequence judge).
+
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/128
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/130
+
+## Original prompt
+
 # Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py. Pass
 
 Type: maintenance

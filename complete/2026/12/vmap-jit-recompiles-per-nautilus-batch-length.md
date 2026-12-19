@@ -1,3 +1,28 @@
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1883
+
+A JAX, batched `Fitness` with a `batch_size` (Nautilus's `n_batch`) now compiles its vectorised
+likelihood once, whatever length its batches arrive in.
+
+The human chose option 1 (Q41): `call_wrap` sends every batch of another length through
+`objective.evaluate_in_chunks` at `(batch_size, n_dim)`, padding the ragged chunk with repeats of its
+last row and dropping the padded rows. Values are bitwise identical to one unpadded call. Chunks stay
+numpy (a jax-array chunk cached a second entry, measured); `_compiled_width` records `batch_size` so
+`time_figure_of_merit` tiles to the compiled shape; an empty batch still returns `[]`. The raw
+`objective("batched")` / `_vmap` still compiles per shape (the existing test pins that).
+
+Verification: reproduced on main (cache 1 → 5 over lengths 8,1,8,5,3,19,8; stays 1 on the branch);
+new test `test_call_wrap_compiles_once_for_every_batch_length_with_a_batch_size` fails on main and
+passes here; `test_autofit/non_linear` 2029 passed (2 flaky under parallel load, pass on rerun);
+targeted smoke 15/17 (2 pre-existing stale-dataset `OrientationException`); independent Opus review
+CLEAN. A real Nautilus fit compiled once before and after (Nautilus 1.0.5 always sends `n_batch` rows),
+so this guards against short-batch callers rather than changing today's count. CI green. Merged
+unchanged by the human's /prm, 2026-12-19.
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1811
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1883
+
+## Original prompt
+
 # vmap(jit) likelihood recompiles once per distinct Nautilus batch length
 
 Type: bug

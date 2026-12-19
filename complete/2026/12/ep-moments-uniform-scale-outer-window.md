@@ -1,3 +1,25 @@
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1882
+
+EP moments projection no longer refuses a scale variable whose message is a Uniform or LogUniform
+`TransformedMessage`.
+
+`_OuterAxis` mapped the scale support (0, ∞) through `message._transform`; for these priors
+`_transform(∞)` is NaN, `nan_to_num` made it -∞ and the window came out empty (BAD_PROJECTION).
+`_scale_base_support` (`autofit/graphical/laplace/moments.py`) now maps the ends of the base support to
+physical space and cuts only the end whose physical value lies outside the scale support. A range
+straddling zero keeps its positive part; one wholly below zero is still BAD_PROJECTION.
+
+Witness as amended by the human (Q64): SUCCESS at the default `n_quadrature` (64, unchanged), and
+base-space moments of the scale match `scipy.integrate.quad` to 1e-6 at `n_quadrature` >= 128 — U(0,20)
+4.8e-10 at 128, LogUniform(0.1,100) 3.4e-8 at 128. The new test fails on main. `test_autofit/graphical/`
+466 passed; targeted smoke import check PASS; independent review CLEAN (every existing caller gets the
+same window). CI green. Merged by the human's /prm, 2026-12-19 (Consequence judge).
+
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1878
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1882
+
+## Original prompt
+
 # EP moments projection refuses a scale variable with a Uniform or LogUniform prior
 
 Type: bug

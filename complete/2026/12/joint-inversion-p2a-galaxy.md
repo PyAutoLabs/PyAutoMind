@@ -1,3 +1,32 @@
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/893
+
+Joint inversion phase 2a (PyAutoGalaxy): `ag.FitImagingJoint`, `ag.AnalysisImagingJoint`,
+`ag.ResultImagingJoint` and `ag.VisualizerImagingJoint`, built on phase 1's `aa.JointInversion`.
+
+- `GalaxiesToInversion(..., preloads=None)` builds the mapper onto a given mesh; a relocated-mesh
+  preload passes `relocate_mesh_grid=False` (D7b).
+- `FitImaging(..., preloads=None, inversion=None)` lets a per-dataset fit show the joint solution; its
+  `log_evidence` then raises naming `FitImagingJoint.log_evidence` (D10).
+- `FitImagingJoint` builds and relocates the reference dataset's mesh once, combines every dataset's
+  inversion in one `aa.JointInversion`, and computes one evidence. `AnalysisImagingJoint` takes
+  `af.Collection(datasets=af.Collection(...))`, runs `resolve_setup`, the R5.1/R5.2 check and a static
+  `JointSolvePlan` in `modify_before_fit`, shares the reference mesh, saves `dataset_<i>.fits` +
+  `band_list.json`, and registers its JAX pytree. Delaunay meshes only; rectangular raises.
+- Single-dataset behaviour unchanged.
+
+Witness: N = 1 joint equals `AnalysisImaging` with relative difference 0.0 (numpy and jitted JAX) for
+pixelized, linear-light and parametric models; a 3-exposure Delaunay fit matches the stacked
+mapping-matrix reference (evidence 4.9e-15 relative); two bands equal the sum of separate fits to 1e-10;
+R5.1/R5.2 violations raise naming the prior path. PyAutoGalaxy imaging+galaxy+analysis 450 passed,
+PyAutoLens dependants 661 passed. CI green. Merged by the human's /prm, 2026-12-19 (Consequence judge).
+
+Epic `joint-inversion`: phase 2a done; next is 2b (PyAutoLens).
+
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/892
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/893
+
+## Original prompt
+
 # Joint inversion phase 2a: joint Fit, Analysis, Result and visualizer in PyAutoGalaxy
 
 Type: feature
