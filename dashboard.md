@@ -160,7 +160,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_11 queued · 1 question_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -180,9 +180,9 @@ _11 queued · 1 question_
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 11. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
 
-**Questions** (1 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
-- Q68 — Rectangular vs Delaunay table (slice 3): the slice-2 rectangular arms have not run on RAL, so there are no fits to compare. How to proceed? (https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7843623690, 1 day)
+_(no open questions)_
 
 **Shift**
 
