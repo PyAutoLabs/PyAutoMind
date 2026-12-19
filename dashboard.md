@@ -1937,7 +1937,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/863">issue #863</a> — issued 2026-12-19 — library-dev</summary>
+<details><summary>📋 <a href="active/autonomic_early_close_held_shift.md">Autonomic: early-close-held on shift</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/863">issue #863</a> — issued 2026-12-19 — pr-open (PyAutoLabs/PyAutoBrain#864, awaiting human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/864">PyAutoBrain#864</a></summary>
 
 ```
 Use the start-dev skill. active/autonomic_early_close_held_shift.md
