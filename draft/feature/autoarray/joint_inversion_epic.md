@@ -321,6 +321,7 @@ sign-off); each later prompt is written when its predecessor nears shipping.
 | 4 | Lifecycle, same wavelength: 4a figures + Eyes review, 4b profiling → Pulse, 4c inference → Insight | autolens_visualization, PyAutoEyes, autolens_profiling, PyAutoPulse, autolens_inference, PyAutoInsight | Eyes review passed by the human; coverage cells filled; a Pulse designation; an Insight validation record | medium to large, compute |
 | 5 | Cross-dataset regularization, dense coupled route, general log-determinant | PyAutoArray | R7 in full | medium to large |
 | 6 | Multi-wavelength wiring, per-band parameters, colour figures | PyAutoGalaxy, PyAutoLens, autolens_workspace_test | parity script; zero-coupling fit equals the `shared_preloads` factor graph | large |
+| 6r | Research (decision only): should `AnalysisImaging` become the N = 1 case of `AnalysisImagingJoint`? Fit and Inversion stay single-dataset (`draft/research/autogalaxy/joint_inversion_research_analysisimaging_as_the.md`) | PyAutoGalaxy, PyAutoLens (read only) | a decision signed off by the human; an implementation prompt only if "do it" | small, human decision |
 | 7 | `wavelength_dependence` examples and SLaM | autolens_workspace | examples run in smoke | medium |
 | 7b | Rectangular meshes from a mesh-defining grid | PyAutoArray, PyAutoLens | two offset datasets share identical rectangular pixels; one dataset bit-identical to today | medium |
 | 8 | Lifecycle, multi-wavelength and mixed: 8a figures + Eyes review, 8b profiling (decides the block-tridiagonal route), 8c inference | as phase 4 | as phase 4, per likelihood | medium to large, compute |
@@ -401,6 +402,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-18: phase 1b DONE (PyAutoArray#750 merged by the human's /prm, 4453f8e5), record
   `complete/2026/12/joint-inversion-p1b.md`: `DatasetModel` fixed `grid_linear_map` + `flux_scale`, `transformed_grid_from` as the
   single transform path, `DatasetModel.from_wcs`. Next: phase 2a (`draft/feature/autogalaxy/joint_inversion_p2a_galaxy.md`).
+- 2026-12-19: research item 6r filed (after phase 6), from the human's review of PyAutoGalaxy#893: decide whether the single-dataset Analysis should become the N = 1 case of the joint one. The outcome is a decision, not an implementation.
 
 ## Answers from the human
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.
