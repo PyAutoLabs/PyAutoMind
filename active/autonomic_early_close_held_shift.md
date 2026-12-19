@@ -7,8 +7,9 @@ Repos:
 Difficulty: small
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: active
 Filed: 2026-12-18
+Issued: 2026-12-19
 Consequence: judge
 Unattended: never
 Lane: local-dev

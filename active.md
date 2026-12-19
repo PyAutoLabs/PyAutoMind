@@ -206,3 +206,19 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## autonomic-early-close-held-shift
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/863
+- issued: 2026-12-19
+- session: claude-code desktop (WSL), Opus 5.5 worker spawned by the main session; ID unavailable
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/autonomic-early-close-held-shift
+- repos:
+  - PyAutoBrain: feature/autonomic-early-close-held-shift
+- prompt: active/autonomic_early_close_held_shift.md
+- tier: judge — merge mode: human /prm
+- heart-red-override:
+  - authorized: live human, in the main chat 2026-12-19 (relayed by the parent session), verbatim: "Heart RED override: authorise autonomic_early_close_held_shift for development shipping." Development only (commit, push, open this task's PR); merge needs a separate /prm with green checks; no release
+  - red-reasons: release validation FAILED (stage integrate); PyAutoHeart Release Integrate / Workspace Smoke / PyAutoHeart failure; PyAutoMind Lifecycle Drift failure; autofit_test red; workspace validation NOT ready (1 failed, autofit_test scripts/graphical/ep_laplace.py); 2 PyAutoArray inversion tests failing; unit-test timing 2 regressions; autolens_inference and autolens_workspace_developer red; worktree drift 1 orphan / 3 dirty. None in PyAutoBrain
+  - recorded: https://github.com/PyAutoLabs/PyAutoBrain/issues/863 (issue body); autonomy_log row and PR body at PR time
+  - branch-gates: pending (posted to the issue before the PR)
