@@ -190,7 +190,7 @@
 ## results-pr-merge-human-read
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/86
 - issued: 2026-12-20
-- status: workspace-dev
+- status: awaiting-merge
 - prompt: active/results_pr_merge_counts_as_human_read.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/results-pr-merge-human-read
 - repos:
@@ -199,3 +199,7 @@
   - autolens_profiling: feature/results-pr-merge-human-read
 - tier: safe — merge mode: auto-merge on green if the Witness passes
 - conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized and fixed-stage-problems-2b (human 2026-12-20, plan approval in chat): this task edits only AGENTS.md, which neither branch touches
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/87 (CI GREEN)
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/21 (CI GREEN)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/560 (CI RED, unrelated: test_xla_attribution.py line anchors drifted from PyAutoArray main convolver.py; main last green 2026-12-13)
+- next: awaiting-merge. Witness held on all three diffs; public-names and docs-scope clean. Tiered merge stopped on #560's red lint, so nothing merged; fix or waive the anchor drift, then human /prm merges all three together
