@@ -181,3 +181,16 @@
 - repos:
   - PyAutoPulse: feature/adaptation-campaign-card
   - PyAutoInsight: feature/adaptation-campaign-card
+
+## results-pr-merge-human-read
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/86
+- issued: 2026-12-20
+- status: workspace-dev
+- prompt: active/results_pr_merge_counts_as_human_read.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/results-pr-merge-human-read
+- repos:
+  - autolens_inference: feature/results-pr-merge-human-read
+  - autofit_inference: feature/results-pr-merge-human-read
+  - autolens_profiling: feature/results-pr-merge-human-read
+- tier: safe — merge mode: auto-merge on green if the Witness passes
+- conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized and fixed-stage-problems-2b (human 2026-12-20, plan approval in chat): this task edits only AGENTS.md, which neither branch touches

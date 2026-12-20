@@ -11,6 +11,7 @@ Autonomy: safe
 Priority: normal
 Status: draft
 Filed: 2026-12-20
+Issued: 2026-12-20
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: glance
