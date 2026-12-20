@@ -1,3 +1,11 @@
+# repos_sync tenant-firewall leg scans only tracked organ files
+
+Shipped 2026-12-20 (cloud Growth mini-shift, digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoMind/pull/643, merged by a human-typed /prm.
+
+`check_tenant_firewall` now walks `firewall_files(base)`, which uses `git ls-files -z` of the organ. If the organ is not a git checkout, it falls back to a walk that skips `.git/` and `.worktrees/`; that fallback is decision-taken. Nested worktrees and untracked files are no longer scanned, and a new tracked file with an instance fact is still caught. Witness: `tests/test_repos_sync_tenant_firewall.py` (3 tests; 2 failed on main). CI first went red on the `privacy` leg because of a stale-base `active.md` round-trip failure that was on main at the time. The branch was updated from main, and the re-run was green.
+
+## Original prompt
+
 # repos_sync tenant-firewall leg scans nested .worktrees/ folders
 
 Type: bug
