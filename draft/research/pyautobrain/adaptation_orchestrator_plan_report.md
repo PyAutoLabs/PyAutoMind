@@ -21,7 +21,7 @@ verdict:
 |---|---|---|
 | a results PR (code, results, catalogue) | the human merges at `/prm` | the PR |
 | a RAL packet, status `awaiting-compute-go` | the human replies `/go <packet>` | the shift issue |
-| a proposed verdict, status `awaiting-ruling` | the human rules in their own words | a `kind: verdict` decision record |
+| a proposed verdict, status `awaiting-ruling` | the human rules in their own words | a proposal file, indexed as a `kind: verdict` decision only once ruled |
 
 The loop for one campaign: card (brief) → local pilot → packet → runs → results PR → proposed
 verdict → ruling → routed to the boards.
@@ -62,7 +62,8 @@ already use; build no new verdict machinery.
 
 **Mechanism: a campaign card in the campaign's existing task file, picked by an `adaptation:` brief
 block.** Owners: Pulse (`tasks/*.md`, `pulse check`) and Insight (`tasks/*.md`, `insight check`)
-for the card; Brain `agents/physiology/process_adaptation.py` and `_brief.py` for the block.
+for the card; Brain `agents/physiology/process_adaptation.py` and
+`agents/conductors/batch/_brief.py` for the block.
 
 The card is a fenced block at the top of the task file:
 
@@ -79,10 +80,20 @@ card:
 - `protocol` frozen before results follows autofit_inference's pre-registered protocol and the
   lifecycle epic's phase 7 "protocol freeze".
 - `pulse check` / `insight check` validate the card's shape only (they never judge).
-- Adaptation's `candidates()` reads campaigns whose task is `ready` and whose card is complete.
-  A campaign without a card is reported, never picked.
+- A campaign is **eligible** only when all of these hold: its `campaigns.yaml` status is `active`
+  (not `parked`, `blocked`, `complete`, `superseded` or `needs-decision`); its task is `ready`;
+  its card is complete; and it is not parked at `awaiting-compute-go` or `awaiting-ruling`.
+  Adaptation's `candidates()` returns eligible campaigns only. A campaign without a card is
+  reported, never picked.
+- Each parked state has one owner who resumes it. The human's `/go <packet>` resumes
+  `awaiting-compute-go`. The human's ruling resumes `awaiting-ruling`. The human's `/prm` merge of
+  the results PR resumes the next step. Adaptation never resumes a campaign by itself.
+- Today the only `ready` Insight task (`drop_1e3_prior_centring_after_631`) sits under the
+  `superseded` campaign `slam-hst-base`, so it is not eligible. 15c needs a genuinely eligible
+  Insight fixture. Pulse has `ready` tasks under the `active` campaign `measurement-tools`.
 - The brief gains `processes: adaptation: {share: N, campaigns: [<id>, …]}`; `brief --check`
-  refuses an `adaptation` block until the process is `live`, as today.
+  refuses an `adaptation` block until the process is `live`, as today. Only campaigns the block
+  names are picked, and a Mind task never routes to Adaptation.
 - The lifecycle epic's phase 8 verb (`pyauto-brain profiling lifecycle`) can later render cards.
 
 ### 2. Who judges a verdict
@@ -92,12 +103,17 @@ where the campaign's intent lives.** Owners: the proposer named in the card (pro
 timing, samplers faculty criteria for sampler trials, the frozen protocol otherwise); Pulse or
 Insight `decisions/` for the record.
 
-- A step that has results drafts `decisions/<date>-<campaign>.md` with `kind: verdict`,
-  `status: proposed`, the evidence and the proposer's reasoning, and sets the campaign to
-  `awaiting-ruling`.
+- A step that has results drafts a **proposal**, not a decision: a file under `proposals/`
+  (outside `decisions/` and its index), with the evidence and the proposer's reasoning. The
+  campaign moves to `awaiting-ruling`. Both `decisions/README.md` files forbid indexing an
+  undecided draft, so the proposal never enters `decisions.yaml` or the Decision History.
 - The human's ruling is written **in their own words** with the decision source (chat, issue
-  comment URL). Only then is `status: ruled`. "An agent's proposed interpretation is not a human
-  decision" (Pulse decisions README) stays the rule.
+  comment URL). Only then does the record become `decisions/<id>.md` with `kind: verdict`, and
+  only then is it indexed, dated the day the human ruled. "An agent's proposed interpretation is
+  not a human decision" (Pulse decisions README) stays the rule.
+- The two organs validate differently. Pulse's `pulse/decisions.py` already takes an optional
+  `kind` (today only `designation`). Insight's `insight/decisions.py` accepts exactly four index
+  fields (`id`, `title`, `date`, `url`) and has no `kind`. 15a changes each validator separately.
 - Insight's 3σ / ≥ 50 % display rule is never a verdict and never a proposal by itself.
 - A designation (optimal setup) stays its own kind; a verdict can cite one.
 
@@ -112,6 +128,16 @@ Metabolism (science orchestrator).
 - The human replies `/go <packet>` (phone-friendly). The submit then goes only through
   `hpc/sync act submit`, which appends to the campaign's `actions.log`. Pilot and full run are
   separate packets, each with its own go, as AUTONOMY.md already requires.
+- **Prerequisite:** the producer repos do not have `act submit` yet. `autolens_inference`,
+  `autolens_profiling` and `autofit_inference` expose only `hpc/sync submit`; `act` exists only in
+  the euclid pipeline, and AUTONOMY.md's `act submit` takes a campaign YAML. Phase 5 first gives
+  each producer repo a campaign-compatible `act submit` with `actions.log` audit logging, mirroring
+  the euclid pipeline's. Witness: `act submit --dry-run` writes one `actions.log` line in each repo.
+- Components under AUTONOMY.md: a worker session (or conductor) prepares and posts the packet; the
+  watcher's deterministic tick and the RAL reflex only report and record, and decide nothing;
+  the submit runs in a session after the human's `/go`. Any widening of the watcher's network
+  surface, such as reading scheduler state, goes into the dated, human-approved AUTONOMY.md
+  amendment.
 - Each submitted packet is **counted** against the brief's `ral-allowance:` (today shape-only); the
   brief gains a `gpu-hours` field. Autonomic still may never raise the totals.
 - A new reflex watches RAL job state, partition misuse (CPU arrays on `gpu`) and cpu-hour burn; it
@@ -129,7 +155,9 @@ reading.** Owners: the project repos (results, exporters), Pulse and Insight (in
 
 - Results: the worker commits results on a branch and opens a PR in the project repo; the human's
   `/prm` merge is the human reading them. The project exporter regenerates its summary, and the
-  existing `pulse-refresh` / `insight-refresh` dispatch or nightly refresh ingests it.
+  existing `pulse-refresh` / `insight-refresh` dispatch or nightly refresh ingests it. 15d owns
+  this step end to end, keeping each producer's own sequencing (autofit_inference commits results
+  and the regenerated summary separately).
 - Verdict: the `kind: verdict` record in Pulse or Insight (question 2), cross-linked from the other
   board when both apply.
 - Cortex: a `result` line in the human's words, only when the science changed and the project has a
@@ -156,19 +184,23 @@ reading.** Owners: the project repos (results, exporters), Pulse and Insight (in
 | 1 | 15a Campaign card, statuses, `kind: verdict` | `draft/feature/pyautopulse/adaptation_campaign_card_and_statuses.md` | PyAutoPulse, PyAutoInsight |
 | 2 | 15b Results PR wording (merge = read) | `draft/maintenance/autolens_inference/results_pr_merge_counts_as_human_read.md` | autolens_inference, autofit_inference, autolens_profiling |
 | 3 | 15c `process_adaptation.py` live in briefs | `draft/feature/pyautobrain/adaptation_process_module_live.md` | PyAutoBrain |
-| 4 | phase 5 Shared RAL packets, `/go`, counted allowance, RAL reflex | `draft/feature/pyautobrain/ral_packets_shared_gateway.md` | PyAutoBrain |
-| 5 | 15d Verdict proposal and first live campaign | `draft/feature/pyautobrain/adaptation_verdict_proposal_first_campaign.md` | PyAutoBrain, PyAutoPulse, PyAutoInsight |
+| 4 | 15d Campaign step executor (local step to results PR, resume on merge) | `draft/feature/pyautobrain/adaptation_campaign_step_executor.md` | PyAutoBrain, autolens_inference, autofit_inference, autolens_profiling |
+| 5 | phase 5 Producer `act submit`, shared RAL packets, `/go`, counted allowance, RAL reflex | `draft/feature/pyautobrain/ral_packets_shared_gateway.md` | PyAutoBrain, PyAutoMind, autolens_inference, autolens_profiling, autofit_inference |
+| 6 | 15e Verdict proposal and first live campaign | `draft/feature/pyautobrain/adaptation_verdict_proposal_first_campaign.md` | PyAutoBrain, PyAutoPulse, PyAutoInsight |
 
-15a and 15b are independent; 15c needs 15a; phase 5 needs 15c's block; 15d needs all of them. Each
-prompt carries its own `Witness:` line.
+15a and 15b are independent; 15c needs 15a; 15d needs 15b and 15c; phase 5 needs 15c and 15d;
+15e needs all of them (15a, 15b, 15c, 15d and phase 5). Each prompt carries its own `Witness:`
+line and names its dependencies in a "Depends on" section; `Blocked-by:` is added with the issue
+number once the prompt it waits on is issued.
 
 ## Relation to the rest of the programme
 
-- Phase 5 (RAL hand-off packets) is built here as the shared module (ruling 4).
+- Phase 5 (RAL hand-off packets) is planned here as the shared packet module (ruling 4); its
+  prompt is filed and is built after 15d.
 - Phase 6, Metabolism (science orchestrator), reuses the packet module and the `awaiting-ruling`
   status.
 - Phase 7b (gradients, simulate-fit-recover, metamorphic tests) are campaigns with cards.
-- The likelihood-lifecycle epic's later phases become Adaptation campaigns once 15d lands.
+- The likelihood-lifecycle epic's later phases become Adaptation campaigns once 15e lands.
 
 ## Not covered
 

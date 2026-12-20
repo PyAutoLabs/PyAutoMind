@@ -13,7 +13,7 @@ Filed: 2026-12-20
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: judge
-Witness: `pulse check` and `insight check` pass with one real campaign card each, reject a card missing `protocol`, and accept the statuses `awaiting-compute-go` and `awaiting-ruling` and a `kind: verdict` decision record.
+Witness: `pulse check` and `insight check` pass with one real campaign card each, reject a card missing `protocol`, accept the statuses `awaiting-compute-go` and `awaiting-ruling`, accept an unindexed proposal under `proposals/`, accept a ruled `kind: verdict` index entry, and and reject a `kind: verdict` index entry whose decision page records no ruling.
 Review-minutes: 20
 Unattended: never
 Lane: any
@@ -36,15 +36,30 @@ Pulse and Insight `decisions/` (ruling 2).
   or `protocol`. They never judge its content.
 - Campaign statuses `awaiting-compute-go` and `awaiting-ruling` accepted in `campaigns.yaml` (both
   repos) and shown on each board.
-- A `kind: verdict` decision record in `decisions/` beside `designation`, with `status: proposed`
-  or `status: ruled`, the proposer, the evidence links and, once ruled, the human's words and the
-  decision source. Update each repo's `decisions/README.md` to describe it.
-- One real campaign card in each repo (pick a current campaign) so the witness runs on real data.
+- Proposals and verdicts are separate. Both `decisions/README.md` files forbid indexing an
+  undecided draft, so a proposed verdict lives outside the decisions index and the Decision
+  History: one file per proposal under a new `proposals/` folder, with the proposer, the evidence
+  links and the reasoning. It is never added to `decisions.yaml`.
+- Once the human rules, the record becomes `decisions/<id>.md` with `kind: verdict`, the human's
+  own words and the decision source (chat, issue comment URL). Only then is it indexed, with the
+  date the human ruled. The proposal file is kept and links to it.
+- The two validators differ, so change each separately:
+  - Pulse `pulse/decisions.py` already takes an optional `kind` (today only `designation`, with
+    `DESIGNATION_FIELDS`). Add `verdict` and its fields beside it.
+  - Insight `insight/decisions.py` accepts exactly `id`, `title`, `date` and `url` and has no
+    `kind`. Add an optional `kind` with `verdict` (Insight has no `designation`), and keep the four
+    base fields required.
+  - Update each repo's `decisions/README.md` to describe `kind: verdict` and `proposals/`.
+- One real campaign card in each repo, on a campaign the plan calls eligible (status `active`, a
+  `ready` task). Pulse has one: `measurement-tools`. Insight has none today: its only `ready`
+  task sits under the `superseded` campaign `slam-hst-base`. Ask the human which `active` Insight
+  campaign (for example `multi-galaxy-hard-samplers`) should get a `ready` task, or use a test
+  fixture for Insight and say so in the PR.
 
 ## Out of scope
 
 - Adaptation's process module and the brief block (phase 15c).
-- Drafting verdicts (phase 15d). Insight's 3σ / ≥ 50 % display rule stays a display rule.
+- Drafting verdicts (phase 15e). Insight's 3σ / ≥ 50 % display rule stays a display rule.
 - Any change to Cortex; its rulings stay frozen.
 
 <!-- filed from the phase 15 plan (PyAutoBrain#866) -->
