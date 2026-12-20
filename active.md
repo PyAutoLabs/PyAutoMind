@@ -173,7 +173,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/869
 - issued: 2026-12-20
 - session: claude-code desktop (Opus 5.5), started from the phase 15 session
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/51 (merge first)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/870
+- next: human /prm (Consequence: judge); no workspace impact
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-process-live
 - prompt: active/adaptation_process_module_live.md
 - repos:
