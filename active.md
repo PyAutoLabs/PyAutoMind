@@ -173,7 +173,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/871
 - issued: 2026-12-20
 - session: claude-code desktop (Opus 5.5), started from the phase 15 session
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/872
+- scope-addition: Astra review Brain fixes 1,2,3,5,6,7,8(Brain half),11 (human: "Brain to 15d, rest separate", chat 2026-12-20)
+- next: human /prm (Consequence: judge); no workspace impact
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-step-executor
 - prompt: active/adaptation_campaign_step_executor.md
 - repos:
