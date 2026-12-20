@@ -1918,7 +1918,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_verdict_review_fixes.md">Adaptation verdict and composer: Fable review fixes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/880">issue #880</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_verdict_review_fixes.md">Adaptation verdict and composer: Fable review fixes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/880">issue #880</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/881">PyAutoBrain#881</a>, <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/112">PyAutoPulse#112</a>, <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/54">PyAutoInsight#54</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_verdict_review_fixes.md
