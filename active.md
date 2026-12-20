@@ -21,7 +21,6 @@
 - next: phases 1-3 shipped and released 2026-11-26 (records complete/2026/11/adapt-mesh-weighting-library.md, -galaxy.md, -workspaces.md; libraries 2026.11.26.1). Open follow-ups: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md (re-scope), rectangular meshes (draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md), interferometer (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md); human to judge whether this research task can close
 - tier: judge — merge mode: human /prm
 
-
 ## intake-memory-workspace-root
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/723
 - issued: 2026-11-25
@@ -158,7 +157,6 @@
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
 
-
 ## split-fitness-batch-size
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1884
 - prompt: active/split_fitness_batch_size_lh_vs_latent.md
@@ -176,7 +174,8 @@
 - issued: 2026-12-20
 - prompt: active/experiment_capability_speedup_orchestrator_plan.md
 - session: Claude Code desktop (Opus 5.5), session ID unavailable
-- status: research
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/645
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-orchestrator-plan
 - repos:
   - PyAutoMind: feature/adaptation-orchestrator-plan
