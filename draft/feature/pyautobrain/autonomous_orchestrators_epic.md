@@ -260,7 +260,7 @@ Phases 8 to 13 are the programme milestones M1 to M6 (see "Programme" below).
     reach Pulse, Insight and the Cortex. *Relates to:* phase 5 (RAL packets), phase 6 (Science
     orchestrator) and the likelihood-lifecycle epic's later phases, which already run this way
     by hand. No build. Prompt:
-    `draft/research/pyautobrain/experiment_capability_speedup_orchestrator_plan.md`.
+    `complete/2026/12/adaptation-orchestrator-plan.md` (plan: `draft/research/pyautobrain/adaptation_orchestrator_plan_report.md`).
     *Consequence:* judge. *Lane:* any.
 
 **Execution order (2026-11-17).** Phase numbers stay integers and the order is not the
