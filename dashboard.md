@@ -1934,7 +1934,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_campaign_step_executor.md">Phase 15d: Adaptation's campaign step executor, from card to results PR…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/871">issue #871</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_campaign_step_executor.md">Phase 15d: Adaptation's campaign step executor, from card to results PR…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/871">issue #871</a> — issued 2026-12-20 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/872">PyAutoBrain#872</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_campaign_step_executor.md
