@@ -30,7 +30,7 @@ a step that already works locally.
 
 ## Depends on
 
-Start after `draft/maintenance/autolens_inference/results_pr_merge_counts_as_human_read.md`
+Start after `complete/2026/12/results-pr-merge-human-read.md` (15b, done 2026-12-20)
 (phase 15b) and `draft/feature/pyautobrain/adaptation_process_module_live.md` (phase 15c) have
 shipped; add `Blocked-by: <issue>` for each when that prompt is issued.
 

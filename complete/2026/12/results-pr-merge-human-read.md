@@ -1,3 +1,18 @@
+# Phase 15b: a results PR merged at /prm counts as the human reading results
+
+Phase 15b of the autonomous-orchestrators epic. The human's ruling of 2026-12-20 is now in all three results repos, in one identical sentence:
+
+> A worker may commit results on a branch and open a PR; the human's merge of that PR at `/prm` counts as the human reading and committing them. A job on RAL never commits results.
+
+- PyAutoLabs/autolens_inference#87 (7dc6997f): amends the "Results are committed locally" bullet.
+- PyAutoLabs/autofit_inference#21 (40f75cd1): adds the rule before the separate results/summary commit steps, which are unchanged.
+- PyAutoLabs/autolens_profiling#560 (109ca895): adds the rule after the `hpc/sync` paragraph; the `LOCAL_PULL_ROOT` and `results/` steps are unchanged.
+- PyAutoLabs/autolens_profiling#561 (a2a3101f): re-pins the likelihood_breakdown XLA line anchors to PyAutoArray main 1d14ed4f. They had gone stale after PyAutoArray dd06e7de (+48 lines in `inversion/abstract.py`) and 2e000492 (+9 lines in `operators/convolver.py`), which turned #560's lint red. The human asked for this fix in chat.
+
+Witness held: each of the three rule diffs touches only `AGENTS.md` and shows only that wording. CI was green on all four PRs, and public-names and docs-scope were clean. The human gave the merge command in chat.
+
+## Original prompt
+
 # Phase 15b: a results PR merged at `/prm` counts as the human reading the results
 
 Type: maintenance

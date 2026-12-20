@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2791 records across 12 buckets.
+2792 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -346,6 +346,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-findings-feed](2026/12/results-findings-feed.md)
 - [results-library-p5c-dr1-census](2026/12/results-library-p5c-dr1-census.md)
 - [results-library-p6d-hosting](2026/12/results-library-p6d-hosting.md)
+- [results-pr-merge-human-read](2026/12/results-pr-merge-human-read.md)
 - [results-site-6e](2026/12/results-site-6e.md)
 - [results-site-export](2026/12/results-site-export.md) — phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md
 - [results-site-multilens](2026/12/results-site-multilens.md) — PyAutoFit#1850
