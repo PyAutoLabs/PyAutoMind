@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 21 picks \u00b7 16 in flight",
-  "updated": "2026-12-20T14:20:28Z",
+  "updated": "2026-12-20T14:21:24Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -43,6 +43,12 @@
       "text": "Phase 15a: campaign card, campaign statuses and `kind: verdict` in Pulse\u2026 \u2014 library-shipped, awaiting-merge (judge: human /prm)",
       "url": "https://github.com/PyAutoLabs/PyAutoPulse/issues/107",
       "prompt": "Use the start-dev skill. active/adaptation_campaign_card_and_statuses.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Phase 15b: a results PR merged at `/prm` counts as the human\u2026 \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/87",
+      "prompt": "Use the start-dev skill. active/results_pr_merge_counts_as_human_read.md"
     },
     {
       "severity": "yellow",
@@ -121,12 +127,6 @@
       "text": "pick: Phase B: send HPC temp files to the shared disk (TMPDIR)\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md",
       "prompt": "Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
-      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
     }
   ]
 }
