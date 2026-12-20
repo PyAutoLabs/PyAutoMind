@@ -8,12 +8,12 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 23 |
+| [Autopilot](#autopilot) | 22 |
 | [Start here](#start-here) | 21 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 327 |
+| [Backlog](#backlog) | 326 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 0 |
 
@@ -182,7 +182,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_23 queued · 0 questions_
+_22 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -205,14 +205,13 @@ _23 queued · 0 questions_
 13. [Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh](draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md)
 14. [Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens](draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md)
 15. [Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…](draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md)
-16. [Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate](draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md)
-17. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
-18. [Which other searches need prior-support handling — coverage audit after Prodigy](draft/feature/autofit/prior_exit_sampler_coverage.md)
-19. [COOLEST: export MGE lens light and pixelized sources as pixel grids](draft/feature/autolens/coolest_pixel_grid_export.md)
-20. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
-21. [O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…](draft/research/autolens/o_riordan_m_max_to_virial_mass.md)
-22. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
-23. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
+16. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
+17. [Which other searches need prior-support handling — coverage audit after Prodigy](draft/feature/autofit/prior_exit_sampler_coverage.md)
+18. [COOLEST: export MGE lens light and pixelized sources as pixel grids](draft/feature/autolens/coolest_pixel_grid_export.md)
+19. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
+20. [O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…](draft/research/autolens/o_riordan_m_max_to_virial_mass.md)
+21. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
+22. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
 
 **Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
@@ -2114,7 +2113,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 242 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 241 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2578,7 +2577,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 48</summary>
+<summary><b>bug</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2632,14 +2631,6 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md">Reverse-mode <code>jax.grad</code> of MGE deflections returns NaN when the profile centre lands…</a> — autogalaxy · small · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md
 ```
 
 </details>
@@ -3883,7 +3874,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-55 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+54 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3914,7 +3905,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
-- `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md — unknown theme keyword(s): jax, mass-profiles`
 - `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md — unknown theme keyword(s): mass-profiles`
