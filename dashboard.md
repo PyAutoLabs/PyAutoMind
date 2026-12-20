@@ -1918,7 +1918,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_verdict_proposal_first_campaign.md">Phase 15e: Adaptation drafts verdicts, and runs its first live campaign</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/875">issue #875</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_verdict_proposal_first_campaign.md">Phase 15e: Adaptation drafts verdicts, and runs its first live campaign</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/875">issue #875</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/876">PyAutoBrain#876</a>, <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/111">PyAutoPulse#111</a>, <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/53">PyAutoInsight#53</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_verdict_proposal_first_campaign.md
