@@ -178,3 +178,15 @@
 - prompt: active/adaptation_campaign_step_executor.md
 - repos:
   - PyAutoBrain: feature/adaptation-step-executor
+
+## adaptation-review-fixes
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/109
+- issued: 2026-12-20
+- session: claude-code desktop (Opus 5.5), started from the phase 15 session
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-review-fixes
+- prompt: active/adaptation_review_fixes.md
+- repos:
+  - PyAutoPulse: feature/adaptation-review-fixes
+  - PyAutoInsight: feature/adaptation-review-fixes
+  - PyAutoMind: feature/adaptation-review-fixes
