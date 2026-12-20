@@ -1,4 +1,3 @@
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1882
 
 EP moments projection no longer refuses a scale variable whose message is a Uniform or LogUniform
 `TransformedMessage`.

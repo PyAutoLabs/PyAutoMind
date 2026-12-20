@@ -1,4 +1,3 @@
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/752
 North arrow on north-up dataset plots — slice 1 of 3 of epic `plot-a-north-arrow-on-every-data`.
 
 - `plot_array(..., north_arrow=False, sky_frame=None)`: data plots pass `north_arrow=True`; the arrow is

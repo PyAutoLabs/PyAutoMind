@@ -1,4 +1,3 @@
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/893
 
 Joint inversion phase 2a (PyAutoGalaxy): `ag.FitImagingJoint`, `ag.AnalysisImagingJoint`,
 `ag.ResultImagingJoint` and `ag.VisualizerImagingJoint`, built on phase 1's `aa.JointInversion`.

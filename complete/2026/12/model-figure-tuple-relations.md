@@ -1,4 +1,3 @@
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1887
 
 Model figures draw relations that sit on the components of a tuple parameter.
 

@@ -12,7 +12,6 @@ Joint inversion phase 1, merged 2026-12-18. `aa.JointInversion` combines inversi
 - Decisions the PR flagged as `decision-taken` (diagonal floor carried once, `param_index_list` on `JointInversion`, flux scale in views, `settings=None` default, NumPy-only empty-`F` check, stricter key validation) stand as merged.
 - Next: epic joint-inversion phase 1b, `joint_inversion_p1b_dataset_model_linear_map`.
 
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/748
 
 ## Original prompt
 

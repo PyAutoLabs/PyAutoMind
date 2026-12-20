@@ -1,4 +1,3 @@
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1883
 
 A JAX, batched `Fitness` with a `batch_size` (Nautilus's `n_batch`) now compiles its vectorised
 likelihood once, whatever length its batches arrive in.

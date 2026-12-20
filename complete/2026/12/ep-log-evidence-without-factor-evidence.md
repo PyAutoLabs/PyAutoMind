@@ -1,4 +1,3 @@
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1875
 ## Summary
 EP's total log evidence is now NaN, with one warning naming the cause, when any factor search estimates no evidence (Emcee, Zeus, BlackJAXNUTS, and any search whose `samples.log_evidence` is `None`). Before, those factors silently counted as 0 and EP reported a meaningless total. Posteriors are unchanged. Human ruling at launch, 2026-12-17: NaN, not `None` and not an exception.
 

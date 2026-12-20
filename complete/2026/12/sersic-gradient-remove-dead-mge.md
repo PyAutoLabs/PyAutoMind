@@ -1,4 +1,3 @@
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/891
 Removed the dead `SersicGradient.decompose_convergence_via_mge`.
 
 It called `self._decompose_convergence_via_mge`, which no class defines, so it always raised

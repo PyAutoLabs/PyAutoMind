@@ -1,4 +1,3 @@
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/750
 Joint inversion phase 1b: `DatasetModel` linear map, flux scale and `from_wcs`.
 
 Design notes D8 and D13 on PyAutoArray#733. The dataset-to-reference transform is now

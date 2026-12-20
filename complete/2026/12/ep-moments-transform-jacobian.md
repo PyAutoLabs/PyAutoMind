@@ -1,4 +1,3 @@
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1877
 ## Summary
 Laplace `moments` projection now handles prior transforms correctly in both directions. Inner variables with a transformed prior (Uniform, LogUniform, LogGaussian) are integrated in base space with the right Jacobian, so the log evidence matches quadrature when a truncated prior sends the factor down the quadrature path. The outer variable's Jacobian, which was counted twice, is counted once; this also fixes the LogGaussian scatter drift (log sigma 3.28 → 1.82 against the closed form's 1.83). Human ruling at launch: fix both bugs in one PR.
 

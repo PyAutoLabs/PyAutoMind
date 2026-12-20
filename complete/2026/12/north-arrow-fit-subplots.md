@@ -1,6 +1,3 @@
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/754
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/894
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/946
 
 Fit subplots show the north arrow on their data panel (slice 2 of 3 of epic
 `plot-a-north-arrow-on-every-data`).
