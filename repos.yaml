@@ -114,7 +114,7 @@ repos:
     role: "Reasoning/orchestration layer; how work is decomposed and routed; the specialist agents."
     map_role: "Reasoning and orchestration: decomposes and routes work through its conductors and faculties."
     public_role: "Works out *how*: classifies, plans and routes work through specialist reasoning and coding agents."
-    codex_hooks: [mind-commit-guard, scheduler-action-guard, end-at-deliverable]
+    codex_hooks: [mind-commit-guard, scheduler-action-guard, shift-worker-guard, end-at-deliverable]
   PyAutoBroca:
     board_owner: true
     path: organs/PyAutoBroca

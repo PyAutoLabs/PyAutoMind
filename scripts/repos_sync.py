@@ -375,6 +375,13 @@ CODEX_HOOK_DEFINITIONS = {
         ),
         "statusMessage": "Checking for raw scheduler actions",
     },
+    "shift-worker-guard": {
+        "matcher": "Bash",
+        "command": (
+            'python3 "$(git rev-parse --show-toplevel)/bin/shift_worker_guard.py"'
+        ),
+        "statusMessage": "Checking shift workers never steer or submit",
+    },
     "pyauto-api-gate": {
         "matcher": "Bash",
         "command": (
