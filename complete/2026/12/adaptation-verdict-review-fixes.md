@@ -1,3 +1,30 @@
+## adaptation-verdict-review-fixes
+- completed: 2026-12-20
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/880
+- epic: autonomous-orchestrators (phase 15 follow-up)
+- PRs: PyAutoLabs/PyAutoBrain#881 (6017275483), PyAutoLabs/PyAutoPulse#112 (1541ecc0db), PyAutoLabs/PyAutoInsight#54 (972f749cba)
+- approved: human 2026-12-20 in chat, "fix all" (after asking for a Fable review of 15e and the brief composer); merged on the human's "Run /prm"
+- review: Fable 5.2, 2 high / 4 medium / 5 low, write-up `Science/scratch/adaptation_first_campaign/fable_review_15e_composer.md`
+
+What shipped (one line per finding):
+1. `adaptation rule` and new `adaptation withdraw` refuse when `PYAUTO_SHIFT_WORKER` or `PYAUTO_SHIFT_LEDGER_DIR` is set; no in-shift queue path; `bin/shift_worker_guard.py` denies both. Comment-URL sources are fetched in the human's session and must contain the ruling verbatim; future dates refused. Also fixed: the review-comment URL form (`#discussion_rN`).
+2. Composer and Cortex lookup find the boards beside a linked Mind worktree's main checkout (`git rev-parse --git-common-dir`).
+3. `--status` required (CLI and API), shown beside the ruling in the verdict PR; `awaiting-compute-go` dropped; `propose` names an earlier verdict and points to `--proposal-id`.
+4. `_open_pr` reuses the branch's open PR; re-runs reuse written files; a failed cross-link still returns the row op and `resume` waits for it; `withdraw` handles closed-unmerged proposal and verdict PRs; docs say the human's session applies the printed Mind op.
+5. Mid-shift the tick checks the brief without campaign eligibility (`_brief.check(..., campaign_eligibility=False)`): a parked campaign removes only Adaptation's picks; Go-time `brief --check` still refuses it. No new network call in the tick.
+6. Digest and ineligibility reasons look at a ruled row first.
+7. Comment rulings dated the comment's UTC day; `--day` on the CLI.
+8. Duplicates compared as resolved (organ, id) pairs in the composer and `brief --check`.
+9. `--slug` kebab-validated; reasoning lines that look like proposal fields refused.
+10. Behavioural tick test (every decision function raises), worker-refusal test, composer regression over `_main_process_brief` output.
+11. `organ_check` also runs the organ's `campaigns.load`; docs match.
+
+Witness: new `tests/test_adaptation_verdict_review_fixes.py`; 23 key code paths reverted by hand each fail their test; full Brain suite 4240 passed, 2 skipped; CI green; main-vs-branch brief replays identical; tenant firewall and skill line budget OK.
+
+Not applied: the worker's suggested AUTONOMY.md line ("A shift worker never runs `adaptation rule` or `adaptation withdraw` … a comment-URL ruling … must contain the recorded words verbatim"); left for the human.
+
+## Original prompt
+
 # Adaptation verdict and composer: Fable review fixes
 
 Type: bug
