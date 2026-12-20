@@ -2030,7 +2030,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/ral_packets_shared_gateway.md">Phase 5: shared RAL packets, the <code>/go</code> command, a counted allowance…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/873">issue #873</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/ral_packets_shared_gateway.md">Phase 5: shared RAL packets, the <code>/go</code> command, a counted allowance…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/873">issue #873</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/874">PyAutoBrain#874</a>, <a href="https://github.com/PyAutoLabs/autolens_inference/pull/88">autolens_inference#88</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/562">autolens_profiling#562</a>, <a href="https://github.com/PyAutoLabs/autofit_inference/pull/22">autofit_inference#22</a></summary>
 
 ```
 Use the start-dev skill. active/ral_packets_shared_gateway.md
