@@ -2046,7 +2046,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/results_pr_merge_counts_as_human_read.md">Phase 15b: a results PR merged at <code>/prm</code> counts as the human…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/86">issue #86</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/87">autolens_inference#87</a>, <a href="https://github.com/PyAutoLabs/autofit_inference/pull/21">autofit_inference#21</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/560">autolens_profiling#560</a></summary>
+<details><summary>📋 <a href="active/results_pr_merge_counts_as_human_read.md">Phase 15b: a results PR merged at <code>/prm</code> counts as the human…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/86">issue #86</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/87">autolens_inference#87</a>, <a href="https://github.com/PyAutoLabs/autofit_inference/pull/21">autofit_inference#21</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/560">autolens_profiling#560</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/561">autolens_profiling#561</a></summary>
 
 ```
 Use the start-dev skill. active/results_pr_merge_counts_as_human_read.md
