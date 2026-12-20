@@ -50,7 +50,7 @@ Human request (2026-11-02): "find all gradient related issues that investigate b
    - This is the same shape as the original PyAutoArray#671 "Bilinear CPU sparse" report.
    - Suspects: the sparse curvature and mapped-data path (`inversion/imaging/sparse.py`, `sparse_operator.curvature_matrix_*`), or a `jit`-unstable reduction like the one #672 fixed.
 3. **MGE-routed deflections give NaN under reverse mode at a pixel-aligned centre.**
-   - Source: `draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md` (filed 2026-09-03).
+   - Source: `complete/2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md` (filed 2026-09-03 as a draft). **Retired 2026-12-20 as already fixed:** on PyAutoGalaxy main `jax.grad` matches `jacfwd` at a pixel-aligned centre and at r = 0. The fixes were #600, #769, #771, #774 and #860, and `test_centre_behaviour.py` pins it.
    - Symptom: gNFW / MGE-30 deflection with the centre on a grid coordinate: `jax.grad` gives NaN, `jacfwd` is finite.
    - It's the same family as #671's Isothermal-core finding (a grid point on the profile centre). Check whether it still reproduces.
 4. **Same-class ellipticity gradient sites.**

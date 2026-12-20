@@ -1,3 +1,19 @@
+# Sibson numba kernel: per-block scratch allocation (serial build as fast as prange@1)
+
+Shipped 2026-12-20 (cloud Growth mini-shift, digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoArray/pull/757, merged by a human-typed /prm.
+
+`_sibson_from_tables` now runs `prange` over 256-query blocks and allocates its scratch arrays once per block, then resets them per query. It is still one body compiled twice. This is a decision-taken: block chunking over a separate serial body. Outputs are bit-identical (`np.array_equal`, serial == parallel == old main).
+
+Timings, 4-core cloud container:
+- Paired bench at NUMBA_NUM_THREADS=1: serial/prange@1 went from 1.160 to 0.994; serial from 32.95 to 22.45 ms; prange@4 from 7.28 to 6.46 ms.
+- Real worker pools, Pool(4), with the parent running the parallel kernel first as PyAutoFit does: per call, fork went from 38-41 to 30-32 ms and spawn from 44-47 to 36-37 ms.
+
+In both start methods every worker takes the `parallel=False` route with one kernel thread and never starts numba's threading layer. This answers the human's question on the PR: https://github.com/PyAutoLabs/PyAutoArray/pull/757#issuecomment-7885155177.
+
+Not checked: laptop i9 timings, the Nautilus worker re-measure, and the autolens_profiling worker_route_witness.
+
+## Original prompt
+
 # Sibson serial kernel (the one every Nautilus worker runs since #677) is ~1.25x slower than the prange kernel at one thread: numba hoists its per-query scratch allocations only under parallel=True
 
 Type: bug

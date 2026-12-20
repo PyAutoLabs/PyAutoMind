@@ -1,3 +1,11 @@
+# PyAutoReduce: final_scale_source recorded on stage-by-stage drives
+
+Shipped in the cloud Growth mini-shift 2026-12-20 (digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoReduce/pull/155, merged by a human-typed /prm.
+
+`_StageContext.__post_init__` now keeps the source from `spec.resolve_final_scale` and writes `record["final_scale_source"]` when the record holds no non-null value already, so `reduce_target`'s resolution wins (decision-taken: written in the stage context, not in each drizzle backend). Witness `TestFinalScaleResolution::test_stage_by_stage_drive_records_the_same_source` (adapter and user cases) failed on main with KeyError and passes after. Follow-up not filed: `psf_backend_source` and `cr_method_source` have the same stage-by-stage gap.
+
+## Original prompt
+
 # PyAutoReduce: `final_scale_source` is recorded only by `reduce_target`
 
 Type: bug
