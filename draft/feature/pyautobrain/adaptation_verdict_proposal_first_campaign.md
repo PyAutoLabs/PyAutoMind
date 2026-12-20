@@ -30,7 +30,7 @@ proposer named in the card draft it and the human rule in their own words. This 
 Start after all of these have shipped: phase 15a
 (`complete/2026/12/adaptation-campaign-card.md`), phase 15b
 (`complete/2026/12/results-pr-merge-human-read.md`), phase 15c
-(`draft/feature/pyautobrain/adaptation_process_module_live.md`), phase 15d
+(`complete/2026/12/adaptation-process-live.md`, done 2026-12-20), phase 15d
 (`draft/feature/pyautobrain/adaptation_campaign_step_executor.md`) and phase 5
 (`draft/feature/pyautobrain/ral_packets_shared_gateway.md`). Add `Blocked-by: <issue>` for each
 when that prompt is issued.

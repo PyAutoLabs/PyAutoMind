@@ -183,7 +183,7 @@ reading.** Owners: the project repos (results, exporters), Pulse and Insight (in
 |---|---|---|---|
 | 1 | 15a Campaign card, statuses, `kind: verdict` | `complete/2026/12/adaptation-campaign-card.md` | PyAutoPulse, PyAutoInsight |
 | 2 | 15b Results PR wording (merge = read) | `complete/2026/12/results-pr-merge-human-read.md` | autolens_inference, autofit_inference, autolens_profiling |
-| 3 | 15c `process_adaptation.py` live in briefs | `draft/feature/pyautobrain/adaptation_process_module_live.md` | PyAutoBrain |
+| 3 | 15c `process_adaptation.py` live in briefs | `complete/2026/12/adaptation-process-live.md` | PyAutoBrain |
 | 4 | 15d Campaign step executor (local step to results PR, resume on merge) | `draft/feature/pyautobrain/adaptation_campaign_step_executor.md` | PyAutoBrain, autolens_inference, autofit_inference, autolens_profiling |
 | 5 | phase 5 Producer `act submit`, shared RAL packets, `/go`, counted allowance, RAL reflex | `draft/feature/pyautobrain/ral_packets_shared_gateway.md` | PyAutoBrain, PyAutoMind, autolens_inference, autolens_profiling, autofit_inference |
 | 6 | 15e Verdict proposal and first live campaign | `draft/feature/pyautobrain/adaptation_verdict_proposal_first_campaign.md` | PyAutoBrain, PyAutoPulse, PyAutoInsight |

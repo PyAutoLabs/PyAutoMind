@@ -30,7 +30,7 @@ question 3) builds epic phase 5 as one shared packet module used by Adaptation a
 
 ## Depends on
 
-Start after `draft/feature/pyautobrain/adaptation_process_module_live.md` (phase 15c) and
+Start after `complete/2026/12/adaptation-process-live.md` (phase 15c, done 2026-12-20) and
 `draft/feature/pyautobrain/adaptation_campaign_step_executor.md` (phase 15d) have shipped; add
 `Blocked-by: <issue>` for each when that prompt is issued. It needs 15c's `adaptation:` brief
 block and 15d's step executor, which resumes a campaign.

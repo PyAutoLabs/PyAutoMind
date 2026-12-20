@@ -1,3 +1,29 @@
+Phase 15c of the autonomous-orchestrators epic shipped 2026-12-20: PyAutoLabs/PyAutoInsight#51 and PyAutoLabs/PyAutoBrain#870 (issue PyAutoLabs/PyAutoBrain#869).
+
+- **Adaptation (experiment orchestrator) is live.** `config/physiology.yaml` lists it with sources `[pulse, insight]`, `merge-tiers: []` and `board: ""`. Its campaigns show on the Pulse and Insight boards.
+- **`agents/physiology/process_adaptation.py`.** `candidates()` returns only the eligible campaigns the brief's `adaptation:` block names: campaign `active`, task `ready`, card complete. `report()` lists the rest with a reason.
+  - `digest_line()` names who resumes: the human's `/go <packet>`, the human's ruling, or the human's `/prm` of the results PR.
+  - It is not yet called by the tick or digest; 15d wires it.
+- **`_brief.py`.**
+  - `campaigns` is in both `BLOCK_KEYS` and `_BLOCK_VIEW_KEYS`.
+  - Routing is campaign-aware: a campaign goes to Adaptation only when its block names it, and a Mind task never does.
+  - `brief --check` refuses:
+    - Mind-task keys in an Adaptation block;
+    - `campaigns:` outside it;
+    - a bare `process: adaptation`;
+    - an unknown or ineligible campaign.
+  - `/add <task> adaptation` is refused.
+- **`_allocate.ceilings`.** A process with no merge tier gets a merge ceiling of 0.
+- **Insight's first real card.** It is on the new ready task `multi_galaxy_hard_nss_phase1` under `multi-galaxy-hard-samplers`, chosen by the human on 2026-12-20. Its compute estimate (1 gpu packet, 8 gpu-hours) is the agent's guess and is still to be confirmed at the campaign's first step.
+- **Witness.**
+  - A mixed Growth 70 / Adaptation 30 brief passes `brief --check`; naming the superseded `slam-hst-base` is refused.
+  - The candidates are exactly `measurement-tools` (Pulse) and `multi-galaxy-hard-samplers` (Insight).
+  - An unrelated Mind task goes to Growth, and an unnamed campaign is rejected.
+  - Plan replays of 2026-12-12-pm (Growth only), 2026-12-03-pm (Homeostasis only) and 2026-12-18-pm (mixed) are zero-diff.
+- **Next in the epic:** 15d (campaign step executor), then phase 5 (RAL packets), then 15e (verdict proposal).
+
+## Original prompt
+
 # Phase 15c: Adaptation's process module goes live in shift briefs
 
 Type: feature

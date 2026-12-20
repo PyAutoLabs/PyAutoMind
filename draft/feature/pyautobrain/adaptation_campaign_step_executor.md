@@ -31,7 +31,7 @@ a step that already works locally.
 ## Depends on
 
 Start after `complete/2026/12/results-pr-merge-human-read.md` (15b, done 2026-12-20)
-(phase 15b) and `draft/feature/pyautobrain/adaptation_process_module_live.md` (phase 15c) have
+(phase 15b) and `complete/2026/12/adaptation-process-live.md` (phase 15c, done 2026-12-20) have
 shipped; add `Blocked-by: <issue>` for each when that prompt is issued.
 
 ## What to build
