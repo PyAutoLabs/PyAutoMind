@@ -34,4 +34,13 @@ This is an input to `draft/feature/pyautobrain/shift_watcher_in_the_cloud.md`: i
 
 `judge` because items 1 and 4 decide what an unattended worker is allowed to be and which rules bind it. Item 4's laptop half touches the human's own home folder and is theirs to make.
 
+## Evidence 2026-12-20 (M4.1 cloud rehearsal, digest PyAutoMind#644)
+
+One cloud session ran a Growth mini-shift with 8 in-session subagent workers. This was observed, not designed; these are inputs for the bundle and profile:
+- **Bundle.** The session started with the environment's 10 default repos, not the 6 the human chose; PyAutoReduce was attached mid-session with `add_repo` (a shallow clone, which pushed fine). Declare the bundle so that the session's sources are checked against the prompt's `Repos:` at start.
+- **One worktree per worker.** Workers shared one checkout per repo, and the libraries were editable-installed from those checkouts. That was safe only because no two workers ran in one repo at once. A downstream worker (Lens, Galaxy) tests against whatever branch Array has checked out at that moment, and workers left checkouts on their feature branches. The bundle should give each worker its own worktree, or install it non-editably.
+- **Installs.** `session_bootstrap.sh` set Python 3.12.3 (system 3.13) and printed the same block about 8 times. The editable chain (Nerves, Fit, Array, Galaxy, Lens) took 23 s and PyAutoReduce 4 s. The chain did **not** install the `[optional]` extras, so numba was missing: one PyAutoArray test file failed to collect, fixed by PyAutoArray#758, and a perf bug needed `pip install numba`. Install `[optional]` in the bundle, as Heart's `lib-tests.yml` does.
+- **`doctor` input.** GitHub was `gh api` REST only, with no `mcp__github__*` tools and `gh auth status` exiting 1. The probe is fixed in PyAutoBrain#867. `bin/_gh.sh` `have_gh` still refuses on this surface, so a doctor verb that relies on it would misreport.
+- **Fixed load: not measured.** Subagent totals were 80 to 111k tokens per bug, task included, so they are not a first-call figure. The orchestrator's own load was not visible.
+
 <!-- filed 2026-11-10 by the ecosystem review (draft/research/pyautobrain/ecosystem_review_for_autonomous_runs.md); headers mirror intake's -->
