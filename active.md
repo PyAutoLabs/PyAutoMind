@@ -174,7 +174,12 @@
 - issued: 2026-12-20
 - prompt: active/adaptation_campaign_card_and_statuses.md
 - session: claude-code desktop (WSL), Opus 5.5, side session of the autonomous-orchestrators phase 15 session (ID unavailable)
-- status: library-dev
+- status: library-shipped, awaiting-merge (judge: human /prm)
+- library-pr:
+  - https://github.com/PyAutoLabs/PyAutoPulse/pull/108
+  - https://github.com/PyAutoLabs/PyAutoInsight/pull/50
+- witness: 2026-12-20 both `check --offline` OK; card-missing-protocol and no-ruling verdict rejected; parked statuses, unindexed proposal, ruled verdict accepted (Insight on a fixture card)
+- heart-dev: GREEN 2026-12-20 after fresh tick
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-campaign-card
 - epic: autonomous-orchestrators (phase 15a)
 - note: Insight real-card witness uses a test fixture (human, 2026-12-20); 15c needs an eligible Insight campaign
