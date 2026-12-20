@@ -18,7 +18,7 @@ Found by the independent review of the merged phase 15 work (gpt-6.3-astra, 2026
 Pulse/Insight/Mind fixes in PyAutoLabs/PyAutoPulse#109). In `agents/conductors/batch/_batch.py`,
 `next_phases` takes each epic's lowest unshipped `Phase:` number and `pool_gate` refuses every
 higher phase as "not next". The autonomous-orchestrators epic now builds phase 5 (shared RAL
-packets, `draft/feature/pyautobrain/ral_packets_shared_gateway.md`) *after* phase 15c and 15d,
+packets, `complete/2026/12/ral-packets-shared-gateway.md`, shipped 2026-12-20) *after* phase 15c and 15d,
 and phase 15e after phase 5. By number, phase 5 is "next" while its own prerequisite, 15d
 (PyAutoLabs/PyAutoBrain#871), is phase 15, so the planner's order and the real build order disagree.
 The dependency is already recorded in planner-readable form as `Blocked-by:` headers on the phase 5

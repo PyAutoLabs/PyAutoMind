@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2795 records across 12 buckets.
+2796 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -334,6 +334,7 @@ markers; everything below GENERATED is rebuilt.
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
 - [pyautoreduce-final-scale-source-is-recorded-only](2026/12/pyautoreduce-final-scale-source-is-recorded-only.md)
 - [pytree-sub-model-classification](2026/12/pytree-sub-model-classification.md)
+- [ral-packets-shared-gateway](2026/12/ral-packets-shared-gateway.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
 - [record-calibration-state](2026/12/record-calibration-state.md)
 - [rectangular-adaptive-zeroed-ring-guard-row-mismatch](2026/12/rectangular-adaptive-zeroed-ring-guard-row-mismatch.md)
