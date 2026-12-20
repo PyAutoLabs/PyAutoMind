@@ -21,7 +21,6 @@
 - next: phases 1-3 shipped and released 2026-11-26 (records complete/2026/11/adapt-mesh-weighting-library.md, -galaxy.md, -workspaces.md; libraries 2026.11.26.1). Open follow-ups: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md (re-scope), rectangular meshes (draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md), interferometer (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md); human to judge whether this research task can close
 - tier: judge — merge mode: human /prm
 
-
 ## intake-memory-workspace-root
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/723
 - issued: 2026-11-25
