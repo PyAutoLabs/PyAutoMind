@@ -14,6 +14,7 @@ Filed: 2026-12-20
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: judge
+Blocked-by: PyAutoLabs/PyAutoBrain#871 (phase 15d, `active/adaptation_campaign_step_executor.md`); `draft/feature/pyautobrain/ral_packets_shared_gateway.md` (phase 5, not yet issued)
 Witness: replaying one past ruled campaign (e.g. likelihood-lifecycle phase 6, Delaunay vs Hilbert) gives a proposal under `proposals/` that matches the human's actual ruling and is not in `decisions.yaml`; one local-only campaign (no RAL) runs in a shift to `awaiting-ruling`; recording a test ruling turns the proposal into an indexed `kind: verdict` decision dated the day of the ruling.
 Review-minutes: 30
 Unattended: never
@@ -31,9 +32,9 @@ Start after all of these have shipped: phase 15a
 (`complete/2026/12/adaptation-campaign-card.md`), phase 15b
 (`complete/2026/12/results-pr-merge-human-read.md`), phase 15c
 (`complete/2026/12/adaptation-process-live.md`, done 2026-12-20), phase 15d
-(`draft/feature/pyautobrain/adaptation_campaign_step_executor.md`) and phase 5
-(`draft/feature/pyautobrain/ral_packets_shared_gateway.md`). Add `Blocked-by: <issue>` for each
-when that prompt is issued.
+(`active/adaptation_campaign_step_executor.md`, PyAutoLabs/PyAutoBrain#871) and phase 5
+(`draft/feature/pyautobrain/ral_packets_shared_gateway.md`). Both are in the `Blocked-by:` header;
+replace phase 5's path with its issue when that prompt is issued.
 
 ## What to build
 
