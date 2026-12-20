@@ -1,3 +1,21 @@
+Phase 15d of the autonomous-orchestrators epic shipped 2026-12-20: PyAutoLabs/PyAutoBrain#872 (issue PyAutoLabs/PyAutoBrain#871).
+
+- **Campaign step executor.** An Adaptation pick spawns a campaign-step worker from `agents/conductors/batch/campaign_worker_template.md`, through the registry executor `campaign`.
+  - Step id: `<organ>-<campaign>-<task>`. Producer repo: the task's `Target:`, else the campaign's `project:`, and it must be listed in `repos.yaml`. The tier is fixed at `judge`.
+  - The worker runs one local pilot within `lanes:`, capped at 30 minutes. It commits on `adaptation/<slug>` in the producer repo, following that repo's `AGENTS.md` sequencing, and opens a results PR with the 15b wording.
+  - It queues an `active.md` step row (`adaptation-step:`, `status: awaiting-merge`, `workspace-pr:`) and an `active/<slug>.md` prompt through the ledger.
+  - A RAL step stops with "packet deferred to phase 5". The worker never merges, submits, writes a verdict, or edits the boards.
+- **Parking and resume.** While the step row is open, the campaign is not a candidate.
+  - The human's `/prm` resumes it: the close-out runs `pyauto-brain adaptation resume <step>`. That checks merge state (`gh pr view`, never checks), dispatches `pulse-refresh` or `insight-refresh`, and prints the `lifecycle.py close` line.
+  - The human ruled on 2026-12-20 that the resume runs at `/prm`, not in the watcher. The watcher's network surface and AUTONOMY.md are unchanged.
+  - `pyauto-brain adaptation status` lists the open step rows. The digest prints Adaptation's lines and each step PR's merge state.
+- **Scope addition: Astra review Brain fixes.** Human ruling, 2026-12-20, in chat: "Brain to 15d, rest separate". Findings fixed: 1 and 2 (no-merge-tier processes merge nothing, on single-block briefs and through reallocation); 3 (campaigns only through an Adaptation block); 5 (board task paths contained in `tasks/`, fail closed); 6 (campaign identity through planning and accounting); 7 (ambiguous ids refused, `pulse:` and `insight:` qualify); the Brain half of 8 (mistyped cards are incomplete); 11 (merge state, never checks). Findings 4, the validator half of 8, and 9, 10 and 12–15 went to the separate fix session.
+- **Witness:** `tests/test_adaptation_step_executor.py::test_witness_a_campaign_step_goes_card_to_results_pr_and_back` (fake shift: card → results PR → parked → test merge → resume dispatch → picked again; no RAL submit, no agent merge). Growth, Homeostasis and mixed plan replays are zero-diff. Brain suite: 4049 passed.
+- **Not tested at runtime:** the template's runtime behaviour (pilot cap, sequencing, RAL deferral). Both real cards (`measurement-tools`, `multi-galaxy-hard-samplers`) need RAL or gpu packets, so a live step defers until phase 5.
+- **Next in the epic:** phase 5 (RAL packets), then 15e (verdict proposal and the first live campaign).
+
+## Original prompt
+
 # Phase 15d: Adaptation's campaign step executor, from card to results PR and back
 
 Type: feature
