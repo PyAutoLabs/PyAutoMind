@@ -183,9 +183,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/109
 - issued: 2026-12-20
 - session: claude-code desktop (Opus 5.5), started from the phase 15 session
-- status: library-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-review-fixes
 - prompt: active/adaptation_review_fixes.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/110
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/52
+- mind-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/647
+- next: human /prm (Pulse#110, Insight#52, Mind#647); tests 470 + 274 passed, offline checks OK
 - repos:
   - PyAutoPulse: feature/adaptation-review-fixes
   - PyAutoInsight: feature/adaptation-review-fixes
