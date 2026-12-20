@@ -29,4 +29,4 @@ The DelaunayNN numba runtime and breakdown cells (`scripts/imaging/delaunay/like
 
 ## Expectation
 
-The laptop witness measured the worker Sibson call at roughly 3-4x the day-zero condition (prange on 8 threads), i.e. tens of ms per interpolation more than the profiled number; a call may interpolate more than once. Expect the Optimal runtime to rise by more than the Pulse task's 3-10% estimate, which assumed prange at 1 thread (the serial build is ~1.25x slower than that; see draft/bug/autoarray/sibson_serial_kernel_loses_allocation_hoisting.md).
+The laptop witness measured the worker Sibson call at roughly 3-4x the day-zero condition (prange on 8 threads), i.e. tens of ms per interpolation more than the profiled number; a call may interpolate more than once. Expect the Optimal runtime to rise by more than the Pulse task's 3-10% estimate, which assumed prange at 1 thread (the serial build is ~1.25x slower than that; see complete/2026/12/sibson-serial-kernel-loses-allocation-hoisting.md (shipped 2026-12-20, PyAutoArray#757: worker serial call ~20% faster)).
