@@ -173,12 +173,15 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/880
 - issued: 2026-12-20
 - session: Claude Code desktop, Opus 5.5 (the Adaptation orchestrator session)
-- status: library-dev
+- status: awaiting-merge
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-verdict-review-fixes
 - prompt: active/adaptation_verdict_review_fixes.md
 - epic: autonomous-orchestrators (phase 15 follow-up)
 - approved: human 2026-12-20, in this chat: "fix all" (the eleven Fable 5.2 findings on Brain#876, Pulse#111, Insight#53, Brain#879)
-- next: worker fixes + tests -> PRs -> human /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/881
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/112
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/54
+- next: human /prm (Pulse and Insight, then Brain); then fast-forward the shared Brain checkout so the guard hook has the new clause
 - repos:
   - PyAutoBrain: feature/adaptation-verdict-review-fixes
   - PyAutoPulse: feature/adaptation-verdict-review-fixes
