@@ -1942,7 +1942,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_campaign_card_and_statuses.md">Phase 15a: campaign card, campaign statuses and <code>kind: verdict</code> in Pulse…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/107">issue #107</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_campaign_card_and_statuses.md">Phase 15a: campaign card, campaign statuses and <code>kind: verdict</code> in Pulse…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/107">issue #107</a> — issued 2026-12-20 — library-shipped, awaiting-merge (judge: human /prm)</summary>
 
 ```
 Use the start-dev skill. active/adaptation_campaign_card_and_statuses.md
