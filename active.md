@@ -176,7 +176,8 @@
 - issued: 2026-12-20
 - prompt: active/experiment_capability_speedup_orchestrator_plan.md
 - session: Claude Code desktop (Opus 5.5), session ID unavailable
-- status: research
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/645
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-orchestrator-plan
 - repos:
   - PyAutoMind: feature/adaptation-orchestrator-plan
