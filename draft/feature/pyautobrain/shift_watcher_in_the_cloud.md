@@ -26,4 +26,14 @@ Questions to settle before any build (each is the human's ruling):
 
 Evidence to gather first: the manual cloud lane's results (does a cloud worker reach a clean PR on organ, Hands and assistant repos; what it cannot do).
 
+## Evidence 2026-12-20 (deferred after this; human: no mobile development for a while)
+
+Gathered on the laptop for the hosting ruling (question 1); per code.claude.com docs read 2026-12-20, not tested:
+- **Anthropic cloud sessions as workers: not yet possible.** `claude --cloud "<task>"` is rejected with `-p` (no headless start) and clones the current directory's remote at its branch, with no repo, model, effort or permission flags; `--ref` exists only with `--environment` (self-hosted runners, Team/Enterprise beta). No CLI or API lists cloud sessions or reads their state; `claude agents --json [--all]` covers local sessions only.
+- **Scheduled cloud routines as the tick: no.** Minimum interval 1 hour; every run is a full cloud session on subscription usage; on-demand fire API (`/v1/claude_code/routines/<id>/fire`) is research preview with a web-made token. They do suit a nightly single-session mini-shift.
+- **GitHub Actions:** cron at best every 5 minutes and best-effort; workers as claude-code-action jobs (API key, or the human's `claude setup-token` OAuth token, which is tied to that person); liveness from Actions run status. Needs all slot state moved behind a state store.
+- **Watcher seam (PyAutoBrain survey):** `bin/orchestrator_watch.py` → `_orchestrator.main/watch/tick` (~7.1k lines; batch conductor ~27k). About 25 local state items under `.orchestrator/<slot>/` (leases, `.done`, `.closeout`, STOP, counters, events, Mind op ledger, status/digest, attention records) read and written with scattered `Path` calls, no state-store abstraction. Spawners are duck-typed (`FakeSpawner`, `RealSpawner`, `CodexSpawner`, `default_spawner`); liveness is `AgentsView` over `claude agents --json --all`; GitHub through `gh` with the `pyautolabs-watcher` App token.
+
+Options laid out for the human (no ruling yet): laptop hardened as host (stopgap); **always-on host (VPS) running the existing watcher unchanged — recommended**, setup script plus a dated AUTONOMY amendment ("laptop-only" → "one always-on watcher host the human owns", same network surface); manual cloud lane; GitHub Actions (large); wait for a cloud-session API. With the host option, questions 2 and 3 resolve to "as today" (`claude --bg` workers, local slot dir). M4.1 evidence from the 2026-12-20 phone Growth mini-shift (its PyAutoMind digest issue) should be read before ruling.
+
 <!-- filed by hand 2026-11-06; headers mirror intake's -->
