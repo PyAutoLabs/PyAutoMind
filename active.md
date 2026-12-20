@@ -168,3 +168,18 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## adaptation-verdict-proposal
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/875
+- issued: 2026-12-20
+- session: Claude Code desktop, Opus 5.5 (the Adaptation orchestrator session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-verdict-proposal
+- prompt: active/adaptation_verdict_proposal_first_campaign.md
+- epic: autonomous-orchestrators (phase 15e)
+- approved: human 2026-12-20, in this chat: "approve the revised 15e plan", then "do 15e here" (revised plan: no live campaign step; fake-mode witnesses; first live campaign started later in a fresh chat from a scratch prompt)
+- next: Brain propose/rule machinery + witnesses -> Pulse/Insight proposals README -> scratch first-campaign prompt -> PRs -> human /prm
+- repos:
+  - PyAutoBrain: feature/adaptation-verdict-proposal
+  - PyAutoPulse: feature/adaptation-verdict-proposal
+  - PyAutoInsight: feature/adaptation-verdict-proposal
