@@ -168,3 +168,16 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## adaptation-campaign-card
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/107
+- issued: 2026-12-20
+- prompt: active/adaptation_campaign_card_and_statuses.md
+- session: claude-code desktop (WSL), Opus 5.5, side session of the autonomous-orchestrators phase 15 session (ID unavailable)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-campaign-card
+- epic: autonomous-orchestrators (phase 15a)
+- note: Insight real-card witness uses a test fixture (human, 2026-12-20); 15c needs an eligible Insight campaign
+- repos:
+  - PyAutoPulse: feature/adaptation-campaign-card
+  - PyAutoInsight: feature/adaptation-campaign-card
