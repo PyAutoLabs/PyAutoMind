@@ -168,3 +168,14 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## adaptation-process-live
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/869
+- issued: 2026-12-20
+- session: claude-code desktop (Opus 5.5), started from the phase 15 session
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-process-live
+- prompt: active/adaptation_process_module_live.md
+- repos:
+  - PyAutoBrain: feature/adaptation-process-live
+  - PyAutoInsight: feature/adaptation-process-live
