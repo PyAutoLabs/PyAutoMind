@@ -186,7 +186,7 @@ reading.** Owners: the project repos (results, exporters), Pulse and Insight (in
 | 3 | 15c `process_adaptation.py` live in briefs | `complete/2026/12/adaptation-process-live.md` | PyAutoBrain, PyAutoInsight (Insight#51, the first real Insight card) |
 | 4 | 15d Campaign step executor (local step to results PR, resume on merge) | `complete/2026/12/adaptation-step-executor.md` (PyAutoLabs/PyAutoBrain#871) | PyAutoBrain, autolens_inference, autofit_inference, autolens_profiling |
 | 5 | phase 5 Producer `act submit`, shared RAL packets, `/go`, counted allowance, RAL reflex | `complete/2026/12/ral-packets-shared-gateway.md` (PyAutoLabs/PyAutoBrain#873, done 2026-12-20) | PyAutoBrain, PyAutoMind, autolens_inference, autolens_profiling, autofit_inference |
-| 6 | 15e Verdict proposal and first live campaign | `draft/feature/pyautobrain/adaptation_verdict_proposal_first_campaign.md` | PyAutoBrain, PyAutoPulse, PyAutoInsight |
+| 6 | 15e Verdict proposal and first live campaign | `complete/2026/12/adaptation-verdict-proposal.md` | PyAutoBrain, PyAutoPulse, PyAutoInsight |
 
 15a and 15b are independent; 15c needs 15a; 15d needs 15b and 15c; phase 5 needs 15c and 15d;
 15e needs all of them (15a, 15b, 15c, 15d and phase 5). Each prompt carries its own `Witness:`
