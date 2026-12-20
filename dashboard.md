@@ -1934,7 +1934,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_process_module_live.md">Phase 15c: Adaptation's process module goes live in shift briefs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/869">issue #869</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_process_module_live.md">Phase 15c: Adaptation's process module goes live in shift briefs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/869">issue #869</a> — issued 2026-12-20 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/51">PyAutoInsight#51</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/870">PyAutoBrain#870</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_process_module_live.md
