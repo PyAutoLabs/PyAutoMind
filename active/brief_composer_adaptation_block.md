@@ -7,8 +7,10 @@ Repos:
 Difficulty: small
 Autonomy: supervised
 Priority: high
-Status: draft
+Status: active
 Filed: 2026-12-20
+Issued: 2026-12-20
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/877
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: judge

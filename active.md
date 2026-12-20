@@ -168,3 +168,16 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## brief-composer-adaptation
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/877
+- issued: 2026-12-20
+- session: Claude Code desktop, Opus 5.5 (the Adaptation orchestrator session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/brief-composer-adaptation
+- prompt: active/brief_composer_adaptation_block.md
+- epic: autonomous-orchestrators (phase 15 follow-up)
+- approved: human 2026-12-20, in this chat: "approve the brief composer plan"
+- next: composer change + tests -> PR -> human /prm
+- repos:
+  - PyAutoBrain: feature/brief-composer-adaptation
