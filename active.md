@@ -157,7 +157,6 @@
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
 
-
 ## split-fitness-batch-size
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1884
 - prompt: active/split_fitness_batch_size_lh_vs_latent.md
