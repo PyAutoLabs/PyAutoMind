@@ -179,9 +179,11 @@
   - autolens_inference: feature/results-pr-merge-human-read
   - autofit_inference: feature/results-pr-merge-human-read
   - autolens_profiling: feature/results-pr-merge-human-read
+  - autolens_profiling: feature/xla-anchors-pyautoarray-1d14ed4f
 - tier: safe — merge mode: auto-merge on green if the Witness passes
 - conflict-override: autolens_inference shared with multi-galaxy-hard-pixelized and fixed-stage-problems-2b (human 2026-12-20, plan approval in chat): this task edits only AGENTS.md, which neither branch touches
 - workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/87 (CI GREEN)
 - workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/21 (CI GREEN)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/560 (CI RED, unrelated: test_xla_attribution.py line anchors drifted from PyAutoArray main convolver.py; main last green 2026-12-13)
-- next: awaiting-merge. Witness held on all three diffs; public-names and docs-scope clean. Tiered merge stopped on #560's red lint, so nothing merged; fix or waive the anchor drift, then human /prm merges all three together
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/561 (anchor fix, CI GREEN; human asked for the fix 2026-12-20, merge not pre-authorized)
+- next: awaiting-merge. Witness held on #87, autofit_inference#21 and #560; public-names and docs-scope clean. #561 re-pins the likelihood_breakdown XLA anchors to PyAutoArray main 1d14ed4f (worktree autolens_profiling_anchors). Human /prm: merge #561, re-run #560's lint, then merge #87, autofit_inference#21 and #560
