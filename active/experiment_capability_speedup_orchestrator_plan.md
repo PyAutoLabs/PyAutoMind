@@ -19,7 +19,6 @@ Consequence: judge
 Witness: a plan document, linked from this epic's Progress, that answers each of the four questions under "What to settle" with a named mechanism and the file or organ that owns it, and lists the prompts for any later build, each with a `Witness:` line; no code changes
 Lane: any
 Unattended: never
-Blocked-by: PyAutoBrain#574
 
 ## Why
 

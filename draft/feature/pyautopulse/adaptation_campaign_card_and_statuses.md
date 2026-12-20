@@ -1,0 +1,65 @@
+# Phase 15a: campaign card, campaign statuses and `kind: verdict` in Pulse and Insight
+
+Type: feature
+Target: PyAutoPulse
+Repos:
+- PyAutoPulse
+- PyAutoInsight
+Difficulty: medium
+Autonomy: supervised
+Priority: normal
+Status: draft
+Filed: 2026-12-20
+Epic: autonomous-orchestrators
+Phase: 15
+Consequence: judge
+Witness: `pulse check` and `insight check` pass with one real campaign card each, reject a card missing `protocol`, accept the statuses `awaiting-compute-go` and `awaiting-ruling`, accept an unindexed proposal under `proposals/`, accept a ruled `kind: verdict` index entry, and and reject a `kind: verdict` index entry whose decision page records no ruling.
+Review-minutes: 20
+Unattended: never
+Lane: any
+
+## Why
+
+Adaptation (experiment orchestrator) needs a campaign brief it can read and a place to park its
+steps. The plan (`draft/research/pyautobrain/adaptation_orchestrator_plan_report.md`, questions 1
+and 2) puts both in the stores people already use: a card in the campaign's task file, two new
+campaign statuses and one new decision kind. The human ruled on 2026-12-20 that verdicts live in
+Pulse and Insight `decisions/` (ruling 2).
+
+## What to build
+
+- A fenced `card:` block at the top of a campaign task file (`tasks/*.md` in PyAutoPulse and
+  PyAutoInsight) with the fields `hypothesis`, `protocol`, `stop`, `compute` (`packets`,
+  `partition`, `cpu-hours`, `gpu-hours`), `proposer` and `routes`, as the plan's question 1 shows.
+- `pulse check` and `insight check` validate the card's shape only: required fields present,
+  `partition` one of `ral` or `gpu`, `proposer` one of `profiling-conductor`, `samplers-faculty`
+  or `protocol`. They never judge its content.
+- Campaign statuses `awaiting-compute-go` and `awaiting-ruling` accepted in `campaigns.yaml` (both
+  repos) and shown on each board.
+- Proposals and verdicts are separate. Both `decisions/README.md` files forbid indexing an
+  undecided draft, so a proposed verdict lives outside the decisions index and the Decision
+  History: one file per proposal under a new `proposals/` folder, with the proposer, the evidence
+  links and the reasoning. It is never added to `decisions.yaml`.
+- Once the human rules, the record becomes `decisions/<id>.md` with `kind: verdict`, the human's
+  own words and the decision source (chat, issue comment URL). Only then is it indexed, with the
+  date the human ruled. The proposal file is kept and links to it.
+- The two validators differ, so change each separately:
+  - Pulse `pulse/decisions.py` already takes an optional `kind` (today only `designation`, with
+    `DESIGNATION_FIELDS`). Add `verdict` and its fields beside it.
+  - Insight `insight/decisions.py` accepts exactly `id`, `title`, `date` and `url` and has no
+    `kind`. Add an optional `kind` with `verdict` (Insight has no `designation`), and keep the four
+    base fields required.
+  - Update each repo's `decisions/README.md` to describe `kind: verdict` and `proposals/`.
+- One real campaign card in each repo, on a campaign the plan calls eligible (status `active`, a
+  `ready` task). Pulse has one: `measurement-tools`. Insight has none today: its only `ready`
+  task sits under the `superseded` campaign `slam-hst-base`. Ask the human which `active` Insight
+  campaign (for example `multi-galaxy-hard-samplers`) should get a `ready` task, or use a test
+  fixture for Insight and say so in the PR.
+
+## Out of scope
+
+- Adaptation's process module and the brief block (phase 15c).
+- Drafting verdicts (phase 15e). Insight's 3σ / ≥ 50 % display rule stays a display rule.
+- Any change to Cortex; its rulings stay frozen.
+
+<!-- filed from the phase 15 plan (PyAutoBrain#866) -->
