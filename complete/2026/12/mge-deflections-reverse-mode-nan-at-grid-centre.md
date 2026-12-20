@@ -1,3 +1,22 @@
+# MGE reverse-mode NaN at a pixel-aligned centre: retired as stale (already fixed)
+
+Not shipped as its own task. The bug was already fixed on main before pick-up. Retired 2026-12-20 on the human's instruction, after the cloud Growth mini-shift found it stale (digest PyAutoMind#644).
+
+Evidence on PyAutoGalaxy main d8ec5306 (x64):
+- Grid at 0.1"/px with the centre on a grid point (0.05, 0.05): `jax.grad` equals `jax.jacfwd` and is finite w.r.t. centre_x, for gNFW (-292.0398869351) and gNFWSph (-258.5796323796).
+- Irregular grid containing r = 0 exactly: finite and equal for gNFW (elliptical, ell = 0), gNFWSph, Gaussian, Sersic, NFW and PowerLaw.
+
+Fixed by:
+- #600 (69932ef4): the seam-free Weideman-32 Faddeeva, and the exact spherical MGE branch on JAX. This also closes the FD-below-h≈1e-5 hazard the prompt asked to document.
+- The centre-audit series #769 (40a71a30), #771, #774 and 0223abc4, and #860 (5e4e7d08).
+
+Pinned by `test_autogalaxy/profiles/mass/test_centre_behaviour.py::test__jax_grad_wrt_centre_finite_at_centre`, whose `KNOWN_FAILURES["grad_centre"]` is empty "since PyAutoGalaxy#774" (125 passed for gNFW/Gaussian/Sersic).
+
+Not done:
+- The autolens_profiling items: the probe transect on the exact hst grid, the r = 0 site in the JAX validation run, and the hazards README note. That repo was not in the session. Re-file them as an autolens_profiling docs task only if that record is still wanted.
+
+## Original prompt
+
 # Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate
 
 Type: bug
