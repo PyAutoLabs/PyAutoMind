@@ -181,10 +181,11 @@
 - workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/88
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/562
 - workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/22
+- mind-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/648
 - prompt: active/ral_packets_shared_gateway.md
 - epic: autonomous-orchestrators (phase 5)
 - approved: human 2026-12-20, in chat, relayed by the parent session with their words quoted: "approve phase 5 with the recommended bash act submit and watcher read" (bash act submit; narrow read-only watcher scheduler read; autolens_inference override). AUTONOMY.md amendment text still needs the human's approval before commit
-- next: 2026-12-20 all four PRs open, witnesses green (producer dry-run: one actions.log line each; Brain tests/test_ral_packets.py witness, suite 4068 passed). BLOCKED on the human's approval of the AUTONOMY.md amendment text (draft: Science/scratch/ral_packets_phase5_2026-12-20/autonomy_amendment_draft.md); after approval add it to PyAutoBrain#874 and open the Mind policy/hpc_ral.md pointer PR. Then /prm: producers first, then Brain
+- next: 2026-12-20 AUTONOMY.md amendment text approved by the human in this session ("Approve the text") and committed to PyAutoBrain#874 (b8b35a3; suite 4068 passed); Mind pointer PR PyAutoMind#648 open. Waiting on the human's /prm: producers (autolens_inference#88, autolens_profiling#562, autofit_inference#22) first, then PyAutoBrain#874 with PyAutoMind#648. Next in the epic: 15e
 - repos:
   - PyAutoBrain: feature/ral-packets-shared-gateway
   - PyAutoMind: feature/ral-packets-shared-gateway
