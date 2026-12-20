@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 23 |
+| [Autopilot](#autopilot) | 22 |
 | [Start here](#start-here) | 21 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 15 |
@@ -182,7 +182,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_23 queued · 0 questions_
+_22 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -205,14 +205,13 @@ _23 queued · 0 questions_
 13. [Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh](draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md)
 14. [Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens](draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md)
 15. [Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…](draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md)
-16. [Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate](draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md)
-17. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
-18. [Which other searches need prior-support handling — coverage audit after Prodigy](draft/feature/autofit/prior_exit_sampler_coverage.md)
-19. [COOLEST: export MGE lens light and pixelized sources as pixel grids](draft/feature/autolens/coolest_pixel_grid_export.md)
-20. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
-21. [O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…](draft/research/autolens/o_riordan_m_max_to_virial_mass.md)
-22. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
-23. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
+16. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
+17. [Which other searches need prior-support handling — coverage audit after Prodigy](draft/feature/autofit/prior_exit_sampler_coverage.md)
+18. [COOLEST: export MGE lens light and pixelized sources as pixel grids](draft/feature/autolens/coolest_pixel_grid_export.md)
+19. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
+20. [O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…](draft/research/autolens/o_riordan_m_max_to_virial_mass.md)
+21. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
+22. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
 
 **Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
