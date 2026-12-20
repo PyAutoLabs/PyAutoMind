@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 16 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 328 |
+| [Backlog](#backlog) | 329 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 0 |
 
@@ -1188,7 +1188,7 @@ Use the start-dev skill. draft/feature/pyautobrain/physiology_life_per_pick_stal
 </details>
 
 <details>
-<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 37 queued prompt(s), in order</summary>
+<summary><b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — 38 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Autonomous orchestrators — a Dev (Mind + Brain) and a Science (Cortex + Insight) orchestrator driven by a deterministic event watcher, spawning visible worker sessions; human checks in every 2–3 h via a shift brief + digest; unattended <code>glance</code> merges under guards; drafts-only goal decomposition</b> — ledger: <code>draft/feature/pyautobrain/autonomous_orchestrators_epic.md</code> — IN PROGRESS; design-reviewed 2026-11-03 (7 phases, <code>Needs:</code> folded into <code>Lane:</code> values, witnesses per phase, 6 decisions ruled by…</summary>
 
@@ -1314,6 +1314,14 @@ Use the start-dev skill. draft/test/autolens_workspace_test/golden_parity_s1_sch
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/adaptation_verdict_proposal_first_campaign.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/epic_planner_orders_by_phase_number.md">The epic planner orders phases by number, so a lower-numbered phase…</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/epic_planner_orders_by_phase_number.md
 ```
 
 </details>
@@ -1934,7 +1942,7 @@ Use the start-dev skill. active/adaptation_campaign_step_executor.md
 
 </details>
 
-<details><summary>📋 <a href="active/adaptation_review_fixes.md">Adaptation review fixes: Pulse, Insight and Mind findings from the 2026-12-20 Astra…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/109">issue #109</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_review_fixes.md">Adaptation review fixes: Pulse, Insight and Mind findings from the 2026-12-20 Astra…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/109">issue #109</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/110">PyAutoPulse#110</a>, <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/52">PyAutoInsight#52</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_review_fixes.md
@@ -2137,7 +2145,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 244 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3850,7 +3858,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-130 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+131 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3895,7 +3903,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
 - `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 90 more_
+- _… and 91 more_
 
 </details>
 
