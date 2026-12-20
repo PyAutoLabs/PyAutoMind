@@ -2408,6 +2408,34 @@ def firewall_tokens(repos):
     return sorted(tokens, key=len, reverse=True)
 
 
+def firewall_files(base):
+    """The organ's own files, for the tenant-firewall scan.
+
+    Read from `git ls-files`, never a directory walk: untracked files and
+    nested worktrees (`<organ>/.worktrees/<x>`, parked by sessions) are not
+    the organ's code, and must not turn the leg red. An organ that is not its
+    own git checkout (or where git fails) falls back to a walk that still
+    skips `.git/` and `.worktrees/`.
+    """
+    if (base / ".git").exists():
+        try:
+            proc = subprocess.run(
+                ["git", "-C", str(base), "ls-files", "-z"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+        except OSError:
+            proc = None
+        if proc is not None and proc.returncode == 0:
+            return sorted(base / rel for rel in proc.stdout.split("\0") if rel)
+    return sorted(
+        path
+        for path in base.rglob("*")
+        if not {".git", ".worktrees"} & set(path.relative_to(base).parts)
+    )
+
+
 def check_tenant_firewall(root, repos):
     pattern = re.compile(
         "|".join(
@@ -2420,7 +2448,7 @@ def check_tenant_firewall(root, repos):
         base = bootstrap_checkout(root, organ)
         if not base.is_dir():
             continue  # not checked out in this environment
-        for path in sorted(base.rglob("*")):
+        for path in firewall_files(base):
             if path.suffix not in (".py", ".sh") or not path.is_file():
                 continue
             rel = f"{organ}/{path.relative_to(base).as_posix()}"
