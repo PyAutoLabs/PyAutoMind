@@ -1,3 +1,15 @@
+# Shift close-out clean-up follow-ups (items 3-5)
+
+Shipped in the cloud Growth mini-shift 2026-12-20 (digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoBrain/pull/865, merged by a human-typed /prm.
+
+Items 1 and 2 were already fixed before pick-up: #637 (1ae5d5f) for the close-out worktree removal and CLEANUP_UNREPORTED, and #645 (0028f07) for the in-turn queue retirement. Shipped:
+- Item 3: `_SCOPE_FAILED_RE` matches "Failed to connect to user scope bus via local transport".
+- Item 4: `MindLinks.prompt_url` uses `rev-list --full-history --no-merges`, so prompts that only existed on merged side branches get a link.
+- Item 5: a merged close-out's queue retirement names the complete record, or says "no complete record written". This is decision-taken: the entry is still retired.
+There is one failing-then-passing test per item in `tests/test_batch_warmup_findings.py`.
+
+## Original prompt
+
 # Shift close-out clean-up follow-ups (from PyAutoBrain#634/#635)
 
 Type: bug

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2780 records across 12 buckets.
+2785 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -142,6 +142,7 @@ markers; everything below GENERATED is rebuilt.
 - [certified-tables-artifact-false-positive](2026/12/certified-tables-artifact-false-positive.md)
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
+- [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
 - [cluster-inference-tiers](2026/12/cluster-inference-tiers.md)
 - [cluster-likelihood-retrace](2026/12/cluster-likelihood-retrace.md) — cluster usability 4e
@@ -180,6 +181,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review2-fixes](2026/12/data-reduction-review2-fixes.md)
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
+- [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
@@ -324,9 +326,11 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
+- [pyautoreduce-final-scale-source-is-recorded-only](2026/12/pyautoreduce-final-scale-source-is-recorded-only.md)
 - [pytree-sub-model-classification](2026/12/pytree-sub-model-classification.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
 - [record-calibration-state](2026/12/record-calibration-state.md)
+- [rectangular-adaptive-zeroed-ring-guard-row-mismatch](2026/12/rectangular-adaptive-zeroed-ring-guard-row-mismatch.md)
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [relative-cache-root-flat](2026/12/relative-cache-root-flat.md)
@@ -371,6 +375,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-label-switching](2026/12/source-label-switching.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
+- [sub-slim-indexes-for-pix-index-padding](2026/12/sub-slim-indexes-for-pix-index-padding.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [top-level-map](2026/12/top-level-map.md)
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
