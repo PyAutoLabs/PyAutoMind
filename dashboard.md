@@ -1934,7 +1934,7 @@ Use the start-dev skill. active/adaptation_campaign_step_executor.md
 
 </details>
 
-<details><summary>📋 <a href="active/adaptation_review_fixes.md">Adaptation review fixes: Pulse, Insight and Mind findings from the 2026-12-20 Astra…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/109">issue #109</a> — issued 2026-12-20 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_review_fixes.md">Adaptation review fixes: Pulse, Insight and Mind findings from the 2026-12-20 Astra…</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/109">issue #109</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/110">PyAutoPulse#110</a>, <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/52">PyAutoInsight#52</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_review_fixes.md
