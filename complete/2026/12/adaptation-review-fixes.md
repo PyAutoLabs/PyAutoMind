@@ -1,3 +1,25 @@
+Fixed the Pulse, Insight and Mind findings from the independent Astra review (gpt-6.3-astra,
+2026-12-20) of the merged Adaptation phase 15 work. The Brain findings went to 15d
+(PyAutoLabs/PyAutoBrain#871), per the human's ruling "Brain to 15d, rest separate".
+
+- PyAutoLabs/PyAutoPulse#110: a record's `decision_id` resolves only to a `kind: designation`
+  entry, at ingest and in frozen snapshots (finding 4). `kind: verdict`/`designation` entries
+  must link to their own organ's record; a cross-link is a plain entry (9). Typed card checks (8).
+  Proposals need https/repo-path evidence and reasoning (13). Parked statuses are tested on the
+  campaign's own row (14).
+- PyAutoLabs/PyAutoInsight#52: the same fixes (8, 9, 13, 14). The `multi_galaxy_hard_nss_phase1`
+  card separates a descriptive re-read of the autolens_inference#78 rows from a prospective
+  confirmation with frozen criteria; compute packets 2, gpu-hours 72 (human's choice). The
+  numba_cpu live500 leg is its own uncarded task, `multi_galaxy_hard_nautilus_live500_numba_cpu` (10).
+- PyAutoLabs/PyAutoMind#647: the phase 5 and 15e drafts carry `Blocked-by: PyAutoLabs/PyAutoBrain#871`;
+  a 15b-shipped epic entry; Insight on the 15c build row; follow-up
+  `draft/bug/pyautobrain/epic_planner_orders_by_phase_number.md` (12, 15).
+
+Witness: each new negative test failed on the old code; Pulse 470 and Insight 274 passed; both
+offline checks OK. Ruled by the human at /prm 2026-12-20.
+
+## Original prompt
+
 # Adaptation review fixes: Pulse, Insight and Mind findings from the 2026-12-20 Astra review
 
 Type: bug
