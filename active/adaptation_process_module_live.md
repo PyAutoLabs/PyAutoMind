@@ -9,6 +9,8 @@ Autonomy: supervised
 Priority: normal
 Status: draft
 Filed: 2026-12-20
+Issued: 2026-12-20
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/869
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: judge
