@@ -1,3 +1,11 @@
+# Rectangular adaptive meshes: zeroed set matches the true guard cells
+
+Shipped in the cloud Growth mini-shift 2026-12-20 (digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoArray/pull/756, merged by a human-typed /prm.
+
+Confirmed on main: on adaptive rectangular meshes, node rows 0 and 1 and columns 0 and n-1 get no mapping, while row n-1 is live. `zeroed_pixels` zeroed live row n-1 and left dead row 1 free. Fix (decision-taken): a new `rectangular_adaptive_guard_pixel_list_from` (rows 0 and 1, columns 0 and n-1) is used by the adaptive meshes. `RectangularUniform` keeps its symmetric ring. No geometry moves. Witness: `zeroed_pixels` equals the zero-column-sum set (4 meshes; failed on main). The `test_numerics_audit.py` pin of the old overlap was updated. On a synthetic inversion the evidence-like value improves by 0.3-1.0 per adaptive mesh. Not checked: autolens_workspace_test `mesh_magnification.py` likelihood/mu.
+
+## Original prompt
+
 # Rectangular adaptive meshes: zeroed_pixels ring zeroes a live row and misses a dead guard row
 
 Type: bug

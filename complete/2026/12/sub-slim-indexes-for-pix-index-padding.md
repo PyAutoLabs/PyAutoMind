@@ -1,3 +1,11 @@
+# sub_slim_indexes_for_pix_index honours pix_sizes
+
+Shipped in the cloud Growth mini-shift 2026-12-20 (digest PyAutoMind#644): https://github.com/PyAutoLabs/PyAutoArray/pull/755, merged by a human-typed /prm.
+
+`Mapper.sub_slim_indexes_for_pix_index` read every column of `pix_indexes_for_sub_slim_index`, so Delaunay outside-mesh rows padded `[v, -1, -1]` appended sub-pixels to the last source pixel's list. It now reads only the first `pix_sizes_for_sub_slim_index[i]` entries. Witness `test__sub_slim_indexes_for_pix_index__delaunay_mesh__ignores_minus_one_padding` (test_delaunay.py) failed on main, passes after. A mock test whose sizes were wrong was corrected (decision-taken). Only caller: `slim_indexes_for_pix_indexes` (not on the likelihood path).
+
+## Original prompt
+
 # `sub_slim_indexes_for_pix_index` appends -1 row padding to the last pixel's list
 
 Type: bug

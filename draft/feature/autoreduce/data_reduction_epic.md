@@ -505,7 +505,7 @@ one route. "New prompt" rows were filed through intake by phase 0.
 | B2 | Route A star selection on WFC3/IR | PyAutoReduce#97, fixed in phase 4a (PyAutoReduce#109) |
 | B3 | TweakReg trigger not wired | phase 6e |
 | B4 | IR driz_cr clips star cores | phase 6e |
-| B5 | `final_scale_source` written only by `reduce_target` | new prompt `draft/bug/autoreduce/pyautoreduce_final_scale_source_is_recorded_only.md` |
+| B5 | `final_scale_source` written only by `reduce_target` | shipped 2026-12-20, PyAutoReduce#155 (record `complete/2026/12/pyautoreduce-final-scale-source-is-recorded-only.md`) |
 | F1 | Lens-centring check | phase 6d (`complete/2026/12/data-reduction-p6d-centring.md`) |
 | F2 | Library PSF route for WFC3/IR | phase 6a |
 | F3 | Exposure-level product | phase 6c |
