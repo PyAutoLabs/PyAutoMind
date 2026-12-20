@@ -150,11 +150,6 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 16. Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate
-- kind: prompt
-- ref: draft/bug/autogalaxy/mge_deflections_reverse_mode_nan_at_grid_centre.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 17. imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
 - kind: prompt
 - ref: draft/bug/autolens_workspace/start_here_multistart_compile_time.md
@@ -194,6 +189,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate
+- shipped-as: complete/2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md (2026-12-20)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### autofit.campaign: zip_complete success check accepts a glob pattern
 - shipped-as: complete/2026/12/campaign-zip-complete-pattern.md (2026-12-18)
