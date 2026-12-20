@@ -26,8 +26,12 @@ eligible campaigns only. This needs the card from phase 15a.
 
 ## Depends on
 
-Start after `draft/feature/pyautopulse/adaptation_campaign_card_and_statuses.md` (phase 15a) has
-shipped; add `Blocked-by: <issue>` when that prompt is issued.
+Phase 15a shipped 2026-12-20 (`complete/2026/12/adaptation-campaign-card.md`;
+PyAutoLabs/PyAutoPulse#108, PyAutoLabs/PyAutoInsight#50): cards, the parked statuses and
+`kind: verdict` are live. Pulse has one real card (`measurement-tools` /
+`numba_num_threads_pin_and_delaunay_nn_remeasure`). Insight has none: no Insight campaign is
+eligible yet, so this phase must first get the human to name an `active` Insight campaign with a
+`ready` task to card.
 
 ## What to build
 

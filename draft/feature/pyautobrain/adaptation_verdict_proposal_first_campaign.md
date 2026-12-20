@@ -28,7 +28,7 @@ proposer named in the card draft it and the human rule in their own words. This 
 ## Depends on
 
 Start after all of these have shipped: phase 15a
-(`draft/feature/pyautopulse/adaptation_campaign_card_and_statuses.md`), phase 15b
+(`complete/2026/12/adaptation-campaign-card.md`), phase 15b
 (`draft/maintenance/autolens_inference/results_pr_merge_counts_as_human_read.md`), phase 15c
 (`draft/feature/pyautobrain/adaptation_process_module_live.md`), phase 15d
 (`draft/feature/pyautobrain/adaptation_campaign_step_executor.md`) and phase 5

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2790 records across 12 buckets.
+2791 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -123,6 +123,7 @@ markers; everything below GENERATED is rebuilt.
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
+- [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-orchestrator-plan](2026/12/adaptation-orchestrator-plan.md)
 - [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
