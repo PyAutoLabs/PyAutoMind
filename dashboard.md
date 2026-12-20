@@ -1959,7 +1959,7 @@ Use the start-dev skill. active/ep_scaling_community_48.md
 
 </details>
 
-<details><summary>📋 <a href="active/experiment_capability_speedup_orchestrator_plan.md">Phase 15 Plan the experiment and capability-speedup orchestrator (planning only)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/866">issue #866</a> — issued 2026-12-20 — research</summary>
+<details><summary>📋 <a href="active/experiment_capability_speedup_orchestrator_plan.md">Phase 15 Plan the experiment and capability-speedup orchestrator (planning only)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/866">issue #866</a> — issued 2026-12-20 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/645">PyAutoMind#645</a></summary>
 
 ```
 Use the start-dev skill. active/experiment_capability_speedup_orchestrator_plan.md
