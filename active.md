@@ -56,6 +56,7 @@
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
 - conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
+- conflict-override: ral-packets-shared-gateway (human 2026-12-20, in chat, PyAutoLabs/PyAutoBrain#873): adds `hpc/sync act submit` and its fake-ssh test (hpc/sync, hpc/campaign.yaml.example, scripts/misc/test/test_hpc_sync_submit.py) on feature/ral-packets-shared-gateway; file sets are disjoint
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
@@ -115,6 +116,7 @@
   - recorded: https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7590131171; autonomy_log row and PR body at PR time
   - branch-gates: passed at 256a47a, posted https://github.com/PyAutoLabs/autolens_inference/issues/83#issuecomment-7593151521
 - conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
+- conflict-override: ral-packets-shared-gateway (human 2026-12-20, in chat, PyAutoLabs/PyAutoBrain#873): adds `hpc/sync act submit` and its fake-ssh test (hpc/sync, hpc/campaign.yaml.example, scripts/misc/test/test_hpc_sync_submit.py) on feature/ral-packets-shared-gateway; file sets are disjoint
 
 ## interferometer-adapt-candidates
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/731
@@ -168,3 +170,20 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## ral-packets-shared-gateway
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/873
+- issued: 2026-12-20
+- session: Claude Code desktop, Opus 5.5 (side session of the Adaptation orchestrator session)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/ral-packets-shared-gateway
+- prompt: active/ral_packets_shared_gateway.md
+- epic: autonomous-orchestrators (phase 5)
+- approved: human 2026-12-20, in chat, relayed by the parent session with their words quoted: "approve phase 5 with the recommended bash act submit and watcher read" (bash act submit; narrow read-only watcher scheduler read; autolens_inference override). AUTONOMY.md amendment text still needs the human's approval before commit
+- next: 5a producer act submit (3 workspace PRs) -> 5b/5c Brain packet module PR -> AUTONOMY text to human
+- repos:
+  - PyAutoBrain: feature/ral-packets-shared-gateway
+  - PyAutoMind: feature/ral-packets-shared-gateway
+  - autolens_inference: feature/ral-packets-shared-gateway
+  - autolens_profiling: feature/ral-packets-shared-gateway
+  - autofit_inference: feature/ral-packets-shared-gateway

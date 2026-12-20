@@ -13,6 +13,8 @@ Autonomy: human-required
 Priority: normal
 Status: draft
 Filed: 2026-12-20
+Issued: 2026-12-20
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/873
 Epic: autonomous-orchestrators
 Phase: 5
 Consequence: judge
