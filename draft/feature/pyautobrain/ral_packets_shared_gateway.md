@@ -16,6 +16,7 @@ Filed: 2026-12-20
 Epic: autonomous-orchestrators
 Phase: 5
 Consequence: judge
+Blocked-by: PyAutoLabs/PyAutoBrain#871 (phase 15d, `active/adaptation_campaign_step_executor.md`)
 Witness: `hpc/sync act submit <campaign.yaml> --dry-run` writes exactly one `actions.log` line in each of autolens_inference, autolens_profiling and autofit_inference; then, in `PYAUTO_ORCHESTRATOR_FAKE` mode, a packet parks, a `/go` comment releases it, the session's fake `act submit` is recorded in `actions.log` and decrements the allowance, a finished packet flips its dev task from `awaiting-ral-witness` to its ship step and resumes an Adaptation campaign, an over-allowance packet is refused before any submit and digested, an Adaptation and a Metabolism process drawing on one allowance from separate processes cannot together exceed it, and a CPU array on `gpu` makes the RAL reflex report; no real RAL job is submitted.
 Review-minutes: 30
 Unattended: never
@@ -31,8 +32,8 @@ question 3) builds epic phase 5 as one shared packet module used by Adaptation a
 ## Depends on
 
 Start after `complete/2026/12/adaptation-process-live.md` (phase 15c, done 2026-12-20) and
-`draft/feature/pyautobrain/adaptation_campaign_step_executor.md` (phase 15d) have shipped; add
-`Blocked-by: <issue>` for each when that prompt is issued. It needs 15c's `adaptation:` brief
+`active/adaptation_campaign_step_executor.md` (phase 15d, PyAutoLabs/PyAutoBrain#871, recorded in
+the `Blocked-by:` header) have shipped. It needs 15c's `adaptation:` brief
 block and 15d's step executor, which resumes a campaign.
 
 ## What to build
