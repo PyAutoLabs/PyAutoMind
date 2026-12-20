@@ -12,6 +12,7 @@ Autonomy: supervised
 Priority: normal
 Status: draft
 Filed: 2026-11-17
+Issued: 2026-12-20
 Epic: autonomous-orchestrators
 Phase: 15
 Consequence: judge
