@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 18 in flight",
-  "updated": "2026-12-21T21:26:54Z",
+  "headline": "RED \u2014 23 picks \u00b7 17 in flight",
+  "updated": "2026-12-21T21:29:33Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autoreduce_assistant/pull/1",
       "prompt": "Use the start-dev skill. active/data_reduction_p8_autoreduce_assistant.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Link maintenance evidence from Mind \u2014 library-shipped, awaiting-merge (human /prm)",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/898",
-      "prompt": "Use the start-dev skill. active/homeostasis_links.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: Verify recovery against fresh evidence",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_recovery.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_recovery.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Reconcile stale candidates and surface starvation",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_selection.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md"
     }
   ]
 }

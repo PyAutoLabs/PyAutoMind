@@ -1,3 +1,13 @@
+# Link the Homeostasis page from the Mind dashboard
+
+Merged [PyAutoBrain #898](https://github.com/PyAutoLabs/PyAutoBrain/pull/898) at 52a02246 on 2026-12-21, closing [#896](https://github.com/PyAutoLabs/PyAutoBrain/issues/896).
+
+The Shift part of the dashboard's Autopilot section ends with one link, "What maintenance shifts have been doing", in both the HTML and Markdown pages. The address comes from Brain's `config/policy.yaml` (`board: homeostasis_page:`); with no valid key there is no link. `state.json` is unchanged. Run with `--auto`; the independent review was CLEAN and CI passed.
+
+Found on the way: `test_the_two_process_write_path_and_printed_lines_match_main` in PyAutoBrain compares two runs that each stamp the current minute, so it fails now and then when the clock ticks between them. Not fixed here.
+
+## Original prompt
+
 # Link maintenance evidence from Mind
 
 Type: feature
