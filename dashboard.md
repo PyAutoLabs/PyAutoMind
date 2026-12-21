@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 15 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 31 |
-| [In flight](#in-flight) | 19 |
+| [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 330 |
+| [Backlog](#backlog) | 329 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
@@ -238,7 +238,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 30
+**Highest priority** (filed as `high`) — showing 12 of 29
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -296,14 +296,6 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_capacity.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_deltas.md">Recover shift comparisons across clones</a> — pyautobrain · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/homeostasis_deltas.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_digest.md">Separate maintenance evidence in Auto</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
@@ -332,6 +324,14 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_recovery.md
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_trends.md">Show demand, recovery and neglected causes</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_trends.md
 ```
 
 </details>
@@ -2008,6 +2008,14 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
+<details><summary>📋 <a href="active/homeostasis_deltas.md">Recover shift comparisons across clones</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/885">issue #885</a> — issued 2026-12-21 — library-dev</summary>
+
+```
+Use the start-dev skill. active/homeostasis_deltas.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/intake_apply_crashes_on_memory_citations_when.md">intake --apply crashes on memory citations when the Mind is a worktree</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/723">issue #723</a> — issued 2026-11-25 — issued</summary>
 
 ```
@@ -2163,7 +2171,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 249 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 248 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2214,7 +2222,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 60</summary>
+<summary><b>feature</b> — 59</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_activity.md">Publish latest activity and digest archive</a> — pyautobrain · medium · supervised · high</summary>
 
@@ -2228,14 +2236,6 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_activity.md
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/homeostasis_capacity.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_deltas.md">Recover shift comparisons across clones</a> — pyautobrain · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/homeostasis_deltas.md
 ```
 
 </details>
@@ -3815,15 +3815,16 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
+| 2026-12-21 | issued | <a href="active/homeostasis_deltas.md">Recover shift comparisons across clones</a> |
 | 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
-| 2026-12-21 | issued | <a href="active/fix_subhalo_detect_example_false_detections.md">Fix subhalo detect example false detections…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | issued | <a href="active/fix_subhalo_detect_example_false_detections.md">Fix subhalo detect example false detections…</a> |
 | 2026-12-21 | issued | <a href="active/delaunay_callback_persistent_cache_miss.md">Delaunay-family JAX modules never hit the persistent compilation cache</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
@@ -3833,12 +3834,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
@@ -3848,12 +3849,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
@@ -3863,12 +3864,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
@@ -3878,7 +3879,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
-| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
 
 </details>
 
