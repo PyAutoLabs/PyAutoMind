@@ -1,3 +1,13 @@
+## delaunay-callback-cache-miss
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/564
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/565 (merged d9f50e826f)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all three") 2026-12-21
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch
+- summary: Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax 0.12 pin resolved it); autolens_profiling gains scripts/misc/jax_compile/callback_cache_probe.py with tests and a README, recording the mechanism. Witness: two-process HST Delaunay jit warm 11.3 s -> 1.2 s persistent hit, HLO identical; tests 73 passed; review CLEAN. Lint was red because the generated catalogue, dashboard and coverage pages were stale; they were regenerated on the branch (3 commits) before merge, CI GREEN.
+
+## Original prompt
+
 # Delaunay-family JAX modules never hit the persistent compilation cache
 
 Type: research

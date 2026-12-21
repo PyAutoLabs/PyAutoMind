@@ -1,3 +1,13 @@
+## jax-profiling-pixelization-pins
+- issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/151 (merged a78eb16603)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all three") 2026-12-21, with the no-checks rule waived by the human: autolens_workspace_developer has no CI workflows
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch
+- summary: jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAutoArray#756; the scripts and pins are updated on the branch. No CI exists in this repo, so the evidence is the worker's own script runs recorded on the PR.
+
+## Original prompt
+
 # jax_profiling pixelization scripts: OrientationException, then a stale adaptive-mesh pin
 
 Type: bug

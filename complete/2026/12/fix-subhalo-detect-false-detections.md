@@ -1,3 +1,13 @@
+## fix-subhalo-detect-false-detections
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/760
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/761 (merged 16f3c48d2f)
+- approved: shift brief 2026-12-21-pm; changed on the human's PR review comment, then merged by human /prm ("Merge all three") 2026-12-21
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch
+- summary: Subhalo detect examples gave false detections. (1) subhalo_refine left the subhalo's redshift_source free; it is now fixed to the source redshift in the imaging, group and interferometer detect examples and multi_dataset/features/slam/simultaneous.py. (2) mass_total[1] and the subhalo searches used different positions likelihoods, so the evidence comparison was unfair. Per the human's review (https://github.com/PyAutoLabs/autolens_workspace/pull/761#issuecomment-7922982463), the worker's added no-subhalo search was removed again; instead one positions likelihood is computed once and shared by mass_total[1], the grid search and the refine (group also keeps its existing subhalo[1] on it), so mass_total[1]'s evidence is the baseline. Imaging, group and interferometer scripts pass under PYAUTO_TEST_MODE=2; CI GREEN.
+
+## Original prompt
+
 # Fix subhalo detect example false detections…
 
 Type: bug

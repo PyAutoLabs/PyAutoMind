@@ -140,11 +140,6 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autolens_workspace/start_here_multistart_compile_time.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 20. Delaunay-family JAX modules never hit the persistent compilation cache
-- kind: prompt
-- ref: draft/research/autoarray/delaunay_callback_persistent_cache_miss.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 22. Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
 - kind: prompt
 - ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
@@ -154,6 +149,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Delaunay-family JAX modules never hit the persistent compilation cache
+- shipped-as: complete/2026/12/delaunay-callback-cache-miss.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
 - shipped-as: complete/2026/12/hpc-keep-temp-off-home-phase-b.md (2026-12-21)

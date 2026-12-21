@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2822 records across 12 buckets.
+2825 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -195,6 +195,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
+- [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
@@ -224,6 +225,7 @@ markers; everything below GENERATED is rebuilt.
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
 - [fit-caching-test-speed](2026/12/fit-caching-test-speed.md)
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
+- [fix-subhalo-detect-false-detections](2026/12/fix-subhalo-detect-false-detections.md) — Subhalo detect examples gave false detections. (1) subhalo_refine left the subhalo's redshift_source free; it …
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)
 - [frame-epsf-route-weak](2026/12/frame-epsf-route-weak.md)
@@ -250,6 +252,7 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
+- [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [joint-inversion-p1](2026/12/joint-inversion-p1.md)
 - [joint-inversion-p1b](2026/12/joint-inversion-p1b.md)
