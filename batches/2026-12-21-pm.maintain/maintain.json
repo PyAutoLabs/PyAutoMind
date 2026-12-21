@@ -1,0 +1,1147 @@
+{
+ "absent": {
+  "artifacts:PyAutoLens:autolens/point/solver/certified/data/certified_jax_tables.npz": {
+   "path": "draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md",
+   "since": "2026-12-21T15:34Z"
+  },
+  "ci:PyAutoEyes:Pages Dashboard": {
+   "path": "draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md",
+   "since": "2026-12-21T15:34Z"
+  },
+  "ci:PyAutoHeart:Heart Health": {
+   "path": "draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md",
+   "since": "2026-12-21T15:34Z"
+  },
+  "ci:PyAutoInsight:Pages Dashboard": {
+   "path": "draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md",
+   "since": "2026-12-21T15:34Z"
+  },
+  "refs:autogalaxy_workspace:scripts/guides/units/sky_orientation.py:config/generag.yaml": {
+   "path": "draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md",
+   "since": "2026-12-21T15:34Z"
+  }
+ },
+ "keys": {
+  "ci:PyAutoHeart:Workspace Smoke": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] ci_status: PyAutoHeart/workflows/Workspace Smoke \u2014 failure"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label.label.mass_ap": {
+   "filed": "draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md",
+   "filed_at": "2026-12-21",
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label.label.mass_ap` is absent from autogalaxy_workspace/config/notation.yaml",
+   "tier": "judge"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label.label.mass_offset": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label.label.mass_offset` is absent from autogalaxy_workspace/config/notation.yaml"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label.label.theta_ap": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label.label.theta_ap` is absent from autogalaxy_workspace/config/notation.yaml"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label_format.format.mass_ap": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label_format.format.mass_ap` is absent from autogalaxy_workspace/config/notation.yaml"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label_format.format.mass_offset": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label_format.format.mass_offset` is absent from autogalaxy_workspace/config/notation.yaml"
+  },
+  "config:autogalaxy_workspace:config/notation.yaml:label_format.format.theta_ap": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:config",
+   "summary": "library config key `label_format.format.theta_ap` is absent from autogalaxy_workspace/config/notation.yaml"
+  },
+  "deps:PyAutoArray:pyproject.toml:scikit-learn": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `scikit-learn` `<=1.8.0` in PyAutoArray/pyproject.toml excludes the newest stable release 1.10.0"
+  },
+  "deps:PyAutoArray:pyproject.toml:scipy": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `scipy` `<=1.17.1` in PyAutoArray/pyproject.toml excludes the newest stable release 1.18.1"
+  },
+  "deps:PyAutoFit:pyproject.toml:corner": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `corner` `==2.2.2` in PyAutoFit/pyproject.toml excludes the newest stable release 2.3.0"
+  },
+  "deps:PyAutoFit:pyproject.toml:gprof2dot": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `gprof2dot` `==2021.2.21` in PyAutoFit/pyproject.toml excludes the newest stable release 2026.12.5"
+  },
+  "deps:PyAutoFit:pyproject.toml:networkx": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `networkx` `==3.1` in PyAutoFit/pyproject.toml excludes the newest stable release 3.7"
+  },
+  "deps:PyAutoFit:pyproject.toml:psutil": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `psutil` `==6.1.0` in PyAutoFit/pyproject.toml excludes the newest stable release 7.2.2"
+  },
+  "deps:PyAutoFit:pyproject.toml:scipy": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `scipy` `<=1.17.1` in PyAutoFit/pyproject.toml excludes the newest stable release 1.18.1"
+  },
+  "deps:PyAutoFit:pyproject.toml:sqlalchemy": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `sqlalchemy` `<2.1.0,>=2.0.32` in PyAutoFit/pyproject.toml excludes the newest stable release 2.1.10"
+  },
+  "deps:PyAutoFit:pyproject.toml:xxhash": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `xxhash` `<=3.4.1` in PyAutoFit/pyproject.toml excludes the newest stable release 4.1.0"
+  },
+  "deps:PyAutoGalaxy:pyproject.toml:colossus": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `colossus` `==1.3.1` in PyAutoGalaxy/pyproject.toml excludes the newest stable release 1.4.2"
+  },
+  "deps:PyAutoReduce:pyproject.toml:spherical-geometry": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `spherical-geometry` `<1.4,>=1.3.5` in PyAutoReduce/pyproject.toml excludes the newest stable release 1.4.0"
+  },
+  "deps:PyAutoReduce:pyproject.toml:tweakwcs": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:deps",
+   "summary": "dependency cap on `tweakwcs` `<0.9.1,>=0.8.7` in PyAutoReduce/pyproject.toml excludes the newest stable release 0.9.4"
+  },
+  "no_run:autofit_workspace_test/graphical/ep_exact.py": {
+   "filed": "draft/maintenance/autofit_workspace_test/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md",
+   "filed_at": "2026-12-21",
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py. Passes today, but shares the EP machinery whose message projection is unst",
+   "tier": "judge"
+  },
+  "no_run:autofit_workspace_test/graphical/ep_parity.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py. Passes today, but shares the EP machinery whose message projection is unst"
+  },
+  "no_run:autogalaxy_workspace/imaging/features/shapelets/modeling": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-07-14: real-search JAX shapelet fit exceeds the 1800s mode=release cap (>30min); speedup tracked by the Profiling Agent (PyAutoHeart#72). Not a "
+  },
+  "no_run:autolens_workspace/cluster/start_here": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-07-22: hits the full 1800s mode=release cap in workspace-validation (PyAutoHeart run 29912642195). Script-specific, not a shard-wide problem: ev"
+  },
+  "no_run:autolens_workspace/guides/modeling/advanced/expectation_propagation.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "NEEDS_FIX since 2026-08-03: EP parked as not release-ready. EP message projection is unstable: a truncated per-factor search projects an ESS=1 posterior with ze"
+  },
+  "no_run:autolens_workspace/multi_galaxy/features/advanced/shapelets/modeling.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-10-08: hit the 1800s mode=release cap in the 2026.10.7.1 release smoke job (PyAutoHands run 37653172766, run_smoke_tests 3.12 autolens_workspace"
+  },
+  "no_run:autolens_workspace/multi_galaxy/start_here": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-09-18: blocked two consecutive release runs after autolens_workspace#554 (2026-09-17) swapped it off the simulated `simple` dataset onto the rea"
+  },
+  "no_run:autolens_workspace/weak/features/strong_lensing/a2744": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-07-22: hits the full 1800s mode=release cap in workspace-validation (PyAutoHeart run 29912642195). Script-specific: its sibling weak/real_data/a"
+  },
+  "no_run:autolens_workspace_test/imaging/subhalo_recovery_evidence.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-07-31: evidence-grid acceptance test of PyAutoLens#672 (156-point one-shot + 25-point iterative-to-convergence scan): ~1-2h by design; run by ha"
+  },
+  "no_run:autolens_workspace_test/interferometer/visualization/modeling_visualization_jit": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "census",
+   "summary": "SLOW since 2026-07-30: historically >300s cap; local re-measurement OOM-killed (SIGKILL) at 132s - memory-heavy interferometer JIT"
+  },
+  "noise:HowToGalaxy:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\['": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (HowToGalaxy, first-party, 2 records): invalid escape sequence '\\['"
+  },
+  "noise:HowToGalaxy:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (HowToGalaxy, first-party, 4 records): invalid escape sequence '\\s'"
+  },
+  "noise:HowToGalaxy:SyntaxWarning:autogalaxy.util.mock.mock_cosmology:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.util.mock.mock_cosmology (HowToGalaxy, first-party, 2 records): invalid escape sequence '\\s'"
+  },
+  "noise:HowToGalaxy:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (HowToGalaxy, first-party, 2 records): No blurring_image provided. Only the direct image will be convolve"
+  },
+  "noise:HowToGalaxy:log.WARNING:autofit.non_linear.paths.directory:Could not save covariance matrix because of the following error:": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.non_linear.paths.directory (HowToGalaxy, first-party, 2 records): Could not save covariance matrix because of the following err"
+  },
+  "noise:HowToLens:RuntimeWarning:autoarray.plot.utils:All-NaN slice encountered": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autoarray.plot.utils (HowToLens, first-party, 2 records): All-NaN slice encountered"
+  },
+  "noise:HowToLens:RuntimeWarning:autogalaxy.profiles.mass.total.dual_pseudo_isothermal_mass:divide by zero encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autogalaxy.profiles.mass.total.dual_pseudo_isothermal_mass (HowToLens, first-party, 2 records): divide by zero encountered in divide"
+  },
+  "noise:HowToLens:RuntimeWarning:autogalaxy.profiles.mass.total.dual_pseudo_isothermal_mass:invalid value encountered in add": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autogalaxy.profiles.mass.total.dual_pseudo_isothermal_mass (HowToLens, first-party, 2 records): invalid value encountered in add"
+  },
+  "noise:HowToLens:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (HowToLens, first-party, 4 records): invalid escape sequence '\\s'"
+  },
+  "noise:HowToLens:UserWarning:autogalaxy.operate.lens_calc:LensCalc Hessian: <n> of <n> points did not converge after <n> halvings (largest relative error estimate <n>); values": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autogalaxy.operate.lens_calc (HowToLens, first-party, 10 records): LensCalc Hessian: <n> of <n> points did not converge after <n> halvi"
+  },
+  "noise:HowToLens:log.WARNING:autolens.point.solver.point_solver:PointSolver.solve is short-circuited: PYAUTO_SMALL_DATASETS=<n> is set, so the triangle-tiling solve is skipped and the": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.point.solver.point_solver (HowToLens, first-party, 10 records): PointSolver.solve is short-circuited: PYAUTO_SMALL_DATASETS=<n"
+  },
+  "noise:PyAutoArray:RuntimeWarning:autoarray.inversion.mesh.interpolator.rectangular:invalid value encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autoarray.inversion.mesh.interpolator.rectangular (PyAutoArray, first-party, 6 records): invalid value encountered in divide"
+  },
+  "noise:PyAutoArray:RuntimeWarning:autoarray.structures.triangles.shape:invalid value encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autoarray.structures.triangles.shape (PyAutoArray, first-party, 120 records): invalid value encountered in divide"
+  },
+  "noise:PyAutoArray:RuntimeWarning:test_autoarray.inversion.pixelization.interpolator.test_sibson_failed_rows:invalid value encountered in scalar divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from test_autoarray.inversion.pixelization.interpolator.test_sibson_failed_rows (PyAutoArray, first-party, 12 records): invalid value enc"
+  },
+  "noise:PyAutoArray:UserWarning:autoarray.mask.mask_2d_util:Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parity preserved) to support kernel footprint (<n>, <n>).": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.mask.mask_2d_util (PyAutoArray, first-party, 2 records): Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parit"
+  },
+  "noise:PyAutoArray:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (PyAutoArray, first-party, 76 records): No blurring_image provided. Only the direct image will be convolv"
+  },
+  "noise:PyAutoArray:log.WARNING:autoarray.dataset.imaging.dataset:IMAGING - apply_mask changes the mask or noise-map, which invalidates the sparse operator attached to this dataset, so": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.dataset.imaging.dataset (PyAutoArray, first-party, 2 records): IMAGING - apply_mask changes the mask or noise-map, which inva"
+  },
+  "noise:PyAutoArray:log.WARNING:autoarray.dataset.imaging.dataset:IMAGING - apply_noise_scaling changes the mask or noise-map, which invalidates the sparse operator attached to this": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.dataset.imaging.dataset (PyAutoArray, first-party, 2 records): IMAGING - apply_noise_scaling changes the mask or noise-map, w"
+  },
+  "noise:PyAutoArray:log.WARNING:autoarray.inversion.inversion.interferometer.inversion_interferometer_util:INTERFEROMETER - No NUFFT backend is installed for use_jax=False (`nufftax` for use_jax=True, `finufft` or `nufftax`": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.inversion.inversion.interferometer.inversion_interferometer_util (PyAutoArray, first-party, 2 records): INTERFEROMETER - No N"
+  },
+  "noise:PyAutoArray:log.WARNING:autoarray.inversion.inversion.interferometer.inversion_interferometer_util:INTERFEROMETER - `PYAUTO_DISABLE_JAX=<n>` is set, so the NUFFT precision operator cannot be built with method='jax' on": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.inversion.inversion.interferometer.inversion_interferometer_util (PyAutoArray, first-party, 4 records): INTERFEROMETER - `PYA"
+  },
+  "noise:PyAutoArray:log.WARNING:autoarray.inversion.inversion.interferometer.inversion_interferometer_util:INTERFEROMETER - `PYAUTO_DISABLE_JAX=<n>` is set, so the NUFFT precision operator cannot be built with method='nufft'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.inversion.inversion.interferometer.inversion_interferometer_util (PyAutoArray, first-party, 6 records): INTERFEROMETER - `PYA"
+  },
+  "noise:PyAutoCTI:RuntimeWarning:numpy._core._methods:invalid value encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from numpy._core._methods (PyAutoCTI, third-party, 6 records): invalid value encountered in divide"
+  },
+  "noise:PyAutoCTI:RuntimeWarning:numpy._core._methods:invalid value encountered in scalar divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from numpy._core._methods (PyAutoCTI, third-party, 2 records): invalid value encountered in scalar divide"
+  },
+  "noise:PyAutoCTI:RuntimeWarning:numpy._core.fromnumeric:Mean of empty slice": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from numpy._core.fromnumeric (PyAutoCTI, third-party, 8 records): Mean of empty slice"
+  },
+  "noise:PyAutoCTI:UserWarning:autocti.util.plot_utils:Data has no positive values, and therefore cannot be log-scaled.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autocti.util.plot_utils (PyAutoCTI, first-party, 4 records): Data has no positive values, and therefore cannot be log-scaled."
+  },
+  "noise:PyAutoCTI:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (PyAutoCTI, first-party, 30 records): Failed to load latent variables for <hash>"
+  },
+  "noise:PyAutoCTI:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (PyAutoCTI, first-party, 12 records): Failed to load latent variables for <hash>_0"
+  },
+  "noise:PyAutoCTI:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (PyAutoCTI, first-party, 12 records): Failed to load latent variables for <hash>_1"
+  },
+  "noise:PyAutoCTI:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (PyAutoCTI, first-party, 12 records): Failed to load samples for <hash>_0"
+  },
+  "noise:PyAutoCTI:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (PyAutoCTI, first-party, 12 records): Failed to load samples for <hash>_1"
+  },
+  "noise:PyAutoFit:FutureWarning:test_autofit.non_linear.test_fitness_assertions_jax:Fitness(use_jax_jit=...) is deprecated and will be removed after one release: a JAX analysis is always jitted lazily;": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] FutureWarning from test_autofit.non_linear.test_fitness_assertions_jax (PyAutoFit, first-party, 44 records): Fitness(use_jax_jit=...) is deprecated and "
+  },
+  "noise:PyAutoFit:FutureWarning:test_autofit.non_linear.test_fitness_assertions_jax:Fitness(use_jax_vmap=...) is deprecated and will be removed after one release: pass `batched=` instead (the same": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] FutureWarning from test_autofit.non_linear.test_fitness_assertions_jax (PyAutoFit, first-party, 44 records): Fitness(use_jax_vmap=...) is deprecated and"
+  },
+  "noise:PyAutoFit:UserWarning:autofit.non_linear.plot.mle_plotters:Data has no positive values, and therefore cannot be log-scaled.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autofit.non_linear.plot.mle_plotters (PyAutoFit, first-party, 98 records): Data has no positive values, and therefore cannot be log-sca"
+  },
+  "noise:PyAutoFit:log.WARNING:autofit.database.aggregator.info:Failed to write database info.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.info (PyAutoFit, first-party, 82 records): Failed to write database info."
+  },
+  "noise:PyAutoFit:log.WARNING:autofit.non_linear.fitness:Visualization warm-up failed (non-fatal); first quick update may be slow.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.non_linear.fitness (PyAutoFit, first-party, 92 records): Visualization warm-up failed (non-fatal); first quick update may be sl"
+  },
+  "noise:PyAutoFit:log.WARNING:autofit.non_linear.initializer:TEST MODE <n> (reduced iterations): Initial samples assigned arbitrary large likelihoods to accelerate sampler": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.non_linear.initializer (PyAutoFit, first-party, 96 records): TEST MODE <n> (reduced iterations): Initial samples assigned arbit"
+  },
+  "noise:PyAutoFit:log.WARNING:autofit.results.enrich:enrich x: <hash>: fn returned a float; return a dict, list, str, bytes, a path or None.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.results.enrich (PyAutoFit, first-party, 200 records): enrich x: <hash>: fn returned a float; return a dict, list, str, bytes, a"
+  },
+  "noise:PyAutoGalaxy:DeprecationWarning:autofit.mapper.prior_model.latent_parameters:LogUniformPrior.__float__ returned non-float (type numpy.float64). The ability to return an instance of a strict": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] DeprecationWarning from autofit.mapper.prior_model.latent_parameters (PyAutoGalaxy, first-party, 8 records): LogUniformPrior.__float__ returned non-floa"
+  },
+  "noise:PyAutoGalaxy:RuntimeWarning:autogalaxy.ellipse.plot.fit_ellipse_plot_util:Mean of empty slice": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autogalaxy.ellipse.plot.fit_ellipse_plot_util (PyAutoGalaxy, first-party, 8 records): Mean of empty slice"
+  },
+  "noise:PyAutoGalaxy:UserWarning:autoarray.mask.mask_2d_util:Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parity preserved) to support kernel footprint (<n>, <n>).": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.mask.mask_2d_util (PyAutoGalaxy, first-party, 12 records): Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (par"
+  },
+  "noise:PyAutoGalaxy:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (PyAutoGalaxy, first-party, 50 records): No blurring_image provided. Only the direct image will be convol"
+  },
+  "noise:PyAutoGalaxy:UserWarning:autogalaxy.operate.lens_calc:LensCalc Hessian: <n> of <n> points did not converge after <n> halvings (largest relative error estimate <n>); values": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autogalaxy.operate.lens_calc (PyAutoGalaxy, first-party, 8 records): LensCalc Hessian: <n> of <n> points did not converge after <n> hal"
+  },
+  "noise:PyAutoGalaxy:log.WARNING:autoarray.inversion.plot.inversion_plots:save_reconstruction_csv: could not compute the reconstruction noise map for mapper <n> (InversionException: e.g. a": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autoarray.inversion.plot.inversion_plots (PyAutoGalaxy, first-party, 4 records): save_reconstruction_csv: could not compute the reconst"
+  },
+  "noise:PyAutoGalaxy:log.WARNING:autogalaxy.analysis.analysis.dataset:The maximum log likelihood galaxies could not be written to galaxies.json, the model-fit is otherwise unaffected:": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autogalaxy.analysis.analysis.dataset (PyAutoGalaxy, first-party, 6 records): The maximum log likelihood galaxies could not be written t"
+  },
+  "noise:PyAutoGalaxy:log.WARNING:autogalaxy.imaging.model.latent:magzero not set on Analysis; 'total_galaxy_0_flux_mujy' latent will be NaN. Pass magzero=<value> to AnalysisImaging to": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autogalaxy.imaging.model.latent (PyAutoGalaxy, first-party, 4 records): magzero not set on Analysis; 'total_galaxy_0_flux_mujy' latent "
+  },
+  "noise:PyAutoGalaxy:log.WARNING:autogalaxy.operate.lens_calc:Optional dependency 'jax_zero_contour' not installed; 'einstein_radius_jit_from' returning NaN/empty. pip install": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autogalaxy.operate.lens_calc (PyAutoGalaxy, first-party, 4 records): Optional dependency 'jax_zero_contour' not installed; 'einstein_ra"
+  },
+  "noise:PyAutoLens:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (PyAutoLens, first-party, 92 records): No blurring_image provided. Only the direct image will be convolve"
+  },
+  "noise:PyAutoLens:UserWarning:autoarray.plot.utils:Attempting to set identical low and high xlims makes transformation singular; automatically expanding.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.plot.utils (PyAutoLens, first-party, 6 records): Attempting to set identical low and high xlims makes transformation singular"
+  },
+  "noise:PyAutoLens:UserWarning:autoarray.plot.utils:Attempting to set identical low and high ylims makes transformation singular; automatically expanding.": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.plot.utils (PyAutoLens, first-party, 6 records): Attempting to set identical low and high ylims makes transformation singular"
+  },
+  "noise:PyAutoLens:UserWarning:autogalaxy.operate.lens_calc:LensCalc Hessian: <n> of <n> points did not converge after <n> halvings (largest relative error estimate <n>); values": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autogalaxy.operate.lens_calc (PyAutoLens, first-party, 58 records): LensCalc Hessian: <n> of <n> points did not converge after <n> halv"
+  },
+  "noise:PyAutoLens:UserWarning:autolens.interop.coolest:The COOLEST template is being written with no observation pixel grid, so its `observation.pixels` field of view and": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autolens.interop.coolest (PyAutoLens, first-party, 10 records): The COOLEST template is being written with no observation pixel grid, s"
+  },
+  "noise:PyAutoLens:log.WARNING:autolens.analysis.analysis.dataset:The maximum log likelihood tracer could not be written to tracer.json, the model-fit is otherwise unaffected:": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.analysis.analysis.dataset (PyAutoLens, first-party, 6 records): The maximum log likelihood tracer could not be written to trac"
+  },
+  "noise:PyAutoLens:log.WARNING:autolens.analysis.latent:latent.yaml lists 'total_galaxy_0_flux<str>effective_einstein_radius', 'magnification', 'mass_sheet_frame_lambda0',": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.analysis.latent (PyAutoLens, first-party, 12 records): latent.yaml lists 'total_galaxy_0_flux<str>effective_einstein_radius', "
+  },
+  "noise:PyAutoLens:log.WARNING:autolens.point.model.analysis:PointSolver extent (-<n>, <n>, -<n>, <n>) is too close to, or excludes, observed positions for dataset 'point_0'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.point.model.analysis (PyAutoLens, first-party, 30 records): PointSolver extent (-<n>, <n>, -<n>, <n>) is too close to, or excl"
+  },
+  "noise:PyAutoLens:log.WARNING:autolens.point.solver.point_solver:PointSolver.solve found no images for source-plane coordinate (<n>, <n>), so an empty grid is returned. This means": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.point.solver.point_solver (PyAutoLens, first-party, 16 records): PointSolver.solve found no images for source-plane coordinate"
+  },
+  "noise:autocti_workspace:RuntimeWarning:numpy._core._methods:invalid value encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from numpy._core._methods (autocti_workspace, third-party, 31 records): invalid value encountered in divide"
+  },
+  "noise:autocti_workspace:RuntimeWarning:numpy._core.fromnumeric:Mean of empty slice": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from numpy._core.fromnumeric (autocti_workspace, third-party, 31 records): Mean of empty slice"
+  },
+  "noise:autocti_workspace:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace, first-party, 38 records): Failed to load latent variables for <hash>"
+  },
+  "noise:autocti_workspace:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace, first-party, 38 records): Failed to load latent variables for <hash>_0"
+  },
+  "noise:autocti_workspace:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace, first-party, 36 records): Failed to load latent variables for <hash>_1"
+  },
+  "noise:autocti_workspace:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace, first-party, 38 records): Failed to load samples for <hash>_0"
+  },
+  "noise:autocti_workspace:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace, first-party, 38 records): Failed to load samples for <hash>_1"
+  },
+  "noise:autocti_workspace_test:SyntaxWarning:autocti.extract.two_d.master:invalid escape sequence '\\/'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autocti.extract.two_d.master (autocti_workspace_test, first-party, 4 records): invalid escape sequence '\\/'"
+  },
+  "noise:autocti_workspace_test:SyntaxWarning:autocti.extract.two_d.parallel.calibration:invalid escape sequence '\\/'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autocti.extract.two_d.parallel.calibration (autocti_workspace_test, first-party, 6 records): invalid escape sequence '\\/'"
+  },
+  "noise:autocti_workspace_test:SyntaxWarning:autocti.extract.two_d.parallel.eper:invalid escape sequence '\\/'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autocti.extract.two_d.parallel.eper (autocti_workspace_test, first-party, 4 records): invalid escape sequence '\\/'"
+  },
+  "noise:autocti_workspace_test:SyntaxWarning:autocti.extract.two_d.parallel.pedestal:invalid escape sequence '\\/'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autocti.extract.two_d.parallel.pedestal (autocti_workspace_test, first-party, 4 records): invalid escape sequence '\\/'"
+  },
+  "noise:autocti_workspace_test:SyntaxWarning:autocti.extract.two_d.serial.eper:invalid escape sequence '\\/'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autocti.extract.two_d.serial.eper (autocti_workspace_test, first-party, 4 records): invalid escape sequence '\\/'"
+  },
+  "noise:autocti_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace_test, first-party, 4 records): Failed to load latent variables for <hash>"
+  },
+  "noise:autocti_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace_test, first-party, 4 records): Failed to load latent variables for <hash>_0"
+  },
+  "noise:autocti_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autocti_workspace_test, first-party, 4 records): Failed to load samples for <hash>_0"
+  },
+  "noise:autofit_workspace:log.WARNING:autofit.aggregator.aggregator:Aggregator found no search outputs in multi_result_example (completed_only=False, unzip_temporary=False, excluded as": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.aggregator.aggregator (autofit_workspace, first-party, 2 records): Aggregator found no search outputs in multi_result_example ("
+  },
+  "noise:autofit_workspace:log.WARNING:autofit.aggregator.aggregator:Aggregator found no search outputs in output/cookbooks/database (completed_only=False, unzip_temporary=False, excluded": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.aggregator.aggregator (autofit_workspace, first-party, 2 records): Aggregator found no search outputs in output/cookbooks/datab"
+  },
+  "noise:autofit_workspace:log.WARNING:autofit.non_linear.search.mcmc.blackjax.nuts.search:TEST MODE <n> (reduced iterations): BlackJAXNUTS will run with num_warmup=<n>, num_samples=<n>, num_chains<=<n> for": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.non_linear.search.mcmc.blackjax.nuts.search (autofit_workspace, first-party, 2 records): TEST MODE <n> (reduced iterations): Bl"
+  },
+  "noise:autofit_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autofit_workspace_test, first-party, 2 records): Failed to load latent variables for <hash>"
+  },
+  "noise:autofit_workspace_test:log.WARNING:autofit.non_linear.initializer:TEST MODE <n> (reduced iterations): Initial samples assigned arbitrary large likelihoods to accelerate sampler": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.non_linear.initializer (autofit_workspace_test, first-party, 2 records): TEST MODE <n> (reduced iterations): Initial samples as"
+  },
+  "noise:autogalaxy_workspace:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\['": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autogalaxy_workspace, first-party, 2 records): invalid escape sequence '\\['"
+  },
+  "noise:autogalaxy_workspace:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autogalaxy_workspace, first-party, 4 records): invalid escape sequence '\\s'"
+  },
+  "noise:autogalaxy_workspace:SyntaxWarning:autogalaxy.util.mock.mock_cosmology:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.util.mock.mock_cosmology (autogalaxy_workspace, first-party, 2 records): invalid escape sequence '\\s'"
+  },
+  "noise:autogalaxy_workspace:UserWarning:autoarray.mask.mask_2d_util:Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parity preserved) to support kernel footprint (<n>, <n>).": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.mask.mask_2d_util (autogalaxy_workspace, first-party, 2 records): Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>"
+  },
+  "noise:autogalaxy_workspace:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (autogalaxy_workspace, first-party, 2 records): No blurring_image provided. Only the direct image will be"
+  },
+  "noise:autogalaxy_workspace_test:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\['": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autogalaxy_workspace_test, first-party, 2 records): invalid escape sequence '\\['"
+  },
+  "noise:autogalaxy_workspace_test:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autogalaxy_workspace_test, first-party, 4 records): invalid escape sequence '\\s'"
+  },
+  "noise:autogalaxy_workspace_test:SyntaxWarning:autogalaxy.util.mock.mock_cosmology:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.util.mock.mock_cosmology (autogalaxy_workspace_test, first-party, 2 records): invalid escape sequence '\\s'"
+  },
+  "noise:autogalaxy_workspace_test:UserWarning:autoarray.mask.mask_2d_util:Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parity preserved) to support kernel footprint (<n>, <n>).": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.mask.mask_2d_util (autogalaxy_workspace_test, first-party, 8 records): Mask padded from (<n>, <n>) to (np.int64(<n>), np.int6"
+  },
+  "noise:autogalaxy_workspace_test:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (autogalaxy_workspace_test, first-party, 22 records): No blurring_image provided. Only the direct image w"
+  },
+  "noise:autogalaxy_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autogalaxy_workspace_test, first-party, 34 records): Failed to load latent variables for <hash>"
+  },
+  "noise:autolens_workspace:RuntimeWarning:<script>:divide by zero encountered in divide": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from <script> (autolens_workspace, first-party, 2 records): divide by zero encountered in divide"
+  },
+  "noise:autolens_workspace:RuntimeWarning:autogalaxy.profiles.mass.total.isothermal:divide by zero encountered in arctanh": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] RuntimeWarning from autogalaxy.profiles.mass.total.isothermal (autolens_workspace, first-party, 6 records): divide by zero encountered in arctanh"
+  },
+  "noise:autolens_workspace:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\['": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autolens_workspace, first-party, 2 records): invalid escape sequence '\\['"
+  },
+  "noise:autolens_workspace:SyntaxWarning:autogalaxy.operate.lens_calc:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.operate.lens_calc (autolens_workspace, first-party, 4 records): invalid escape sequence '\\s'"
+  },
+  "noise:autolens_workspace:SyntaxWarning:autogalaxy.util.mock.mock_cosmology:invalid escape sequence '\\s'": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] SyntaxWarning from autogalaxy.util.mock.mock_cosmology (autolens_workspace, first-party, 2 records): invalid escape sequence '\\s'"
+  },
+  "noise:autolens_workspace:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (autolens_workspace, first-party, 6 records): No blurring_image provided. Only the direct image will be c"
+  },
+  "noise:autolens_workspace:log.WARNING:autolens.point.solver.point_solver:PointSolver.solve is short-circuited: PYAUTO_SMALL_DATASETS=<n> is set, so the triangle-tiling solve is skipped and the": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autolens.point.solver.point_solver (autolens_workspace, first-party, 34 records): PointSolver.solve is short-circuited: PYAUTO_SMALL_DA"
+  },
+  "noise:autolens_workspace_test:UserWarning:autoarray.mask.mask_2d_util:Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64(<n>)) (parity preserved) to support kernel footprint (<n>, <n>).": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.mask.mask_2d_util (autolens_workspace_test, first-party, 16 records): Mask padded from (<n>, <n>) to (np.int64(<n>), np.int64"
+  },
+  "noise:autolens_workspace_test:UserWarning:autoarray.operators.convolver:No blurring_image provided. Only the direct image will be convolved. This may change the correctness of the PSF": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] UserWarning from autoarray.operators.convolver (autolens_workspace_test, first-party, 18 records): No blurring_image provided. Only the direct image wil"
+  },
+  "noise:autolens_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autolens_workspace_test, first-party, 64 records): Failed to load latent variables for <hash>"
+  },
+  "noise:autolens_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autolens_workspace_test, first-party, 10 records): Failed to load latent variables for <hash>_0"
+  },
+  "noise:autolens_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load latent variables for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autolens_workspace_test, first-party, 10 records): Failed to load latent variables for <hash>_1"
+  },
+  "noise:autolens_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_0": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autolens_workspace_test, first-party, 10 records): Failed to load samples for <hash>_0"
+  },
+  "noise:autolens_workspace_test:log.WARNING:autofit.database.aggregator.scrape:Failed to load samples for <hash>_1": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "noise",
+   "summary": "[noise] log.WARNING from autofit.database.aggregator.scrape (autolens_workspace_test, first-party, 10 records): Failed to load samples for <hash>_1"
+  },
+  "slow:gate:PyAutoFit:Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate PyAutoFit: Tests \u2014 686 s vs 480 s budget"
+  },
+  "slow:gate:PyAutoGalaxy:Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate PyAutoGalaxy: Tests \u2014 580 s vs 480 s budget"
+  },
+  "slow:gate:PyAutoHeart:Workspace Smoke": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate PyAutoHeart: Workspace Smoke \u2014 1729 s vs 480 s budget"
+  },
+  "slow:gate:PyAutoLens:Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate PyAutoLens: Tests \u2014 841.5 s vs 480 s budget"
+  },
+  "slow:gate:autogalaxy_workspace_test:Smoke Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate autogalaxy_workspace_test: Smoke Tests \u2014 528 s vs 480 s budget"
+  },
+  "slow:gate:autolens_workspace_test:Smoke Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] CI gate autolens_workspace_test: Smoke Tests \u2014 592.5 s vs 480 s budget"
+  },
+  "slow:script:autolens_workspace_test:scripts/misc/jax_assertions/critical_curves_zero_contour_jit_grad.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] smoke script autolens_workspace_test: scripts/misc/jax_assertions/critical_curves_zero_contour_jit_grad.py \u2014 50.7 s, budget 60 s (listed until < 4"
+  },
+  "slow:unit:PyAutoArray:test_autoarray/inversion/inversion/interferometer_numba/test_interferometer_numba.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autoarray/inversion/inversion/interferometer_numba/test_interferometer_numba.py` (PyAutoArray; slowest 17.6 s vs 5 s budget) "
+  },
+  "slow:unit:PyAutoArray:test_autoarray/inversion/pixelization/interpolator/test_sibson_failed_rows.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autoarray/inversion/pixelization/interpolator/test_sibson_failed_rows.py` (PyAutoArray; slowest 4.78 s, budget 5 s (listed un"
+  },
+  "slow:unit:PyAutoArray:test_autoarray/structures/triangles/test_coordinate_jax.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 3 unit tests in `test_autoarray/structures/triangles/test_coordinate_jax.py` (PyAutoArray; slowest 16.2 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoArray:test_autoarray/test_numba_fork_safety.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autoarray/test_numba_fork_safety.py` (PyAutoArray; slowest 10.9 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoCTI:test_autocti/aggregator/test_aggregator_cti.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autocti/aggregator/test_aggregator_cti.py` (PyAutoCTI; slowest 6.28 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoCTI:test_autocti/aggregator/test_aggregator_dataset_1d.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autocti/aggregator/test_aggregator_dataset_1d.py` (PyAutoCTI; slowest 12 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoCTI:test_autocti/aggregator/test_aggregator_fit_imaging_ci.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autocti/aggregator/test_aggregator_fit_imaging_ci.py` (PyAutoCTI; slowest 6.96 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoCTI:test_autocti/aggregator/test_aggregator_imaging_ci.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autocti/aggregator/test_aggregator_imaging_ci.py` (PyAutoCTI; slowest 13.5 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/graphical/functionality/test_ep_evidence.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/graphical/functionality/test_ep_evidence.py` (PyAutoFit; slowest 9.72 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/graphical/functionality/test_ep_output_identity.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 6 unit tests in `test_autofit/graphical/functionality/test_ep_output_identity.py` (PyAutoFit; slowest 5.77 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/graphical/functionality/test_moment_projection.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autofit/graphical/functionality/test_moment_projection.py` (PyAutoFit; slowest 10.9 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/graphical/stochastic/test_regression.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/graphical/stochastic/test_regression.py` (PyAutoFit; slowest 4.85 s, budget 5 s (listed until < 4 s)) on py 3.12, 3.1"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/plot/test_nest_plotters.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/plot/test_nest_plotters.py` (PyAutoFit; slowest 5 s, budget 5 s (listed until < 4 s)) on py 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/search/mle/test_bfgs_resume.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autofit/non_linear/search/mle/test_bfgs_resume.py` (PyAutoFit; slowest 28.4 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/search/nest/test_nautilus.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/search/nest/test_nautilus.py` (PyAutoFit; slowest 5.39 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/search/test_conformance_backend.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/search/test_conformance_backend.py` (PyAutoFit; slowest 5.92 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/search/test_preflight.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/search/test_preflight.py` (PyAutoFit; slowest 6.08 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/test_fitness_summary_timing.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/test_fitness_summary_timing.py` (PyAutoFit; slowest 6 s vs 5 s budget) on py 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/non_linear/test_scaler.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/non_linear/test_scaler.py` (PyAutoFit; slowest 6.44 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoFit:test_autofit/results/test_identity.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autofit/results/test_identity.py` (PyAutoFit; slowest 5.24 s vs 5 s budget) on py 3.13"
+  },
+  "slow:unit:PyAutoGalaxy:test_autogalaxy/imaging/model/joint/test_joint.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autogalaxy/imaging/model/joint/test_joint.py` (PyAutoGalaxy; slowest 6.07 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/abstract/test_mge_near_circular.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 3 unit tests in `test_autogalaxy/profiles/mass/abstract/test_mge_near_circular.py` (PyAutoGalaxy; slowest 13.7 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/dark/test_kaplinghat.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autogalaxy/profiles/mass/dark/test_kaplinghat.py` (PyAutoGalaxy; slowest 4.28 s, budget 5 s (listed until < 4 s)) on py 3.13"
+  },
+  "slow:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/dark/test_m200_shapes.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autogalaxy/profiles/mass/dark/test_m200_shapes.py` (PyAutoGalaxy; slowest 5.29 s vs 5 s budget) on py 3.13"
+  },
+  "slow:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/stellar/test_gaussian.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autogalaxy/profiles/mass/stellar/test_gaussian.py` (PyAutoGalaxy; slowest 6.29 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/lens/test_los.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/lens/test_los.py` (PyAutoLens; slowest 30.2 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/plot/test_fit_north_arrow.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/plot/test_fit_north_arrow.py` (PyAutoLens; slowest 5.74 s vs 5 s budget) on py 3.12"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/fit/test_fit_caching.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens; slowest 36.1 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/fit/test_fit_certified_flag.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 6 unit tests in `test_autolens/point/fit/test_fit_certified_flag.py` (PyAutoLens; slowest 27.5 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/model/test_analysis_point_family.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/point/model/test_analysis_point_family.py` (PyAutoLens; slowest 94.2 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/model/test_analysis_point_gradient_mode.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_mode.py` (PyAutoLens; slowest 11.1 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/solver/certified/test_api.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/point/solver/certified/test_api.py` (PyAutoLens; slowest 8.67 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/solver/certified/test_centre_screen.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/point/solver/certified/test_centre_screen.py` (PyAutoLens; slowest 10.4 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/solver/certified/test_refusal.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/point/solver/certified/test_refusal.py` (PyAutoLens; slowest 9.8 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/solver/certified/test_regression.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 3 unit tests in `test_autolens/point/solver/certified/test_regression.py` (PyAutoLens; slowest 10.7 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/triangles/test_solver_spurious_core.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autolens/point/triangles/test_solver_spurious_core.py` (PyAutoLens; slowest 9.04 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/point/triangles/test_static_lattice_jax.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 2 unit tests in `test_autolens/point/triangles/test_static_lattice_jax.py` (PyAutoLens; slowest 12.2 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "slow:unit:PyAutoLens:test_autolens/twins/test_recovery.py": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] 1 unit test in `test_autolens/twins/test_recovery.py` (PyAutoLens; slowest 6.65 s vs 5 s budget) on py 3.12, 3.13"
+  },
+  "test_run:autofit_test": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] test_run: autofit_test \u2014 red"
+  },
+  "test_run:autolens_test": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] test_run: autolens_test \u2014 red"
+  },
+  "test_run:test_run": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] test_run: test_run \u2014 red"
+  },
+  "timing:gate:autocti_workspace_test:Smoke Tests": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[warn] slowed CI gate autocti_workspace_test: Smoke Tests: 457.5s vs 190s baseline (x2.41)"
+  },
+  "timing:import:PyAutoCTI:autocti": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] import autocti (PyAutoCTI) \u2014 3.03 s vs 2.5 s budget on py 3.12, 3.13"
+  },
+  "timing:import:PyAutoGalaxy:autogalaxy": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] import autogalaxy (PyAutoGalaxy) \u2014 2.97 s vs 2.5 s budget on py 3.12, 3.13"
+  },
+  "timing:import:PyAutoLens:autolens": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[over budget] import autolens (PyAutoLens) \u2014 3.01 s vs 2.5 s budget on py 3.12, 3.13"
+  },
+  "timing:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/dark/test_m200.py::test__gradients_match_finite_differences": {
+   "filed": "draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md",
+   "filed_at": "2026-12-21",
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "timing",
+   "summary": "[warn] slowed unit test PyAutoGalaxy: test_autogalaxy/profiles/mass/dark/test_m200.py::test__gradients_match_finite_differences: 10.477s vs 2.324s baseline (x2.",
+   "tier": "judge"
+  },
+  "tokens:PyAutoMind:skills/create_issue/SKILL.md:skill-200": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "hygiene:tokens",
+   "summary": "PyAutoMind/skills/create_issue/SKILL.md breaks the `skill-200` token-load budget (219 > 200 lines)"
+  },
+  "validation_report:autolens_test": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] validation_report: autolens_test \u2014 red"
+  },
+  "validation_report:validation_report/stages/integrate": {
+   "first_seen": "2026-12-21T15:34Z",
+   "last_seen": "2026-12-21T15:34Z",
+   "source": "monitoring",
+   "summary": "[red] validation_report: validation_report/stages/integrate \u2014 fail"
+  }
+ },
+ "migrated": "heart_green.json",
+ "version": 1
+}
