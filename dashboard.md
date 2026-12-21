@@ -2081,7 +2081,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/409">issue #409</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/409">issue #409</a> — issued 2026-12-21 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/410">PyAutoHeart#410</a></summary>
 
 ```
 Use the start-dev skill. active/smoke_env_rebuild_and_output_wipe_under_running_run.md
