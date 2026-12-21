@@ -242,7 +242,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-21-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 6 finished, 2 refusal reasons · tokens unknown of 20000000 (1864055 measured) (close-outs 184864; cache-read 51947072; 1 session(s) unmeasured) · review-at 2026-12-21T17:30Z (as of 2026-12-21T16:12:34Z) · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651#issuecomment-7917747416)
+Live: LIVE · 3 running, 7 finished, 2 refusal reasons · tokens 2148542 of 20000000 (close-outs 184864; cache-read 64807023) · review-at 2026-12-21T17:30Z (as of 2026-12-21T16:26:32Z) · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651#issuecomment-7917747416)
 
 _(nothing to review yet)_
 
@@ -2071,7 +2071,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a stale adaptive-mesh pin</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150">issue #150</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a stale adaptive-mesh pin</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150">issue #150</a> — issued 2026-12-21 — pr-open (decision-taken; human /prm) — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/pull/151">autolens_workspace_developer#151</a></summary>
 
 ```
 Use the start-dev skill. active/jax_profiling_pixelization_pins_after_756.md
