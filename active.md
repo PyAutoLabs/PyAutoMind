@@ -235,7 +235,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/885
 - issued: 2026-12-21
 - session: Codex desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/886
 - prompt: active/homeostasis_deltas.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-deltas
 - tier: supervised — merge mode: human /prm
