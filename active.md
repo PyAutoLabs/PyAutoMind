@@ -197,7 +197,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/906
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/907
 - prompt: active/homeostasis_trends.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-trends
 - tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
