@@ -162,7 +162,7 @@
 - session: shift worker 2026-12-21-pm (16c1d4a2-87bd-4bbb-b6de-1b1ca11d45ab)
 - status: pr-open — awaiting close-out (witness, CI, merge)
 - workspace-pr: https://github.com/PyAutoLabs/autofit_profiling/pull/45
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/563
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/563 — merged 2026-12-21 (6bbdc68, shift close-out)
 - workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/156
 - worktree: ~/Code/PyAutoLabs-wt/hpc-keep-temp-off-home-phase-b
 - prompt: active/hpc_keep_temp_off_home_phase_b.md
