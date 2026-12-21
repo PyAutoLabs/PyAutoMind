@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 22 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 29 |
@@ -204,7 +204,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_22 queued · 2 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -235,16 +235,15 @@ _LIVE · 0 in progress_
 21. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
 22. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
 
-**Questions** (2 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (2 open, 0 deferred, 1 ruling — [`questions.md`](questions.md))
 
 - Q69 — Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pairs &lt;5%); its 133x spike is an isolated central small-cell pixel. How to proceed? (https://github.com/PyAutoLabs/PyAutoArray/issues/759, today)
 - Q70 — start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; local compile ~50 s). Retire, or tidy the 3600 s timeout override? (https://github.com/PyAutoLabs/autolens_workspace/issues/757, today)
+- Q71 — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo PyAutoLens is claimed by `combined-effective-einstein-radius` in active.md with no coordination line naming it. (ruling claimed, today)
 
-**Shift** (2026-12-21-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 3 running, 15 finished, 3 refusal reasons · tokens unknown of 20000000 (3833501 measured) (close-outs 184864; cache-read 125258563; 1 session(s) unmeasured) · review-at 2026-12-21T17:30Z (as of 2026-12-21T17:13:08Z) · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651#issuecomment-7917747416)
-
-_(nothing to review yet)_
+_(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651))_
 
 ## Start here
 
