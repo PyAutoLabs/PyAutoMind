@@ -168,3 +168,19 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## adaptation-only-brief-composer
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/882
+- issued: 2026-12-21
+- session: claude-code desktop (WSL), Opus 5.5 main session (first live Adaptation campaign chat)
+- status: library-dev
+- prompt: active/adaptation_only_brief_composer.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/adaptation-only-brief-composer
+- tier: supervised — merge mode: human /prm
+- heart-red-override:
+  - authorization: human in chat 2026-12-21, "Approve and override" (development only, AUTONOMY.md)
+  - red-reasons: release validation FAILED (stage integrate); PyAutoHeart Release Integrate failure; PyAutoHeart failure; release readiness FAILED; PyAutoGalaxy test_m200 gradients; unit-test timing; autolens_test; NOT release_ready v2026.12.21.1.dev94001; integrate stage fail; autolens_inference; autolens_workspace_developer; worktree drift
+  - branch-gates: pending (recorded at ship)
+- repos:
+  - PyAutoBrain: feature/adaptation-only-brief-composer
+- next: implement per the issue; then /prm; then compose the Adaptation-only brief for insight:gaussian-x3-release-drift
