@@ -155,3 +155,12 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
+## insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133
+- adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-am (f755c76f-08f5-4fb2-83dd-bf0db5bfef98)
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/25
+- prompt: active/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133.md
+- repos:
+  - autofit_inference: adaptation/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133
