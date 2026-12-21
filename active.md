@@ -197,13 +197,17 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/895
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/autoreduce_assistant/pull/1 (merge first), https://github.com/PyAutoLabs/PyAutoBrain/pull/897, https://github.com/PyAutoLabs/PyAutoMind/pull/652, https://github.com/PyAutoLabs/PyAutoCortex/pull/118 (merge last)
 - prompt: active/data_reduction_p8_autoreduce_assistant.md
 - worktree: ~/Code/PyAutoLabs-wt/autoreduce-assistant
 - tier: human-required — merge mode: human /prm
 - conflict-override: homeostasis-links — PyAutoBrain shared, human-approved in chat 2026-12-21 (Mind dashboard Shift block files only)
 - repos:
   - PyAutoBrain: feature/autoreduce-assistant
+  - PyAutoMind: feature/autoreduce-assistant
+  - PyAutoCortex: feature/autoreduce-assistant
+  - autoreduce_assistant: feature/autoreduce-assistant
 
 ## homeostasis-links
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/896

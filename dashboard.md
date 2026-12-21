@@ -1727,7 +1727,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p8_autoreduce_assistant.md">Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/895">issue #895</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p8_autoreduce_assistant.md">Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/895">issue #895</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autoreduce_assistant/pull/1">autoreduce_assistant#1</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/897">PyAutoBrain#897</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/652">PyAutoMind#652</a>, <a href="https://github.com/PyAutoLabs/PyAutoCortex/pull/118">PyAutoCortex#118</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p8_autoreduce_assistant.md
