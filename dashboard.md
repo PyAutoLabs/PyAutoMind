@@ -17,187 +17,6 @@
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
-<a id="looks-shipped"></a>
-## Looks shipped — confirm
-
-8 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> — witness-exists — Witness names <code>validate</code>, defined in PyAutoBrain agents/conductors/community/_ears_feed.py:31; added by 7b4af01 2026-12-21 Merge…</summary>
-
-```
-`draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- witness-exists: Witness names `validate`, defined in PyAutoBrain agents/conductors/community/_ears_feed.py:31; added by 7b4af01 2026-12-21 Merge pull request #883 from PyAutoLabs/feature/adaptation-only-brief-composer (Filed 2026-12-10)
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close unblock-table-in-digest-and-answered-rulings --date 2026-12-21 --from-file <record-body.md> --prompt draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from autogalaxy_workspace/config/notati</a> — record-duplicates-draft — complete/2026/12/maint-config-fit-dill.md <code>## Original prompt</code> matches this draft's body (0.90): "Maintenance: library config key…</summary>
-
-```
-`draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/maint-config-fit-dill.md `## Original prompt` matches this draft's body (0.90): "Maintenance: library config key `output.fit_dill` is absent from autolens_workspace/config/general.y"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-config-autogalaxy-workspace-config-notation-yaml-label-label --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md">Maintenance: dead or undocumented reference <code>config/generag.yaml</code> in autogalaxy_workspace/scripts/guide</a> — record-duplicates-draft — complete/2026/12/sky-orientation-config-ref.md <code>## Original prompt</code> matches this draft's title (1.00): "Maintenance: dead or…</summary>
-
-```
-`draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/sky-orientation-config-ref.md `## Original prompt` matches this draft's title (1.00): "Maintenance: dead or undocumented reference `config/generag.yaml` in autogalaxy_workspace/scripts/gu"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-refs-autogalaxy-workspace-scripts-guides-units-sky-orientati --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/autogalaxy_workspace/maint_refs_autogalaxy_workspace_scripts_guides_units_sky_orientati.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look</a> — record-duplicates-draft — complete/2026/12/certified-tables-artifact-false-positive.md <code>## Original prompt</code> matches this draft's title (1.00)…</summary>
-
-```
-`draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/certified-tables-artifact-false-positive.md `## Original prompt` matches this draft's title (1.00): "Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz l"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-artifacts-pyautolens-autolens-point-solver-certified-data-ce --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/model/test_analysis_point_family.py</code> (Py</a> — record-duplicates-draft — complete/2026/12/fit-caching-test-speed.md <code>## Original prompt</code> matches this draft's body (0.95): "Maintenance: [over budget] 1…</summary>
-
-```
-`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/fit-caching-test-speed.md `## Original prompt` matches this draft's body (0.95): "Maintenance: [over budget] 1 unit test in `test_autolens/point/fit/test_fit_caching.py` (PyAutoLens;"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-model-test-analysis-508b7680 --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md">Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard — failure</a> — record-duplicates-draft — complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md <code>## Original prompt</code> matches this draft's title (0.94): "Maintenance…</summary>
-
-```
-`draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): "Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health — failure</a> — record-duplicates-draft — complete/2026/12/maint-ci-pyautoheart-workspace-smoke.md <code>## Original prompt</code> matches this draft's body (0.88): "Maintenance…</summary>
-
-```
-`draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/maint-ci-pyautoheart-workspace-smoke.md `## Original prompt` matches this draft's body (0.88): "Maintenance: [red] ci_status: PyAutoHeart/workflows/Workspace Smoke — failure"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautoheart-heart-health --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md">Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure</a> — record-duplicates-draft — complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md <code>## Original prompt</code> matches this draft's title (1.00): "Maintenance…</summary>
-
-```
-`draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
-
-Evidence (from `intake looks-shipped`):
-- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (1.00): "Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure"
-
-1. Check each cited line: open the commit / definition / record and confirm it
-   really is THIS draft's work, not a neighbour's.
-2. If it shipped, close it (write the record body first; the command is a dry
-   run without --apply):
-   python3 scripts/lifecycle.py close maint-ci-pyautoinsight-pages-dashboard-e02498ab --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md --apply
-3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/pyautoinsight/maint_ci_pyautoinsight_pages_dashboard_e02498ab.md — 2026-12-21 — <why it is not shipped>' >> looks_shipped_dismissed.md
-4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
-
-Report which you did and why.
-```
-
-</details>
-
 ## Autopilot
 
 _15 queued · 0 questions_
@@ -431,14 +250,7 @@ Use the start-dev skill. draft/research/howtolens/browser_native_pyodide_jupyter
 </details>
 
 <details>
-<summary>Homeostasis (maintenance orchestrator): 3 generated glance prompt(s) — see the Brain board</summary>
-
-Generated by the maintenance writer and worked by shifts — no human needed, so not listed here. Their findings and status: [the Brain board](https://pyautolabs.github.io/PyAutoBrain/#homeostasis).
-
-</details>
-
-<details>
-<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 7</summary>
+<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 5</summary>
 
 <details><summary>📋 <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy: test_autogalaxy/profiles/mass/dark/test_m200.py::tes</a> — autogalaxy · small · supervised · normal</summary>
 
@@ -456,26 +268,10 @@ Use the start-dev skill. draft/maintenance/autogalaxy_workspace/maint_config_aut
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look</a> — autolens · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/model/test_analysis_point_family.py</code> (Py</a> — autolens · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health — failure</a> — pyautoheart · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md
 ```
 
 </details>
@@ -2159,7 +1955,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 247 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 244 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3818,17 +3614,15 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
-| 2026-12-18 | filed | <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
-| 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
+| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
+| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
-| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
@@ -3837,13 +3631,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
@@ -3852,13 +3646,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
-| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 | 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
@@ -3867,6 +3661,8 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
 | 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> |
 
 </details>
 
