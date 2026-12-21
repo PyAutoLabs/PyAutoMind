@@ -155,3 +155,19 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
+
+## workspace-sweep-red-50778088927
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/398
+- issued: 2026-12-21
+- session: claude-code desktop (WSL), Opus 5.5 main session (first live Adaptation campaign chat)
+- status: workspace-dev
+- prompt: active/workspace_sweep_red_50778088927.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/workspace-sweep-red-50778088927
+- tier: judge — merge mode: human /prm
+- heart-red-override:
+  - authorization: human in chat 2026-12-21, "Approve and override" (development only, AUTONOMY.md)
+  - red-reasons: [red] PyAutoHeart/workflows/Workspace Smoke: failure; [red] autofit_test: red; [red] autolens_test: red; [red] Workspace validation: NOT ready — 1626p / 13f / 105s @ cloud#50778088927
+  - branch-gates: pending (recorded at ship)
+- repos:
+  - autolens_workspace_test: feature/workspace-sweep-red-50778088927
+  - autofit_workspace_test: feature/workspace-sweep-red-50778088927

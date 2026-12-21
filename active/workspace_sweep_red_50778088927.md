@@ -1,15 +1,17 @@
 # Workspace sweep red on main: run 50778088927
 
 Type: bug
-Target: autoarray
+Target: autolens_workspace_test
 Repos:
-- PyAutoArray
-- PyAutoLens
+- autolens_workspace_test
+- autofit_workspace_test
 Difficulty: medium
 Autonomy: supervised
 Priority: high
 Status: draft
 Filed: 2026-12-21
+Issued: 2026-12-21
+Issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/398
 Consequence: judge
 
 ## Finding
@@ -45,3 +47,7 @@ Merged between the last green sweep (https://github.com/PyAutoLabs/PyAutoHeart/a
 ## What to do
 
 Reverts are draft PRs opened for the human; nothing is reverted unattended. Bisect from a chat session: dispatch `workspace-smoke-pinned.yml` with its `commit_shas` input set to the SHAs to test (the red run's are in its `workspace-smoke-shas` artifact).
+
+## Diagnosis (2026-12-21, attended chat)
+
+All 12 autolens_test failures trace to PyAutoArray#756 alone (reverting only it restores every pin); #756 is correct and the workspace pins were never updated. autofit_test pytrees.py fails because jax 0.12.2 removed `jax._src.tree_util._registry`. Plan and Heart override: https://github.com/PyAutoLabs/autolens_workspace_test/issues/398
