@@ -270,11 +270,23 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/564
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (6ac4e6f3-f5f7-453f-abaa-3f46fd721d35)
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/delaunay-callback-cache-miss
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/565
 - prompt: active/delaunay_callback_persistent_cache_miss.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
 - heart-ack:
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/delaunay-callback-cache-miss
+
+## prior-exit-sampler-coverage
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1888
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (fb3dac61-8dab-44bf-b548-27026bec8162)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/prior-exit-sampler-coverage
+- prompt: active/prior_exit_sampler_coverage.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
+- repos:
+  - PyAutoFit: feature/prior-exit-sampler-coverage

@@ -14,6 +14,7 @@ Witness: post-merge runs on main are below Heart's flagged threshold: the row is
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Verified: 2026-12-21 d8ec5306 (PyAutoGalaxy)
 Source-key: timing:unit:PyAutoGalaxy:test_autogalaxy/profiles/mass/dark/test_m200.py::test__gradients_match_finite_differences
 
 **Re-check first.** Filed from the `timing` source (published board, 3.0 h old). Before any work, re-read the Heart board (`batch maintain --dry-run --sources timing`): if the key is no longer flagged (warn, slowed or red), close this draft as already back under its threshold and stop. Then confirm the slowdown is real (compare several post-merge runs, not one) before changing anything.
