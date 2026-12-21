@@ -470,7 +470,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P2 complete [Separate maintenance evidence in Auto](../../../complete/2026/12/homeostasis-digest.md) — Replay 18 and 21 PM, standalone and missing-proof records. No Growth costs or duplicate review actions. Legacy validation passes.
 
-- P3 [Publish latest activity and digest archive](homeostasis_activity.md) — Render running over completed, stale, missing, early-close and combined fixtures. Check deep links, mobile, keyboard, archive and publication failure. No false live badge or private proof text.
+- P3 [Publish latest activity and digest archive](../../../active/homeostasis_activity.md) — Render running over completed, stale, missing, early-close and combined fixtures. Check deep links, mobile, keyboard, archive and publication failure. No false live badge or private proof text.
 
 - P4 [Put Homeostasis below the organs](../pyautoscientist/homeostasis_navigation.md) — Test standalone and embedded Scientist, narrow screens, keyboard, refresh, offline and unknown routes in renderer tests and tests/cockpit-state.cjs.
 
