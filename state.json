@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 21 picks \u00b7 13 in flight",
-  "updated": "2026-12-21T15:46:21Z",
+  "headline": "RED \u2014 21 picks \u00b7 14 in flight",
+  "updated": "2026-12-21T15:48:06Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -106,12 +106,6 @@
     },
     {
       "severity": "info",
-      "text": "pick: Phase B: send HPC temp files to the shared disk (TMPDIR)\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md",
-      "prompt": "Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md"
-    },
-    {
-      "severity": "info",
       "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
       "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
@@ -127,6 +121,12 @@
       "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
       "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Add a combined-profile \"effective Einstein radius\" defined by the mean-convergence criterion\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md",
+      "prompt": "Use the start-dev skill. draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md"
     }
   ]
 }
