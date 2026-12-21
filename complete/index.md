@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2820 records across 12 buckets.
+2821 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -239,6 +239,7 @@ markers; everything below GENERATED is rebuilt.
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
+- [homeostasis-deltas](2026/12/homeostasis-deltas.md)
 - [hpc-keep-temp-off-home-phase-b](2026/12/hpc-keep-temp-off-home-phase-b.md) — Phase B of hpc-keep-off-home: the fill-if-unset TMPDIR line (same text as phase A, complete/2026/11/hpc-keep-o…
 - [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
 - [insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133](2026/12/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133.md)
