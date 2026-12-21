@@ -224,7 +224,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/953
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/954
 - prompt: active/coolest_fitsfile_import_guard.md
 - worktree: ~/Code/PyAutoLabs-wt/coolest-fitsfile-import-guard
 - tier: judge — plan approved by the human in chat 2026-12-21; merge mode: human /prm
