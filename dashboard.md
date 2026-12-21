@@ -1744,7 +1744,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cortex_dashboard_drop_markdown_link.md">Remove the markdown-version button from the Cortex dashboard</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/887">issue #887</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/cortex_dashboard_drop_markdown_link.md">Remove the markdown-version button from the Cortex dashboard</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/887">issue #887</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/888">PyAutoBrain#888</a></summary>
 
 ```
 Use the start-dev skill. active/cortex_dashboard_drop_markdown_link.md
