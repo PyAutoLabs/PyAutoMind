@@ -204,7 +204,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_21 queued · 2 questions_
+_21 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -234,10 +234,8 @@ _21 queued · 2 questions_
 20. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
 21. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
 
-**Questions** (2 open, 0 deferred, 1 ruling — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred, 1 ruling — [`questions.md`](questions.md))
 
-- Q69 — Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pairs &lt;5%); its 133x spike is an isolated central small-cell pixel. How to proceed? (https://github.com/PyAutoLabs/PyAutoArray/issues/759, today)
-- Q70 — start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; local compile ~50 s). Retire, or tidy the 3600 s timeout override? (https://github.com/PyAutoLabs/autolens_workspace/issues/757, today)
 - Q71 — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo PyAutoLens is claimed by `combined-effective-einstein-radius` in active.md with no coordination line naming it. (ruling claimed, today)
 
 **Shift**
