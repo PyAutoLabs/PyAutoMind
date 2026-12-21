@@ -239,7 +239,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (2ac027cd-5512-4645-a44a-a958e067dc70)
-- status: workspace-dev
+- status: pr-open (decision-taken; human /prm)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/151
 - worktree: ~/Code/PyAutoLabs-wt/jax-profiling-pixelization-pins
 - prompt: active/jax_profiling_pixelization_pins_after_756.md
 - tier: judge — merge mode: human /prm
