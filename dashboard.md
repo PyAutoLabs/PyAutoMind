@@ -50,8 +50,6 @@ _(no open questions)_
 
 _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651))_
 
-[What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
-
 ## Start here
 
 **Highest priority** (filed as `high`) — showing 12 of 24
@@ -1849,7 +1847,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_docs_corrections.md">Correct stale and contradictory PyAutoReduce docs; maturity status in the frame report</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/156">issue #156</a> — issued 2026-12-21 — tested and committed locally; PRs wait for the human OK on Heart STALE (reduce repos not polled)</summary>
+<details><summary>📋 <a href="active/reduce_docs_corrections.md">Correct stale and contradictory PyAutoReduce docs; maturity status in the frame report</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/156">issue #156</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/157">PyAutoReduce#157</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/38">autoreduce_workspace#38</a></summary>
 
 ```
 Use the start-dev skill. active/reduce_docs_corrections.md

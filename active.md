@@ -211,7 +211,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/156
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: tested and committed locally; PRs wait for the human OK on Heart STALE (reduce repos not polled)
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/157 (merge first), https://github.com/PyAutoLabs/autoreduce_workspace/pull/38
+- heart: STALE (reduce repos not polled); human OK to open the PRs in chat 2026-12-21
 - prompt: active/reduce_docs_corrections.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-docs-corrections
 - tier: supervised — merge mode: human /prm
