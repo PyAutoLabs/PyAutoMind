@@ -202,6 +202,7 @@
 - prompt: active/board_python_310.md
 - worktree: ~/Code/PyAutoLabs-wt/board-py310
 - tier: supervised — merge mode: human /prm
+- conflict-override: homeostasis-history — PyAutoBrain shared, human-approved in chat 2026-12-21 (no files in common)
 - conflict-override: autoreduce-assistant, homeostasis-links — PyAutoBrain shared, human-approved in chat 2026-12-21 (no files in common)
 - repos:
   - PyAutoBrain: feature/board-py310
