@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 16 in flight",
-  "updated": "2026-12-21T22:08:22Z",
+  "headline": "RED \u2014 22 picks \u00b7 17 in flight",
+  "updated": "2026-12-21T22:12:54Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -106,12 +106,6 @@
     },
     {
       "severity": "info",
-      "text": "pick: Verify recovery against fresh evidence",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_recovery.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_recovery.md"
-    },
-    {
-      "severity": "info",
       "text": "pick: Reconcile stale candidates and surface starvation",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_selection.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md"
@@ -127,6 +121,12 @@
       "text": "pick: Maintenance writer: link known causes to their draft, group noise by warning",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Link Heart to maintenance outcomes",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautoheart/homeostasis_heart_link.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautoheart/homeostasis_heart_link.md"
     }
   ]
 }
