@@ -173,11 +173,12 @@
 - issue: https://github.com/PyAutoLabs/autofit_inference/issues/23
 - issued: 2026-12-21
 - session: claude-code desktop (WSL), Opus 5.5 main session (first live Adaptation campaign chat)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/24
 - prompt: active/release_check_mode.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/release-check-mode
 - tier: supervised — merge mode: human /prm
-- heart-override: Heart RED at start 2026-12-21 (release validation FAILED stage integrate, and others on the issue); human in chat 2026-12-21: "Proceed under override" (development only, AUTONOMY.md)
+- heart-override: Heart RED at start 2026-12-21 (release validation FAILED stage integrate, and others on the issue); human in chat 2026-12-21: "Proceed under override" (development only). Not exercised at ship: the scoped dev-ship gate (readiness --dev --repos autofit_inference) was GREEN.
 - repos:
   - autofit_inference: feature/release-check-mode
-- next: implement per the issue plan; unblocks Insight card gaussian-x3-release-drift / nss_blend_release_check (drafted, uncommitted in ~/Code/PyAutoLabs-wt/insight-release-drift-card)
+- next: human /prm on autofit_inference#24 (judge tier); then merge PyAutoInsight#55 (card, after #24); unblocks Insight card gaussian-x3-release-drift / nss_blend_release_check (drafted, uncommitted in ~/Code/PyAutoLabs-wt/insight-release-drift-card)
