@@ -315,3 +315,13 @@
 - tier: supervised — merge mode: auto-merge on green after a merge slot
 - repos:
   - PyAutoArray: feature/sparse-operator-int32-indexes
+
+## fix-subhalo-detect-false-detections
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/760
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (e27113cf-dbc0-4099-93ed-a58e4b62f0b9)
+- status: workspace-dev
+- prompt: active/fix_subhalo_detect_example_false_detections.md
+- worktree: ~/Code/PyAutoLabs-wt/fix-subhalo-detect-false-detections
+- repos:
+  - autolens_workspace: feature/fix-subhalo-detect-false-detections
