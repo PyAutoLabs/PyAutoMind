@@ -242,7 +242,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-21-pm · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 4 running, 11 finished, 2 refusal reasons · tokens unknown of 20000000 (3117957 measured) (close-outs 184864; cache-read 102298672; 2 session(s) unmeasured) · review-at 2026-12-21T17:30Z (as of 2026-12-21T16:59:00Z) · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651#issuecomment-7917747416)
+Live: LIVE · 4 running, 12 finished, 2 refusal reasons · tokens unknown of 20000000 (3478622 measured) (close-outs 184864; cache-read 111206036; 1 session(s) unmeasured) · review-at 2026-12-21T17:30Z (as of 2026-12-21T17:05:30Z) · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651#issuecomment-7917747416)
 
 _(nothing to review yet)_
 
@@ -2151,7 +2151,7 @@ Use the start-dev skill. active/smoke_env_rebuild_and_output_wipe_under_running_
 
 </details>
 
-<details><summary>📋 <a href="active/sparse_operator_int32_indexes.md">Sparse CPU operator: shrink the 172 MB per-dataset payload…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/760">issue #760</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/sparse_operator_int32_indexes.md">Sparse CPU operator: shrink the 172 MB per-dataset payload…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/760">issue #760</a> — issued 2026-12-21 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/761">PyAutoArray#761</a></summary>
 
 ```
 Use the start-dev skill. active/sparse_operator_int32_indexes.md
