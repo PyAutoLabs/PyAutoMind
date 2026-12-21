@@ -12,6 +12,7 @@ Filed: 2026-12-16
 Consequence: judge
 Witness: a test in which a second run needs to rebuild the environment while the first run's scripts are still going, and the first run's environment is untouched until it finishes; and a test in which a full run does not wipe `output/` while a targeted run of the same workspace is still running
 Review-minutes: 15
+Verified: 2026-12-21 30ec3365 (PyAutoHeart)
 Lane: local-dev
 
 Found by reading `heart/smoke.py` while fixing PyAutoHeart#402 (concurrent targeted runs sharing one script list). Neither case below has been observed; both follow from the code.
