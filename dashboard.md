@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 323 |
+| [Backlog](#backlog) | 324 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 0 |
 
@@ -346,7 +346,7 @@ Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 58
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 59
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1975,7 +1975,7 @@ Use the start-dev skill. active/adaptive_rectangular_meshes_repeat_the_adapt_ima
 
 </details>
 
-<details><summary>📋 <a href="active/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895">issue #895</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895">issue #895</a> — issued 2026-12-21 — library-shipped, awaiting-merge (decision-taken: human /prm; merge order Galaxy → Lens → workspace) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896">PyAutoGalaxy#896</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/949">PyAutoLens#949</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/758">autolens_workspace#758</a></summary>
 
 ```
 Use the start-dev skill. active/add_a_combined_profile_effective_einstein_radius.md
@@ -2218,7 +2218,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 241 · local-dev 39 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 242 · local-dev 39 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3031,7 +3031,7 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 31</summary>
+<summary><b>research</b> — 32</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -3229,6 +3229,14 @@ Use the start-dev skill. draft/research/autolens_assistant/free_agent_harness_ev
 
 ```
 Use the start-dev skill. draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — autolens_profiling · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/warm_vag_deserialize_cost.md
 ```
 
 </details>
@@ -3806,15 +3814,16 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | issued | <a href="active/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
+| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | issued | <a href="active/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
-| 2026-12-21 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
 | 2026-12-21 | issued | <a href="active/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
 | 2026-12-21 | issued | <a href="active/delaunay_callback_persistent_cache_miss.md">Delaunay-family JAX modules never hit the persistent compilation cache</a> |
 | 2026-12-21 | issued | <a href="active/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the…</a> |
@@ -3824,12 +3833,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
-| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
@@ -3839,12 +3848,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
 | 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
@@ -3854,12 +3863,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
-| 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
@@ -3869,7 +3878,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
 | 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
-| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 
 </details>
 
