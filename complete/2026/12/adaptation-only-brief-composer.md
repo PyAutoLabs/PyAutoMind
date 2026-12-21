@@ -1,3 +1,13 @@
+## adaptation-only-brief-composer
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/882
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/883
+- approved: human 2026-12-21 in chat ("Fix composer first (Recommended)", then "Approve and override"); merged by human "Run /prm on #883"
+- heart: organism Heart RED at start; human dev override "Approve and override"; scoped dev-ship gate GREEN after a Heart tick at ship, override not exercised
+- summary: `batch brief --new --processes adaptation=K --campaigns <ids>` composes an Adaptation-only shift brief (one Adaptation block, the dev composer's shared keys, no queue.md entry taken, keep-Heart-green lane held via ADAPTATION_ONLY_HOLD, merge-cap with Adaptation merging nothing); every other combination byte-identical. 46 new tests; suite 4286 passed. Gotchas: `batch plan --brief` lists no campaign steps (they join only in the watcher's tick); a temp Mind worktree beside folders named PyAutoPulse/PyAutoInsight makes organ_beside read those. Unblocks the first live Adaptation shift (insight:gaussian-x3-release-drift).
+
+## Original prompt
+
 # Brief composer: compose an Adaptation-only shift brief (`--processes adaptation=K`)
 
 Type: feature
