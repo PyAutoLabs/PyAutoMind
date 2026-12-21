@@ -193,6 +193,30 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
+## board-py310
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/899
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/board_python_310.md
+- worktree: ~/Code/PyAutoLabs-wt/board-py310
+- tier: supervised — merge mode: human /prm
+- conflict-override: autoreduce-assistant, homeostasis-links — PyAutoBrain shared, human-approved in chat 2026-12-21 (no files in common)
+- repos:
+  - PyAutoBrain: feature/board-py310
+
+## reduce-docs-corrections
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/156
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/reduce_docs_corrections.md
+- worktree: ~/Code/PyAutoLabs-wt/reduce-docs-corrections
+- tier: supervised — merge mode: human /prm
+- repos:
+  - PyAutoReduce: feature/reduce-docs-corrections
+  - autoreduce_workspace: feature/reduce-docs-corrections
+
 ## autoreduce-assistant
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/895
 - issued: 2026-12-21
