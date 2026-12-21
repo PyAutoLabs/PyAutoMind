@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 19 in flight",
-  "updated": "2026-12-21T22:35:30Z",
+  "headline": "RED \u2014 22 picks \u00b7 18 in flight",
+  "updated": "2026-12-21T22:36:29Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,12 +46,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Unguarded coolest import fails the Colab gate and blocks the release \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/954",
-      "prompt": "Use the start-dev skill. active/coolest_fitsfile_import_guard.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Induct PyAutoReduce into the PyAutoHands release machinery (date versioning) \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/653",
       "prompt": "Use the start-dev skill. active/pyautoreduce_release_induction.md"
@@ -78,6 +72,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#898 \u2014 mapping-overlay-follow-ups",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#954 \u2014 coolest-fitsfile-import-guard",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/954",
       "prompt": null
     },
     {

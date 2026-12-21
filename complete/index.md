@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2834 records across 12 buckets.
+2835 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -174,6 +174,7 @@ markers; everything below GENERATED is rebuilt.
 - [colab-latest-release-branch](2026/12/colab-latest-release-branch.md)
 - [colab-url-check-advice](2026/12/colab-url-check-advice.md)
 - [combined-effective-einstein-radius](2026/12/combined-effective-einstein-radius.md) — Combined-profile effective Einstein radius (radius where mean convergence = 1) in PyAutoGalaxy, Tracer.einstei…
+- [coolest-fitsfile-import-guard](2026/12/coolest-fitsfile-import-guard.md) — `_attach_fits` imports `FitsFile` through `_coolest_modules()`, so a missing `coolest` package gives install i…
 - [coolest-pixel-grid-export](2026/12/coolest-pixel-grid-export.md) — COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries…
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
 - [cortex-dashboard-drop-md-link](2026/12/cortex-dashboard-drop-md-link.md)
