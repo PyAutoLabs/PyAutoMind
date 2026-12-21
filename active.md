@@ -204,7 +204,8 @@
 - issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/133
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (c5f30936-b2f9-463c-805f-f642700590b0)
-- status: workspace-dev
+- status: pr-open — awaiting /prm (judge)
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/134
 - worktree: /home/jammy/Code/PyAutoLabs-wt/maint-no-run-ep-exact
 - repos:
   - autofit_workspace_test: feature/maint-no-run-ep-exact
@@ -212,3 +213,23 @@
 - heart-ack:
   - [red] release validation FAILED (stage integrate)
 - tier: judge — merge mode: human /prm
+
+## start-here-multistart-compile-time
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (877f7249-30db-4c75-9c01-a506ac0e26a8)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/autolens_workspace/issues/757#issuecomment-7917973465
+- prompt: active/start_here_multistart_compile_time.md
+- note: no repo claim, branch or worktree. Does not reproduce: last 10 Release Integrate runs (12-13..12-21) PASS start_here.py in 64-106 s (witness cap 900 s); local release-profile run compiles the 48-wide vmapped JAX objective in ~50 s (JAX · CPU · fp64), 2:44 wall. Premise check ok (autolens_workspace@00353853, PyAutoFit@6bbd287f).
+- next: (a) retire; (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override; (c) b plus explicit batch_size in start_here.py
+- tier: glance — merge mode: human /prm
+## smoke-env-output-locks
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/409
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (c847dd52-9c8d-4799-81dc-733a7697db0f)
+- status: library-dev
+- prompt: active/smoke_env_rebuild_and_output_wipe_under_running_run.md
+- worktree: ~/Code/PyAutoLabs-wt/smoke-env-output-locks
+- repos:
+  - PyAutoHeart: feature/smoke-env-output-locks

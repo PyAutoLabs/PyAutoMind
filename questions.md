@@ -36,6 +36,16 @@ the ruling on the prompt.
 - asked: 2026-12-21T15:51Z
 - worker: 7969a873
 
+### Q70. start_here_multistart_compile_time — start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; l…
+- task: active/start_here_multistart_compile_time.md
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
+- kind: question
+- ask: start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; local compile ~50 s). Retire, or tidy the 3600 s timeout override?
+- options: (a) retire the draft, nothing to do · (b) (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override · (c) (b) plus an explicit batch_size in start_here.py as a regression guard
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T15:55Z
+- worker: 877f7249
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
