@@ -252,9 +252,12 @@
 - issue: https://github.com/PyAutoLabs/autolens_assistant/issues/213
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (3e07cc66-59fc-413d-8ccd-efdc621f2643)
-- status: workspace-dev
+- status: pr-open (decision-taken: human /prm; merge PyAutoBrain#884 first)
 - worktree: ~/Code/PyAutoLabs-wt/ai-options-autolens-leg
 - prompt: active/ai_options_page_autolens_leg.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised); decision-taken label blocks the unattended merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/884
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/214
 - repos:
+  - PyAutoBrain: feature/ai-options-autolens-leg
   - autolens_assistant: feature/ai-options-autolens-leg
