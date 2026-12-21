@@ -1721,7 +1721,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/coolest_fitsfile_import_guard.md">Unguarded coolest import fails the Colab gate and blocks the release</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/953">issue #953</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/coolest_fitsfile_import_guard.md">Unguarded coolest import fails the Colab gate and blocks the release</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/953">issue #953</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/954">PyAutoLens#954</a></summary>
 
 ```
 Use the start-dev skill. active/coolest_fitsfile_import_guard.md
