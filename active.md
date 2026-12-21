@@ -204,9 +204,21 @@
 - worktree: ~/Code/PyAutoLabs-wt/pyautoreduce-release-train
 - tier: human-required — plan approved by the human in chat 2026-12-21; merge mode: human /prm
 - coordination: shares PyAutoBrain with homeostasis-recovery (human OK in chat 2026-12-21; no shared files)
+- conflict-override: homeostasis-trends (human in chat 2026-12-21): shares PyAutoBrain; it edits only the Homeostasis page, its trend numbers and their tests
 - repos:
   - PyAutoReduce: feature/pyautoreduce-release-train
   - PyAutoHands: feature/pyautoreduce-release-train
   - PyAutoHeart: feature/pyautoreduce-release-train
   - PyAutoBrain: feature/pyautoreduce-release-train
   - PyAutoMind: feature/pyautoreduce-release-train
+
+## homeostasis-trends
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/906
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_trends.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-trends
+- tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/homeostasis-trends
