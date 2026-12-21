@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2802 records across 12 buckets.
+2803 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -237,6 +237,7 @@ markers; everything below GENERATED is rebuilt.
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
 - [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
+- [insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133](2026/12/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)

@@ -1,5 +1,15 @@
 # Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check
 
+Campaign `gaussian-x3-release-drift` (insight), task `nss_blend_release_check`: one local step, its results committed on a branch by a shift worker and merged by the human at /prm (that merge is the human reading them).
+
+- results-pr: https://github.com/PyAutoLabs/autofit_inference/pull/25 (merged 2026-12-21T12:47:52Z by Jammy2211, d42a780cf3a0)
+- refresh: `insight-refresh` dispatched to PyAutoLabs/PyAutoInsight
+- next: the campaign is eligible again; its board's task status is the human's to move
+
+## Original prompt
+
+# Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check
+
 Type: experiment
 Target: autofit_inference
 Consequence: judge
