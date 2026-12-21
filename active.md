@@ -45,8 +45,7 @@
 - status: workspace-dev
 - prompt: active/multi_galaxy_hard_pixelized.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-pixelized
-- repos:
-  - autolens_inference: feature/multi-galaxy-hard-pixelized
+- coordination: autolens_inference claim released 2026-12-21 (human OK in chat, unblock review): the long RAL phase-2 campaign held 9 backlog drafts. The task stays active; branch feature/multi-galaxy-hard-pixelized (pushed, no PR) and the RAL worktree are untouched. Re-add `repos: - autolens_inference: feature/multi-galaxy-hard-pixelized` before /ship_workspace, and rebase on main first if other tasks have merged into autolens_inference.
 - coordination: autolens_profiling claim released 2026-12-10 (human OK in chat, after the 2026-12-10-pm shift review): its phase-1 PR autolens_profiling#548 merged 2026-12-07, the branch is 0 commits ahead of main and the worktree copy is clean. It held 35 backlog drafts and likelihood-lifecycle phase 6. Re-add the repo line if this task returns to autolens_profiling.
 - coordination: autolens_profiling shared with multi-galaxy-hard-n40 (its profiling PR #541 merged; human override 2026-12-04). autolens_inference is added at phase 2; UNBLOCKED 2026-12-07: multi-galaxy-hard-n40's inference PR autolens_inference#78 merged (854e6f28) and the task closed (complete/2026/12/multi-galaxy-hard-n40.md)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/548 (MERGED 2026-12-07, 68e6546c)
@@ -156,15 +155,3 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
-
-## split-fitness-batch-size
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1884
-- prompt: active/split_fitness_batch_size_lh_vs_latent.md
-- session: shift worker 2026-12-18-pm (adea12fc-40e9-4041-b350-fb12ccf54aaf)
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1885
-- worktree: ~/Code/PyAutoLabs-wt/split-fitness-batch-size
-- heart-ack:
-  - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
-- repos:
-  - PyAutoFit: feature/split-fitness-batch-size

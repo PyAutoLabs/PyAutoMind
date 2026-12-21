@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2801 records across 12 buckets.
+2802 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -389,6 +389,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
+- [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [sub-slim-indexes-for-pix-index-padding](2026/12/sub-slim-indexes-for-pix-index-padding.md)

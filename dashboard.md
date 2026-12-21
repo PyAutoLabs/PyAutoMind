@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 22 |
 | [Start here](#start-here) | 21 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 14 |
+| [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 9 |
 | [Backlog](#backlog) | 327 |
 | [Recent](#recent) | 50 |
@@ -1530,7 +1530,7 @@ Use the start-dev skill. draft/research/autoarray/adaptive_rectangular_meshes_re
 
 </details>
 
-<details><summary>📋 <b>Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…</b> — ledger: <code>draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md</code> — SLICED 2026-11-26 by <code>batch slice</code> into 2 children…</summary>
+<details><summary>📋 <b>Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…</b> — ledger: <code>draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md</code> — SLICED 2026-11-26 into 2 children, both ACTIVE (active.md <code>interferometer-adapt-candidates</code> = s1…</summary>
 
 ```
 Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…' epic. Its canonical state lives in draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Candidate interferometer S/N adapt images, offline (PyAutoGalaxy) → 2 Interferometer fit arms, prepared not submitted (autolens_workspace)
@@ -2018,14 +2018,6 @@ Use the start-dev skill. active/multi_galaxy_hard_pixelized.md
 
 ```
 Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/split_fitness_batch_size_lh_vs_latent.md">Split <code>Fitness.batch_size</code> into <code>lh_batch_size</code> and <code>latent_batch_size</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1884">issue #1884</a> — issued 2026-07-15 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1885">PyAutoFit#1885</a></summary>
-
-```
-Use the start-dev skill. active/split_fitness_batch_size_lh_vs_latent.md
 ```
 
 </details>

@@ -1,3 +1,14 @@
+`Fitness.batch_size` split into two widths: `lh_batch_size` (likelihood batch width, the VRAM knob) and `latent_batch_size` (latent-sample chunk for `compute_latent_samples`).
+
+- PyAutoFit#1885: `Fitness` takes both; `updater.py` passes `latent_batch_size`; preflight tiling and `Analysis.batched_memory_bytes` use `lh_batch_size`; Nautilus `fitness_overrides` sets both to `n_batch`. `Fitness(batch_size=…)` still works with a `DeprecationWarning`, filling `latent_batch_size` and (unless passed) `lh_batch_size`; `fitness.batch_size` is a read-only property returning `lh_batch_size`; old pickles restore into both.
+- Decision taken (flagged on the PR): the deprecated keyword also fills `lh_batch_size`, because `autolens_workspace_test` `jax_likelihood` scripts use `Fitness(batch_size=3)` as the likelihood width.
+
+Witness: cross-checkout Nautilus + JAX latents bit-identical (11 samples, width 4); updater control test fails on the old line. Tests 389 passed, 1 xfailed; targeted smoke 91 pass / 18 fail, all 18 reproduced on main (15 stale-dataset `OrientationException`, 3 autocti stale-DB `IntegrityError`); independent Opus review CLEAN; Heart YELLOW under the shift heart-ack. CI green. Merged by the human 2026-12-19 (6bbd287f); closed out by /prm 2026-12-21.
+
+Follow-ups (out of scope, named in the PR): move workspace scripts to the new keywords; formalise `search.batch_size` on `NonLinearSearch`.
+
+## Original prompt
+
 # Split `Fitness.batch_size` into `lh_batch_size` and `latent_batch_size`
 
 Type: refactor

@@ -150,7 +150,7 @@ epic, never picked standalone.
 ## interferometer-adapt-image-get-the-imaging-mesh
 - title: Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
 - ledger: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
-- status: SLICED 2026-11-26 by `batch slice` into 2 children (draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md, draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md); the parent is unchanged and stays the ledger
+- status: SLICED 2026-11-26 into 2 children, both ACTIVE (active.md `interferometer-adapt-candidates` = s1, active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md; `interferometer-adapt-fit-arms` = s2, active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md). Phase 1 offline and the phase 2 offline AdaptSplit grid done 2026-12-11 in Science/development/adapt_snr_cap. WAITING ON THE HUMAN: pick the adapt-image anchor (Rpeak vs RpeakPix vs clip) on PyAutoArray#731; no draft is needed for the next phase. The parent is unchanged and stays the ledger
 - notes: phases in order: 1 Candidate interferometer S/N adapt images, offline (PyAutoGalaxy) → 2 Interferometer fit arms, prepared not submitted (autolens_workspace)
 
 ## joint-inversion
