@@ -193,25 +193,6 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
-## pyautoreduce-release-train
-- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/358
-- issued: 2026-12-21
-- session: Claude desktop (WSL)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/653 and https://github.com/PyAutoLabs/PyAutoReduce/pull/158 (merge first)
-- library-pr: https://github.com/PyAutoLabs/PyAutoHands/pull/359, then https://github.com/PyAutoLabs/PyAutoBrain/pull/904, https://github.com/PyAutoLabs/PyAutoHeart/pull/411 (after a TestPyPI rehearsal from the Hands branch)
-- prompt: active/pyautoreduce_release_induction.md
-- worktree: ~/Code/PyAutoLabs-wt/pyautoreduce-release-train
-- tier: human-required — plan approved by the human in chat 2026-12-21; merge mode: human /prm
-- coordination: shares PyAutoBrain with homeostasis-recovery (human OK in chat 2026-12-21; no shared files)
-- conflict-override: homeostasis-trends (human in chat 2026-12-21): shares PyAutoBrain; it edits only the Homeostasis page, its trend numbers and their tests
-- repos:
-  - PyAutoReduce: feature/pyautoreduce-release-train
-  - PyAutoHands: feature/pyautoreduce-release-train
-  - PyAutoHeart: feature/pyautoreduce-release-train
-  - PyAutoBrain: feature/pyautoreduce-release-train
-  - PyAutoMind: feature/pyautoreduce-release-train
-
 ## homeostasis-trends
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/906
 - issued: 2026-12-21

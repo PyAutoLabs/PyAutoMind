@@ -48,7 +48,7 @@ machinery.
 
 The human, 2026-12-12: "update plan to end with a PyAutoReduce release and
 formal induction into the whole PyAuto ecosystem". Phase 9a
-(`active/pyautoreduce_release_induction.md`) wires
+(`complete/2026/12/pyautoreduce-release-train.md`) wires
 PyAutoReduce into the PyAutoHands release train and ships the first release.
 This phase does the rest.
 
@@ -162,5 +162,5 @@ was born private in phase 8 (2026-12-21).
 
 - `draft/maintenance/autocti/cti_upkeep_epic.md` and
   `complete/2026/11/cti-release-train-wiring.md` (precedent).
-- `active/pyautoreduce_release_induction.md` (9a).
+- `complete/2026/12/pyautoreduce-release-train.md` (9a).
 - `PyAutoMind/repos.yaml` (body map).

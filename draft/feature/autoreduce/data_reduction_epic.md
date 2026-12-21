@@ -117,7 +117,7 @@ The human's intent, 2026-12-12 (quotes verbatim):
   anywhere; `docs/design/roadmap.md` marks WFC3, JWST, Keck, ALMA and surveys
   all "in progress".
 - PyAutoReduce has never been released;
-  `active/pyautoreduce_release_induction.md` is filed
+  `complete/2026/12/pyautoreduce-release-train.md` is filed
   and unstarted.
 - Minor: `work/` drizzle intermediates stay inside the dataset folder
   (inferred from `pipeline.py:945`); `alma.md:105` cites a prototype file
@@ -287,7 +287,7 @@ The human's intent, 2026-12-12 (quotes verbatim):
   exposures now, but the workspace would describe a reduction users cannot
   run). Note for the ruling: PyAutoReduce has never been released, so
   "released code" cannot be the test until
-  `active/pyautoreduce_release_induction.md` ships; the
+  `complete/2026/12/pyautoreduce-release-train.md` ships; the
   recommendation therefore says "main", and the assistant going public should
   wait for a release. Blocks: phase 2 starting values, phase 8 gating.
   Follow-up: once phase 9a has shipped the first release, phase 9b puts to
@@ -455,7 +455,7 @@ and is the last phase: it closes the epic.
   public in phase 9b.
 - **Phase 9a, release-train wiring and the first PyAutoReduce release**
   (release, medium): the existing prompt
-  `active/pyautoreduce_release_induction.md` (filed
+  `complete/2026/12/pyautoreduce-release-train.md` (filed
   2026-08-24), adopted as a member. Its blocker PyAutoReduce#71 (PyPI name)
   has shipped; at pick-up it re-surveys PyAutoHands against the CTI
   release-train record (`complete/2026/11/cti-release-train-wiring.md`).
@@ -569,7 +569,7 @@ project. Both wait on the human.
   `Phase: 6d`).
 - `complete/2026/12/frames-manifest-jacobian.md`:
   member of `joint-inversion` (phase 1c); cited by 1b and 6c.
-- `active/pyautoreduce_release_induction.md`: adopted as
+- `complete/2026/12/pyautoreduce-release-train.md`: adopted as
   member phase 9a (`Epic: data-reduction`, `Phase: 9a`); gates the assistant
   going public (see D1 and phase 9b).
 - `draft/research/pyautoreduce/legacy_flux_scale_parity.md`: related, low
@@ -754,3 +754,4 @@ project. Both wait on the human.
 - 2026-12-21: PHASE 8 SHIPPED to PRs, awaiting /prm, in this order: autoreduce_assistant#1, PyAutoBrain#897, PyAutoMind#652, PyAutoCortex#118. The skill gate publishes F160W exposures and hides F814W mosaic; flipping a copy of the record flips both. A fresh agent answered "should I drizzle F160W?" correctly from the record. Broca registration and going public stay in 9b.
 - 2026-12-21: PHASE 8 DONE: autoreduce_assistant#1, PyAutoBrain#897, PyAutoMind#652 and PyAutoCortex#118 merged under a human /prm. Docs corrections found on the way merged too (PyAutoReduce#157, autoreduce_workspace#38). Next: 9a, then 9b (which now also carries the Broca registration).
 - 2026-12-21: PHASE 9a STARTED (PyAutoHands#358). Findings: no per-repo PyPI token exists, one shared token published autonerves for the first time in 2026-07; the August claim that no packaging change was needed was wrong (no `setup.py`, so rehearsal builds got 0.0.postN). The human approved the plan: `autonerves` becomes a dependency in 9b, when the code uses it.
+- 2026-12-21: PHASE 9a MERGED, FIRST LIVE RELEASE PENDING: PyAutoMind#653, PyAutoReduce#158, PyAutoHands#359, PyAutoBrain#904 and PyAutoHeart#411 merged on the human's command after a passing TestPyPI rehearsal (run 50917396783). The next green nightly publishes `pyautoreduce`; 9b starts once it is on PyPI.

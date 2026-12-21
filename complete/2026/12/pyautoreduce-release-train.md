@@ -1,3 +1,32 @@
+# PyAutoReduce joins the release train (data-reduction phase 9a)
+
+Merged 2026-12-21 on the human's command, in order: PyAutoMind#653, PyAutoReduce#158, then (after a passing TestPyPI rehearsal) PyAutoHands#359, PyAutoBrain#904, PyAutoHeart#411. Issue: PyAutoHands#358.
+
+**The first live PyPI release has not happened yet.** The next green nightly publishes it. Phase 9b waits for that.
+
+## What shipped
+- **PyAutoReduce:** the siblings' `setup.py`, so a release build takes its version from `VERSION`.
+- **Hands:** the seventh library in the TestPyPI and PyPI matrices, install check, notes, tags and board. Its row skips the version stamp. `check_built_version.py` refuses a wrong wheel or sdist version for all seven, before upload.
+- **Heart:** polls the repo and gates releases on its CI. Development ships touching it no longer read STALE.
+- **Brain and Mind:** validation preflight, nightly activity (12 repos), `pending-release` tracking and the firewall allowlist.
+
+## Evidence
+- Rehearsal run 50917396783: all seven built, installed together and passed their tests as `2026.12.21.1.dev94201`. `pyautoreduce` also installs alone in a clean environment.
+- TestPyPI accepted the new project with the shared token. The human confirmed the PyPI token is account-wide.
+
+## Left
+- Confirm the first live release (PyPI version, tag, `pending-release` label cleared from PyAutoReduce#158).
+- Phase 9b: `autonerves` as a dependency when the code uses it, assistant public, Broca, Heart checks for the assistant.
+- Not touched: PyAutoCTI is released but is missing from the nightly activity list and `PUBLISHED_REPOS`.
+
+## Traps
+- `__version__` here comes from installed metadata; the stamping `sed` turns `__init__.py` into invalid Python.
+- `autoreduce` on PyPI is an unrelated project, so the Hands board entry carries `pypi: pyautoreduce`.
+- A library new to Heart's gate reads "push credential unverified" until `token_push_check.yml` next runs; dispatch it after the merge.
+- Organ PRs naming a new repo stay red on the tenant firewall until the Mind allowlist is on `main`; then re-run them.
+
+## Original prompt
+
 # Induct PyAutoReduce into the PyAutoHands release machinery (date versioning)
 
 Type: release
