@@ -446,8 +446,8 @@ and is the last phase: it closes the epic.
 - **Phase 8, autoreduce_assistant** (feature, large, human-required): birth
   through the Clone Agent's `lightweight-seed`, general `ar_` skills and a
   literature wiki, instrument skills gated by `requires_maturity:` in
-  `project_discovery.py`, registration in Mind, Broca and Cortex. Prompt
-  `active/data_reduction_p8_autoreduce_assistant.md`.
+  `project_discovery.py`, registration in Mind and Cortex (Broca moved to 9b).
+  **DONE 2026-12-21**; record `complete/2026/12/autoreduce-assistant.md`.
   Needs phases 2, 7 and ruling D1. Witness: discovery publishes exactly the
   general skills plus the passed-row instrument skills, a fixture flip
   publishes or hides the matching skill, and the assistant answers "should I
@@ -752,3 +752,4 @@ project. Both wait on the human.
 - 2026-12-21: PHASE 8 STARTED (PyAutoBrain#895). The human ruled: PyAutoLabs/autoreduce_assistant, created now, private until 9b, lightweight-seed; Broca registration waits for 9b.
 - 2026-12-21: PHASE 3 DONE: PyAutoCortex#117 and PyAutoBrain#893 merged under a human /prm. PHASE 8 STARTED (PyAutoBrain#895): the human approved the plan, the name `autoreduce_assistant`, clone mode lightweight-seed, private until 9b, and leaving the Broca registration to 9b. The private repo is created.
 - 2026-12-21: PHASE 8 SHIPPED to PRs, awaiting /prm, in this order: autoreduce_assistant#1, PyAutoBrain#897, PyAutoMind#652, PyAutoCortex#118. The skill gate publishes F160W exposures and hides F814W mosaic; flipping a copy of the record flips both. A fresh agent answered "should I drizzle F160W?" correctly from the record. Broca registration and going public stay in 9b.
+- 2026-12-21: PHASE 8 DONE: autoreduce_assistant#1, PyAutoBrain#897, PyAutoMind#652 and PyAutoCortex#118 merged under a human /prm. Docs corrections found on the way merged too (PyAutoReduce#157, autoreduce_workspace#38). Next: 9a, then 9b (which now also carries the Broca registration).

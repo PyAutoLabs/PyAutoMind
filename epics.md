@@ -162,7 +162,7 @@ epic, never picked standalone.
 ## data-reduction
 - title: Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem
 - ledger: draft/feature/autoreduce/data_reduction_epic.md
-- status: ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6 (6a-6e), 7 (2026-12-18) and both Astra reviews; D1-D4 ruled; phase 3 DONE 2026-12-21; phase 8 STARTED 2026-12-21 (PyAutoBrain#895); next: 9a, 9b; also open: DNA pin record, Keck north-up resampling and CRVAL
+- status: ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6 (6a-6e), 7 (2026-12-18) and both Astra reviews; D1-D4 ruled; phase 3 DONE 2026-12-21; phase 8 DONE 2026-12-21; next: 9a, 9b; also open: DNA pin record, Keck north-up resampling and CRVAL
 - notes: 0 close the loop | 1 separation | 1b FITS contract | 2 maturity record | 3 research ladder | 4 star tests (all independent) → 5 per-dataset record, 6 promote routes (6a-6e; both need 4) → 7 research write-ups (needs 1, 2, 5, 6, D2, D3) → 8 autoreduce_assistant (needs 2, 7, D1) → 9 release (9a) and ecosystem induction (9b; needs 1, 1b, 2, 4, 5, 6, 7, 8); library first, one at a time, never issue the umbrella; linked to north-up-imaging-staged through phase 1b; precedent cti-upkeep for phase 9.
 
 ## plot-a-north-arrow-on-every-data

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2830 records across 12 buckets.
+2833 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -139,7 +139,9 @@ markers; everything below GENERATED is rebuilt.
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
 - [autolens-test-smoke-repins](2026/12/autolens-test-smoke-repins.md)
 - [autonomic-early-close-held-shift](2026/12/autonomic-early-close-held-shift.md) — merged 2026-12-19, 825a04b7f
+- [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
+- [board-py310](2026/12/board-py310.md)
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
 - [brief-unblock-table](2026/12/brief-unblock-table.md)
@@ -367,6 +369,7 @@ markers; everything below GENERATED is rebuilt.
 - [rectangular-adaptive-zeroed-ring-guard-row-mismatch](2026/12/rectangular-adaptive-zeroed-ring-guard-row-mismatch.md)
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
+- [reduce-docs-corrections](2026/12/reduce-docs-corrections.md)
 - [reduction-research-ladder](2026/12/reduction-research-ladder.md)
 - [relative-cache-root-flat](2026/12/relative-cache-root-flat.md)
 - [release-check-mode](2026/12/release-check-mode.md) — `--wave 2 --release-check` runs a wave-2 gaussian_x3 cell at the installed PyAutoFit instead of the wave pin; …

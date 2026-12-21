@@ -1,5 +1,29 @@
 # Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity record
 
+Shipped 2026-12-21 under a human `/prm`, in order: autoreduce_assistant#1, PyAutoBrain#897, PyAutoMind#652, PyAutoCortex#118. Issue: PyAutoBrain#895.
+
+## What shipped
+- **The assistant:** a private repo born as a lightweight seed, with nine general `ar_*` skills, two instrument skills, a core wiki and a literature wiki of 30 checked papers. 118 lensing and model-fitting files were removed from the seed.
+- **The gate:** a skill with `requires_maturity` is published only when its row's bar is `passed` and `ruled: true`. It fails closed; `check` without the record's repo reports UNVERIFIED.
+- **Registered** in `repos.yaml`. The two HST projects in Cortex now name it.
+
+## Evidence
+- Discovery publishes the general skills plus F160W exposures and hides F814W mosaic. In a copy, flipping either row published or hid its skill.
+- A fresh agent answered "should I drizzle F160W?" correctly from the record, with evidence, and declined to recommend an F814W reduction.
+- Tooling tests 138 passed; symbol audit, citations, literature and links clean. No real reduction was run through the assistant.
+
+## Left for phase 9b
+- Going public, the Broca registration, and a `pyautoreduce` release.
+
+## Traps
+- The PyPI name `autoreduce` belongs to an unrelated project that imports under the same name. The code gate blocks installing it.
+- The seed's audit saw only aliased calls (`al.X`), so it would have checked almost nothing here. It now reads `from autoreduce import ...` too.
+- `pr_body_check.py` needs the PR in the issue's own repo to close the issue, so that PR closes it even when others follow.
+
+## Original prompt
+
+# Data reduction phase 8: autoreduce_assistant, with instrument skills gated by the maturity record
+
 Type: feature
 Target: PyAutoBrain
 Repos:

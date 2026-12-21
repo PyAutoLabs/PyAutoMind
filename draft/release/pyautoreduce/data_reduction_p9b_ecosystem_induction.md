@@ -110,7 +110,8 @@ The candidates are a starting list to verify, not a finished design:
   its wiki-currency hook.
 - **Ears:** the three repos in the community-listening coverage.
   **Broca:** `assistants.json` and evaluation history for
-  autoreduce_assistant (phase 8 registers it; verify). **Gut:** branch /
+  autoreduce_assistant (not done in phase 8: left to this phase by human
+  ruling 2026-12-21, because the assistant was private). **Gut:** branch /
   stash lifecycle coverage.
 - **Cortex:** reduction projects point at `autoreduce_assistant` and carry
   `writeup:` (phases 3 and 8; verify).
@@ -155,7 +156,7 @@ prompt at that point.
 Needs phase 9a (the first release) and, through it, phases 1, 1b, 2, 4, 5,
 6, 7 and 8. Rulings: D2 (smoke rows for autoreduce_workspace), D4 (ruled:
 the Nerves row is the adoption), and D1's follow-up once a release exists. `autoreduce_assistant`
-does not exist until phase 8 births it.
+was born private in phase 8 (2026-12-21).
 
 ## Evidence
 
