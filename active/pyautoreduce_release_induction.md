@@ -12,9 +12,10 @@ Themes:
 - release
 - reduce
 Difficulty: medium
-Autonomy: safe
+Autonomy: human-required
 Priority: normal
-Status: formalised
+Status: active
+Issued: 2026-12-21
 Consequence: judge
 Review-minutes: 20
 Unattended: never

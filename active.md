@@ -193,6 +193,22 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
+## pyautoreduce-release-train
+- issue: https://github.com/PyAutoLabs/PyAutoHands/issues/358
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/pyautoreduce_release_induction.md
+- worktree: ~/Code/PyAutoLabs-wt/pyautoreduce-release-train
+- tier: human-required — plan approved by the human in chat 2026-12-21; merge mode: human /prm
+- coordination: shares PyAutoBrain with homeostasis-recovery (human OK in chat 2026-12-21; no shared files)
+- repos:
+  - PyAutoReduce: feature/pyautoreduce-release-train
+  - PyAutoHands: feature/pyautoreduce-release-train
+  - PyAutoHeart: feature/pyautoreduce-release-train
+  - PyAutoBrain: feature/pyautoreduce-release-train
+  - PyAutoMind: feature/pyautoreduce-release-train
+
 ## homeostasis-recovery
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/903
 - issued: 2026-12-21
