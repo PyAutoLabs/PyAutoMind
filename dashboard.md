@@ -50,6 +50,8 @@ _(no open questions)_
 
 _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651))_
 
+[What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
+
 ## Start here
 
 **Highest priority** (filed as `high`) — showing 12 of 25
