@@ -26,16 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q71. browser_native_pyodide_jupyterlite_howtolens_alo — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo…
-- task: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
-- kind: ruling
-- gate: claimed
-- ask: `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo PyAutoLens is claimed by `combined-effective-einstein-radius` in active.md with no coordination line naming it.
-- options: (a) wait for combined-effective-einstein-radius to ship · (b) record a coordination line · (c) drop it from the queue
-- shift: 2026-12-21-pm
-- asked: 2026-12-21T17:30Z
-- worker: readiness pass
-
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
@@ -854,6 +844,18 @@ the ruling on the prompt.
 - answered: 2026-12-21T19:02Z by Jammy2211 (issue)
 - answer: b: workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override
 - answer-comment: https://github.com/PyAutoLabs/autolens_workspace/issues/757#issuecomment-7923081169
+
+### Q71. browser_native_pyodide_jupyterlite_howtolens_alo — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo…
+- task: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
+- kind: ruling
+- gate: claimed
+- ask: `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo PyAutoLens is claimed by `combined-effective-einstein-radius` in active.md with no coordination line naming it.
+- options: (a) wait for combined-effective-einstein-radius to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T17:30Z
+- worker: readiness pass
+- answered: 2026-12-21T19:03Z by Jammy2211 (chat)
+- answer: a: wait for combined-effective-einstein-radius to ship
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

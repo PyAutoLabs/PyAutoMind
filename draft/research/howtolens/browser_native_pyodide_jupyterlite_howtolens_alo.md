@@ -43,3 +43,6 @@ Headless Node Pyodide spike: stub psutil, micropip-install the PyAuto stack with
 Source: https://pyodide.org/en/latest/usage/packages-in-pyodide.html
 
 <!-- formalised by the Intake (Conception) Agent on 2026-10-22 from file:/tmp/claude-1000/-mnt-c-Users-Jammy-Teaching/9bf25cff-0cd0-4b25-9a01-d8fabed9e3b2/scratchpad/intake.txt -->
+
+## Answers from the human
+- Q71 (2026-12-21, ruling claimed, shift 2026-12-21-pm): a: wait for combined-effective-einstein-radius to ship
