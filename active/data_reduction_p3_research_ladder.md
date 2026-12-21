@@ -21,6 +21,7 @@ Lane: any
 Epic: data-reduction
 Phase: 3
 Filed: 2026-12-12
+Issued: 2026-12-21
 
 Phase 3 of the `data-reduction` epic (ledger:
 `draft/feature/autoreduce/data_reduction_epic.md`). Brain first, then Cortex,

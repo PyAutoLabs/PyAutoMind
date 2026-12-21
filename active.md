@@ -193,6 +193,18 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
+## reduction-research-ladder
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/891
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/data_reduction_p3_research_ladder.md
+- worktree: ~/Code/PyAutoLabs-wt/reduction-research-ladder
+- tier: supervised — merge mode: human /prm
+- repos:
+  - PyAutoCortex: feature/reduction-research-ladder
+  - PyAutoBrain: feature/reduction-research-ladder
+
 ## homeostasis-digest
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/889
 - issued: 2026-12-21
@@ -202,5 +214,6 @@
 - prompt: active/homeostasis_digest.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-digest
 - tier: supervised — merge mode: human /prm
+- coordination: the human approved sharing PyAutoBrain with reduction-research-ladder on 2026-12-21; no files in common
 - repos:
   - PyAutoBrain: feature/homeostasis-digest
