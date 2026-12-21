@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 19 |
+| [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 325 |
+| [Backlog](#backlog) | 324 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 0 |
 
@@ -2041,6 +2041,14 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
+<details><summary>📋 <a href="active/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a stale adaptive-mesh pin</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150">issue #150</a> — issued 2026-12-21 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/jax_profiling_pixelization_pins_after_756.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/133">issue #133</a> — issued 2026-12-21 — pr-open — awaiting /prm (judge) — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/134">autofit_workspace_test#134</a></summary>
 
 ```
@@ -2172,7 +2180,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 39 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 242 · local-dev 39 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2628,7 +2636,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 44</summary>
+<summary><b>bug</b> — 43</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2762,14 +2770,6 @@ Use the start-dev skill. draft/bug/autofit/nautilus_refuses_one_parameter_prior_
 
 ```
 Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace_developer/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a stale adaptive-mesh pin</a> — autolens_workspace_developer · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace_developer/jax_profiling_pixelization_pins_after_756.md
 ```
 
 </details>
@@ -3770,7 +3770,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a…</a> |
+| 2026-12-21 | issued | <a href="active/jax_profiling_pixelization_pins_after_756.md">jax_profiling pixelization scripts: OrientationException, then a…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
@@ -3869,7 +3869,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-134 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+133 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3914,7 +3914,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
 - `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 94 more_
+- _… and 93 more_
 
 </details>
 
