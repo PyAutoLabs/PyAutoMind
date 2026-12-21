@@ -230,3 +230,14 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
+
+## homeostasis-deltas
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/885
+- issued: 2026-12-21
+- session: Codex desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_deltas.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-deltas
+- tier: supervised — merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/homeostasis-deltas

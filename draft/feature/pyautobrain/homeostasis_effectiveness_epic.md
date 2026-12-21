@@ -466,7 +466,7 @@ P4, P5 and P11 require P3. P6 can follow P1 independently. P7 requires P6,
 P8 requires P3 and P7, P9 requires P2 and P7. P10 follows P8 and P9 with measured outcomes.
 Keep all historical examples as fixtures, with no edits to archived records.
 
-- P1 [Recover shift comparisons across clones](homeostasis_deltas.md) — Move a fixture between clones, close twice and retry next day. One section survives and only pending CI changes. Missing and partial inputs stay unknown.
+- P1 [Recover shift comparisons across clones](../../../active/homeostasis_deltas.md) — Move a fixture between clones, close twice and retry next day. One section survives and only pending CI changes. Missing and partial inputs stay unknown.
 
 - P2 [Separate maintenance evidence in Auto](homeostasis_digest.md) — Replay 18 and 21 PM, standalone and missing-proof records. No Growth costs or duplicate review actions. Legacy validation passes.
 
