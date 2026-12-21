@@ -2137,7 +2137,7 @@ Use the start-dev skill. active/o_riordan_m_max_to_virial_mass.md
 
 </details>
 
-<details><summary>📋 <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values predate the jacobian default</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/566">issue #566</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values predate the jacobian default</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/566">issue #566</a> — issued 2026-12-21 — pr-open — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/567">autolens_profiling#567</a></summary>
 
 ```
 Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
