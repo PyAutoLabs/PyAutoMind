@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2799 records across 12 buckets.
+2800 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -344,6 +344,7 @@ markers; everything below GENERATED is rebuilt.
 - [rectangular-coverage-reconstructions](2026/12/rectangular-coverage-reconstructions.md) — follow-up to slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [rectangular-mesh-coverage](2026/12/rectangular-mesh-coverage.md) — slice 1 of adaptive-rectangular-meshes-repeat-the-adapt-ima
 - [relative-cache-root-flat](2026/12/relative-cache-root-flat.md)
+- [release-check-mode](2026/12/release-check-mode.md) — `--wave 2 --release-check` runs a wave-2 gaussian_x3 cell at the installed PyAutoFit instead of the wave pin; …
 - [release-clear-pending-release](2026/12/release-clear-pending-release.md)
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [release-viz-dispatch](2026/12/release-viz-dispatch.md)

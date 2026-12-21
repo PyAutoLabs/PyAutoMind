@@ -1,3 +1,13 @@
+## release-check-mode
+- issue: https://github.com/PyAutoLabs/autofit_inference/issues/23
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/24
+- approved: human 2026-12-20 in chat ("Add a release-check mode", then plan approval: "i approve but going bed so dont start until tomorrow"); merged by human "/prm on #24" 2026-12-21
+- heart: organism Heart RED at start 2026-12-21; human dev override "Proceed under override"; scoped dev-ship gate GREEN at ship, override not exercised
+- summary: `--wave 2 --release-check` runs a wave-2 gaussian_x3 cell at the installed PyAutoFit instead of the wave pin; rows stamped `release_check: true` with their real commit, judged under gaussian_x3@2 at write time; refused without a --results-root outside results/searches/, for correlated_nd, or off wave 2; `_wave2.admit` and every results/searches scanner skip them. Witness: NSS 50-step seed 0 at 2026.12.20.1 (6bbd287f) reproduced the pinned seed 0's ln Z_norm (137.146). The runner's verdict path reproduces the catalogue's 29/50 on data_seed1, so the first live Adaptation card (PyAutoInsight#55, gaussian-x3-release-drift / nss_blend_release_check) compares like with like. Gotchas: rows land at <results-root>/results/searches/...; a row's `version` is the source checkout's stale __version__, compare by pyautofit_commit.
+
+## Original prompt
+
 # autofit_inference: a release-check mode for wave-2 search cells
 
 Type: feature
