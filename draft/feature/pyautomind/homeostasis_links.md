@@ -3,7 +3,7 @@
 Type: feature
 Target: pyautomind
 Repos:
-- PyAutoMind
+- PyAutoBrain
 Autonomy: supervised
 Consequence: judge
 Unattended: never
@@ -16,3 +16,7 @@ Homeostasis P5. Read draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
 Locate the Mind dashboard renderer and add a direct Homeostasis link near shift reporting. Preserve generated dashboard rules and existing task ownership.
 
 Preserve existing review gates, attribution boundaries and historical compatibility. No other orchestrator dashboard.
+
+## Found 2026-12-21, before starting
+
+The Mind dashboard is rendered in PyAutoBrain: `agents/conductors/intake/_intake.py`, with its Shift block in `agents/conductors/batch/_status.py`. The change belongs there, so it needs PyAutoBrain's claim. Start after PyAutoBrain#893 and PyAutoBrain#894 merge. Read the page address from `config/policy.yaml` (`board: homeostasis_page:`) by regex, as `_board_links` does, because the refresh workflow installs no yaml. Show no link when the key is absent.

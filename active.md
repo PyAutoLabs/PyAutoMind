@@ -223,7 +223,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoScientist/issues/95
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: workspace-dev
+- status: PyAutoScientist shipped, awaiting-merge (human /prm); pyautolabs.github.io parked: committed locally as 5b4a390, not pushed, because Heart does not poll that repo and its scoped gate cannot pass without the human
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoScientist/pull/96
 - prompt: active/homeostasis_navigation.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-navigation
 - tier: supervised — launched --auto by the human 2026-12-21; merge mode: human /prm; merge after PyAutoBrain#892
