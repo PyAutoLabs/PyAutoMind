@@ -2022,7 +2022,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/398">issue #398</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/398">issue #398</a> — issued 2026-12-21 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/399">autolens_workspace_test#399</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/132">autofit_workspace_test#132</a></summary>
 
 ```
 Use the start-dev skill. active/workspace_sweep_red_50778088927.md
