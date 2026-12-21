@@ -1783,7 +1783,7 @@ Use the start-dev skill. active/homeostasis_activity.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_navigation.md">Put Homeostasis below the organs</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/95">issue #95</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_navigation.md">Put Homeostasis below the organs</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/95">issue #95</a> — issued 2026-12-21 — PyAutoScientist shipped, awaiting-merge (human /prm); pyautolabs.github.io parked: committed locally as 5b4a390, not pushed… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoScientist/pull/96">PyAutoScientist#96</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_navigation.md
