@@ -26,26 +26,6 @@ the ruling on the prompt.
 
 ## Open
 
-### Q69. adaptive_mesh_degenerate_pixel_pair — Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pai…
-- task: active/adaptive_mesh_degenerate_pixel_pair.md
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
-- kind: question
-- ask: Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pairs <5%); its 133x spike is an isolated central small-cell pixel. How to proceed?
-- options: (a) Retire the draft: the pair premise is obsolete · (b) (b, recommended) Re-scope to research the central spike: core coarsening / AdaptSplit floor / mass-model arms on RAL · (c) Do the pair fix anyway (covers 2 of 24 spikes) with the synthetic delta-spike unit test · (d) Clip adapt-image saturation where the adapt image is built, and document it
-- shift: 2026-12-21-pm
-- asked: 2026-12-21T15:51Z
-- worker: 7969a873
-
-### Q70. start_here_multistart_compile_time — start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; l…
-- task: active/start_here_multistart_compile_time.md
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
-- kind: question
-- ask: start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; local compile ~50 s). Retire, or tidy the 3600 s timeout override?
-- options: (a) retire the draft, nothing to do · (b) (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override · (c) (b) plus an explicit batch_size in start_here.py as a regression guard
-- shift: 2026-12-21-pm
-- asked: 2026-12-21T15:55Z
-- worker: 877f7249
-
 ### Q71. browser_native_pyodide_jupyterlite_howtolens_alo — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo…
 - task: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
 - kind: ruling
@@ -848,6 +828,32 @@ the ruling on the prompt.
 - answered: 2026-12-19T09:41Z by Jammy2211 (chat)
 - answer: (a) Wait for the slice-2 rectangular runs on RAL, then re-queue slice 3; retarget the prompt to Science/development/adapt_snr_cap.
 - answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/725#issuecomment-7864809232
+
+### Q69. adaptive_mesh_degenerate_pixel_pair — Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pai…
+- task: active/adaptive_mesh_degenerate_pixel_pair.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
+- kind: question
+- ask: Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pairs <5%); its 133x spike is an isolated central small-cell pixel. How to proceed?
+- options: (a) Retire the draft: the pair premise is obsolete · (b) (b, recommended) Re-scope to research the central spike: core coarsening / AdaptSplit floor / mass-model arms on RAL · (c) Do the pair fix anyway (covers 2 of 24 spikes) with the synthetic delta-spike unit test · (d) Clip adapt-image saturation where the adapt image is built, and document it
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T15:51Z
+- worker: 7969a873
+- answered: 2026-12-21T19:02Z by Jammy2211 (issue)
+- answer: b: re-scope to research the central spike (core coarsening / AdaptSplit floor / mass-model arms on RAL)
+- answer-comment: https://github.com/PyAutoLabs/PyAutoArray/issues/759#issuecomment-7923064924
+
+### Q70. start_here_multistart_compile_time — start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; l…
+- task: active/start_here_multistart_compile_time.md
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
+- kind: question
+- ask: start_here 48-start compile no longer slow (10/10 CI runs 64-106 s; local compile ~50 s). Retire, or tidy the 3600 s timeout override?
+- options: (a) retire the draft, nothing to do · (b) (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override · (c) (b) plus an explicit batch_size in start_here.py as a regression guard
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T15:55Z
+- worker: 877f7249
+- answered: 2026-12-21T19:02Z by Jammy2211 (issue)
+- answer: b: workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override
+- answer-comment: https://github.com/PyAutoLabs/autolens_workspace/issues/757#issuecomment-7923081169
 
 ## Dropped       <!-- entries add: - dropped: <date> by <login> — <why> (task shelved) -->
 

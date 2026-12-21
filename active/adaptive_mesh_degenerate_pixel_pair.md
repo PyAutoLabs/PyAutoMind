@@ -104,3 +104,6 @@ cells float), the mesh density at the core, or the `mass_total[1]` mass model, e
 spiky `mass_total[1]` max-likelihood model with the mesh coarsened at the core or a regularization
 floor; (3) only then decide a fix. The pair fix (merging/nudging near-duplicates, JAX fixed shapes)
 addresses 2 of 24 here.
+
+## Answers from the human
+- Q69 (2026-12-21, shift 2026-12-21-pm question on PyAutoArray#759): b: re-scope to research the central spike (core coarsening / AdaptSplit floor / mass-model arms on RAL) https://github.com/PyAutoLabs/PyAutoArray/issues/759#issuecomment-7923064924

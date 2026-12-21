@@ -50,3 +50,6 @@ on the same code, so it also depends on runner/XLA state.
    or a persistent JAX compilation cache in the release-integrate job.
 Measure compile + total wall for each under the release profile locally and on CI; keep the tutorial prose
 honest about runtime.
+
+## Answers from the human
+- Q70 (2026-12-21, shift 2026-12-21-pm question on autolens_workspace#757): b: workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override https://github.com/PyAutoLabs/autolens_workspace/issues/757#issuecomment-7923081169
