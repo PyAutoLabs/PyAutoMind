@@ -1918,7 +1918,7 @@ Use the start-dev skill. draft/bug/autoarray/mapping_overlay_follow_ups_forward_
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_only_brief_composer.md">Brief composer: compose an Adaptation-only shift brief (<code>--processes adaptation=K</code>)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/882">issue #882</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_only_brief_composer.md">Brief composer: compose an Adaptation-only shift brief (<code>--processes adaptation=K</code>)</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/882">issue #882</a> — issued 2026-12-21 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/883">PyAutoBrain#883</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_only_brief_composer.md
