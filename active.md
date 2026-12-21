@@ -178,7 +178,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (1c0f54d4-b5d9-416b-8a49-c8ffa7a21b2d)
-- status: library-dev
+- status: library-shipped, awaiting-merge (decision-taken: human /prm; merge order Galaxy → Lens → workspace)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/949
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/758
 - worktree: ~/Code/PyAutoLabs-wt/combined-effective-einstein-radius
 - prompt: active/add_a_combined_profile_effective_einstein_radius.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
