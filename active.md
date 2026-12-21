@@ -247,3 +247,14 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_workspace_developer: feature/jax-profiling-pixelization-pins
+
+## ai-options-autolens-leg
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/213
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (3e07cc66-59fc-413d-8ccd-efdc621f2643)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/ai-options-autolens-leg
+- prompt: active/ai_options_page_autolens_leg.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
+- repos:
+  - autolens_assistant: feature/ai-options-autolens-leg
