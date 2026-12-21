@@ -52,9 +52,10 @@ the two.
 - The surviving lensing signal of subhalos depends on the stripping model by a factor of about
   70 (Roche against pyHalo's tidal track). Open investigation:
   `draft/research/autolens/roche_against_pyhalo_tidal_track_subhalo_strippi.md`.
-- The `ORiordan2025` M200c / M_max conversion is unresolved
-  (`draft/research/autolens/o_riordan_m_max_to_virial_mass.md`) and the Moline fit is extrapolated
-  below 6 km/s for M_max under about 10^6.8 M_sun.
+- The `ORiordan2025` M200c / M_max conversion is settled (`complete/2026/12/o-riordan-m-max-to-virial-mass.md`,
+  PyAutoLens#952): for the same untruncated NFW, M200c / M_max = f(c200c) / f(2.163), 4.25 to 2.65
+  at z = 0.5. O'Riordan 2023 Table 1 `M_vir` is a field-halo virial mass, not a conversion, so never
+  use it as one. The Moline fit is extrapolated below 6 km/s for M_max under about 10^6.8 M_sun.
 
 ## Out of scope
 

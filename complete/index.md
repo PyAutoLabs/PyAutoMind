@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2804 records across 12 buckets.
+2806 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -305,6 +305,7 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
+- [o-riordan-m-max-to-virial-mass](2026/12/o-riordan-m-max-to-virial-mass.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
 - [orchestrator-agent-portability](2026/12/orchestrator-agent-portability.md) — Added explicit Codex support sessions for independent review, close-out, branch updates and attention. Legacy …
 - [orientation-wording-north-up](2026/12/orientation-wording-north-up.md)
@@ -390,6 +391,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
+- [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)

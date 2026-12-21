@@ -1,3 +1,15 @@
+## o-riordan-m-max-to-virial-mass
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/952
+- completed: 2026-12-21
+- verdict: https://github.com/PyAutoLabs/PyAutoLens/issues/952#issuecomment-7920236721
+
+- Research, no code. O'Riordan et al. 2023 Table 1 reproduced (5/5 rows; v_max and r_max within 2%, M_max within 0.02 dex, c* within 0.6%). `M_vir` is a Bryan–Norman field-halo virial mass (M☉, z = 0.5) with the subhalo's v_max set to V_vir (Δ_BN·ρ_m), r_max from their A,B law. It is not the NFW mass of (v_max, r_max), and not a pre-infall mass.
+- Simulator conversion (same untruncated NFW): M200c/M_max = f(c200c)/f(2.163), 4.25 to 2.65 over log M_max 6.2 to 11.0 under Moliné 2022 at z = 0.5. The dm_sightlines `ORiordan2025` preset is consistent with this.
+- Human ruling 2026-12-21: (a) close as answered. Emailing O'Riordan (b) and the SUMMARY caption (c) were not chosen.
+- No library or workspace follow-up. The ruling, note and script are recorded in the dm_sightlines project (Science, outside Mind).
+
+## Original prompt
+
 # O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…
 
 Type: research

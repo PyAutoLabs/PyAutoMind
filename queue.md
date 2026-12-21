@@ -170,11 +170,6 @@ phase is `local-dev` by construction.
 - ref: draft/research/autoarray/delaunay_callback_persistent_cache_miss.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 21. O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…
-- kind: prompt
-- ref: draft/research/autolens/o_riordan_m_max_to_virial_mass.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 22. Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
 - kind: prompt
 - ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
@@ -189,6 +184,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…
+- shipped-as: complete/2026/12/o-riordan-m-max-to-virial-mass.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### Reverse-mode `jax.grad` of MGE deflections returns NaN when the profile centre lands exactly on a grid coordinate
 - shipped-as: complete/2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md (2026-12-20)
