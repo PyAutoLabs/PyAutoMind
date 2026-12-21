@@ -160,14 +160,16 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/398
 - issued: 2026-12-21
 - session: claude-code desktop (WSL), Opus 5.5 main session (first live Adaptation campaign chat)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/399
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/132
 - prompt: active/workspace_sweep_red_50778088927.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/workspace-sweep-red-50778088927
 - tier: judge — merge mode: human /prm
 - heart-red-override:
   - authorization: human in chat 2026-12-21, "Approve and override" (development only, AUTONOMY.md)
   - red-reasons: [red] PyAutoHeart/workflows/Workspace Smoke: failure; [red] autofit_test: red; [red] autolens_test: red; [red] Workspace validation: NOT ready — 1626p / 13f / 105s @ cloud#50778088927
-  - branch-gates: pending (recorded at ship)
+  - branch-gates: 13 changed scripts pass on library main (smoke profile), pytrees also under jax 0.12.2; scoped dev-ship gate GREEN at ship, override not exercised
 - repos:
   - autolens_workspace_test: feature/workspace-sweep-red-50778088927
   - autofit_workspace_test: feature/workspace-sweep-red-50778088927
