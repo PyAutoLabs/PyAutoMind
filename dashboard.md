@@ -9,11 +9,11 @@
 | Where | Count |
 |-------|------:|
 | [Autopilot](#autopilot) | 15 |
-| [Start here](#start-here) | 22 |
+| [Start here](#start-here) | 23 |
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 318 |
+| [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
@@ -238,7 +238,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
+**Highest priority** (filed as `high`) — showing 12 of 30
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -280,58 +280,58 @@ Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — pyautobrain · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_activity.md">Publish latest activity and digest archive</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_activity.md
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_capacity.md">Evaluate maintenance capacity</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md">Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes</a> — autolens_visualization · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_capacity.md
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md">euclid_dr1: run the positions gate over DR1 and submit the remodel set</a> — euclid · large · human-required · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_deltas.md">Recover shift comparisons across clones</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_deltas.md
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autocti/cti_upkeep_epic.md">CTI upkeep parity — bring PyAutoCTI and its satellites to the same…</a> — autocti · too-large · human-required · high</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_digest.md">Separate maintenance evidence in Auto</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/maintenance/autocti/cti_upkeep_epic.md
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_digest.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_history.md">Persist comparable maintenance observations</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_history.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_recovery.md">Verify recovery against fresh evidence</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_recovery.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_selection.md">Reconcile stale candidates and surface starvation</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md
 ```
 
 </details>
@@ -2163,7 +2163,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 237 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 249 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2214,12 +2214,92 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 48</summary>
+<summary><b>feature</b> — 60</summary>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_activity.md">Publish latest activity and digest archive</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_activity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_capacity.md">Evaluate maintenance capacity</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_capacity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_deltas.md">Recover shift comparisons across clones</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_deltas.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_digest.md">Separate maintenance evidence in Auto</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_digest.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_history.md">Persist comparable maintenance observations</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_history.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_recovery.md">Verify recovery against fresh evidence</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_recovery.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_selection.md">Reconcile stale candidates and surface starvation</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_trends.md">Show demand, recovery and neglected causes</a> — pyautobrain · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_trends.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — pyautobrain · medium · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautoheart/homeostasis_heart_link.md">Link Heart to maintenance outcomes</a> — pyautoheart · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautoheart/homeostasis_heart_link.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautomind/homeostasis_links.md">Link maintenance evidence from Mind</a> — pyautomind · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautomind/homeostasis_links.md
 ```
 
 </details>
@@ -2232,10 +2312,26 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautoscientist/homeostasis_navigation.md">Put Homeostasis below the organs</a> — pyautoscientist · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautoscientist/homeostasis_navigation.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md">Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes</a> — autolens_visualization · large · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_effectiveness_epic.md">Homeostasis — dedicated dashboard, shift digest, maintenance metrics and effectiveness</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
 ```
 
 </details>
@@ -3812,7 +3908,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-135 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+136 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3839,6 +3935,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/jax_substructure/5_prng_key_vmap_noise.md`
 - `draft/feature/jax_substructure/6_deflection_equivalence_test.md`
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md`
+- `draft/feature/pyautobrain/homeostasis_effectiveness_epic.md`
 - `draft/feature/pyautobrain/physiology_life_cap_per_process.md`
 - `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md`
 - `draft/feature/pyautobrain/questions_inbox_bulk_answering.md`
@@ -3856,8 +3953,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
-- `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 95 more_
+- _… and 96 more_
 
 </details>
 
