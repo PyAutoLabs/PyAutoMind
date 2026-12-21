@@ -1900,6 +1900,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoLabs",
         "PyAutoLens",
         "PyAutoNerves",
+        "PyAutoReduce",
     },
     "PyAutoBrain/agents/conductors/workspace/_workspace.py": {
         "HowToFit",
@@ -1953,6 +1954,7 @@ FIREWALL_ALLOWLIST = {
         "autolens_inference",
         "autolens_profiling",
         "autolens_workspace",
+        "PyAutoReduce",
     },
     "PyAutoBrain/bin/ensure_workspace_labels.sh": {
         "HowToFit",
@@ -1975,6 +1977,7 @@ FIREWALL_ALLOWLIST = {
         "autolens_workspace",
         "autolens_workspace_test",
         "euclid_strong_lens_modeling_pipeline",
+        "PyAutoReduce",
     },
     "PyAutoBrain/bin/install.sh": {
         "PyAutoFit",
@@ -2093,6 +2096,7 @@ FIREWALL_ALLOWLIST = {
         "autofit_workspace",
         "autogalaxy_workspace",
         "autolens_workspace",
+        "PyAutoReduce",
     },
     # PyAutoScientist: the cross-board footer nav names the organism board.
     "PyAutoHands/autohands/board.py": {"PyAutoScientist"},
@@ -2130,6 +2134,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoLens",
         "PyAutoNerves",
         "PyAutoScientist",
+        "PyAutoReduce",
     },
     "PyAutoHands/autohands/navigator.py": {
         "HowToFit",
@@ -2159,6 +2164,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoGalaxy",
         "PyAutoLabs",
         "PyAutoLens",
+        "PyAutoReduce",
     },
     "PyAutoHands/autohands/tag_and_merge.sh": {
         "PyAutoArray",
@@ -2167,6 +2173,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoGalaxy",
         "PyAutoLens",
         "PyAutoNerves",
+        "PyAutoReduce",
     },
     "PyAutoHands/pre_build.sh": {
         "HowToFit",
@@ -2228,6 +2235,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoGalaxy",
         "PyAutoLabs",
         "PyAutoLens",
+        "PyAutoReduce",
     },
     "PyAutoHands/tests/test_workspace_config_precedence.py": {
         "autofit_workspace",
@@ -2358,11 +2366,13 @@ FIREWALL_ALLOWLIST = {
         "autogalaxy_workspace",
         "autolens_workspace",
         "autolens_workspace_test",
+        "PyAutoReduce",
     },
     "PyAutoHeart/tests/test_repo_config.py": {
         "PyAutoCTI",
         "autocti_workspace",
         "autocti_workspace_test",
+        "PyAutoReduce",
     },
     "PyAutoHeart/tests/test_state.py": {"PyAutoArray", "PyAutoFit"},
     "PyAutoHeart/tests/test_test_run.py": {"autofit_workspace", "autolens_workspace"},

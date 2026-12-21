@@ -1217,6 +1217,7 @@ PUBLISHED_REPOS = (
     "PyAutoArray",
     "PyAutoGalaxy",
     "PyAutoLens",
+    "PyAutoReduce",
 )
 # The GitHub owner the published set lives under, and the repo whose latest
 # GitHub release names the current version (`--version latest`).
