@@ -197,7 +197,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/899
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/901
 - prompt: active/board_python_310.md
 - worktree: ~/Code/PyAutoLabs-wt/board-py310
 - tier: supervised — merge mode: human /prm
@@ -209,7 +210,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/156
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: tested and committed locally; PRs wait for the human OK on Heart STALE (reduce repos not polled)
 - prompt: active/reduce_docs_corrections.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-docs-corrections
 - tier: supervised — merge mode: human /prm

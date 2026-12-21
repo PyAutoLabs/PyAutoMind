@@ -50,8 +50,6 @@ _(no open questions)_
 
 _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](https://github.com/PyAutoLabs/PyAutoMind/issues/651))_
 
-[What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
-
 ## Start here
 
 **Highest priority** (filed as `high`) — showing 12 of 24
@@ -1729,7 +1727,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/board_python_310.md">The Brain board does not run on Python 3.10</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/899">issue #899</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/board_python_310.md">The Brain board does not run on Python 3.10</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/899">issue #899</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/901">PyAutoBrain#901</a></summary>
 
 ```
 Use the start-dev skill. active/board_python_310.md
@@ -1849,7 +1847,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_docs_corrections.md">Correct stale and contradictory PyAutoReduce docs; maturity status in the frame report</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/156">issue #156</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/reduce_docs_corrections.md">Correct stale and contradictory PyAutoReduce docs; maturity status in the frame report</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/156">issue #156</a> — issued 2026-12-21 — tested and committed locally; PRs wait for the human OK on Heart STALE (reduce repos not polled)</summary>
 
 ```
 Use the start-dev skill. active/reduce_docs_corrections.md
