@@ -3,7 +3,6 @@
 **Contents**
 
 - [issue-templates-route-bugs-to-hub](#issue-templates-route-bugs-to-hub)
-- [hpc-keep-off-home-phase-b](#hpc-keep-off-home-phase-b)
 - [isothermal-ell-sph-oversampling-at-the-cusp](#isothermal-ell-sph-oversampling-at-the-cusp)
 - [remote-mcp-deployment-tiers](#remote-mcp-deployment-tiers)
 - [samples-parameter-paths](#samples-parameter-paths)
