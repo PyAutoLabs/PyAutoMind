@@ -199,3 +199,16 @@
 - note: no repo claim, branch or worktree. Does not reproduce: the current RAL fit of Tile102008532RA0683486015030DECNEG0642073552911 vis_pix (55ab89a6…zip, 2026-09-27) has 0 mesh pairs under 5% of local spacing. Its spike (16.9 = 133x p99) is an isolated core pixel in cells at 6-8% of the median spacing, the 11-26 central-spike pattern. Premise check ok (PyAutoArray@1d14ed4f).
 - next: (a) retire; (b, recommended) re-scope to central-spike research (core coarsening / AdaptSplit floor / mass-model arms, RAL); (c) pair fix anyway; (d) clip adapt-image saturation
 - tier: supervised — merge mode: human /prm
+
+## maint-no-run-ep-exact
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/133
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (c5f30936-b2f9-463c-805f-f642700590b0)
+- status: workspace-dev
+- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-no-run-ep-exact
+- repos:
+  - autofit_workspace_test: feature/maint-no-run-ep-exact
+- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- tier: judge — merge mode: human /prm
