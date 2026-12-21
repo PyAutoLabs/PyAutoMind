@@ -472,7 +472,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P3 [Publish latest activity and digest archive](../../../active/homeostasis_activity.md) — Render running over completed, stale, missing, early-close and combined fixtures. Check deep links, mobile, keyboard, archive and publication failure. No false live badge or private proof text.
 
-- P4 [Put Homeostasis below the organs](../pyautoscientist/homeostasis_navigation.md) — Test standalone and embedded Scientist, narrow screens, keyboard, refresh, offline and unknown routes in renderer tests and tests/cockpit-state.cjs.
+- P4 [Put Homeostasis below the organs](../../../active/homeostasis_navigation.md) — Test standalone and embedded Scientist, narrow screens, keyboard, refresh, offline and unknown routes in renderer tests and tests/cockpit-state.cjs.
 
 - P5 [Link maintenance evidence from Mind](../pyautomind/homeostasis_links.md) — Rendered link resolves to the published page. No new task list or manual state.
 

@@ -216,3 +216,15 @@
 - tier: supervised — launched --auto by the human 2026-12-21; merge mode: human /prm
 - repos:
   - PyAutoBrain: feature/homeostasis-activity
+
+## homeostasis-navigation
+- issue: https://github.com/PyAutoLabs/PyAutoScientist/issues/95
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: workspace-dev
+- prompt: active/homeostasis_navigation.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-navigation
+- tier: supervised — launched --auto by the human 2026-12-21; merge mode: human /prm; merge after PyAutoBrain#892
+- repos:
+  - PyAutoScientist: feature/homeostasis-navigation
+  - pyautolabs.github.io: feature/homeostasis-navigation
