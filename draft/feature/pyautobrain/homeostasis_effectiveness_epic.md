@@ -468,7 +468,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P1 complete [Recover shift comparisons across clones](../../../complete/2026/12/homeostasis-deltas.md) — Move a fixture between clones, close twice and retry next day. One section survives and only pending CI changes. Missing and partial inputs stay unknown.
 
-- P2 [Separate maintenance evidence in Auto](../../../active/homeostasis_digest.md) — Replay 18 and 21 PM, standalone and missing-proof records. No Growth costs or duplicate review actions. Legacy validation passes.
+- P2 complete [Separate maintenance evidence in Auto](../../../complete/2026/12/homeostasis-digest.md) — Replay 18 and 21 PM, standalone and missing-proof records. No Growth costs or duplicate review actions. Legacy validation passes.
 
 - P3 [Publish latest activity and digest archive](homeostasis_activity.md) — Render running over completed, stale, missing, early-close and combined fixtures. Check deep links, mobile, keyboard, archive and publication failure. No false live badge or private proof text.
 
