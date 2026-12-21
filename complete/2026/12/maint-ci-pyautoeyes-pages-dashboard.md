@@ -1,3 +1,7 @@
+Self-healed, no fix recorded. The PyAutoEyes "Pages Dashboard" workflow failure of 2026-12-09 (8b91e42) has not recurred: the last four runs (through 2026-12-21T11:14Z) succeeded, and the published monitoring board (2026-12-21) no longer lists `ci:PyAutoEyes:Pages Dashboard`. Closed 2026-12-21 from the dashboard "Looks shipped — confirm" review. The flag's cited record (the PyAutoInsight Pages Dashboard close-out) is a neighbour, not this task.
+
+## Original prompt
+
 # Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard — failure
 
 Type: maintenance

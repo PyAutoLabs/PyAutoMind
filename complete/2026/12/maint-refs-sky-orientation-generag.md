@@ -1,3 +1,7 @@
+Already fixed before this draft was filed. The hygiene `refs` scan re-filed the key from the 2026-12-17 ledger day, which predates the fix that merged on 2026-12-17 in autogalaxy_workspace#295 (record `complete/2026/12/sky-orientation-config-ref.md`). autogalaxy_workspace main (dc2c218) `scripts/guides/units/sky_orientation.py:195` names `config/general.yaml`, and the 2026-12-21 hygiene ledger (complete mode) no longer lists the key. No new change. Closed 2026-12-21 from the dashboard "Looks shipped — confirm" review.
+
+## Original prompt
+
 # Maintenance: dead or undocumented reference `config/generag.yaml` in autogalaxy_workspace/scripts/guide
 
 Type: maintenance

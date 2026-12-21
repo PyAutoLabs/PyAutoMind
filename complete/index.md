@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2815 records across 12 buckets.
+2820 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -263,10 +263,15 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
+- [maint-artifacts-certified-jax-tables](2026/12/maint-artifacts-certified-jax-tables.md)
+- [maint-ci-pyautoeyes-pages-dashboard](2026/12/maint-ci-pyautoeyes-pages-dashboard.md)
+- [maint-ci-pyautoheart-heart-health](2026/12/maint-ci-pyautoheart-heart-health.md)
 - [maint-ci-pyautoheart-workspace-smoke](2026/12/maint-ci-pyautoheart-workspace-smoke.md)
+- [maint-ci-pyautoinsight-pages-dashboard-2](2026/12/maint-ci-pyautoinsight-pages-dashboard-2.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
 - [maint-no-run-ep-exact](2026/12/maint-no-run-ep-exact.md) — graphical/ep_exact.py passes and comes off the no_run list. CI GREEN.
+- [maint-refs-sky-orientation-generag](2026/12/maint-refs-sky-orientation-generag.md)
 - [maint-script-autofit-test-graphical-ep-laplace](2026/12/maint-script-autofit-test-graphical-ep-laplace.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…

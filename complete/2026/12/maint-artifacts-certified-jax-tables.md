@@ -1,3 +1,7 @@
+Already fixed: a false positive. The `.npz` tables are runtime package data, and the hygiene `artifacts` detector now skips files declared as package data (PyAutoBrain#862, merged 2026-12-18; record `complete/2026/12/certified-tables-artifact-false-positive.md`). This draft was re-filed from a ledger day built before that fix. The 2026-12-21 hygiene ledger no longer lists the key. The filed action (`git rm --cached`) would break `CertifiedPointSolver` and must not be done. Closed 2026-12-21 from the dashboard "Looks shipped — confirm" review.
+
+## Original prompt
+
 # Maintenance: tracked file PyAutoLens/autolens/point/solver/certified/data/certified_jax_tables.npz look
 
 Type: maintenance

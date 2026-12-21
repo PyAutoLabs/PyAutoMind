@@ -1,3 +1,7 @@
+Self-healed, no fix recorded (as with the earlier close-out `complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md`). The PyAutoInsight "Pages Dashboard" failure that re-filed this key has not recurred: the last four runs (through 2026-12-21T12:48Z) succeeded, and the published monitoring board (2026-12-21) no longer lists `ci:PyAutoInsight:Pages Dashboard`. This is the second recurrence of the same key, so the cause is still unknown. Closed 2026-12-21 from the dashboard "Looks shipped — confirm" review.
+
+## Original prompt
+
 # Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard — failure
 
 Type: maintenance
