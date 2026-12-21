@@ -480,7 +480,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P7 complete [homeostasis-recovery](../../../complete/2026/12/homeostasis-recovery.md)
 
-- P8 [Show demand, recovery and neglected causes](../../../active/homeostasis_trends.md) — Sparse histories disable unsupported ranges. Reconcile debt, arrivals, reopenings, verified exits and reclassifications. Check five questions in a timed human scan.
+- P8 complete [homeostasis-trends](../../../complete/2026/12/homeostasis-trends.md)
 
 - P9 [Reconcile stale candidates and surface starvation](homeostasis_selection.md) — Replay six briefs with known Growth work and recurring warnings. No obsolete dispatch, hidden recurrence or silent change to permissions or caps.
 
