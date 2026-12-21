@@ -290,3 +290,25 @@
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
 - repos:
   - PyAutoFit: feature/prior-exit-sampler-coverage
+## coolest-pixel-grid-export
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/950
+- prompt: active/coolest_pixel_grid_export.md
+- session: shift worker 2026-12-21-pm (bbcf1c22-93b0-44cb-83ec-400c7ca0d963)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/coolest-pixel-grid-export
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- repos:
+  - PyAutoLens: feature/coolest-pixel-grid-export
+  - euclid_strong_lens_modeling_pipeline: feature/coolest-pixel-grid-export
+  - autolens_workspace: feature/coolest-pixel-grid-export
+## sparse-operator-int32-indexes
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/760
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (56c6a72f-8d68-4fd8-bcc4-a9b280a5bbcf)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/sparse-operator-int32-indexes
+- prompt: active/sparse_operator_int32_indexes.md
+- tier: supervised — merge mode: auto-merge on green after a merge slot
+- repos:
+  - PyAutoArray: feature/sparse-operator-int32-indexes
