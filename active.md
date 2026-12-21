@@ -312,9 +312,10 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/760
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (e27113cf-dbc0-4099-93ed-a58e4b62f0b9)
-- status: workspace-dev
+- status: awaiting-merge (PR open; decision-taken — needs /prm)
 - prompt: active/fix_subhalo_detect_example_false_detections.md
 - worktree: ~/Code/PyAutoLabs-wt/fix-subhalo-detect-false-detections
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/761
 - repos:
   - autolens_workspace: feature/fix-subhalo-detect-false-detections
 ## sparse-operator-int32-indexes
@@ -328,3 +329,14 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/761
 - repos:
   - PyAutoArray: feature/sparse-operator-int32-indexes
+
+## o-riordan-m-max-to-virial-mass
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/952
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (eef767fb-7276-4e6c-bb7d-b551d86558f6)
+- status: awaiting-input
+- verdict: https://github.com/PyAutoLabs/PyAutoLens/issues/952#issuecomment-7920236721
+- prompt: active/o_riordan_m_max_to_virial_mass.md
+- note: research, no repo claim, branch or worktree. Table 1 reproduced (5/5 rows, v_max ≤1.1%, M_max ≤0.02 dex): M_vir is a Bryan-Norman field-halo virial mass with v_max set to V_vir (Δ_BN·ρ_m), r_max from their A,B law; not the NFW mass of (v_max, r_max), not a pre-infall mass. Simulator conversion M200c/M_max = f(c200c)/f(2.163) = 4.25→2.65 (Moliné22, z=0.5). Note + script in Science/scratch/o_riordan_m_max_to_virial_mass/. Premise check unknown (Science paths resolved under the wrong root).
+- next: human rules on the verdict: close as answered, optionally email O'Riordan to confirm the Δ, optionally a dm_sightlines SUMMARY caption fix
+- tier: supervised — merge mode: none (verdict, no PR)
