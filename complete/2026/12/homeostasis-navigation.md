@@ -1,3 +1,15 @@
+# Put Homeostasis in a Physiology row below the organs
+
+Merged on 2026-12-21, closing [PyAutoScientist #95](https://github.com/PyAutoLabs/PyAutoScientist/issues/95):
+- [PyAutoScientist #96](https://github.com/PyAutoLabs/PyAutoScientist/pull/96): a Homeostasis card below the organ grid, read from the page's `activity.json`.
+- [pyautolabs.github.io #40](https://github.com/PyAutoLabs/pyautolabs.github.io/pull/40): a Physiology navigation row in the Cockpit, at `#homeostasis`.
+
+Homeostasis is not an organ: it has no status dot and is in no count or badge. Run with `--auto`; the independent review was CLEAN. `pyautolabs.github.io` runs no checks on pull requests and Heart does not poll it, so the human approved that PR and its merge on local results.
+
+Accepted cost: the Cockpit row takes 50 px of height on every screen.
+
+## Original prompt
+
 # Put Homeostasis below the organs
 
 Type: feature

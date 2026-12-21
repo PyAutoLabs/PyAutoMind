@@ -1,3 +1,15 @@
+# Publish the Homeostasis dashboard and shift archive
+
+Merged [PyAutoBrain #894](https://github.com/PyAutoLabs/PyAutoBrain/pull/894) at 8a89cf5d on 2026-12-21, closing [#892](https://github.com/PyAutoLabs/PyAutoBrain/issues/892).
+
+The page is live at https://pyautolabs.github.io/PyAutoBrain/homeostasis/. It shows what needs a decision, what the last maintenance shift did, what keeps waiting and every past shift. `homeostasis/activity.json` (version 1) feeds other boards. The address is set in Brain's `config/policy.yaml` (`board: homeostasis_page:`). "Nothing needs you" appears only when every recent result is known.
+
+Run with `--auto`. The full suite passed (4,349 tests, 2 skipped). An independent review found three must-fix faults, all fixed and rechecked. CI then failed on the tenant firewall because a tagline named the organisation; the firewall had not been run locally. One word fixed it.
+
+Left open: the page rebuilds on a schedule, not when a shift closes. Changing that touches the shift watcher's permissions and needs a human decision.
+
+## Original prompt
+
 # Publish latest activity and digest archive
 
 Type: feature

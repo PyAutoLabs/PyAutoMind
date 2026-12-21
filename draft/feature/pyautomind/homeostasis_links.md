@@ -19,4 +19,4 @@ Preserve existing review gates, attribution boundaries and historical compatibil
 
 ## Found 2026-12-21, before starting
 
-The Mind dashboard is rendered in PyAutoBrain: `agents/conductors/intake/_intake.py`, with its Shift block in `agents/conductors/batch/_status.py`. The change belongs there, so it needs PyAutoBrain's claim. Start after PyAutoBrain#893 and PyAutoBrain#894 merge. Read the page address from `config/policy.yaml` (`board: homeostasis_page:`) by regex, as `_board_links` does, because the refresh workflow installs no yaml. Show no link when the key is absent.
+The Mind dashboard is rendered in PyAutoBrain: `agents/conductors/intake/_intake.py`, with its Shift block in `agents/conductors/batch/_status.py`. The change belongs there, so it needs PyAutoBrain's claim. PyAutoBrain#894 merged 2026-12-21; start once PyAutoBrain#893 has merged. Read the page address from `config/policy.yaml` (`board: homeostasis_page:`) by regex, as `_board_links` does, because the refresh workflow installs no yaml. Show no link when the key is absent.
