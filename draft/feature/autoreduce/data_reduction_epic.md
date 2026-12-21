@@ -446,7 +446,7 @@ and is the last phase: it closes the epic.
   through the Clone Agent's `lightweight-seed`, general `ar_` skills and a
   literature wiki, instrument skills gated by `requires_maturity:` in
   `project_discovery.py`, registration in Mind, Broca and Cortex. Prompt
-  `draft/feature/pyautobrain/data_reduction_p8_autoreduce_assistant.md`.
+  `active/data_reduction_p8_autoreduce_assistant.md`.
   Needs phases 2, 7 and ruling D1. Witness: discovery publishes exactly the
   general skills plus the passed-row instrument skills, a fixture flip
   publishes or hides the matching skill, and the assistant answers "should I
@@ -748,3 +748,4 @@ project. Both wait on the human.
 - 2026-12-18: PHASE 7 SLICE 4 DONE (autolens_workspace#755, #756; autoreduce_workspace#36, #37; PyAutoReduce#154): lensing scripts on J1430, record `complete/2026/12/hst-lensing-scripts.md`. PHASE 7 DONE.
 - 2026-12-21: PHASE 3 STARTED (PyAutoBrain#891): the research ladder. The human approved sharing PyAutoBrain with homeostasis-digest. Next after it: phase 8.
 - 2026-12-21: PHASE 3 SHIPPED to PRs (PyAutoCortex#117, then PyAutoBrain#893), awaiting /prm. Both projects' handoff files have a Routed to column; the dry run shows 23 and 13 findings, none unrouted.
+- 2026-12-21: PHASE 8 STARTED (PyAutoBrain#895). The human ruled: PyAutoLabs/autoreduce_assistant, created now, private until 9b, lightweight-seed; Broca registration waits for 9b.

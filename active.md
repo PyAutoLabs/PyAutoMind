@@ -193,6 +193,17 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
+## autoreduce-assistant
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/895
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/data_reduction_p8_autoreduce_assistant.md
+- worktree: ~/Code/PyAutoLabs-wt/autoreduce-assistant
+- tier: human-required — merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/autoreduce-assistant
+
 ## reduction-research-ladder
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/891
 - issued: 2026-12-21
@@ -203,6 +214,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/reduction-research-ladder
 - tier: supervised — merge mode: human /prm
 - conflict-override: homeostasis-activity — PyAutoBrain shared, human-approved in chat 2026-12-21 (board and digest-link files only)
+- coordination: same session as autoreduce-assistant; no files in common
 - repos:
   - PyAutoCortex: feature/reduction-research-ladder
   - PyAutoBrain: feature/reduction-research-ladder
