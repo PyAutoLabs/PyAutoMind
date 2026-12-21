@@ -1,3 +1,15 @@
+## coolest-pixel-grid-export
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/950
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/951 (merged af2a5cfac5)
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/157 (merged b36e8efb7b)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/759 (merged 6a02ccc3ab)
+- approved: shift brief 2026-12-21-pm (decision-taken); merged by human /prm ("Merge all green") 2026-12-21
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch; freeze clear at merge
+- summary: COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries the full model as COOLEST pixel grids (euclid pipeline), and a COOLEST guide section on pixel-grid exports (autolens_workspace). Review FINDINGS fixed then CLEAN; witness held; CI GREEN (euclid smoke leg skipped by its workflow).
+
+## Original prompt
+
 # COOLEST: export MGE lens light and pixelized sources as pixel grids
 
 Type: feature

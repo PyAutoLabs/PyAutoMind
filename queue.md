@@ -130,11 +130,6 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 - note: Epic sliced 2026-12-18 into 3 slices; queued by the human in chat
 
-## 12. Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…
-- kind: prompt
-- ref: draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 13. Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
 - kind: prompt
 - ref: draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md
@@ -145,24 +140,9 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 15. Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…
-- kind: prompt
-- ref: draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 17. imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
 - kind: prompt
 - ref: draft/bug/autolens_workspace/start_here_multistart_compile_time.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
-## 18. Which other searches need prior-support handling — coverage audit after Prodigy
-- kind: prompt
-- ref: draft/feature/autofit/prior_exit_sampler_coverage.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
-## 19. COOLEST: export MGE lens light and pixelized sources as pixel grids
-- kind: prompt
-- ref: draft/feature/autolens/coolest_pixel_grid_export.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
 ## 20. Delaunay-family JAX modules never hit the persistent compilation cache
@@ -175,15 +155,30 @@ phase is `local-dev` by construction.
 - ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 23. Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)
-- kind: prompt
-- ref: draft/refactor/autoarray/sparse_operator_int32_indexes.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)
+- shipped-as: complete/2026/12/sparse-operator-int32-indexes.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
+
+### Which other searches need prior-support handling — coverage audit after Prodigy
+- shipped-as: complete/2026/12/prior-exit-sampler-coverage.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
+
+### Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…
+- shipped-as: complete/2026/12/mapping-overlay-follow-ups.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
+
+### COOLEST: export MGE lens light and pixelized sources as pixel grids
+- shipped-as: complete/2026/12/coolest-pixel-grid-export.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
+
+### Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…
+- shipped-as: complete/2026/12/combined-effective-einstein-radius.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### O'Riordan M_max to virial mass: a factor 15 to 40 mismatch…
 - shipped-as: complete/2026/12/o-riordan-m-max-to-virial-mass.md (2026-12-21)

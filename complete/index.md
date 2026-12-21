@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2806 records across 12 buckets.
+2813 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -132,6 +132,7 @@ markers; everything below GENERATED is rebuilt.
 - [adaptation-verdict-proposal](2026/12/adaptation-verdict-proposal.md)
 - [adaptation-verdict-review-fixes](2026/12/adaptation-verdict-review-fixes.md)
 - [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
+- [ai-options-autolens-leg](2026/12/ai-options-autolens-leg.md) — autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifi…
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
@@ -170,6 +171,8 @@ markers; everything below GENERATED is rebuilt.
 - [codex-shift-crash-reporting](2026/12/codex-shift-crash-reporting.md)
 - [colab-latest-release-branch](2026/12/colab-latest-release-branch.md)
 - [colab-url-check-advice](2026/12/colab-url-check-advice.md)
+- [combined-effective-einstein-radius](2026/12/combined-effective-einstein-radius.md) — Combined-profile effective Einstein radius (radius where mean convergence = 1) in PyAutoGalaxy, Tracer.einstei…
+- [coolest-pixel-grid-export](2026/12/coolest-pixel-grid-export.md) — COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries…
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
 - [cse-loop-jax-compile](2026/12/cse-loop-jax-compile.md) — the sum over the 50 CSEs of a `Sersic`, `SersicCore` or `SersicGradient` mass was a Python loop, so JAX compil…
 - [cti-smoke-fpa-database-load-once](2026/12/cti-smoke-fpa-database-load-once.md)
@@ -262,6 +265,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint-ci-pyautoheart-workspace-smoke](2026/12/maint-ci-pyautoheart-workspace-smoke.md)
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
+- [maint-no-run-ep-exact](2026/12/maint-no-run-ep-exact.md) — graphical/ep_exact.py passes and comes off the no_run list. CI GREEN.
 - [maint-script-autofit-test-graphical-ep-laplace](2026/12/maint-script-autofit-test-graphical-ep-laplace.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
 - [maint-shift-heart-ack-ruling](2026/12/maint-shift-heart-ack-ruling.md) — Built as item 4 of maint-shift-rough-edges (commit b50f5b6). For a brief with a `maintenance:` block, `brief -…
@@ -276,6 +280,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea](2026/12/maint_escapes_autogalaxy_workspace_scripts_interferometer_features_6237a1ea.md)
 - [maintenance-cap-report](2026/12/maintenance-cap-report.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
+- [mapping-overlay-follow-ups](2026/12/mapping-overlay-follow-ups.md) — Mapping overlay follow-ups: empty mappings raise, one label per piece, regions zoom (PyAutoArray); regions=/in…
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
@@ -329,6 +334,7 @@ markers; everything below GENERATED is rebuilt.
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
+- [prior-exit-sampler-coverage](2026/12/prior-exit-sampler-coverage.md) — Prior-exit coverage audit across every search (test-only): 36 new tests pass plus 263 neighbours; targeted smo…
 - [prior-vectorized-ep-cavity](2026/12/prior-vectorized-ep-cavity.md)
 - [profile-identity-py314-union-repr](2026/12/profile-identity-py314-union-repr.md) — `test_profile_identity.py` recorded `str(inspect.signature(cls))`; Python 3.14 prints `Union[A, B]` as `A | B`…
 - [profile-prior-constant-cosmology](2026/12/profile-prior-constant-cosmology.md)
@@ -388,6 +394,7 @@ markers; everything below GENERATED is rebuilt.
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
+- [smoke-env-output-locks](2026/12/smoke-env-output-locks.md) — Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe c…
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)

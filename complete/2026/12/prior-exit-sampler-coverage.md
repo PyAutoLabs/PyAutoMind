@@ -1,3 +1,13 @@
+## prior-exit-sampler-coverage
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1888
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1889 (merged 595baaab2c)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all green") 2026-12-21
+- heart: Heart RED acknowledged at launch; freeze clear at merge
+- summary: Prior-exit coverage audit across every search (test-only): 36 new tests pass plus 263 neighbours; targeted smoke import check PASS; review CLEAN; CI GREEN.
+
+## Original prompt
+
 # Which other searches need prior-support handling — coverage audit after Prodigy
 
 Type: feature

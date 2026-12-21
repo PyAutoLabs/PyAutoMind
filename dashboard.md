@@ -8,10 +8,10 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 21 |
+| [Autopilot](#autopilot) | 16 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 31 |
-| [In flight](#in-flight) | 28 |
+| [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 9 |
 | [Backlog](#backlog) | 318 |
 | [Recent](#recent) | 50 |
@@ -204,7 +204,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_21 queued · 0 questions_
+_16 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -223,16 +223,11 @@ _21 queued · 0 questions_
 9. [Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay](draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md)
 10. [Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…](draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md)
 11. [Plot a north arrow on every data image (imaging, interferometer, point source)](draft/feature/autoarray/plot_a_north_arrow_on_every_data.md)
-12. [Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…](draft/feature/autogalaxy/add_a_combined_profile_effective_einstein_radius.md)
-13. [Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh](draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md)
-14. [Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens](draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md)
-15. [Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…](draft/bug/autoarray/mapping_overlay_follow_ups_forward_regions_throu.md)
-16. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
-17. [Which other searches need prior-support handling — coverage audit after Prodigy](draft/feature/autofit/prior_exit_sampler_coverage.md)
-18. [COOLEST: export MGE lens light and pixelized sources as pixel grids](draft/feature/autolens/coolest_pixel_grid_export.md)
-19. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
-20. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
-21. [Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)](draft/refactor/autoarray/sparse_operator_int32_indexes.md)
+12. [Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh](draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md)
+13. [Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens](draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md)
+14. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
+15. [Delaunay-family JAX modules never hit the persistent compilation cache](draft/research/autoarray/delaunay_callback_persistent_cache_miss.md)
+16. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
 
 **Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
@@ -1958,34 +1953,10 @@ Use the start-dev skill. active/adaptive_rectangular_meshes_repeat_the_adapt_ima
 
 </details>
 
-<details><summary>📋 <a href="active/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895">issue #895</a> — issued 2026-12-21 — library-shipped, awaiting-merge (decision-taken: human /prm; merge order Galaxy → Lens → workspace) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896">PyAutoGalaxy#896</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/949">PyAutoLens#949</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/758">autolens_workspace#758</a></summary>
-
-```
-Use the start-dev skill. active/add_a_combined_profile_effective_einstein_radius.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of <code>--use_cpu</code> when the project…</a> — <a href="https://github.com/PyAutoLabs/euclid_detailed/issues/1">issue #1</a> — issued 2026-12-06 — awaiting-input</summary>
 
 ```
 Use the start-dev skill. active/adopt_setup_flag_when_revived.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/213">issue #213</a> — issued 2026-12-21 — pr-open (decision-taken: human /prm; merge PyAutoBrain#884 first) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/884">PyAutoBrain#884</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/214">autolens_assistant#214</a></summary>
-
-```
-Use the start-dev skill. active/ai_options_page_autolens_leg.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/coolest_pixel_grid_export.md">COOLEST: export MGE lens light and pixelized sources as pixel grids</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/950">issue #950</a> — issued 2026-09-16 — awaiting-merge (PR open; decision-taken — needs /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/951">PyAutoLens#951</a>, <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/157">euclid_strong_lens_modeling_pipeline#157</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/759">autolens_workspace#759</a></summary>
-
-```
-Use the start-dev skill. active/coolest_pixel_grid_export.md
 ```
 
 </details>
@@ -2086,26 +2057,10 @@ Use the start-dev skill. active/jax_profiling_pixelization_pins_after_756.md
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/133">issue #133</a> — issued 2026-12-21 — pr-open — awaiting /prm (judge) — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/134">autofit_workspace_test#134</a></summary>
-
-```
-Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
 Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/mapping_overlay_follow_ups_forward_regions_throu.md">Mapping overlay follow-ups: forward regions= through the autogalaxy plot wrappers, fix degenerate…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/762">issue #762</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/763">PyAutoArray#763</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898">PyAutoGalaxy#898</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/762">autolens_workspace#762</a> — ⏳ pending release: PyAutoArray — ⏳ pending release: PyAutoGalaxy</summary>
-
-```
-Use the start-dev skill. active/mapping_overlay_follow_ups_forward_regions_throu.md
 ```
 
 </details>
@@ -2130,30 +2085,6 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 ```
 Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/prior_exit_sampler_coverage.md">Which other searches need prior-support handling — coverage audit after Prodigy</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1888">issue #1888</a> — issued 2026-12-21 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1889">PyAutoFit#1889</a></summary>
-
-```
-Use the start-dev skill. active/prior_exit_sampler_coverage.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/409">issue #409</a> — issued 2026-12-21 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/410">PyAutoHeart#410</a></summary>
-
-```
-Use the start-dev skill. active/smoke_env_rebuild_and_output_wipe_under_running_run.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/sparse_operator_int32_indexes.md">Sparse CPU operator: shrink the 172 MB per-dataset payload…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/760">issue #760</a> — issued 2026-12-21 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/761">PyAutoArray#761</a></summary>
-
-```
-Use the start-dev skill. active/sparse_operator_int32_indexes.md
 ```
 
 </details>
@@ -3803,32 +3734,20 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
-| 2026-12-21 | issued | <a href="active/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
-| 2026-12-21 | issued | <a href="active/prior_exit_sampler_coverage.md">Which other searches need prior-support handling — coverage audit…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
-| 2026-12-21 | issued | <a href="active/sparse_operator_int32_indexes.md">Sparse CPU operator: shrink the 172 MB per-dataset payload…</a> |
 | 2026-12-21 | issued | <a href="active/hpc_keep_temp_off_home_phase_b.md">Phase B: send HPC temp files to the shared disk (TMPDIR)…</a> |
+| 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
+| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
+| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
-| 2026-12-21 | issued | <a href="active/mapping_overlay_follow_ups_forward_regions_throu.md">Mapping overlay follow-ups: forward regions= through the autogalaxy…</a> |
-| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
-| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
-| 2026-12-21 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
-| 2026-12-21 | issued | <a href="active/smoke_env_rebuild_and_output_wipe_under_running_run.md">Heart: a smoke run can replace the environment, or wipe the output…</a> |
 | 2026-12-21 | issued | <a href="active/fix_subhalo_detect_example_false_detections.md">Fix subhalo detect example false detections…</a> |
 | 2026-12-21 | issued | <a href="active/delaunay_callback_persistent_cache_miss.md">Delaunay-family JAX modules never hit the persistent compilation cache</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
-| 2026-12-21 | issued | <a href="active/add_a_combined_profile_effective_einstein_radius.md">Add a combined-profile "effective Einstein radius" defined by the…</a> |
-
-<details><summary>… 10 more (30 left)</summary>
-
-| Date | Event | Task |
-|------|-------|------|
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
@@ -3836,14 +3755,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md">Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
-| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
-| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 
-<details><summary>… 10 more (20 left)</summary>
+<details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
+| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
+| 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-13 | filed | <a href="draft/feature/autolens/cluster_usability_certified_solve_flags.md">---</a> |
@@ -3851,14 +3770,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | filed | <a href="draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
-| 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 
-<details><summary>… 10 more (10 left)</summary>
+<details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
+| 2026-12-10 | issued | <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
@@ -3866,9 +3785,21 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-04 | issued | <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard…</a> |
 | 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
+
+<details><summary>… 10 more (10 left)</summary>
+
+| Date | Event | Task |
+|------|-------|------|
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
+| 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
+| 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
+| 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
+| 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
+| 2026-11-26 | filed | <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its…</a> |
+| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 
 </details>
 
@@ -4009,11 +3940,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
-- [PyAutoArray#763](https://github.com/PyAutoLabs/PyAutoArray/pull/763) — `active/mapping_overlay_follow_ups_forward_regions_throu.md`
+- [PyAutoArray#763](https://github.com/PyAutoLabs/PyAutoArray/pull/763) — `complete/2026/12/mapping-overlay-follow-ups.md`
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#898](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898) — `active/mapping_overlay_follow_ups_forward_regions_throu.md`
+- [PyAutoGalaxy#898](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898) — `complete/2026/12/mapping-overlay-follow-ups.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

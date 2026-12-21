@@ -1,3 +1,13 @@
+## ai-options-autolens-leg
+- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/213
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/884 (merged 9c7e4ed82f)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/214 (merged e078f27c97)
+- approved: shift brief 2026-12-21-pm (decision-taken); merged by human /prm ("Merge all green") 2026-12-21
+- summary: autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifies AI_OPTIONS.md as shared generic. Tests: assistant 100 pass 1 xfail, Brain clone 48 pass; review CLEAN; CI GREEN.
+
+## Original prompt
+
 # autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)
 
 Type: docs

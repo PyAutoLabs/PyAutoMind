@@ -1,3 +1,15 @@
+## combined-effective-einstein-radius
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896 (merged 3cb01f40e4)
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/949 (merged 84c038a4b3)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/758 (merged c49093a0a0)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all green") 2026-12-21
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch; freeze clear at merge
+- summary: Combined-profile effective Einstein radius (radius where mean convergence = 1) in PyAutoGalaxy, Tracer.einstein_radius_via_mean_convergence_from in PyAutoLens, and the lens_calc guide section in autolens_workspace. Gates: tests 178 (Galaxy) + 1521 (Lens) passed; smoke targeted 86 pass, 17 pre-existing fails; review CLEAN; CI GREEN on all three PRs.
+
+## Original prompt
+
 # Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion…
 
 Type: feature

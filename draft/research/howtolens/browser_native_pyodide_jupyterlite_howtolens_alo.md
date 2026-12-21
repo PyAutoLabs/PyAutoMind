@@ -46,3 +46,4 @@ Source: https://pyodide.org/en/latest/usage/packages-in-pyodide.html
 
 ## Answers from the human
 - Q71 (2026-12-21, ruling claimed, shift 2026-12-21-pm): a: wait for combined-effective-einstein-radius to ship
+- combined-effective-einstein-radius shipped 2026-12-21 (`complete/2026/12/combined-effective-einstein-radius.md`; PyAutoGalaxy#896, PyAutoLens#949, autolens_workspace#758): the Q71 wait is over.

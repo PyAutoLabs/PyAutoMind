@@ -174,24 +174,6 @@
   - autolens_profiling: feature/hpc-keep-temp-off-home-phase-b
   - euclid_strong_lens_modeling_pipeline: feature/hpc-keep-temp-off-home-phase-b
 
-## combined-effective-einstein-radius
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (1c0f54d4-b5d9-416b-8a49-c8ffa7a21b2d)
-- status: library-shipped, awaiting-merge (decision-taken: human /prm; merge order Galaxy → Lens → workspace)
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/949
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/758
-- worktree: ~/Code/PyAutoLabs-wt/combined-effective-einstein-radius
-- prompt: active/add_a_combined_profile_effective_einstein_radius.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
-- heart-ack:
-  - [red] release validation FAILED (stage integrate)
-- repos:
-  - PyAutoGalaxy: feature/combined-effective-einstein-radius
-  - PyAutoLens: feature/combined-effective-einstein-radius
-  - autolens_workspace: feature/combined-effective-einstein-radius
-
 ## adaptive-mesh-degenerate-pixel-pair
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
 - issued: 2026-12-21
@@ -203,20 +185,6 @@
 - next: (a) retire; (b, recommended) re-scope to central-spike research (core coarsening / AdaptSplit floor / mass-model arms, RAL); (c) pair fix anyway; (d) clip adapt-image saturation
 - tier: supervised — merge mode: human /prm
 
-## maint-no-run-ep-exact
-- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/133
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (c5f30936-b2f9-463c-805f-f642700590b0)
-- status: pr-open — awaiting /prm (judge)
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/134
-- worktree: /home/jammy/Code/PyAutoLabs-wt/maint-no-run-ep-exact
-- repos:
-  - autofit_workspace_test: feature/maint-no-run-ep-exact
-- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_exact_py.md
-- heart-ack:
-  - [red] release validation FAILED (stage integrate)
-- tier: judge — merge mode: human /prm
-
 ## start-here-multistart-compile-time
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
 - issued: 2026-12-21
@@ -227,17 +195,6 @@
 - note: no repo claim, branch or worktree. Does not reproduce: last 10 Release Integrate runs (12-13..12-21) PASS start_here.py in 64-106 s (witness cap 900 s); local release-profile run compiles the 48-wide vmapped JAX objective in ~50 s (JAX · CPU · fp64), 2:44 wall. Premise check ok (autolens_workspace@00353853, PyAutoFit@6bbd287f).
 - next: (a) retire; (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override; (c) b plus explicit batch_size in start_here.py
 - tier: glance — merge mode: human /prm
-
-## smoke-env-output-locks
-- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/409
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (c847dd52-9c8d-4799-81dc-733a7697db0f)
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/410
-- prompt: active/smoke_env_rebuild_and_output_wipe_under_running_run.md
-- worktree: ~/Code/PyAutoLabs-wt/smoke-env-output-locks
-- repos:
-  - PyAutoHeart: feature/smoke-env-output-locks
 
 ## jax-profiling-pixelization-pins
 - issue: https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150
@@ -253,20 +210,6 @@
 - repos:
   - autolens_workspace_developer: feature/jax-profiling-pixelization-pins
 
-## ai-options-autolens-leg
-- issue: https://github.com/PyAutoLabs/autolens_assistant/issues/213
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (3e07cc66-59fc-413d-8ccd-efdc621f2643)
-- status: pr-open (decision-taken: human /prm; merge PyAutoBrain#884 first)
-- worktree: ~/Code/PyAutoLabs-wt/ai-options-autolens-leg
-- prompt: active/ai_options_page_autolens_leg.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised); decision-taken label blocks the unattended merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/884
-- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/214
-- repos:
-  - PyAutoBrain: feature/ai-options-autolens-leg
-  - autolens_assistant: feature/ai-options-autolens-leg
-
 ## delaunay-callback-cache-miss
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/564
 - issued: 2026-12-21
@@ -281,34 +224,6 @@
 - repos:
   - autolens_profiling: feature/delaunay-callback-cache-miss
 
-## prior-exit-sampler-coverage
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1888
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (fb3dac61-8dab-44bf-b548-27026bec8162)
-- status: library-dev
-- worktree: ~/Code/PyAutoLabs-wt/prior-exit-sampler-coverage
-- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1889
-- prompt: active/prior_exit_sampler_coverage.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
-- repos:
-  - PyAutoFit: feature/prior-exit-sampler-coverage
-
-## coolest-pixel-grid-export
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/950
-- prompt: active/coolest_pixel_grid_export.md
-- session: shift worker 2026-12-21-pm (bbcf1c22-93b0-44cb-83ec-400c7ca0d963)
-- status: awaiting-merge (PR open; decision-taken — needs /prm)
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/951
-- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/157
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/759
-- worktree: ~/Code/PyAutoLabs-wt/coolest-pixel-grid-export
-- heart-ack:
-  - [red] release validation FAILED (stage integrate)
-- repos:
-  - PyAutoLens: feature/coolest-pixel-grid-export
-  - euclid_strong_lens_modeling_pipeline: feature/coolest-pixel-grid-export
-  - autolens_workspace: feature/coolest-pixel-grid-export
-
 ## fix-subhalo-detect-false-detections
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/760
 - issued: 2026-12-21
@@ -319,18 +234,6 @@
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/761
 - repos:
   - autolens_workspace: feature/fix-subhalo-detect-false-detections
-## sparse-operator-int32-indexes
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/760
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (56c6a72f-8d68-4fd8-bcc4-a9b280a5bbcf)
-- status: library-shipped
-- worktree: ~/Code/PyAutoLabs-wt/sparse-operator-int32-indexes
-- prompt: active/sparse_operator_int32_indexes.md
-- tier: supervised — merge mode: auto-merge on green after a merge slot
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/761
-- repos:
-  - PyAutoArray: feature/sparse-operator-int32-indexes
-
 ## positions-source-jacobian-default-rerun-note
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
@@ -345,21 +248,3 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
-## mapping-overlay-follow-ups
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/762
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (056aef79-d89d-430b-a77a-7ca9f1cce79c)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/763
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/762
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/763
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898
-- next: close-out merges PyAutoArray#763 and PyAutoGalaxy#898 before autolens_workspace#762 (the workspace needs the regions= pass-through)
-- worktree: ~/Code/PyAutoLabs-wt/mapping-overlay-follow-ups
-- prompt: active/mapping_overlay_follow_ups_forward_regions_throu.md
-- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
-- repos:
-  - PyAutoArray: feature/mapping-overlay-follow-ups
-  - PyAutoGalaxy: feature/mapping-overlay-follow-ups
-  - autolens_workspace: feature/mapping-overlay-follow-ups

@@ -1,3 +1,12 @@
+## smoke-env-output-locks
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/409
+- completed: 2026-12-21
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/410 (merged a676980c95)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all green") 2026-12-21
+- summary: Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe cannot happen under a running smoke run. CI GREEN.
+
+## Original prompt
+
 # Heart: a smoke run can replace the environment, or wipe the output, that another run is using
 
 Type: bug

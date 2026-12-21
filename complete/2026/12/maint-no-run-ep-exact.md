@@ -1,3 +1,12 @@
+## maint-no-run-ep-exact
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/133
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/134 (merged 262dbdff67)
+- approved: shift brief 2026-12-21-pm (tier judge); merged by human /prm ("Merge all green") 2026-12-21
+- summary: graphical/ep_exact.py passes and comes off the no_run list. CI GREEN.
+
+## Original prompt
+
 # Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py. Pass
 
 Type: maintenance
