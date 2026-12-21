@@ -474,7 +474,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P4 complete [Put Homeostasis below the organs](../../../complete/2026/12/homeostasis-navigation.md) — Test standalone and embedded Scientist, narrow screens, keyboard, refresh, offline and unknown routes in renderer tests and tests/cockpit-state.cjs.
 
-- P5 [Link maintenance evidence from Mind](../pyautomind/homeostasis_links.md) — Rendered link resolves to the published page. No new task list or manual state.
+- P5 [Link maintenance evidence from Mind](../../../active/homeostasis_links.md) — Rendered link resolves to the published page. No new task list or manual state.
 
 - P6 [Persist comparable maintenance observations](homeostasis_history.md) — Replay same-day and older data, corrupt input and failed fetch. No shrinking history, invented zeros or comparisons across coverage breaks. Rebuild results from cited observations.
 

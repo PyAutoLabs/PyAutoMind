@@ -201,5 +201,17 @@
 - prompt: active/data_reduction_p8_autoreduce_assistant.md
 - worktree: ~/Code/PyAutoLabs-wt/autoreduce-assistant
 - tier: human-required — merge mode: human /prm
+- conflict-override: homeostasis-links — PyAutoBrain shared, human-approved in chat 2026-12-21 (Mind dashboard Shift block files only)
 - repos:
   - PyAutoBrain: feature/autoreduce-assistant
+
+## homeostasis-links
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/896
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_links.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-links
+- tier: supervised — launched --auto by the human 2026-12-21; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/homeostasis-links
