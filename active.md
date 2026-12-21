@@ -262,3 +262,16 @@
 - repos:
   - PyAutoBrain: feature/ai-options-autolens-leg
   - autolens_assistant: feature/ai-options-autolens-leg
+
+## delaunay-callback-cache-miss
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/564
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (6ac4e6f3-f5f7-453f-abaa-3f46fd721d35)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/delaunay-callback-cache-miss
+- prompt: active/delaunay_callback_persistent_cache_miss.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- repos:
+  - autolens_profiling: feature/delaunay-callback-cache-miss
