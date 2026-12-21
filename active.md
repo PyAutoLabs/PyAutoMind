@@ -155,3 +155,18 @@
 - note: no repo claim, branch or worktree. Does not reproduce: a local_jax_cpu_fp32 bfgs row records device.x64 False (Nerves#223 fixed the override, and its tests pin it), and X64_WARNING's "JAX_ENABLE_X64=0 leaves it off" is now true. There are no fp32 rows to invalidate. The only open part is the witness clause "checked by a test".
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
+
+## hpc-keep-temp-off-home-phase-b
+- issue: https://github.com/PyAutoLabs/autofit_profiling/issues/44
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (16c1d4a2-87bd-4bbb-b6de-1b1ca11d45ab)
+- status: workspace-dev
+- worktree: ~/Code/PyAutoLabs-wt/hpc-keep-temp-off-home-phase-b
+- prompt: active/hpc_keep_temp_off_home_phase_b.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- repos:
+  - autofit_profiling: feature/hpc-keep-temp-off-home-phase-b
+  - autolens_profiling: feature/hpc-keep-temp-off-home-phase-b
+  - euclid_strong_lens_modeling_pipeline: feature/hpc-keep-temp-off-home-phase-b
