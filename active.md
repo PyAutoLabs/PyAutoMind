@@ -168,3 +168,16 @@
   - [yellow] workspace validation not passing (1 failed, cloud#50308230156: autofit_test scripts/graphical/ep_laplace.py)
 - repos:
   - PyAutoFit: feature/split-fitness-batch-size
+
+## release-check-mode
+- issue: https://github.com/PyAutoLabs/autofit_inference/issues/23
+- issued: 2026-12-21
+- session: claude-code desktop (WSL), Opus 5.5 main session (first live Adaptation campaign chat)
+- status: workspace-dev
+- prompt: active/release_check_mode.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/release-check-mode
+- tier: supervised — merge mode: human /prm
+- heart-override: Heart RED at start 2026-12-21 (release validation FAILED stage integrate, and others on the issue); human in chat 2026-12-21: "Proceed under override" (development only, AUTONOMY.md)
+- repos:
+  - autofit_inference: feature/release-check-mode
+- next: implement per the issue plan; unblocks Insight card gaussian-x3-release-drift / nss_blend_release_check (drafted, uncommitted in ~/Code/PyAutoLabs-wt/insight-release-drift-card)
