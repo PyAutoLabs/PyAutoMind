@@ -1785,7 +1785,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/908">issue #908</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_writer_known_cause_link_and_noise_grouping.md">Maintenance writer: link known causes to their draft, group noise by warning</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/908">issue #908</a> — issued 2026-12-21 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/910">PyAutoBrain#910</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_writer_known_cause_link_and_noise_grouping.md

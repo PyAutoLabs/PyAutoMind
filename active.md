@@ -197,7 +197,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/908
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/910
 - prompt: active/maintenance_writer_known_cause_link_and_noise_grouping.md
 - worktree: ~/Code/PyAutoLabs-wt/maintenance-causes
 - tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
