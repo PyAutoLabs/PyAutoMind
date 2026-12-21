@@ -31,19 +31,6 @@
   - autolens_workspace
   - .github
 
-## hpc-keep-off-home-phase-b
-- status: blocked — repos claimed by other tasks
-- filed: 2026-11-12
-- prompt: draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md
-- follows: complete/2026/11/hpc-keep-off-home.md (phase A, PyAutoFit#1767 closed)
-- summary: add the fill-if-unset TMPDIR line (same text as phase A) beside the PYAUTO_HPC_CACHE block in each repo's activate.sh
-- blocked-by: autofit_profiling (nautilus-spawn-training-pool), autolens_profiling (gradient-correctness-sweep), euclid_strong_lens_modeling_pipeline (sky-orientation-p2)
-- affected-repos:
-  - autofit_profiling
-  - autolens_assistant
-  - autolens_profiling
-  - euclid_strong_lens_modeling_pipeline
-
 ## isothermal-ell-sph-oversampling-at-the-cusp
 - status: planned — NOT yet a prompt file; file one via `/intake` before starting
 - found: 2026-08-09, while pinning B10 of the @rhayes777 audit (`complete/2026/08/autogalaxy-profile-validation-guards.md`)
@@ -115,7 +102,7 @@
   - autolens_workspace_test
 
 ## point-plots-yaml-keys-assistant
-- status: unblocked 2026-10-23 — cosmos-web-ring-notebook merged (autolens_assistant#161, `complete/2026/10/cosmos-web-ring-notebook.md`); autolens_assistant free (sibling waiting on the same repo: `draft/docs/autolens_assistant/ai_options_page_autolens_leg.md`)
+- status: unblocked 2026-10-23 — cosmos-web-ring-notebook merged (autolens_assistant#161, `complete/2026/10/cosmos-web-ring-notebook.md`); autolens_assistant free (sibling `ai_options_page_autolens_leg` shipped 2026-12-21: `complete/2026/12/ai-options-autolens-leg.md`)
 - filed: 2026-10-22
 - parent-issue: https://github.com/PyAutoLabs/HowToLens/issues/98 (closed after the HowToLens half; not this task’s tracking issue)
 - prompt: draft/docs/autolens_assistant/point_plots_yaml_keys.md

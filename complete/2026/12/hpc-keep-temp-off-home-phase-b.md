@@ -1,3 +1,15 @@
+## hpc-keep-temp-off-home-phase-b
+- issue: https://github.com/PyAutoLabs/autofit_profiling/issues/44
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autofit_profiling/pull/45 (merged a6b2159925)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/563 (merged 6bbdc68, shift close-out)
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/156 (merged b4109fdc2e)
+- approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all green", "Fix and merge #45": PR #45 body fixed to close #44 before merge) 2026-12-21
+- heart: Heart RED (release validation FAILED, stage integrate) acknowledged at launch
+- summary: Phase B of hpc-keep-off-home: the fill-if-unset TMPDIR line (same text as phase A, complete/2026/11/hpc-keep-off-home.md) beside the PYAUTO_HPC_CACHE block in activate.sh of autofit_profiling, autolens_profiling and euclid_strong_lens_modeling_pipeline. Tests 33 passed; targeted smoke PASS; review CLEAN; witness pass 3 repos x 4 TMPDIR cases; CI GREEN. The fourth repo, autolens_assistant, already carried the block on main (fd2c177), so the full phase-B scope is covered.
+
+## Original prompt
+
 # Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
 
 Type: maintenance

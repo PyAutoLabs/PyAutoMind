@@ -130,11 +130,6 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 - note: Epic sliced 2026-12-18 into 3 slices; queued by the human in chat
 
-## 13. Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
-- kind: prompt
-- ref: draft/maintenance/workspaces/hpc_keep_temp_off_home_phase_b.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 14. Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens
 - kind: prompt
 - ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
@@ -159,6 +154,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Phase B: send HPC temp files to the shared disk (TMPDIR) in the four remaining activate.sh
+- shipped-as: complete/2026/12/hpc-keep-temp-off-home-phase-b.md (2026-12-21)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### Sparse CPU operator: shrink the 172 MB per-dataset payload (int32 indexes, compressible precision operator)
 - shipped-as: complete/2026/12/sparse-operator-int32-indexes.md (2026-12-21)

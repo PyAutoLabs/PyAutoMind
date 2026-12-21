@@ -156,24 +156,6 @@
 - next: (a) retire the draft; (b, recommended) one PyAutoFit PR adding a subprocess test pinning the env behaviour X64_WARNING describes; (c) b plus an autofit_inference README note
 - tier: supervised — merge mode: human /prm
 
-## hpc-keep-temp-off-home-phase-b
-- issue: https://github.com/PyAutoLabs/autofit_profiling/issues/44
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (16c1d4a2-87bd-4bbb-b6de-1b1ca11d45ab)
-- status: pr-open — awaiting close-out (witness, CI, merge)
-- workspace-pr: https://github.com/PyAutoLabs/autofit_profiling/pull/45
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/563 — merged 2026-12-21 (6bbdc68, shift close-out)
-- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/156
-- worktree: ~/Code/PyAutoLabs-wt/hpc-keep-temp-off-home-phase-b
-- prompt: active/hpc_keep_temp_off_home_phase_b.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
-- heart-ack:
-  - [red] release validation FAILED (stage integrate)
-- repos:
-  - autofit_profiling: feature/hpc-keep-temp-off-home-phase-b
-  - autolens_profiling: feature/hpc-keep-temp-off-home-phase-b
-  - euclid_strong_lens_modeling_pipeline: feature/hpc-keep-temp-off-home-phase-b
-
 ## adaptive-mesh-degenerate-pixel-pair
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
 - issued: 2026-12-21
