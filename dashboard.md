@@ -1753,7 +1753,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_trends.md">Show demand, recovery and neglected causes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/906">issue #906</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_trends.md">Show demand, recovery and neglected causes</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/906">issue #906</a> — issued 2026-12-21 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/907">PyAutoBrain#907</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_trends.md
