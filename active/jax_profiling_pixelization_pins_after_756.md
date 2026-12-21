@@ -10,6 +10,7 @@ Priority: normal
 Status: draft
 Filed: 2026-12-21
 Consequence: judge
+Verified: 2026-12-21 b4ceb1c4 (autolens_workspace_developer)
 
 ## Finding
 
