@@ -215,7 +215,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/903
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge (human /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/905
 - prompt: active/homeostasis_recovery.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-recovery
 - tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
