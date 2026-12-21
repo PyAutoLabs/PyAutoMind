@@ -170,3 +170,18 @@
   - autofit_profiling: feature/hpc-keep-temp-off-home-phase-b
   - autolens_profiling: feature/hpc-keep-temp-off-home-phase-b
   - euclid_strong_lens_modeling_pipeline: feature/hpc-keep-temp-off-home-phase-b
+
+## combined-effective-einstein-radius
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (1c0f54d4-b5d9-416b-8a49-c8ffa7a21b2d)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/combined-effective-einstein-radius
+- prompt: active/add_a_combined_profile_effective_einstein_radius.md
+- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
+- heart-ack:
+  - [red] release validation FAILED (stage integrate)
+- repos:
+  - PyAutoGalaxy: feature/combined-effective-einstein-radius
+  - PyAutoLens: feature/combined-effective-einstein-radius
+  - autolens_workspace: feature/combined-effective-einstein-radius

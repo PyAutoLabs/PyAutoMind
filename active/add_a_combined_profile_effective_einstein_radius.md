@@ -13,6 +13,7 @@ Consequence: glance
 Witness: for a single IsothermalSph, Galaxy.einstein_radius_via_mean_convergence_from equals MassProfile.average_convergence_of_1_radius to 1e-6; for NFWSph + SersicSph it matches an independent scipy brentq on the summed enclosed mass.
 Review-minutes: 3
 Unattended: ready
+Issued: 2026-12-21
 Lane: any
 
 Add a combined-profile "effective Einstein radius" defined by the mean-convergence criterion, as used in papers: "We calculated the effective θE by numerically solving for the angular radius within which the radial convergence profile of our NFW + Sérsic profile integrates to [a mean convergence of 1]". The source text was truncated, so confirm the criterion: mean enclosed convergence = 1, i.e. M_enc(<θE) = π θE^2 in angular units.
