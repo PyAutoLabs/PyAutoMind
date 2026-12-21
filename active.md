@@ -227,6 +227,7 @@
 - note: no repo claim, branch or worktree. Does not reproduce: last 10 Release Integrate runs (12-13..12-21) PASS start_here.py in 64-106 s (witness cap 900 s); local release-profile run compiles the 48-wide vmapped JAX objective in ~50 s (JAX · CPU · fp64), 2:44 wall. Premise check ok (autolens_workspace@00353853, PyAutoFit@6bbd287f).
 - next: (a) retire; (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override; (c) b plus explicit batch_size in start_here.py
 - tier: glance — merge mode: human /prm
+
 ## smoke-env-output-locks
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/409
 - issued: 2026-12-21
@@ -290,6 +291,7 @@
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
 - repos:
   - PyAutoFit: feature/prior-exit-sampler-coverage
+
 ## coolest-pixel-grid-export
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/950
 - prompt: active/coolest_pixel_grid_export.md
@@ -305,16 +307,6 @@
   - PyAutoLens: feature/coolest-pixel-grid-export
   - euclid_strong_lens_modeling_pipeline: feature/coolest-pixel-grid-export
   - autolens_workspace: feature/coolest-pixel-grid-export
-## sparse-operator-int32-indexes
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/760
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (56c6a72f-8d68-4fd8-bcc4-a9b280a5bbcf)
-- status: library-dev
-- worktree: ~/Code/PyAutoLabs-wt/sparse-operator-int32-indexes
-- prompt: active/sparse_operator_int32_indexes.md
-- tier: supervised — merge mode: auto-merge on green after a merge slot
-- repos:
-  - PyAutoArray: feature/sparse-operator-int32-indexes
 
 ## fix-subhalo-detect-false-detections
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/760
@@ -325,3 +317,14 @@
 - worktree: ~/Code/PyAutoLabs-wt/fix-subhalo-detect-false-detections
 - repos:
   - autolens_workspace: feature/fix-subhalo-detect-false-detections
+## sparse-operator-int32-indexes
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/760
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (56c6a72f-8d68-4fd8-bcc4-a9b280a5bbcf)
+- status: library-shipped
+- worktree: ~/Code/PyAutoLabs-wt/sparse-operator-int32-indexes
+- prompt: active/sparse_operator_int32_indexes.md
+- tier: supervised — merge mode: auto-merge on green after a merge slot
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/761
+- repos:
+  - PyAutoArray: feature/sparse-operator-int32-indexes
