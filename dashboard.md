@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 22 |
 | [Start here](#start-here) | 21 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 13 |
+| [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 328 |
+| [Backlog](#backlog) | 327 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 0 |
 
@@ -223,7 +223,7 @@ _(last shift 2026-12-21-am — closed, nothing to review · [shift issue #650](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 22
+**Highest priority** (filed as `high`) — showing 12 of 21
 
 <details><summary>📋 <a href="draft/docs/autolens_assistant/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — autolens_assistant · small · supervised · high</summary>
 
@@ -253,14 +253,6 @@ Use the start-dev skill. draft/maintenance/workspaces/hpc_keep_temp_off_home_pha
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> — autoarray · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/workspace_sweep_red_50778088927.md
 ```
 
 </details>
@@ -317,6 +309,14 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md">Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes</a> — autolens_visualization · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md
 ```
 
 </details>
@@ -2022,6 +2022,14 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
+<details><summary>📋 <a href="active/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/398">issue #398</a> — issued 2026-12-21 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/workspace_sweep_red_50778088927.md
+```
+
+</details>
+
 ## Planned
 
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
@@ -2105,7 +2113,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
+Lanes: any 242 · local-dev 38 · ral 28 · wsl-data 24 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2569,7 +2577,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 47</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2583,14 +2591,6 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> — autoarray · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/workspace_sweep_red_50778088927.md
 ```
 
 </details>
@@ -3727,7 +3727,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/bug/autoarray/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> |
+| 2026-12-21 | issued | <a href="active/workspace_sweep_red_50778088927.md">Workspace sweep red on main: run 50778088927</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/maint_artifacts_pyautolens_autolens_point_solver_certified_data_ce.md">Maintenance: tracked file…</a> |
@@ -3826,7 +3826,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-132 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+131 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3871,7 +3871,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
 - `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 92 more_
+- _… and 91 more_
 
 </details>
 
