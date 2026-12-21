@@ -40,7 +40,7 @@ categories:
     role: "Narrative teaching tutorials."
   assistant:
     collapse: true
-    label: "autocti / autofit / autogalaxy / autolens / euclid _assistant"
+    label: "autocti / autofit / autogalaxy / autolens / autoreduce / euclid _assistant"
     role: "Science-assistant workspaces (see lensing pointer below)."
   pipeline: {}
   project: {}
@@ -364,6 +364,12 @@ repos:
     github: PyAutoLabs/autolens_assistant
     category: assistant
     codex_hooks: [pyauto-api-gate, end-at-deliverable]
+  autoreduce_assistant:
+    path: reduce/autoreduce_assistant
+    github: PyAutoLabs/autoreduce_assistant
+    category: assistant
+    codex_hooks: [pyauto-api-gate, end-at-deliverable]
+    # Private until its release phase (data-reduction 9b).
   euclid_assistant:
     path: lens/euclid_assistant
     github: Jammy2211/euclid_assistant

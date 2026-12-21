@@ -114,6 +114,7 @@ def test_live_manifest_opts_in_exactly_the_phase_two_repos():
     assert opted_in == {
         "PyAutoMind", "PyAutoBrain", "autofit_assistant",
         "autogalaxy_assistant", "autolens_assistant", "autocti_assistant",
+        "autoreduce_assistant",
     }
 
 
