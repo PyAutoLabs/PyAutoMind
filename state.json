@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 29 in flight",
-  "updated": "2026-12-21T18:29:21Z",
+  "headline": "RED \u2014 22 picks \u00b7 28 in flight",
+  "updated": "2026-12-21T19:00:45Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -36,12 +36,6 @@
       "text": "Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/autolens_inference/issues/73",
       "prompt": "Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md"
-    },
-    {
-      "severity": "red",
-      "text": "O'Riordan M_max to virial mass: a factor 15 to 40 mismatch\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/952",
-      "prompt": "Use the start-dev skill. active/o_riordan_m_max_to_virial_mass.md"
     },
     {
       "severity": "red",
@@ -127,6 +121,12 @@
       "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoEyes/workflows/Pages Dashboard \u2014 failure (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md",
       "prompt": "`draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint_ci_pyautoinsight_pages_dashboard.md `## Original prompt` matches this draft's title (0.94): \"Maintenance: [red] ci_status: PyAutoInsight/workflows/Pages Dashboard \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoeyes-pages-dashboard --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoeyes/maint_ci_pyautoeyes_pages_dashboard.md \u2014 2026-12-21 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
+    },
+    {
+      "severity": "yellow",
+      "text": "looks shipped \u2014 confirm: Maintenance: [red] ci_status: PyAutoHeart/workflows/Heart Health \u2014 failure (record-duplicates-draft)",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md",
+      "prompt": "`draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/maint-ci-pyautoheart-workspace-smoke.md `## Original prompt` matches this draft's body (0.88): \"Maintenance: [red] ci_status: PyAutoHeart/workflows/Workspace Smoke \u2014 failure\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-ci-pyautoheart-heart-health --date 2026-12-21 --from-file <record-body.md> --prompt draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/pyautoheart/maint_ci_pyautoheart_heart_health.md \u2014 2026-12-21 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
     }
   ]
 }
