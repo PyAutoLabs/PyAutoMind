@@ -196,8 +196,9 @@
 ## homeostasis-digest
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/889
 - issued: 2026-12-21
-- session: Codex desktop (WSL)
-- status: library-dev
+- session: Claude desktop (WSL), taken over from Codex 2026-12-21
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/890
 - prompt: active/homeostasis_digest.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-digest
 - tier: supervised — merge mode: human /prm
