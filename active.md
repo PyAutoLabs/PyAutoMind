@@ -346,8 +346,10 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (703e8d00-d321-498a-9f29-ebe5389812ae)
-- status: workspace-dev
+- status: pr-open
 - worktree: ~/Code/PyAutoLabs-wt/positions-source-jacobian-default-rerun-note
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/567
+- next: PR open, labelled decision-taken (no plain-lane rerun: jacobian/magnification fused per-call ratio 1.01 on laptop); human /prm
 - prompt: active/positions_source_jacobian_default_rerun_note.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
 - heart-ack:
