@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2833 records across 12 buckets.
+2834 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -247,6 +247,7 @@ markers; everything below GENERATED is rebuilt.
 - [homeostasis-activity](2026/12/homeostasis-activity.md)
 - [homeostasis-deltas](2026/12/homeostasis-deltas.md)
 - [homeostasis-digest](2026/12/homeostasis-digest.md)
+- [homeostasis-history](2026/12/homeostasis-history.md)
 - [homeostasis-links](2026/12/homeostasis-links.md)
 - [homeostasis-navigation](2026/12/homeostasis-navigation.md)
 - [hpc-keep-temp-off-home-phase-b](2026/12/hpc-keep-temp-off-home-phase-b.md) — Phase B of hpc-keep-off-home: the fill-if-unset TMPDIR line (same text as phase A, complete/2026/11/hpc-keep-o…
