@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 20 in flight",
-  "updated": "2026-12-21T19:47:29Z",
+  "updated": "2026-12-21T19:49:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Fix subhalo detect example false detections\u2026 \u2014 awaiting-merge (PR open; decision-taken \u2014 needs /prm)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/761",
       "prompt": "Use the start-dev skill. active/fix_subhalo_detect_example_false_detections.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Recover shift comparisons across clones \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/886",
+      "prompt": "Use the start-dev skill. active/homeostasis_deltas.md"
     },
     {
       "severity": "yellow",
@@ -121,12 +127,6 @@
       "text": "pick: Separate maintenance evidence in Auto",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_digest.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_digest.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Persist comparable maintenance observations",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_history.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_history.md"
     }
   ]
 }

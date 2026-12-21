@@ -1792,7 +1792,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_deltas.md">Recover shift comparisons across clones</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/885">issue #885</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_deltas.md">Recover shift comparisons across clones</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/885">issue #885</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/886">PyAutoBrain#886</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_deltas.md
