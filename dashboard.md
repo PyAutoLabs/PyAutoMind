@@ -2022,7 +2022,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/release_check_mode.md">autofit_inference: a release-check mode for wave-2 search cells</a> — <a href="https://github.com/PyAutoLabs/autofit_inference/issues/23">issue #23</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/release_check_mode.md">autofit_inference: a release-check mode for wave-2 search cells</a> — <a href="https://github.com/PyAutoLabs/autofit_inference/issues/23">issue #23</a> — issued 2026-12-21 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autofit_inference/pull/24">autofit_inference#24</a></summary>
 
 ```
 Use the start-dev skill. active/release_check_mode.md
