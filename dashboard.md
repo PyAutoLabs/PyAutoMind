@@ -1999,7 +1999,7 @@ Use the start-dev skill. active/ai_options_page_autolens_leg.md
 
 </details>
 
-<details><summary>📋 <a href="active/coolest_pixel_grid_export.md">COOLEST: export MGE lens light and pixelized sources as pixel grids</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/950">issue #950</a> — issued 2026-09-16 — library-dev</summary>
+<details><summary>📋 <a href="active/coolest_pixel_grid_export.md">COOLEST: export MGE lens light and pixelized sources as pixel grids</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/950">issue #950</a> — issued 2026-09-16 — awaiting-merge (PR open; decision-taken — needs /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/951">PyAutoLens#951</a>, <a href="https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/157">euclid_strong_lens_modeling_pipeline#157</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/759">autolens_workspace#759</a></summary>
 
 ```
 Use the start-dev skill. active/coolest_pixel_grid_export.md
