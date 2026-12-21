@@ -353,3 +353,15 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
+## mapping-overlay-follow-ups
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/762
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (056aef79-d89d-430b-a77a-7ca9f1cce79c)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/mapping-overlay-follow-ups
+- prompt: active/mapping_overlay_follow_ups_forward_regions_throu.md
+- tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
+- repos:
+  - PyAutoArray: feature/mapping-overlay-follow-ups
+  - PyAutoGalaxy: feature/mapping-overlay-follow-ups
+  - autolens_workspace: feature/mapping-overlay-follow-ups
