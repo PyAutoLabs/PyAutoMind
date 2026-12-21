@@ -13,13 +13,9 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 329 |
+| [Backlog](#backlog) | 328 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
-
-> ⚠️ **Needs lifecycle reconciliation** — these draft prompts record a fix PR in their body: the work looks done, but the prompt never advanced, so it still renders as backlog:
-
-> - `draft/feature/autofit/nautilus_parent_cpu_slowdown.md — its own `Status:` says completed, but the prompt never left draft/ (reconcile its lifecycle)`
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -507,7 +503,7 @@ Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_s
 Long-running multi-phase programmes. Each epic's 📋 prompt has the assistant read its ledger, work out where it stands, and continue from the next logical point. Members are worked in order through the epic's ledger — continue the epic rather than starting one standalone. Full record in [`epics.md`](epics.md).
 
 <details>
-<summary><b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — 3 queued prompt(s), in order</summary>
+<summary><b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — ledger: <code>draft/feature/autofit/nautilus_fast_likelihood_development_epic.md</code> — Independent 30D matched-ESS check #35 complete. Phase 0b #37 found 110–156 calls per ESS from within-shell concentration and…</summary>
 
@@ -521,14 +517,6 @@ Continue the 'Nautilus for fast likelihoods — CPU overhead and worker utilisat
 
 ```
 Use the start-dev skill. draft/feature/autofit/nautilus_fast_likelihood_development_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/nautilus_parent_cpu_slowdown.md">Diagnose parent CPU slowdown after native training-pool use</a> — autofit</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/nautilus_parent_cpu_slowdown.md
 ```
 
 </details>
@@ -2171,7 +2159,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 248 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 247 · local-dev 38 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3908,7 +3896,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-136 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+135 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3917,7 +3905,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autoarray/joint_inversion_epic.md`
 - `draft/feature/autoarray/rectangular_multi_submesh.md`
 - `draft/feature/autofit/model_figures_epic.md`
-- `draft/feature/autofit/nautilus_parent_cpu_slowdown.md`
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
 - `draft/feature/autolens/cluster_usability.md`
@@ -3953,7 +3940,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
 - `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
-- _… and 96 more_
+- `draft/feature/workspaces/model_figures_6_rollout.md`
+- _… and 95 more_
 
 </details>
 
