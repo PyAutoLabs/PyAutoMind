@@ -242,3 +242,17 @@
 - tier: supervised — merge mode: human /prm
 - repos:
   - PyAutoBrain: feature/homeostasis-deltas
+
+## cortex-dashboard-drop-md-link
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/887
+- issued: 2026-12-21
+- session: claude-code desktop (WSL), Opus 5.5
+- status: library-dev
+- prompt: active/cortex_dashboard_drop_markdown_link.md
+- worktree: /home/jammy/Code/PyAutoLabs-wt/cortex-dashboard-drop-md-link
+- repos:
+  - PyAutoBrain: feature/cortex-dashboard-drop-md-link
+- tier: supervised — merge mode: human /prm
+- conflict-override: PyAutoBrain shared with homeostasis-deltas (human 2026-12-21, in chat): that branch touches agents/conductors/batch/{_batch,_board_delta}.py, skills/batch/batch.md, tests/test_board_delta.py; this task touches only agents/conductors/cortex/_cortex.py; file sets are disjoint
+- heart-red-override:
+  - authorized: live human, in chat 2026-12-21, development only (commit, push, open this task's PR); merge needs a separate /prm with green checks; no release
