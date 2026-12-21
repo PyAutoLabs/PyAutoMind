@@ -287,6 +287,7 @@
 - session: shift worker 2026-12-21-pm (fb3dac61-8dab-44bf-b548-27026bec8162)
 - status: library-dev
 - worktree: ~/Code/PyAutoLabs-wt/prior-exit-sampler-coverage
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1889
 - prompt: active/prior_exit_sampler_coverage.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level safe)
 - repos:
@@ -357,7 +358,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/762
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (056aef79-d89d-430b-a77a-7ca9f1cce79c)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/763
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/762
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/763
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898
+- next: close-out merges PyAutoArray#763 and PyAutoGalaxy#898 before autolens_workspace#762 (the workspace needs the regions= pass-through)
 - worktree: ~/Code/PyAutoLabs-wt/mapping-overlay-follow-ups
 - prompt: active/mapping_overlay_follow_ups_forward_regions_throu.md
 - tier: supervised — merge mode: auto-merge on green if the Witness passes after a merge slot
