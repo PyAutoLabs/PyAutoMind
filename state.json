@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 19 in flight",
-  "updated": "2026-12-21T22:23:02Z",
+  "updated": "2026-12-21T22:35:30Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Unguarded coolest import fails the Colab gate and blocks the release \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/954",
       "prompt": "Use the start-dev skill. active/coolest_fitsfile_import_guard.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Induct PyAutoReduce into the PyAutoHands release machinery (date versioning) \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/653",
+      "prompt": "Use the start-dev skill. active/pyautoreduce_release_induction.md"
     },
     {
       "severity": "yellow",
@@ -121,12 +127,6 @@
       "text": "pick: Show demand, recovery and neglected causes",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_trends.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_trends.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Maintenance writer: link known causes to their draft, group noise by warning",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md"
     }
   ]
 }

@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/pyautoreduce_release_induction.md">Induct PyAutoReduce into the PyAutoHands release machinery (date versioning)</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/358">issue #358</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/pyautoreduce_release_induction.md">Induct PyAutoReduce into the PyAutoHands release machinery (date versioning)</a> — <a href="https://github.com/PyAutoLabs/PyAutoHands/issues/358">issue #358</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/653">PyAutoMind#653</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/158">PyAutoReduce#158</a>, <a href="https://github.com/PyAutoLabs/PyAutoHands/pull/359">PyAutoHands#359</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/904">PyAutoBrain#904</a>, <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/411">PyAutoHeart#411</a></summary>
 
 ```
 Use the start-dev skill. active/pyautoreduce_release_induction.md
