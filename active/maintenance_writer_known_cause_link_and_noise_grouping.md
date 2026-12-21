@@ -42,6 +42,8 @@ has seen before, name it once as "intermittent, known" and file nothing
 
 ## Questions for the human before planning
 
+Answered 2026-12-21 in chat: identical warning text is enough.
+
 - Is a warning's text enough to call two `noise:` findings one cause, or should
   the writer group only keys that a human has tied together once?
 

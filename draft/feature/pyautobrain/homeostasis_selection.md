@@ -15,4 +15,6 @@ Homeostasis P9. Read draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
 
 After the existing maintenance_writer_known_cause_link_and_noise_grouping.md work, reuse grouped keys and reconcile recent completions before dispatch. Report ageing categories and prevention candidates. Shadow proposed ranking changes.
 
+Plan approved by the human in chat 2026-12-21, issue https://github.com/PyAutoLabs/PyAutoBrain/issues/909. It starts after https://github.com/PyAutoLabs/PyAutoBrain/issues/908 merges.
+
 Preserve existing review gates, attribution boundaries and historical compatibility. No other orchestrator dashboard.

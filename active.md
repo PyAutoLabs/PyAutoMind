@@ -192,3 +192,14 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
+
+## maintenance-causes
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/908
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/maintenance_writer_known_cause_link_and_noise_grouping.md
+- worktree: ~/Code/PyAutoLabs-wt/maintenance-causes
+- tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/maintenance-causes
