@@ -747,3 +747,4 @@ project. Both wait on the human.
 - 2026-12-17: PHASE 7 SLICE 4 STARTED (autolens_workspace#753): lensing scripts on J1430, F814W first, then F160W. The human approved sharing autolens_workspace with elliptical-power-law-multipoles.
 - 2026-12-18: PHASE 7 SLICE 4 DONE (autolens_workspace#755, #756; autoreduce_workspace#36, #37; PyAutoReduce#154): lensing scripts on J1430, record `complete/2026/12/hst-lensing-scripts.md`. PHASE 7 DONE.
 - 2026-12-21: PHASE 3 STARTED (PyAutoBrain#891): the research ladder. The human approved sharing PyAutoBrain with homeostasis-digest. Next after it: phase 8.
+- 2026-12-21: PHASE 3 SHIPPED to PRs (PyAutoCortex#117, then PyAutoBrain#893), awaiting /prm. Both projects' handoff files have a Routed to column; the dry run shows 23 and 13 findings, none unrouted.

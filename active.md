@@ -197,7 +197,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/891
 - issued: 2026-12-21
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/117 (merge first), https://github.com/PyAutoLabs/PyAutoBrain/pull/893
 - prompt: active/data_reduction_p3_research_ladder.md
 - worktree: ~/Code/PyAutoLabs-wt/reduction-research-ladder
 - tier: supervised — merge mode: human /prm
