@@ -764,7 +764,7 @@ The division of labour is deliberate and this is the whole of it:
   `scripts/lifecycle.py` (defined once; it mirrors the `release` job matrix
   of `PyAutoHands/.github/workflows/release.yml`, the job that uploads to PyPI
   and pushes the bare `<version>` tag) is PyAutoNerves, PyAutoFit,
-  PyAutoArray, PyAutoGalaxy and PyAutoLens. An organ, a workspace, a
+  PyAutoArray, PyAutoGalaxy, PyAutoLens and PyAutoReduce. An organ, a workspace, a
   `_test`/`_developer`/HowTo/assistant/visualization/profiling repo is never
   published, so no release could clear a link to it — such a PR gets neither
   the label nor the line.
