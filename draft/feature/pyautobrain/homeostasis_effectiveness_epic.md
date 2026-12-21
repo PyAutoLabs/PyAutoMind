@@ -476,7 +476,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P5 complete [Link maintenance evidence from Mind](../../../complete/2026/12/homeostasis-links.md) — Rendered link resolves to the published page. No new task list or manual state.
 
-- P6 [Persist comparable maintenance observations](homeostasis_history.md) — Replay same-day and older data, corrupt input and failed fetch. No shrinking history, invented zeros or comparisons across coverage breaks. Rebuild results from cited observations.
+- P6 [Persist comparable maintenance observations](../../../active/homeostasis_history.md) — Replay same-day and older data, corrupt input and failed fetch. No shrinking history, invented zeros or comparisons across coverage breaks. Rebuild results from cited observations.
 
 - P7 [Verify recovery against fresh evidence](homeostasis_recovery.md) — Merged with stale evidence remains pending. Test fresh pass, unrelated pass, recurrence, duplicate, false positive, shared cause and no double credit.
 

@@ -226,8 +226,20 @@
 - prompt: active/data_reduction_p8_autoreduce_assistant.md
 - worktree: ~/Code/PyAutoLabs-wt/autoreduce-assistant
 - tier: human-required — merge mode: human /prm
+- conflict-override: homeostasis-history — PyAutoBrain shared, human-approved in chat 2026-12-21 (board/ history files and brain_board.yml only)
 - repos:
   - PyAutoBrain: feature/autoreduce-assistant
   - PyAutoMind: feature/autoreduce-assistant
   - PyAutoCortex: feature/autoreduce-assistant
   - autoreduce_assistant: feature/autoreduce-assistant
+
+## homeostasis-history
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/900
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_history.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-history
+- tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/homeostasis-history
