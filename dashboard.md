@@ -1735,7 +1735,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/data_reduction_p3_research_ladder.md">Data reduction phase 3: the research ladder…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/891">issue #891</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/data_reduction_p3_research_ladder.md">Data reduction phase 3: the research ladder…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/891">issue #891</a> — issued 2026-12-21 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoCortex/pull/117">PyAutoCortex#117</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/893">PyAutoBrain#893</a></summary>
 
 ```
 Use the start-dev skill. active/data_reduction_p3_research_ladder.md
