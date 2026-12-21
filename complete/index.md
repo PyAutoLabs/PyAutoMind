@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2814 records across 12 buckets.
+2815 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -707,6 +707,7 @@ markers; everything below GENERATED is rebuilt.
 - [nautilus-ellipsoid-weight-update](2026/11/nautilus-ellipsoid-weight-update.md)
 - [nautilus-ep-use-jax-guard](2026/11/nautilus-ep-use-jax-guard.md) — superseded — PyAutoFit 196abf39a (2026-10-08) "Analysis.is_jax as the single JAX probe": Nautilus reads `analy…
 - [nautilus-gpu-feed](2026/11/nautilus-gpu-feed.md)
+- [nautilus-parent-cpu-slowdown](2026/11/nautilus-parent-cpu-slowdown.md)
 - [nautilus-pin-tracks-autofit](2026/11/nautilus-pin-tracks-autofit.md) — already shipped — PyAutoNerves#169 (merge 8eca4b3, 2026-09-15), record `complete/2026/09/colab-bootstrap-lazy-…
 - [nautilus-ring-gpu-feed](2026/11/nautilus-ring-gpu-feed.md)
 - [nautilus-shell-efficiency](2026/11/nautilus-shell-efficiency.md)

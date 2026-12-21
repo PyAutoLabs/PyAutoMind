@@ -1,3 +1,11 @@
+# nautilus-parent-cpu-slowdown
+
+Completed on RAL 2026-11-12 (euclid-ral-compute-1, 12-fit ABCDEFFEDCBA matrix); results recovered and verified 2026-11-24 under autofit_profiling#16. All fits matched the frozen reference exactly. Outcome: inconclusive — the pooled-tail slowdown reversed by pass, removing workers (arm C) did not change it, idle workers used zero CPU and GC overlap was negligible; two observations per arm cannot isolate a cause or justify a pool/default change. Implementation PR autofit_profiling#17 closed without merge. No library or default change.
+
+Reconciled from draft/ on 2026-12-21 at the human's request (dashboard lifecycle-reconciliation flag).
+
+## Original prompt
+
 # Diagnose parent CPU slowdown after native training-pool use
 
 Status: Completed on RAL 2026-11-12. Results recovered and verified 2026-11-24 under autofit_profiling#16. The 12-fit comparison and disposition are recorded below.
