@@ -294,7 +294,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/950
 - prompt: active/coolest_pixel_grid_export.md
 - session: shift worker 2026-12-21-pm (bbcf1c22-93b0-44cb-83ec-400c7ca0d963)
-- status: library-dev
+- status: awaiting-merge (PR open; decision-taken — needs /prm)
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/951
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/157
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/759
 - worktree: ~/Code/PyAutoLabs-wt/coolest-pixel-grid-export
 - heart-ack:
   - [red] release validation FAILED (stage integrate)
