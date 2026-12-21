@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 17 in flight",
-  "updated": "2026-12-21T22:50:07Z",
+  "headline": "RED \u2014 22 picks \u00b7 18 in flight",
+  "updated": "2026-12-21T22:56:36Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -124,9 +124,9 @@
     },
     {
       "severity": "info",
-      "text": "pick: Show demand, recovery and neglected causes",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_trends.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_trends.md"
+      "text": "pick: Maintenance writer: link known causes to their draft, group noise by warning",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/maintenance_writer_known_cause_link_and_noise_grouping.md"
     }
   ]
 }
