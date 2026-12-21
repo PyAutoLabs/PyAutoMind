@@ -1767,7 +1767,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_links.md">Link maintenance evidence from Mind</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/896">issue #896</a> — issued 2026-12-21 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_links.md">Link maintenance evidence from Mind</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/896">issue #896</a> — issued 2026-12-21 — library-shipped, awaiting-merge (human /prm) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/898">PyAutoBrain#898</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_links.md
