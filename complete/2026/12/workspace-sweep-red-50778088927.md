@@ -1,3 +1,14 @@
+## workspace-sweep-red-50778088927
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/398
+- completed: 2026-12-21
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/399
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/132
+- approved: human 2026-12-21 in chat ("Fix the sweep first", then "Approve and override"); merged by human "Run /prm on both"
+- heart: organism Heart RED; human dev override "Approve and override"; scoped dev-ship gate GREEN at ship, override not exercised
+- summary: The red workspace sweep (PyAutoHeart run 50778088927) had two causes. (1) PyAutoArray#756 (correct: adaptive rectangular meshes zero the true guard ring) shifted 12 autolens_test values; reverting only #756 restored every pin. Fix: re-pinned 10 likelihoods, mesh_magnification BilinearAdaptImage widened 1% -> 2%, interferometer rectangular_mge mass check +5% -> +10% with the 0.02 floor kept (measured response 0.030, a thin margin that has eroded from ~0.1 since the 2026-08 audit). (2) jax 0.12.2 removed jax._src.tree_util._registry; autofit_test pytrees.py now uses public tree_flatten/tree_unflatten with a treedef_is_leaf guard. Lesson: a cloud Growth worker shipped a value-changing library fix (#756) with no workspace_test re-pin, and the sweep caught it a day later. Follow-ups filed: draft/bug/autolens_workspace_developer/jax_profiling_pixelization_pins_after_756.md, draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md, draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md.
+
+## Original prompt
+
 # Workspace sweep red on main: run 50778088927
 
 Type: bug
