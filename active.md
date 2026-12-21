@@ -203,3 +203,14 @@
 - tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
 - repos:
   - PyAutoBrain: feature/homeostasis-recovery
+
+## coolest-fitsfile-import-guard
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/953
+- issued: 2026-12-21
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/coolest_fitsfile_import_guard.md
+- worktree: ~/Code/PyAutoLabs-wt/coolest-fitsfile-import-guard
+- tier: judge — plan approved by the human in chat 2026-12-21; merge mode: human /prm
+- repos:
+  - PyAutoLens: feature/coolest-fitsfile-import-guard
