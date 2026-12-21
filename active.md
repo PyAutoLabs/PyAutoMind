@@ -228,7 +228,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/409
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (c847dd52-9c8d-4799-81dc-733a7697db0f)
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/410
 - prompt: active/smoke_env_rebuild_and_output_wipe_under_running_run.md
 - worktree: ~/Code/PyAutoLabs-wt/smoke-env-output-locks
 - repos:
