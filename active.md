@@ -160,7 +160,10 @@
 - issue: https://github.com/PyAutoLabs/autofit_profiling/issues/44
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (16c1d4a2-87bd-4bbb-b6de-1b1ca11d45ab)
-- status: workspace-dev
+- status: pr-open — awaiting close-out (witness, CI, merge)
+- workspace-pr: https://github.com/PyAutoLabs/autofit_profiling/pull/45
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/563
+- workspace-pr: https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/156
 - worktree: ~/Code/PyAutoLabs-wt/hpc-keep-temp-off-home-phase-b
 - prompt: active/hpc_keep_temp_off_home_phase_b.md
 - tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
@@ -185,3 +188,14 @@
   - PyAutoGalaxy: feature/combined-effective-einstein-radius
   - PyAutoLens: feature/combined-effective-einstein-radius
   - autolens_workspace: feature/combined-effective-einstein-radius
+
+## adaptive-mesh-degenerate-pixel-pair
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
+- issued: 2026-12-21
+- session: shift worker 2026-12-21-pm (7969a873-99d4-478b-93b5-605e7bb197a5)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/PyAutoArray/issues/759#issuecomment-7917830499
+- prompt: active/adaptive_mesh_degenerate_pixel_pair.md
+- note: no repo claim, branch or worktree. Does not reproduce: the current RAL fit of Tile102008532RA0683486015030DECNEG0642073552911 vis_pix (55ab89a6…zip, 2026-09-27) has 0 mesh pairs under 5% of local spacing. Its spike (16.9 = 133x p99) is an isolated core pixel in cells at 6-8% of the median spacing, the 11-26 central-spike pattern. Premise check ok (PyAutoArray@1d14ed4f).
+- next: (a) retire; (b, recommended) re-scope to central-spike research (core coarsening / AdaptSplit floor / mass-model arms, RAL); (c) pair fix anyway; (d) clip adapt-image saturation
+- tier: supervised — merge mode: human /prm

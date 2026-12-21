@@ -26,6 +26,16 @@ the ruling on the prompt.
 
 ## Open
 
+### Q69. adaptive_mesh_degenerate_pixel_pair — Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pai…
+- task: active/adaptive_mesh_degenerate_pixel_pair.md
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/759
+- kind: question
+- ask: Mesh-pair bug doesn't reproduce on the current Euclid tile fit (0 pairs <5%); its 133x spike is an isolated central small-cell pixel. How to proceed?
+- options: (a) Retire the draft: the pair premise is obsolete · (b) (b, recommended) Re-scope to research the central spike: core coarsening / AdaptSplit floor / mass-model arms on RAL · (c) Do the pair fix anyway (covers 2 of 24 spikes) with the synthetic delta-spike unit test · (d) Clip adapt-image saturation where the adapt image is built, and document it
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T15:51Z
+- worker: 7969a873
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
