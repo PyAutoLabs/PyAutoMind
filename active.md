@@ -204,21 +204,6 @@
 - repos:
   - PyAutoBrain: feature/autoreduce-assistant
 
-## reduction-research-ladder
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/891
-- issued: 2026-12-21
-- session: Claude desktop (WSL)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoCortex/pull/117 (merge first), https://github.com/PyAutoLabs/PyAutoBrain/pull/893
-- prompt: active/data_reduction_p3_research_ladder.md
-- worktree: ~/Code/PyAutoLabs-wt/reduction-research-ladder
-- tier: supervised — merge mode: human /prm
-- conflict-override: homeostasis-activity — PyAutoBrain shared, human-approved in chat 2026-12-21 (board and digest-link files only)
-- coordination: same session as autoreduce-assistant; no files in common
-- repos:
-  - PyAutoCortex: feature/reduction-research-ladder
-  - PyAutoBrain: feature/reduction-research-ladder
-
 ## homeostasis-activity
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/892
 - issued: 2026-12-21

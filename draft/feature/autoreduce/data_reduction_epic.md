@@ -403,8 +403,9 @@ and is the last phase: it closes the epic.
 - **Phase 3, the research ladder** (feature, medium): a Brain skill (research
   -> handoff -> promote -> write-up -> gate), a Cortex `writeup:` field with
   retire and drift-check warnings, the handoff template in the project birth
-  template, the `reduce_<instrument>_<filter>` naming rule. Prompt
-  `active/data_reduction_p3_research_ladder.md`. Depends
+  template, the `reduce_<instrument>_<filter>` naming rule.
+  **DONE 2026-12-21** (PyAutoCortex#117, PyAutoBrain#893); record
+  `complete/2026/12/reduction-research-ladder.md`. Depends
   on nothing (its dry-run witness reads cleanly once phase 0 is done).
   Witness: a dry run on `reduce_hst_f160w` routes every handoff row and
   `cortex` warns on a fixture project with no handoff.
@@ -749,3 +750,4 @@ project. Both wait on the human.
 - 2026-12-21: PHASE 3 STARTED (PyAutoBrain#891): the research ladder. The human approved sharing PyAutoBrain with homeostasis-digest. Next after it: phase 8.
 - 2026-12-21: PHASE 3 SHIPPED to PRs (PyAutoCortex#117, then PyAutoBrain#893), awaiting /prm. Both projects' handoff files have a Routed to column; the dry run shows 23 and 13 findings, none unrouted.
 - 2026-12-21: PHASE 8 STARTED (PyAutoBrain#895). The human ruled: PyAutoLabs/autoreduce_assistant, created now, private until 9b, lightweight-seed; Broca registration waits for 9b.
+- 2026-12-21: PHASE 3 DONE: PyAutoCortex#117 and PyAutoBrain#893 merged under a human /prm. PHASE 8 STARTED (PyAutoBrain#895): the human approved the plan, the name `autoreduce_assistant`, clone mode lightweight-seed, private until 9b, and leaving the Broca registration to 9b. The private repo is created.

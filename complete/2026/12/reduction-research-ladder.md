@@ -1,3 +1,22 @@
+# Data reduction phase 3: the research ladder
+
+Shipped 2026-12-21 under a human `/prm`: PyAutoCortex#117, then PyAutoBrain#893. Issue: PyAutoBrain#891.
+
+## What shipped
+- **Cortex:** a `writeup` field on a project (schema decision 68), the handoff-file reader, `cortex.py handoff <project>`, `birth --writeup`, and `retire` warnings.
+- **Brain:** `cortex drift` warns about a missing handoff file, an unrouted finding or a missing STAR/LENS tag; it never blocks. The `reduction_pipeline` skill and its handoff template. `cortex birth --writeup`.
+- **Science projects:** both HST handoff files gained "Routed to" and evidence-tag columns; the findings keep their wording. The STAR/LENS tags on the F160W findings were assigned by the agent and still want a human look.
+
+## Evidence
+- Cortex suite 146 passed. Brain CI 3.12 and 3.13 green at 46e9b2b.
+- Dry run: 23 findings in `reduce_hst_f160w`, 13 in `reduce_hst_f814w`, all routed and tagged.
+
+## Traps
+- The Brain PR first failed CI on the tenant firewall: `autoreduce_workspace` was hard-coded in `_cortex.py` and its test. The name now comes from the Cortex (`HANDOFF_WRITEUP`). Run that `repos_sync.py --only` leg before pushing Brain code; the local test suite does not cover it.
+- The Cortex PR failed `refresh` on a dashboard already stale from an earlier Brain renderer change; it was re-rendered on the branch.
+
+## Original prompt
+
 # Data reduction phase 3: the research ladder (science project, handoff, promote, write-up, gate)
 
 Type: feature
