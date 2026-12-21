@@ -46,6 +46,16 @@ the ruling on the prompt.
 - asked: 2026-12-21T15:55Z
 - worker: 877f7249
 
+### Q71. browser_native_pyodide_jupyterlite_howtolens_alo — `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo…
+- task: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
+- kind: ruling
+- gate: claimed
+- ask: `browser_native_pyodide_jupyterlite_howtolens_alo` cannot start: repo PyAutoLens is claimed by `combined-effective-einstein-radius` in active.md with no coordination line naming it.
+- options: (a) wait for combined-effective-einstein-radius to ship · (b) record a coordination line · (c) drop it from the queue
+- shift: 2026-12-21-pm
+- asked: 2026-12-21T17:30Z
+- worker: readiness pass
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
