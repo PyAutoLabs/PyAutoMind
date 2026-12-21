@@ -1969,7 +1969,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/213">issue #213</a> — issued 2026-12-21 — workspace-dev</summary>
+<details><summary>📋 <a href="active/ai_options_page_autolens_leg.md">autolens_assistant leg of the PyAutoLabs AI-options page (deferred from #87)</a> — <a href="https://github.com/PyAutoLabs/autolens_assistant/issues/213">issue #213</a> — issued 2026-12-21 — pr-open (decision-taken: human /prm; merge PyAutoBrain#884 first) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/884">PyAutoBrain#884</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/214">autolens_assistant#214</a></summary>
 
 ```
 Use the start-dev skill. active/ai_options_page_autolens_leg.md
