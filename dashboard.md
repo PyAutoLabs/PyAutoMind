@@ -1859,7 +1859,7 @@ Use the start-dev skill. active/heart_incident_record.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_incident_replay_fixtures.md">Heart incidents: replay fixtures from real REDs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/922">issue #922</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_incident_replay_fixtures.md">Heart incidents: replay fixtures from real REDs</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/922">issue #922</a> — issued 2026-12-22 — library-shipped, awaiting the human's /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/924">PyAutoBrain#924</a></summary>
 
 ```
 Use the start-dev skill. active/heart_incident_replay_fixtures.md
