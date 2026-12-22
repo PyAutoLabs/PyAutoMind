@@ -15,4 +15,6 @@ Homeostasis P10. Read draft/feature/pyautobrain/homeostasis_effectiveness_epic.m
 
 Compare actual bottlenecks and shadow judge caps 3 and 6 at fixed permissions. Separate reactive work, debt and prevention. Report review, cost, recovery and uncertainty.
 
+Plan approved by the human in chat 2026-12-22, issue https://github.com/PyAutoLabs/PyAutoBrain/issues/912.
+
 Preserve existing review gates, attribution boundaries and historical compatibility. No other orchestrator dashboard.

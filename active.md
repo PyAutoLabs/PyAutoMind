@@ -209,3 +209,14 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
+
+## homeostasis-capacity
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/912
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_capacity.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-capacity
+- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/homeostasis-capacity
