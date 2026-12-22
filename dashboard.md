@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
-| [Epics](#epics) | 34 |
+| [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 342 |
+| [Backlog](#backlog) | 353 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1803,6 +1803,107 @@ Use the start-dev skill. draft/feature/autofit_profiling/fit_likelihood_probes.m
 </details>
 
 <details>
+<summary><b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — 11 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — ledger: <code>draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md</code> — Pilot approved. Later phases require human decisions.</summary>
+
+```
+Continue the 'Remodelling — continuous architectural improvement across PyAutoLabs' epic. Its canonical state lives in draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Resume from the ledger. Issue only children in sequence. Gates after phases 1, 4, 7 and 10. No automatic progression.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_read_only_pilot.md">Remodelling — Replay a bounded interferometer architecture review</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_read_only_pilot.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_discovery.md">Remodelling — Find recurring maintenance costs independently</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_discovery.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_architectural_judgement.md">Remodelling — Rank changes by demonstrated maintenance benefit</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_architectural_judgement.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_findings_history.md">Remodelling — Remember findings and human decisions</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_findings_history.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_physiology_process.md">Remodelling — Register the Remodelling review process</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_physiology_process.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_auto_integration.md">Remodelling — Allocate bounded read-only reviews in Auto</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_auto_integration.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_digest_and_activity.md">Remodelling — Report reviews in the shift digest and activity feed</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_digest_and_activity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_growth_handoff.md">Remodelling — Route explicitly approved findings to Growth</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_growth_handoff.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_dashboard.md">Remodelling — Publish the dedicated Remodelling dashboard</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_dashboard.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_effectiveness.md">Remodelling — Measure whether subsequent changes became simpler</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_effectiveness.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_cross_repo_coverage.md">Remodelling — Extend review coverage one repository boundary at a time</a> — pyautobrain · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_cross_repo_coverage.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -2123,7 +2224,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 256 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 267 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2456,7 +2557,7 @@ Use the start-dev skill. draft/feature/pyautobrain/metacognition_independent_sci
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — source code refactoring review</a> — pyautobrain · large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — continuous architectural improvement across PyAutoLabs</a> — pyautobrain · large · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md

@@ -1,9 +1,10 @@
-# Remodelling — source code refactoring review
+# Remodelling — continuous architectural improvement across PyAutoLabs
 
 Type: feature
 Target: PyAutoBrain
 Repos:
 - PyAutoBrain
+- PyAutoMind
 Difficulty: large
 Autonomy: supervised
 Priority: normal
@@ -37,3 +38,40 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 > Intake all 3 properly into Mind
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-22 from file:/tmp/brain-intake.FQ1Naf/Remodelling -->
+
+## Approved direction, 2026-12-22
+
+This is the ledger for epic `remodelling`. Never issue the umbrella. Only phase 1 has implementation approval. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+
+## Phases
+
+1. [Replay a bounded interferometer architecture review](remodelling_read_only_pilot.md) — approved, awaiting PyAutoBrain availability
+2. [Find recurring maintenance costs independently](remodelling_discovery.md) — held
+3. [Rank changes by demonstrated maintenance benefit](remodelling_architectural_judgement.md) — held
+4. [Remember findings and human decisions](remodelling_findings_history.md) — held
+5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
+6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
+7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
+8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
+9. [Publish the dedicated Remodelling dashboard](remodelling_dashboard.md) — held
+10. [Measure whether subsequent changes became simpler](remodelling_effectiveness.md) — held
+11. [Extend review coverage one repository boundary at a time](remodelling_cross_repo_coverage.md) — held
+
+## Decisions required
+
+All four gates are pending. At each gate record the human ruling and supporting evidence. A hold keeps later work paused.
+
+- A after 1. Does the pilot distinguish genuine duplication from necessary differences and produce actionable evidence? Decide whether to continue or host reviews in an existing process.
+- B after 4. Do distinct recurring costs justify a dedicated process beyond Homeostasis and existing reviews? Compare repeat findings, maintenance overlap and review burden.
+- C after 7. Can Auto run bounded investigations reliably without crowding out recovery or generating review noise? Inspect mixed shifts, budget use and attribution before enabling handoff.
+- D after 10. Do comparable later changes show less maintenance work with preserved behaviour? Require adequate evidence before expanding coverage.
+
+## Operating model
+
+Detect complexity accumulating across many individually reasonable AI-assisted changes. Inspect repeated fixes, pass-through layers, backend forks, special cases and configuration proliferation. Treat metrics as leads. A review may preserve everything.
+
+Reuse the Physiology contract and Auto allocation. Keep discovery read-only. Homeostasis owns health repairs, Adaptation owns experiments and Heart owns readiness. Mind records intent and human decisions. Only an explicitly approved finding may become a refactor prompt for Growth through the existing development workflow. No independent merge authority.
+
+Before proposing a change record callers, cost, smallest intervention, reason to leave alone and a measurable prediction. Preserve public imports, signatures, defaults, types, shapes, dtypes and physical conventions. Require known answers, justified tolerances, NumPy and JAX parity, gradient checks, tracing, JIT, compile and warm runtime, memory and inference checks where applicable. Explain exclusions. Missing evidence stays unknown. Require independent scientific review for ambiguous or high-risk semantics. Route behaviour changes separately.
+
+Render the dashboard, activity feed and shift digest from common attributed records. Track each finding through decisions, Growth and subsequent comparable edits. Measure recurrence, change amplification, regressions, performance and investigation cost. Never reward volume, lines removed or a merge alone.
