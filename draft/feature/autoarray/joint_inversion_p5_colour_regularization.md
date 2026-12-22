@@ -44,3 +44,13 @@ Phase 5 of `draft/feature/autoarray/joint_inversion_epic.md`; design D4-D6 and r
 | Reference band and band-to-band differences, then #769's levels | 5e-13 | 5e-13 |
 
 The third method writes s_b = a_b (y + sum of the differences up to b), so the colour coefficient appears only on the diagonal of the difference blocks. It adds 2 P sum ln a_b to both determinants. Scripts: `Science/scratch/joint_inversion_p5_pilot/`.
+
+## Plan (approved by the human, 2026-12-22; build only after PyAutoArray#769 merges)
+
+1. PyAutoArray, one issue and one PR:
+   - `regularization/cross/`: `AbstractCrossRegularization` and `ColourDifference` (`aa.reg.ColourDifference`).
+   - `joint/plan.py`: static keys and edges; checks that coupled keys are mappers on one mesh array; the `coupled_dense` route. Uncoupled routes unchanged.
+   - `joint/joint.py`, `joint/group.py`: live cross regularizations passed per evaluation; the reference-plus-differences variables for both determinants; settings which cannot work with a coupling raise.
+   - Re-read #769's merged code first: its level separation and positive-only refinement assume a block-diagonal H.
+2. Tests: the witness above; positive-only solutions with a coupling, also at large coefficients (not covered by the pilot); finite JAX gradients; no retrace as the coefficient and flux scales vary; grounded pdet against eigenvalues in every band.
+3. `autolens_workspace_developer`, separate issue and PR: the D6 timing script for 2, 4 and 9 bands. Small laptop cases only; ask the human before any RAL or A100 run.
