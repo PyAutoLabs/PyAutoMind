@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 25 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 352 |
+| [Backlog](#backlog) | 351 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1355,7 +1355,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 7 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1409,14 +1409,6 @@ Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p4c_ru
 
 ```
 Use the start-dev skill. draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autogalaxy/joint_inversion_research_analysisimaging_as_the.md">Joint inversion research: AnalysisImaging as the N = 1 joint case</a> — autogalaxy · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autogalaxy/joint_inversion_research_analysisimaging_as_the.md
 ```
 
 </details>
@@ -2232,7 +2224,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 266 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>

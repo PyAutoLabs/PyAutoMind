@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2874 records across 12 buckets.
+2875 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -282,6 +282,7 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
 - [joint-fit-combined](2026/12/joint-fit-combined.md) — joint fits write `fit_combined.png` (one row per dataset, the one shared source at the top right) and `fit_sta…
+- [joint-inversion-6r](2026/12/joint-inversion-6r.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [joint-inversion-p1](2026/12/joint-inversion-p1.md)
 - [joint-inversion-p1b](2026/12/joint-inversion-p1b.md)

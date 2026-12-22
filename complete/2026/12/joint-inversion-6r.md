@@ -1,3 +1,12 @@
+Research item 6r of the joint inversion epic: should `AnalysisImaging` become the one-dataset case of `AnalysisImagingJoint`?
+
+- DECISION (human, in chat 2026-12-22): no, keep both classes.
+- Write-up: https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7970147626
+- Why: the Analysis classes share 72 of the 253 single-dataset code lines; merging would change model paths, search identifiers and output names. One dataset gives the same likelihood through either class, and the existing test of that guards against drift.
+- No implementation prompt. Sharing the common lines through helper functions is worth doing only when that code is next edited.
+
+## Original prompt
+
 # Joint inversion research: AnalysisImaging as the N = 1 joint case
 
 Type: research
