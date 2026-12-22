@@ -191,3 +191,15 @@
 - note: merge after the six-task trial shift is composed
 - repos:
   - PyAutoBrain: feature/homeostasis-fair-order
+
+## clock-tick-tests
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/920
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/clock_tick_tests.md
+- worktree: ~/Code/PyAutoLabs-wt/clock-tick-tests
+- tier: supervised — approved by the human in chat 2026-12-22; merge mode: human /prm
+- shares: PyAutoBrain with homeostasis-fair-order (same session); no file overlap, tests only
+- repos:
+  - PyAutoBrain: feature/clock-tick-tests
