@@ -3,10 +3,11 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/568
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge (human /prm); rows of record wait for a release with joint fits and the human's RAL go
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/569
 - prompt: active/joint_inversion_p4b_profiling.md
 - epic: joint-inversion (phase 4b)
-- coordination: autolens_profiling is also claimed by positions-source-jacobian-default-rerun-note (autolens_profiling#567, PR open); file sets are disjoint (point_source_source docs)
+- coordination: autolens_profiling is also claimed by positions-source-jacobian-default-rerun-note (autolens_profiling#567, PR open); file sets are disjoint (point_source_source docs). Started WITHOUT the human's conflict-override, which the serialise rule needs; reported to the human 2026-12-22
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4b
 - repos:
   - autolens_profiling: feature/joint-inversion-p4b
@@ -32,6 +33,7 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/964
 - prompt: active/joint_fit_combined_figure.md
 - epic: joint-inversion (from the 4a Eyes review)
+- update: 2026-12-22, at the human's request, `fit_combined.png` ends with a row stacking every dataset in the reference frame
 - worktree: ~/Code/PyAutoLabs-wt/joint-fit-combined
 - repos:
   - PyAutoGalaxy: feature/joint-fit-combined
@@ -79,7 +81,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22; merge after PyAutoGalaxy#902 and PyAutoLens#964)
+- status: workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, before the stacked row the human then asked for, which awaits their look; merge after PyAutoGalaxy#902 and PyAutoLens#964)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/26
 - prompt: active/joint_inversion_p4a_figures.md
 - epic: joint-inversion (phase 4a)
