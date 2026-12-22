@@ -13,7 +13,7 @@
 | [Epics](#epics) | 34 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 340 |
+| [Backlog](#backlog) | 343 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -2131,7 +2131,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 257 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2182,7 +2182,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 51</summary>
+<summary><b>feature</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2444,6 +2444,30 @@ Use the start-dev skill. draft/feature/autolens_workspace/oversampled_psf_datase
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/workspace_examples_simulate_cdm_subhalos_and_lin.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/consolidation_retain_reusable_lessons.md">Consolidation — retain reusable lessons</a> — pyautobrain · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/consolidation_retain_reusable_lessons.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/metacognition_independent_scientific_critique.md">Metacognition — independent scientific critique</a> — pyautobrain · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/metacognition_independent_scientific_critique.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — source code refactoring review</a> — pyautobrain · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md
 ```
 
 </details>
