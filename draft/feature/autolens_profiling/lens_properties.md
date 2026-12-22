@@ -7,7 +7,30 @@ Repos:
 Autonomy: supervised
 Consequence: judge
 Unattended: never
+Difficulty: large
+Epic: adaptation-pulse-insight
+Phase: 5
+Witness: smooth, jumping and broken test likelihoods are each told apart; a rejected model is never counted as a numerical failure
 
-Phase 4 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read the original request and shared design there.
+Phase 5 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
-Pair runtime callables with deterministic repeats, finite counts, seeded interior and boundary sweeps and one-sided slopes over shrinking steps. Separate domain rejection from unexpected NaNs and infinities. Use known-noise mocks and analytic controls where available. Report bias and scatter with uncertainty over replicates. Export linked evidence and test smooth, kinked and broken fixtures.
+**Extend `scripts/misc/hazards/`; do not build a second framework.** It already has typed measurements, a `--check` scan and 12 findings, but none is tied to a registered likelihood and Pulse receives none.
+
+| Check | Evaluations | Applies to |
+|---|---:|---|
+| Same answer twice, alone, freshly compiled and in a batch | about 30 | all |
+| Returns a value across the prior | 256 | all |
+| Behaviour at parameter limits | about 4 per parameter | all with limits |
+| Smoothness along three directions, two window sizes | 246 | all |
+| Mock data at the true model, over noise realisations | 32 | all with a simulator |
+| Local shape and degeneracy | 2 gradients per parameter | smooth JAX models only |
+
+- Call the analysis likelihood directly. PyAutoFit's `Fitness` maps rejected models, NaN and infinity to the same value.
+- Reuse `scripts/misc/gradient/fd_sweep.py` and the Delaunay roughness probe in `Science/scratch/delaunay_hilbert_2026-11-01/` (laptop only).
+- A numba result describes numba, not the JAX likelihood.
+- Small mocks can show a problem. They cannot show that a full fit is calibrated; that belongs to Insight.
+- Report bias and scatter with uncertainty. Agree tolerances with the human before collecting. No universal thresholds.
+- `active/gradient_correctness_sweep.md` keeps diagnosis and fixes. Measure, label with its mechanism names, and link.
+- Slice before starting: the checks first, then one family at a time.
+
+**Order:** after phase 2.

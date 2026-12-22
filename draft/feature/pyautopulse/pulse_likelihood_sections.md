@@ -1,4 +1,4 @@
-# Show properties and gradients on Pulse
+# Show likelihood properties on Pulse
 
 Type: feature
 Target: pyautopulse
@@ -7,7 +7,17 @@ Repos:
 Autonomy: supervised
 Consequence: judge
 Unattended: never
+Difficulty: medium
+Epic: adaptation-pulse-insight
+Phase: 7
+Witness: rows line up with runtime and gradients; missing, unsupported, unclear and failed are each shown differently; the page grows by under 500 KB
 
-Phase 7 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read the original request and shared design there.
+Phase 7 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
-Add two visible sections to pulse/board.py with headings, coverage, data and methods, aligned likelihood rows, links to runtime and research. Separate missing, unsupported, inconclusive and measured failures. Test current and legacy snapshots on desktop and mobile.
+Add the Likelihood Properties section and fill the property columns of the at-a-glance table from phase 3. The gradients half of this prompt is now phase 3.
+
+- Plain summary, coverage, latest finding, what is still unknown, table, method, comparison with last time, and links to evidence.
+- Follow the approved preview and the phase 3 rulings.
+- Test current and older snapshots, at desktop and phone width.
+
+**Order:** after phases 3 and 5.

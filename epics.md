@@ -194,3 +194,9 @@ epic, never picked standalone.
 - ledger: active/investigate_why_adapt_and_adaptsplit_give_failed.md
 - status: phase 1 in progress (https://github.com/PyAutoLabs/PyAutoArray/issues/769); human launched all three phases in auto mode 2026-12-22
 - notes: Order set by the human 2026-12-22. Phases 1 active/exact_constant_mode_in_curvature_reg_matrix.md, 2 draft/bug/autoarray/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.
+
+## adaptation-pulse-insight
+- title: Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard
+- ledger: draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
+- status: FILED 2026-12-22; plan and previews approved by the human; 16 phases filed, none started — next: phase 1
+- notes: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for PyAutoBrain#918 and heart-recovery phase 5; phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.

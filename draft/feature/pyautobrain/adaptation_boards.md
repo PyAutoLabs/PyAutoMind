@@ -1,4 +1,4 @@
-# Publish two activity boards
+# Publish the Adaptation dashboard
 
 Type: feature
 Target: pyautobrain
@@ -7,7 +7,23 @@ Repos:
 Autonomy: supervised
 Consequence: judge
 Unattended: never
+Difficulty: large
+Epic: adaptation-pulse-insight
+Phase: 13
+Witness: from the page alone the human can say within ten seconds when it last ran, what it found, whether it is running, whether it helped and what it needs
 
-Phase 11 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read the original request and shared design there.
+Phase 13 of [Adaptation](adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
-Reuse board/_homeostasis_activity.py conventions and publication. Give each track a Scientist-style overview with logo, check-in prompt, plain summary, running or stale state, last completion, costs, review time, decisions and links to issues, PRs, reviews, digests and research. Add trends, expandable history and archive. Verify desktop, phone and incomplete records. Link both from Physiology.
+**One page with two equal programmes**, not two boards (human, 2026-12-22). The approved preview is `adaptation_dashboard_preview.html` in `Science/scratch/adaptation_epic_2026-12-22/` (laptop only).
+
+Order: decisions; what it learned, whether it is running, whether it mattered; the two programmes; findings, with what was seen kept apart from what it means; productivity; findings into improvements; Pulse by research area; Insight; cost; recent shifts; the numbers.
+
+- New files: `board/_adaptation.py` and `config/adaptation_metrics.yaml`. Import the Homeostasis theme, running card, charts and link helpers without editing them, with a test that every borrowed name still exists.
+- `read_shift` skips shifts without maintenance, so read the phase 1 record instead.
+- Say when one programme is getting little attention.
+- No effectiveness score, and no target that rewards many small experiments. A clear no counts as much as a yes.
+- Show 7, 30 and 90 day views only when there is enough history. Pulse and Insight coverage are different things; never merge them into one percentage.
+- Pulse and Insight stay the authority on the research itself.
+- Verify desktop, phone, empty and incomplete records.
+
+**Order:** after phases 1 and 12, and Heart recovery phase 6. It can be built sooner as separate files if phase 6 is delayed.

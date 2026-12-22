@@ -7,7 +7,20 @@ Repos:
 Autonomy: supervised
 Consequence: judge
 Unattended: never
+Difficulty: medium
+Epic: adaptation-pulse-insight
+Phase: 10
+Witness: Pulse only, Insight only and combined shifts all replay; a blocked programme never stops the other; old briefs still parse
 
-Phase 1 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read the original request and shared design there.
+Phase 10 of [Adaptation](adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
-In agents/conductors/batch/_brief.py and agents/physiology/process_adaptation.py, accept independent organ selection and caps within the existing Adaptation share. Qualify campaign IDs by owner. Keep legacy unambiguous briefs, reject collisions before dispatch and preserve explicit cross-board routes. In report, candidates, plan_record and the batch orchestrator track owner, shift, cost and evidence once per step. Share stop, review and resume rules. Replay Pulse only, Insight only, combined, ambiguous, parked, and old briefs in tests/test_physiology_adaptation.py and batch tests. Verify a blocked campaign cannot stall the other track or spend its budget.
+Already built: owner-qualified campaign ids, collision checks and one step row per campaign. Naming only one board's campaigns already gives a single-programme shift.
+
+- Add `/adaptation`, `/adaptation pulse` and `/adaptation insight`, or their equivalent in the existing commands.
+- Give each programme its own limits and cost inside one Adaptation share, with unused budget passing to the other (recommended; the human confirms).
+- Check repository claims when a brief is composed, not only at the tick.
+- Resume leaves a finished task marked ready; ask the human whether it may update the board.
+- Allow Adaptation beside Homeostasis without Growth.
+- Correct `agents/physiology/AGENTS.md`, which still says the tick does not call Adaptation.
+
+**Order:** after PyAutoBrain#918 and Heart recovery phase 5, which change the same shift-planning code.
