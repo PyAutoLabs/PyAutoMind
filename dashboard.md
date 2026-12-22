@@ -13,7 +13,7 @@
 | [Epics](#epics) | 34 |
 | [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 343 |
+| [Backlog](#backlog) | 342 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1652,20 +1652,12 @@ Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real
 </details>
 
 <details>
-<summary><b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — 4 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — ledger: <code>draft/feature/pyautobrain/heart_recovery_epic.md</code> — IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE…</summary>
 
 ```
-Continue the 'Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery' epic. Its canonical state lives in draft/feature/pyautobrain/heart_recovery_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: PyAutoBrain#918 (fairer order) merged 2026-12-22, so phase 5 only waits for phase 4. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/heart_recovery_in_auto.md">Recovery mode in Auto: compose step, <code>/shift --recovery</code>, question and digest</a> — pyautobrain · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_in_auto.md
+Continue the 'Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery' epic. Its canonical state lives in draft/feature/pyautobrain/heart_recovery_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: PyAutoBrain#918 (fairer order) merged 2026-12-22, before phase 5. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
 ```
 
 </details>
@@ -1912,10 +1904,10 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_incident_first_pass_diagnosis.md">Heart incidents: first-pass diagnosis in code</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/926">issue #926</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_recovery_in_auto.md">Recovery mode in Auto: compose step, <code>/shift --recovery</code>, question and digest</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/932">issue #932</a> — issued 2026-12-22 — library-dev</summary>
 
 ```
-Use the start-dev skill. active/heart_incident_first_pass_diagnosis.md
+Use the start-dev skill. active/heart_recovery_in_auto.md
 ```
 
 </details>
@@ -2139,7 +2131,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 257 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 256 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3791,18 +3783,18 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
 | 2026-12-22 | issued | <a href="active/pulse_likelihood_sections.md">Show likelihood properties on Pulse</a> |
 | 2026-12-22 | issued | <a href="active/insight_mobile_cards.md">Run bounded inference experiments</a> |
+| 2026-12-22 | issued | <a href="active/heart_recovery_in_auto.md">Recovery mode in Auto: compose step, <code>/shift --recovery</code>, question…</a> |
 | 2026-12-22 | issued | <a href="active/lens_properties.md">Measure likelihood properties</a> |
 | 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p6_multi_wavelength.md">Joint inversion phase 6: multi-wavelength wiring of the colour…</a> |
-| 2026-12-22 | issued | <a href="active/joint_inversion_p5_colour_regularization.md">Joint inversion phase 5: colour regularization and the coupled dense…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | issued | <a href="active/joint_inversion_p5_colour_regularization.md">Joint inversion phase 5: colour regularization and the coupled dense…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p3_same_wavelength.md">Joint inversion phase 3: same_wavelength examples in…</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
-| 2026-12-22 | issued | <a href="active/heart_incident_first_pass_diagnosis.md">Heart incidents: first-pass diagnosis in code</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |

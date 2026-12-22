@@ -255,18 +255,6 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
-## heart-incident-diagnosis
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/926
-- issued: 2026-12-22
-- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
-- prompt: active/heart_incident_first_pass_diagnosis.md
-- worktree: ~/Code/PyAutoLabs-wt/heart-incident-diagnosis
-- tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
-- coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with adaptation-experiment-record, approved by the human in chat 2026-12-22
-- repos:
-  - PyAutoBrain: feature/heart-incident-diagnosis
-
 ## insight-gaussian-x3-release-drift-verdict-20261222
 - adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
 - issued: 2026-12-22
@@ -274,3 +262,14 @@
 - proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
+
+## heart-recovery-in-auto
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/932
+- issued: 2026-12-22
+- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
+- status: library-dev
+- prompt: active/heart_recovery_in_auto.md
+- worktree: ~/Code/PyAutoLabs-wt/heart-recovery-in-auto
+- tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
+- repos:
+  - PyAutoBrain: feature/heart-recovery-in-auto

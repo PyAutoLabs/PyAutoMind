@@ -186,8 +186,8 @@ epic, never picked standalone.
 ## heart-recovery
 - title: Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery
 - ledger: draft/feature/pyautobrain/heart_recovery_epic.md
-- status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE 2026-12-22 (PyAutoHeart#418; record complete/2026/12/heart-reason-identity.md); phase 1 COMPLETE 2026-12-22 (PyAutoBrain#924; record complete/2026/12/heart-incident-fixtures.md); phase 3 COMPLETE 2026-12-22 (PyAutoBrain#927; record complete/2026/12/heart-incident-record.md); phase 4 in progress (PyAutoBrain#926, auto mode) — next: phase 5
-- notes: PyAutoBrain#918 (fairer order) merged 2026-12-22, so phase 5 only waits for phase 4. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
+- status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE 2026-12-22 (PyAutoHeart#418; record complete/2026/12/heart-reason-identity.md); phase 1 COMPLETE 2026-12-22 (PyAutoBrain#924; record complete/2026/12/heart-incident-fixtures.md); phase 3 COMPLETE 2026-12-22 (PyAutoBrain#927; record complete/2026/12/heart-incident-record.md); phase 4 COMPLETE 2026-12-22 (PyAutoBrain#931; record complete/2026/12/heart-incident-diagnosis.md); phase 5 in progress (PyAutoBrain#932, auto mode) — next: phase 6
+- notes: PyAutoBrain#918 (fairer order) merged 2026-12-22, before phase 5. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
 
 ## regularization-evidence-precision
 - title: Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default
