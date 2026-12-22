@@ -2149,7 +2149,7 @@ Use the start-dev skill. active/pulse_likelihood_sections.md
 
 </details>
 
-<details><summary>📋 <a href="active/remodelling_read_only_pilot.md">Remodelling — Replay a bounded interferometer architecture review</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/934">issue #934</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/remodelling_read_only_pilot.md">Remodelling — Replay a bounded interferometer architecture review</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/934">issue #934</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/935">PyAutoBrain#935</a></summary>
 
 ```
 Use the start-dev skill. active/remodelling_read_only_pilot.md
