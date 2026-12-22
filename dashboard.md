@@ -1737,7 +1737,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the pixelized setups…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/83">issue #83</a> — issued 2026-12-10 — running-on-ral</summary>
+<details><summary>📋 <a href="active/fixed_stage_comparison_problems_phase2b_pixelized.md">autolens_inference: fixed single-stage comparison problems for the pixelized setups…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/83">issue #83</a> — issued 2026-12-10 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/89">autolens_inference#89</a></summary>
 
 ```
 Use the start-dev skill. active/fixed_stage_comparison_problems_phase2b_pixelized.md
@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/544">issue #544</a> — issued 2026-12-04 — workspace-dev — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/548">autolens_profiling#548</a></summary>
+<details><summary>📋 <a href="active/multi_galaxy_hard_pixelized.md">Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/544">issue #544</a> — issued 2026-12-04 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/90">autolens_inference#90</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/548">autolens_profiling#548</a></summary>
 
 ```
 Use the start-dev skill. active/multi_galaxy_hard_pixelized.md
