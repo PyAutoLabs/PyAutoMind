@@ -39,6 +39,22 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
+## joint-inversion-p7
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: workspace-dev
+- prompt: active/joint_inversion_p7_wavelength_dependence.md
+- epic: joint-inversion (phase 7)
+- release-gate: PyAutoArray
+- release-gate: PyAutoGalaxy
+- release-gate: PyAutoLens
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p7
+- repos:
+  - autolens_workspace: feature/joint-inversion-p7
+- note: stacked on joint-inversion-p3 (autolens_workspace#767), which merges first
+- tier: judge — merge mode: human /prm
+
 ## joint-inversion-p3
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
 - issued: 2026-12-22
@@ -50,6 +66,7 @@
 - release-gate: PyAutoArray
 - release-gate: PyAutoGalaxy
 - release-gate: PyAutoLens
+- conflict-override: joint-inversion-p7 may share autolens_workspace on its own branch, stacked on this one (human, in chat 2026-12-22)
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p3
 - repos:
   - autolens_workspace: feature/joint-inversion-p3
