@@ -1976,7 +1976,7 @@ Use the start-dev skill. active/heart_incident_first_pass_diagnosis.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_incident_record.md">Heart incidents: the durable record, identity and lifecycle</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/923">issue #923</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_incident_record.md">Heart incidents: the durable record, identity and lifecycle</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/923">issue #923</a> — issued 2026-12-22 — library-shipped, awaiting the human's /prm (one decision to read in the PR) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/927">PyAutoBrain#927</a></summary>
 
 ```
 Use the start-dev skill. active/heart_incident_record.md
