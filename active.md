@@ -242,7 +242,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/925
 - issued: 2026-12-22
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/928
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/657
 - prompt: active/adaptation_experiment_record.md
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-experiment-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("do 3 phases in auto mode"); ends at PR-open; merge mode: human /prm
