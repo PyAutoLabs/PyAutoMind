@@ -1797,7 +1797,7 @@ Use the start-dev skill. draft/feature/autofit_profiling/fit_likelihood_probes.m
 <details>
 <summary><b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — 10 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — ledger: <code>draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md</code> — Pilot approved. Later phases require human decisions.</summary>
+<details><summary>📋 <b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — ledger: <code>draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md</code> — Gate A passed. Phase 2 approved pending pilot merge and PyAutoBrain availability.</summary>
 
 ```
 Continue the 'Remodelling — continuous architectural improvement across PyAutoLabs' epic. Its canonical state lives in draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Resume from the ledger. Issue only children in sequence. Gates after phases 1, 4, 7 and 10. No automatic progression.
