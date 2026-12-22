@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 30 |
+| [In flight](#in-flight) | 31 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 351 |
+| [Backlog](#backlog) | 350 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1644,20 +1644,12 @@ Use the start-dev skill. draft/research/autoreduce_workspace/model_stars_in_real
 </details>
 
 <details>
-<summary><b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — 4 queued prompt(s), in order</summary>
+<summary><b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — 3 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery</b> — ledger: <code>draft/feature/pyautobrain/heart_recovery_epic.md</code> — IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE…</summary>
 
 ```
 Continue the 'Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery' epic. Its canonical state lives in draft/feature/pyautobrain/heart_recovery_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: PyAutoBrain#918 (fairer order) merged 2026-12-22, before phase 5. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> — pyautobrain · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/heart_incident_verification_and_dashboard.md
 ```
 
 </details>
@@ -1989,7 +1981,15 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_recovery_in_auto.md">Recovery mode in Auto: compose step, <code>/shift --recovery</code>, question and digest</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/932">issue #932</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/933">issue #933</a> — issued 2026-12-22 — library-dev</summary>
+
+```
+Use the start-dev skill. active/heart_incident_verification_and_dashboard.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/heart_recovery_in_auto.md">Recovery mode in Auto: compose step, <code>/shift --recovery</code>, question and digest</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/932">issue #932</a> — issued 2026-12-22 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/937">PyAutoBrain#937</a></summary>
 
 ```
 Use the start-dev skill. active/heart_recovery_in_auto.md
@@ -2256,7 +2256,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3940,6 +3940,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | issued | <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 | 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
@@ -3949,12 +3950,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
-| 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
@@ -3964,12 +3965,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
-| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
@@ -3979,7 +3980,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
-| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 
 </details>
 

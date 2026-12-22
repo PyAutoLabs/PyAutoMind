@@ -312,10 +312,12 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/932
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/937
 - prompt: active/heart_recovery_in_auto.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-recovery-in-auto
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
+- coordination: heart-incident-dashboard (phase 6, same epic and session) is stacked on this branch, launched in auto mode by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-recovery-in-auto
 
@@ -339,3 +341,15 @@
 - coordination: heart-recovery-in-auto (human approved phase 2 only, separate files)
 - repos:
   - PyAutoBrain: feature/remodelling-discovery
+
+## heart-incident-dashboard
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/933
+- issued: 2026-12-22
+- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
+- status: library-dev
+- prompt: active/heart_incident_verification_and_dashboard.md
+- worktree: ~/Code/PyAutoLabs-wt/heart-incident-dashboard
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Continue auto mode"); ends at PR-open; merge mode: human /prm
+- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it
+- repos:
+  - PyAutoBrain: feature/heart-incident-dashboard

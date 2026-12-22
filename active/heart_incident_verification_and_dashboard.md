@@ -11,6 +11,8 @@ Priority: high
 Difficulty: medium
 Epic: heart-recovery
 Phase: 6
+Issued: 2026-12-22
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/933
 Witness: 2026-12-19 replays as fixed, awaiting validation; a run in progress, or missing or stale evidence, never closes an incident; a RED reason with no incident shows as unowned
 
 Phase 6 of the Homeostasis Recovery epic. Read "Approved plan (2026-12-22)" in `draft/feature/pyautobrain/heart_recovery_epic.md` first. The human merges.
