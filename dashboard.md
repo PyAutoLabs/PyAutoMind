@@ -2088,7 +2088,7 @@ Use the start-dev skill. active/pulse_gradient_section.md
 
 </details>
 
-<details><summary>📋 <a href="active/pulse_probe_contract.md">Give every likelihood a stable evidence row</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/113">issue #113</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/pulse_probe_contract.md">Give every likelihood a stable evidence row</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/113">issue #113</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/115">PyAutoPulse#115</a></summary>
 
 ```
 Use the start-dev skill. active/pulse_probe_contract.md
