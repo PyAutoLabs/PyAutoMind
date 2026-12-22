@@ -458,3 +458,4 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - **Phase 8a STARTED 2026-12-22** (human: "Start phase 8"): https://github.com/PyAutoLabs/autolens_visualization/issues/27. 8b and 8c wait for its Eyes review (D11).
 - **Phase 8a PR OPEN 2026-12-22**: https://github.com/PyAutoLabs/autolens_visualization/pull/28, with two library figure fixes it needs first: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906, then https://github.com/PyAutoLabs/PyAutoLens/pull/971. **Eyes review PASSED (human, 2026-12-22)**: the D11 gate is open for 8b and 8c.
 - **Phase 8b STARTED 2026-12-22**: https://github.com/PyAutoLabs/autolens_profiling/issues/572.
+- **Phase 8c STARTED 2026-12-22**: https://github.com/PyAutoLabs/autolens_inference/issues/93.

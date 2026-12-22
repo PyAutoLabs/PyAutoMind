@@ -78,6 +78,15 @@
   - PyAutoGalaxy: feature/joint-figures-per-band
   - PyAutoLens: feature/joint-figures-per-band
 
+## joint-inversion-p8c
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/93
+- prompt: active/joint_inversion_p8c_colour_inference.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8c
+- repos:
+  - autolens_inference: feature/joint-inversion-p8c
+
 ## joint-inversion-p8b
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/572
 - prompt: active/joint_inversion_p8b_colour_profiling.md
