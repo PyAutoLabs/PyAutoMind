@@ -1,3 +1,14 @@
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/544
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/548
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/90
+- summary: the pixelized-source versions of `multi_galaxy_hard` (Delaunay N=35, rectangular N=37): profiling rows, eight A100 sampler legs, a gradient probe and a fix to `--resume` after a time-limit kill.
+- result: the campaign was STOPPED by the human on 2026-12-22 with no usable sampler answer. Nautilus 150 live on Delaunay completed in the wrong mode (max log L 22803.6, truth 23996.5); the other seven legs hit the 16 h limit.
+- gradients: autodiff matches finite differences for Delaunay and `rectangular_rtu`; bilinear `rectangular` fails, so do not use it with gradient samplers.
+- not covered here: the hybrid nested-sampling runs in Science/development/galilean_ns. Their state was not checked at close-out.
+
+## Original prompt
+
 # Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on)
 
 Type: feature

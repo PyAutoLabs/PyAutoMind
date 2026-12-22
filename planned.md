@@ -15,12 +15,11 @@
 <!-- toc:end -->
 
 ## joint-inversion-p4c
-- status: planned — blocked by a repo claim
+- status: planned — unblocked 2026-12-22
 - planned: 2026-12-22
 - prompt: draft/feature/autolens_inference/joint_inversion_p4c_inference.md
 - classification: workspace
 - suggested-branch: feature/joint-inversion-p4c
-- blocked-by: multi-galaxy-hard-pixelized (using autolens_inference; autolens_inference#90, awaiting the human's merge)
 - affected-repos:
   - autolens_inference
 

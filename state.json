@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 21 in flight",
-  "updated": "2026-12-22T16:17:55Z",
+  "headline": "RED \u2014 22 picks \u00b7 20 in flight",
+  "updated": "2026-12-22T16:30:55Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Joint inversion phase 3: same_wavelength examples in autolens_workspace \u2014 workspace-shipped, awaiting-merge (after the next library release; PyAutoLens#962 is merged)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/767",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on) \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/90",
-      "prompt": "Use the start-dev skill. active/multi_galaxy_hard_pixelized.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#957 \u2014 joint-inversion-p2b-lens",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/957",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#962 \u2014 joint-model-check-fields",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/962",
       "prompt": null
     }
   ]

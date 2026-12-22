@@ -13,7 +13,6 @@ Witness: the five-stage `multi_dataset/delaunay_joint/euclid` chain runs end to 
 Unattended: no
 Lane: any
 Epic: joint-inversion
-Blocked-by: multi-galaxy-hard-pixelized (autolens_inference#90 holds the repo claim)
 Filed: 2026-12-22
 
 Phase 4c of `draft/feature/autoarray/joint_inversion_epic.md`, design D12. The 4a Eyes review passed on 2026-12-22. Phase 4b is autolens_profiling#569.

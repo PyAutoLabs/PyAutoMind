@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2860 records across 12 buckets.
+2861 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -327,6 +327,7 @@ markers; everything below GENERATED is rebuilt.
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
+- [multi-galaxy-hard-pixelized](2026/12/multi-galaxy-hard-pixelized.md) — the pixelized-source versions of `multi_galaxy_hard` (Delaunay N=35, rectangular N=37): profiling rows, eight …
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
 - [nfw-shear-foci](2026/12/nfw-shear-foci.md)
