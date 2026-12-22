@@ -1,3 +1,13 @@
+Phase 5 of the joint inversion epic: colour regularization between the bands of a joint inversion.
+
+- PRs (merged 2026-12-22): https://github.com/PyAutoLabs/PyAutoArray/pull/774, https://github.com/PyAutoLabs/autolens_workspace_developer/pull/154 (a repository without CI; the human was told so before approving the merge).
+- Added `aa.reg.ColourDifference`, `aa.JointCoupling` and the `coupled_dense` route of `aa.JointInversion`. `JointSolvePlan(coupling_list=...)` replaces `cross_regularization_list`, which always raised.
+- Solved for a common source plus consecutive band differences, each with its level separated (as PyAutoArray#770): exact to 1e-9 against 60-digit arithmetic up to coefficients of 1e12.
+- Cost, one laptop core, NumPy, busy machine: 5x (2 bands x 315 pixels) to 22x (4 x 599 pixels, 6.2 s) the independent bands. 9 bands x 1250 pixels extrapolates to about ten minutes a call. RAL and GPU not run.
+- Left to phase 8b: the block-tridiagonal route.
+
+## Original prompt
+
 # Joint inversion phase 5: colour regularization and the coupled dense route
 
 Type: feature

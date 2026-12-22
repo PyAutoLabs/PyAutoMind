@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2872 records across 12 buckets.
+2874 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -291,6 +291,8 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p4a](2026/12/joint-inversion-p4a.md) — `multi_dataset_joint` in autolens_visualization: 12 figures of a joint fit of four exposures.
 - [joint-inversion-p4b](2026/12/joint-inversion-p4b.md) — the `multi_dataset/delaunay_joint` profiling cell (four exposures): JAX and numba runtime and breakdown script…
 - [joint-inversion-p4c](2026/12/joint-inversion-p4c.md) — the `multi_dataset/delaunay_joint` validation chain: the five SLaM stages of `multi_dataset/delaunay`, each on…
+- [joint-inversion-p5](2026/12/joint-inversion-p5.md)
+- [joint-inversion-p6](2026/12/joint-inversion-p6.md)
 - [joint-model-check-fields](2026/12/joint-model-check-fields.md) — a joint lens fit accepts one `MassField` (e.g. an external shear) shared by every dataset; the model check wro…
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)

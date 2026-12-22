@@ -1,3 +1,14 @@
+Phase 6 of the joint inversion epic: multi-wavelength joint fits with colour regularization.
+
+- PRs (merged 2026-12-22): https://github.com/PyAutoLabs/PyAutoGalaxy/pull/904, https://github.com/PyAutoLabs/PyAutoLens/pull/968, https://github.com/PyAutoLabs/autolens_workspace_test/pull/404.
+- `model.cross_regularization = af.Collection(source=af.Model(al.reg.ColourDifference, flux_scale_list=[1.0, prior]))`; checked before the fit, static in the solve plan, rebuilt by the aggregator.
+- New figure `source_colour.png` (Eyes review passed by the human 2026-12-22).
+- `multi_dataset/joint/colour.py` in the smoke tests: JAX = NumPy to 2e-15, zero coupling = independent bands to 2e-16; log evidence 6480 for the true flux scales against 6191 for equal ones.
+- Left to phase 8a: `source_rgb.png`.
+- For a mesh whose vertices are a square lattice, image pixels lie on triangle edges and NumPy and JAX may assign them to different triangles (5% in the evidence of a 69-pixel test). Move the vertices off the lattice in parity tests.
+
+## Original prompt
+
 # Joint inversion phase 6: multi-wavelength wiring of the colour regularization
 
 Type: feature
