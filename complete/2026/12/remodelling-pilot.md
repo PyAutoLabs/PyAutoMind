@@ -1,3 +1,10 @@
+# Remodelling pilot — phase 1
+
+Merged PyAutoBrain#935 at 8e3015a on 2026-12-22. Closes PyAutoBrain#934.
+The read-only reviewer and nine offline tests distinguish repeated conversion edits from different frames. The example found the shared UV conversion already addressed the cost. No scientific code or dispatch changed. All four checks passed. Gate A approved for phase 2.
+
+## Original prompt
+
 # Remodelling — Replay a bounded interferometer architecture review
 
 Type: feature

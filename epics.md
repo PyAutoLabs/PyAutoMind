@@ -204,5 +204,5 @@ epic, never picked standalone.
 ## remodelling
 - title: Remodelling — continuous architectural improvement across PyAutoLabs
 - ledger: draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md
-- status: Gate A passed. Phase 2 approved pending pilot merge and PyAutoBrain availability.
+- status: Pilot merged. Gate A passed. Phase 2 approved.
 - notes: Resume from the ledger. Issue only children in sequence. Gates after phases 1, 4, 7 and 10. No automatic progression.

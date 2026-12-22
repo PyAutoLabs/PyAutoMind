@@ -46,8 +46,8 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 an
 
 ## Phases
 
-1. [Replay a bounded interferometer architecture review](../../../active/remodelling_read_only_pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) awaiting human merge. Gate A approved on 2026-12-22.
-2. [Find recurring maintenance costs independently](remodelling_discovery.md) — approved, pending phase 1 merge and PyAutoBrain availability
+1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
+2. [Find recurring maintenance costs independently](remodelling_discovery.md) — approved with isolated coordination alongside #932
 3. [Rank changes by demonstrated maintenance benefit](remodelling_architectural_judgement.md) — held
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
@@ -81,4 +81,4 @@ Render the dashboard, activity feed and shift digest from common attributed reco
 
 [Phase 1 review](https://github.com/PyAutoLabs/PyAutoBrain/blob/7cbbc90b0e5a6b2db66e425c8bf1202cc235f47b/docs/concepts/remodelling.md) found no justified refactor at PyAutoArray 73fe33df and PyAutoGalaxy ea3412d0. The UV sign correction already shares the conversion. Keep the distinct phase signs. Nine offline tests passed, including a paired correction and different input frames. The serial Brain suite passed with 5,969 passes and 3 skips after an earlier parallel fixture failure. No numerical code changed.
 
-The rule is narrow and recurring benefit is unproven. Recommend a second independently chosen historical case before considering recurring discovery. The human approved proceeding to phase 2 on 2026-12-22. This approval does not extend the phase 1 coordination agreement.
+The rule is narrow and recurring benefit is unproven. Recommend a second independently chosen historical case before considering recurring discovery. The human approved proceeding to phase 2 on 2026-12-22. The human subsequently authorised sharing with #932 for phase 2 only.
