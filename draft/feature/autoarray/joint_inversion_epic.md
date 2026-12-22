@@ -416,8 +416,8 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   first, pending-release), record `complete/2026/12/joint-inversion-p2b-lens.md`. P1 changes `shared_preloads` Delaunay results
   and needs a release note. Next: phase 2c (`draft/feature/workspaces/joint_inversion_p2c_workspace_test.md`).
 - 2026-12-22: phase 2c piloted before planning. Parity is exact (numpy vs JAX and joint vs factor graph, ~1e-16). Two library
-  bugs found and filed: `draft/bug/autoarray/simulator_drops_grid_rotation_when_padding.md` (the D8 simulation recipe drops the
-  roll) and `draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md` (`FitImagingAgg` on offset fits, in both libraries).
+  bugs found and filed: `active/simulator_drops_grid_rotation_when_padding.md` (the D8 simulation recipe drops the
+  roll) and `active/aggregator_offset_fit_mesh_not_moved.md` (`FitImagingAgg` on offset fits, in both libraries).
   With the roll simulated properly the R5.6 witness holds: chi2/N 1.01, wrong conventions lose > 9000 in log evidence.
 
 ## Answers from the human

@@ -20,6 +20,7 @@ Unattended: ready
 Lane: any
 Epic: joint-inversion
 Filed: 2026-12-22
+Issued: 2026-12-22
 
 Diagnosis corrected 2026-12-22 (the first version blamed a missing argument only). `AdaptImages` holds each image-plane mesh
 twice: keyed by galaxy, moved into the reference frame, and keyed by galaxy path, never moved. When a fit's galaxies are not the

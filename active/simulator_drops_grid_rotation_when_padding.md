@@ -21,6 +21,7 @@ Unattended: ready
 Lane: any
 Epic: joint-inversion
 Filed: 2026-12-22
+Issued: 2026-12-22
 
 `SimulatorImaging.via_tracer_from(tracer, grid=grid.subtracted_and_rotated_from(offset, angle))` returns data with the offset
 applied and the rotation dropped, with no warning. `Grid2D.padded_grid_from` rebuilds a uniform grid from the mask: the offset
