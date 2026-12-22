@@ -25,6 +25,7 @@ Phase 5 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "
 | Mock data at the true model, over noise realisations | 32 | all with a simulator |
 | Local shape and degeneracy | 2 gradients per parameter | smooth JAX models only |
 
+- **First:** add `properties` to `DAY_ZERO_EXCLUDED` in `scripts/misc/tooling/catalogue_lifecycle.py`, with a test that a property record from a later release does not un-stamp a runtime baseline (moved here from phase 2).
 - Call the analysis likelihood directly. PyAutoFit's `Fitness` maps rejected models, NaN and infinity to the same value.
 - Reuse `scripts/misc/gradient/fd_sweep.py` and the Delaunay roughness probe in `Science/scratch/delaunay_hilbert_2026-11-01/` (laptop only).
 - A numba result describes numba, not the JAX likelihood.

@@ -19,9 +19,9 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 
 ## Phases
 
-1. [Record every Adaptation experiment](adaptation_experiment_record.md)
-2. [Give every likelihood a stable evidence row](../pyautopulse/pulse_probe_contract.md)
-3. [Show gradients on Pulse from the existing records](../pyautopulse/pulse_gradient_section.md)
+1. [Record every Adaptation experiment](../../../active/adaptation_experiment_record.md)
+2. [Give every likelihood a stable evidence row](../../../active/pulse_probe_contract.md)
+3. [Show gradients on Pulse from the existing records](../../../active/pulse_gradient_section.md)
 4. [Cards for small local experiments](adaptation_local_cards.md)
 5. [Measure likelihood properties](../autolens_profiling/lens_properties.md)
 6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
@@ -41,6 +41,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 ## Log
 
 - 2026-12-22: audit done, previews approved, plan filed on the human's word ("File the plan"). The 11 earlier drafts were rewritten in place and renumbered; phases 1, 3, 4, 14 and 15 are new. No phase started.
+- 2026-12-22: the human launched three phases in auto mode ("do 3 phases in auto mode"): 1, 2 and 3. Each ends at an open PR for the human's /prm; 3 is stacked on 2.
 
 ## Plan (2026-12-22)
 

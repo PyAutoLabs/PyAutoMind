@@ -219,6 +219,7 @@
 - shares: PyAutoBrain with reduce-organ-lists and homeostasis-shift-publish, approved by the human 2026-12-22; edits the maintenance writer, brief composer and its own config file
 - note: merge after the six-task trial shift is composed
 - coordination: shares PyAutoBrain with heart-incident-record, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
+- coordination: shares PyAutoBrain with adaptation-experiment-record, launched by the human in chat 2026-12-22 after the overlap was raised; it edits neither task's files except one section of the batch AGENTS.md
 - repos:
   - PyAutoBrain: feature/homeostasis-fair-order
 
@@ -231,5 +232,43 @@
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
 - coordination: phase 1 (PyAutoBrain#924) merged; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
+- coordination: shares PyAutoBrain with adaptation-experiment-record, launched by the human in chat 2026-12-22 after the overlap was raised; it edits neither task's files except one section of the batch AGENTS.md
 - repos:
   - PyAutoBrain: feature/heart-incident-record
+
+## adaptation-experiment-record
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/925
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/adaptation_experiment_record.md
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-experiment-record
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("do 3 phases in auto mode"); ends at PR-open; merge mode: human /prm
+- coordination: shares PyAutoBrain with homeostasis-fair-order and heart-incident-record; does not edit their files
+- repos:
+  - PyAutoBrain: feature/adaptation-experiment-record
+  - PyAutoMind: feature/adaptation-experiment-record
+
+## pulse-probe-contract
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/113
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/pulse_probe_contract.md
+- worktree: ~/Code/PyAutoLabs-wt/pulse-probe-contract
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("do 3 phases in auto mode"); ends at PR-open; merge mode: human /prm
+- coordination: pulse-gradient-section is stacked on this branch, same session
+- repos:
+  - PyAutoPulse: feature/pulse-probe-contract
+
+## pulse-gradient-section
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/114
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/pulse_gradient_section.md
+- worktree: ~/Code/PyAutoLabs-wt/pulse-gradient-section
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("do 3 phases in auto mode"); ends at PR-open; merge mode: human /prm
+- coordination: stacked on pulse-probe-contract, same session
+- repos:
+  - PyAutoPulse: feature/pulse-gradient-section

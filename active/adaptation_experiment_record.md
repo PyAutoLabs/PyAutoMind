@@ -11,9 +11,10 @@ Unattended: never
 Difficulty: medium
 Epic: adaptation-pulse-insight
 Phase: 1
+Issued: 2026-12-22
 Witness: both past shifts (2026-12-21-am and -pm) are filled in from the saved counters; a shift that runs nothing records why; an unknown value stays unknown
 
-Phase 1 of [Adaptation](adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 1 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 One JSONL in PyAutoMind, one row per experiment, written with the existing `jsonl-upsert` operation of `agents/conductors/batch/_mind_writer.py`. Fields: step id, programme (pulse or insight), research area, question, start and finish, machine, tokens, CPU and GPU time, peak memory, proposed outcome (yes / no / unclear), finding, evidence links, evidence it depends on, the human ruling, and what changed as a result.
 

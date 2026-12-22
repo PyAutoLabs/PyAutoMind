@@ -10,9 +10,10 @@ Unattended: never
 Difficulty: medium
 Epic: adaptation-pulse-insight
 Phase: 3
+Issued: 2026-12-22
 Witness: all 40 likelihood and instrument rows show cost, result and reason, from the optimal set-up or labelled; the page works at 1280 and 390 pixels wide
 
-Phase 3 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 3 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 A first-class Gradients section and an at-a-glance table, using the 77 gradient records already in the Lens catalogue. No new measurement.
 
