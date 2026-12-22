@@ -380,7 +380,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `complete/2026/12/joint-inversion-p1b.md` (phase 1b, merged 2026-12-18, PyAutoArray#750),
   `complete/2026/12/frames-manifest-jacobian.md` (1c),
   `complete/2026/12/joint-inversion-p2a-galaxy.md` (phase 2a, merged 2026-12-19, PyAutoGalaxy#893),
-  `…/autolens/joint_inversion_p2b_lens.md`,
+  `complete/2026/12/joint-inversion-p2b-lens.md` (phase 2b, merged 2026-12-22, PyAutoLens#957),
   `…/workspaces/joint_inversion_p2c_workspace_test.md`,
   `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
   `…/autoarray/joint_inversion_combined_adapt_image.md` (8d). Phase 0's
@@ -405,13 +405,16 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - 2026-12-19: phase 2a DONE (PyAutoGalaxy#893 merged by the human's /prm, pending-release), record
   `complete/2026/12/joint-inversion-p2a-galaxy.md`: `ag.FitImagingJoint`, `ag.AnalysisImagingJoint`,
   `ag.ResultImagingJoint`, `ag.VisualizerImagingJoint` (Delaunay only). Next: phase 2b
-  (`draft/feature/autolens/joint_inversion_p2b_lens.md`).
+  (`complete/2026/12/joint-inversion-p2b-lens.md`).
 - 2026-12-19: research item 6r filed (after phase 6), from the human's review of PyAutoGalaxy#893: decide whether the single-dataset Analysis should become the N = 1 case of the joint one. The outcome is a decision, not an implementation.
 - 2026-12-22: phase 2c gains a check, asked for by the human: does `FitImagingAgg` rebuild exposures with a `DatasetModel` offset correctly? Found by reading during phase 2b (PyAutoLens#957).
 - 2026-12-22: phase 2b IN REVIEW: PyAutoLens#957 is open and green (built in a cloud session, no issue or `active.md` row).
   Reviewed independently: no library defect found. It clashes with PyAutoLens#958 (subhalo centre traced once): each is green
   alone, but merged together `test__positions_likelihood__subhalo_is_the_same_in_every_dataset` fails, because it reads the
   centre back from the instance. Fix the test in #957 before the second of the two merges. Next after the merge: phase 2c.
+- 2026-12-22: phase 2b DONE (PyAutoLens#957 merged by the human's /prm with #958 already in main; the clashing test was fixed
+  first, pending-release), record `complete/2026/12/joint-inversion-p2b-lens.md`. P1 changes `shared_preloads` Delaunay results
+  and needs a release note. Next: phase 2c (`draft/feature/workspaces/joint_inversion_p2c_workspace_test.md`).
 
 ## Answers from the human
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.

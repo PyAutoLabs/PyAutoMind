@@ -1,3 +1,32 @@
+Joint inversion phase 2b (PyAutoLens): `al.FitImagingJoint`, `al.AnalysisImagingJoint`,
+`al.ResultImagingJoint`, `al.VisualizerImagingJoint` and `al.agg.FitImagingJointAgg`, on top of phase 2a.
+
+- The source mesh is traced and relocated once, from the reference dataset, and shared by every dataset (D7b).
+- R5.2 in full: mass, shear and redshift priors must be the same in every dataset, or the fit raises.
+- P1 (commit bba187d18): a `shared_preloads` factor graph with a Delaunay mesh no longer relocates the lead's
+  mesh for each factor. This changes non-lead factors' evidences and NEEDS A RELEASE NOTE (draft text in that
+  commit's message).
+- `FitInterferometer` carries the relocated flag, so an interferometer factor maps onto the joint fit's mesh.
+  If an interferometer leads the graph, its own mesh points can still differ from the joint fit's.
+
+Witness: one dataset equals `al.AnalysisImaging` in numpy and JAX; three exposures with offsets and roll equal one
+stacked inversion to 4e-15; unshared mass, shear or redshift raises; mismatched meshes raise; the aggregator
+rebuilds the log evidence within 1e-10. Not tested: sparse-operator and GPU routes, the aggregator on a factor
+graph, realistic data sizes.
+
+Built in a cloud session without an issue or an `active.md` row; reviewed in a later attended session. That review
+found a clash with PyAutoLens#958 (a subhalo's centre was ray-traced twice with a positions likelihood): one test
+read the traced centre from the instance. Fixed in 4c6ff7e50; both merged by the human's /prm, 2026-12-22
+(Consequence judge). With #958 in, the joint analysis's own `log_likelihood_penalty_from` override is redundant
+but harmless.
+
+Epic `joint-inversion`: phase 2b done; next is 2c (autolens_workspace_test).
+
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/957
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/957
+
+## Original prompt
+
 # Joint inversion phase 2b: joint Fit, Analysis, Result, aggregator and R5 enforcement in PyAutoLens
 
 Type: feature

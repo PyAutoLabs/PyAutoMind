@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 19 in flight",
-  "updated": "2026-12-22T10:48:34Z",
+  "updated": "2026-12-22T10:52:59Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,6 +70,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#957 \u2014 joint-inversion-p2b-lens",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/957",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#955 \u2014 point-json-regime",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/955",
       "prompt": null
@@ -121,12 +127,6 @@
       "text": "pick: Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md",
       "prompt": "Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: euclid_dr1: run the positions gate over DR1 and submit the remodel set",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md",
-      "prompt": "Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md"
     }
   ]
 }
