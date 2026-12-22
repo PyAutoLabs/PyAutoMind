@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2851 records across 12 buckets.
+2853 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -123,6 +123,7 @@ markers; everything below GENERATED is rebuilt.
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
+- [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-only-brief-composer](2026/12/adaptation-only-brief-composer.md) — `batch brief --new --processes adaptation=K --campaigns <ids>` composes an Adaptation-only shift brief (one Ad…
 - [adaptation-orchestrator-plan](2026/12/adaptation-orchestrator-plan.md)
@@ -197,6 +198,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review-group-b](2026/12/data-reduction-review-group-b.md)
 - [data-reduction-review2-fixes](2026/12/data-reduction-review2-fixes.md)
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
+- [dataset-grid-transforms](2026/12/dataset-grid-transforms.md) — `Grid2D.padded_grid_from` keeps a grid's shift, rotation and linear map, so data simulated on a transformed gr…
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
