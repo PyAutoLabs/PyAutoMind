@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 3 |
+| [Pending release](#pending-release) | 2 |
 
 ## Autopilot
 
@@ -1825,10 +1825,10 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health checks</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/159">issue #159</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/413">PyAutoHeart#413</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/160">PyAutoReduce#160</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/39">autoreduce_workspace#39</a>, <a href="https://github.com/PyAutoLabs/autoreduce_assistant/pull/3">autoreduce_assistant#3</a> — ⏳ pending release: PyAutoReduce</summary>
+<details><summary>📋 <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/97">issue #97</a> — issued 2026-12-22 — workspace-dev</summary>
 
 ```
-Use the start-dev skill. active/reduce_induction_docs_health.md
+Use the start-dev skill. active/reduce_assistant_listings.md
 ```
 
 </details>
@@ -3603,7 +3603,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-22 | issued | <a href="active/homeostasis_capacity.md">Evaluate maintenance capacity</a> |
-| 2026-12-22 | issued | <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health…</a> |
+| 2026-12-22 | issued | <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
@@ -3817,10 +3817,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#955](https://github.com/PyAutoLabs/PyAutoLens/pull/955) — `complete/2026/12/point-json-regime.md`
-
-**PyAutoReduce**
-
-- [PyAutoReduce#160](https://github.com/PyAutoLabs/PyAutoReduce/pull/160) — `active/reduce_induction_docs_health.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

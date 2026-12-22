@@ -1,21 +1,19 @@
 
-
-## reduce-induction-docs-health
-- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/159
+## reduce-assistant-listings
+- issue: https://github.com/PyAutoLabs/PyAutoScientist/issues/97
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/413 and https://github.com/PyAutoLabs/PyAutoReduce/pull/160 (merged 2026-12-22)
-- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/39, https://github.com/PyAutoLabs/autoreduce_assistant/pull/3
-- pending-release: PyAutoReduce@https://github.com/PyAutoLabs/PyAutoReduce/pull/160
-- prompt: active/reduce_induction_docs_health.md
-- worktree: ~/Code/PyAutoLabs-wt/reduce-induction-docs-health
-- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- status: workspace-dev
+- prompt: active/reduce_assistant_listings.md
+- worktree: ~/Code/PyAutoLabs-wt/reduce-assistant-listings
+- tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
 - repos:
-  - PyAutoReduce: feature/reduce-induction-docs-health
-  - autoreduce_workspace: feature/reduce-induction-docs-health
-  - autoreduce_assistant: feature/reduce-induction-docs-health
-  - PyAutoHeart: feature/reduce-induction-docs-health
+  - PyAutoScientist: feature/reduce-assistant-listings
+  - PyAutoBroca: feature/reduce-assistant-listings
+  - PyAutoHeart: feature/reduce-assistant-listings
+  - autolens_assistant: feature/reduce-assistant-listings
+  - autoreduce_assistant: feature/reduce-assistant-listings
+  - PyAutoMind: feature/reduce-assistant-listings
 
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
