@@ -49,7 +49,8 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: phase 4 started in auto mode on the human's word ("Start phase 4"): https://github.com/PyAutoLabs/PyAutoBrain/issues/929.
 - 2026-12-22: phase 4 PRs open, reviewed CLEAN: PyAutoPulse#117 and PyAutoInsight#56 first, then PyAutoBrain#930 (re-run its tests once both are merged). `brief --check` shows a held step; `brief --new --campaigns` does not yet.
 - 2026-12-22: phase 4 merged on the human's word ("Prm") and closed out.
-- 2026-12-22: phases 5, 7 and 8 started in auto mode on the human's word: autolens_profiling#570, PyAutoPulse#118, PyAutoInsight#57. Phase 6 waits for the human's answer on the second test point and the 1e-4 tolerance; 9 waits for 6. Phase 5 commits no real records until the human agrees its tolerances.
+- 2026-12-22: phases 5, 7 and 8 started in auto mode on the human's word: autolens_profiling#570, PyAutoPulse#118, PyAutoInsight#57. Phase 9 waits for 6. Phase 5 commits no real records until the human agrees its tolerances.
+- 2026-12-22: human ruling for phase 6 ("yes to both"): keep the 1e-4 gradient tolerance, and add a second, ordinary test point for each likelihood. Phase 6 follows phase 5, which changes the same files.
 
 ## Plan (2026-12-22)
 
@@ -183,7 +184,7 @@ What Heart phases 5 and 6 will touch is inferred from their drafts.
 4. **Mobile (phase 11).** You paused mobile work on 20 December. Does this epic reopen it? I recommend yes, after phase 10, and never using mobile timings as reference speeds.
 5. **Who chooses experiments (phase 15)?** I recommend Adaptation proposes a ranked list and you pick, until there is a track record.
 6. **Budgets (phase 10).** I recommend one Adaptation share with a limit for each programme, and unused budget passing to the other.
-7. **Gradient test points and tolerance (phase 6).** I recommend adding a second, ordinary test point and keeping the current tolerance.
+7. **Gradient test points and tolerance (phase 6).** Decided 22 December: add a second, ordinary test point and keep the current tolerance.
 8. **Rerunning the 73 older gradient records.** Needs RAL and your approval. I recommend waiting for phase 6, so they run once.
 
 #### 6. Not established
