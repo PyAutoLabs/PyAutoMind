@@ -51,6 +51,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: phase 4 merged on the human's word ("Prm") and closed out.
 - 2026-12-22: phases 5, 7 and 8 started in auto mode on the human's word: autolens_profiling#570, PyAutoPulse#118, PyAutoInsight#57. Phase 9 waits for 6. Phase 5 commits no real records until the human agrees its tolerances.
 - 2026-12-22: human ruling for phase 6 ("yes to both"): keep the 1e-4 gradient tolerance, and add a second, ordinary test point for each likelihood. Phase 6 follows phase 5, which changes the same files.
+- 2026-12-22: phase 8 PRs open, reviewed CLEAN: PyAutoInsight#58 (verdict proposal, "consistent", awaits the human ruling) first with a merge commit, then #59. The larger RAL task was left out: the runner allows one NSS setting for that problem.
 
 ## Plan (2026-12-22)
 

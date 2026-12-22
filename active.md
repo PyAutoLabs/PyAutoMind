@@ -38,7 +38,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/57
 - issued: 2026-12-22
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
+- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/59
 - prompt: active/insight_mobile_cards.md
 - worktree: ~/Code/PyAutoLabs-wt/insight-local-experiments
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
@@ -246,3 +248,11 @@
 - coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with adaptation-experiment-record, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-diagnosis
+
+## insight-gaussian-x3-release-drift-verdict-20261222
+- adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
+- issued: 2026-12-22
+- status: awaiting-ruling
+- proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
+- workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
+- prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
