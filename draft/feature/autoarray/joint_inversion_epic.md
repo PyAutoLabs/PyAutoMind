@@ -407,6 +407,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `ag.ResultImagingJoint`, `ag.VisualizerImagingJoint` (Delaunay only). Next: phase 2b
   (`draft/feature/autolens/joint_inversion_p2b_lens.md`).
 - 2026-12-19: research item 6r filed (after phase 6), from the human's review of PyAutoGalaxy#893: decide whether the single-dataset Analysis should become the N = 1 case of the joint one. The outcome is a decision, not an implementation.
+- 2026-12-22: phase 2c gains a check, asked for by the human: does `FitImagingAgg` rebuild exposures with a `DatasetModel` offset correctly? Found by reading during phase 2b (PyAutoLens#957).
 
 ## Answers from the human
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.

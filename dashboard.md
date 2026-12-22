@@ -13,9 +13,9 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 18 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 327 |
+| [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 1 |
+| [Pending release](#pending-release) | 3 |
 
 ## Autopilot
 
@@ -54,7 +54,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 19
+**Highest priority** (filed as `high`) — showing 12 of 20
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -152,7 +152,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 55
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 59
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -226,26 +226,26 @@ Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_wi
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autoarray/give_draw_north_arrow_a_colour_option.md">Give draw_north_arrow a colour option so the north arrow is readable…</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/give_draw_north_arrow_a_colour_option.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/set_sky_frame_north_up_on_the.md">Set sky_frame="north_up" on the point-source datasets in the workspace, so their positions…</a> — autolens_workspace · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/set_sky_frame_north_up_on_the.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md">Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile…</a> — autoarray · medium · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autolens_workspace/interferometer_primary_beam_example.md">Interferometer primary beam: workspace example and docs</a> — autolens_workspace · small · safe · medium</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens_workspace/interferometer_primary_beam_example.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md">Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab</a> — howtolens · medium · safe · medium</summary>
-
-```
-Use the start-dev skill. draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
 ```
 
 </details>
@@ -1916,7 +1916,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 247 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1967,7 +1967,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 61</summary>
+<summary><b>feature</b> — 62</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautoheart/homeostasis_heart_link.md">Link Heart to maintenance outcomes</a> — pyautoheart · medium · supervised · high</summary>
 
@@ -2041,6 +2041,14 @@ Use the start-dev skill. draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autoarray/give_draw_north_arrow_a_colour_option.md">Give draw_north_arrow a colour option so the north arrow is readable…</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/give_draw_north_arrow_a_colour_option.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autolens/positionslh_should_warn_when_the_input_positions.md">PositionsLH should warn when the input positions do not trace together</a> — autolens · small · safe · normal</summary>
 
 ```
@@ -2101,6 +2109,14 @@ Use the start-dev skill. draft/feature/autolens/pointsolver_figure_source_plane_
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/joss_cluster_benchmark_tuning.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/set_sky_frame_north_up_on_the.md">Set sky_frame="north_up" on the point-source datasets in the workspace, so their positions…</a> — autolens_workspace · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/set_sky_frame_north_up_on_the.md
 ```
 
 </details>
@@ -2205,14 +2221,6 @@ Use the start-dev skill. draft/feature/autolens_workspace/oversampled_psf_datase
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/workspace_examples_simulate_cdm_subhalos_and_lin.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/workspaces/restore_multiple_sources_lensing_of_lens.md">Restore lensing-of-lens in the multiple_sources workspace example</a> — workspaces · large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/workspaces/restore_multiple_sources_lensing_of_lens.md
 ```
 
 </details>
@@ -2460,7 +2468,7 @@ Use the start-dev skill. draft/feature/pyautopulse/pulse_probe_contract.md
 </details>
 
 <details>
-<summary><b>bug</b> — 43</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2490,6 +2498,14 @@ Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stal
 
 ```
 Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/workspaces/restore_multiple_sources_lensing_of_lens.md">Restore lensing-of-lens in the multiple_sources workspace example</a> — workspaces · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/workspaces/restore_multiple_sources_lensing_of_lens.md
 ```
 
 </details>
@@ -2606,6 +2622,14 @@ Use the start-dev skill. draft/bug/autolens_workspace_developer/jax_profiling_de
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoarray/adapt_and_adaptsplit_regularization_give_errors.md">Adapt and AdaptSplit regularization give errors or NaN evidence at coefficients…</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/adapt_and_adaptsplit_regularization_give_errors.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autoarray/eager_lax_control_flow_recompiles_per_visualization_call.md">Eager lax control flow recompiles on every fit_for_visualization call</a> — autoarray · medium · supervised · normal</summary>
 
 ```
@@ -2638,6 +2662,14 @@ Use the start-dev skill. draft/bug/autofit/model_identifier_ignores_jax_array_an
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md">Pool workers inherit the fit's SIGTERM handler, so a pooled fit…</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md">LensCalc tangential caustic on a masked grid differs ~27 % in ellipticity…</a> — autogalaxy · medium · supervised · normal</summary>
 
 ```
@@ -2650,6 +2682,14 @@ Use the start-dev skill. draft/bug/autogalaxy/lenscalc_masked_grid_caustic_diffe
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/sersic_mass_profiles_with_index_0_9.md">Sersic mass profiles with index 0.9 or below, and SersicGradient with gradient…</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/sersic_mass_profiles_with_index_0_9.md
 ```
 
 </details>
@@ -2762,14 +2802,6 @@ Use the start-dev skill. draft/bug/pyautomind/generated_hooks_two_mismatches_on_
 
 ```
 Use the start-dev skill. draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/pyautolens/point_source_json_datasets_record_no_regime.md">Point-source JSON datasets record no resolution regime</a> — pyautolens · medium · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/pyautolens/point_source_json_datasets_record_no_regime.md
 ```
 
 </details>
@@ -3777,6 +3809,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 </details>
 
 ## Pending release
+
+**PyAutoArray**
+
+- [PyAutoArray#765](https://github.com/PyAutoLabs/PyAutoArray/pull/765) — `complete/2026/12/point-json-regime.md`
+
+**PyAutoLens**
+
+- [PyAutoLens#955](https://github.com/PyAutoLabs/PyAutoLens/pull/955) — `complete/2026/12/point-json-regime.md`
 
 **PyAutoReduce**
 
