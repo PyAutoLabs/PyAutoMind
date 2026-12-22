@@ -213,7 +213,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/912
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/913
 - prompt: active/homeostasis_capacity.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-capacity
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm

@@ -1753,7 +1753,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_capacity.md">Evaluate maintenance capacity</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/912">issue #912</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_capacity.md">Evaluate maintenance capacity</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/912">issue #912</a> — issued 2026-12-22 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/913">PyAutoBrain#913</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_capacity.md
