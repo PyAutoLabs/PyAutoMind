@@ -1,4 +1,15 @@
 
+## joint-model-check-fields
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/960
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: library-dev
+- prompt: active/joint_model_check_fields_id.md
+- epic: joint-inversion (blocks phase 3)
+- worktree: ~/Code/PyAutoLabs-wt/joint-model-check-fields
+- repos:
+  - PyAutoLens: feature/joint-model-check-fields
+
 ## joint-inversion-p3
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
 - issued: 2026-12-22
