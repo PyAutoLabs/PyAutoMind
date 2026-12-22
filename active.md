@@ -218,7 +218,7 @@
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
 - shares: PyAutoBrain with reduce-organ-lists and homeostasis-shift-publish, approved by the human 2026-12-22; edits the maintenance writer, brief composer and its own config file
 - note: merge after the six-task trial shift is composed
-- coordination: shares PyAutoBrain with heart-incident-record, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
+- coordination: shares PyAutoBrain with heart-incident-record and heart-incident-diagnosis, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
 - coordination: shares PyAutoBrain with adaptation-experiment-record, launched by the human in chat 2026-12-22 after the overlap was raised; it edits neither task's files except one section of the batch AGENTS.md
 - repos:
   - PyAutoBrain: feature/homeostasis-fair-order
@@ -231,7 +231,7 @@
 - prompt: active/heart_incident_record.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
-- coordination: phase 1 (PyAutoBrain#924) merged; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
+- coordination: phase 1 (PyAutoBrain#924) merged; shares PyAutoBrain with heart-incident-diagnosis (stacked on this branch) and homeostasis-fair-order, approved by the human in chat 2026-12-22
 - coordination: shares PyAutoBrain with adaptation-experiment-record, launched by the human in chat 2026-12-22 after the overlap was raised; it edits neither task's files except one section of the batch AGENTS.md
 - repos:
   - PyAutoBrain: feature/heart-incident-record
@@ -272,3 +272,15 @@
 - coordination: stacked on pulse-probe-contract, same session
 - repos:
   - PyAutoPulse: feature/pulse-gradient-section
+
+## heart-incident-diagnosis
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/926
+- issued: 2026-12-22
+- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
+- status: library-dev
+- prompt: active/heart_incident_first_pass_diagnosis.md
+- worktree: ~/Code/PyAutoLabs-wt/heart-incident-diagnosis
+- tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
+- coordination: stacked on heart-incident-record; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
+- repos:
+  - PyAutoBrain: feature/heart-incident-diagnosis
