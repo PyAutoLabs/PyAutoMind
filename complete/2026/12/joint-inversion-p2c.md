@@ -1,3 +1,18 @@
+## joint-inversion-p2c
+- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/401
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/402
+- summary: `scripts/multi_dataset/joint/` in autolens_workspace_test: `parity.py`, `shift_and_roll.py`, `mismatched_mesh.py` and `aggregator_offset.py` (all in smoke, 5-16 s each), `timings.py` (not in smoke) and the shared `joint_util.py`.
+- parity: JAX vs NumPy, one exposure vs `AnalysisImaging`, and two bands vs the factor graph agree to 8 decimal places.
+- thresholds, accepted by the human 2026-12-22: chi-squared per pixel 0.9-1.1 for the true convention and above 1.5 for wrong ones; wrong conventions lose more than 100 in Delaunay log evidence; the offset pair within 3 sigma (126) of an unshifted pair.
+- measured: true 1.04 and 1.01, wrong 13.7-25.3; wrong conventions lose 9395-19568; the offset pair is 26 below the unshifted pair.
+- open: the offset pair is below the unshifted pair for all five seeds, by 16-38. Small, but systematic; cause not found.
+- timings on a laptop CPU: compile 4-8 / 5-8 / 13-16 s and 0.2 / 0.3-0.4 / 0.6-1.1 s per call for 2 / 4 / 8 exposures.
+- trap: PyAuto keeps a persistent JAX compile cache, so a compile-time measurement must switch it off (`jax_enable_compilation_cache`).
+- found while piloting, fixed first: `dataset-grid-transforms`, `adapt-mesh-dataset-transform`.
+
+## Original prompt
+
 # Joint inversion phase 2c: parity, shift-and-roll witness and timings in autolens_workspace_test
 
 Type: feature

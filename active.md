@@ -1,16 +1,4 @@
 
-## joint-inversion-p2c
-- issue: https://github.com/PyAutoLabs/autolens_workspace_test/issues/401
-- issued: 2026-12-22
-- session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/402
-- prompt: active/joint_inversion_p2c_workspace_test.md
-- epic: joint-inversion (phase 2c)
-- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p2c
-- repos:
-  - autolens_workspace_test: feature/joint-inversion-p2c
-
 ## adapt-evidence-failures
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766
 - issued: 2026-12-22

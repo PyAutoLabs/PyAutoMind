@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2853 records across 12 buckets.
+2854 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -276,6 +276,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p1b](2026/12/joint-inversion-p1b.md)
 - [joint-inversion-p2a-galaxy](2026/12/joint-inversion-p2a-galaxy.md)
 - [joint-inversion-p2b-lens](2026/12/joint-inversion-p2b-lens.md)
+- [joint-inversion-p2c](2026/12/joint-inversion-p2c.md) — `scripts/multi_dataset/joint/` in autolens_workspace_test: `parity.py`, `shift_and_roll.py`, `mismatched_mesh.…
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
