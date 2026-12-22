@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 16 in flight",
-  "updated": "2026-12-22T00:01:13Z",
+  "headline": "RED \u2014 22 picks \u00b7 17 in flight",
+  "updated": "2026-12-22T00:01:41Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -112,12 +112,6 @@
     },
     {
       "severity": "info",
-      "text": "pick: Reconcile stale candidates and surface starvation",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_selection.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_selection.md"
-    },
-    {
-      "severity": "info",
       "text": "pick: Link Heart to maintenance outcomes",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautoheart/homeostasis_heart_link.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautoheart/homeostasis_heart_link.md"
@@ -127,6 +121,12 @@
       "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Physical model check when speeding up smoke tests",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
+      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
     }
   ]
 }
