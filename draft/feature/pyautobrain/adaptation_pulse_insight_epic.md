@@ -47,6 +47,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: for phase 5: a property probe or metric may not have "score" in its name (the no-overall-score rule), and `DAY_ZERO_EXCLUDED` in autolens_profiling must gain `properties` first.
 - 2026-12-22: phases 1, 2 and 3 merged on the human's word ("Merge when green") and closed out.
 - 2026-12-22: phase 4 started in auto mode on the human's word ("Start phase 4"): https://github.com/PyAutoLabs/PyAutoBrain/issues/929.
+- 2026-12-22: phase 4 PRs open, reviewed CLEAN: PyAutoPulse#117 and PyAutoInsight#56 first, then PyAutoBrain#930 (re-run its tests once both are merged). `brief --check` shows a held step; `brief --new --campaigns` does not yet.
 
 ## Plan (2026-12-22)
 
