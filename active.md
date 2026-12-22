@@ -3,7 +3,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
-- status: library-dev (--auto, human in chat 2026-12-22)
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/770
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/965
+- merge-order: PyAutoArray#770 first; PyAutoLens#965 is red until it merges
 - prompt: active/exact_constant_mode_in_curvature_reg_matrix.md
 - epic: regularization-evidence-precision (phase 1 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/adapt-constant-mode
