@@ -1745,7 +1745,7 @@ Use the start-dev skill. active/homeostasis_fair_order.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_heart_link.md">Link Heart to maintenance outcomes</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/415">issue #415</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_heart_link.md">Link Heart to maintenance outcomes</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/415">issue #415</a> — issued 2026-12-22 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/416">PyAutoHeart#416</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_heart_link.md
@@ -1753,7 +1753,7 @@ Use the start-dev skill. active/homeostasis_heart_link.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_shift_publish.md">Rebuild the Homeostasis page after each shift</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/914">issue #914</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_shift_publish.md">Rebuild the Homeostasis page after each shift</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/914">issue #914</a> — issued 2026-12-22 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/917">PyAutoBrain#917</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_shift_publish.md

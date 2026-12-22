@@ -182,7 +182,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/415
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/416
 - prompt: active/homeostasis_heart_link.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-heart-link
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
@@ -193,7 +194,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/914
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/917
 - prompt: active/homeostasis_shift_publish.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-shift-publish
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
