@@ -1878,7 +1878,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p3_same_wavelength.md">Joint inversion phase 3: same_wavelength examples in autolens_workspace</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/766">issue #766</a> — issued 2026-12-22 — workspace-dev — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
+<details><summary>📋 <a href="active/joint_inversion_p3_same_wavelength.md">Joint inversion phase 3: same_wavelength examples in autolens_workspace</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/766">issue #766</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge (after PyAutoLens#962 and the next library release) — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/767">autolens_workspace#767</a> — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
@@ -1886,7 +1886,7 @@ Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p4a_figures.md">Joint inversion phase 4a: same-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/25">issue #25</a> — issued 2026-12-22 — workspace-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p4a_figures.md">Joint inversion phase 4a: same-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/25">issue #25</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge (after the human's Eyes review) — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/26">autolens_visualization#26</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p4a_figures.md
@@ -1894,7 +1894,7 @@ Use the start-dev skill. active/joint_inversion_p4a_figures.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_model_check_fields_id.md">AnalysisImagingJoint raises for every lens model with a MassField</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/960">issue #960</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_model_check_fields_id.md">AnalysisImagingJoint raises for every lens model with a MassField</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/960">issue #960</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/962">PyAutoLens#962</a></summary>
 
 ```
 Use the start-dev skill. active/joint_model_check_fields_id.md

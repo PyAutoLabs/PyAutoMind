@@ -14,7 +14,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/960
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/962
 - prompt: active/joint_model_check_fields_id.md
 - epic: joint-inversion (blocks phase 3)
 - worktree: ~/Code/PyAutoLabs-wt/joint-model-check-fields
@@ -25,7 +26,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge (after PyAutoLens#962 and the next library release)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/767
 - prompt: active/joint_inversion_p3_same_wavelength.md
 - epic: joint-inversion (phase 3)
 - release-gate: PyAutoArray
@@ -39,13 +41,13 @@
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge (after the human's Eyes review)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/26
 - prompt: active/joint_inversion_p4a_figures.md
 - epic: joint-inversion (phase 4a)
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4a
 - repos:
   - autolens_visualization: feature/joint-inversion-p4a
-  - PyAutoEyes: feature/joint-inversion-p4a
 
 ## adapt-evidence-failures
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766

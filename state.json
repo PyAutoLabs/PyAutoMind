@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 22 in flight",
-  "updated": "2026-12-22T13:16:53Z",
+  "updated": "2026-12-22T13:29:24Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,24 @@
       "text": "Give the longest-waiting kind of problem the next turn \u2014 library-shipped",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/918",
       "prompt": "Use the start-dev skill. active/homeostasis_fair_order.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Joint inversion phase 3: same_wavelength examples in autolens_workspace \u2014 workspace-shipped, awaiting-merge (after PyAutoLens#962 and the next library release)",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/767",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Joint inversion phase 4a: same-wavelength figures and their Eyes review \u2014 workspace-shipped, awaiting-merge (after the human's Eyes review)",
+      "url": "https://github.com/PyAutoLabs/autolens_visualization/pull/26",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p4a_figures.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "AnalysisImagingJoint raises for every lens model with a MassField \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/962",
+      "prompt": "Use the start-dev skill. active/joint_model_check_fields_id.md"
     },
     {
       "severity": "yellow",
@@ -109,24 +127,6 @@
       "text": "pending release: PyAutoLens PyAutoLens#957 \u2014 joint-inversion-p2b-lens",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/957",
       "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#955 \u2014 point-json-regime",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/955",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoLens's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Five multi_dataset tutorials fit their last dataset several times, not every dataset",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md",
-      "prompt": "Use the start-dev skill. draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md"
     }
   ]
 }

@@ -4,7 +4,6 @@ Type: feature
 Target: autolens_visualization
 Repos:
 - autolens_visualization
-- PyAutoEyes
 Themes:
 - multi-band
 - visualization
@@ -27,7 +26,7 @@ Phase 4a of the `joint-inversion` epic (`draft/feature/autoarray/joint_inversion
 ## Scope
 
 - `autolens_visualization`: domain `multi_dataset_joint`: a true model, a simulator, a tracked dataset (4 Euclid-like exposures, 0.1", sub-pixel dithers, a 0.5 degree roll spread) and one producer rendering every `VisualizerImagingJoint` figure.
-- `PyAutoEyes`: the domain in `DOMAIN_ORDER`.
+- `PyAutoEyes`: no change. `DOMAIN_ORDER` was removed; the dashboard lists every manifest domain alphabetically.
 
 ## Gate
 
