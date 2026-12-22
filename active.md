@@ -246,7 +246,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/417
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/418
 - prompt: active/heart_reason_identity_and_history.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-reason-identity
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
