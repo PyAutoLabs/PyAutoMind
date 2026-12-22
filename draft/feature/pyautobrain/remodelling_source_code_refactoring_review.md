@@ -46,7 +46,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Only phase 
 
 ## Phases
 
-1. [Replay a bounded interferometer architecture review](../../../active/remodelling_read_only_pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) planned pending release of the heart-recovery-in-auto claim (#932)
+1. [Replay a bounded interferometer architecture review](../../../active/remodelling_read_only_pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) in development with human-approved coordination alongside #932
 2. [Find recurring maintenance costs independently](remodelling_discovery.md) — held
 3. [Rank changes by demonstrated maintenance benefit](remodelling_architectural_judgement.md) — held
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held

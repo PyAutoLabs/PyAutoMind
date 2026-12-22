@@ -222,6 +222,7 @@
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
 
 ## heart-recovery-in-auto
+- coordination: remodelling-pilot (human approved phase 1 only, isolated review files, no shared infrastructure)
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/932
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
@@ -240,3 +241,15 @@
 - prompt: active/cluster_usability_certified_solve_speed.md
 - next: RAL jobs written and copied, not submitted: smoke, then speed_cpu.sh and speed_gpu.sh, each on the human's go; stop for the human's decision after the timings
 - tier: judge — merge mode: human /prm
+
+## remodelling-pilot
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/934
+- issued: 2026-12-22
+- session: Codex (WSL), ID unavailable
+- status: library-dev
+- prompt: active/remodelling_read_only_pilot.md
+- worktree: ~/Code/PyAutoLabs-wt/remodelling-pilot
+- tier: supervised, human /prm
+- coordination: heart-recovery-in-auto (human approved phase 1 only, separate files)
+- repos:
+  - PyAutoBrain: feature/remodelling-pilot
