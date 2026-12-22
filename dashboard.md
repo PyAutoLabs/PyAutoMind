@@ -2032,7 +2032,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/pulse_likelihood_sections.md">Show likelihood properties on Pulse</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/118">issue #118</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/pulse_likelihood_sections.md">Show likelihood properties on Pulse</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/118">issue #118</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/119">PyAutoPulse#119</a></summary>
 
 ```
 Use the start-dev skill. active/pulse_likelihood_sections.md

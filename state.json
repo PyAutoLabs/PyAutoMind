@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-22T21:29:43Z",
+  "updated": "2026-12-22T21:30:59Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,6 +70,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Show likelihood properties on Pulse \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/119",
+      "prompt": "Use the start-dev skill. active/pulse_likelihood_sections.md"
+    },
+    {
+      "severity": "yellow",
       "text": "human review: multi-plane cross-validation (library tests + workspace guide)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/human_review/autolens/multi_plane_cross_validation_review.md",
       "prompt": "Walk me through the completed work described in `draft/human_review/autolens/multi_plane_cross_validation_review.md` so I can sign it off.\n\n1. Read the prompt: what was asked, and what it claims shipped.\n2. Find the evidence \u2014 the merged PR(s), the commits, the `complete/` record \u2014\n   and read the actual diff, not the description of it.\n3. Report what changed, what it does NOT cover, and anything you would have\n   done differently. Call out behaviour changes and test gaps explicitly.\n\nChange nothing while reviewing. When I sign it off, retire the prompt from the\nPyAutoMind checkout (`python3 scripts/lifecycle.py record <slug> --date\n<YYYY-MM-DD> --from-file <body> --apply`, then `git rm` the prompt) and\nregenerate the dashboard. If I do not sign it off, file the follow-up with\n`/intake` instead.\n"
@@ -121,12 +127,6 @@
       "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#965 \u2014 adapt-constant-mode",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/965",
-      "prompt": null
     }
   ]
 }
