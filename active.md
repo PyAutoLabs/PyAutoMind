@@ -1,4 +1,16 @@
 
+## joint-fit-combined
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/963
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
+- status: library-dev
+- prompt: active/joint_fit_combined_figure.md
+- epic: joint-inversion (from the 4a Eyes review)
+- worktree: ~/Code/PyAutoLabs-wt/joint-fit-combined
+- repos:
+  - PyAutoGalaxy: feature/joint-fit-combined
+  - PyAutoLens: feature/joint-fit-combined
+
 ## certified-solver-local-refinement
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/961
 - issued: 2026-12-22
