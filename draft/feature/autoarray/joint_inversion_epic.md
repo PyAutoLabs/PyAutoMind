@@ -408,6 +408,10 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   (`draft/feature/autolens/joint_inversion_p2b_lens.md`).
 - 2026-12-19: research item 6r filed (after phase 6), from the human's review of PyAutoGalaxy#893: decide whether the single-dataset Analysis should become the N = 1 case of the joint one. The outcome is a decision, not an implementation.
 - 2026-12-22: phase 2c gains a check, asked for by the human: does `FitImagingAgg` rebuild exposures with a `DatasetModel` offset correctly? Found by reading during phase 2b (PyAutoLens#957).
+- 2026-12-22: phase 2b IN REVIEW: PyAutoLens#957 is open and green (built in a cloud session, no issue or `active.md` row).
+  Reviewed independently: no library defect found. It clashes with PyAutoLens#958 (subhalo centre traced once): each is green
+  alone, but merged together `test__positions_likelihood__subhalo_is_the_same_in_every_dataset` fails, because it reads the
+  centre back from the instance. Fix the test in #957 before the second of the two merges. Next after the merge: phase 2c.
 
 ## Answers from the human
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.
