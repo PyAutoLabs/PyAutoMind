@@ -3,7 +3,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/91
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/92
 - prompt: active/joint_inversion_p4c_inference.md
 - epic: joint-inversion (phase 4c)
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4c

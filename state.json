@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-22T17:43:54Z",
+  "updated": "2026-12-22T18:00:20Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -64,6 +64,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/92",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p4c_inference.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Give every likelihood a stable evidence row \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/115",
       "prompt": "Use the start-dev skill. active/pulse_probe_contract.md"
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 adapt-mesh-dataset-transform",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#964 \u2014 joint-fit-combined",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/964",
       "prompt": null
     }
   ]

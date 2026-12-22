@@ -2048,7 +2048,7 @@ Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p4c_inference.md">Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/91">issue #91</a> — issued 2026-12-22 — workspace-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p4c_inference.md">Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/91">issue #91</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/92">autolens_inference#92</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p4c_inference.md
