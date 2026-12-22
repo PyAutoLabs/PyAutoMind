@@ -33,7 +33,7 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/964
 - prompt: active/joint_fit_combined_figure.md
 - epic: joint-inversion (from the 4a Eyes review)
-- update: 2026-12-22, at the human's request, `fit_combined.png` ends with a row stacking every dataset in the reference frame
+- update: 2026-12-22, at the human's request, joint fits also write `fit_stack.png`, the stack of every dataset in the reference frame
 - worktree: ~/Code/PyAutoLabs-wt/joint-fit-combined
 - repos:
   - PyAutoGalaxy: feature/joint-fit-combined
@@ -81,7 +81,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, before the stacked row the human then asked for, which awaits their look; merge after PyAutoGalaxy#902 and PyAutoLens#964)
+- status: workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, before the `fit_stack.png` the human then asked for, which awaits their look; merge after PyAutoGalaxy#902 and PyAutoLens#964)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/26
 - prompt: active/joint_inversion_p4a_figures.md
 - epic: joint-inversion (phase 4a)

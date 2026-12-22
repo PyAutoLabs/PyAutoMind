@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-22T15:38:12Z",
+  "updated": "2026-12-22T15:43:12Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "severity": "yellow",
-      "text": "Joint inversion phase 4a: same-wavelength figures and their Eyes review \u2014 workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, before the stacked row the human then asked for, which awaits\u2026",
+      "text": "Joint inversion phase 4a: same-wavelength figures and their Eyes review \u2014 workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, before the `fit_stack.png` the human then asked for, which\u2026",
       "url": "https://github.com/PyAutoLabs/autolens_visualization/pull/26",
       "prompt": "Use the start-dev skill. active/joint_inversion_p4a_figures.md"
     },
