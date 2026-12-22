@@ -52,20 +52,6 @@
 - repos:
   - PyAutoPulse: feature/pulse-likelihood-properties
 
-## insight-local-experiments
-- issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/57
-- issued: 2026-12-22
-- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
-- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/59
-- prompt: active/insight_mobile_cards.md
-- worktree: ~/Code/PyAutoLabs-wt/insight-local-experiments
-- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
-- coordination: none
-- repos:
-  - PyAutoInsight: feature/insight-local-experiments
-
 ## matern-relative-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
 - issued: 2026-12-22

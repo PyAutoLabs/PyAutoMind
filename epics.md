@@ -198,5 +198,5 @@ epic, never picked standalone.
 ## adaptation-pulse-insight
 - title: Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard
 - ledger: draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
-- status: FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1 to 4 MERGED 2026-12-22; phases 5, 7 and 8 in progress in auto mode
+- status: FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1 to 4 and 8 MERGED 2026-12-22; phases 5 and 7 in progress in auto mode
 - notes: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for heart-recovery phase 5 (PyAutoBrain#918 merged 2026-12-22); phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.

@@ -26,7 +26,7 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 5. [Measure likelihood properties](../../../active/lens_properties.md)
 6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
 7. [Show likelihood properties on Pulse](../../../active/pulse_likelihood_sections.md)
-8. [Run bounded inference experiments](../../../active/insight_mobile_cards.md)
+8. [Run bounded inference experiments](../../../complete/2026/12/insight-local-experiments.md)
 9. [Schedule runtime, property and gradient experiments](../pyautopulse/pulse_experiment_cards.md)
 10. [Run Pulse and Insight independently](adaptation_tracks.md)
 11. [Enforce limits and run on small machines](adaptation_mobile.md)
@@ -52,6 +52,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: phases 5, 7 and 8 started in auto mode on the human's word: autolens_profiling#570, PyAutoPulse#118, PyAutoInsight#57. Phase 9 waits for 6. Phase 5 commits no real records until the human agrees its tolerances.
 - 2026-12-22: human ruling for phase 6 ("yes to both"): keep the 1e-4 gradient tolerance, and add a second, ordinary test point for each likelihood. Phase 6 follows phase 5, which changes the same files.
 - 2026-12-22: phase 8 PRs open, reviewed CLEAN: PyAutoInsight#58 (verdict proposal, "consistent", awaits the human ruling) first with a merge commit, then #59. The larger RAL task was left out: the runner allows one NSS setting for that problem.
+- 2026-12-22: phase 8 merged on the human's word ("prm the phase 8 PRs") and closed out. The verdict still awaits the human ruling.
 
 ## Plan (2026-12-22)
 
