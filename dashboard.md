@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
-| [Epics](#epics) | 32 |
+| [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 341 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1705,6 +1705,43 @@ Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_prevention.md
 </details>
 
 <details>
+<summary><b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — 3 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — ledger: <code>active/investigate_why_adapt_and_adaptsplit_give_failed.md</code> — phase 1 planned, awaiting plan approval (2026-12-22)</summary>
+
+```
+Continue the 'Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default' epic. Its canonical state lives in active/investigate_why_adapt_and_adaptsplit_give_failed.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Order set by the human 2026-12-22. Phases 1 draft/bug/autoarray/exact_constant_mode_in_curvature_reg_matrix.md, 2 draft/bug/autoarray/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/exact_constant_mode_in_curvature_reg_matrix.md">Handle the constant mode of F+H exactly, so large regularization coefficients give…</a> — autoarray · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/exact_constant_mode_in_curvature_reg_matrix.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the jitter…</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/matern_relative_jitter_default.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/power_regularization_as_default.md">Should the *Power regularization classes be the default from now on?</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/power_regularization_as_default.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>certified-positive-solver</b> — 2 queued prompt(s) — ⚠️ not in <code>epics.md</code></summary>
 
 <details><summary>📋 <a href="draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md"><code>jax.jit(jax.vmap(fn))</code> at B=50 returns wrong HST-scale inversion log likelihoods on an A100</a> — autoarray · medium · supervised · high</summary>
@@ -1862,7 +1899,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/766">issue #766</a> — issued 2026-12-22 — awaiting-input</summary>
+<details><summary>📋 <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/766">issue #766</a> — issued 2026-12-22 — decided (human 2026-12-22, in chat: option b, then Matern, then ask about *Power defaults)</summary>
 
 ```
 Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed.md
@@ -2025,7 +2062,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 257 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
