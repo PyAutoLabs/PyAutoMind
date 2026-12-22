@@ -2,7 +2,6 @@
 
 **Contents**
 
-- [joint-inversion-p4c](#joint-inversion-p4c)
 - [issue-templates-route-bugs-to-hub](#issue-templates-route-bugs-to-hub)
 - [isothermal-ell-sph-oversampling-at-the-cusp](#isothermal-ell-sph-oversampling-at-the-cusp)
 - [remote-mcp-deployment-tiers](#remote-mcp-deployment-tiers)
@@ -13,15 +12,6 @@
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
 
 <!-- toc:end -->
-
-## joint-inversion-p4c
-- status: planned — unblocked 2026-12-22
-- planned: 2026-12-22
-- prompt: draft/feature/autolens_inference/joint_inversion_p4c_inference.md
-- classification: workspace
-- suggested-branch: feature/joint-inversion-p4c
-- affected-repos:
-  - autolens_inference
 
 ## issue-templates-route-bugs-to-hub
 - status: ready — all blocking claims released 2026-11-18

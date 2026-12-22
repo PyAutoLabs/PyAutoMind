@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 33 |
-| [In flight](#in-flight) | 20 |
-| [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 341 |
+| [In flight](#in-flight) | 21 |
+| [Planned](#planned) | 8 |
+| [Backlog](#backlog) | 340 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1355,7 +1355,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 7 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 6 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1393,14 +1393,6 @@ Use the start-dev skill. draft/feature/autoarray/joint_inversion_combined_adapt_
 
 ```
 Use the start-dev skill. draft/feature/autoarray/joint_inversion_rectangular_mesh_defining_grid.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens_inference/joint_inversion_p4c_inference.md">Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood</a> — autolens_inference · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p4c_inference.md
 ```
 
 </details>
@@ -1931,6 +1923,14 @@ Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
 
 </details>
 
+<details><summary>📋 <a href="active/joint_inversion_p4c_inference.md">Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/91">issue #91</a> — issued 2026-12-22 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/joint_inversion_p4c_inference.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -1968,15 +1968,7 @@ Use the start-dev skill. active/start_here_multistart_compile_time.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>9</b> task(s)</summary>
-
-<details><summary>📋 <b>joint-inversion-p4c</b> — planned 2026-12-22 — planned — unblocked 2026-12-22</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p4c_inference.md
-```
-
-</details>
+<summary><b>8</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -2046,7 +2038,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 256 · local-dev 36 · ral 28 · wsl-data 23 · gpu 1
+Lanes: any 255 · local-dev 36 · ral 28 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3732,8 +3724,8 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-22 | planned | <a href="planned.md#joint-inversion-p4c">joint-inversion-p4c</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
+| 2026-12-22 | issued | <a href="active/joint_inversion_p4c_inference.md">Joint inversion phase 4c: validation chain for the same-wavelength…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p3_same_wavelength.md">Joint inversion phase 3: same_wavelength examples in…</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | issued | <a href="active/heart_incident_record.md">Heart incidents: the durable record, identity and lifecycle</a> |

@@ -1,4 +1,15 @@
 
+## joint-inversion-p4c
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/91
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: workspace-dev
+- prompt: active/joint_inversion_p4c_inference.md
+- epic: joint-inversion (phase 4c)
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4c
+- repos:
+  - autolens_inference: feature/joint-inversion-p4c
+
 ## adapt-constant-mode
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
 - issued: 2026-12-22
