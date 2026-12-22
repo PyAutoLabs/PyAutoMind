@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1355,7 +1355,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 4 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 5 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1369,6 +1369,14 @@ Continue the 'Joint inversions across datasets — same-wavelength multi-image (
 
 ```
 Use the start-dev skill. draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/joint_model_check_misses_fixed_cosmology.md">joint_model_check does not compare fixed cosmologies between datasets</a> — autolens · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/joint_model_check_misses_fixed_cosmology.md
 ```
 
 </details>
@@ -2017,7 +2025,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 255 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3802,7 +3810,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-148 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+149 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3847,7 +3855,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobroca/broca_communication_contract.md`
 - `draft/feature/pyautobroca/broca_communication_documentation_and_workspaces.md`
 - `draft/feature/pyautobroca/broca_communication_pilot.md`
-- _… and 108 more_
+- _… and 109 more_
 
 </details>
 

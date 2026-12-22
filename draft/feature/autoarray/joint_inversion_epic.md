@@ -434,3 +434,4 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - Found on the way: `AnalysisImagingJoint` raised for any lens with a shared `MassField`, i.e. the workspace's way of holding a shear. Fix: https://github.com/PyAutoLabs/PyAutoLens/pull/962.
 - Phase 4a: https://github.com/PyAutoLabs/autolens_visualization/pull/26 (`active/joint_inversion_p4a_figures.md`), 11 figures. PyAutoEyes needs no change.
 - STOPPED at the D11 gate: 4b (profiling) and 4c (inference) start only after the human's Eyes review of 4a passes. Neither has a prompt yet.
+- Phase 3 evidence: a real Nautilus fit with `modeling.py` recovers the simulated lens (Einstein radius 1.6002 +- 0.0003, true 1.6; mass and shear within 1.3 sigma). Points for the 4a Eyes review are listed in autolens_visualization#26. `draft/bug/autolens/joint_model_check_misses_fixed_cosmology.md` filed.
