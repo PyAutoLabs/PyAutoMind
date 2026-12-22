@@ -12,6 +12,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: high
 Status: formalised
+Issued: 2026-12-22
 Consequence: judge
 Witness: a write-up with a table of failures and false evidence peaks for every Adapt-family class over the full default prior, on imaging and interferometer data, NumPy and JAX; the term that goes wrong is isolated by measurement; and one recommended fix is given with its measured effect on failures, run time and the coefficients of past fits.
 Review-minutes: 9

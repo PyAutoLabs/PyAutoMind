@@ -1,4 +1,13 @@
 
+## adapt-evidence-failures
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
+- status: research (no claim/worktree; no library edits)
+- prompt: active/investigate_why_adapt_and_adaptsplit_give_failed.md
+- note: scripts and results in Science/scratch/adapt_evidence_failures; recommendation only, the human chooses the fix
+- tier: supervised — merge mode: human /prm (no PR expected)
+
 ## reduce-organ-lists
 - issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/158
 - issued: 2026-12-22
