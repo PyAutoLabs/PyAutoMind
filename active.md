@@ -256,7 +256,7 @@
 - session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
 - status: research (timing runs in Science/development/cluster_solver_flags, RAL only; no claim/worktree)
 - prompt: active/cluster_usability_certified_solve_speed.md
-- next: RAL jobs written and copied, not submitted: smoke, then speed_cpu.sh and speed_gpu.sh, each on the human's go; stop for the human's decision after the timings
+- next: RAL jobs submitted 2026-12-22 on the human's go: smoke 425138, A100 425139, CPU 425143 (arrays start only if the smoke passes); pull with hpc/sync, run scripts/speed/summarise.py, then stop for the human's decision
 - tier: judge — merge mode: human /prm
 
 ## remodelling-pilot
