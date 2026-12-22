@@ -1,5 +1,19 @@
 
 
+## reduce-induction-docs-health
+- issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/159
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/reduce_induction_docs_health.md
+- worktree: ~/Code/PyAutoLabs-wt/reduce-induction-docs-health
+- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- repos:
+  - PyAutoReduce: feature/reduce-induction-docs-health
+  - autoreduce_workspace: feature/reduce-induction-docs-health
+  - autoreduce_assistant: feature/reduce-induction-docs-health
+  - PyAutoHeart: feature/reduce-induction-docs-health
+
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
 - issued: 2026-11-20
