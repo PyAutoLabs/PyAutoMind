@@ -1,4 +1,4 @@
-# `FitImagingAgg` rebuilds offset or rotated pixelized fits with the wrong mesh
+# Reloaded and jitted fits use an untransformed mesh when the dataset has an offset or rotation
 
 Type: bug
 Target: PyAutoGalaxy
@@ -14,16 +14,28 @@ Autonomy: supervised
 Priority: high
 Status: formalised
 Consequence: judge
-Witness: a unit test in each of PyAutoGalaxy and PyAutoLens saves a Delaunay fit with a fixed offset and roll, rebuilds it with `FitImagingAgg` and gets the live log evidence to 1e-8 relative. It fails on main.
+Witness: a unit test in each of PyAutoGalaxy and PyAutoLens saves a Delaunay fit with a fixed offset and roll, rebuilds it with `FitImagingAgg` and gets the live log evidence to 1e-8 relative; the fit returned by `jax.jit(fit_from)` agrees with numpy for a fixed and a free offset; a `grid_linear_map` moves the mesh. All fail on main.
 Review-minutes: 15
 Unattended: ready
 Lane: any
 Epic: joint-inversion
 Filed: 2026-12-22
 
-`agg_util.adapt_images_from` calls `AdaptImages.updated_via_instance_from` without the `dataset_model`, so the saved image-plane
-mesh stays in the dataset's own frame while `FitDataset.grids` moves the data grid. The rebuilt fit, and any source plot made
-from it, is wrong whenever `DatasetModel` has an offset or rotation. The search itself is not affected.
+Diagnosis corrected 2026-12-22 (the first version blamed a missing argument only). `AdaptImages` holds each image-plane mesh
+twice: keyed by galaxy, moved into the reference frame, and keyed by galaxy path, never moved. When a fit's galaxies are not the
+objects the first dictionary was keyed by, `image_plane_mesh_grid_for_galaxy` falls back to the second, so the mesh stays in the
+dataset's own frame while `FitDataset.grids` moves the data grid. This happens:
+
+- in `FitImagingAgg`, PyAutoGalaxy and PyAutoLens (table below);
+- in the fit returned by `jax.jit(analysis.fit_from)`: log evidence 3311.779 against 3294.769 for the numpy fit, mesh 1.1" out.
+
+Likelihoods evaluated during a search use the first dictionary, so an offset or rotation is right there. Separately,
+`updated_via_instance_from` never applies `DatasetModel.grid_linear_map` to the mesh (0.155" out in the test case), which does
+affect the live likelihood of an `AnalysisImaging` with a linear map. No released version has `grid_linear_map`.
+
+Fix, prototyped (the PyAutoGalaxy and PyAutoLens suites it touches pass): the fits give `GalaxiesToInversion` /
+`TracerToInversion` their `dataset_model`, the fallback transforms the mesh with it, and both routes use
+`DatasetModel.transformed_grid_from`.
 
 Measured 2026-12-22 on main, offset (0.037, -0.052)" and roll 20 degrees, Delaunay source:
 
@@ -34,5 +46,4 @@ Measured 2026-12-22 on main, offset (0.037, -0.052)" and roll 20 degrees, Delaun
 | PyAutoGalaxy | none | 1896.656 | 1896.656 |
 | PyAutoGalaxy | offset + roll | 1674.866 | 1870.363 |
 
-`al.agg.FitImagingJointAgg` passes the `dataset_model` and is right; use it as the reference. The instance whose
-`dataset_model` is used must be the one being rebuilt (a free offset differs from sample to sample), not the prior medians.
+`al.agg.FitImagingJointAgg` is right; use it as the reference.

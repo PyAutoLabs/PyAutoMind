@@ -1381,7 +1381,7 @@ Use the start-dev skill. draft/bug/autoarray/simulator_drops_grid_rotation_when_
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md"><code>FitImagingAgg</code> rebuilds offset or rotated pixelized fits with the wrong mesh</a> — autogalaxy · small · supervised · high</summary>
+<details><summary>📋 <a href="draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md">Reloaded and jitted fits use an untransformed mesh when the dataset has…</a> — autogalaxy · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md

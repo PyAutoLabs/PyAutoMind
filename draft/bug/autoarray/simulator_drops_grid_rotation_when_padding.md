@@ -41,6 +41,9 @@ Affected: anything that simulates on a rotated grid, including `autolens_workspa
 `scripts/multi_dataset/features/dataset_offsets/simulator.py` (roll of 1.5 degrees), and the recipe in the joint-inversion
 design note's D8.
 
-Suggested fix, to settle in the plan: `via_tracer_from` / `via_galaxies_from` take a `dataset_model` and transform the padded
-grid; `padded_grid_from` raises on a grid which is not uniform instead of discarding its coordinates. Check the
-`convolve_over_sample_size > 1` path too.
+`grid -= offset` loses the offset as well (chi2 / N 17.8 for the true offset, 0.99 for none), because it does not move the mask's
+origin. The `dataset_offsets` example does both, so its data has neither its offset nor its roll.
+
+Fix, prototyped: `padded_grid_from` recovers the grid's affine transform (shift, roll, linear map) from its coordinates and
+applies it to the padded grid; a uniform grid is returned exactly as before; a grid which is not affine raises. No API change,
+and every caller is fixed. chi2 / N of the true transform becomes 0.99 for offset + roll, a linear map and `grid -= 0.1`.
