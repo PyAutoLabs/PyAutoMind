@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_nerves_extra.md">Data reduction phase 9b, slice 6: optional autonerves extra and the released-code…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/161">issue #161</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/reduce_nerves_extra.md">Data reduction phase 9b, slice 6: optional autonerves extra and the released-code…</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/161">issue #161</a> — issued 2026-12-22 — library-shipped (step 2 waits for the next release) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoNerves/pull/229">PyAutoNerves#229</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/162">PyAutoReduce#162</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/919">PyAutoBrain#919</a></summary>
 
 ```
 Use the start-dev skill. active/reduce_nerves_extra.md

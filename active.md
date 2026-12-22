@@ -3,7 +3,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoReduce/issues/161
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped (step 2 waits for the next release)
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/229
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/162
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/919
 - prompt: active/reduce_nerves_extra.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-nerves-extra
 - tier: supervised — slice 6 plan approved by the human in chat 2026-12-22; merge mode: human /prm
