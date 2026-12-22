@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-22T20:52:57Z",
+  "headline": "RED \u2014 22 picks \u00b7 24 in flight",
+  "updated": "2026-12-22T20:54:59Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,6 +55,12 @@
       "text": "Joint inversion phase 3: same_wavelength examples in autolens_workspace \u2014 workspace-shipped, awaiting-merge (after the next library release; PyAutoLens#962 is merged)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/767",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Joint inversion phase 5: colour regularization and the coupled dense route \u2014 library-shipped, awaiting-merge; timing script (autolens_workspace_developer) in progress",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/774",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p5_colour_regularization.md"
     },
     {
       "severity": "yellow",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#965 \u2014 adapt-constant-mode",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/965",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 adapt-mesh-dataset-transform",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
       "prompt": null
     }
   ]
