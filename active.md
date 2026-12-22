@@ -8,24 +8,6 @@
 - note: scripts and results in Science/scratch/adapt_evidence_failures; recommendation only, the human chooses the fix
 - tier: supervised — merge mode: human /prm (no PR expected)
 
-## reduce-organ-lists
-- issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/158
-- issued: 2026-12-22
-- session: Claude desktop (WSL)
-- status: library-shipped (merge PyAutoMind#656 first, then re-run PyAutoBrain#916; PyAutoDNA is committed locally, held for the human: Heart does not poll it, so it reads STALE)
-- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/656
-- library-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/159
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/916
-- prompt: active/reduce_organ_lists.md
-- worktree: ~/Code/PyAutoLabs-wt/reduce-organ-lists
-- tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
-- shares: PyAutoBrain with homeostasis-capacity (PyAutoBrain#913); no file overlap: it edits board/ and config/homeostasis_metrics.yaml, this edits the hygiene conductor and repo_cleanup
-- repos:
-  - PyAutoMemory: feature/reduce-organ-lists
-  - PyAutoDNA: feature/reduce-organ-lists
-  - PyAutoBrain: feature/reduce-organ-lists
-  - PyAutoMind: feature/reduce-organ-lists
-
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
 - issued: 2026-11-20
