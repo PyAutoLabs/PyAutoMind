@@ -381,7 +381,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `complete/2026/12/frames-manifest-jacobian.md` (1c),
   `complete/2026/12/joint-inversion-p2a-galaxy.md` (phase 2a, merged 2026-12-19, PyAutoGalaxy#893),
   `complete/2026/12/joint-inversion-p2b-lens.md` (phase 2b, merged 2026-12-22, PyAutoLens#957),
-  `…/workspaces/joint_inversion_p2c_workspace_test.md`,
+  `active/joint_inversion_p2c_workspace_test.md`,
   `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
   `…/autoarray/joint_inversion_combined_adapt_image.md` (8d). Phase 0's
   witness is met. NEXT: `/start_dev` phase 1.
@@ -426,3 +426,5 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - Q57 (2026-12-17, ruling human-required, shift 2026-12-12-pm): (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
 
 **2026-12-22 — the two bugs found piloting 2c are fixed and merged**: https://github.com/PyAutoLabs/PyAutoArray/pull/768, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901, https://github.com/PyAutoLabs/PyAutoLens/pull/959. Simulators keep a grid's shift, roll and linear map (ordinary and over-sampled PSF); reloaded and jitted fits move the mesh. Next: phase 2c, whose plan is approved. Filed separately: `draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md`, which phase 6 needs if interferometer datasets carry offsets.
+
+**2026-12-22 — phase 2c is in review**: https://github.com/PyAutoLabs/autolens_workspace_test/pull/402. Parity exact; wrong shift and roll conventions lose over 9,000 in evidence; five-seed scatter 42, with the offset pair 16-38 below the unshifted pair for every seed. The human confirms the thresholds in review. Joint likelihood on a laptop CPU: about 0.2 / 0.4 / 0.6-1.0 s per call for 2 / 4 / 8 exposures. Next after the merge: phase 3 (workspace `same_wavelength`).

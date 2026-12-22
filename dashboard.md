@@ -1870,7 +1870,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p2c_workspace_test.md">Joint inversion phase 2c: parity, shift-and-roll witness and timings in autolens_workspace_test</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/401">issue #401</a> — issued 2026-12-22 — workspace-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p2c_workspace_test.md">Joint inversion phase 2c: parity, shift-and-roll witness and timings in autolens_workspace_test</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace_test/issues/401">issue #401</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/402">autolens_workspace_test#402</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p2c_workspace_test.md

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 19 in flight",
-  "updated": "2026-12-22T12:41:50Z",
+  "updated": "2026-12-22T12:49:08Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,6 +49,12 @@
       "text": "Give the longest-waiting kind of problem the next turn \u2014 library-shipped",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/918",
       "prompt": "Use the start-dev skill. active/homeostasis_fair_order.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Joint inversion phase 2c: parity, shift-and-roll witness and timings in autolens_workspace_test \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/402",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p2c_workspace_test.md"
     },
     {
       "severity": "yellow",
@@ -121,12 +127,6 @@
       "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
       "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
-      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
     }
   ]
 }
