@@ -3,7 +3,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/767
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/768
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/768
 - prompt: active/simulator_drops_grid_rotation_when_padding.md
 - epic: joint-inversion (bugs found piloting phase 2c)
 - worktree: ~/Code/PyAutoLabs-wt/dataset-grid-transforms
@@ -16,7 +18,11 @@
 ## adapt-mesh-dataset-transform
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/900
 - issued: 2026-12-22
-- status: library-dev, built in the dataset-grid-transforms worktree and branches
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/959
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/959
 - prompt: active/aggregator_offset_fit_mesh_not_moved.md
 - epic: joint-inversion (bugs found piloting phase 2c)
 

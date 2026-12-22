@@ -424,3 +424,5 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - Q55 (2026-12-17, ruling claimed, shift 2026-12-12-pm): (a) gate cleared: cluster-shared-family-tracing shipped and its PyAutoLens claim is released.
 - Q56 (2026-12-17, ruling unattended, shift 2026-12-12-pm): (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
 - Q57 (2026-12-17, ruling human-required, shift 2026-12-12-pm): (b) keep for an attended session: joint_inversion_epic is the epic ledger; its phases come in through the epic.
+
+**2026-12-22 — two bugs found piloting 2c are in review**: https://github.com/PyAutoLabs/PyAutoArray/pull/768, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901, https://github.com/PyAutoLabs/PyAutoLens/pull/959 (merge in that order). Simulators keep a grid's shift, roll and linear map (ordinary and over-sampled PSF); reloaded and jitted fits move the mesh. Phase 2c starts once they are merged. Filed separately: `draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md`, which phase 6 needs if interferometer datasets carry offsets.

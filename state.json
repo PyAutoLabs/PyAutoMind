@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 19 in flight",
-  "updated": "2026-12-22T12:06:36Z",
+  "updated": "2026-12-22T12:09:04Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,6 +46,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Reloaded and jitted fits use an untransformed mesh when the dataset has\u2026 \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901",
+      "prompt": "Use the start-dev skill. active/aggregator_offset_fit_mesh_not_moved.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Give the longest-waiting kind of problem the next turn \u2014 library-shipped",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/918",
       "prompt": "Use the start-dev skill. active/homeostasis_fair_order.md"
@@ -55,6 +61,12 @@
       "text": "Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on) \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/90",
       "prompt": "Use the start-dev skill. active/multi_galaxy_hard_pixelized.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "`SimulatorImaging` silently ignores the rotation of the grid it is given \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/768",
+      "prompt": "Use the start-dev skill. active/simulator_drops_grid_rotation_when_padding.md"
     },
     {
       "severity": "yellow",
@@ -70,8 +82,26 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#768 \u2014 `SimulatorImaging` silently ignores the rotation of the grid it is given",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/768",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#765 \u2014 point-json-regime",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/765",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#901 \u2014 Reloaded and jitted fits use an untransformed mesh when the dataset has\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 Reloaded and jitted fits use an untransformed mesh when the dataset has\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
       "prompt": null
     },
     {
@@ -97,36 +127,6 @@
       "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
       "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
-      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
-      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Workspace sweep red on main: run 48998392754",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autonerves/workspace_sweep_red_48998392754.md",
-      "prompt": "Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Physical model check when speeding up smoke tests",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
-      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
     }
   ]
 }

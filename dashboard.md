@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 2 |
+| [Pending release](#pending-release) | 3 |
 
 ## Autopilot
 
@@ -1721,7 +1721,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/aggregator_offset_fit_mesh_not_moved.md">Reloaded and jitted fits use an untransformed mesh when the dataset has…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/900">issue #900</a> — issued 2026-12-22 — library-dev, built in the dataset-grid-transforms worktree and branches</summary>
+<details><summary>📋 <a href="active/aggregator_offset_fit_mesh_not_moved.md">Reloaded and jitted fits use an untransformed mesh when the dataset has…</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/900">issue #900</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901">PyAutoGalaxy#901</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/959">PyAutoLens#959</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/aggregator_offset_fit_mesh_not_moved.md
@@ -1833,7 +1833,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/simulator_drops_grid_rotation_when_padding.md"><code>SimulatorImaging</code> silently ignores the rotation of the grid it is given</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/767">issue #767</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/simulator_drops_grid_rotation_when_padding.md"><code>SimulatorImaging</code> silently ignores the rotation of the grid it is given</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/767">issue #767</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/768">PyAutoArray#768</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/simulator_drops_grid_rotation_when_padding.md
@@ -3820,10 +3820,16 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#768](https://github.com/PyAutoLabs/PyAutoArray/pull/768) — `active/simulator_drops_grid_rotation_when_padding.md`
 - [PyAutoArray#765](https://github.com/PyAutoLabs/PyAutoArray/pull/765) — `complete/2026/12/point-json-regime.md`
+
+**PyAutoGalaxy**
+
+- [PyAutoGalaxy#901](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901) — `active/aggregator_offset_fit_mesh_not_moved.md`
 
 **PyAutoLens**
 
+- [PyAutoLens#959](https://github.com/PyAutoLabs/PyAutoLens/pull/959) — `active/aggregator_offset_fit_mesh_not_moved.md`
 - [PyAutoLens#957](https://github.com/PyAutoLabs/PyAutoLens/pull/957) — `complete/2026/12/joint-inversion-p2b-lens.md`
 - [PyAutoLens#955](https://github.com/PyAutoLabs/PyAutoLens/pull/955) — `complete/2026/12/point-json-regime.md`
 
