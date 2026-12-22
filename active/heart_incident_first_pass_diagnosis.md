@@ -11,6 +11,7 @@ Priority: high
 Difficulty: medium
 Epic: heart-recovery
 Phase: 4
+Issued: 2026-12-22
 Witness: on the replay fixtures the known culprit PR is on the suspect list, or the result says unknown; no wrong cause is ever marked established
 
 Phase 4 of the Homeostasis Recovery epic. Read "Approved plan (2026-12-22)" in `draft/feature/pyautobrain/heart_recovery_epic.md` first. The human merges.
