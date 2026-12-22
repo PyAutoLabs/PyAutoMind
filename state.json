@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 18 in flight",
-  "updated": "2026-12-22T11:15:20Z",
+  "headline": "RED \u2014 22 picks \u00b7 17 in flight",
+  "updated": "2026-12-22T11:23:50Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Lensing use case: pixelized-source version of multi_galaxy_hard (autolens_profiling#540 follow-on) \u2014 awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/90",
       "prompt": "Use the start-dev skill. active/multi_galaxy_hard_pixelized.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Data reduction phase 9b, slice 6: optional autonerves extra and the released-code\u2026 \u2014 library-shipped (step 2 waits for the next release)",
-      "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/229",
-      "prompt": "Use the start-dev skill. active/reduce_nerves_extra.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Physical model check when speeding up smoke tests",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
+      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
     }
   ]
 }
