@@ -214,3 +214,39 @@
   - [red] release validation FAILED (stage integrate)
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
+
+## homeostasis-heart-link
+- issue: https://github.com/PyAutoLabs/PyAutoHeart/issues/415
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_heart_link.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-heart-link
+- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- repos:
+  - PyAutoHeart: feature/homeostasis-heart-link
+
+## homeostasis-shift-publish
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/914
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_shift_publish.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-shift-publish
+- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- shares: PyAutoBrain with reduce-organ-lists and homeostasis-fair-order, approved by the human 2026-12-22; edits the shift watcher, AUTONOMY.md and its own config file
+- repos:
+  - PyAutoBrain: feature/homeostasis-shift-publish
+
+## homeostasis-fair-order
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/915
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/homeostasis_fair_order.md
+- worktree: ~/Code/PyAutoLabs-wt/homeostasis-fair-order
+- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- shares: PyAutoBrain with reduce-organ-lists and homeostasis-shift-publish, approved by the human 2026-12-22; edits the maintenance writer, brief composer and its own config file
+- note: merge after the six-task trial shift is composed
+- repos:
+  - PyAutoBrain: feature/homeostasis-fair-order

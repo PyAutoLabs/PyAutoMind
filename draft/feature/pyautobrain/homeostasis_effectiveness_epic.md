@@ -486,7 +486,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P10 complete [Evaluate maintenance capacity](../../../complete/2026/12/homeostasis-capacity.md) — Deliver an evidence table, thresholds, rollback and human decision. Withhold recommendations where attribution or follow-up is insufficient. No live change.
 
-- P11 [Link Heart to maintenance outcomes](../pyautoheart/homeostasis_heart_link.md) — Renderer link test passes and readiness output is unchanged.
+- P11 [Link Heart to maintenance outcomes](../../../active/homeostasis_heart_link.md) — Renderer link test passes and readiness output is unchanged.
 
 ## Board layout requirement
 
