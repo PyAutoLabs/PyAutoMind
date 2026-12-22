@@ -414,7 +414,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   centre back from the instance. Fix the test in #957 before the second of the two merges. Next after the merge: phase 2c.
 - 2026-12-22: phase 2b DONE (PyAutoLens#957 merged by the human's /prm with #958 already in main; the clashing test was fixed
   first, pending-release), record `complete/2026/12/joint-inversion-p2b-lens.md`. P1 changes `shared_preloads` Delaunay results
-  and needs a release note. Next: phase 2c (`draft/feature/workspaces/joint_inversion_p2c_workspace_test.md`).
+  and needs a release note. Next: phase 2c (`active/joint_inversion_p2c_workspace_test.md`).
 - 2026-12-22: phase 2c piloted before planning. Parity is exact (numpy vs JAX and joint vs factor graph, ~1e-16). Two library
   bugs found and filed: `complete/2026/12/dataset-grid-transforms.md` (the D8 simulation recipe drops the
   roll) and `complete/2026/12/adapt-mesh-dataset-transform.md` (`FitImagingAgg` on offset fits, in both libraries).

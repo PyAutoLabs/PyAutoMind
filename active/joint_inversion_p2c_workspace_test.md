@@ -21,6 +21,7 @@ Lane: any
 Epic: joint-inversion
 Phase: 2c
 Filed: 2026-12-11
+Issued: 2026-12-22
 
 Phase 2c of the `joint-inversion` epic (`draft/feature/autoarray/joint_inversion_epic.md`). Phase 2 is split into 2a PyAutoGalaxy, 2b PyAutoLens and 2c autolens_workspace_test, issued in that order, one PR each. Read the design note's D3, D7, D7b, D8, D9, D10, D11, D11b, D12 and its "Locked API sketch" before planning. The design note is at https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949 and was signed off by the human on 2026-12-11 (proposals P1–P5 accepted; multi-wavelength adapt image = reference band).
 
