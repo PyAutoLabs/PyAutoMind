@@ -224,3 +224,17 @@
 - coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with homeostasis-fair-order and adaptation-experiment-record, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-diagnosis
+
+## adaptation-local-cards
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/929
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/adaptation_local_cards.md
+- worktree: ~/Code/PyAutoLabs-wt/adaptation-local-cards
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Start phase 4", offered as auto mode); ends at PR-open; merge mode: human /prm
+- coordination: shares PyAutoBrain with homeostasis-fair-order, heart-incident-record and heart-incident-diagnosis; edits none of their files
+- repos:
+  - PyAutoBrain: feature/adaptation-local-cards
+  - PyAutoPulse: feature/adaptation-local-cards
+  - PyAutoInsight: feature/adaptation-local-cards

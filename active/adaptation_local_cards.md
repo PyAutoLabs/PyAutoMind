@@ -10,11 +10,12 @@ Autonomy: supervised
 Consequence: judge
 Unattended: never
 Difficulty: medium
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/929
 Epic: adaptation-pulse-insight
 Phase: 4
 Witness: a card can state no RAL, its time, memory and evaluation limits and how many runs are enough; every existing card still validates
 
-Phase 4 of [Adaptation](adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 4 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 Cards cannot describe a small local run today: `partition` must be `ral` or `gpu` even with zero packets, and unknown fields are refused. The check exists three times: `pulse/card.py`, `insight/card.py` and `agents/physiology/process_adaptation.py`. Change all three together.
 

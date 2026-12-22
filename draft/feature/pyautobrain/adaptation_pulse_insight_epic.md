@@ -22,7 +22,7 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 1. [Record every Adaptation experiment](../../../complete/2026/12/adaptation-experiment-record.md)
 2. [Give every likelihood a stable evidence row](../../../complete/2026/12/pulse-probe-contract.md)
 3. [Show gradients on Pulse from the existing records](../../../complete/2026/12/pulse-gradient-section.md)
-4. [Cards for small local experiments](adaptation_local_cards.md)
+4. [Cards for small local experiments](../../../active/adaptation_local_cards.md)
 5. [Measure likelihood properties](../autolens_profiling/lens_properties.md)
 6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
 7. [Show likelihood properties on Pulse](../pyautopulse/pulse_likelihood_sections.md)
@@ -46,6 +46,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: finding, needs the human's decision before phase 10: the 2026-12-21-pm shift ran no experiment because a campaign step costs 30 review minutes and named tasks had used 41 to 45 of the 45 allowed. Adaptation's share does not cover review minutes, so this will recur. Options: set aside review minutes for Adaptation, or charge small experiments less than 30.
 - 2026-12-22: for phase 5: a property probe or metric may not have "score" in its name (the no-overall-score rule), and `DAY_ZERO_EXCLUDED` in autolens_profiling must gain `properties` first.
 - 2026-12-22: phases 1, 2 and 3 merged on the human's word ("Merge when green") and closed out.
+- 2026-12-22: phase 4 started in auto mode on the human's word ("Start phase 4"): https://github.com/PyAutoLabs/PyAutoBrain/issues/929.
 
 ## Plan (2026-12-22)
 
