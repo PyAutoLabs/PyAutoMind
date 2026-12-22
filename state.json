@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-22T18:21:39Z",
+  "updated": "2026-12-22T18:24:46Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,6 +76,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Show gradients on Pulse from the existing records \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/116",
+      "prompt": "Use the start-dev skill. active/pulse_gradient_section.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Give every likelihood a stable evidence row \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/115",
       "prompt": "Use the start-dev skill. active/pulse_probe_contract.md"
@@ -121,12 +127,6 @@
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#902 \u2014 joint-fit-combined",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902",
       "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
     }
   ]
 }

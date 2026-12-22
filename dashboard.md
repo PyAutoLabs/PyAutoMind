@@ -1728,7 +1728,7 @@ Use the start-dev skill. draft/research/autoarray/power_regularization_as_defaul
 <details>
 <summary><b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — 13 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — ledger: <code>draft/feature/pyautobrain/adaptation_pulse_insight_epic.md</code> — FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1, 2 and 3 in progress in auto mode</summary>
+<details><summary>📋 <b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — ledger: <code>draft/feature/pyautobrain/adaptation_pulse_insight_epic.md</code> — FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1, 2 and 3 at PR-open, awaiting the human's…</summary>
 
 ```
 Continue the 'Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard' epic. Its canonical state lives in draft/feature/pyautobrain/adaptation_pulse_insight_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for PyAutoBrain#918 and heart-recovery phase 5; phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.
@@ -2080,7 +2080,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/pulse_gradient_section.md">Show gradients on Pulse from the existing records</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/114">issue #114</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/pulse_gradient_section.md">Show gradients on Pulse from the existing records</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/114">issue #114</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/116">PyAutoPulse#116</a></summary>
 
 ```
 Use the start-dev skill. active/pulse_gradient_section.md
