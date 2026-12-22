@@ -42,6 +42,9 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 
 - 2026-12-22: audit done, previews approved, plan filed on the human's word ("File the plan"). The 11 earlier drafts were rewritten in place and renumbered; phases 1, 3, 4, 14 and 15 are new. No phase started.
 - 2026-12-22: the human launched three phases in auto mode ("do 3 phases in auto mode"): 1, 2 and 3. Each ends at an open PR for the human's /prm; 3 is stacked on 2.
+- 2026-12-22: phases 1, 2 and 3 at PR-open, each with a clean independent review: PyAutoBrain#928 then PyAutoMind#657 (phase 1), PyAutoPulse#115 (phase 2), PyAutoPulse#116 (phase 3, merges after #115).
+- 2026-12-22: finding, needs the human's decision before phase 10: the 2026-12-21-pm shift ran no experiment because a campaign step costs 30 review minutes and named tasks had used 41 to 45 of the 45 allowed. Adaptation's share does not cover review minutes, so this will recur. Options: set aside review minutes for Adaptation, or charge small experiments less than 30.
+- 2026-12-22: for phase 5: a property probe or metric may not have "score" in its name (the no-overall-score rule), and `DAY_ZERO_EXCLUDED` in autolens_profiling must gain `properties` first.
 
 ## Plan (2026-12-22)
 
