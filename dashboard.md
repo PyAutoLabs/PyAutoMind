@@ -1904,7 +1904,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_chat_cockpit.md
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_experiment_record.md">Record every Adaptation experiment</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/925">issue #925</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/adaptation_experiment_record.md">Record every Adaptation experiment</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/925">issue #925</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/928">PyAutoBrain#928</a>, <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/657">PyAutoMind#657</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_experiment_record.md
