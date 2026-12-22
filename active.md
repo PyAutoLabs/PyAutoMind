@@ -43,7 +43,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge (after autolens_workspace#767 and the next library release)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/769
 - prompt: active/joint_inversion_p7_wavelength_dependence.md
 - epic: joint-inversion (phase 7)
 - release-gate: PyAutoArray
