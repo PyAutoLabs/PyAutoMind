@@ -1831,6 +1831,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoFit",
         "PyAutoGalaxy",
         "PyAutoLens",
+        "PyAutoReduce",
         "autofit_workspace",
         "autogalaxy_workspace",
         "autolens_workspace",
@@ -1850,6 +1851,7 @@ FIREWALL_ALLOWLIST = {
         "PyAutoFit",
         "PyAutoGalaxy",
         "PyAutoLens",
+        "PyAutoReduce",
         "autolens_workspace",
     },
     # hygiene.sh and _hygiene_repos.py carry NO entry on purpose: the conductor
