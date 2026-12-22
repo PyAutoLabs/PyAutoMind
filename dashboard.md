@@ -1862,7 +1862,7 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
-<details><summary>📋 <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/766">issue #766</a> — issued 2026-12-22 — research (no claim/worktree; no library edits)</summary>
+<details><summary>📋 <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/766">issue #766</a> — issued 2026-12-22 — awaiting-input</summary>
 
 ```
 Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed.md

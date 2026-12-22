@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 22 in flight",
-  "updated": "2026-12-22T13:44:08Z",
+  "updated": "2026-12-22T13:53:27Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -18,6 +18,12 @@
       "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
       "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
+    },
+    {
+      "severity": "red",
+      "text": "Investigate why Adapt and AdaptSplit give failed or falsely high evidences\u2026 \u2014 awaiting-input",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/766",
+      "prompt": "Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed.md"
     },
     {
       "severity": "red",
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 adapt-mesh-dataset-transform",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#957 \u2014 joint-inversion-p2b-lens",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/957",
       "prompt": null
     }
   ]
