@@ -1737,7 +1737,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/clock_tick_tests.md">Hold the clock still in three tests that fail when it ticks</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/920">issue #920</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/clock_tick_tests.md">Hold the clock still in three tests that fail when it ticks</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/920">issue #920</a> — issued 2026-12-22 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/921">PyAutoBrain#921</a></summary>
 
 ```
 Use the start-dev skill. active/clock_tick_tests.md
