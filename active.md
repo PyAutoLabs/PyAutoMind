@@ -1,17 +1,4 @@
 
-## profiling-block-format
-- conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/571
-- issued: 2026-12-22
-- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-dev
-- prompt: active/profiling_block_format.md
-- worktree: ~/Code/PyAutoLabs-wt/profiling-block-format
-- tier: supervised; the human approved fix, review and merge once green in chat 2026-12-22 ("Fix and merge")
-- coordination: blocks lens-likelihood-properties (#570), which merges after it; edits only scripts/misc/likelihood_breakdown
-- repos:
-  - autolens_profiling: feature/profiling-block-format
-
 ## lens-likelihood-properties
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/570

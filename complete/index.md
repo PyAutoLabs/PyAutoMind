@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2876 records across 12 buckets.
+2877 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -394,6 +394,7 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s4-mass-dark-nfw](2026/12/profile-tests-parametrise-s4-mass-dark-nfw.md) — the nine NFW-family modules of `test_autogalaxy/profiles/mass/dark/` (`test_nfw*.py`) parametrised in compact …
 - [profile-tests-parametrise-s5-mass-dark-rest](2026/12/profile-tests-parametrise-s5-mass-dark-rest.md) — the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_co…
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
+- [profiling-block-format](2026/12/profiling-block-format.md)
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-gradient-section](2026/12/pulse-gradient-section.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)

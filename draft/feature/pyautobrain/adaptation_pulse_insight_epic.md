@@ -54,6 +54,11 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: phase 8 PRs open, reviewed CLEAN: PyAutoInsight#58 (verdict proposal, "consistent", awaits the human ruling) first with a merge commit, then #59. The larger RAL task was left out: the runner allows one NSS setting for that problem.
 - 2026-12-22: phase 8 merged on the human's word ("prm the phase 8 PRs") and closed out. The verdict still awaits the human ruling.
 - 2026-12-22: phase 7 PR open, reviewed CLEAN: PyAutoPulse#119. The page shows no results until phase 5 records exist.
+- 2026-12-22, human rulings in chat:
+  - "agree the limits the reviewer agrees with": roughness 1e-3, curvature asymmetry 1e-3 and rounding floor 64 for every likelihood; repeat 1e-6 for weak lensing and source-plane point source; mock bias 3 standard errors for weak lensing only. The fixed constants of the finer sampling were not ruled on.
+  - "skip gaussian-only checks for Stable, as you suggest": a prior-limits check that cannot apply is left out of "Stable?".
+  - 'change it to "Not yet" when it isn't smooth': the gradient advice, when the smoothness check has failed.
+  - "prm phases 5 and 7 when green", then "publish the first two results once everything is merged".
 
 ## Plan (2026-12-22)
 
