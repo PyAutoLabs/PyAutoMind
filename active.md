@@ -79,7 +79,7 @@
 ## joint-inversion-p8a
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
 - prompt: active/joint_inversion_p8a_colour_figures.md
-- status: workspace-shipped, awaiting the human's Eyes review; merges after joint-figures-per-band
+- status: workspace-shipped, Eyes review PASSED by the human 2026-12-22; awaiting-merge, after joint-figures-per-band
 - workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/28
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8a

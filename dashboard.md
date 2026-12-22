@@ -2077,7 +2077,7 @@ Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p8a_colour_figures.md">Joint inversion phase 8a: multi-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/27">issue #27</a> — issued 2026-12-22 — workspace-shipped, awaiting the human's Eyes review; merges after joint-figures-per-band — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/28">autolens_visualization#28</a></summary>
+<details><summary>📋 <a href="active/joint_inversion_p8a_colour_figures.md">Joint inversion phase 8a: multi-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/27">issue #27</a> — issued 2026-12-22 — workspace-shipped, Eyes review PASSED by the human 2026-12-22; awaiting-merge, after joint-figures-per-band — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/28">autolens_visualization#28</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p8a_colour_figures.md
