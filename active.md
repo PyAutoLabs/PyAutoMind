@@ -308,7 +308,7 @@
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
 
 ## heart-recovery-in-auto
-- coordination: remodelling-discovery (human approved phase 2 only, isolated files, no shared infrastructure)
+- coordination: remodelling-discovery (human approved phase 2 only, isolated files, no shared infrastructure); hold-clock-unregistered (test helper only, separate files)
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/932
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
@@ -338,7 +338,7 @@
 - prompt: active/remodelling_discovery.md
 - worktree: ~/Code/PyAutoLabs-wt/remodelling-discovery
 - tier: supervised, human /prm
-- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files); heart-incident-dashboard (human approved in chat 2026-12-22, separate files)
+- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files); heart-incident-dashboard (human approved in chat 2026-12-22, separate files); hold-clock-unregistered (test helper only, separate files)
 - repos:
   - PyAutoBrain: feature/remodelling-discovery
 
@@ -350,6 +350,18 @@
 - prompt: active/heart_incident_verification_and_dashboard.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-dashboard
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Continue auto mode"); ends at PR-open; merge mode: human /prm
-- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it; shares PyAutoBrain with remodelling-discovery, approved by the human in chat 2026-12-22
+- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it; shares PyAutoBrain with remodelling-discovery, approved by the human in chat 2026-12-22; hold-clock-unregistered (test helper only, separate files)
 - repos:
   - PyAutoBrain: feature/heart-incident-dashboard
+
+## hold-clock-unregistered
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/938
+- issued: 2026-12-22
+- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
+- status: library-dev
+- prompt: active/hold_clock_unregistered_modules.md
+- worktree: ~/Code/PyAutoLabs-wt/hold-clock-unregistered
+- tier: supervised, human /prm; the human asked for it in chat 2026-12-22, from a brief that named the other PyAutoBrain claims
+- coordination: tests/_helpers.py and its tests only; no file shared with heart-recovery-in-auto, heart-incident-dashboard or remodelling-discovery
+- repos:
+  - PyAutoBrain: feature/hold-clock-unregistered
