@@ -47,7 +47,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/118
 - issued: 2026-12-22
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/119
 - prompt: active/pulse_likelihood_sections.md
 - worktree: ~/Code/PyAutoLabs-wt/pulse-likelihood-properties
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
