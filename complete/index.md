@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2868 records across 12 buckets.
+2869 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -123,6 +123,7 @@ markers; everything below GENERATED is rebuilt.
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
+- [adapt-constant-mode](2026/12/adapt-constant-mode.md) — - Phase 1 of epic regularization-evidence-precision. The constant mode of `F+H` is now its own variable, so ev…
 - [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-experiment-record](2026/12/adaptation-experiment-record.md)

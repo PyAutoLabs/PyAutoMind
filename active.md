@@ -34,23 +34,6 @@
 - repos:
   - PyAutoInsight: feature/insight-local-experiments
 
-## adapt-constant-mode
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
-- issued: 2026-12-22
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/770
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/965
-- merge-order: PyAutoArray#770 first; PyAutoLens#965 is red until it merges
-- prompt: active/exact_constant_mode_in_curvature_reg_matrix.md
-- epic: regularization-evidence-precision (phase 1 of 3)
-- worktree: ~/Code/PyAutoLabs-wt/adapt-constant-mode
-- repos:
-  - PyAutoArray: feature/adapt-constant-mode
-  - PyAutoLens: feature/adapt-constant-mode
-- coordination: shares PyAutoArray with matern-relative-jitter (same session, different files)
-- tier: judge — merge mode: human /prm
-
 ## matern-relative-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
 - issued: 2026-12-22
@@ -61,7 +44,6 @@
 - prompt: active/matern_relative_jitter_default.md
 - epic: regularization-evidence-precision (phase 2 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
-- coordination: shares PyAutoArray with adapt-constant-mode (same session, different files)
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
