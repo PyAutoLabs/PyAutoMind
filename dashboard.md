@@ -13,7 +13,7 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 329 |
+| [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
@@ -54,7 +54,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 19
+**Highest priority** (filed as `high`) — showing 12 of 20
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -128,6 +128,14 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautobrain/heart_recovery_epic.md">Homeostasis Recovery — autonomous Heart failure diagnosis, repair and restoration of operational…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_epic.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_effectiveness_epic.md">Homeostasis — dedicated dashboard, shift digest, maintenance metrics and effectiveness</a> — pyautobrain · large · supervised · high</summary>
 
 ```
@@ -140,14 +148,6 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/workspaces/restore_multiple_sources_lensing_of_lens.md">Restore lensing-of-lens in the multiple_sources workspace example</a> — workspaces · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/workspaces/restore_multiple_sources_lensing_of_lens.md
 ```
 
 </details>
@@ -1924,7 +1924,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 245 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 246 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1975,7 +1975,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 61</summary>
+<summary><b>feature</b> — 62</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1989,6 +1989,14 @@ Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot
 
 ```
 Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/heart_recovery_epic.md">Homeostasis Recovery — autonomous Heart failure diagnosis, repair and restoration of operational…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_epic.md
 ```
 
 </details>
@@ -3693,7 +3701,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-147 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+148 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3727,6 +3735,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobrain/adaptation_pulse_insight_epic.md`
 - `draft/feature/pyautobrain/adaptation_tracks.md`
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md`
+- `draft/feature/pyautobrain/heart_recovery_epic.md`
 - `draft/feature/pyautobrain/homeostasis_effectiveness_epic.md`
 - `draft/feature/pyautobrain/physiology_life_cap_per_process.md`
 - `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md`
@@ -3737,8 +3746,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobrain/two_workers_one_library_disjoint_files.md`
 - `draft/feature/pyautobroca/broca_communication_contract.md`
 - `draft/feature/pyautobroca/broca_communication_documentation_and_workspaces.md`
-- `draft/feature/pyautobroca/broca_communication_pilot.md`
-- _… and 107 more_
+- _… and 108 more_
 
 </details>
 
