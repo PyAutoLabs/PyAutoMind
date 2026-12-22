@@ -1,13 +1,13 @@
 # Restore lensing-of-lens in the multiple_sources workspace example
 
-Type: feature
+Type: bug
 Target: workspaces
 Themes:
 - point-source
 - notebooks
 Difficulty: large
 Autonomy: supervised
-Priority: normal
+Priority: high
 Status: formalised — UNBLOCKED 2026-08-27, ready to start
 Consequence: glance
 Witness: With source_0's `Isothermal` (centre (0.02, 0.03), einstein_radius=0.2) restored in `simulator.py`, `solver.solve(plane_redshift=1.0)` returns >=4 image-plane positions for source_0; `modeling.py`'s `model.info` reports N=14 free parameters where it reported 9; and both `point_source/features/multiple_sources/{simulator,modeling}` entries are absent from `config/build/no_run.yaml`, so the harness actually runs them.
@@ -111,12 +111,17 @@ PointSolver bug is fixed:
    Note it is **two** scripts, simulator *and* modeling. Until these go, the
    scripts stay out of harness execution however good the code is.
 
-## Downstream: this unblocks a second prompt
+## Related fix already merged
 
-`draft/bug/pyautolens/point_source_json_datasets_record_no_regime.md` is parked
-behind exactly the `no_run.yaml` exclusion in step 7 — that exclusion is the sole
-reason its exposure is not live. Its re-check log now names those entries
-disappearing as its trigger. Doing step 7 fires it, so re-read that prompt when
-this task lands rather than leaving it parked another cycle.
+The datasets this example writes now record whether they were simulated with
+`PYAUTO_SMALL_DATASETS=1`, and `should_simulate` simulates again when that does not
+match (PyAutoArray#765 and PyAutoLens#955, merged 2026-12-22). That was waiting on
+step 7 and the human chose to merge it first, so check here that a small run followed
+by a full run gives the full dataset.
+
+## Priority
+
+Raised to a high-priority bug by the human on 2026-12-22: both scripts have been kept
+out of our automated runs since #480, although #480 was fixed on 2026-08-27.
 
 <!-- formalised retroactively by the Intake (Conception) Agent on 2026-07-08 -->

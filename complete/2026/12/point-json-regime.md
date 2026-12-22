@@ -1,3 +1,29 @@
+Point-source JSON datasets now record whether they were simulated with
+`PYAUTO_SMALL_DATASETS=1`, so a full run no longer silently fits placeholder positions left
+by a small one.
+
+`dataset/point_source/multiple_sources` holds only JSON, CSV and PNG files, so nothing said
+which kind of run wrote it. The fix needs both PRs: PyAutoLens writes the regime into the
+point-dataset JSON, and PyAutoArray's `should_simulate` reads it and simulates again when it
+does not match. `point_datasets.csv` is left out, because a CSV has nowhere to hold a
+whole-file value.
+
+The prompt said to build this only once `multiple_sources` was out of autolens_workspace's
+`no_run.yaml`. The human chose to merge it first (chat, 2026-12-22), because it protects anyone
+running the scripts by hand. The scripts themselves are still excluded:
+`draft/bug/workspaces/restore_multiple_sources_lensing_of_lens.md`, raised to high priority the
+same day.
+
+Built in the cloud Growth run of 2026-12-22 (digest PyAutoMind#654). CI green on both.
+Merged 2026-12-22 on the human's instruction in chat.
+
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/765
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/955
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/765
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/955
+
+## Original prompt
+
 # Point-source JSON datasets record no resolution regime
 
 Type: bug

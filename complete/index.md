@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2840 records across 12 buckets.
+2841 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -353,6 +353,7 @@ markers; everything below GENERATED is rebuilt.
 - [plus-y-north-at-fits-load](2026/12/plus-y-north-at-fits-load.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
 - [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
+- [point-json-regime](2026/12/point-json-regime.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)

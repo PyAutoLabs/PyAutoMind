@@ -46,10 +46,16 @@ Regression and witness scripts for the joint likelihood, next to the existing `s
   - (b) Delaunay joint: `ln ε(correct) − ln ε(each wrong convention) > 100`, and `|ln ε(correct) − ln ε(same pair with zero shift and roll)|` within 3σ of the five-seed scatter. Measure the scatter once, record it in the script's docstring, and ask the human to confirm the thresholds in review.
 - **Mismatched meshes.** Building two children on different meshes raises `InversionException`.
 
+- **Rebuilding offset exposures from saved results (added 2026-12-22, asked for by the human).** Check whether `al.agg.FitImagingAgg` rebuilds a fit with a non-zero `DatasetModel` offset or rotation correctly.
+  - Why: `agg_util.adapt_images_from` in PyAutoGalaxy calls `updated_via_instance_from` without the `dataset_model`, so the saved image-plane mesh may stay unshifted while the data grid moves. This is from reading only and nothing has been run.
+  - Test: fit one exposure with a fixed offset and roll and a Delaunay mesh, save it, rebuild it with `FitImagingAgg`, and compare its log evidence with the live fit to 1e-8 relative. Repeat for the PyAutoGalaxy aggregator.
+  - `al.agg.FitImagingJointAgg` (phase 2b) passed this check with offsets, so it is the reference.
+  - If it fails, file the library fix as its own bug. Do not work around it in the script.
+
 ## Files
 
 New:
-- `scripts/multi_dataset/joint/{__init__,parity,shift_and_roll,mismatched_mesh}.py`
+- `scripts/multi_dataset/joint/{__init__,parity,shift_and_roll,mismatched_mesh,aggregator_offset}.py`
 - smoke-list entries in the repo's smoke configuration (follow `AGENTS.md`)
 - a simulator helper, if `scripts/multi_dataset/simulator.py` cannot be reused
 

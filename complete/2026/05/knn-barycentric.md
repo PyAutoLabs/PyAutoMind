@@ -16,6 +16,13 @@
     log_evidence drifts from Delaunay by 2.22% (584 nats higher), failing
     even the lenient rtol=1e-2 abandon gate.
 
+    CORRECTION 2026-12-22 (autolens_workspace_developer#152): the root cause
+    in the next paragraph is wrong. The 60 zero rows are the 60 lens-light
+    Gaussians, which are not regularized, and not mesh vertices: the mesh has
+    1231 vertices and its block has no zero row. The script now gives
+    26490.50, 0.73% from Delaunay, so the human changed the verdict from
+    "abandon" to "marginal". Most of the change since May is unexplained.
+
     Root cause is structural: ~5% of mesh vertices (60/1291) are never in
     any query's nearest-3 nor any split-point's nearest-3 — they're paid
     for but never used. Delaunay's topology guarantees every vertex
