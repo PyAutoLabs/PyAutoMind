@@ -1814,7 +1814,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_reason_identity_and_history.md">Heart publishes stable reason ids and a verdict history</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/417">issue #417</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_reason_identity_and_history.md">Heart publishes stable reason ids and a verdict history</a> — <a href="https://github.com/PyAutoLabs/PyAutoHeart/issues/417">issue #417</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/418">PyAutoHeart#418</a></summary>
 
 ```
 Use the start-dev skill. active/heart_reason_identity_and_history.md
