@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/97">issue #97</a> — issued 2026-12-22 — workspace-dev</summary>
+<details><summary>📋 <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/97">issue #97</a> — issued 2026-12-22 — awaiting-merge (merge PyAutoScientist#98 before PyAutoBroca#21 and PyAutoHeart#414)</summary>
 
 ```
 Use the start-dev skill. active/reduce_assistant_listings.md

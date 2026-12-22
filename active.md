@@ -3,7 +3,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoScientist/issues/97
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: workspace-dev
+- status: awaiting-merge (merge PyAutoScientist#98 before PyAutoBroca#21 and PyAutoHeart#414)
+- prs: PyAutoMind#655, PyAutoScientist#98, PyAutoBroca#21, PyAutoHeart#414, autolens_assistant#215, autoreduce_assistant#4
 - prompt: active/reduce_assistant_listings.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-assistant-listings
 - tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
