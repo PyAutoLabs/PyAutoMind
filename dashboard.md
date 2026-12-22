@@ -13,7 +13,7 @@
 | [Epics](#epics) | 34 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 341 |
+| [Backlog](#backlog) | 342 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1355,12 +1355,20 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 7 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 8 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
 ```
 Continue the 'Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle' epic. Its canonical state lives in draft/feature/autoarray/joint_inversion_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: ten phases, one at a time, library first, one issue per repo per phase; never issue the umbrella. 0 design → 1 PyAutoArray joint inversion (summed) → 2 PyAutoGalaxy/PyAutoLens joint Fit/Analysis → 3 workspace same_wavelength → 4 lifecycle (figures + Eyes, Pulse, Insight) → 5 PyAutoArray colour regularization → 6 multi-wavelength wiring → 7 workspace wavelength_dependence + SLaM → 8 lifecycle → 9 real data (Cortex). Supersedes draft/feature/autoarray/multiwavelength_inversion.md and the never-written multi_joint_stack_inversion follow-up of PyAutoLens#599.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/joint_inversion_p5_colour_regularization.md">Joint inversion phase 5: colour regularization and the coupled dense route</a> — autoarray · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/joint_inversion_p5_colour_regularization.md
 ```
 
 </details>
@@ -2147,7 +2155,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 255 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 256 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
