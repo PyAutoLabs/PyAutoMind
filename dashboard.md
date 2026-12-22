@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 352 |
+| [Backlog](#backlog) | 351 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1981,6 +1981,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/cluster_usability_certified_solve_speed.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/969">issue #969</a> — issued 2026-12-22 — research (timing runs in Science/development/cluster_solver_flags, RAL only; no claim/worktree)</summary>
+
+```
+Use the start-dev skill. active/cluster_usability_certified_solve_speed.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2216,7 +2224,7 @@ Use the start-dev skill. active/remodelling_read_only_pilot.md
 
 ## Backlog
 
-Lanes: any 266 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2267,7 +2275,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 54</summary>
+<summary><b>feature</b> — 53</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2657,14 +2665,6 @@ Use the start-dev skill. draft/feature/autoarray/matern_nu_gradient_via_bessel_k
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/cluster_usability_certified_solve_speed.md">---</a> — autolens</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/cluster_usability_certified_solve_speed.md
 ```
 
 </details>
@@ -3882,16 +3882,17 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
+| 2026-12-22 | issued | <a href="active/cluster_usability_certified_solve_speed.md">---</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
-| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
@@ -3901,12 +3902,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
 | 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
@@ -3916,12 +3917,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
 | 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
-| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
@@ -3931,7 +3932,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
-| 2026-11-30 | filed | <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve…</a> |
 
 </details>
 
@@ -3945,12 +3945,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Hygiene
 
-8 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
+7 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
 
 <details>
 <summary>Headerless prompts</summary>
 
-- `draft/feature/autolens/cluster_usability_certified_solve_speed.md`
 - `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough_p2_greeting.md`
@@ -3961,7 +3960,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+139 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3973,7 +3972,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
 - `draft/feature/autolens/cluster_usability.md`
-- `draft/feature/autolens/cluster_usability_certified_solve_speed.md`
 - `draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md`
 - `draft/feature/autolens/magnification_maps_visualization.md`
 - `draft/feature/autolens/source_cluster_arc.md`
@@ -4006,7 +4004,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 100 more_
+- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
+- _… and 99 more_
 
 </details>
 
