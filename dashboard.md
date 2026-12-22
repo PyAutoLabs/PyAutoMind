@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 0 |
+| [Pending release](#pending-release) | 1 |
 
 ## Autopilot
 
@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health checks</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/159">issue #159</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health checks</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/159">issue #159</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/413">PyAutoHeart#413</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/160">PyAutoReduce#160</a> — ⏳ pending release: PyAutoReduce</summary>
 
 ```
 Use the start-dev skill. active/reduce_induction_docs_health.md
@@ -3690,7 +3690,9 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Pending release
 
-_(nothing pending release)_
+**PyAutoReduce**
+
+- [PyAutoReduce#160](https://github.com/PyAutoLabs/PyAutoReduce/pull/160) — `active/reduce_induction_docs_health.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)
