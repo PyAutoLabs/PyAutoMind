@@ -51,6 +51,15 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
+## joint-inversion-p8a
+- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
+- prompt: active/joint_inversion_p8a_colour_figures.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8a
+- repos:
+  - autolens_visualization: feature/joint-inversion-p8a
+
 ## joint-inversion-p7
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
