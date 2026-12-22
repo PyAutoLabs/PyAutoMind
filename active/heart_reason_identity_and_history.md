@@ -11,6 +11,7 @@ Priority: high
 Difficulty: medium
 Epic: heart-recovery
 Phase: 2
+Issued: 2026-12-22
 Witness: every existing test state gives an identical verdict, score and reason text before and after; two readings of one failure with different counts or ages give the same id; a replayed RED, RED, GREEN sequence writes one opening and one closing transition
 
 Phase 2 of the Homeostasis Recovery epic. Read "Approved plan (2026-12-22)" in `draft/feature/pyautobrain/heart_recovery_epic.md` first. The human merges.
