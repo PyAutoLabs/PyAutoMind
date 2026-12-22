@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2843 records across 12 buckets.
+2844 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -246,6 +246,7 @@ markers; everything below GENERATED is rebuilt.
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
 - [homeostasis-activity](2026/12/homeostasis-activity.md)
+- [homeostasis-capacity](2026/12/homeostasis-capacity.md)
 - [homeostasis-deltas](2026/12/homeostasis-deltas.md)
 - [homeostasis-digest](2026/12/homeostasis-digest.md)
 - [homeostasis-history](2026/12/homeostasis-history.md)
