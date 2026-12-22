@@ -1841,7 +1841,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_organ_lists.md">Data reduction phase 9b, slice 5: reduction in Memory, DNA…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMemory/issues/158">issue #158</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/reduce_organ_lists.md">Data reduction phase 9b, slice 5: reduction in Memory, DNA…</a> — <a href="https://github.com/PyAutoLabs/PyAutoMemory/issues/158">issue #158</a> — issued 2026-12-22 — library-shipped (merge PyAutoMind#656 first, then re-run PyAutoBrain#916; PyAutoDNA is committed locally, held for the human… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/656">PyAutoMind#656</a>, <a href="https://github.com/PyAutoLabs/PyAutoMemory/pull/159">PyAutoMemory#159</a>, <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/916">PyAutoBrain#916</a></summary>
 
 ```
 Use the start-dev skill. active/reduce_organ_lists.md

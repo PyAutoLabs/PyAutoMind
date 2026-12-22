@@ -12,7 +12,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/158
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped (merge PyAutoMind#656 first, then re-run PyAutoBrain#916; PyAutoDNA is committed locally, held for the human: Heart does not poll it, so it reads STALE)
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/656
+- library-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/159
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/916
 - prompt: active/reduce_organ_lists.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-organ-lists
 - tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
@@ -21,6 +24,7 @@
   - PyAutoMemory: feature/reduce-organ-lists
   - PyAutoDNA: feature/reduce-organ-lists
   - PyAutoBrain: feature/reduce-organ-lists
+  - PyAutoMind: feature/reduce-organ-lists
 
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73

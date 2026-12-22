@@ -6,6 +6,7 @@ Repos:
 - PyAutoMemory
 - PyAutoDNA
 - PyAutoBrain
+- PyAutoMind
 Themes:
 - reduce
 - docs
