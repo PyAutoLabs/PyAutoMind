@@ -31,7 +31,7 @@ dataset's own frame while `FitDataset.grids` moves the data grid. This happens:
 
 Likelihoods evaluated during a search use the first dictionary, so an offset or rotation is right there. Separately,
 `updated_via_instance_from` never applies `DatasetModel.grid_linear_map` to the mesh (0.155" out in the test case), which does
-affect the live likelihood of an `AnalysisImaging` with a linear map. No released version has `grid_linear_map`.
+affect the live likelihood of an `AnalysisImaging` with a linear map. Releases 2026.12.20.1 and 2026.12.22.1 have `grid_linear_map`, so they are affected.
 
 Fix, prototyped (the PyAutoGalaxy and PyAutoLens suites it touches pass): the fits give `GalaxiesToInversion` /
 `TracerToInversion` their `dataset_model`, the fallback transforms the mesh with it, and both routes use
