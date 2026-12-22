@@ -288,7 +288,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/922
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
+- status: library-shipped, awaiting the human's /prm
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/924
 - prompt: active/heart_incident_replay_fixtures.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-fixtures
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
