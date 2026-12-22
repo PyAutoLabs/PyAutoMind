@@ -1753,7 +1753,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/homeostasis_fair_order.md">Give the longest-waiting kind of problem the next turn</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/915">issue #915</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/homeostasis_fair_order.md">Give the longest-waiting kind of problem the next turn</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/915">issue #915</a> — issued 2026-12-22 — library-shipped — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/918">PyAutoBrain#918</a></summary>
 
 ```
 Use the start-dev skill. active/homeostasis_fair_order.md

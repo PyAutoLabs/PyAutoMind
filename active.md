@@ -195,7 +195,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/915
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/918
 - prompt: active/homeostasis_fair_order.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-fair-order
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
