@@ -119,7 +119,7 @@ The candidates are a starting list to verify, not a finished design:
   lists inside the hygiene skills (dep_audit, audit_docs, cli_noise_clean,
   repo_cleanup, issue_cleanup), the docs and workspace conductors'
   catalogues, the clone rename table (phase 8; verify).
-- **Public front doors:** Read the Docs for PyAutoReduce (its `docs/` holds
+- **Public front doors (Read the Docs DEFERRED by the human, 2026-12-22: "not yet"; do not build it):** Read the Docs for PyAutoReduce (its `docs/` holds
   design notes only: an API reference and user pages per Brain
   `skills/WRITING_STYLE.md`), the pyautolabs.github.io docs hub,
   PyAutoScientist's landing pages, READMEs, `llms.txt`, a citation file.

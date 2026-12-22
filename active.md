@@ -1,21 +1,4 @@
 
-## reduce-assistant-listings
-- issue: https://github.com/PyAutoLabs/PyAutoScientist/issues/97
-- issued: 2026-12-22
-- session: Claude desktop (WSL)
-- status: awaiting-merge (merge PyAutoScientist#98 before PyAutoBroca#21 and PyAutoHeart#414)
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/655, https://github.com/PyAutoLabs/PyAutoScientist/pull/98, https://github.com/PyAutoLabs/PyAutoBroca/pull/21, https://github.com/PyAutoLabs/PyAutoHeart/pull/414, https://github.com/PyAutoLabs/autolens_assistant/pull/215, https://github.com/PyAutoLabs/autoreduce_assistant/pull/4
-- prompt: active/reduce_assistant_listings.md
-- worktree: ~/Code/PyAutoLabs-wt/reduce-assistant-listings
-- tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
-- repos:
-  - PyAutoScientist: feature/reduce-assistant-listings
-  - PyAutoBroca: feature/reduce-assistant-listings
-  - PyAutoHeart: feature/reduce-assistant-listings
-  - autolens_assistant: feature/reduce-assistant-listings
-  - autoreduce_assistant: feature/reduce-assistant-listings
-  - PyAutoMind: feature/reduce-assistant-listings
-
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
 - issued: 2026-11-20
