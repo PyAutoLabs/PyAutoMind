@@ -8,11 +8,13 @@ Autonomy: supervised
 Consequence: judge
 Unattended: never
 Difficulty: large
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/570
+Issued: 2026-12-22
 Epic: adaptation-pulse-insight
 Phase: 5
 Witness: smooth, jumping and broken test likelihoods are each told apart; a rejected model is never counted as a numerical failure
 
-Phase 5 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 5 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 **Extend `scripts/misc/hazards/`; do not build a second framework.** It already has typed measurements, a `--check` scan and 12 findings, but none is tied to a registered likelihood and Pulse receives none.
 

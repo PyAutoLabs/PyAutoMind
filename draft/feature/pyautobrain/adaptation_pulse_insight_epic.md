@@ -22,11 +22,11 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 1. [Record every Adaptation experiment](../../../complete/2026/12/adaptation-experiment-record.md)
 2. [Give every likelihood a stable evidence row](../../../complete/2026/12/pulse-probe-contract.md)
 3. [Show gradients on Pulse from the existing records](../../../complete/2026/12/pulse-gradient-section.md)
-4. [Cards for small local experiments](../../../active/adaptation_local_cards.md)
-5. [Measure likelihood properties](../autolens_profiling/lens_properties.md)
+4. [Cards for small local experiments](../../../complete/2026/12/adaptation-local-cards.md)
+5. [Measure likelihood properties](../../../active/lens_properties.md)
 6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
-7. [Show likelihood properties on Pulse](../pyautopulse/pulse_likelihood_sections.md)
-8. [Run bounded inference experiments](../pyautoinsight/insight_mobile_cards.md)
+7. [Show likelihood properties on Pulse](../../../active/pulse_likelihood_sections.md)
+8. [Run bounded inference experiments](../../../active/insight_mobile_cards.md)
 9. [Schedule runtime, property and gradient experiments](../pyautopulse/pulse_experiment_cards.md)
 10. [Run Pulse and Insight independently](adaptation_tracks.md)
 11. [Enforce limits and run on small machines](adaptation_mobile.md)
@@ -48,6 +48,8 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-22: phases 1, 2 and 3 merged on the human's word ("Merge when green") and closed out.
 - 2026-12-22: phase 4 started in auto mode on the human's word ("Start phase 4"): https://github.com/PyAutoLabs/PyAutoBrain/issues/929.
 - 2026-12-22: phase 4 PRs open, reviewed CLEAN: PyAutoPulse#117 and PyAutoInsight#56 first, then PyAutoBrain#930 (re-run its tests once both are merged). `brief --check` shows a held step; `brief --new --campaigns` does not yet.
+- 2026-12-22: phase 4 merged on the human's word ("Prm") and closed out.
+- 2026-12-22: phases 5, 7 and 8 started in auto mode on the human's word: autolens_profiling#570, PyAutoPulse#118, PyAutoInsight#57. Phase 6 waits for the human's answer on the second test point and the 1e-4 tolerance; 9 waits for 6. Phase 5 commits no real records until the human agrees its tolerances.
 
 ## Plan (2026-12-22)
 

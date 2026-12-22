@@ -1,3 +1,38 @@
+## lens-likelihood-properties
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/570
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/lens_properties.md
+- worktree: ~/Code/PyAutoLabs-wt/lens-likelihood-properties
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
+- coordination: shares autolens_profiling with positions-source-jacobian-default-rerun-note (#567); edits none of its files
+- repos:
+  - autolens_profiling: feature/lens-likelihood-properties
+
+## pulse-likelihood-properties
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/118
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/pulse_likelihood_sections.md
+- worktree: ~/Code/PyAutoLabs-wt/pulse-likelihood-properties
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
+- coordination: built alongside lens-likelihood-properties to the record format already in REFERENCE.md
+- repos:
+  - PyAutoPulse: feature/pulse-likelihood-properties
+
+## insight-local-experiments
+- issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/57
+- issued: 2026-12-22
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/insight_mobile_cards.md
+- worktree: ~/Code/PyAutoLabs-wt/insight-local-experiments
+- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Prm and then continue can you do 3 more phases in auto mode?"); ends at PR-open; merge mode: human /prm
+- coordination: none
+- repos:
+  - PyAutoInsight: feature/insight-local-experiments
 
 ## adapt-constant-mode
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
@@ -228,20 +263,3 @@
 - coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with adaptation-experiment-record, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-diagnosis
-
-## adaptation-local-cards
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/929
-- issued: 2026-12-22
-- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/117
-- library-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/56
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/930
-- prompt: active/adaptation_local_cards.md
-- worktree: ~/Code/PyAutoLabs-wt/adaptation-local-cards
-- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Start phase 4", offered as auto mode); ends at PR-open; merge mode: human /prm
-- coordination: shares PyAutoBrain with heart-incident-diagnosis; edits none of their files
-- repos:
-  - PyAutoBrain: feature/adaptation-local-cards
-  - PyAutoPulse: feature/adaptation-local-cards
-  - PyAutoInsight: feature/adaptation-local-cards

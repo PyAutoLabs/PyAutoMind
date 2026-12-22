@@ -8,11 +8,13 @@ Autonomy: supervised
 Consequence: judge
 Unattended: never
 Difficulty: medium
+Issue: https://github.com/PyAutoLabs/PyAutoInsight/issues/57
+Issued: 2026-12-22
 Epic: adaptation-pulse-insight
 Phase: 8
 Witness: one small experiment goes from a question to a human ruling, and its finding can be found from the Insight page
 
-Phase 8 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 8 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 - **First:** the pending verdict proposal for `gaussian-x3-release-drift` (autofit_inference#25). Nothing has been taken through to a ruling yet.
 - Add a `knowledge/` folder to Insight, which has none, and say where it ends and PyAutoMemory begins.

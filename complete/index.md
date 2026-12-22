@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2867 records across 12 buckets.
+2868 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -126,6 +126,7 @@ markers; everything below GENERATED is rebuilt.
 - [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-experiment-record](2026/12/adaptation-experiment-record.md)
+- [adaptation-local-cards](2026/12/adaptation-local-cards.md)
 - [adaptation-only-brief-composer](2026/12/adaptation-only-brief-composer.md) — `batch brief --new --processes adaptation=K --campaigns <ids>` composes an Adaptation-only shift brief (one Ad…
 - [adaptation-orchestrator-plan](2026/12/adaptation-orchestrator-plan.md)
 - [adaptation-process-live](2026/12/adaptation-process-live.md)
