@@ -1715,7 +1715,7 @@ Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_prevention.md
 <details>
 <summary><b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — 1 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — ledger: <code>active/investigate_why_adapt_and_adaptsplit_give_failed.md</code> — phase 1 PRs open (PyAutoArray#770, then PyAutoLens#965); phase 2 in progress…</summary>
+<details><summary>📋 <b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — ledger: <code>active/investigate_why_adapt_and_adaptsplit_give_failed.md</code> — phase 1 PRs open (PyAutoArray#770, then PyAutoLens#965); phase 2 PR open (PyAutoArray#772); phase 3 comparison running; human…</summary>
 
 ```
 Continue the 'Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default' epic. Its canonical state lives in active/investigate_why_adapt_and_adaptsplit_give_failed.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Order set by the human 2026-12-22. Phases 1 active/exact_constant_mode_in_curvature_reg_matrix.md, 2 active/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.
@@ -2040,7 +2040,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the jitter…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/771">issue #771</a> — issued 2026-12-22 — library-dev (--auto, human in chat 2026-12-22)</summary>
+<details><summary>📋 <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the jitter…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/771">issue #771</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/772">PyAutoArray#772</a></summary>
 
 ```
 Use the start-dev skill. active/matern_relative_jitter_default.md
