@@ -1,3 +1,11 @@
+- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/26
+- summary: `multi_dataset_joint` in autolens_visualization: 12 figures of a joint fit of four exposures.
+- eyes-review: PASSED by the human 2026-12-22, including `fit_stack.png`.
+
+## Original prompt
+
 # Joint inversion phase 4a: same-wavelength figures and their Eyes review
 
 Type: feature

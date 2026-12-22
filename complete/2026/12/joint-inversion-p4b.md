@@ -1,3 +1,14 @@
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/568
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/569
+- summary: the `multi_dataset/delaunay_joint` profiling cell (four exposures): JAX and numba runtime and breakdown scripts, simulator and catalogue registration.
+- scope: code and laptop pilots only. NOT done: rows of record, the GPU and JAX sparse routes, and the Pulse designations. They need a tagged release with joint fits, then the human's RAL go.
+- pilots (busy laptop, not committed): JAX dense 2.58 s per call, numba sparse 2.4-3.5 s; all agree with a dense NumPy reference.
+- also fixed: since 2026-11-24 the "dense" parity reference silently used the sparse route. Two committed `multi_galaxy_hard` rows are mislabelled; 48 rows record no usable commit and could not be checked.
+- process: started while autolens_profiling was claimed by positions-source-jacobian-default-rerun-note, without the human's conflict-override; reported to the human the same day.
+
+## Original prompt
+
 # Joint inversion phase 4b: profile the same-wavelength joint likelihood
 
 Type: feature

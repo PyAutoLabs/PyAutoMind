@@ -1,3 +1,16 @@
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/963
+- completed: 2026-12-22
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/964
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/964
+- summary: joint fits write `fit_combined.png` (one row per dataset, the one shared source at the top right) and `fit_stack.png` (the stack of every dataset in the reference frame, with the source at the right). `joint_source.png` is removed; its source noise map moved to `inversion_joint.png`. The factor-graph `fit_combined` figures draw the source plane last.
+- stack: pixels are added whole, not interpolated, with inverse-variance weights and the flux scale divided out; one stack per band of two or more datasets, the source on the reference dataset's band only.
+- release-note: `joint_source.png` no longer exists.
+- open: the interferometer `fit_combined` still draws the source plane third of four columns.
+
+## Original prompt
+
 # Joint fits: one fit_combined.png instead of joint_source.png
 
 Type: feature

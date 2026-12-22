@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-22T15:55:12Z",
+  "headline": "RED \u2014 22 picks \u00b7 21 in flight",
+  "updated": "2026-12-22T16:17:55Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,33 +52,9 @@
     },
     {
       "severity": "yellow",
-      "text": "Joint fits: one fit_combined.png instead of joint_source.png \u2014 library-shipped, awaiting-merge (PyAutoGalaxy first)",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902",
-      "prompt": "Use the start-dev skill. active/joint_fit_combined_figure.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Joint inversion phase 3: same_wavelength examples in autolens_workspace \u2014 workspace-shipped, awaiting-merge (after PyAutoLens#962 and the next library release)",
+      "text": "Joint inversion phase 3: same_wavelength examples in autolens_workspace \u2014 workspace-shipped, awaiting-merge (after the next library release; PyAutoLens#962 is merged)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/767",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Joint inversion phase 4a: same-wavelength figures and their Eyes review \u2014 workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22, including `fit_stack.png`; merge after PyAutoGalaxy#902 and\u2026",
-      "url": "https://github.com/PyAutoLabs/autolens_visualization/pull/26",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p4a_figures.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Joint inversion phase 4b: profile the same-wavelength joint likelihood \u2014 workspace-shipped, awaiting-merge (human /prm); rows of record wait for a release with joint fits and the human's RAL go",
-      "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/569",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p4b_profiling.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "AnalysisImagingJoint raises for every lens model with a MassField \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/962",
-      "prompt": "Use the start-dev skill. active/joint_model_check_fields_id.md"
     },
     {
       "severity": "yellow",
@@ -124,9 +100,33 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#902 \u2014 joint-fit-combined",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 adapt-mesh-dataset-transform",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#964 \u2014 joint-fit-combined",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/964",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#957 \u2014 joint-inversion-p2b-lens",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/957",
+      "prompt": null
     }
   ]
 }
