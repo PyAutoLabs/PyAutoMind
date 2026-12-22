@@ -5,9 +5,9 @@
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
 - status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/413 (merge first), https://github.com/PyAutoLabs/PyAutoReduce/pull/160
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/413 and https://github.com/PyAutoLabs/PyAutoReduce/pull/160 (merged 2026-12-22)
+- workspace-pr: https://github.com/PyAutoLabs/autoreduce_workspace/pull/39, https://github.com/PyAutoLabs/autoreduce_assistant/pull/3
 - pending-release: PyAutoReduce@https://github.com/PyAutoLabs/PyAutoReduce/pull/160
-- next: once Heart#413 is merged, push and open the autoreduce_workspace and autoreduce_assistant PRs (committed locally in the worktree; the workspace reads STALE until then)
 - prompt: active/reduce_induction_docs_health.md
 - worktree: ~/Code/PyAutoLabs-wt/reduce-induction-docs-health
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm

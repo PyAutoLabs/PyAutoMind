@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health checks</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/159">issue #159</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/413">PyAutoHeart#413</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/160">PyAutoReduce#160</a> — ⏳ pending release: PyAutoReduce</summary>
+<details><summary>📋 <a href="active/reduce_induction_docs_health.md">Data reduction phase 9b, slices 1-2: PyPI install docs and health checks</a> — <a href="https://github.com/PyAutoLabs/PyAutoReduce/issues/159">issue #159</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/413">PyAutoHeart#413</a>, <a href="https://github.com/PyAutoLabs/PyAutoReduce/pull/160">PyAutoReduce#160</a>, <a href="https://github.com/PyAutoLabs/autoreduce_workspace/pull/39">autoreduce_workspace#39</a>, <a href="https://github.com/PyAutoLabs/autoreduce_assistant/pull/3">autoreduce_assistant#3</a> — ⏳ pending release: PyAutoReduce</summary>
 
 ```
 Use the start-dev skill. active/reduce_induction_docs_health.md
