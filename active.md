@@ -227,7 +227,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/923
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
+- status: library-shipped, awaiting the human's /prm (one decision to read in the PR)
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/927
 - prompt: active/heart_incident_record.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
