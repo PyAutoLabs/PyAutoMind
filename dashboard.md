@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 351 |
+| [Backlog](#backlog) | 352 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1697,7 +1697,7 @@ Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_prevention.md
 </details>
 
 <details>
-<summary><b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default</b> — ledger: <code>active/investigate_why_adapt_and_adaptsplit_give_failed.md</code> — phase 1 COMPLETE 2026-12-22 (PyAutoArray#770, PyAutoLens#965; record complete/2026/12/adapt-constant-mode.md); phase 2 PR open…</summary>
 
@@ -1711,6 +1711,14 @@ Continue the 'Regularization evidence precision — exact constant mode in F+H (
 
 ```
 Use the start-dev skill. draft/research/autoarray/power_regularization_as_default.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autoarray/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> — autoarray · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autoarray/matern_evidence_without_jitter.md
 ```
 
 </details>
@@ -2224,7 +2232,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 266 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
