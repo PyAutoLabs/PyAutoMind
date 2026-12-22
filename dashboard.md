@@ -1976,7 +1976,7 @@ Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p5_colour_regularization.md">Joint inversion phase 5: colour regularization and the coupled dense route</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/773">issue #773</a> — issued 2026-12-22 — library-shipped, awaiting-merge; timing script (autolens_workspace_developer) in progress — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/774">PyAutoArray#774</a></summary>
+<details><summary>📋 <a href="active/joint_inversion_p5_colour_regularization.md">Joint inversion phase 5: colour regularization and the coupled dense route</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/773">issue #773</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/774">PyAutoArray#774</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/pull/154">autolens_workspace_developer#154</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p5_colour_regularization.md
@@ -1984,7 +1984,7 @@ Use the start-dev skill. active/joint_inversion_p5_colour_regularization.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p6_multi_wavelength.md">Joint inversion phase 6: multi-wavelength wiring of the colour regularization</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/903">issue #903</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p6_multi_wavelength.md">Joint inversion phase 6: multi-wavelength wiring of the colour regularization</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/903">issue #903</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/904">PyAutoGalaxy#904</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/968">PyAutoLens#968</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_test/pull/404">autolens_workspace_test#404</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p6_multi_wavelength.md

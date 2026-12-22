@@ -2,7 +2,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/773
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: library-shipped, awaiting-merge; timing script (autolens_workspace_developer) in progress
+- status: library-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/154
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/774
 - prompt: active/joint_inversion_p5_colour_regularization.md
 - epic: joint-inversion (phase 5)
@@ -16,7 +17,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/903
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/904, https://github.com/PyAutoLabs/PyAutoLens/pull/968
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/404
 - prompt: active/joint_inversion_p6_multi_wavelength.md
 - epic: joint-inversion (phase 6)
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p5
