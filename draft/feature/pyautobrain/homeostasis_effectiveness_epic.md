@@ -482,7 +482,7 @@ Keep all historical examples as fixtures, with no edits to archived records.
 
 - P8 complete [homeostasis-trends](../../../complete/2026/12/homeostasis-trends.md)
 
-- P9 [Reconcile stale candidates and surface starvation](../../../active/homeostasis_selection.md) — Replay six briefs with known Growth work and recurring warnings. No obsolete dispatch, hidden recurrence or silent change to permissions or caps.
+- P9 complete [Reconcile stale candidates and surface starvation](../../../complete/2026/12/homeostasis-selection.md) — Replay six briefs with known Growth work and recurring warnings. No obsolete dispatch, hidden recurrence or silent change to permissions or caps.
 
 - P10 [Evaluate maintenance capacity](homeostasis_capacity.md) — Deliver an evidence table, thresholds, rollback and human decision. Withhold recommendations where attribution or follow-up is insufficient. No live change.
 
