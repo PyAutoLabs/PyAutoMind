@@ -13,7 +13,7 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 18 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 328 |
+| [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
@@ -1355,7 +1355,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 7 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1369,6 +1369,22 @@ Continue the 'Joint inversions across datasets — same-wavelength multi-image (
 
 ```
 Use the start-dev skill. draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/simulator_drops_grid_rotation_when_padding.md"><code>SimulatorImaging</code> silently ignores the rotation of the grid it is given</a> — autoarray · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/simulator_drops_grid_rotation_when_padding.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md"><code>FitImagingAgg</code> rebuilds offset or rotated pixelized fits with the wrong mesh</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md
 ```
 
 </details>
@@ -1908,7 +1924,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 244 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 246 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3726,7 +3742,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+52 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3748,10 +3764,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md — unknown theme keyword(s): jax, inversion`
 - `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
 - `draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md — unknown theme keyword(s): jax`
+- `draft/bug/autoarray/simulator_drops_grid_rotation_when_padding.md — unknown theme keyword(s): simulation`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
+- `draft/bug/autogalaxy/aggregator_offset_fit_mesh_not_moved.md — unknown theme keyword(s): aggregator`
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autogalaxy/lenscalc_masked_grid_caustic_differs_from_unmasked.md — unknown theme keyword(s): caustics, lens-calc`
