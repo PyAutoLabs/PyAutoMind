@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2844 records across 12 buckets.
+2845 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -230,6 +230,7 @@ markers; everything below GENERATED is rebuilt.
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
 - [fix-subhalo-detect-false-detections](2026/12/fix-subhalo-detect-false-detections.md) — Subhalo detect examples gave false detections. (1) subhalo_refine left the subhalo's redshift_source free; it …
 - [fixed-stage-problems-2a](2026/12/fixed-stage-problems-2a.md)
+- [fixed-stage-problems-2b](2026/12/fixed-stage-problems-2b.md)
 - [fork-safe-test-pools](2026/12/fork-safe-test-pools.md)
 - [frame-epsf-route-weak](2026/12/frame-epsf-route-weak.md)
 - [frame-registration-residuals](2026/12/frame-registration-residuals.md)

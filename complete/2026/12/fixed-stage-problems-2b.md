@@ -1,3 +1,26 @@
+## fixed-stage-problems-2b
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/83 (closed)
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/89 (merged 2026-12-22, merge commit 46e0be1, head 0716b8a)
+- tier: judge — merge mode: human /prm
+
+## What shipped
+- Fixed single-search comparison problems for the 10 pixelized setups: the 2a mass models with a fixed source pixelization and regularization, on a truth-derived adapt image.
+- Nautilus + af.NSS × seeds 0-2 on RAL A100 (campaign insight_phase2b, jobs 421672 / 421673): all 60 tasks complete. 60 rows + 20 seed-0 `fit.png`. Summary records 896 → 956.
+- Human ruling 2026-12-22 (`_RULING_2026_12_22`): group and multi_galaxy (delaunay, rectangular), imaging delaunay_nn and imaging rectangular accepted on fit quality, 35/36 runs. af.NSS imaging/rectangular seed 2 ended 95 below log L at truth and is not accepted.
+
+## Results / caveats
+- imaging/delaunay/hst and multi_dataset/delaunay/hst stay `not_assessed`: fits sit above the truth, but repeat runs of both samplers settle on different mass solutions (ln Z spreads 38 and 67, offsets up to 54 and 80 sigma).
+- Both interferometer setups are within 3 sigma in every run, so no ruling was needed.
+- The ruling is on fit quality, not evidence; af.NSS ln Z is noisier than Nautilus.
+
+## Traps / notes
+- Simulated datasets in a worktree older than the north-up default raise OrientationException in `test_fixed_problem.py`; delete and re-simulate, or test in a clean clone.
+- Heart RED was overridden for development on 2026-12-10; the dev-ship gate was GREEN at PR-open.
+- RAL worktree `/mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2b` left in place.
+
+## Original prompt
+
 # autolens_inference: fixed single-stage comparison problems for the pixelized setups (Insight results table, phase 2b)
 
 Type: feature
