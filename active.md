@@ -1,4 +1,30 @@
 
+## joint-inversion-p3
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: workspace-dev
+- prompt: active/joint_inversion_p3_same_wavelength.md
+- epic: joint-inversion (phase 3)
+- release-gate: PyAutoArray
+- release-gate: PyAutoGalaxy
+- release-gate: PyAutoLens
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p3
+- repos:
+  - autolens_workspace: feature/joint-inversion-p3
+
+## joint-inversion-p4a
+- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: workspace-dev
+- prompt: active/joint_inversion_p4a_figures.md
+- epic: joint-inversion (phase 4a)
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4a
+- repos:
+  - autolens_visualization: feature/joint-inversion-p4a
+  - PyAutoEyes: feature/joint-inversion-p4a
+
 ## adapt-evidence-failures
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766
 - issued: 2026-12-22
