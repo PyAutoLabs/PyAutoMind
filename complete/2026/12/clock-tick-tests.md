@@ -1,3 +1,16 @@
+Three tests that failed when the clock ticked over mid-run now hold it still. Merged on the human's "Merge when green", 2026-12-22, CI 3/3 green.
+
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/921
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/920
+
+## What shipped
+- `tests/_helpers.py` `hold_clock(monkeypatch)`: stops the clock for every loaded conductor and board module (they read it through `_dt`). Use it in any test that composes the same output twice and compares it.
+
+## Verification
+- With a clock that moves a minute on every read, 14 of 16 cases failed before and all 16 pass after. Full suite: 4666 passed, 2 skipped.
+
+## Original prompt
+
 # Hold the clock still in three tests that fail when it ticks
 
 Type: bug
