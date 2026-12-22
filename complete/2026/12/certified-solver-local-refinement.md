@@ -1,3 +1,17 @@
+## certified-solver-local-refinement
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/961
+- completed: 2026-12-22
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/966
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/966
+- summary: `CertifiedPointSolver` refines the cells it cannot prove before it raises the flag (`refine_levels=16`, on by default; 0 gives the previous solve). A flag clears only when every unresolved cell of the source is settled by the solver's own proofs; overflow and exhausted levels keep it, per source.
+- evidence: MACS J0416 published model 11 of 88 flagged families -> 0, finite log likelihood; every flagged default MACS solve of the RAL sweep (1,307), 549 Pandora and 722 Simple replayed with no mismatch. Study: `Science/development/cluster_solver_flags/results/SUMMARY.md`, port checks in its `results/port/`.
+- cost: rough (loaded laptop, paired runs): Pandora 7-family likelihood +4 % per call, MACS 8-family solve +10 % with 4 flagged, one flagged MACS family +40 %. MACS 8-family likelihood not timed.
+- not covered: nine families the study could not certify (most beside |mu| > 2000 images) stay flagged; search-overflow solves still need the fallback; merging-pair certification and per-family fallback were not pursued.
+- next: `draft/feature/autolens/cluster_usability_certified_solve_speed.md` (run times), and re-measuring the MACS J0416 image-plane profiling row (NaN before this change).
+- trap: jitted and NumPy MACS log likelihoods differ by 4e-5 in -122,501, spread over all families including unrefined ones; not from this change, cause not confirmed.
+
+## Original prompt
+
 ---
 type: feature
 target: autolens

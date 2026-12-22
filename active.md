@@ -61,20 +61,6 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
-## certified-solver-local-refinement
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/961
-- issued: 2026-12-22
-- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/966
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/966
-- worktree: ~/Code/PyAutoLabs-wt/certified-solver-local-refinement
-- prompt: active/cluster_usability_certified_solve_flags.md
-- conflict-override: adapt-constant-mode may share PyAutoLens on its own branch (human, in chat 2026-12-22): it changes two pinned values in test_autolens/imaging/test_simulate_and_fit_imaging.py only
-- repos:
-  - PyAutoLens: feature/certified-solver-local-refinement
-- tier: judge — merge mode: human /prm
-
 ## joint-inversion-p3
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
 - issued: 2026-12-22
