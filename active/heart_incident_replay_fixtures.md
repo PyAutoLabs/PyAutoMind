@@ -11,6 +11,7 @@ Priority: high
 Difficulty: small
 Epic: heart-recovery
 Phase: 1
+Issued: 2026-12-22
 Witness: a test loads all 8 fixtures and checks each names its source run and its expected class, cause and owner
 
 Phase 1 of the Homeostasis Recovery epic. Read "Approved plan (2026-12-22)" in `draft/feature/pyautobrain/heart_recovery_epic.md` first. The human merges.
