@@ -188,3 +188,9 @@ epic, never picked standalone.
 - ledger: draft/feature/pyautobrain/heart_recovery_epic.md
 - status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE 2026-12-22 (PyAutoHeart#418; record complete/2026/12/heart-reason-identity.md) — next: phase 1
 - notes: The PyAutoBrain phases wait for PyAutoBrain#918; phase 1's evidence was copied to the laptop on 2026-12-22, so it has no deadline. The autonomy-policy proposals in the plan's section 7 need their own human decision.
+
+## regularization-evidence-precision
+- title: Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default
+- ledger: active/investigate_why_adapt_and_adaptsplit_give_failed.md
+- status: phase 1 planned, awaiting plan approval (2026-12-22)
+- notes: Order set by the human 2026-12-22. Phases 1 draft/bug/autoarray/exact_constant_mode_in_curvature_reg_matrix.md, 2 draft/bug/autoarray/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.

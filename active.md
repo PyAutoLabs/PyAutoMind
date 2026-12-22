@@ -65,11 +65,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
-- status: awaiting-input
-- question: https://github.com/PyAutoLabs/PyAutoArray/issues/766#issuecomment-7953504439
+- status: decided (human 2026-12-22, in chat: option b, then Matern, then ask about *Power defaults)
 - prompt: active/investigate_why_adapt_and_adaptsplit_give_failed.md
 - note: research done 2026-12-22, no claim/worktree, no library edits. Cause: float64 rounding in H (grows as c^4) swamps the data on the constant mode of F+H. Write-up: Science/scratch/adapt_evidence_failures/README.md
-- next: human picks an option (recommended: (b) exact constant mode in F+H; needs JAX, gradients and positive-only solver work), then file the fix as its own prompt
+- next: work continues in epic regularization-evidence-precision, phase 1 first; close this once phase 1 is issued
 - tier: supervised — merge mode: human /prm (no PR expected)
 
 ## numba-wtilde-validation-legs-stall
