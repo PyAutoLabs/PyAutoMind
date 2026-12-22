@@ -69,4 +69,6 @@ work, leave `Adapt` alone.
 
 ## Update 2026-12-22
 
-`draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md` compares this change with other ways to stop failures at large coefficients. It only recommends; this decision stays deferred until the human makes it.
+`active/investigate_why_adapt_and_adaptsplit_give_failed.md` compares this change with other ways to stop failures at large coefficients. It only recommends; this decision stays deferred until the human makes it.
+
+Result (https://github.com/PyAutoLabs/PyAutoArray/issues/766#issuecomment-7953504439): the `*Power` classes had no bad points for `AdaptPower` and `AdaptSplitPower`, but `AdaptSplitZerothPower` still had 32 of 600. The recommendation is a different option: handle the constant mode of F+H exactly, which keeps stored coefficients valid.

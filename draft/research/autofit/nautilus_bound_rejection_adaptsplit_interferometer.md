@@ -47,4 +47,8 @@ RAL job 421989 (science project `~/Science/Science/development/adapt_snr_cap`, `
 
 ## Update 2026-12-22: the likelihood side has its own investigation
 
-`draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md` investigates the false evidence peaks. A small scan on main still shows them (`AdaptSplit` about 150 too high at an inner coefficient of 3.4e4). Do that one first: it may explain this.
+`active/investigate_why_adapt_and_adaptsplit_give_failed.md` investigates the false evidence peaks. A small scan on main still shows them (`AdaptSplit` about 150 too high at an inner coefficient of 3.4e4). Do that one first: it may explain this.
+
+## Update 2026-12-22: the cause is found
+
+The investigation is done and explains the spikes: https://github.com/PyAutoLabs/PyAutoArray/issues/766#issuecomment-7953504439. Float64 rounding in the `AdaptSplit` regularization matrix swamps the data's constraint on the constant mode of F+H. One dataset (`param_simple_snr50`, rpeak) was rebuilt: the correct evidence at the recorded spike is -6521.46, not 546,728, and changing only the pixel order moves a neighbouring spike point between -9,853 and +2,449,308. So steps 1 and 2 are answered. What is left here is whether Nautilus needs its own guard once the likelihood is fixed.
