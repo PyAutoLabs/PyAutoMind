@@ -63,6 +63,17 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
+## joint-figures-per-band
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/970
+- prompt: active/joint_figures_one_source_and_stack_per_band.md
+- status: library-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-figures-per-band
+- repos:
+  - PyAutoGalaxy: feature/joint-figures-per-band
+  - PyAutoLens: feature/joint-figures-per-band
+
 ## joint-inversion-p8a
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
 - prompt: active/joint_inversion_p8a_colour_figures.md
