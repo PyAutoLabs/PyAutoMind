@@ -192,5 +192,5 @@ epic, never picked standalone.
 ## regularization-evidence-precision
 - title: Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default
 - ledger: active/investigate_why_adapt_and_adaptsplit_give_failed.md
-- status: phase 1 planned, awaiting plan approval (2026-12-22)
-- notes: Order set by the human 2026-12-22. Phases 1 draft/bug/autoarray/exact_constant_mode_in_curvature_reg_matrix.md, 2 draft/bug/autoarray/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.
+- status: phase 1 in progress (https://github.com/PyAutoLabs/PyAutoArray/issues/769); human launched all three phases in auto mode 2026-12-22
+- notes: Order set by the human 2026-12-22. Phases 1 active/exact_constant_mode_in_curvature_reg_matrix.md, 2 draft/bug/autoarray/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.

@@ -13,6 +13,7 @@ Difficulty: large
 Autonomy: supervised
 Priority: high
 Status: formalised
+Issued: 2026-12-22
 Consequence: judge
 Witness: on the 4,800 map points of PyAutoArray#766 the library log evidence is finite and within 1 of the reference for all eight Adapt-family classes, AdaptSplitZerothPower included, in NumPy and under jax.jit; the JAX gradient is finite and matches finite differences; evidences at ordinary coefficients are unchanged to 1e-8 relative.
 Review-minutes: 15
