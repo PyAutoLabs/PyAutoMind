@@ -1,3 +1,14 @@
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/91
+- completed: 2026-12-22
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/92
+- summary: the `multi_dataset/delaunay_joint` validation chain: the five SLaM stages of `multi_dataset/delaunay`, each one `AnalysisImagingJoint` over four Euclid exposures with one shared source and fixed shifts and rolls.
+- scope: code only. NOT done: runs of record and the PyAutoInsight entry. They need a tagged release with joint fits, then the human's RAL go (`draft/feature/autolens_inference/joint_inversion_p4c_runs_of_record.md`).
+- pilots (laptop, test mode, not committed): all five stages complete on numba sparse and JAX dense, with linear and with fixed lens light. Test mode shows the chain runs, not that it recovers the lens.
+- parity: at the simulated lens, numba sparse, JAX dense and NumPy dense give log evidence -167866.089913. At the random test-mode draws (about -1e8) the two routes differ by about 1e-5 relative.
+- CI: the first run was red because the exports were generated before the commit they stamp; regenerating them after it fixed it.
+
+## Original prompt
+
 # Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood
 
 Type: feature
