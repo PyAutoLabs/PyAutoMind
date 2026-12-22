@@ -1,5 +1,6 @@
 
 ## profiling-block-format
+- conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/571
 - issued: 2026-12-22
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
@@ -12,6 +13,7 @@
   - autolens_profiling: feature/profiling-block-format
 
 ## lens-likelihood-properties
+- conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/570
 - issued: 2026-12-22
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
@@ -75,6 +77,15 @@
 - repos:
   - PyAutoGalaxy: feature/joint-figures-per-band
   - PyAutoLens: feature/joint-figures-per-band
+
+## joint-inversion-p8b
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/572
+- prompt: active/joint_inversion_p8b_colour_profiling.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8b
+- repos:
+  - autolens_profiling: feature/joint-inversion-p8b
 
 ## joint-inversion-p8a
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
@@ -264,6 +275,7 @@
 - tier: glance — merge mode: human /prm
 
 ## positions-source-jacobian-default-rerun-note
+- conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
 - session: shift worker 2026-12-21-pm (703e8d00-d321-498a-9f29-ebe5389812ae)
