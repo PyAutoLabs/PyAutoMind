@@ -54,7 +54,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 20
+**Highest priority** (filed as `high`) — showing 12 of 21
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -68,6 +68,14 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — autoarray · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md
 ```
 
 </details>
@@ -140,14 +148,6 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
 ```
 
 </details>
@@ -2468,7 +2468,7 @@ Use the start-dev skill. draft/feature/pyautopulse/pulse_probe_contract.md
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2618,14 +2618,6 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 ```
 Use the start-dev skill. draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/adapt_and_adaptsplit_regularization_give_errors.md">Adapt and AdaptSplit regularization give errors or NaN evidence at coefficients…</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/adapt_and_adaptsplit_regularization_give_errors.md
 ```
 
 </details>
@@ -2841,7 +2833,15 @@ Use the start-dev skill. draft/bug/autolens/twins_provenance_versions.md
 </details>
 
 <details>
-<summary><b>research</b> — 32</summary>
+<summary><b>research</b> — 33</summary>
+
+<details><summary>📋 <a href="draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high evidences…</a> — autoarray · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
