@@ -5,7 +5,6 @@
 - status: library-dev
 - prompt: active/joint_inversion_p5_colour_regularization.md
 - epic: joint-inversion (phase 5)
-- conflict-override: may share PyAutoArray with matern-relative-jitter on its own branch (human, in chat 2026-12-22); the files are disjoint. adapt-constant-mode's PRs are merged.
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p5
 - repos:
   - PyAutoArray: feature/joint-inversion-p5
@@ -57,6 +56,7 @@
 - prompt: active/matern_relative_jitter_default.md
 - epic: regularization-evidence-precision (phase 2 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
+- conflict-override: joint-inversion-p5 may share PyAutoArray on its own branch (human, in chat 2026-12-22); the files are disjoint
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
