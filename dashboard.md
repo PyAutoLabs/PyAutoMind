@@ -13,7 +13,7 @@
 | [Epics](#epics) | 31 |
 | [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 328 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 1 |
 
@@ -1908,7 +1908,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 232 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
+Lanes: any 244 · local-dev 36 · ral 27 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -1959,7 +1959,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 50</summary>
+<summary><b>feature</b> — 62</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_capacity.md">Evaluate maintenance capacity</a> — pyautobrain · medium · supervised · high</summary>
 
@@ -2313,6 +2313,22 @@ Use the start-dev skill. draft/feature/autoarray/matern_nu_gradient_via_bessel_k
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_pulse_insight_epic.md">Adaptation — likelihood properties, gradients and inference experiments</a> — pyautobrain · large · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autofit_profiling/fit_likelihood_probes.md">Pair Fit likelihoods with the same probes</a> — autofit_profiling · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/autofit_profiling/fit_likelihood_probes.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autolens/cluster_usability_certified_solve_flags.md">---</a> — autolens</summary>
 
 ```
@@ -2337,10 +2353,58 @@ Use the start-dev skill. draft/feature/autolens/cluster_usability_p5b_macs_and_p
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autolens_profiling/lens_gradient_continuity.md">Measure gradient continuity and cost</a> — autolens_profiling · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_profiling/lens_gradient_continuity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_profiling/lens_properties.md">Measure likelihood properties</a> — autolens_profiling · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_profiling/lens_properties.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/cortex/output_summary.md">Cortex output summaries — phase 2</a> — cortex</summary>
 
 ```
 Use the start-dev skill. draft/feature/cortex/output_summary.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_boards.md">Publish two activity boards</a> — pyautobrain · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/adaptation_boards.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_digests.md">Publish independent shift digests</a> — pyautobrain · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/adaptation_digests.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_mobile.md">Bound mobile experiments on both tracks</a> — pyautobrain · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/adaptation_mobile.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_tracks.md">Run Pulse and Insight independently</a> — pyautobrain · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/adaptation_tracks.md
 ```
 
 </details>
@@ -2353,10 +2417,42 @@ Use the start-dev skill. draft/feature/pyautobrain/routine_public_repository_rev
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautoinsight/insight_mobile_cards.md">Run bounded inference experiments</a> — pyautoinsight · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautoinsight/insight_mobile_cards.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/pyautomemory/reading-queue-token-management.md">Simplify reading-queue token management</a> — pyautomemory</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-management.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautopulse/pulse_experiment_cards.md">Schedule profiling and numerical experiments</a> — pyautopulse · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautopulse/pulse_experiment_cards.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautopulse/pulse_likelihood_sections.md">Show properties and gradients on Pulse</a> — pyautopulse · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautopulse/pulse_likelihood_sections.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautopulse/pulse_probe_contract.md">Give every likelihood a stable evidence row</a> — pyautopulse · supervised</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautopulse/pulse_probe_contract.md
 ```
 
 </details>
@@ -3573,7 +3669,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-134 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+146 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3583,6 +3679,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autoarray/rectangular_multi_submesh.md`
 - `draft/feature/autofit/model_figures_epic.md`
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
+- `draft/feature/autofit_profiling/fit_likelihood_probes.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
 - `draft/feature/autolens/cluster_usability.md`
 - `draft/feature/autolens/cluster_usability_certified_solve_flags.md`
@@ -3592,12 +3689,19 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens/source_cluster_arc.md`
 - `draft/feature/autolens_profiling/delaunay_nn_numba_optimal_remeasure_after_677.md`
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
+- `draft/feature/autolens_profiling/lens_gradient_continuity.md`
+- `draft/feature/autolens_profiling/lens_properties.md`
 - `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
 - `draft/feature/autolens_workspace/pointsolver_grid_extent_per_package.md`
 - `draft/feature/autoreduce/data_reduction_epic.md`
 - `draft/feature/cortex/output_summary.md`
 - `draft/feature/jax_substructure/5_prng_key_vmap_noise.md`
 - `draft/feature/jax_substructure/6_deflection_equivalence_test.md`
+- `draft/feature/pyautobrain/adaptation_boards.md`
+- `draft/feature/pyautobrain/adaptation_digests.md`
+- `draft/feature/pyautobrain/adaptation_mobile.md`
+- `draft/feature/pyautobrain/adaptation_pulse_insight_epic.md`
+- `draft/feature/pyautobrain/adaptation_tracks.md`
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md`
 - `draft/feature/pyautobrain/homeostasis_effectiveness_epic.md`
 - `draft/feature/pyautobrain/physiology_life_cap_per_process.md`
@@ -3610,15 +3714,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobroca/broca_communication_contract.md`
 - `draft/feature/pyautobroca/broca_communication_documentation_and_workspaces.md`
 - `draft/feature/pyautobroca/broca_communication_pilot.md`
-- `draft/feature/pyautoears/community_organ_birth.md`
-- `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md`
-- `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
-- `draft/feature/pyautomemory/reading-queue-token-management.md`
-- `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- `draft/feature/pyautoscientist/scientist_optional_organ_activation.md`
-- `draft/feature/workspaces/model_figures_6_rollout.md`
-- _… and 94 more_
+- _… and 106 more_
 
 </details>
 
