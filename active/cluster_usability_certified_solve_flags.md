@@ -5,6 +5,7 @@ epic: cluster-usability
 ---
 
 Filed: 2026-12-13
+Issued: 2026-12-22
 Consequence: judge
 
 # Cluster usability: flagged certified solves at MACS scale (measure, then make robust)
@@ -33,3 +34,7 @@ Candidate directions (design ideas, untested):
 - Relation to `cluster_usability_certified_solve_speed.md` (cheaper solve during fits, GPU first): that draft is about speed; this one about flags. Plan them together if phase A shows the fallback dominates the cost.
 
 Settle with the human which direction(s) to take once phase A's numbers are in.
+
+## Decision (human, 2026-12-22)
+
+Phase A was replaced by a standalone study (`Science/development/cluster_solver_flags`, `results/SUMMARY.md`): refining only the unresolved cells certified 4,047 of 4,065 flagged solves with no silent loss. The human approved the port plan in chat ("Approve the plan"); it is on the issue. Merging-pair certification and per-family fallback are not pursued here.

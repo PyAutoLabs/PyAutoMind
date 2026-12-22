@@ -1,4 +1,15 @@
 
+## certified-solver-local-refinement
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/961
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
+- status: library-dev
+- worktree: ~/Code/PyAutoLabs-wt/certified-solver-local-refinement
+- prompt: active/cluster_usability_certified_solve_flags.md
+- repos:
+  - PyAutoLens: feature/certified-solver-local-refinement
+- tier: judge — merge mode: human /prm
+
 ## joint-model-check-fields
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/960
 - issued: 2026-12-22
