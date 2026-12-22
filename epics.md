@@ -186,8 +186,8 @@ epic, never picked standalone.
 ## heart-recovery
 - title: Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery
 - ledger: draft/feature/pyautobrain/heart_recovery_epic.md
-- status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE 2026-12-22 (PyAutoHeart#418; record complete/2026/12/heart-reason-identity.md); phase 1 COMPLETE 2026-12-22 (PyAutoBrain#924; record complete/2026/12/heart-incident-fixtures.md); phase 3 COMPLETE 2026-12-22 (PyAutoBrain#927; record complete/2026/12/heart-incident-record.md); phase 4 in progress (PyAutoBrain#926, auto mode) — next: phase 5, after PyAutoBrain#918 merges
-- notes: Phase 4 shares PyAutoBrain with PyAutoBrain#918 (human, 2026-12-22); phase 5 edits the same shift code, so #918 merges before it. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
+- status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release; phase 2 COMPLETE 2026-12-22 (PyAutoHeart#418; record complete/2026/12/heart-reason-identity.md); phase 1 COMPLETE 2026-12-22 (PyAutoBrain#924; record complete/2026/12/heart-incident-fixtures.md); phase 3 COMPLETE 2026-12-22 (PyAutoBrain#927; record complete/2026/12/heart-incident-record.md); phase 4 in progress (PyAutoBrain#926, auto mode) — next: phase 5
+- notes: PyAutoBrain#918 (fairer order) merged 2026-12-22, so phase 5 only waits for phase 4. The human wants the epic in place before the trial shift. The autonomy-policy proposals in the plan's section 7 need their own human decision.
 
 ## regularization-evidence-precision
 - title: Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default
@@ -199,4 +199,4 @@ epic, never picked standalone.
 - title: Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard
 - ledger: draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
 - status: FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1, 2 and 3 MERGED 2026-12-22; phase 4 in progress in auto mode
-- notes: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for PyAutoBrain#918 and heart-recovery phase 5; phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.
+- notes: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for heart-recovery phase 5 (PyAutoBrain#918 merged 2026-12-22); phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.

@@ -198,21 +198,6 @@
 - repos:
   - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
 
-## homeostasis-fair-order
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/915
-- issued: 2026-12-22
-- session: Claude desktop (WSL)
-- status: library-shipped
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/918
-- prompt: active/homeostasis_fair_order.md
-- worktree: ~/Code/PyAutoLabs-wt/homeostasis-fair-order
-- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
-- shares: PyAutoBrain with reduce-organ-lists and homeostasis-shift-publish, approved by the human 2026-12-22; edits the maintenance writer, brief composer and its own config file
-- note: merge after the six-task trial shift is composed
-- coordination: shares PyAutoBrain with heart-incident-diagnosis, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
-- repos:
-  - PyAutoBrain: feature/homeostasis-fair-order
-
 ## heart-incident-diagnosis
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/926
 - issued: 2026-12-22
@@ -221,7 +206,7 @@
 - prompt: active/heart_incident_first_pass_diagnosis.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-diagnosis
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
-- coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with homeostasis-fair-order and adaptation-experiment-record, approved by the human in chat 2026-12-22
+- coordination: phase 3 (PyAutoBrain#927) merged; shares PyAutoBrain with adaptation-experiment-record, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-diagnosis
 
@@ -233,7 +218,7 @@
 - prompt: active/adaptation_local_cards.md
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-local-cards
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Start phase 4", offered as auto mode); ends at PR-open; merge mode: human /prm
-- coordination: shares PyAutoBrain with homeostasis-fair-order, heart-incident-record and heart-incident-diagnosis; edits none of their files
+- coordination: shares PyAutoBrain with heart-incident-diagnosis; edits none of their files
 - repos:
   - PyAutoBrain: feature/adaptation-local-cards
   - PyAutoPulse: feature/adaptation-local-cards
