@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2861 records across 12 buckets.
+2864 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -125,6 +125,7 @@ markers; everything below GENERATED is rebuilt.
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
 - [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
+- [adaptation-experiment-record](2026/12/adaptation-experiment-record.md)
 - [adaptation-only-brief-composer](2026/12/adaptation-only-brief-composer.md) — `batch brief --new --processes adaptation=K --campaigns <ids>` composes an Adaptation-only shift brief (one Ad…
 - [adaptation-orchestrator-plan](2026/12/adaptation-orchestrator-plan.md)
 - [adaptation-process-live](2026/12/adaptation-process-live.md)
@@ -383,7 +384,9 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s5-mass-dark-rest](2026/12/profile-tests-parametrise-s5-mass-dark-rest.md) — the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_co…
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
+- [pulse-gradient-section](2026/12/pulse-gradient-section.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
+- [pulse-probe-contract](2026/12/pulse-probe-contract.md)
 - [pyautoreduce-final-scale-source-is-recorded-only](2026/12/pyautoreduce-final-scale-source-is-recorded-only.md)
 - [pyautoreduce-release-train](2026/12/pyautoreduce-release-train.md) — data-reduction phase 9a
 - [pytree-sub-model-classification](2026/12/pytree-sub-model-classification.md)

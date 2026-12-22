@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-22T18:24:46Z",
+  "headline": "RED \u2014 22 picks \u00b7 22 in flight",
+  "updated": "2026-12-22T18:28:53Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,12 +46,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Record every Adaptation experiment \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/928",
-      "prompt": "Use the start-dev skill. active/adaptation_experiment_record.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Heart incidents: the durable record, identity and lifecycle \u2014 library-shipped, awaiting the human's /prm (one decision to read in the PR)",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/927",
       "prompt": "Use the start-dev skill. active/heart_incident_record.md"
@@ -73,18 +67,6 @@
       "text": "Joint inversion phase 4c: validation chain for the same-wavelength joint likelihood \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_inference/pull/92",
       "prompt": "Use the start-dev skill. active/joint_inversion_p4c_inference.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Show gradients on Pulse from the existing records \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/116",
-      "prompt": "Use the start-dev skill. active/pulse_gradient_section.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Give every likelihood a stable evidence row \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/115",
-      "prompt": "Use the start-dev skill. active/pulse_probe_contract.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +108,24 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#902 \u2014 joint-fit-combined",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#959 \u2014 adapt-mesh-dataset-transform",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/959",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoLens PyAutoLens#964 \u2014 joint-fit-combined",
+      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/964",
       "prompt": null
     }
   ]

@@ -1,3 +1,13 @@
+# Extend the Pulse format for likelihood properties, gradients and failures
+
+Merged [PyAutoPulse #115](https://github.com/PyAutoLabs/PyAutoPulse/pull/115) at cec84dc9 on 2026-12-22, closing [#113](https://github.com/PyAutoLabs/PyAutoPulse/issues/113). Phase 2 of the adaptation-pulse-insight epic.
+
+`profiling-summary@3` now accepts a `properties` measurement made of named checks, checks the shape of `gradient` blocks, and accepts measurements that failed. Existing files stay valid with no version change. Property records never enter timing totals or frozen baselines, and there is no overall score. Run with `--auto`; the independent review found 4 problems to fix, all resolved, and CI passed.
+
+Left for phase 5: `DAY_ZERO_EXCLUDED` in autolens_profiling must gain `properties` before any property record is published. A property probe or metric may not have "score" in its name.
+
+## Original prompt
+
 # Give every likelihood a stable evidence row
 
 Type: feature

@@ -1,5 +1,18 @@
 # Record every Adaptation experiment
 
+Merged [PyAutoBrain #928](https://github.com/PyAutoLabs/PyAutoBrain/pull/928) at 919fa7e3 and [PyAutoMind #657](https://github.com/PyAutoLabs/PyAutoMind/pull/657) at c2fa77e4 on 2026-12-22, closing [PyAutoBrain #925](https://github.com/PyAutoLabs/PyAutoBrain/issues/925). Phase 1 of the adaptation-pulse-insight epic.
+
+When a shift closes, each Adaptation experiment gets one row in `batches/experiments/experiments.jsonl`: question, outcome, finding, cost, evidence. A named programme that ran nothing gets a row saying why. The worker proposes the outcome; `adaptation rule` records the human's ruling and `adaptation withdraw` clears it. Both 2026-12-21 shifts were backfilled. Run with `--auto`; the independent review found 8 problems, all resolved, and CI passed.
+
+Found on the way:
+- The 2026-12-21-pm shift ran no experiment because a campaign step costs 30 review minutes and named tasks had used 41 to 45 of the 45 allowed. It will recur; the human decides the fix before phase 10.
+- `test_the_cards_are_unchanged_without_a_results_site[none]` in PyAutoBrain fails now and then on unchanged main (1 of 15 runs). Not fixed here.
+- `changes` and `also_used_by` have no writer yet. Links with brackets, including some DOIs, are refused.
+
+## Original prompt
+
+# Record every Adaptation experiment
+
 Type: feature
 Target: pyautobrain
 Repos:

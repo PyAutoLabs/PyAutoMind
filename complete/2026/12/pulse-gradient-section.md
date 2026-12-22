@@ -1,3 +1,17 @@
+# Show speed and gradient results for every likelihood on Pulse
+
+Merged [PyAutoPulse #116](https://github.com/PyAutoLabs/PyAutoPulse/pull/116) at 7fe96213 on 2026-12-22, closing [#114](https://github.com/PyAutoLabs/PyAutoPulse/issues/114). Phase 3 of the adaptation-pulse-insight epic.
+
+The Pulse dashboard gained "Every likelihood at a glance" and "Gradients", built from the 77 gradient records already held. Reasons come from the hand-written `gradient_notes.yaml`, each linked to a source. By row: 22 not smooth, 6 match, 5 wrong at the tested point, 4 not settled, 1 flat steps, 1 where CPU and GPU differ, 1 not measured. Run with `--auto`; the independent review found 9 problems, all resolved, and CI passed.
+
+Notes:
+- The human's 2026-11-02 Delaunay ruling covers only likelihoods and instruments measured by then. Rectangular pixels and many-galaxies (hard) Delaunay have no ruling.
+- PyAutoGalaxy#862 landed after all 77 records and has not been checked against them.
+- `FIXES` in `pulse/gradients.py` was checked for the Lens records only: tie it to each project before another one publishes gradients.
+- No error-against-step-size chart: the snapshot holds no sweep values.
+
+## Original prompt
+
 # Show gradients on Pulse from the existing records
 
 Type: feature
