@@ -214,7 +214,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/909
 - issued: 2026-12-22
 - session: Claude desktop (WSL)
-- status: library-dev
+- status: library-shipped
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/911
 - prompt: active/homeostasis_selection.md
 - worktree: ~/Code/PyAutoLabs-wt/homeostasis-selection
 - tier: supervised — plan approved by the human in chat 2026-12-21; merge mode: human /prm
