@@ -67,7 +67,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/970
 - prompt: active/joint_figures_one_source_and_stack_per_band.md
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/971
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-figures-per-band
 - repos:
@@ -77,7 +79,8 @@
 ## joint-inversion-p8a
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
 - prompt: active/joint_inversion_p8a_colour_figures.md
-- status: workspace-dev
+- status: workspace-shipped, awaiting the human's Eyes review; merges after joint-figures-per-band
+- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/28
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8a
 - repos:

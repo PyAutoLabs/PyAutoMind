@@ -2061,7 +2061,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_figures_one_source_and_stack_per_band.md">Joint figures: one source and one stack grid per band</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905">issue #905</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_figures_one_source_and_stack_per_band.md">Joint figures: one source and one stack grid per band</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905">issue #905</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906">PyAutoGalaxy#906</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/971">PyAutoLens#971</a></summary>
 
 ```
 Use the start-dev skill. active/joint_figures_one_source_and_stack_per_band.md
@@ -2085,7 +2085,7 @@ Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p8a_colour_figures.md">Joint inversion phase 8a: multi-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/27">issue #27</a> — issued 2026-12-22 — workspace-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_p8a_colour_figures.md">Joint inversion phase 8a: multi-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/27">issue #27</a> — issued 2026-12-22 — workspace-shipped, awaiting the human's Eyes review; merges after joint-figures-per-band — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/28">autolens_visualization#28</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p8a_colour_figures.md
