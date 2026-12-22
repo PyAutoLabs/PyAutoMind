@@ -306,3 +306,15 @@
 - prompt: active/cluster_usability_certified_solve_speed.md
 - next: RAL jobs submitted 2026-12-22 on the human's go: smoke 425138, A100 425139, CPU 425143 (arrays start only if the smoke passes); pull with hpc/sync, run scripts/speed/summarise.py, then stop for the human's decision
 - tier: judge — merge mode: human /prm
+
+## remodelling-discovery
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/936
+- issued: 2026-12-22
+- session: Codex (WSL), ID unavailable
+- status: library-dev
+- prompt: active/remodelling_discovery.md
+- worktree: ~/Code/PyAutoLabs-wt/remodelling-discovery
+- tier: supervised, human /prm
+- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files)
+- repos:
+  - PyAutoBrain: feature/remodelling-discovery
