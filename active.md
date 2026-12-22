@@ -30,7 +30,7 @@
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
 - status: library-shipped, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/772
-- open question for the human: lower the upper limit of the Matern `scale` prior from 1e6 to about 10 (not changed)
+- scale prior: not changed; the human ruled out a cap (2026-12-22). The jitter-free evidence removes the need: draft/feature/autoarray/matern_evidence_without_jitter.md
 - prompt: active/matern_relative_jitter_default.md
 - epic: regularization-evidence-precision (phase 2 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
