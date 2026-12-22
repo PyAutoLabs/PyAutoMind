@@ -17,6 +17,8 @@ Review-minutes: 15
 Unattended: needs-decision
 Lane: any
 Filed: 2026-12-22
+Issued: 2026-12-22
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 Source: PyAutoLabs/PyAutoArray#772 (relative jitter); prototype and results in Science/scratch/power_regularization_default/ (nj_positive.py, README.md)
 
 ## Original request (verbatim)

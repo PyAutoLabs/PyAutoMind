@@ -24,17 +24,29 @@
 - repos:
   - PyAutoPulse: feature/pulse-likelihood-properties
 
+## matern-evidence-without-jitter
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
+- status: library-dev (human in chat 2026-12-22: "Build it", to an open PR)
+- prompt: active/matern_evidence_without_jitter.md
+- epic: regularization-evidence-precision
+- worktree: ~/Code/PyAutoLabs-wt/matern-evidence-without-jitter
+- note: stacked on matern-relative-jitter (PyAutoArray#772), same session
+- repos:
+  - PyAutoArray: feature/matern-evidence-without-jitter
+
 ## matern-relative-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
 - status: library-shipped, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/772
-- scale prior: not changed; the human ruled out a cap (2026-12-22). The jitter-free evidence removes the need: draft/feature/autoarray/matern_evidence_without_jitter.md
+- scale prior: not changed; the human ruled out a cap (2026-12-22). The jitter-free evidence removes the need: active/matern_evidence_without_jitter.md
 - prompt: active/matern_relative_jitter_default.md
 - epic: regularization-evidence-precision (phase 2 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
-- conflict-override: joint-inversion-p5 may share PyAutoArray on its own branch (human, in chat 2026-12-22); the files are disjoint
+- conflict-override: matern-evidence-without-jitter shares PyAutoArray on its own branch, stacked on this one (same session, 2026-12-22)
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
