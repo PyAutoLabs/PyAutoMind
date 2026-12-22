@@ -4,6 +4,8 @@ target: autolens
 epic: cluster-usability
 ---
 
+Issued: 2026-12-22
+
 # Cluster usability: a cheaper certified solve during fits
 
 3.8 removed the compile and memory blow-up but not the certified solver's time per likelihood call (Pandora about 0.3–0.4 s; MACS about 0.7 s per family, 58.8 s per call at 88 families). That sets image-plane inference time.

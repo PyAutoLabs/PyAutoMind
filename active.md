@@ -231,3 +231,12 @@
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
 - repos:
   - PyAutoBrain: feature/heart-recovery-in-auto
+
+## certified-solve-speed
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/969
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
+- status: research (timing runs in Science/development/cluster_solver_flags, RAL only; no claim/worktree)
+- prompt: active/cluster_usability_certified_solve_speed.md
+- next: RAL jobs written and copied, not submitted: smoke, then speed_cpu.sh and speed_gpu.sh, each on the human's go; stop for the human's decision after the timings
+- tier: judge — merge mode: human /prm
