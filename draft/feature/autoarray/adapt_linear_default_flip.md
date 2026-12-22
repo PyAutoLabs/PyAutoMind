@@ -66,3 +66,7 @@ It is **breaking in the worst way**: silent and science-visible.
 
 Until a human explicitly asks for it, the answer is: use `*Power` for new
 work, leave `Adapt` alone.
+
+## Update 2026-12-22
+
+`draft/research/autoarray/investigate_why_adapt_and_adaptsplit_give_failed.md` compares this change with other ways to stop failures at large coefficients. It only recommends; this decision stays deferred until the human makes it.
