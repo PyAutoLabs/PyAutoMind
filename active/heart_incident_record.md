@@ -12,6 +12,7 @@ Priority: high
 Difficulty: medium
 Epic: heart-recovery
 Phase: 3
+Issued: 2026-12-22
 Witness: 2026-12-21 replays as two incidents and 2026-11-26 as several; the same failure seen on three shifts gives one incident; a verified cause that returns opens a linked new episode
 
 Phase 3 of the Homeostasis Recovery epic. Read "Approved plan (2026-12-22)" in `draft/feature/pyautobrain/heart_recovery_epic.md` first. The human merges.
