@@ -1915,7 +1915,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_fit_combined_figure.md">Joint fits: one fit_combined.png instead of joint_source.png</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/963">issue #963</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_fit_combined_figure.md">Joint fits: one fit_combined.png instead of joint_source.png</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/963">issue #963</a> — issued 2026-12-22 — library-shipped, awaiting-merge (PyAutoGalaxy first) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902">PyAutoGalaxy#902</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/964">PyAutoLens#964</a></summary>
 
 ```
 Use the start-dev skill. active/joint_fit_combined_figure.md
