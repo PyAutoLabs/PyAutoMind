@@ -369,7 +369,6 @@ repos:
     github: PyAutoLabs/autoreduce_assistant
     category: assistant
     codex_hooks: [pyauto-api-gate, end-at-deliverable]
-    # Private until its release phase (data-reduction 9b).
   euclid_assistant:
     path: lens/euclid_assistant
     github: Jammy2211/euclid_assistant
