@@ -13,6 +13,20 @@
 - repos:
   - PyAutoArray: feature/adapt-constant-mode
   - PyAutoLens: feature/adapt-constant-mode
+- coordination: shares PyAutoArray with matern-relative-jitter (same session, different files)
+- tier: judge — merge mode: human /prm
+
+## matern-relative-jitter
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
+- status: library-dev (--auto, human in chat 2026-12-22)
+- prompt: active/matern_relative_jitter_default.md
+- epic: regularization-evidence-precision (phase 2 of 3)
+- worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
+- coordination: shares PyAutoArray with adapt-constant-mode (same session, different files)
+- repos:
+  - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
 ## certified-solver-local-refinement

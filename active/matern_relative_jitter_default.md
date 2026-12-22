@@ -18,6 +18,7 @@ Witness: MaternAdaptKernel and MaternAdaptPowerKernel give a finite evidence at 
 Review-minutes: 8
 Unattended: ready
 Lane: any
+Issued: 2026-12-22
 Filed: 2026-12-22
 Source: PyAutoLabs/PyAutoArray#766 (evidence and scripts: Science/scratch/adapt_evidence_failures/)
 
