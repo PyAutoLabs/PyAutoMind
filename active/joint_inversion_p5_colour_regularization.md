@@ -18,8 +18,8 @@ Unattended: no
 Lane: any
 Epic: joint-inversion
 Phase: 5
-Blocked-by: PyAutoLabs/PyAutoArray#769
 Filed: 2026-12-22
+Issued: 2026-12-22
 
 Phase 5 of `draft/feature/autoarray/joint_inversion_epic.md`; design D4-D6 and rule R7 (as corrected by P3), on PyAutoArray#733.
 

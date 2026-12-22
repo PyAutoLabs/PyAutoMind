@@ -1,3 +1,16 @@
+## joint-inversion-p5
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/773
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: library-dev
+- prompt: active/joint_inversion_p5_colour_regularization.md
+- epic: joint-inversion (phase 5)
+- conflict-override: may share PyAutoArray with matern-relative-jitter on its own branch (human, in chat 2026-12-22); the files are disjoint. adapt-constant-mode's PRs are merged.
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p5
+- repos:
+  - PyAutoArray: feature/joint-inversion-p5
+- tier: judge — merge mode: human /prm
+
 ## lens-likelihood-properties
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/570
 - issued: 2026-12-22
