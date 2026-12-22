@@ -297,7 +297,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/934
 - issued: 2026-12-22
 - session: Codex (WSL), ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/935
 - prompt: active/remodelling_read_only_pilot.md
 - worktree: ~/Code/PyAutoLabs-wt/remodelling-pilot
 - tier: supervised, human /prm

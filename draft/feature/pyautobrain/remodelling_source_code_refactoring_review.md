@@ -46,7 +46,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Only phase 
 
 ## Phases
 
-1. [Replay a bounded interferometer architecture review](../../../active/remodelling_read_only_pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) in development with human-approved coordination alongside #932
+1. [Replay a bounded interferometer architecture review](../../../active/remodelling_read_only_pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) awaiting human merge. Gate A pending.
 2. [Find recurring maintenance costs independently](remodelling_discovery.md) — held
 3. [Rank changes by demonstrated maintenance benefit](remodelling_architectural_judgement.md) — held
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held
@@ -76,3 +76,9 @@ Reuse the Physiology contract and Auto allocation. Keep discovery read-only. Hom
 Before proposing a change record callers, cost, smallest intervention, reason to leave alone and a measurable prediction. Preserve public imports, signatures, defaults, types, shapes, dtypes and physical conventions. Require known answers, justified tolerances, NumPy and JAX parity, gradient checks, tracing, JIT, compile and warm runtime, memory and inference checks where applicable. Explain exclusions. Missing evidence stays unknown. Require independent scientific review for ambiguous or high-risk semantics. Route behaviour changes separately.
 
 Render the dashboard, activity feed and shift digest from common attributed records. Track each finding through decisions, Growth and subsequent comparable edits. Measure recurrence, change amplification, regressions, performance and investigation cost. Never reward volume, lines removed or a merge alone.
+
+## Gate A evidence, 2026-12-22
+
+[Phase 1 review](https://github.com/PyAutoLabs/PyAutoBrain/blob/7cbbc90b0e5a6b2db66e425c8bf1202cc235f47b/docs/concepts/remodelling.md) found no justified refactor at PyAutoArray 73fe33df and PyAutoGalaxy ea3412d0. The UV sign correction already shares the conversion. Keep the distinct phase signs. Nine offline tests passed, including a paired correction and different input frames. The serial Brain suite passed with 5,969 passes and 3 skips after an earlier parallel fixture failure. No numerical code changed.
+
+The rule is narrow and recurring benefit is unproven. Recommend a second independently chosen historical case before considering recurring discovery. Await a human ruling before phase 2.
