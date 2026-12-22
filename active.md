@@ -338,7 +338,7 @@
 - prompt: active/remodelling_discovery.md
 - worktree: ~/Code/PyAutoLabs-wt/remodelling-discovery
 - tier: supervised, human /prm
-- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files)
+- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files); heart-incident-dashboard (human approved in chat 2026-12-22, separate files)
 - repos:
   - PyAutoBrain: feature/remodelling-discovery
 
@@ -350,6 +350,6 @@
 - prompt: active/heart_incident_verification_and_dashboard.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-dashboard
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Continue auto mode"); ends at PR-open; merge mode: human /prm
-- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it
+- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it; shares PyAutoBrain with remodelling-discovery, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-dashboard
