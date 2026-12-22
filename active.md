@@ -1,4 +1,16 @@
 
+## joint-inversion-p4b
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/568
+- issued: 2026-12-22
+- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
+- status: workspace-dev
+- prompt: active/joint_inversion_p4b_profiling.md
+- epic: joint-inversion (phase 4b)
+- coordination: autolens_profiling is also claimed by positions-source-jacobian-default-rerun-note (autolens_profiling#567, PR open); file sets are disjoint (point_source_source docs)
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p4b
+- repos:
+  - autolens_profiling: feature/joint-inversion-p4b
+
 ## adapt-constant-mode
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
 - issued: 2026-12-22
