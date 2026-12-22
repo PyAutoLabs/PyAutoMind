@@ -64,7 +64,9 @@
 ## multi-galaxy-hard-pixelized
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/544
 - issued: 2026-12-04
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/90
+- closing (2026-12-22, human in chat): campaign STOPS, no more GPU time. 8 sampler legs: Nautilus 150 delaunay complete in the wrong mode, the other 7 hit the 16 h limit. The resume jobs 421139/421140 were refused by the failed rows the killed segments wrote; fixed in the PR. Merge after https://github.com/PyAutoLabs/autolens_inference/pull/89: both regenerate dashboard/ and README.md, so merge main in and re-export first.
 - prompt: active/multi_galaxy_hard_pixelized.md
 - worktree: /home/jammy/Code/PyAutoLabs-wt/multi-galaxy-hard-pixelized
 - coordination: autolens_inference claim released 2026-12-21 (human OK in chat, unblock review): the long RAL phase-2 campaign held 9 backlog drafts. The task stays active; branch feature/multi-galaxy-hard-pixelized (pushed, no PR) and the RAL worktree are untouched. Re-add `repos: - autolens_inference: feature/multi-galaxy-hard-pixelized` before /ship_workspace, and rebase on main first if other tasks have merged into autolens_inference.
@@ -77,6 +79,8 @@
 - coordination: certified-solver-profiling (autolens_profiling#545) also works in autolens_profiling from 2026-12-06 (its brief, approved by the human in chat 2026-12-06, anticipated the shared repo); file sets are disjoint (point_source_image / cluster image-plane cells, _profile_cli point-solver flag, migration-map token)
 - conflict-override: source-label-switching (human 2026-12-09, autolens_inference#79): starts now on its own branch feature/source-label-switching from main; both branches rewrite build_model_realistic in _multi_galaxy_hard.py, so whichever merges second rebases by hand; never push it to the RAL pixelized worktree
 - conflict-override: cluster-inference-tiers (human 2026-12-13): shares autolens_inference with cluster-inference-tiers (autolens_inference#84), which edits cluster files only (scripts/misc/slam/_cluster.py, scripts/misc/simulators/cluster.py, results/cluster); regenerated dashboard/catalogue files may need regenerating by whichever PR merges second
+- repos:
+  - autolens_inference: feature/multi-galaxy-hard-pixelized
 
 ## ep-scaling-community-48
 - issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
@@ -114,14 +118,12 @@
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/83
 - issued: 2026-12-10
 - session: claude-code desktop (WSL), bounded worker (Opus 5.5) of the parent Insight phase 2b session
-- status: running-on-ral
-- branch-head: 256a47a (pushed; no PR yet)
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/89
+- branch-head: 0716b8a
+- shipped (2026-12-22): all 60 RAL tasks complete. HUMAN RULING 2026-12-22 (chat): group and multi_galaxy (delaunay, rectangular), imaging delaunay_nn and rectangular accepted on fit quality (35/36 runs; af.NSS rectangular seed 2 is below truth). imaging/delaunay and multi_dataset/delaunay stay not_assessed (repeat runs settle on different mass solutions). Dev-ship gate GREEN at ship.
 - ral: campaign insight_phase2b; RAL worktree /mnt/ral/jnightin/inference/autolens_inference_wt/fixed-stage-problems-2b (pin 2026.12.1.1); jobs 421672 (Nautilus, 0-29%1, 6 h/task) and 421673 (NSS, 0-29%1, 24 h/task), gpu partition, gres/gpu=1, 4 CPU, 64 GB, no-requeue; submitted 2026-12-10 16:37 UTC
-- on-completion:
-  - pull results/ only from the RAL worktree (rsync results/ + hpc/batch_gpu/{output,error} logs). NOT a full hpc/sync pull, which copies output/ and is slow
-  - run scripts/misc/tooling/export_inference_summary.py; validate offline against PyAutoInsight origin/main (pyauto-insight board --offline --from lens=<worktree>)
-  - commit the 60 rows + seed-0 fit.png; revert results/misc/simulators; then /ship_workspace (PR body carries the heart-red-override; autonomy_log row outcome red-override)
-  - any acceptance ruling for a row failing the 3-sigma rule needs the human's explicit OK first
+- on-completion: done 2026-12-22; next is human /prm on https://github.com/PyAutoLabs/autolens_inference/pull/89 (merge before 90)
 - interim-review (2026-12-11, 31/60 rows done): pixelized rows whose max log L sits above log L at truth (imaging delaunay/delaunay_nn/rectangular, group, multi_dataset; up to 670 above, mass offsets up to 80 sigma) were shown to the human as seed-0 fit subplots (Science/scratch/insight_phase2b/problem_fits/). Residuals are noise-level. Human, in chat: "above truth is ok they are good fits". At ship, propose the 2a-style fit-quality ruling (completed, max log L >= log L at truth) for these rows plus a check that Nautilus and NSS agree; confirm the exact row list with the human before committing it
 - preview: bash /mnt/c/Users/Jammy/Workspace/Science/scratch/insight_phase2b/refresh_preview.sh (pulls results/, exports, renders the Insight board offline into that folder; read-only on RAL, commits nothing)
 - prompt: active/fixed_stage_comparison_problems_phase2b_pixelized.md
