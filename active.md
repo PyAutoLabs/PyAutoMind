@@ -280,22 +280,9 @@
 - tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
 - shares: PyAutoBrain with reduce-organ-lists and homeostasis-shift-publish, approved by the human 2026-12-22; edits the maintenance writer, brief composer and its own config file
 - note: merge after the six-task trial shift is composed
-- coordination: shares PyAutoBrain with heart-incident-fixtures and heart-incident-record, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
+- coordination: shares PyAutoBrain with heart-incident-record, approved by the human in chat 2026-12-22 ("can we continue to phase 1")
 - repos:
   - PyAutoBrain: feature/homeostasis-fair-order
-
-## heart-incident-fixtures
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/922
-- issued: 2026-12-22
-- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-shipped, awaiting the human's /prm
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/924
-- prompt: active/heart_incident_replay_fixtures.md
-- worktree: ~/Code/PyAutoLabs-wt/heart-incident-fixtures
-- tier: supervised — plan approved by the human in chat 2026-12-22; merge mode: human /prm
-- coordination: shares PyAutoBrain with heart-incident-record (stacked on this branch) and homeostasis-fair-order, approved by the human in chat 2026-12-22; adds test files only
-- repos:
-  - PyAutoBrain: feature/heart-incident-fixtures
 
 ## heart-incident-record
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/923
@@ -305,6 +292,6 @@
 - prompt: active/heart_incident_record.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
-- coordination: stacked on heart-incident-fixtures; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
+- coordination: phase 1 (PyAutoBrain#924) merged; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-record
