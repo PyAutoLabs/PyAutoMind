@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: A merge alone remains unverified and a later comparable edit can support or contradict the original hypothesis.
 Review-minutes: 14

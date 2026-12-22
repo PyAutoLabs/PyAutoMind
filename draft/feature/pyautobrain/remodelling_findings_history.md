@@ -9,6 +9,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: Replaying a finding creates no duplicate and new evidence can reopen a deferred decision without losing its history.
 Review-minutes: 14

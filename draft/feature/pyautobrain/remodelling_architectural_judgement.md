@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: A high-complexity kernel stays intact while a cheaper justified simplification ranks first.
 Review-minutes: 14

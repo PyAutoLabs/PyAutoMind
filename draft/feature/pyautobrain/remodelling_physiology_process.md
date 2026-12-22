@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: The generated registry and process contract agree and no development executor or merge authority is granted.
 Review-minutes: 14

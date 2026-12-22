@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: A bounded cross-repository replay attributes one shared cost once and respects unavailable or claimed repositories.
 Review-minutes: 14

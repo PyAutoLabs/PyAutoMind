@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: Replay a mixed shift with recovery, insufficient capacity and a permitted review without launching a PR worker.
 Review-minutes: 14

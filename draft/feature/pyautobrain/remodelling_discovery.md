@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: A bounded replay surfaces a repeated multi-file fix and discounts a mass formatting change.
 Review-minutes: 14

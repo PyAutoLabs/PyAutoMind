@@ -8,6 +8,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: Single and mixed shift replays reconcile digest and activity counts with no cross-process attribution.
 Review-minutes: 14

@@ -9,6 +9,7 @@ Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Filed: 2026-12-22
 Consequence: judge
 Witness: One approved finding yields one traceable Mind refactor prompt and replaying approval creates no duplicate.
 Review-minutes: 14
