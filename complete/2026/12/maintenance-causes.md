@@ -1,3 +1,24 @@
+A maintenance shift files one task per cause. First of two PRs for Phase 9 of the Homeostasis dashboard epic. Merged on the human's "Merge when green", 2026-12-22, CI 3/3 green.
+
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/910
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/908
+
+## What shipped
+- The same `noise:` text in several repos is one prompt in one slot, with a `Source-key:` and a mark per key; it closes only when every key is gone. `_maintain.cause_of` is the one rule, shared with the Homeostasis history.
+- A human's `Covers-keys:` header makes a draft the home of a cause: its keys are skipped, the draft is never edited or closed by the writer, and `maintain.json` `causes` counts the shifts that met it. The record (`### Known causes`) and the digest report it.
+- The Homeostasis page links a waiting problem to its prompt.
+
+## Verification
+- Full suite at 0ad8920: 4610 passed, 2 skipped, 1 clock-tick failure that passed on three reruns. Independent review in three passes, CLEAN at 0ad8920.
+- 10 December shift replayed: four Pages failures skipped as one known cause, one warning in five repos in one slot.
+
+## Follow-ups (none filed)
+- Two tests fail when the minute ticks between two runs: `test_adaptation_verdict_review_fixes.py::test_the_two_process_write_path_and_printed_lines_match_main` and `test_batch_process_brief_adaptation_only.py::test_other_shapes_compose_byte_identically_to_main`.
+- The page can briefly list a covering draft as closable when a covered key's source is unread; the green lane's `pick` mode can pick a covering draft lowered to `glance`.
+- Next: the second PR, PyAutoBrain#909 (finished fixes, starvation, shadow order).
+
+## Original prompt
+
 # Maintenance writer: link known causes to their draft, group noise by warning
 
 Type: feature

@@ -264,7 +264,7 @@ Review and incorporate existing planned work concerning:
 
 In particular review the existing draft:
 
-active/maintenance_writer_known_cause_link_and_noise_grouping.md
+complete/2026/12/maintenance-causes.md
 
 Integrate existing work into this epic where appropriate.
 
