@@ -38,6 +38,8 @@ Source: `PyAutoFit/autofit/non_linear/fitness.py:314-335`, `_warmup_visualizatio
 
 Consequence: for `AnalysisEllipse` and `AnalysisPoint` the JAX pre-compile is silently skipped and every first quick update recompiles (point_source: 7.4 s first quick update vs 2.8 s for later ones; weakest JIT-cache ratio of the four scripts at 7.9x vs 18-54x). The scripts still pass, so there is no CI signal.
 
+Also seen 2026-12-22 for joint imaging fits (`AnalysisImagingJoint`), on every JAX stage of the autolens_inference#91 chain. Likely cause, from reading the code (the exception itself is swallowed): `_warmup_visualization` reads `fit.model_data`, and `FitImagingJoint` has a `fit_list` but no `model_data`.
+
 ## Required work
 
 1. Reproduce with the two scripts (cleared `output/`, `profile_release.yaml`, env resolved by the release-profile env resolver at workspace CWD).
