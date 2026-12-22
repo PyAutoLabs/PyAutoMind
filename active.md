@@ -67,7 +67,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_visualization/issues/25
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-shipped, awaiting-merge (after the human's Eyes review)
+- status: workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22; merge after PyAutoGalaxy#902 and PyAutoLens#964)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/26
 - prompt: active/joint_inversion_p4a_figures.md
 - epic: joint-inversion (phase 4a)

@@ -1931,7 +1931,7 @@ Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p4a_figures.md">Joint inversion phase 4a: same-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/25">issue #25</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge (after the human's Eyes review) — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/26">autolens_visualization#26</a></summary>
+<details><summary>📋 <a href="active/joint_inversion_p4a_figures.md">Joint inversion phase 4a: same-wavelength figures and their Eyes review</a> — <a href="https://github.com/PyAutoLabs/autolens_visualization/issues/25">issue #25</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge (Eyes review PASSED 2026-12-22; merge after PyAutoGalaxy#902 and PyAutoLens#964) — PRs: <a href="https://github.com/PyAutoLabs/autolens_visualization/pull/26">autolens_visualization#26</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p4a_figures.md
