@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2865 records across 12 buckets.
+2866 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -249,6 +249,7 @@ markers; everything below GENERATED is rebuilt.
 - [halo-split-api-docs](2026/12/halo-split-api-docs.md) — part 1 of slice 5 of stars-gnfw-lens-model-in-the-mass. The docstring of each of the 18 relation and virial-ma…
 - [heart-health-autoclose-title-match](2026/12/heart-health-autoclose-title-match.md) — heart-health.yml and url-check.yml found their tracking issues with `gh issue list --search '"[heart-health]"'…
 - [heart-incident-fixtures](2026/12/heart-incident-fixtures.md)
+- [heart-incident-record](2026/12/heart-incident-record.md)
 - [heart-reason-identity](2026/12/heart-reason-identity.md)
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
