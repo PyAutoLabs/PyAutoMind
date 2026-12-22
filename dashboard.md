@@ -1825,7 +1825,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/97">issue #97</a> — issued 2026-12-22 — awaiting-merge (merge PyAutoScientist#98 before PyAutoBroca#21 and PyAutoHeart#414)</summary>
+<details><summary>📋 <a href="active/reduce_assistant_listings.md">Data reduction phase 9b, slice 3: list the public autoreduce_assistant</a> — <a href="https://github.com/PyAutoLabs/PyAutoScientist/issues/97">issue #97</a> — issued 2026-12-22 — awaiting-merge (merge PyAutoScientist#98 before PyAutoBroca#21 and PyAutoHeart#414) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/655">PyAutoMind#655</a>, <a href="https://github.com/PyAutoLabs/PyAutoScientist/pull/98">PyAutoScientist#98</a>, <a href="https://github.com/PyAutoLabs/PyAutoBroca/pull/21">PyAutoBroca#21</a>, <a href="https://github.com/PyAutoLabs/PyAutoHeart/pull/414">PyAutoHeart#414</a>, <a href="https://github.com/PyAutoLabs/autolens_assistant/pull/215">autolens_assistant#215</a>, <a href="https://github.com/PyAutoLabs/autoreduce_assistant/pull/4">autoreduce_assistant#4</a></summary>
 
 ```
 Use the start-dev skill. active/reduce_assistant_listings.md
