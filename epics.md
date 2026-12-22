@@ -182,3 +182,9 @@ epic, never picked standalone.
 - ledger: draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with.md
 - status: SLICED 2026-12-18 by `batch slice` into 4 children (draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s1_birth_autoreduce_workspace_test.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s2_mosaic_stars.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s3_exposure_stars_with_datasetmodel.md, draft/research/autoreduce_workspace/model_stars_in_real_reduced_data_with_s4_linear_map_and_write_up.md); the parent is unchanged and stays the ledger
 - notes: phases in order: 1 Birth `autoreduce_workspace_test` () → 2 Mosaic stars () → 3 Exposure stars with `DatasetModel` () → 4 Linear map and write-up ()
+
+## heart-recovery
+- title: Homeostasis Recovery — Heart failures get an owner, a diagnosis and a verified recovery
+- ledger: draft/feature/pyautobrain/heart_recovery_epic.md
+- status: IN PROGRESS; plan approved by the human 2026-12-22, nine phases filed; phases 1 to 6 are the early release
+- notes: Phase 2 (PyAutoHeart) goes first, because verdict history is lost until it is recorded. The PyAutoBrain phases wait for PyAutoBrain#918; phase 1 has an evidence deadline of 2026-12-30. The autonomy-policy proposals in the plan's section 7 need their own human decision.

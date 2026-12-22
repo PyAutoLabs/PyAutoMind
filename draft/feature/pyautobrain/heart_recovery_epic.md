@@ -641,4 +641,178 @@ Present the architectural plan for my approval before implementation.
 Follow the normal PyAutoLabs development and shipping workflows for
 each approved phase.
 
-<!-- filed 2026-12-22 by start_dev, human request verbatim; architecture plan awaiting human approval -->
+<!-- filed 2026-12-22 by start_dev, human request verbatim; architecture plan approved by the human in chat 2026-12-22 ("Approve the plan") -->
+
+# Approved plan (2026-12-22)
+
+Status: **approved by the human in chat, 2026-12-22**. Section 7 (policy) is NOT part of the approval.
+Epic prompt (your request, verbatim): `PyAutoMind/draft/feature/pyautobrain/heart_recovery_epic.md`.
+Date: 2026-12-22. All times are UTC.
+
+## 1. The plan in brief
+
+- **What is missing is ownership.** Homeostasis already classifies every Heart reason. It only files work for software defects it can key. A failed release validation becomes one line in the brief, "human: /review_release", and nobody owns it. On 21 December both shifts recorded `Filed: none` for exactly that.
+- **We add a Heart incident record**, kept in PyAutoMind, that survives between shifts. Each incident has an owner, a cause, a next step and, if needed, one question for you.
+- **The first diagnosis is ordinary code, not an agent.** It runs when a shift is composed, before the launch gate, so a RED verdict cannot stop it. It needs no new permission.
+- **An incident closes only on a newer passing run** that contains the fix. Heart alone still says GREEN.
+- **The early release is phases 1 to 6** and stays inside the current autonomy rules.
+- **The policy change most worth considering is not corrective PRs.** It is permission to re-run validation once after a fix has merged (section 7).
+
+Tier and merge mode: effective level: supervised; merge mode: human /prm (every phase).
+
+## 2. What the history shows
+
+I had 18 RED incidents reconstructed, from 17 September to 22 December.
+
+| Class | Incidents | Typical cause |
+|---|---|---|
+| Obsolete validation | 5 | A library value or default changed on purpose; pinned numbers downstream did not follow |
+| Software defect | 5 | Broken import, bad prior handling, strict API change |
+| CI race or infrastructure | 4 | Tests that depend on the clock; a runner image change |
+| Release integration or packaging | 2 | Thread-pool deadlock; Colab bootstrap |
+| Stale evidence | 1 | Heart cited a CI run from April |
+| Local checkout | 1 | Main checkouts behind origin |
+
+What this means for the design:
+
+1. **Most REDs are real work.** 14 of 18 needed a development fix. Only 2 needed just a rerun or a refresh, and 2 are unknown. Diagnosis and routing matter more than retries.
+2. **RED outlives its fix.** In 3 of 18 the fix had merged and Heart stayed RED because nobody re-ran validation. In the 19 December case the fix merged at 09:59 and the next validation started at 02:30 the following night, about 16.5 hours later.
+3. **The same sentence hides different failures.** On 21 December `release validation FAILED (stage integrate)` meant pinned-value failures in the morning and a broken import in the evening. Matching on the text would have merged two incidents into one.
+4. **One RED can have several causes.** 26 November had 11 failures needing several fixes.
+5. **Baseline to beat:** RED for about 200 of 1,345 hours since 27 October (15%), in 11 windows, median 18.8 hours.
+
+Limits: classes are a judgement; early durations can be off by a day; your active time was never recorded, only elapsed time; laptop-only REDs are undercounted.
+
+## 3. What exists and what is missing
+
+| Capability | Today | Where |
+|---|---|---|
+| Classify each Heart reason | Exists | Brain `agents/conductors/batch/_green.py` |
+| File software defects, deduplicated | Exists | `_green.py`, `_maintain_write.py` |
+| Own release, human-only and laptop reasons | **Missing**: text only | |
+| Record that persists across shifts | **Missing**: `first_seen` restarts each day | |
+| Automatic diagnosis | **Missing**, parts exist | Hands `aggregate_results.py`, Brain `_sweep.py`, `stage_failure_summary.py` |
+| Check that a merged fix worked | Exists for development fixes; release checks "can never be confirmed" | Brain `board/_homeostasis_recovery.py` |
+| Stable reason identity in Heart's feed | **Missing**: keys exist inside Heart but are not published | Heart `readiness.py`, `dashboard.py` |
+| History of the verdict | **Missing**: README keeps colour and score only | |
+
+Two findings change the shape of the request:
+
+- **The circular dependency in your Phase 6 has mostly gone.** Since November the development ship gate looks only at red `main` CI in the repos a branch touches and the repos that depend on them. A failed release validation is shown but does not block. A replay of 268 past ships under that gate left 6 blocked (2.2%).
+- **"Recovery" is already taken.** The dashboard epic uses it for "did this merged fix work?". I suggest **Recovery** for the operating mode and **Heart incidents** for the records and the page section.
+
+## 4. Architecture
+
+No new orchestrator. Recovery is a mode of Homeostasis that runs whether or not Homeostasis has a share of the shift.
+
+```
+Heart (sole verdict) ──► read at shift compose, or by /shift --recovery
+                              │
+                              ▼
+                  match or open a Heart incident ◄──► PyAutoMind record
+                              │
+                              ▼
+              first-pass diagnosis (code, read-only)
+                              │
+        ┌─────────────┬───────┴────────┬──────────────────┐
+        ▼             ▼                ▼                  ▼
+   refresh or     Mind task via    one question      evidence-only:
+   safe pull      the writer       for you           wait for a run
+        └─────────────┴───────┬────────┴──────────────────┘
+                              ▼
+              newer passing run contains the fix
+                              ▼
+          incident verified; Heart gives its own verdict
+```
+
+### Identity
+- An incident is keyed on **cause**, never on Heart's sentence.
+- For CI: repo + workflow + failing test or script.
+- For release validation: the set of failing scripts and their error signatures, read from the run's own report. `verify_install` failures also need the check letter, which Heart's saved report drops, so diagnosis reads the run's artifact.
+- One Heart reason may open several incidents. Several reasons may join one, but only on evidence of a shared cause.
+- The same cause returning after it was verified opens a new episode, linked to the old one.
+
+### Lifecycle
+`detected → diagnosing → cause known → awaiting you → repairing → PR open → awaiting validation → verified`, plus `blocked`.
+
+This differs from your list in one way: **escalated** and **recurring** are marks on an incident, not stages, because an incident can be recurring and awaiting merge at once. "PR available" and "awaiting merge" are one stage.
+
+### Record
+`PyAutoMind/batches/incidents/incidents.jsonl`, one row per incident, with a readable page rendered beside it. The existing Mind writer already supports this format and path, so it needs no new write route. Each row holds your Phase 2 fields, plus where the verdict was read from: the published feed and the laptop can disagree, and did today (feed GREEN, laptop RED for "behind origin").
+
+### Diagnosis
+First pass, code only: fetch the failing run's report; list scripts, errors and failure class; find the last passing run; list the PRs merged between the two; look for an existing Mind task, issue or PR; mark the cause **established**, **probable** or **unknown**.
+
+Second pass, only when the first leaves the cause unknown: a read-only worker started from your chat, bounded, returning a cause and a recommended next step.
+
+### When it runs
+- Every `/shift`, before task allocation, whatever the shares.
+- `/shift --recovery`: the same steps alone, with no shift launched.
+- The Homeostasis page already rebuilds every two hours by day. It will show a RED reason that has no incident yet as **unowned**, with the first-pass evidence.
+
+**Limit to accept:** no background agents means a RED at 03:00 is *shown* within hours but *owned* only at your next `/shift`.
+
+## 5. Permissions under today's rules
+
+| Action | Homeostasis alone | Needs you |
+|---|---|---|
+| Read Heart, logs, artifacts, history | Yes | |
+| Open, update and close incidents | Yes | |
+| Refresh Heart's feed (`heart-health.yml`) | From chat only: current practice, not a written rule | |
+| Pull a main checkout that is clean, on `main`, unclaimed and only behind | Yes, fast-forward only | Anything dirty, claimed or diverged |
+| File a corrective task | Yes | |
+| Corrective PR when the touched repos' `main` CI is green | Yes, normal workflow | Merge, per tier |
+| Corrective PR when that CI is red | Prepare it | Your live authorisation; the exact reason is quoted for you |
+| Re-run Release Integrate or a failed CI job | Prepare the command | Yes |
+| Rehearsal, release, quarantine, re-baselining, credentials | Prepare the evidence | Yes |
+| Shift launch while RED | | Your `heart-ack`, unchanged |
+
+An incident never counts as an acknowledgement. Each question goes to the existing questions inbox once, and is not asked again while unanswered unless the evidence changes.
+
+## 6. Phases
+
+Each phase is its own Mind prompt, issue and PR. I will file the prompts when you approve this plan. "Replay" means running the code on saved evidence from a real incident.
+
+| # | Phase | Repo | Done when |
+|---|---|---|---|
+| 1 | **Save the evidence.** Replay fixtures from 8 real incidents, with the taxonomy | Brain | Each fixture records its source run and expected class, cause and owner |
+| 2 | **Heart publishes identity and history.** Add `reasons_detail` (id, key, repo, workflow, run, time) and a transition log | Heart | Verdicts are identical before and after on every existing test state; two readings of one failure give the same id |
+| 3 | **Incident record.** Store, identity, lifecycle | Brain, Mind | 21 Dec replays as two incidents, 26 Nov as several; the same failure on three shifts gives one |
+| 4 | **First-pass diagnosis** | Brain | On the fixtures, the known culprit PR is on the suspect list, or the result says "unknown"; never a wrong "established" |
+| 5 | **Auto integration.** Compose step, `/shift --recovery`, your question, digest section | Brain | With RED and no Homeostasis share, every RED reason still ends with an owner and a next step |
+| 6 | **Verification and dashboard section** | Brain | 19 Dec replays as "fixed, awaiting validation"; a run still in progress, or missing evidence, never closes an incident |
+| | ***Early release ends here*** | | |
+| 7 | **Playbooks** for classes A to F, reusing `/review_release`, `verify_install` and the ship workflows | Brain | Each class replays to the right action; no playbook touches a dirty or claimed checkout |
+| 8 | **Metrics and backfill** | Brain | Durations carry "measured" or "estimated"; unknown time stays unknown |
+| 9 | **Prevention.** Recurring causes become linked proposals | Brain, Mind | A second episode of one cause proposes prevention, and its recurrence is then tracked |
+
+First prevention candidate: **pinned values that do not follow a deliberate library change**, the largest repeating cause (3 of 18, with two more seen outside the sample).
+
+**Order and conflicts**
+- Phase 2 goes first. PyAutoHeart is free, and verdict history not recorded now is lost for good.
+- PyAutoBrain is held by the fairer-order PR (PyAutoBrain#918), which waits for tomorrow's six-task trial shift to be composed. The Brain phases start after it merges.
+- Phase 1 has a deadline: October artifacts start expiring on 30 December. The saved reports (756 KB) exist only on this laptop. If #918 is still open by then, I will copy the evidence somewhere safe first.
+- PyAutoHands needs no change in the early release. One gap to confirm in phase 7: from the code, a rehearsal that fails before integration never turns Heart RED.
+
+## 7. Separate proposal: autonomy policy
+
+**Not part of this approval.** Nothing below is implemented without its own dated decision from you.
+
+Your four options for corrective work:
+
+| Option | Assessment |
+|---|---|
+| 1. Diagnosis only | Early release; allowed today |
+| 2. Diagnosis and local preparation | Phase 7; allowed today |
+| 3. Corrective PR you authorise, existing exception | Works today; Recovery supplies the quoted reason and evidence |
+| 4. New standing permission for corrective PRs | **Not recommended yet.** The scoped gate leaves few cases that need it |
+
+Three narrower changes look more useful:
+
+- **P1. Re-run Release Integrate once per merged fix.** Only for workspace-side fixes, on the same wheels, with no rehearsal and no release. It targets the 3 incidents where RED outlived its fix. **I recommend deciding this after phase 6.** The rules are silent on it today, so I treat it as needing you.
+- **P2. Re-run a failed `main` CI job once** when diagnosis marks it a clock or timing failure. A second failure counts as real.
+- **P3. Make `start_dev --auto` read Heart by repo at the door.** It currently parks on any RED, while the ship gate behind it only looks at the touched repos.
+
+## 8. What Recovery will never do
+
+Remove or weaken a test, tolerance, budget or health check; quarantine without you; write a `heart-ack`; treat missing or stale evidence as a pass; reset or clean a checkout; publish or release. Phase 7 tests these as refusals.
