@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 316 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 3 |
+| [Pending release](#pending-release) | 0 |
 
 ## Autopilot
 
@@ -3682,17 +3682,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Pending release
 
-**PyAutoArray**
-
-- [PyAutoArray#763](https://github.com/PyAutoLabs/PyAutoArray/pull/763) — `complete/2026/12/mapping-overlay-follow-ups.md`
-
-**PyAutoGalaxy**
-
-- [PyAutoGalaxy#898](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898) — `complete/2026/12/mapping-overlay-follow-ups.md`
-
-**PyAutoLens**
-
-- [PyAutoLens#954](https://github.com/PyAutoLabs/PyAutoLens/pull/954) — `complete/2026/12/coolest-fitsfile-import-guard.md`
+_(nothing pending release)_
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)

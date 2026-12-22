@@ -4,8 +4,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/763 (merged 79a6ff6dc7)
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898 (merged 4f46b013e4)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/762 (merged 49db98a93e)
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/763
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/898
 - approved: shift brief 2026-12-21-pm; merged by human /prm ("Merge all green") 2026-12-21
 - heart: Heart dev GREEN; release RED acknowledged at launch; freeze clear at merge
 - summary: Mapping overlay follow-ups: empty mappings raise, one label per piece, regions zoom (PyAutoArray); regions=/indexes= forwarded through aplt.plot_array / plot_grid (PyAutoGalaxy); autolens_workspace draws mapping overlays with aplt.plot_array and drops the aaplt workaround. Witness held (main control: TypeError / empty mapping); tests Array 1627, Galaxy 147, Lens dependants 84 passed; review CLEAN; CI GREEN.

@@ -1,7 +1,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/953
 - completed: 2026-12-21
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/954 (merged 65e2e3641f)
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/954
 - approved: plan and merge approved by the human in chat 2026-12-21 ("Make the fix", "Merge when green")
 - summary: `_attach_fits` imports `FitsFile` through `_coolest_modules()`, so a missing `coolest` package gives install instructions. The unguarded import (PyAutoLens#951) had failed Heart install check F in release rehearsal 50899300935. CI GREEN.
 - not yet verified: check F itself, which only runs in a release rehearsal.
