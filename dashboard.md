@@ -1904,7 +1904,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_usability_certified_solve_flags.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/961">issue #961</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/cluster_usability_certified_solve_flags.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/961">issue #961</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/966">PyAutoLens#966</a> — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/cluster_usability_certified_solve_flags.md
@@ -3983,6 +3983,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#966](https://github.com/PyAutoLabs/PyAutoLens/pull/966) — `active/cluster_usability_certified_solve_flags.md`
 - [PyAutoLens#959](https://github.com/PyAutoLabs/PyAutoLens/pull/959) — `complete/2026/12/adapt-mesh-dataset-transform.md`
 - [PyAutoLens#964](https://github.com/PyAutoLabs/PyAutoLens/pull/964) — `complete/2026/12/joint-fit-combined.md`
 - [PyAutoLens#957](https://github.com/PyAutoLabs/PyAutoLens/pull/957) — `complete/2026/12/joint-inversion-p2b-lens.md`
