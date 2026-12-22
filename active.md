@@ -1,4 +1,18 @@
 
+## reduce-organ-lists
+- issue: https://github.com/PyAutoLabs/PyAutoMemory/issues/158
+- issued: 2026-12-22
+- session: Claude desktop (WSL)
+- status: library-dev
+- prompt: active/reduce_organ_lists.md
+- worktree: ~/Code/PyAutoLabs-wt/reduce-organ-lists
+- tier: supervised — phase 9b plan approved by the human in chat 2026-12-22; merge mode: human /prm
+- shares: PyAutoBrain with homeostasis-capacity (PyAutoBrain#913); no file overlap: it edits board/ and config/homeostasis_metrics.yaml, this edits the hygiene conductor and repo_cleanup
+- repos:
+  - PyAutoMemory: feature/reduce-organ-lists
+  - PyAutoDNA: feature/reduce-organ-lists
+  - PyAutoBrain: feature/reduce-organ-lists
+
 ## numba-wtilde-validation-legs-stall
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/73
 - issued: 2026-11-20
