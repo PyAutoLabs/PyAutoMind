@@ -249,6 +249,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/adaptation-experiment-record
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("do 3 phases in auto mode"); ends at PR-open; merge mode: human /prm
 - coordination: shares PyAutoBrain with homeostasis-fair-order and heart-incident-record; does not edit their files
+- conflict-override: heart-incident-diagnosis may share PyAutoBrain, approved by the human in chat 2026-12-22 ("Yes, share it"); no file overlaps
 - repos:
   - PyAutoBrain: feature/adaptation-experiment-record
   - PyAutoMind: feature/adaptation-experiment-record
@@ -287,6 +288,6 @@
 - prompt: active/heart_incident_first_pass_diagnosis.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-diagnosis
 - tier: supervised, --auto launched by the human in chat 2026-12-22; ends at PR-open; merge mode: human /prm
-- coordination: stacked on heart-incident-record; shares PyAutoBrain with homeostasis-fair-order, approved by the human in chat 2026-12-22
+- coordination: stacked on heart-incident-record; shares PyAutoBrain with homeostasis-fair-order and adaptation-experiment-record, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-diagnosis
