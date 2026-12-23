@@ -62,7 +62,19 @@
 - repos:
   - autolens_inference: feature/joint-inversion-p8c
 
+## publish-first-properties
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/576
+- issued: 2026-12-23
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: workspace-dev
+- prompt: active/publish_first_properties.md
+- worktree: ~/Code/PyAutoLabs-wt/publish-first-properties
+- tier: supervised; the human approved publishing, including the merge once reviewed and green, in chat
+- repos:
+  - autolens_profiling: feature/publish-first-properties
+
 ## joint-inversion-p8b
+- conflict-override: publish-first-properties may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/572
 - prompt: active/joint_inversion_p8b_colour_profiling.md
 - status: workspace-shipped, awaiting-merge
@@ -260,6 +272,7 @@
 - tier: glance — merge mode: human /prm
 
 ## positions-source-jacobian-default-rerun-note
+- conflict-override: publish-first-properties may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
