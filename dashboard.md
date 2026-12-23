@@ -17,6 +17,33 @@
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
+<a id="looks-shipped"></a>
+## Looks shipped — confirm
+
+1 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
+
+<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code> (PyAu</a> — record-duplicates-draft — complete/2026/12/point-gradient-mode-test-speed.md <code>## Original prompt</code> matches this draft's body (0.81): "Maintenance: [over…</summary>
+
+```
+`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- record-duplicates-draft: complete/2026/12/point-gradient-mode-test-speed.md `## Original prompt` matches this draft's body (0.81): "Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_m"
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-23 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md — 2026-12-23 — <why it is not shipped>' >> looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why.
+```
+
+</details>
+
 ## Autopilot
 
 _14 queued · 0 questions_
