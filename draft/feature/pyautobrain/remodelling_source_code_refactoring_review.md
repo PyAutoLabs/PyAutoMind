@@ -49,7 +49,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
-4. [Remember findings and human decisions](../../../active/remodelling_findings_history.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946)
+4. [Remember findings and human decisions](../../../active/remodelling_findings_history.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947), waiting for the human to merge
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
