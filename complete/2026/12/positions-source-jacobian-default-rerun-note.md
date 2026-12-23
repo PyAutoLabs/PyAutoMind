@@ -1,3 +1,9 @@
+autolens_profiling now says that plain source-plane lane values predate the `jacobian` default of `al.FitPositionsSource` (PyAutoLens#792). Merged by [autolens_profiling#567](https://github.com/PyAutoLabs/autolens_profiling/pull/567) (issue #566), from shift 2026-12-21-pm.
+
+- Notes and docstring only. Decision accepted at merge: no rerun of the plain lane (laptop A/B ratio 1.01).
+
+## Original prompt
+
 # Note in autolens_profiling that plain source-plane lane values predate the jacobian default
 
 Type: docs

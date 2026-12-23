@@ -1,3 +1,9 @@
+autogalaxy_workspace `config/notation.yaml` now has the aperture-mass labels and formats (`mass_ap`, `mass_offset`, `theta_ap`), copied from the library. Merged by [autogalaxy_workspace#297](https://github.com/PyAutoLabs/autogalaxy_workspace/pull/297) (issue #296), from shift 2026-12-23-am.
+
+- The prompt named one key; the PR added its five siblings listed by the same hygiene ledger. Config scan: 6 findings before, 0 after.
+
+## Original prompt
+
 # Maintenance: library config key `label.label.mass_ap` is absent from autogalaxy_workspace/config/notati
 
 Type: maintenance

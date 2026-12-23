@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2894 records across 12 buckets.
+2897 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -328,6 +328,7 @@ markers; everything below GENERATED is rebuilt.
 - [maint-config-fit-dill](2026/12/maint-config-fit-dill.md)
 - [maint-no-run-analytic-gaussian-priors](2026/12/maint-no-run-analytic-gaussian-priors.md)
 - [maint-no-run-ep-exact](2026/12/maint-no-run-ep-exact.md) — graphical/ep_exact.py passes and comes off the no_run list. CI GREEN.
+- [maint-no-run-ep-parity](2026/12/maint-no-run-ep-parity.md)
 - [maint-refs-sky-orientation-generag](2026/12/maint-refs-sky-orientation-generag.md)
 - [maint-script-autofit-test-graphical-ep-laplace](2026/12/maint-script-autofit-test-graphical-ep-laplace.md)
 - [maint-shift-ci-verdict-merged](2026/12/maint-shift-ci-verdict-merged.md) — Shipped as item 3 of maint-shift-rough-edges (commit b66610c). `ci-verdict` on a merged PR prints `MERGED (<sh…
@@ -374,6 +375,7 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
 - [north-up-p2b-dataset-frame](2026/12/north-up-p2b-dataset-frame.md)
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
+- [notation-aperture-mass-labels](2026/12/notation-aperture-mass-labels.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [o-riordan-m-max-to-virial-mass](2026/12/o-riordan-m-max-to-virial-mass.md)
@@ -398,6 +400,7 @@ markers; everything below GENERATED is rebuilt.
 - [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
 - [point-json-regime](2026/12/point-json-regime.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
+- [positions-source-jacobian-default-rerun-note](2026/12/positions-source-jacobian-default-rerun-note.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)

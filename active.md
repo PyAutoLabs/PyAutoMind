@@ -217,23 +217,6 @@
   - PyAutoPulse: feature/pulse-experiment-cards
   - autolens_profiling: feature/pulse-experiment-cards
 
-## positions-source-jacobian-default-rerun-note
-- conflict-override: pulse-experiment-cards may share autolens_profiling on its own branch (human, in chat 2026-12-23: "Share it")
-- conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
-- issued: 2026-12-21
-- session: shift worker 2026-12-21-pm (703e8d00-d321-498a-9f29-ebe5389812ae)
-- status: pr-open
-- worktree: ~/Code/PyAutoLabs-wt/positions-source-jacobian-default-rerun-note
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/567
-- next: PR open, labelled decision-taken (no plain-lane rerun: jacobian/magnification fused per-call ratio 1.01 on laptop); human /prm
-- prompt: active/positions_source_jacobian_default_rerun_note.md
-- tier: glance — merge mode: auto-merge on green if the Witness passes after a merge slot (effective level supervised)
-- heart-ack:
-  - [red] release validation FAILED (stage integrate)
-- repos:
-  - autolens_profiling: feature/positions-source-jacobian-default-rerun-note
-
 ## insight-gaussian-x3-release-drift-verdict-20261222
 - adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
 - issued: 2026-12-22
@@ -270,17 +253,6 @@
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
-## notation-aperture-mass-labels
-- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296
-- issued: 2026-12-23
-- session: shift worker 2026-12-23-am (c1da9f9c-7692-428d-93c8-171c6c0da44e)
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/297
-- prompt: active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md
-- worktree: ~/Code/PyAutoLabs-wt/notation-aperture-mass-labels
-- repos:
-  - autogalaxy_workspace: feature/notation-aperture-mass-labels
-
 ## trim-create-issue-skill
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/659
 - issued: 2026-12-23
@@ -291,13 +263,3 @@
 - note: no repo claim, branch or worktree. Tested patch (219 to 198 lines) is in the question comment; the worker commit hook refuses every PyAutoMind commit and the ledger refuses skills/, so a shift cannot ship it.
 - next: on option 1, a non-shift --auto session applies the patch on feature/trim-create-issue-skill, runs the review and opens the PR for /prm
 - tier: judge — merge mode: human /prm
-
-## maint-no-run-ep-parity
-- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/136
-- session: shift worker 2026-12-23-am (863fe324-8fcd-464d-955d-bdfa9a755f42)
-- status: awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/137
-- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
-- worktree: ~/Code/PyAutoLabs-wt/maint-no-run-ep-parity
-- repos:
-  - autofit_workspace_test: feature/maint-no-run-ep-parity

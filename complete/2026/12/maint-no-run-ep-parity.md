@@ -1,3 +1,11 @@
+`graphical/ep_parity.py` runs again: its `no_run.yaml` entry is gone. Merged by [autofit_workspace_test#137](https://github.com/PyAutoLabs/autofit_workspace_test/pull/137) (issue #136), from shift 2026-12-23-am.
+
+- The joint `DynestyStatic` fit used to stop on `maxcall=3000` before converging, so the EP comparison usually tested nothing. It now stops on `dlogz=0.5` with `seed=0, number_of_cores=1`.
+- Worker's runs: joint 50.1548 +/- 0.0784 against an independent reference of 50.1478 +/- 0.0775; passes under the smoke profile (3 s) and with real searches (19 s).
+- PR CI does not run this script; the mega-run and release validation do.
+
+## Original prompt
+
 # Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py. Pass
 
 Type: maintenance
