@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 347 |
+| [Backlog](#backlog) | 350 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1406,7 +1406,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 9 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1420,6 +1420,14 @@ Continue the 'Joint inversions across datasets — same-wavelength multi-image (
 
 ```
 Use the start-dev skill. draft/feature/autoarray/joint_inversion_requirements_from_wfc3_ir_f160w.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md">RectangularBilinearAdaptImage: JAX and NumPy give different log evidences</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
 ```
 
 </details>
@@ -1440,6 +1448,14 @@ Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p4c_ru
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autolens_inference/joint_inversion_p8c_runs_of_record.md">Joint inversion phase 8c, second half: runs of record and the Insight…</a> — autolens_inference · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p8c_runs_of_record.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md">Joint inversion phase 4b, second half: rows of record and the Pulse…</a> — autolens_profiling · medium · supervised · normal</summary>
 
 ```
@@ -1448,10 +1464,26 @@ Use the start-dev skill. draft/feature/autolens_profiling/joint_inversion_p4b_ro
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autolens_profiling/joint_inversion_p8b_rows_of_record.md">Joint inversion phase 8b, second half: rows of record and the Pulse…</a> — autolens_profiling · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_profiling/joint_inversion_p8b_rows_of_record.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md">Joint inversion: the SLaM guidance uses the combined mesh</a> — autolens_workspace · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_inference/joint_inversion_combined_mesh_pipeline_fit.md">Joint inversion: does the combined mesh hold up in a full pipeline…</a> — autolens_inference · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_inference/joint_inversion_combined_mesh_pipeline_fit.md
 ```
 
 </details>
@@ -2195,7 +2227,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 262 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 262 · local-dev 38 · ral 32 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2675,7 +2707,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 50</summary>
+<summary><b>bug</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2801,14 +2833,6 @@ Use the start-dev skill. draft/bug/autolens_workspace/cluster_likelihood_scripts
 
 ```
 Use the start-dev skill. draft/bug/autofit/visualization_warmup_swallowed_exception.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md">RectangularBilinearAdaptImage: JAX and NumPy give different log evidences</a> — autoarray · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
 ```
 
 </details>
@@ -3955,7 +3979,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-142 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+144 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3971,9 +3995,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens/magnification_maps_visualization.md`
 - `draft/feature/autolens/source_cluster_arc.md`
 - `draft/feature/autolens_inference/joint_inversion_p4c_runs_of_record.md`
+- `draft/feature/autolens_inference/joint_inversion_p8c_runs_of_record.md`
 - `draft/feature/autolens_profiling/delaunay_nn_numba_optimal_remeasure_after_677.md`
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
 - `draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md`
+- `draft/feature/autolens_profiling/joint_inversion_p8b_rows_of_record.md`
 - `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
 - `draft/feature/autolens_workspace/pointsolver_grid_extent_per_package.md`
 - `draft/feature/autoreduce/data_reduction_epic.md`
@@ -3998,9 +4024,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md`
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
-- `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 102 more_
+- _… and 104 more_
 
 </details>
 
