@@ -286,3 +286,15 @@
 - coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it; shares PyAutoBrain with remodelling-discovery, approved by the human in chat 2026-12-22
 - repos:
   - PyAutoBrain: feature/heart-incident-dashboard
+
+## cluster-stacked-deflections
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
+- issued: 2026-12-23
+- session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
+- status: library-dev
+- prompt: active/cluster_likelihood_compile_time_stack_profiles.md
+- worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
+- repos:
+  - PyAutoGalaxy: feature/cluster-stacked-deflections
+  - PyAutoLens: feature/cluster-stacked-deflections
+- tier: judge — merge mode: human /prm
