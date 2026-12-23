@@ -14,6 +14,7 @@ Witness: the key is absent from a fresh hygiene ledger day whose mode is complet
 Review-minutes: 9
 Lane: local-dev
 Unattended: ready
+Verified: 2026-12-23 0827e6ea (PyAutoMind)
 Source-key: tokens:PyAutoMind:skills/create_issue/SKILL.md:skill-200
 
 **Re-check first.** Filed from the `hygiene:tokens` source (published hygiene ledger, day 2026-12-23, 10.6 h old). Before any work, re-read the hygiene ledger (`batch maintain --dry-run --sources hygiene`): if the key is absent from the latest day and that mode is complete, close this draft as already fixed and stop; if the mode reads partial, check the file by hand before any edit.
