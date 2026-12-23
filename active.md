@@ -320,6 +320,7 @@
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
 - status: library-dev
+- resume: built and committed locally at 85e9823 with main merged in, not pushed; next: independent review findings, full suite, then the PR; sample pages in Science/scratch/heart_recovery_2026-12-22/page_preview/
 - prompt: active/heart_incident_verification_and_dashboard.md
 - worktree: ~/Code/PyAutoLabs-wt/heart-incident-dashboard
 - tier: supervised, --auto launched by the human in chat 2026-12-22 ("Continue auto mode"); ends at PR-open; merge mode: human /prm
