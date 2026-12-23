@@ -190,7 +190,17 @@
 - next: (a) retire; (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override; (c) b plus explicit batch_size in start_here.py
 - tier: glance — merge mode: human /prm
 
+## hst-dataset-orientation
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/578
+- prompt: active/committed_hst_dataset_has_no_row_order_card.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/hst-dataset-orientation
+- repos:
+  - autolens_profiling: feature/hst-dataset-orientation
+
 ## positions-source-jacobian-default-rerun-note
+- conflict-override: hst-dataset-orientation may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21

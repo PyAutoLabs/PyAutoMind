@@ -12,6 +12,9 @@ Autonomy: safe
 Priority: high
 Status: formalised
 Filed: 2026-12-22
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/578
 
 `dataset/imaging/hst/{data,noise_map,psf}.fits` is committed and predates PyAutoArray's `PYROWS = 'NATIVE'` card. Since the north-up default (released 2026.12.14.1) a load without a WCS or that card raises `OrientationException`, so the hst imaging cells cannot run on a current library.
 

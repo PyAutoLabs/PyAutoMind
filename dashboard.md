@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 350 |
+| [Backlog](#backlog) | 349 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -54,15 +54,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 22
-
-<details><summary>📋 <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — autolens_profiling · small · safe · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 21
 
 <details><summary>📋 <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times, not every dataset</a> — autolens_workspace · small · supervised · high</summary>
 
@@ -148,6 +140,14 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_effectiveness_epic.md">Homeostasis — dedicated dashboard, shift digest, maintenance metrics and effectiveness</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
 ```
 
 </details>
@@ -1965,6 +1965,14 @@ Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.m
 
 </details>
 
+<details><summary>📋 <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/578">issue #578</a> — issued 2026-12-23 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/committed_hst_dataset_has_no_row_order_card.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2176,7 +2184,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 264 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 263 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2656,15 +2664,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 51</summary>
-
-<details><summary>📋 <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — autolens_profiling · small · safe · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md
-```
-
-</details>
+<summary><b>bug</b> — 50</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times, not every dataset</a> — autolens_workspace · small · supervised · high</summary>
 
@@ -3830,9 +3830,9 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-23 | issued | <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
 | 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
-| 2026-12-22 | filed | <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
@@ -3928,7 +3928,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+139 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3973,11 +3973,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 100 more_
+- _… and 99 more_
 
 </details>
 
-51 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -4010,7 +4010,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
 - `draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md — unknown theme keyword(s): mass-profiles`
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
-- `draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md — unknown theme keyword(s): datasets`
 - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md — unknown theme keyword(s): autonomy, orchestration`
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md — unknown theme keyword(s): jax`
