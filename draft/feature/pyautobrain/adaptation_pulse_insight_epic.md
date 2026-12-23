@@ -61,6 +61,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - "prm phases 5 and 7 when green", then "publish the first two results once everything is merged".
 - 2026-12-23: phases 5 and 7 merged (autolens_profiling#574, PyAutoPulse#119) and closed out. The first two results were published the same day (autolens_profiling#577): weak lensing is Stable, Smooth and Agrees; the source-plane point source is Stable, Rough and Unclear, so its gradient advice is "Not yet". **Next: phase 6.**
 - 2026-12-23: phase 6 started in auto mode on the human's word ("Phase 6 and 7 auto mode"): https://github.com/PyAutoLabs/autolens_profiling/issues/579. Phase 7 was already merged, so the human chose phase 9 to follow it.
+- 2026-12-23: phase 6 PR open, reviewed CLEAN: autolens_profiling#581. Found: the Gaussian-light gradient is wrong only at the perfectly circular point; the certified image-plane solvers pass at both points, where the older solver's likelihood is flat steps. For phase 9: Pulse shows one point only, so it needs the second point, the causes, "checked at one point" reworded, and "Not checked" corrected for a NaN gradient at the second point.
 
 ## Plan (2026-12-22)
 

@@ -2061,7 +2061,7 @@ Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md
 
 </details>
 
-<details><summary>📋 <a href="active/lens_gradient_continuity.md">Measure gradient smoothness at more than one point</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/579">issue #579</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/lens_gradient_continuity.md">Measure gradient smoothness at more than one point</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/579">issue #579</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/581">autolens_profiling#581</a></summary>
 
 ```
 Use the start-dev skill. active/lens_gradient_continuity.md

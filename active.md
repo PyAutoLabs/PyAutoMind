@@ -194,7 +194,8 @@
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/579
 - issued: 2026-12-23
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/581
 - prompt: active/lens_gradient_continuity.md
 - worktree: ~/Code/PyAutoLabs-wt/lens-gradient-continuity
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
