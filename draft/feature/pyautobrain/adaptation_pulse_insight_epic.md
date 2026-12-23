@@ -64,6 +64,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-23: phase 6 PR open, reviewed CLEAN: autolens_profiling#581. Found: the Gaussian-light gradient is wrong only at the perfectly circular point; the certified image-plane solvers pass at both points, where the older solver's likelihood is flat steps. For phase 9: Pulse shows one point only, so it needs the second point, the causes, "checked at one point" reworded, and "Not checked" corrected for a NaN gradient at the second point.
 - 2026-12-23: phase 9 started in auto mode: https://github.com/PyAutoLabs/PyAutoPulse/issues/121. Its Pulse part comes first; publishing the first experiments waits for autolens_profiling#581.
 - 2026-12-23: phase 6 merged by the human ("Merge it"): autolens_profiling#581, a34f1f205. Next for phase 9: autolens_profiling publishes both points, then the first experiments.
+- 2026-12-23: phase 9 Pulse half PR open, reviewed CLEAN: PyAutoPulse#122. It merges before the autolens_profiling half. The campaign `laptop-checks` stays parked until the human makes it active.
 
 ## Plan (2026-12-22)
 

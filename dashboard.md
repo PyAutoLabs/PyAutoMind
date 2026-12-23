@@ -2093,7 +2093,7 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 </details>
 
-<details><summary>📋 <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/121">issue #121</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> — <a href="https://github.com/PyAutoLabs/PyAutoPulse/issues/121">issue #121</a> — issued 2026-12-23 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoPulse/pull/122">PyAutoPulse#122</a></summary>
 
 ```
 Use the start-dev skill. active/pulse_experiment_cards.md
