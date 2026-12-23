@@ -460,4 +460,4 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - **Phase 8b STARTED 2026-12-22**: https://github.com/PyAutoLabs/autolens_profiling/issues/572.
 - **Phase 8c STARTED 2026-12-22**: https://github.com/PyAutoLabs/autolens_inference/issues/93.
 - **Phase 8b PR OPEN 2026-12-23**: https://github.com/PyAutoLabs/autolens_profiling/pull/575. No rows of record (need a release, then the human's RAL go). Laptop numba, 2 bands, 2,680 parameters, loaded machine: coupled joint solve 35.9 s against 4.3 s independent, of which 32.6 s is the positive-only reconstruction and 2.7 s the log determinant. So a block-tridiagonal factorization would not help much at 2 bands; the solver is the target.
-- **Phase 8c PAUSED 2026-12-23**: branch `feature/joint-inversion-p8c` pushed, no PR. Its JAX pilot found a library crash, filed with a tested patch as `draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md`.
+- **Phase 8c PAUSED 2026-12-23**: branch `feature/joint-inversion-p8c` pushed, no PR. Its JAX pilot found a library crash, filed with a tested patch as `active/joint_colour_covariance_fails_after_jax_fit.md`.

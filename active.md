@@ -9,6 +9,7 @@
 - epic: regularization-evidence-precision
 - worktree: ~/Code/PyAutoLabs-wt/matern-evidence-without-jitter
 - note: stacked on matern-relative-jitter (PyAutoArray#772), same session
+- conflict-override: joint-colour-covariance-jax may share PyAutoArray on its own branch (human, in chat 2026-12-23)
 - repos:
   - PyAutoArray: feature/matern-evidence-without-jitter
 
@@ -23,6 +24,7 @@
 - epic: regularization-evidence-precision (phase 2 of 3)
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
 - conflict-override: matern-evidence-without-jitter shares PyAutoArray on its own branch, stacked on this one (same session, 2026-12-22)
+- conflict-override: joint-colour-covariance-jax may share PyAutoArray on its own branch (human, in chat 2026-12-23)
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
@@ -40,10 +42,19 @@
   - PyAutoGalaxy: feature/joint-figures-per-band
   - PyAutoLens: feature/joint-figures-per-band
 
+## joint-colour-covariance-jax
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
+- prompt: active/joint_colour_covariance_fails_after_jax_fit.md
+- status: library-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-colour-covariance-jax
+- repos:
+  - PyAutoArray: feature/joint-colour-covariance-jax
+
 ## joint-inversion-p8c
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/93
 - prompt: active/joint_inversion_p8c_colour_inference.md
-- status: workspace-dev, PAUSED 2026-12-23: code pushed, no PR yet. Chain passes in test mode on numba, and on JAX only with the fix in draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md. Left: full unit suite, regenerate exports and commit, open the PR
+- status: workspace-dev, PAUSED 2026-12-23: code pushed, no PR yet. Chain passes in test mode on numba, and on JAX only with the fix in active/joint_colour_covariance_fails_after_jax_fit.md. Left: full unit suite, regenerate exports and commit, open the PR
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8c
 - repos:

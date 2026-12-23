@@ -11,6 +11,9 @@ Autonomy: supervised
 Priority: high
 Status: formalised
 Filed: 2026-12-23
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
 
 `InversionJointGroupCoupled.reconstruction_covariance_matrix` raises `NotImplementedError` when the group holds JAX arrays. `source_colour.png` needs the reconstruction noise map, so any `AnalysisImagingJoint` search with a colour regularization and `use_jax=True` stops at its first visualization. On main since PyAutoArray#774.
 
@@ -18,7 +21,7 @@ Found by the joint-inversion 8c JAX pilot, which stopped in `source_pix[1]` (PyA
 
 Tested fix (patch below, against main on 2026-12-23): convert the group's matrices to NumPy, as the single-dataset property already does. The tests in `test_autoarray/inversion/inversion/joint/test_coupled.py` pass, including a new one that the JAX covariance equals NumPy's. With it the whole 8c chain ran on JAX CPU in test mode. The full suite has not been run.
 
-Blocked on: PyAutoArray is claimed by `matern-relative-jitter` (#772) and `matern-evidence-without-jitter` (#775). Neither was checked for overlap with `joint/coupled.py`. Needs the human's OK to share, or their merge.
+The human let this share PyAutoArray with the two Matern tasks ("Share the repo", 2026-12-23). Neither changes `joint/coupled.py` or its tests.
 
 ```diff
 diff --git a/autoarray/inversion/inversion/joint/coupled.py b/autoarray/inversion/inversion/joint/coupled.py

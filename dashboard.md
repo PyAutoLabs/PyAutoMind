@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 27 |
+| [In flight](#in-flight) | 28 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 351 |
+| [Backlog](#backlog) | 350 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -54,15 +54,7 @@ _(last shift 2026-12-21-pm — closed, nothing to review · [shift issue #651](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 23
-
-<details><summary>📋 <a href="draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX fit</a> — autoarray · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 22
 
 <details><summary>📋 <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — autolens_profiling · small · safe · high</summary>
 
@@ -148,6 +140,14 @@ Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visua
 
 ```
 Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/heart_recovery_epic.md">Homeostasis Recovery — autonomous Heart failure diagnosis, repair and restoration of operational…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_epic.md
 ```
 
 </details>
@@ -2045,6 +2045,14 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
+<details><summary>📋 <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX fit</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/777">issue #777</a> — issued 2026-12-23 — library-dev</summary>
+
+```
+Use the start-dev skill. active/joint_colour_covariance_fails_after_jax_fit.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/joint_figures_one_source_and_stack_per_band.md">Joint figures: one source and one stack grid per band</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905">issue #905</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906">PyAutoGalaxy#906</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/971">PyAutoLens#971</a></summary>
 
 ```
@@ -2224,7 +2232,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2704,15 +2712,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 52</summary>
-
-<details><summary>📋 <a href="draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX fit</a> — autoarray · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md
-```
-
-</details>
+<summary><b>bug</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — autolens_profiling · small · safe · high</summary>
 
@@ -3886,7 +3886,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-23 | filed | <a href="draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX…</a> |
+| 2026-12-23 | issued | <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
@@ -3984,7 +3984,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-141 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -4029,11 +4029,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 101 more_
+- _… and 100 more_
 
 </details>
 
-52 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+51 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -4054,7 +4054,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md — unknown theme keyword(s): colab`
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md — unknown theme keyword(s): jax, inversion`
 - `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
-- `draft/bug/autoarray/joint_colour_covariance_fails_after_jax_fit.md — unknown theme keyword(s): joint-inversion`
 - `draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md — unknown theme keyword(s): jax`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
