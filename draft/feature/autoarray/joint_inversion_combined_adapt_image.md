@@ -1,11 +1,11 @@
 # Joint inversion: a combined adapt image for the multi-wavelength mesh
 
 Type: feature
-Target: PyAutoArray
+Target: PyAutoGalaxy
 Repos:
-- PyAutoArray
 - PyAutoGalaxy
 - PyAutoLens
+- autolens_workspace_developer
 Themes:
 - multi-band
 - pixelization
@@ -14,7 +14,7 @@ Autonomy: supervised
 Priority: low
 Status: formalised
 Consequence: judge
-Witness: on the phase 8 multi-wavelength profiling dataset, a joint fit whose mesh is built from the combined adapt image is compared with the reference-band mesh: the log evidence difference, the per-band reconstruction residuals and the number of source pixels placed on light seen in only one band are recorded, and the human decides from that table whether the combined image becomes the default.
+Witness: on the 8b multi-wavelength source and on a second source with a red clump the reference band barely sees, joint fits on the reference-band mesh, the combined mesh, the combined mesh with a combined regularization image, and a control (the reference mesh redrawn from new noise) are compared over several noise seeds: log evidence difference, residuals of each band and source pixels on light seen in only one band; the human decides the default from that table.
 Review-minutes: 20
 Unattended: needs-slicing
 Lane: any
@@ -55,3 +55,24 @@ against blue star-forming clumps) can be under-resolved in the other bands.
 
 Rectangular meshes (their own item); per-band meshes (R5 forbids them);
 changing the same-wavelength case, where every exposure sees the same source.
+
+## Approved plan (human, chat 2026-12-23)
+
+Where this section and the scope above differ, this section wins.
+
+Pilot (true lens, F814W + F160W, 4 noise seeds, independent bands, `ConstantSplit`), change in log evidence against the reference-band mesh:
+
+| Source | Mesh | F814W | F160W |
+|---|---|---|---|
+| like the 8b dataset | combined | -9 to +60 | 0 to +12 |
+| red clump, faint in F814W | combined | -32 to +2 | +290 to +2134 |
+| like the 8b dataset | control: reference mesh redrawn from new noise | -14 to +29 | -5 to +3 |
+
+- The option is on the result (`ResultImagingJoint.adapt_images_list_from(image_mesh, combine_bands=False)`), not the Analysis: a Delaunay mesh's points are drawn between fits. The reference band stays the default.
+- Each band's model image is scaled to its own peak S/N, not max-normalised: `HilbertSNR` needs absolute S/N and treats values below 2 as noise. The reference band contributes its S/N map, as today, so one band gives today's mesh.
+- PyAutoArray needs no change.
+- The witness gains the red-clump source: no pixel of the 8b dataset is seen only in F160W.
+- The witness script goes in autolens_workspace_developer. `slam/joint.py` is updated as guidance only after autolens_workspace#769 merges and a release holds this work.
+- PyAutoGalaxy and PyAutoLens are shared with `cluster-stacked-deflections` by the human's override; the files do not overlap.
+
+Effective level: supervised; merge mode: human /prm.
