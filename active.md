@@ -251,6 +251,7 @@
 - prompt: active/joint_inversion_combined_adapt_image.md
 - epic: joint-inversion (phase 8d)
 - note: the witness script (autolens_workspace_developer) follows the library PRs and is not claimed yet
+- progress: library code pushed to both branches 2026-12-23, full test suites pass, no PRs opened yet; next: PRs (PyAutoGalaxy first), then the witness script
 - tier: judge — merge mode: human /prm
 - coordination: cluster-stacked-deflections shares both repos on its own branch; the files do not overlap (human override, in chat 2026-12-23)
 - repos:
