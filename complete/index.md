@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2893 records across 12 buckets.
+2894 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -310,6 +310,7 @@ markers; everything below GENERATED is rebuilt.
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
+- [lens-gradient-continuity](2026/12/lens-gradient-continuity.md)
 - [lens-likelihood-properties](2026/12/lens-likelihood-properties.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)

@@ -216,20 +216,7 @@
 - repos:
   - PyAutoPulse: feature/pulse-experiment-cards
 
-## lens-gradient-continuity
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/579
-- issued: 2026-12-23
-- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/581
-- prompt: active/lens_gradient_continuity.md
-- worktree: ~/Code/PyAutoLabs-wt/lens-gradient-continuity
-- tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
-- repos:
-  - autolens_profiling: feature/lens-gradient-continuity
-
 ## positions-source-jacobian-default-rerun-note
-- conflict-override: lens-gradient-continuity may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21

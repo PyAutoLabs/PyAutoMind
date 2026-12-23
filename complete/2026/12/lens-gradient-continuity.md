@@ -1,3 +1,21 @@
+# Check gradients at a second point and say why they fail
+
+Merged [autolens_profiling #581](https://github.com/PyAutoLabs/autolens_profiling/pull/581) at a34f1f205 on 2026-12-23, closing [autolens_profiling #579](https://github.com/PyAutoLabs/autolens_profiling/issues/579). Phase 6 of the adaptation-pulse-insight epic.
+
+A gradient check now looks at two points, the second about 1% away from the first, and gives a likely cause for each failed direction. The cause never changes the verdict. The 1e-4 tolerance and all 77 earlier records are unchanged. Run with `--auto`; the independent review found three must-fix items, and its recheck was CLEAN. The first GitHub run was red because another test file switches smoke mode on for the whole run; the new test now clears it.
+
+Found, in laptop trials (not committed): the Gaussian-light gradient on Euclid is wrong at the perfect circle and correct 1% away. The certified image-plane solver passes at both points, where the older solver's likelihood is flat steps. Rectangular pixels are rough at both.
+
+Choices the human merged without a separate ruling: a new record passes only if both points pass; the second point's size and sign rule; the constants behind the cause labels.
+
+Left open:
+- The 77 earlier records still have one point. Rerunning them needs RAL and the human's approval.
+- Pulse shows the second point and the causes from phase 9 (PyAutoPulse#121).
+- A gradient that is wrong everywhere and also on a kink reads "not enough evidence". It still fails.
+- Ripples finer than about 1e-7 can occasionally give a false "wrong gradient" label.
+
+## Original prompt
+
 # Measure gradient smoothness at more than one point
 
 Type: feature

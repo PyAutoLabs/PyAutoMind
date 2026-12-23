@@ -24,7 +24,7 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 3. [Show gradients on Pulse from the existing records](../../../complete/2026/12/pulse-gradient-section.md)
 4. [Cards for small local experiments](../../../complete/2026/12/adaptation-local-cards.md)
 5. [Measure likelihood properties](../../../complete/2026/12/lens-likelihood-properties.md)
-6. [Measure gradient smoothness at more than one point](../../../active/lens_gradient_continuity.md)
+6. [Measure gradient smoothness at more than one point](../../../complete/2026/12/lens-gradient-continuity.md)
 7. [Show likelihood properties on Pulse](../../../complete/2026/12/pulse-likelihood-properties.md)
 8. [Run bounded inference experiments](../../../complete/2026/12/insight-local-experiments.md)
 9. [Schedule runtime, property and gradient experiments](../../../active/pulse_experiment_cards.md)
@@ -63,6 +63,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-23: phase 6 started in auto mode on the human's word ("Phase 6 and 7 auto mode"): https://github.com/PyAutoLabs/autolens_profiling/issues/579. Phase 7 was already merged, so the human chose phase 9 to follow it.
 - 2026-12-23: phase 6 PR open, reviewed CLEAN: autolens_profiling#581. Found: the Gaussian-light gradient is wrong only at the perfectly circular point; the certified image-plane solvers pass at both points, where the older solver's likelihood is flat steps. For phase 9: Pulse shows one point only, so it needs the second point, the causes, "checked at one point" reworded, and "Not checked" corrected for a NaN gradient at the second point.
 - 2026-12-23: phase 9 started in auto mode: https://github.com/PyAutoLabs/PyAutoPulse/issues/121. Its Pulse part comes first; publishing the first experiments waits for autolens_profiling#581.
+- 2026-12-23: phase 6 merged by the human ("Merge it"): autolens_profiling#581, a34f1f205. Next for phase 9: autolens_profiling publishes both points, then the first experiments.
 
 ## Plan (2026-12-22)
 
