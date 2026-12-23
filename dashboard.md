@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 23 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 350 |
 | [Recent](#recent) | 50 |
@@ -1704,7 +1704,7 @@ Use the start-dev skill. draft/research/autoarray/power_regularization_as_defaul
 <details>
 <summary><b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — 9 queued prompt(s), in order</summary>
 
-<details><summary>📋 <b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — ledger: <code>draft/feature/pyautobrain/adaptation_pulse_insight_epic.md</code> — FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1 to 5, 7 and 8 MERGED by 2026-12-23; next…</summary>
+<details><summary>📋 <b>Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard</b> — ledger: <code>draft/feature/pyautobrain/adaptation_pulse_insight_epic.md</code> — FILED 2026-12-22; plan and previews approved by the human; 16 phases filed; phases 1 to 5, 7 and 8 MERGED by 2026-12-23; first…</summary>
 
 ```
 Continue the 'Adaptation — one experiment orchestrator with two programmes (Pulse, Insight), likelihood properties, gradients and an effectiveness dashboard' epic. Its canonical state lives in draft/feature/pyautobrain/adaptation_pulse_insight_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Phases 1 to 9 can start now. Phases 10, 11 and 12 wait for heart-recovery phase 5 (PyAutoBrain#918 merged 2026-12-22); phase 13 waits for heart-recovery phase 6; 14 follows 13. Phase 11 needs the human to reopen mobile work. Gradient diagnosis and fixes stay with gradient-correctness-sweep.
@@ -2089,14 +2089,6 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 ```
 Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/publish_first_properties.md">Publish the first two likelihood property records</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/576">issue #576</a> — issued 2026-12-23 — workspace-dev</summary>
-
-```
-Use the start-dev skill. active/publish_first_properties.md
 ```
 
 </details>
@@ -3846,7 +3838,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-23 | issued | <a href="active/publish_first_properties.md">Publish the first two likelihood property records</a> |
 | 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
@@ -3856,12 +3847,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | filed | <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — continuous architectural improvement across PyAutoLabs</a> |
 | 2026-12-22 | issued | <a href="active/remodelling_discovery.md">Remodelling — Find recurring maintenance costs independently</a> |
 | 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
+| 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
 | 2026-12-22 | issued | <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> |
@@ -3871,12 +3862,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
+| 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
@@ -3886,12 +3877,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
+| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
@@ -3901,12 +3892,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
 | 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
+| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
@@ -3916,6 +3907,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md">NFW _g_and_dg gives half the derivative exactly at sigma = +-0.3…</a> |
 
 </details>
 

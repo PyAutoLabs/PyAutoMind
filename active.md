@@ -29,17 +29,6 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
-## publish-first-properties
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/576
-- issued: 2026-12-23
-- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
-- status: workspace-dev
-- prompt: active/publish_first_properties.md
-- worktree: ~/Code/PyAutoLabs-wt/publish-first-properties
-- tier: supervised; the human approved publishing, including the merge once reviewed and green, in chat
-- repos:
-  - autolens_profiling: feature/publish-first-properties
-
 ## joint-inversion-p7
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
@@ -202,7 +191,6 @@
 - tier: glance — merge mode: human /prm
 
 ## positions-source-jacobian-default-rerun-note
-- conflict-override: publish-first-properties may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21

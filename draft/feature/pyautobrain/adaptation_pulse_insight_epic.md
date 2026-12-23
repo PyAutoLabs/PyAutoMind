@@ -59,11 +59,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - "skip gaussian-only checks for Stable, as you suggest": a prior-limits check that cannot apply is left out of "Stable?".
   - 'change it to "Not yet" when it isn't smooth': the gradient advice, when the smoothness check has failed.
   - "prm phases 5 and 7 when green", then "publish the first two results once everything is merged".
-- 2026-12-23: phases 5 and 7 merged (autolens_profiling#574, PyAutoPulse#119) and closed out. **Pick up here: publish the first two results.** The human has approved it, including merging the small PR once it is reviewed and green.
-  1. On autolens_profiling `main`, run `scripts/weak/isothermal/likelihood_runtime.py --properties` and `scripts/point_source_source/source_plane/likelihood_runtime_solved.py --properties` (about a minute each on the laptop). Do not reuse the older pilot files: the validator refuses them.
-  2. Expect weak lensing to pass repeatability, smoothness and mock data; the point source to fail smoothness (rough in 2 of 3 directions) with mock data unclear. If either differs, show the human first.
-  3. Commit each `properties.json` beside that cell's `runtime.json` (see `results/README.md`), regenerate the catalogue and dashboard, and open the PR.
-  4. After the merge, refresh Pulse and check both rows. The point source must read "Rough" and "Not yet".
+- 2026-12-23: phases 5 and 7 merged (autolens_profiling#574, PyAutoPulse#119) and closed out. The first two results were published the same day (autolens_profiling#577): weak lensing is Stable, Smooth and Agrees; the source-plane point source is Stable, Rough and Unclear, so its gradient advice is "Not yet". **Next: phase 6.**
 
 ## Plan (2026-12-22)
 
