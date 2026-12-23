@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 25 |
+| [In flight](#in-flight) | 26 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 349 |
+| [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -56,15 +56,7 @@ _(nothing to review yet)_
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 21
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times, not every dataset</a> — autolens_workspace · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 20
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -154,7 +146,15 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
+```
+
+</details>
+
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 61
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1975,7 +1975,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-shipped, awaiting-merge (RAL timing pending the human's go) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907">PyAutoGalaxy#907</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/973">PyAutoLens#973</a></summary>
+<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907">PyAutoGalaxy#907</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/973">PyAutoLens#973</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md
@@ -2119,6 +2119,14 @@ Use the start-dev skill. active/matern_relative_jitter_default.md
 
 </details>
 
+<details><summary>📋 <a href="active/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times, not every dataset</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/770">issue #770</a> — issued 2026-12-23 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/multi_dataset_mask_loop_repeats_last_dataset.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — awaiting-input</summary>
 
 ```
@@ -2226,7 +2234,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 264 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 263 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2706,15 +2714,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 50</summary>
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times, not every dataset</a> — autolens_workspace · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md
-```
-
-</details>
+<summary><b>bug</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3889,12 +3889,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-23 | issued | <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the…</a> |
 | 2026-12-23 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
-| 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
+| 2026-12-23 | issued | <a href="active/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
@@ -3904,13 +3905,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
-| 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
+| 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
 | 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |

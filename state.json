@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 25 in flight",
-  "updated": "2026-12-23T11:01:31Z",
+  "headline": "RED \u2014 22 picks \u00b7 26 in flight",
+  "updated": "2026-12-23T11:03:12Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "severity": "yellow",
-      "text": "--- \u2014 library-shipped, awaiting-merge (RAL timing pending the human's go)",
+      "text": "--- \u2014 library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907",
       "prompt": "Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md"
     },
@@ -118,15 +118,15 @@
     },
     {
       "severity": "info",
-      "text": "pick: Five multi_dataset tutorials fit their last dataset several times, not every dataset",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md",
-      "prompt": "Use the start-dev skill. draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md"
-    },
-    {
-      "severity": "info",
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
+      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
     }
   ]
 }

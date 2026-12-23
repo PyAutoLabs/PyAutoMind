@@ -13,6 +13,9 @@ Witness: after masking, each entry of `dataset_list` has its own data and pixel 
 Unattended: ready
 Lane: any
 Filed: 2026-12-22
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/autolens_workspace/issues/770
 
 The masking step is `dataset_list = [dataset.apply_mask(mask=mask) for imaging, mask in zip(dataset_list, mask_list)]`. It never uses the loop variable `imaging`; `dataset` is left over from the plotting loop above it, so every entry is the last dataset. Found on `main` on 2026-12-22 in:
 

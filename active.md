@@ -29,7 +29,17 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
+## multi-dataset-mask-loop
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/770
+- prompt: active/multi_dataset_mask_loop_repeats_last_dataset.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/multi-dataset-mask-loop
+- repos:
+  - autolens_workspace: feature/multi-dataset-mask-loop
+
 ## joint-inversion-p7
+- conflict-override: multi-dataset-mask-loop may share autolens_workspace on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
