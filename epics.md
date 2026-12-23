@@ -192,7 +192,7 @@ epic, never picked standalone.
 ## regularization-evidence-precision
 - title: Regularization evidence precision — exact constant mode in F+H (NumPy and JAX), Matern jitter, then whether the *Power classes become the default
 - ledger: active/investigate_why_adapt_and_adaptsplit_give_failed.md
-- status: phase 1 COMPLETE 2026-12-22 (PyAutoArray#770, PyAutoLens#965; record complete/2026/12/adapt-constant-mode.md); phase 2 PR open (PyAutoArray#772); phase 3 comparison running; human launched all three phases in auto mode 2026-12-22
+- status: phase 1 COMPLETE 2026-12-22 (PyAutoArray#770, PyAutoLens#965; record complete/2026/12/adapt-constant-mode.md); phase 2 PR open (PyAutoArray#772), and the Matern evidence without a jitter PR open (PyAutoArray#776, includes #772; the human rejected a cap on the scale); phase 3 local comparison done, 20 RAL jobs submitted 2026-12-22 (425120, 425121, 425136), results to be read; human launched all three phases in auto mode 2026-12-22
 - notes: Order set by the human 2026-12-22. Phases 1 complete/2026/12/adapt-constant-mode.md, 2 active/matern_relative_jitter_default.md, 3 draft/research/autoarray/power_regularization_as_default.md. Each phase stops for the human.
 
 ## adaptation-pulse-insight

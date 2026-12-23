@@ -3,7 +3,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
-- status: library-dev (human in chat 2026-12-22: "Build it", to an open PR)
+- status: library-shipped, awaiting-merge (human in chat 2026-12-22: "Build it", to an open PR)
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/776
 - prompt: active/matern_evidence_without_jitter.md
 - epic: regularization-evidence-precision
 - worktree: ~/Code/PyAutoLabs-wt/matern-evidence-without-jitter
