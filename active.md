@@ -29,26 +29,6 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
-## joint-colour-covariance-jax
-- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
-- prompt: active/joint_colour_covariance_fails_after_jax_fit.md
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/778
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/joint-colour-covariance-jax
-- repos:
-  - PyAutoArray: feature/joint-colour-covariance-jax
-
-## joint-inversion-p8c
-- issue: https://github.com/PyAutoLabs/autolens_inference/issues/93
-- prompt: active/joint_inversion_p8c_colour_inference.md
-- status: workspace-shipped, awaiting-merge; its JAX legs need https://github.com/PyAutoLabs/PyAutoArray/pull/778
-- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/94
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8c
-- repos:
-  - autolens_inference: feature/joint-inversion-p8c
-
 ## publish-first-properties
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/576
 - issued: 2026-12-23
@@ -64,7 +44,7 @@
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-shipped, awaiting-merge (after autolens_workspace#767 and the next library release)
+- status: workspace-shipped, awaiting-merge (after the next library release, which must hold PyAutoArray#778; 2026.12.23.1 does not)
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/769
 - prompt: active/joint_inversion_p7_wavelength_dependence.md
 - epic: joint-inversion (phase 7)
@@ -74,24 +54,8 @@
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p7
 - repos:
   - autolens_workspace: feature/joint-inversion-p7
-- note: stacked on joint-inversion-p3 (autolens_workspace#767), which merges first
+- note: autolens_workspace#767, which it was stacked on, merged 2026-12-23
 - tier: judge — merge mode: human /prm
-
-## joint-inversion-p3
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
-- issued: 2026-12-22
-- session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
-- status: workspace-shipped, awaiting-merge (after the next library release; PyAutoLens#962 is merged)
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/767
-- prompt: active/joint_inversion_p3_same_wavelength.md
-- epic: joint-inversion (phase 3)
-- release-gate: PyAutoArray
-- release-gate: PyAutoGalaxy
-- release-gate: PyAutoLens
-- conflict-override: joint-inversion-p7 may share autolens_workspace on its own branch, stacked on this one (human, in chat 2026-12-22)
-- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p3
-- repos:
-  - autolens_workspace: feature/joint-inversion-p3
 
 ## adapt-evidence-failures
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766

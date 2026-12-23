@@ -1,3 +1,10 @@
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/766
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/767
+- summary: the same-wavelength joint fit examples. The smoke tests pass with release 2026.12.23.1.
+
+## Original prompt
+
 # Joint inversion phase 3: same_wavelength examples in autolens_workspace
 
 Type: feature

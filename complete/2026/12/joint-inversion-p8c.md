@@ -1,3 +1,11 @@
+- issue: https://github.com/PyAutoLabs/autolens_inference/issues/93
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/94
+- summary: the validation chain for `multi_dataset/delaunay_joint_colour` (HST F814W and WFC3 F160W), sharing its stage builders with the phase 4c chain. It runs end to end in test mode on numba, and on JAX with PyAutoArray#778.
+- NOT done: the runs of record and the PyAutoInsight entry. They need a release with PyAutoArray#778, then the human's RAL go.
+
+## Original prompt
+
 # Joint inversion phase 8c: validation chain for the multi-wavelength likelihood
 
 Type: feature

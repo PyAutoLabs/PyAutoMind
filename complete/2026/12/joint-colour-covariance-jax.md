@@ -1,3 +1,11 @@
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
+- completed: 2026-12-23
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/778
+- summary: joint fits with colour regularization no longer crash when plotting after a JAX fit. The bug is in release 2026.12.23.1; the fix is in the next one.
+- also: the null-mode log determinant tolerance of `test__second_source_which_is_not_coupled` is 1e-4, not 1e-5 (condition number 1.4e11; it failed on some CI processors; approved by the human 2026-12-23).
+
+## Original prompt
+
 # Joint fits with colour regularization crash when plotting after a JAX fit
 
 Type: bug
