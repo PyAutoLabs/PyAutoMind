@@ -2101,7 +2101,7 @@ Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
 
 </details>
 
-<details><summary>📋 <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/775">issue #775</a> — issued 2026-12-22 — library-dev (human in chat 2026-12-22: "Build it", to an open PR)</summary>
+<details><summary>📋 <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/775">issue #775</a> — issued 2026-12-22 — library-shipped, awaiting-merge (human in chat 2026-12-22: "Build it", to an open PR) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/776">PyAutoArray#776</a></summary>
 
 ```
 Use the start-dev skill. active/matern_evidence_without_jitter.md
