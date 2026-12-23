@@ -1981,7 +1981,7 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 </details>
 
-<details><summary>📋 <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/933">issue #933</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/933">issue #933</a> — issued 2026-12-22 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/940">PyAutoBrain#940</a></summary>
 
 ```
 Use the start-dev skill. active/heart_incident_verification_and_dashboard.md
