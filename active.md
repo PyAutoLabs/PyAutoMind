@@ -243,7 +243,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
 - issued: 2026-12-23
 - session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
-- status: library-shipped, awaiting-merge (RAL timing pending the human's go)
+- status: library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in Science/development/cluster_solver_flags/results/ral/stacked)
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907 (merge first), https://github.com/PyAutoLabs/PyAutoLens/pull/973
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
