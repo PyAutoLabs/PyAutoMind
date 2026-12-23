@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 14 |
+| [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 23 |
@@ -19,7 +19,7 @@
 
 ## Autopilot
 
-_14 queued · 0 questions_
+_LIVE · 0 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -46,9 +46,11 @@ _14 queued · 0 questions_
 
 _(no open questions)_
 
-**Shift**
+**Shift** (2026-12-23-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-_(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658))_
+Live: LIVE · 3 running, 3 finished · tokens unknown of 5000000 (0 measured) (3 session(s) unmeasured) · review-at 2026-12-23T12:30Z (as of 2026-12-23T10:54:08Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
+
+_(nothing to review yet)_
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
