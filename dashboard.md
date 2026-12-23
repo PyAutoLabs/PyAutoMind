@@ -19,7 +19,7 @@
 
 ## Autopilot
 
-_14 queued · 1 question_
+_14 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -42,9 +42,9 @@ _14 queued · 1 question_
 13. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
 14. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
 
-**Questions** (1 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
 
-- Q72 — Shift workers cannot commit PyAutoMind code, so the finished create_issue SKILL.md trim (219 to 198 lines) has no PR. How should it ship? (https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407, today)
+_(no open questions)_
 
 **Shift**
 
@@ -2053,7 +2053,7 @@ Use the start-dev skill. active/joint_inversion_rectangular_mesh_defining_grid.m
 
 </details>
 
-<details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — awaiting-input</summary>
+<details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — library-dev</summary>
 
 ```
 Use the start-dev skill. active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
