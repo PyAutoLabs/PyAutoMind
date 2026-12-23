@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 21 |
+| [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 347 |
+| [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1406,7 +1406,7 @@ Continue the 'Interferometer adapt image: get the imaging mesh / AdaptSplit adap
 </details>
 
 <details>
-<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 4 queued prompt(s), in order</summary>
+<summary><b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — 5 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Joint inversions across datasets — same-wavelength multi-image (one source, N exposures) and multi-wavelength with colour regularization, each with its visualization, Eyes review, profiling and inference lifecycle</b> — ledger: <code>draft/feature/autoarray/joint_inversion_epic.md</code> — PHASE 0 DONE 2026-12-11 (complete/2026/12/joint-inversion-p0-design.md; design note on PyAutoArray#733 signed off by the human)…</summary>
 
@@ -1444,6 +1444,14 @@ Use the start-dev skill. draft/feature/autolens_inference/joint_inversion_p4c_ru
 
 ```
 Use the start-dev skill. draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md">Joint inversion: the SLaM guidance uses the combined mesh</a> — autolens_workspace · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md
 ```
 
 </details>
@@ -2056,14 +2064,6 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_combined_adapt_image.md">Joint inversion: a combined adapt image for the multi-wavelength mesh</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910">issue #910</a> — issued 2026-12-23 — PR open, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911">PyAutoGalaxy#911</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/977">PyAutoLens#977</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155">autolens_workspace_developer#155</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
-
-```
-Use the start-dev skill. active/joint_inversion_combined_adapt_image.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> — <a href="https://github.com/PyAutoLabs/autolens_workspace/issues/768">issue #768</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge (after the next library release, which must hold PyAutoArray#778; 2026.12.23.1 does not) — PRs: <a href="https://github.com/PyAutoLabs/autolens_workspace/pull/769">autolens_workspace#769</a> — ⏸ waiting on PyAutoArray's release — ⏸ waiting on PyAutoGalaxy's release — ⏸ waiting on PyAutoLens's release</summary>
 
 ```
@@ -2195,7 +2195,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 262 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 263 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3864,15 +3864,14 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-23 | issued | <a href="active/joint_inversion_combined_adapt_image.md">Joint inversion: a combined adapt image for the multi-wavelength mesh</a> |
 | 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
+| 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — continuous architectural improvement across PyAutoLabs</a> |
@@ -3882,12 +3881,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
 | 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
+| 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
 | 2026-12-21 | issued | <a href="active/start_here_multistart_compile_time.md">imaging/start_here: 26-minute XLA compile of the 48-start Prodigy…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
@@ -3897,12 +3896,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | issued | <a href="active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"><code>JAX_ENABLE_X64=False</code> is overridden to True, so the fp32 inference…</a> |
+| 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
@@ -3912,12 +3911,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
@@ -3927,6 +3926,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
+| 2026-12-02 | filed | <a href="draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md">NFW second-order gradient w.r.t</a> |
 
 </details>
 
@@ -4070,12 +4070,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#911](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911) — `active/joint_inversion_combined_adapt_image.md`
+- [PyAutoGalaxy#911](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911) — `complete/2026/12/joint-inversion-p8d.md`
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 **PyAutoLens**
 
-- [PyAutoLens#977](https://github.com/PyAutoLabs/PyAutoLens/pull/977) — `active/joint_inversion_combined_adapt_image.md`
+- [PyAutoLens#977](https://github.com/PyAutoLabs/PyAutoLens/pull/977) — `complete/2026/12/joint-inversion-p8d.md`
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 

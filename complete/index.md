@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2902 records across 12 buckets.
+2903 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -307,6 +307,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p8a](2026/12/joint-inversion-p8a.md) — the multi-wavelength joint figures (two F814W and two F160W exposures, red-centred source in a bluer disk). Ey…
 - [joint-inversion-p8b](2026/12/joint-inversion-p8b.md) — the `multi_dataset/delaunay_joint_colour/hst_f160w` profiling cell: JAX and numba runtime and breakdown script…
 - [joint-inversion-p8c](2026/12/joint-inversion-p8c.md) — the validation chain for `multi_dataset/delaunay_joint_colour` (HST F814W and WFC3 F160W), sharing its stage b…
+- [joint-inversion-p8d](2026/12/joint-inversion-p8d.md) — `ResultImagingJoint.adapt_images_list_from(image_mesh, combine_bands=True)` adapts the shared mesh of the next…
 - [joint-model-check-fields](2026/12/joint-model-check-fields.md) — a joint lens fit accepts one `MassField` (e.g. an external shear) shared by every dataset; the model check wro…
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)

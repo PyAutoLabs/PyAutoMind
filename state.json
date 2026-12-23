@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 21 in flight",
-  "updated": "2026-12-23T20:26:58Z",
+  "headline": "RED \u2014 22 picks \u00b7 20 in flight",
+  "updated": "2026-12-23T20:31:01Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,12 +52,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Joint inversion: a combined adapt image for the multi-wavelength mesh \u2014 PR open, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911",
-      "prompt": "Use the start-dev skill. active/joint_inversion_combined_adapt_image.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Joint inversion phase 7: wavelength_dependence examples and SLaM \u2014 workspace-shipped, awaiting-merge (after the next library release, which must hold PyAutoArray#778; 2026.12.23.1 does not)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/769",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
@@ -100,7 +94,7 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#911 \u2014 Joint inversion: a combined adapt image for the multi-wavelength mesh",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#911 \u2014 joint-inversion-p8d",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911",
       "prompt": null
     },
@@ -112,7 +106,7 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#977 \u2014 Joint inversion: a combined adapt image for the multi-wavelength mesh",
+      "text": "pending release: PyAutoLens PyAutoLens#977 \u2014 joint-inversion-p8d",
       "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/977",
       "prompt": null
     },
@@ -127,6 +121,12 @@
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
+      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
     }
   ]
 }
