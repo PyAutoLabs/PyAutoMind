@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 26 |
+| [In flight](#in-flight) | 27 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 350 |
+| [Backlog](#backlog) | 349 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -54,15 +54,7 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 21
-
-<details><summary>📋 <a href="draft/bug/autogalaxy_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Six autogalaxy multi_dataset tutorials fit their last dataset several times</a> — autogalaxy_workspace · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy_workspace/multi_dataset_mask_loop_repeats_last_dataset.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 20
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -152,7 +144,15 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
+```
+
+</details>
+
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 61
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1973,6 +1973,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/autogalaxy_multi_dataset_mask_loop.md">Six autogalaxy multi_dataset tutorials fit their last dataset several times</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298">issue #298</a> — issued 2026-12-23 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/autogalaxy_multi_dataset_mask_loop.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907">PyAutoGalaxy#907</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/973">PyAutoLens#973</a></summary>
 
 ```
@@ -2232,7 +2240,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 265 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2712,15 +2720,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 50</summary>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Six autogalaxy multi_dataset tutorials fit their last dataset several times</a> — autogalaxy_workspace · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy_workspace/multi_dataset_mask_loop_repeats_last_dataset.md
-```
-
-</details>
+<summary><b>bug</b> — 49</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3895,7 +3895,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
-| 2026-12-23 | filed | <a href="draft/bug/autogalaxy_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Six autogalaxy multi_dataset tutorials fit their last dataset several…</a> |
+| 2026-12-23 | issued | <a href="active/autogalaxy_multi_dataset_mask_loop.md">Six autogalaxy multi_dataset tutorials fit their last dataset several…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
 | 2026-12-23 | issued | <a href="active/lens_gradient_continuity.md">Measure gradient smoothness at more than one point</a> |
 | 2026-12-23 | issued | <a href="active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |

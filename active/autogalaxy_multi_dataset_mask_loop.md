@@ -13,6 +13,9 @@ Witness: after masking, each entry of `dataset_list` equals its own dataset's da
 Unattended: ready
 Lane: any
 Filed: 2026-12-23
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298
 
 The same bug as PyAutoLabs/autolens_workspace#770: `dataset.apply_mask(mask=mask) for imaging, mask in zip(dataset_list, mask_list)` never uses `imaging`. On `main` on 2026-12-23, under `scripts/multi_dataset/`: `modeling.py`, and `modeling.py` in `features/dataset_offsets`, `features/one_by_one`, `features/pixelization`, `features/same_wavelength` and `features/wavelength_dependence`.
 

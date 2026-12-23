@@ -264,7 +264,17 @@
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
+## autogalaxy-multi-dataset-mask-loop
+- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298
+- prompt: active/autogalaxy_multi_dataset_mask_loop.md
+- status: workspace-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/autogalaxy-multi-dataset-mask-loop
+- repos:
+  - autogalaxy_workspace: feature/autogalaxy-multi-dataset-mask-loop
+
 ## notation-aperture-mass-labels
+- conflict-override: autogalaxy-multi-dataset-mask-loop may share autogalaxy_workspace on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296
 - issued: 2026-12-23
 - session: shift worker 2026-12-23-am (c1da9f9c-7692-428d-93c8-171c6c0da44e)
