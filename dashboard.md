@@ -48,7 +48,7 @@ _LIVE · 0 in progress_
 
 **Shift** (2026-12-23-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 1 running, 5 finished · tokens 448516 of 5000000 (cache-read 4297381) · review-at 2026-12-23T12:30Z (as of 2026-12-23T10:59:08Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
+Live: LIVE · 6 finished · tokens 584440 of 5000000 (cache-read 6378969) · review-at 2026-12-23T12:30Z (as of 2026-12-23T11:05:09Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
 
 _(nothing to review yet)_
 
@@ -2079,7 +2079,7 @@ Use the start-dev skill. active/maint_config_autogalaxy_workspace_config_notatio
 
 </details>
 
-<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/136">issue #136</a> — issued 2026-12-23 — workspace-dev</summary>
+<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/136">issue #136</a> — issued 2026-12-23 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/137">autofit_workspace_test#137</a></summary>
 
 ```
 Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
