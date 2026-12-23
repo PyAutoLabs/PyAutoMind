@@ -15,7 +15,7 @@ Issued: 2026-12-23
 
 Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
 
-`InversionJointGroupCoupled.reconstruction_covariance_matrix` raises `NotImplementedError` when the group holds JAX arrays. `source_colour.png` needs the reconstruction noise map, so any `AnalysisImagingJoint` search with a colour regularization and `use_jax=True` stops at its first visualization. On main since PyAutoArray#774.
+`InversionJointGroupCoupled.reconstruction_covariance_matrix` raises `NotImplementedError` when the group holds JAX arrays. `source_colour.png` needs the reconstruction noise map, so any `AnalysisImagingJoint` search with a colour regularization and `use_jax=True` stops at its first visualization. Introduced by PyAutoArray#774, and in release 2026.12.23.1.
 
 Found by the joint-inversion 8c JAX pilot, which stopped in `source_pix[1]` (PyAutoLabs/autolens_inference#93). That PR's JAX legs need this fix.
 
