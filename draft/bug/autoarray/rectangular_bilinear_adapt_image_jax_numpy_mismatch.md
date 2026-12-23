@@ -7,7 +7,9 @@ Repos:
 Difficulty: small
 Autonomy: supervised
 Priority: normal
-Status: draft
+Status: formalised
+Epic: joint-inversion
+Filed: 2026-12-23
 
 Found during joint-inversion phase 7b (2026-12-23). A fit using `RectangularBilinearAdaptImage` gives a different log
 evidence under JAX than under NumPy: 0.0009 for an ordinary single-dataset fit before 7b, and 0.0136 for a joint fit of
