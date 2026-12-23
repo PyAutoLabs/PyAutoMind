@@ -259,9 +259,10 @@
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/659
 - issued: 2026-12-23
 - session: attended chat 2026-12-23 (started by shift 2026-12-23-am)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoMind/pull/660
 - prompt: active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
-- next: Q72 answered option 1 (human in chat 2026-12-23: "Ship Q72"); patch applied on the branch, review, then PR for the human's merge
+- next: PR open, review CLEAN; human merges
 - worktree: ~/Code/PyAutoLabs-wt/trim-create-issue-skill
 - tier: judge — merge mode: human /prm
 - repos:
