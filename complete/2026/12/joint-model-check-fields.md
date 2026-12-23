@@ -1,7 +1,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/960
 - completed: 2026-12-22
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/962
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/962
 - summary: a joint lens fit accepts one `MassField` (e.g. an external shear) shared by every dataset; the model check wrongly compared the field's id and raised.
 - found by: phase 3 of joint-inversion; its smoke tests need this fix.
 

@@ -2,8 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/769
 - completed: 2026-12-22
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/770, https://github.com/PyAutoLabs/PyAutoLens/pull/965
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/770
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/965
 - summary:
   - Phase 1 of epic regularization-evidence-precision. The constant mode of `F+H` is now its own variable, so evidences stay right at large regularization coefficients (NumPy, JAX, positive-only solver, joint inversions).
   - With several mappers the difference between their levels is also its own variable, because two uniform sources give the same image.

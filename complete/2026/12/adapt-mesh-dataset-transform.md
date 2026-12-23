@@ -3,8 +3,6 @@
 - completed: 2026-12-22
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/959
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/959
 - summary: fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the fit's `dataset_model`; live fits apply `grid_linear_map` to the mesh.
 - trap: `copy.deepcopy` of a galaxy keeps its identity, so it does not exercise the lookup by path; tests need a second model instance.
 - not fixed: `AnalysisInterferometer` ignores `dataset_model` — `draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md`.

@@ -23,7 +23,6 @@ but harmless.
 Epic `joint-inversion`: phase 2b done; next is 2c (autolens_workspace_test).
 
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/957
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/957
 
 ## Original prompt
 

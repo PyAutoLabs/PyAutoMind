@@ -3,7 +3,6 @@
 - completed: 2026-12-22
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/768
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/768
 - summary: `Grid2D.padded_grid_from` keeps a grid's shift, rotation and linear map, so data simulated on a transformed grid contains the transform. It raises for coordinates which are not an affine transform of the uniform grid.
 - also fixed: the over-sampled PSF route (`OperateImage.convolved_padded_image_2d_from`, PyAutoGalaxy#901) had its own copy of the padding code with the same bug; non-square kernels padded over sample sizes on the wrong axes.
 - tests: noiseless simulate-and-fit with chi-squared zero for every transform, ordinary and over-sampled PSF, in PyAutoGalaxy and PyAutoLens `test_simulate_and_fit_imaging.py`. All fail on the old code except the offset-only and untransformed cases, which were never broken.

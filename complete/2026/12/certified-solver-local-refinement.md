@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/961
 - completed: 2026-12-22
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/966
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/966
 - summary: `CertifiedPointSolver` refines the cells it cannot prove before it raises the flag (`refine_levels=16`, on by default; 0 gives the previous solve). A flag clears only when every unresolved cell of the source is settled by the solver's own proofs; overflow and exhausted levels keep it, per source.
 - evidence: MACS J0416 published model 11 of 88 flagged families -> 0, finite log likelihood; every flagged default MACS solve of the RAL sweep (1,307), 549 Pandora and 722 Simple replayed with no mismatch. Study: `Science/development/cluster_solver_flags/results/SUMMARY.md`, port checks in its `results/port/`.
 - cost: rough (loaded laptop, paired runs): Pandora 7-family likelihood +4 % per call, MACS 8-family solve +10 % with 4 flagged, one flagged MACS family +40 %. MACS 8-family likelihood not timed.

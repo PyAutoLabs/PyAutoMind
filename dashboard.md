@@ -4096,28 +4096,16 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
-- [PyAutoArray#770](https://github.com/PyAutoLabs/PyAutoArray/pull/770) — `complete/2026/12/adapt-constant-mode.md`
-- [PyAutoArray#768](https://github.com/PyAutoLabs/PyAutoArray/pull/768) — `complete/2026/12/dataset-grid-transforms.md`
-- [PyAutoArray#765](https://github.com/PyAutoLabs/PyAutoArray/pull/765) — `complete/2026/12/point-json-regime.md`
 - ⏸ waiting: [Joint inversion phase 3: same_wavelength examples in autolens_workspace](active/joint_inversion_p3_same_wavelength.md)
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#901](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901) — `complete/2026/12/adapt-mesh-dataset-transform.md`
-- [PyAutoGalaxy#902](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/902) — `complete/2026/12/joint-fit-combined.md`
 - ⏸ waiting: [Joint inversion phase 3: same_wavelength examples in autolens_workspace](active/joint_inversion_p3_same_wavelength.md)
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 **PyAutoLens**
 
-- [PyAutoLens#965](https://github.com/PyAutoLabs/PyAutoLens/pull/965) — `complete/2026/12/adapt-constant-mode.md`
-- [PyAutoLens#959](https://github.com/PyAutoLabs/PyAutoLens/pull/959) — `complete/2026/12/adapt-mesh-dataset-transform.md`
-- [PyAutoLens#966](https://github.com/PyAutoLabs/PyAutoLens/pull/966) — `complete/2026/12/certified-solver-local-refinement.md`
-- [PyAutoLens#964](https://github.com/PyAutoLabs/PyAutoLens/pull/964) — `complete/2026/12/joint-fit-combined.md`
-- [PyAutoLens#957](https://github.com/PyAutoLabs/PyAutoLens/pull/957) — `complete/2026/12/joint-inversion-p2b-lens.md`
-- [PyAutoLens#962](https://github.com/PyAutoLabs/PyAutoLens/pull/962) — `complete/2026/12/joint-model-check-fields.md`
-- [PyAutoLens#955](https://github.com/PyAutoLabs/PyAutoLens/pull/955) — `complete/2026/12/point-json-regime.md`
 - ⏸ waiting: [Joint inversion phase 3: same_wavelength examples in autolens_workspace](active/joint_inversion_p3_same_wavelength.md)
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 

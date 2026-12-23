@@ -19,8 +19,6 @@ Merged 2026-12-22 on the human's instruction in chat.
 
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/765
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/955
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/765
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/955
 
 ## Original prompt
 

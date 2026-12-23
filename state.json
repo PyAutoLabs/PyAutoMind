@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 28 in flight",
-  "updated": "2026-12-23T00:32:49Z",
+  "updated": "2026-12-23T04:14:48Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -100,24 +100,6 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#770 \u2014 adapt-constant-mode",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/770",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#768 \u2014 dataset-grid-transforms",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/768",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#765 \u2014 point-json-regime",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/765",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
       "text": "waiting on PyAutoArray's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
@@ -127,6 +109,24 @@
       "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoLens's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
     }
   ]
 }
