@@ -241,7 +241,8 @@
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/977
 - prompt: active/joint_inversion_combined_adapt_image.md
 - epic: joint-inversion (phase 8d)
-- progress: library PRs open 2026-12-23 (merge PyAutoGalaxy#911 first); the witness script is being written in autolens_workspace_developer
+- progress: library PRs open and CI green 2026-12-23 (merge PyAutoGalaxy#911 first); witness pushed to autolens_workspace_developer claude/youthful-davinci-ow77ul, no PR yet; results in its joint_inversion/README.md: the combined mesh gains 1203 to 2379 in F160W log evidence on the red clump and shows no loss beyond redraw scatter on the 8b source; own regularization images beat combined ones
+- next: the human decides the default mesh from that table
 - tier: judge — merge mode: human /prm
 - coordination: cluster-stacked-deflections shares both repos on its own branch; the files do not overlap (human override, in chat 2026-12-23)
 - repos:
