@@ -252,3 +252,24 @@
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
+
+## notation-aperture-mass-labels
+- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296
+- issued: 2026-12-23
+- session: shift worker 2026-12-23-am (c1da9f9c-7692-428d-93c8-171c6c0da44e)
+- status: workspace-dev
+- prompt: active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md
+- worktree: ~/Code/PyAutoLabs-wt/notation-aperture-mass-labels
+- repos:
+  - autogalaxy_workspace: feature/notation-aperture-mass-labels
+
+## trim-create-issue-skill
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/659
+- issued: 2026-12-23
+- session: shift worker 2026-12-23-am (76364662-61e1-4e50-a359-56175a774c54)
+- status: awaiting-input
+- question: https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407
+- prompt: active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
+- note: no repo claim, branch or worktree. Tested patch (219 to 198 lines) is in the question comment; the worker commit hook refuses every PyAutoMind commit and the ledger refuses skills/, so a shift cannot ship it.
+- next: on option 1, a non-shift --auto session applies the patch on feature/trim-create-issue-skill, runs the review and opens the PR for /prm
+- tier: judge — merge mode: human /prm

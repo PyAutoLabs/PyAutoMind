@@ -26,6 +26,16 @@ the ruling on the prompt.
 
 ## Open
 
+### Q72. maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200 — Shift workers cannot commit PyAutoMind code, so the finished create_i…
+- task: active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
+- issue: https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407
+- kind: question
+- ask: Shift workers cannot commit PyAutoMind code, so the finished create_issue SKILL.md trim (219 to 198 lines) has no PR. How should it ship?
+- options: (a) Non-shift --auto session applies the posted patch, reviews it and opens a PR (recommended) · (b) Let workers commit to PyAutoMind feature branches (a separate Brain hook task), then rerun in a shift · (c) Drop it and accept the file over budget
+- shift: 2026-12-23-am
+- asked: 2026-12-23T10:57Z
+- worker: 76364662
+
 ## Deferred      <!-- entries add: - until: YYYY-MM-DD (absent: until the next sitting) -->
 
 ## Answered      <!-- entries add: - answered: <time> by <login> (chat|issue), - answer:, - answer-comment: <url> -->
