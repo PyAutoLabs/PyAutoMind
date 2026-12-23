@@ -288,7 +288,7 @@ disagree, this section wins.
 - **Multi-wavelength adapt image: the reference band.** Decided by the human:
   "develop around a reference band for now but have an issue somewhere for
   doing a combined image". The combined image is filed as
-  `joint_inversion_combined_adapt_image.md` (phase 8d).
+  `complete/2026/12/joint-inversion-p8d.md` (phase 8d).
 - **Accepted recommendations.** Colour regularizer: the scaled same-pixel
   difference, chain coupling in the user's band order, one shared coefficient.
   Summed-case `H`: from the band's reference dataset. Names: `JointInversion`,
@@ -383,7 +383,7 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
   `complete/2026/12/joint-inversion-p2b-lens.md` (phase 2b, merged 2026-12-22, PyAutoLens#957),
   `complete/2026/12/joint-inversion-p2c.md`,
   `…/autoarray/joint_inversion_rectangular_mesh_defining_grid.md` (7b),
-  `…/autoarray/joint_inversion_combined_adapt_image.md` (8d). Phase 0's
+  `complete/2026/12/joint-inversion-p8d.md` (8d). Phase 0's
   witness is met. NEXT: `/start_dev` phase 1.
 - 2026-12-11 — PHASE 0 CLOSED on the human's command in chat: PyAutoArray#733
   closed, record `complete/2026/12/joint-inversion-p0-design.md`. The epic
@@ -466,5 +466,6 @@ Phases 0 to 4 are a self-contained first deliverable with no new science.
 - **Phases 8a and 8b MERGED 2026-12-23**: PyAutoGalaxy#906, PyAutoLens#971, autolens_visualization#28, autolens_profiling#575. PyAutoArray#778 and autolens_inference#94 (8c) remain: #778 also loosens one phase 5 test tolerance which failed on some CI processors, and #94 merges after it.
 - **Phase 7b MERGED 2026-12-23** (https://github.com/PyAutoLabs/PyAutoArray/pull/780, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/909, https://github.com/PyAutoLabs/PyAutoLens/pull/975): the reference dataset builds a rectangular mesh once and every dataset maps onto it. `shared_preloads` fits with rectangular meshes change (release note needed). JAX/NumPy mismatch of `RectangularBilinearAdaptImage` filed as `draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md`.
 - **Phases 3 and 8c and the JAX fix MERGED 2026-12-23**: autolens_workspace#767, autolens_inference#94, PyAutoArray#778. Next: a library release holding #778, then autolens_workspace#769 (phase 7) and, with the human's RAL go, the 4b, 4c, 8b and 8c runs of record. After those: 8d, 9.
-- **Phase 8d STARTED 2026-12-23**: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910, https://github.com/PyAutoLabs/PyAutoLens/issues/976 (prompt `active/joint_inversion_combined_adapt_image.md`). Pilot: the combined mesh gains 290 to 2134 in F160W log evidence for a red clump the reference band barely sees.
+- **Phase 8d STARTED 2026-12-23**: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910, https://github.com/PyAutoLabs/PyAutoLens/issues/976 (record `complete/2026/12/joint-inversion-p8d.md`). Pilot: the combined mesh gains 290 to 2134 in F160W log evidence for a red clump the reference band barely sees.
 - **Phase 8d PRs OPEN 2026-12-23**: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911, https://github.com/PyAutoLabs/PyAutoLens/pull/977, https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155 (merge in this order). Over 8 noise seeds the combined mesh gains 1203 to 2379 in F160W log evidence on a red clump, and on the 8b source shows no change beyond the scatter of redrawing the mesh. **Decision (human)**: the guidance recommends `combine_bands=True` with each band's own regularization image; the library default stays the reference band until a full pipeline fit has tested it. Follow-ups: (1) `slam/joint.py` uses `adapt_images_list_from(combine_bands=True)`, after autolens_workspace#769 merges and a release holds 8d; (2) a full pipeline fit on the combined mesh, including residual lens light in the other bands, then revisit the library default.
+- **Phase 8d MERGED 2026-12-23**: PyAutoGalaxy#911, PyAutoLens#977, autolens_workspace_developer#155 (record `complete/2026/12/joint-inversion-p8d.md`). Follow-up (1) is filed as `draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md`; follow-up (2), the full pipeline fit, has no prompt yet.

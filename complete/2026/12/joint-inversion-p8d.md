@@ -1,3 +1,23 @@
+## joint-inversion-p8d
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910
+- issues: https://github.com/PyAutoLabs/PyAutoLens/issues/976
+- completed: 2026-12-23
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/977
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/977
+- epic: joint-inversion (phase 8d)
+- summary: `ResultImagingJoint.adapt_images_list_from(image_mesh, combine_bands=True)` adapts the shared mesh of the next joint fit to the source in every band. `FitImagingJoint.fit_on_dataset_from(index, dataset_index)` evaluates one dataset's galaxies on another's grid without resampling. PyAutoArray needed no change.
+- witness: 8 noise seeds at the true lens, F814W and F160W, `AdaptSplit` optimized per fit (`autolens_workspace_developer/joint_inversion/README.md`). Red clump: the combined mesh gains 1203 to 2379 in F160W log evidence. 8b source: no change beyond the scatter of redrawing the mesh. A combined regularization image lowers the red clump's F160W evidence by 107 to 196.
+- decision: human, 2026-12-23: the guidance recommends `combine_bands=True` with each band's own regularization image; the library default stays the reference band until a full pipeline fit has tested the combined mesh.
+- not shipped here: the `slam/joint.py` guidance, re-filed as `draft/feature/autolens_workspace/joint_inversion_combined_mesh_guidance.md`.
+- not run: independent review and workspace smoke tests. The witness PR was merged without CI (its repository has no workflows; approved by the human).
+- trap: datasets do not build the sparse operator by themselves in a worker process. Call `apply_sparse_operator_cpu()`, or every fit is about 15 times slower.
+- trap: for a small `signal_scale`, `AdaptSplit` depends mainly on `outer_coefficient * signal_scale`. Optimizing the parameters themselves stalls on that ridge, up to 29 below the best log evidence.
+
+## Original prompt
+
 # Joint inversion: a combined adapt image for the multi-wavelength mesh
 
 Type: feature
