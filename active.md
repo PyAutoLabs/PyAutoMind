@@ -257,7 +257,8 @@
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296
 - issued: 2026-12-23
 - session: shift worker 2026-12-23-am (c1da9f9c-7692-428d-93c8-171c6c0da44e)
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/297
 - prompt: active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md
 - worktree: ~/Code/PyAutoLabs-wt/notation-aperture-mass-labels
 - repos:
