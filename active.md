@@ -190,6 +190,17 @@
 - next: (a) retire; (b, recommended) workspace PR dropping BUILD_SCRIPT_TIMEOUT 3600 from the imaging/start_here release-profile override; (c) b plus explicit batch_size in start_here.py
 - tier: glance — merge mode: human /prm
 
+## pulse-experiment-cards
+- issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/121
+- issued: 2026-12-23
+- session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
+- status: library-dev
+- prompt: active/pulse_experiment_cards.md
+- worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
+- tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
+- repos:
+  - PyAutoPulse: feature/pulse-experiment-cards
+
 ## lens-gradient-continuity
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/579
 - issued: 2026-12-23

@@ -8,11 +8,13 @@ Autonomy: supervised
 Consequence: judge
 Unattended: never
 Difficulty: medium
+Issue: https://github.com/PyAutoLabs/PyAutoPulse/issues/121
+Issued: 2026-12-23
 Epic: adaptation-pulse-insight
 Phase: 9
 Witness: one property and one gradient experiment run on the laptop and reach the Pulse page through receipts
 
-Phase 9 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 9 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 Pulse has never run an Adaptation step, and its one complete card needs RAL.
 
