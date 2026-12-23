@@ -253,7 +253,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/944
 - issued: 2026-12-23
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/945
 - prompt: active/remodelling_architectural_judgement.md
 - epic: remodelling (phase 3)
 - tier: judge — merge mode: human /prm

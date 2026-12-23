@@ -48,7 +48,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 an
 
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
-3. [Rank changes by demonstrated maintenance benefit](../../../active/remodelling_architectural_judgement.md) — plan approved on 2026-12-23, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion.
+3. [Rank changes by demonstrated maintenance benefit](../../../active/remodelling_architectural_judgement.md) — plan approved on 2026-12-23, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) awaiting human merge.
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
@@ -86,3 +86,9 @@ The rule is narrow and recurring benefit is unproven. Recommend a second indepen
 ## Phase 2 evidence, 2026-12-23
 
 The [discovery replay](https://github.com/PyAutoLabs/PyAutoBrain/blob/7e1b899f4cef72dd4ef2a192a397a094b1331cef/docs/concepts/remodelling.md) inspected 93 Python file revisions in 37 commits. It surfaced the two Sibson corrections among 19 pairs. Eleven pairs included tests. Broad line-ending churn yielded zero leads. Both reports reproduced byte for byte. The full serial suite passed with 6,096 passes and 3 skips. The human approved starting phase 3 only on 2026-12-23, with a test-file filter and a second historical case chosen by the human from two or three candidates.
+
+## Phase 3 evidence, 2026-12-23
+
+Test-file pairs no longer become leads. The Sibson replay gives 8 leads and excludes 11 pairs. For the second case, chosen by the human, a blind reviewer saw PyAutoFit history ending at a7f2aa98, before Emcee and Zeus shared their chain conversion. From 84 leads it proposed that pair first, held an NSS change that would alter behaviour, and preserved seven pairs. PyAutoFit aeadaae4 later confirmed the suspected NSS assertion failure. The rules were committed before the replay and corrected afterwards, as recorded in the docs on PR #945.
+
+One case picked for a known cost does not show how often the method succeeds. Open question for the human: counting commits before confidence and impact can favour a minor change. Fixes that reach only one copy are still not reported. Phase 4 remains held.
