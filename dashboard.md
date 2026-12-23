@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 23 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 347 |
+| [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -2045,7 +2045,7 @@ Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_rectangular_mesh_defining_grid.md">Joint inversion: rectangular meshes built from a mesh-defining grid</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/779">issue #779</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_inversion_rectangular_mesh_defining_grid.md">Joint inversion: rectangular meshes built from a mesh-defining grid</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/779">issue #779</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/780">PyAutoArray#780</a>, <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/909">PyAutoGalaxy#909</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/975">PyAutoLens#975</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_rectangular_mesh_defining_grid.md
@@ -2192,7 +2192,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 262 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 263 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2672,7 +2672,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 49</summary>
+<summary><b>bug</b> — 50</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2798,6 +2798,14 @@ Use the start-dev skill. draft/bug/autolens_workspace/cluster_likelihood_scripts
 
 ```
 Use the start-dev skill. draft/bug/autofit/visualization_warmup_swallowed_exception.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md">RectangularBilinearAdaptImage: JAX and NumPy give different log evidences</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
 ```
 
 </details>
@@ -3944,7 +3952,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-141 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+142 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3989,7 +3997,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 101 more_
+- _… and 102 more_
 
 </details>
 

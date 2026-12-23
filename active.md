@@ -36,7 +36,8 @@
 - issues: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/908, https://github.com/PyAutoLabs/PyAutoLens/issues/974
 - prompt: active/joint_inversion_rectangular_mesh_defining_grid.md
 - epic: joint-inversion (phase 7b)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/780, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/909, https://github.com/PyAutoLabs/PyAutoLens/pull/975
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p7b
 - repos:
