@@ -258,10 +258,12 @@
 ## trim-create-issue-skill
 - issue: https://github.com/PyAutoLabs/PyAutoMind/issues/659
 - issued: 2026-12-23
-- session: shift worker 2026-12-23-am (76364662-61e1-4e50-a359-56175a774c54)
-- status: awaiting-input
-- question: https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407
+- session: attended chat 2026-12-23 (started by shift 2026-12-23-am)
+- status: library-dev
 - prompt: active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
-- note: no repo claim, branch or worktree. Tested patch (219 to 198 lines) is in the question comment; the worker commit hook refuses every PyAutoMind commit and the ledger refuses skills/, so a shift cannot ship it.
-- next: on option 1, a non-shift --auto session applies the patch on feature/trim-create-issue-skill, runs the review and opens the PR for /prm
+- next: Q72 answered option 1 (human in chat 2026-12-23: "Ship Q72"); patch applied on the branch, review, then PR for the human's merge
+- worktree: ~/Code/PyAutoLabs-wt/trim-create-issue-skill
 - tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoMind: feature/trim-create-issue-skill
+

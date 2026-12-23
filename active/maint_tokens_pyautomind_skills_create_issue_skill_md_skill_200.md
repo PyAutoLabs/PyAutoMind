@@ -51,3 +51,6 @@ Never: release, rehearse, dispatch a release or build workflow, force, or add a 
 
 <!-- maint-key: tokens:PyAutoMind:skills/create_issue/SKILL.md:skill-200 -->
 <!-- filed 2026-12-23 by the maintenance writer (PyAutoBrain#733) -->
+
+## Answers from the human
+- Q72 (2026-12-23, shift 2026-12-23-am question on PyAutoMind#659): Option 1: a non-shift session applies the posted patch, reviews it and opens a PR. https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7992718687
