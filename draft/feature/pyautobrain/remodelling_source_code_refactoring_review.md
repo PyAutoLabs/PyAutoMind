@@ -103,3 +103,11 @@ A fresh reviewer read PyAutoGalaxy as it is now: 255 commits, 65 leads, no gaps,
 - **By-product.** A suspected bug, read and not run: `nfw_virial_mass_conc.kappa_s_and_scale_radius` chooses NumPy or JAX from mass and concentration only, so a traced redshift would reach NumPy. `xp_from` says to pass every parameter. Not filed.
 
 **Assessment:** the costs are distinct from existing maintenance, but the case for a dedicated process is thin: two libraries reviewed, one of them a case chosen for its known cost, and one proposal here with real benefit. This supports an opt-in process that runs rarely. It does not support scheduling one. The human's ruling on this evidence is still open.
+
+## Phases 5 and 6, built and not yet published, 2026-12-23
+
+Both are stacked on PR #947 and wait for it to merge, because each child gets its own issue and PR in order. They exist only in the building session and a bundle file given to the human.
+
+- **Phase 5** registers Remodelling (architecture orchestrator) with a read-only `review` executor that the registry never lets merge.
+- **Phase 6** lets a brief opt in by naming reviews. One runs at a time, in room no task wants, within 45 minutes and 500,000 tokens. The process becomes `live`, so naming the block is the only switch.
+- **For Gate C:** a review waits while any task claims its library, and unused share moves to busy processes. On 2026-12-23 PyAutoGalaxy and PyAutoLens were both claimed. Busy shifts may therefore run few reviews. No real shift has run one yet.
