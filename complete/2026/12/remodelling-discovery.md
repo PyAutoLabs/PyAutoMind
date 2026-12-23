@@ -1,3 +1,10 @@
+# Remodelling discovery — phase 2
+
+Merged PyAutoBrain#941 at b114fe4 on 2026-12-23. Closes PyAutoBrain#936.
+A read-only scan of a bounded local Git range reports repeated joint edits as leads, with skipped files and inspection limits. The documented replays gave 19 leads for the Sibson range and none for the line-ending change. All four checks passed. 11 of the 19 leads involve test files and no refactor has been justified yet. The human approved phase 3 on 2026-12-23, including a test-file filter and a second historical case.
+
+## Original prompt
+
 # Remodelling — Find recurring maintenance costs independently
 
 Type: feature

@@ -214,19 +214,6 @@
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
 
-## remodelling-discovery
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/936
-- issued: 2026-12-22
-- session: Codex (WSL), ID unavailable
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/941
-- prompt: active/remodelling_discovery.md
-- worktree: ~/Code/PyAutoLabs-wt/remodelling-discovery
-- tier: supervised, human /prm
-- coordination: heart-recovery-in-auto (human approved phase 2 only, separate files); heart-incident-dashboard (human approved in chat 2026-12-22, separate files)
-- repos:
-  - PyAutoBrain: feature/remodelling-discovery
-
 ## cluster-stacked-deflections
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
 - issued: 2026-12-23
