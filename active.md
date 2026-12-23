@@ -211,7 +211,8 @@
 - session: Claude desktop (WSL), 8f9109a1-de74-49d0-99e1-8760b269101b
 - status: library-dev
 - library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/122
-- next: PyAutoPulse#122 merged 2026-12-23 (65f6adae5); the autolens_profiling half is being built, and its PR closes PyAutoPulse#121
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/582
+- next: PyAutoPulse#122 merged 2026-12-23 (65f6adae5); the human merges autolens_profiling#582 next; PyAutoPulse#121 stays open until one property and one gradient experiment have run
 - prompt: active/pulse_experiment_cards.md
 - worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
