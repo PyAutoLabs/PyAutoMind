@@ -1957,7 +1957,7 @@ Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.m
 
 </details>
 
-<details><summary>📋 <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/578">issue #578</a> — issued 2026-12-23 — workspace-dev</summary>
+<details><summary>📋 <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/578">issue #578</a> — issued 2026-12-23 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/580">autolens_profiling#580</a></summary>
 
 ```
 Use the start-dev skill. active/committed_hst_dataset_has_no_row_order_card.md
