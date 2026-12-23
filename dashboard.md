@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 23 |
+| [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 348 |
+| [Backlog](#backlog) | 349 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -2007,14 +2007,6 @@ Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.m
 
 </details>
 
-<details><summary>📋 <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its committed dataset</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/578">issue #578</a> — issued 2026-12-23 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/580">autolens_profiling#580</a></summary>
-
-```
-Use the start-dev skill. active/committed_hst_dataset_has_no_row_order_card.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2234,7 +2226,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 263 · local-dev 41 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 41 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3380,7 +3372,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>maintenance</b> — 22</summary>
+<summary><b>maintenance</b> — 23</summary>
 
 <details><summary>📋 <a href="draft/maintenance/autocti/cti_upkeep_epic.md">CTI upkeep parity — bring PyAutoCTI and its satellites to the same…</a> — autocti · too-large · human-required · high</summary>
 
@@ -3410,6 +3402,14 @@ Use the start-dev skill. draft/maintenance/autocti/speed_up_autocti_smoke_and_re
 
 ```
 Use the start-dev skill. draft/maintenance/autolens/fit_caching_test_speed_remainder.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> — autolens_profiling · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md
 ```
 
 </details>
@@ -3880,7 +3880,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-23 | issued | <a href="active/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 | 2026-12-23 | issued | <a href="active/lens_gradient_continuity.md">Measure gradient smoothness at more than one point</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
@@ -3978,7 +3978,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-139 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -4023,7 +4023,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
 - `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 99 more_
+- _… and 100 more_
 
 </details>
 

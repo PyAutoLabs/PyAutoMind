@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/578
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/580
+- summary: `config/general.yaml` reads FITS rows as stored, so the committed `hst` and `source_complex` imaging datasets load with the current library. A test loads both.
+- checked: the numba Delaunay and rectangular cells reproduce their saved October rows on the October libraries, and neither changes across the orientation switch (PyAutoArray#746).
+- follow-up: draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md
+
+## Original prompt
+
 # autolens_profiling: every hst imaging cell fails to load its committed dataset
 
 Type: bug

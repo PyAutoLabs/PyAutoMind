@@ -201,21 +201,8 @@
 - repos:
   - autolens_profiling: feature/lens-gradient-continuity
 
-## hst-dataset-orientation
-- conflict-override: lens-gradient-continuity may share autolens_profiling on its own branch (human, in chat 2026-12-23)
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/578
-- prompt: active/committed_hst_dataset_has_no_row_order_card.md
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/580
-- finding: the saved hst pixelized evidences predate two library changes (+9.21 in November, +49.81 rectangular on 2026-12-20); see the PR
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/hst-dataset-orientation
-- repos:
-  - autolens_profiling: feature/hst-dataset-orientation
-
 ## positions-source-jacobian-default-rerun-note
 - conflict-override: lens-gradient-continuity may share autolens_profiling on its own branch (human, in chat 2026-12-23)
-- conflict-override: hst-dataset-orientation may share autolens_profiling on its own branch (human, in chat 2026-12-23)
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
