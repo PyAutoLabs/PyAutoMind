@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/572
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/575
+- summary: the `multi_dataset/delaunay_joint_colour/hst_f160w` profiling cell: JAX and numba runtime and breakdown scripts, simulator and catalogue registration.
+- scope: code and laptop pilots only. NOT done: rows of record, the GPU and JAX sparse routes, a complete numba runtime row. They need the human's RAL go.
+- finding (busy laptop, numba, 2,680 parameters): the coupled joint solve takes 35.9 s against 4.3 s independent; 32.6 s of it is the positive-only reconstruction. The solver is the target of a later speed-up, not the factorization.
+
+## Original prompt
+
 # Joint inversion phase 8b: profile the multi-wavelength likelihood
 
 Type: feature

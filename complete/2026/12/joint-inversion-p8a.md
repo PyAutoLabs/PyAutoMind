@@ -1,3 +1,11 @@
+- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/28
+- summary: the multi-wavelength joint figures (two F814W and two F160W exposures, red-centred source in a bluer disk). Eyes review passed by the human 2026-12-22.
+- the figures were rendered with the library branches of PyAutoGalaxy#906 and PyAutoLens#971. A re-render with release 2026.12.23.1, which lacks them, would bring the old faults back.
+
+## Original prompt
+
 # Joint inversion phase 8a: multi-wavelength figures and their Eyes review
 
 Type: feature

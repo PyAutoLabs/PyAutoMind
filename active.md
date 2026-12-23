@@ -29,19 +29,6 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
-## joint-figures-per-band
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/970
-- prompt: active/joint_figures_one_source_and_stack_per_band.md
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/971
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/joint-figures-per-band
-- repos:
-  - PyAutoGalaxy: feature/joint-figures-per-band
-  - PyAutoLens: feature/joint-figures-per-band
-
 ## joint-colour-covariance-jax
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
 - prompt: active/joint_colour_covariance_fails_after_jax_fit.md
@@ -72,27 +59,6 @@
 - tier: supervised; the human approved publishing, including the merge once reviewed and green, in chat
 - repos:
   - autolens_profiling: feature/publish-first-properties
-
-## joint-inversion-p8b
-- conflict-override: publish-first-properties may share autolens_profiling on its own branch (human, in chat 2026-12-23)
-- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/572
-- prompt: active/joint_inversion_p8b_colour_profiling.md
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/575
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8b
-- repos:
-  - autolens_profiling: feature/joint-inversion-p8b
-
-## joint-inversion-p8a
-- issue: https://github.com/PyAutoLabs/autolens_visualization/issues/27
-- prompt: active/joint_inversion_p8a_colour_figures.md
-- status: workspace-shipped, Eyes review PASSED by the human 2026-12-22; awaiting-merge, after joint-figures-per-band
-- workspace-pr: https://github.com/PyAutoLabs/autolens_visualization/pull/28
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8a
-- repos:
-  - autolens_visualization: feature/joint-inversion-p8a
 
 ## joint-inversion-p7
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768

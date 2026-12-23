@@ -1,3 +1,11 @@
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/905
+- completed: 2026-12-23
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906, https://github.com/PyAutoLabs/PyAutoLens/pull/971
+- summary: joint-fit figures for bands with different pixel sizes. `fit_stack.png` no longer has holes, and `fit_combined.png` has one source panel per band instead of the reference band's only.
+- not in release 2026.12.23.1.
+
+## Original prompt
+
 # Joint figures: one source and one stack grid per band
 
 Type: bug
