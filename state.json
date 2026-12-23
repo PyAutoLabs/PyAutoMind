@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 22 in flight",
-  "updated": "2026-12-23T14:29:59Z",
+  "updated": "2026-12-23T14:36:58Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,6 +76,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Remodelling \u2014 Rank changes by demonstrated maintenance benefit \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/945",
+      "prompt": "Use the start-dev skill. active/remodelling_architectural_judgement.md"
+    },
+    {
+      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [over budget] 2 unit tests in `test_autolens/point/solver/certified/test_refusal.py` (PyAu (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md",
       "prompt": "`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/point-gradient-mode-test-speed.md `## Original prompt` matches this draft's body (0.81): \"Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_m\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-23 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md \u2014 2026-12-23 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -121,12 +127,6 @@
       "text": "waiting on PyAutoLens's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
-      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
     }
   ]
 }

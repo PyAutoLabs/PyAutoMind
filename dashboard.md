@@ -2104,7 +2104,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/remodelling_architectural_judgement.md">Remodelling — Rank changes by demonstrated maintenance benefit</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/944">issue #944</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/remodelling_architectural_judgement.md">Remodelling — Rank changes by demonstrated maintenance benefit</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/944">issue #944</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/945">PyAutoBrain#945</a></summary>
 
 ```
 Use the start-dev skill. active/remodelling_architectural_judgement.md
