@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2879 records across 12 buckets.
+2881 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -300,6 +300,7 @@ markers; everything below GENERATED is rebuilt.
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
+- [lens-likelihood-properties](2026/12/lens-likelihood-properties.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
@@ -400,6 +401,7 @@ markers; everything below GENERATED is rebuilt.
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-gradient-section](2026/12/pulse-gradient-section.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
+- [pulse-likelihood-properties](2026/12/pulse-likelihood-properties.md)
 - [pulse-probe-contract](2026/12/pulse-probe-contract.md)
 - [pyautoreduce-final-scale-source-is-recorded-only](2026/12/pyautoreduce-final-scale-source-is-recorded-only.md)
 - [pyautoreduce-release-train](2026/12/pyautoreduce-release-train.md) — data-reduction phase 9a

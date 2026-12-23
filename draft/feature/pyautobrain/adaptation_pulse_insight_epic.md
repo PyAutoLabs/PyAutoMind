@@ -23,9 +23,9 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 2. [Give every likelihood a stable evidence row](../../../complete/2026/12/pulse-probe-contract.md)
 3. [Show gradients on Pulse from the existing records](../../../complete/2026/12/pulse-gradient-section.md)
 4. [Cards for small local experiments](../../../complete/2026/12/adaptation-local-cards.md)
-5. [Measure likelihood properties](../../../active/lens_properties.md)
+5. [Measure likelihood properties](../../../complete/2026/12/lens-likelihood-properties.md)
 6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
-7. [Show likelihood properties on Pulse](../../../active/pulse_likelihood_sections.md)
+7. [Show likelihood properties on Pulse](../../../complete/2026/12/pulse-likelihood-properties.md)
 8. [Run bounded inference experiments](../../../complete/2026/12/insight-local-experiments.md)
 9. [Schedule runtime, property and gradient experiments](../pyautopulse/pulse_experiment_cards.md)
 10. [Run Pulse and Insight independently](adaptation_tracks.md)
@@ -59,6 +59,11 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - "skip gaussian-only checks for Stable, as you suggest": a prior-limits check that cannot apply is left out of "Stable?".
   - 'change it to "Not yet" when it isn't smooth': the gradient advice, when the smoothness check has failed.
   - "prm phases 5 and 7 when green", then "publish the first two results once everything is merged".
+- 2026-12-23: phases 5 and 7 merged (autolens_profiling#574, PyAutoPulse#119) and closed out. **Pick up here: publish the first two results.** The human has approved it, including merging the small PR once it is reviewed and green.
+  1. On autolens_profiling `main`, run `scripts/weak/isothermal/likelihood_runtime.py --properties` and `scripts/point_source_source/source_plane/likelihood_runtime_solved.py --properties` (about a minute each on the laptop). Do not reuse the older pilot files: the validator refuses them.
+  2. Expect weak lensing to pass repeatability, smoothness and mock data; the point source to fail smoothness (rough in 2 of 3 directions) with mock data unclear. If either differs, show the human first.
+  3. Commit each `properties.json` beside that cell's `runtime.json` (see `results/README.md`), regenerate the catalogue and dashboard, and open the PR.
+  4. After the merge, refresh Pulse and check both rows. The point source must read "Rough" and "Not yet".
 
 ## Plan (2026-12-22)
 

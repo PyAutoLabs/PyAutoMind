@@ -1,5 +1,25 @@
 # Measure likelihood properties
 
+Merged [autolens_profiling #574](https://github.com/PyAutoLabs/autolens_profiling/pull/574) at f413df1c3 on 2026-12-23, closing [autolens_profiling #570](https://github.com/PyAutoLabs/autolens_profiling/issues/570). Phase 5 of the adaptation-pulse-insight epic.
+
+`--properties` on a runtime script runs six checks of its likelihood and writes a `properties.json` for Pulse. It covers weak lensing (isothermal) and the source-plane point source. Run with `--auto`; the independent review took five rounds and ended CLEAN. The first GitHub run was red because three tests expected a simulated dataset on disk; they now simulate it.
+
+Found: the source-plane point source has sharp dips where an image crosses the critical curve, about 0.003 from the test point. Its gradient check passes only because it looks at one point.
+
+Human rulings, 2026-12-22: the five limits and their scopes ("agree the limits the reviewer agrees with"), kept in `TOLERANCES` in `property_witness.py`.
+
+Left open:
+- The fixed constants of the finer sampling have no human ruling.
+- `repeat_abs_v1` needs one pixelised cell checked before it is agreed there. `mock_bias_se_v1` needs more mocks before it suits a point source.
+- `local_shape` is always `inconclusive`. A separate "reported only" status would stop it adding to Pulse's unclear count. It needs a contract change, Pulse first.
+- A plateau whose edge is close to the test point can still pass as smooth (31 of 1,800 random cases). The fix is to require both inner neighbours to differ from the middle.
+- The validator accepts a new record that marks a limit "not agreed", and does not check the ruling text.
+- Not tried on a real numba or Delaunay likelihood.
+
+## Original prompt
+
+# Measure likelihood properties
+
 Type: feature
 Target: autolens_profiling
 Repos:
