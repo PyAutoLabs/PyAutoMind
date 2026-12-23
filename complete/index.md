@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2881 records across 12 buckets.
+2882 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -153,6 +153,7 @@ markers; everything below GENERATED is rebuilt.
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
 - [campaign-zip-complete-pattern](2026/12/campaign-zip-complete-pattern.md)
 - [certified-point-solver](2026/12/certified-point-solver.md)
+- [certified-solve-speed](2026/12/certified-solve-speed.md) — Timing study, no library change and no PR. With `refine_levels=16` the certified image-plane cluster likelihoo…
 - [certified-solver-lattice-small-datasets](2026/12/certified-solver-lattice-small-datasets.md)
 - [certified-solver-local-refinement](2026/12/certified-solver-local-refinement.md) — `CertifiedPointSolver` refines the cells it cannot prove before it raises the flag (`refine_levels=16`, on by …
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)

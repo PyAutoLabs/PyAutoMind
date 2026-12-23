@@ -283,15 +283,6 @@
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
 
-## certified-solve-speed
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/969
-- issued: 2026-12-22
-- session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
-- status: research (timing runs in Science/development/cluster_solver_flags, RAL only; no claim/worktree)
-- prompt: active/cluster_usability_certified_solve_speed.md
-- next: timings done and judged 2026-12-23 (A100: Pandora 2.6 ms, MACS 8 12.6 ms, MACS 88 116 ms per model); awaiting the human's decision on step 3 (recommended: not needed). Compile fix filed: draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md
-- tier: judge — merge mode: human /prm
-
 ## remodelling-discovery
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/936
 - issued: 2026-12-22
