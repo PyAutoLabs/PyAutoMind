@@ -2056,7 +2056,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_combined_adapt_image.md">Joint inversion: a combined adapt image for the multi-wavelength mesh</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910">issue #910</a> — issued 2026-12-23 — library-shipped, workspace-pending — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911">PyAutoGalaxy#911</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/977">PyAutoLens#977</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
+<details><summary>📋 <a href="active/joint_inversion_combined_adapt_image.md">Joint inversion: a combined adapt image for the multi-wavelength mesh</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910">issue #910</a> — issued 2026-12-23 — PR open, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911">PyAutoGalaxy#911</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/977">PyAutoLens#977</a>, <a href="https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155">autolens_workspace_developer#155</a> — ⏳ pending release: PyAutoGalaxy — ⏳ pending release: PyAutoLens</summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_combined_adapt_image.md

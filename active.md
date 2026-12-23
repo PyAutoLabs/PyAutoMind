@@ -234,15 +234,17 @@
 - issues: https://github.com/PyAutoLabs/PyAutoLens/issues/976
 - issued: 2026-12-23
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8PXUNALSzQU4s6LdWh
-- status: library-shipped, workspace-pending
+- status: PR open, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/977
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155
 - pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
 - pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/977
 - prompt: active/joint_inversion_combined_adapt_image.md
 - epic: joint-inversion (phase 8d)
-- progress: library PRs open and CI green 2026-12-23 (merge PyAutoGalaxy#911 first); witness pushed to autolens_workspace_developer claude/youthful-davinci-ow77ul, no PR yet; results in its joint_inversion/README.md: the combined mesh gains 1203 to 2379 in F160W log evidence on the red clump and shows no loss beyond redraw scatter on the 8b source; own regularization images beat combined ones
-- next: the human decides the default mesh from that table
+- progress: library PRs open and CI green 2026-12-23 (merge PyAutoGalaxy#911 first); witness pushed to autolens_workspace_developer claude/youthful-davinci-ow77ul; results in its joint_inversion/README.md: the combined mesh gains 1203 to 2379 in F160W log evidence on the red clump and shows no loss beyond redraw scatter on the 8b source; own regularization images beat combined ones
+- decision: human, in chat 2026-12-23: the guidance recommends `combine_bands=True` with each band's own regularization image; the library default stays the reference band until a full pipeline fit has tested the combined mesh
+- next: human /prm, in the order PyAutoGalaxy#911, PyAutoLens#977, autolens_workspace_developer#155; the follow-ups are in the epic log
 - tier: judge — merge mode: human /prm
 - coordination: cluster-stacked-deflections shares both repos on its own branch; the files do not overlap (human override, in chat 2026-12-23)
 - repos:
