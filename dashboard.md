@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 24 |
+| [In flight](#in-flight) | 25 |
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 349 |
 | [Recent](#recent) | 50 |
@@ -253,20 +253,12 @@ Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_su
 </details>
 
 <details>
-<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 9</summary>
+<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 8</summary>
 
 <details><summary>📋 <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in PyAutoArray/pyproject.toml excludes the newe</a> — autoarray · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autofit_workspace_test/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — autofit_workspace_test · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autofit_workspace_test/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
 ```
 
 </details>
@@ -2087,6 +2079,14 @@ Use the start-dev skill. active/maint_config_autogalaxy_workspace_config_notatio
 
 </details>
 
+<details><summary>📋 <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py</a> — <a href="https://github.com/PyAutoLabs/autofit_workspace_test/issues/136">issue #136</a> — issued 2026-12-23 — workspace-dev</summary>
+
+```
+Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — awaiting-input</summary>
 
 ```
@@ -2226,7 +2226,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 264 · local-dev 39 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3888,7 +3888,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-23 | issued | <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the…</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/autofit_workspace_test/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
+| 2026-12-23 | issued | <a href="active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
 | 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 
 <details><summary>… 10 more (40 left)</summary>
