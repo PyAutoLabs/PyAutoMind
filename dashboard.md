@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 21 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 346 |
+| [Backlog](#backlog) | 347 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1806,7 +1806,7 @@ Use the start-dev skill. draft/feature/autofit_profiling/fit_likelihood_probes.m
 </details>
 
 <details>
-<summary><b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — 8 queued prompt(s), in order</summary>
+<summary><b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — 9 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Remodelling — continuous architectural improvement across PyAutoLabs</b> — ledger: <code>draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md</code> — Phases 1 to 3 merged. Gate A passed. Phase 4 held.</summary>
 
@@ -1876,6 +1876,14 @@ Use the start-dev skill. draft/feature/pyautobrain/remodelling_effectiveness.md
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/remodelling_cross_repo_coverage.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/remodelling_ranking_order.md">Remodelling — Rank corrections and judgement before coordinated edits</a> — pyautobrain · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/remodelling_ranking_order.md
 ```
 
 </details>
@@ -2187,7 +2195,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 261 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 262 · local-dev 38 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
