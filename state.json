@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-23T13:56:20Z",
+  "headline": "RED \u2014 22 picks \u00b7 22 in flight",
+  "updated": "2026-12-23T14:07:31Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -55,12 +55,6 @@
       "text": "Joint inversion phase 7: wavelength_dependence examples and SLaM \u2014 workspace-shipped, awaiting-merge (after the next library release, which must hold PyAutoArray#778; 2026.12.23.1 does not)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/769",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance shifts skip PyAutoMind code tasks; Recovery line reads in words \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/943",
-      "prompt": "Use the start-dev skill. active/maintenance_shifts_skip_mind_code_tasks.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
       "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
+      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
     }
   ]
 }
