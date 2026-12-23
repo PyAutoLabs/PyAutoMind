@@ -11,7 +11,7 @@
 | [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 22 |
+| [In flight](#in-flight) | 24 |
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 349 |
 | [Recent](#recent) | 50 |
@@ -42,13 +42,13 @@ _LIVE · 0 in progress_
 13. [imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU](draft/bug/autolens_workspace/start_here_multistart_compile_time.md)
 14. [Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab](draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md)
 
-**Questions** (0 open, 0 deferred — [`questions.md`](questions.md))
+**Questions** (1 open, 0 deferred — [`questions.md`](questions.md))
 
-_(no open questions)_
+- Q72 — Shift workers cannot commit PyAutoMind code, so the finished create_issue SKILL.md trim (219 to 198 lines) has no PR. How should it ship? (https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407, today)
 
 **Shift** (2026-12-23-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
 
-Live: LIVE · 3 running, 3 finished · tokens unknown of 5000000 (0 measured) (3 session(s) unmeasured) · review-at 2026-12-23T12:30Z (as of 2026-12-23T10:54:08Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
+Live: LIVE · 2 running, 4 finished · tokens 426211 of 5000000 (cache-read 3621103) · review-at 2026-12-23T12:30Z (as of 2026-12-23T10:57:08Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
 
 _(nothing to review yet)_
 
@@ -253,7 +253,7 @@ Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_su
 </details>
 
 <details>
-<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 11</summary>
+<summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 9</summary>
 
 <details><summary>📋 <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in PyAutoArray/pyproject.toml excludes the newe</a> — autoarray · small · supervised · normal</summary>
 
@@ -279,14 +279,6 @@ Use the start-dev skill. draft/maintenance/autogalaxy/maint_timing_unit_pyautoga
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from autogalaxy_workspace/config/notati</a> — autogalaxy_workspace · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/model/test_analysis_point_family.py</code> (Py</a> — autolens · small · supervised · normal</summary>
 
 ```
@@ -307,14 +299,6 @@ Use the start-dev skill. draft/maintenance/autolens/maint_slow_unit_pyautolens_t
 
 ```
 Use the start-dev skill. draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautomind/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — pyautomind · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/pyautomind/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
 ```
 
 </details>
@@ -2095,6 +2079,22 @@ Use the start-dev skill. active/lens_gradient_continuity.md
 
 </details>
 
+<details><summary>📋 <a href="active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from autogalaxy_workspace/config/notati</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296">issue #296</a> — issued 2026-12-23 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/297">autogalaxy_workspace#297</a></summary>
+
+```
+Use the start-dev skill. active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — awaiting-input</summary>
+
+```
+Use the start-dev skill. active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -2226,7 +2226,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 264 · local-dev 41 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 39 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3882,19 +3882,20 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 | 2026-12-23 | issued | <a href="active/lens_gradient_continuity.md">Measure gradient smoothness at more than one point</a> |
+| 2026-12-23 | issued | <a href="active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/pyautomind/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the…</a> |
+| 2026-12-23 | issued | <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autofit_workspace_test/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md">Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not…</a> |
 | 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
-| 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
@@ -3904,12 +3905,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
-| 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
 | 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
@@ -3918,7 +3919,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
-| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
