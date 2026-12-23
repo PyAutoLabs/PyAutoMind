@@ -1949,7 +1949,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-shipped, awaiting-merge (RAL timing pending the human's go) — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907">PyAutoGalaxy#907</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/973">PyAutoLens#973</a></summary>
 
 ```
 Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md
@@ -2093,7 +2093,7 @@ Use the start-dev skill. active/positions_source_jacobian_default_rerun_note.md
 
 </details>
 
-<details><summary>📋 <a href="active/remodelling_discovery.md">Remodelling — Find recurring maintenance costs independently</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/936">issue #936</a> — issued 2026-12-22 — library-dev</summary>
+<details><summary>📋 <a href="active/remodelling_discovery.md">Remodelling — Find recurring maintenance costs independently</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/936">issue #936</a> — issued 2026-12-22 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/941">PyAutoBrain#941</a></summary>
 
 ```
 Use the start-dev skill. active/remodelling_discovery.md
