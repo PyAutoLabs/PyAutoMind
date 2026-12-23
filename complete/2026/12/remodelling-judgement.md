@@ -1,3 +1,10 @@
+# Remodelling judgement — phase 3
+
+Merged PyAutoBrain#945 at 43f3054 on 2026-12-23. Closes PyAutoBrain#944.
+Pairs involving test files are no longer discovery leads. A read-only script checks a reviewer's assessment against the Git evidence, holds unsupported proposals and ranks the rest. A blind reviewer ranked the known Emcee and Zeus fault first out of 84 leads. All four checks passed. One chosen case does not measure how often the method succeeds. Open: the weight of coordinated edits in the ranking, and fixes that reach only one copy. Phase 4 remains held.
+
+## Original prompt
+
 # Remodelling — Rank changes by demonstrated maintenance benefit
 
 Type: feature

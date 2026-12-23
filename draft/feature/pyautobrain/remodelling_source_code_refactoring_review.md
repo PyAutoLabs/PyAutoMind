@@ -42,13 +42,13 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 and 2 have shipped. Phase 3 alone is approved to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 3 have shipped. Phase 4 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
-3. [Rank changes by demonstrated maintenance benefit](../../../active/remodelling_architectural_judgement.md) — plan approved on 2026-12-23, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) awaiting human merge.
+3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
