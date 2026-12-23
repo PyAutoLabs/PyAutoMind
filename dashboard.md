@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 25 |
+| [In flight](#in-flight) | 26 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 351 |
+| [Backlog](#backlog) | 350 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -1957,6 +1957,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-dev</summary>
+
+```
+Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2208,7 +2216,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 264 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2259,7 +2267,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 54</summary>
+<summary><b>feature</b> — 53</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2649,14 +2657,6 @@ Use the start-dev skill. draft/feature/autoarray/matern_nu_gradient_via_bessel_k
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md">---</a> — autolens</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md
 ```
 
 </details>
@@ -3872,7 +3872,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-12-23 | issued | <a href="active/publish_first_properties.md">Publish the first two likelihood property records</a> |
 | 2026-12-23 | issued | <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX…</a> |
-| 2026-12-23 | filed | <a href="draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
+| 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
@@ -3953,12 +3953,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Hygiene
 
-8 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
+7 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
 
 <details>
 <summary>Headerless prompts</summary>
 
-- `draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md`
 - `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough_p2_greeting.md`
@@ -3969,7 +3968,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-141 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3980,7 +3979,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit/model_figures_epic.md`
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
-- `draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md`
 - `draft/feature/autolens/cluster_usability.md`
 - `draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md`
 - `draft/feature/autolens/magnification_maps_visualization.md`
@@ -4014,7 +4012,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 101 more_
+- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
+- _… and 100 more_
 
 </details>
 
