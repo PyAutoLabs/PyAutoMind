@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-23T13:17:55Z",
+  "headline": "RED \u2014 22 picks \u00b7 22 in flight",
+  "updated": "2026-12-23T13:18:24Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -61,12 +61,6 @@
       "text": "Joint inversion: rectangular meshes built from a mesh-defining grid \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/780",
       "prompt": "Use the start-dev skill. active/joint_inversion_rectangular_mesh_defining_grid.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the `skill-200` token-load budget (219 > 20 \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/660",
-      "prompt": "Use the start-dev skill. active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
       "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
+      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
     }
   ]
 }
