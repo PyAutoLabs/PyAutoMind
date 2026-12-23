@@ -42,14 +42,14 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 3 have shipped. Phase 4 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 3 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23. Phase 7 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
-4. [Remember findings and human decisions](remodelling_findings_history.md) — held
+4. [Remember findings and human decisions](../../../active/remodelling_findings_history.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946)
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
@@ -60,7 +60,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 
 ## Decisions required
 
-Gate A passed on 2026-12-22. Gates B, C and D are pending. At each gate record the human ruling and supporting evidence. A hold keeps later work paused.
+Gate A passed on 2026-12-22. Gate B: on 2026-12-23 the human asked for phases 4, 5 and 6 together ("Do 4 5 6 auto mode"), having been told that Gate B follows phase 4. That instruction came before the Gate B evidence existed, so the evidence is still gathered and reported here. Gates C and D are pending. At each gate record the human ruling and supporting evidence. A hold keeps later work paused.
 
 - A after 1. Does the pilot distinguish genuine duplication from necessary differences and produce actionable evidence? Decide whether to continue or host reviews in an existing process.
 - B after 4. Do distinct recurring costs justify a dedicated process beyond Homeostasis and existing reviews? Compare repeat findings, maintenance overlap and review burden.
