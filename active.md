@@ -215,8 +215,10 @@
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
 - repos:
   - PyAutoPulse: feature/pulse-experiment-cards
+  - autolens_profiling: feature/pulse-experiment-cards
 
 ## positions-source-jacobian-default-rerun-note
+- conflict-override: pulse-experiment-cards may share autolens_profiling on its own branch (human, in chat 2026-12-23: "Share it")
 - conflict-override: joint-inversion-p8b may share autolens_profiling on its own branch (human, in chat 2026-12-22)
 - issue: https://github.com/PyAutoLabs/autolens_profiling/issues/566
 - issued: 2026-12-21
