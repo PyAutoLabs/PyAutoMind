@@ -48,7 +48,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 an
 
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
-3. [Rank changes by demonstrated maintenance benefit](remodelling_architectural_judgement.md) — approved to start on 2026-12-23, plan pending human approval
+3. [Rank changes by demonstrated maintenance benefit](../../../active/remodelling_architectural_judgement.md) — plan approved on 2026-12-23, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion.
 4. [Remember findings and human decisions](remodelling_findings_history.md) — held
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held

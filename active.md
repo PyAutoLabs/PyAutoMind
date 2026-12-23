@@ -248,3 +248,14 @@
   - PyAutoGalaxy: claude/youthful-davinci-ow77ul
   - PyAutoLens: claude/youthful-davinci-ow77ul
   - autolens_workspace_developer: claude/youthful-davinci-ow77ul
+
+## remodelling-judgement
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/944
+- issued: 2026-12-23
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
+- status: library-dev
+- prompt: active/remodelling_architectural_judgement.md
+- epic: remodelling (phase 3)
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoBrain: claude/magical-feynman-hwvm7c
