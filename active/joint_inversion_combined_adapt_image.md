@@ -21,6 +21,9 @@ Lane: any
 Epic: joint-inversion
 Phase: 8d
 Filed: 2026-12-11
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910
 
 A follow-up of the `joint-inversion` epic
 (`draft/feature/autoarray/joint_inversion_epic.md`), filed at the human's
