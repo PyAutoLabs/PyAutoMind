@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2899 records across 12 buckets.
+2900 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -346,6 +346,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-cap-report](2026/12/maintenance-cap-report.md)
 - [maintenance-causes](2026/12/maintenance-causes.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
+- [maintenance-shifts-skip-mind-code-tasks](2026/12/maintenance-shifts-skip-mind-code-tasks.md) — Maintenance shifts still file findings that edit PyAutoMind files, but never name them or spend a cap slot on …
 - [mapping-overlay-follow-ups](2026/12/mapping-overlay-follow-ups.md) — Mapping overlay follow-ups: empty mappings raise, one label per piece, regions zoom (PyAutoArray); regions=/in…
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …

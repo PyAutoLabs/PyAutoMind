@@ -1,3 +1,13 @@
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/942
+- completed: 2026-12-23
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/943
+- summary: Maintenance shifts still file findings that edit PyAutoMind files, but never name them or spend a cap slot on them, because no shift worker can commit there. `brief --check` says so when one is named by hand. The digest's Recovery line and the incident pages give a checkout as Heart's sentence and the machine, not the stored key whose `@` the mention protection removes.
+- checked: full suite 5760 passed, 452 skipped, 0 failed (clean main: 5737 passed, 452 skipped). The regression tests fail on main's code. An independent subagent reviewed the diff twice.
+- not verified: no real maintenance shift or digest was run with it.
+- left as is: the Homeostasis page's "put off" count leaves out tasks that wait for a chat; the digest's counts them.
+
+## Original prompt
+
 # Maintenance shifts skip PyAutoMind code tasks; Recovery line reads in words
 
 Type: bug
