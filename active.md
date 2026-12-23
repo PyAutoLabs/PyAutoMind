@@ -236,6 +236,7 @@
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
 - worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
+- conflict-override: joint-inversion-p8d may share PyAutoGalaxy and PyAutoLens on its own branch (human, in chat 2026-12-23)
 - repos:
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
@@ -251,3 +252,18 @@
 - coordination: remodelling-discovery may share PyAutoBrain on its own branch (its PR PyAutoBrain#941 touches three other files)
 - repos:
   - PyAutoBrain: claude/trusting-carson-aolkgr
+
+## joint-inversion-p8d
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/910
+- issues: https://github.com/PyAutoLabs/PyAutoLens/issues/976
+- issued: 2026-12-23
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8PXUNALSzQU4s6LdWh
+- status: library-dev
+- prompt: active/joint_inversion_combined_adapt_image.md
+- epic: joint-inversion (phase 8d)
+- note: the witness script (autolens_workspace_developer) follows the library PRs and is not claimed yet
+- tier: judge — merge mode: human /prm
+- coordination: cluster-stacked-deflections shares both repos on its own branch; the files do not overlap (human override, in chat 2026-12-23)
+- repos:
+  - PyAutoGalaxy: claude/youthful-davinci-ow77ul
+  - PyAutoLens: claude/youthful-davinci-ow77ul
