@@ -254,7 +254,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
 - issued: 2026-12-23
 - session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge (RAL timing pending the human's go)
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907 (merge first), https://github.com/PyAutoLabs/PyAutoLens/pull/973
+- related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
 - worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
 - repos:
