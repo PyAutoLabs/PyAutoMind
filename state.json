@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 27 in flight",
-  "updated": "2026-12-23T00:28:57Z",
+  "updated": "2026-12-23T00:31:32Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,6 +70,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Joint inversion phase 8b: profile the multi-wavelength likelihood \u2014 workspace-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/575",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p8b_colour_profiling.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Compute the Matern evidence without the diagonal jitter \u2014 library-shipped, awaiting-merge (human in chat 2026-12-22: \"Build it\", to an open PR)",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/776",
       "prompt": "Use the start-dev skill. active/matern_evidence_without_jitter.md"
@@ -121,12 +127,6 @@
       "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#901 \u2014 adapt-mesh-dataset-transform",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/901",
-      "prompt": null
     }
   ]
 }
