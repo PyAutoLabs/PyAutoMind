@@ -288,7 +288,8 @@
 ## maint-no-run-ep-parity
 - issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/136
 - session: shift worker 2026-12-23-am (863fe324-8fcd-464d-955d-bdfa9a755f42)
-- status: workspace-dev
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/137
 - prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
 - worktree: ~/Code/PyAutoLabs-wt/maint-no-run-ep-parity
 - repos:
