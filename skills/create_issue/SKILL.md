@@ -5,12 +5,9 @@ description: Convert a PyAutoMind prompt file into a GitHub issue and register i
 
 Turn a `PyAutoMind/` prompt into a tracked GitHub issue and register it.
 
-> **Which GitHub surface are you on?** This skill spells its GitHub steps as
-> `gh` commands, which name the *operation*, not necessarily the command: a
-> Claude Code remote session has no `gh` and reaches GitHub through the
-> `mcp__github__*` tools instead. Probe once (`command -v gh`) and translate
-> via `PyAutoBrain/skills/GITHUB_ACCESS.md`. Do not install `gh` to close the
-> gap — that page records why an installed one still fails.
+> **No `gh`** (`command -v gh` fails, as in a remote session)? Do not install it;
+> translate each `gh` step via `PyAutoBrain/skills/GITHUB_ACCESS.md`
+> ([reference.md](reference.md) → "GitHub surface").
 
 Mind owns the issue/registry write, prompt lifecycle move and push. Brain owns
 classification and planning. When called by start-dev, use its supplied repo,
@@ -25,12 +22,8 @@ Organ boundary and the execution-environment model: PyAutoBrain `skills/WORKFLOW
 $create-issue <prompt-file-path>    # /create_issue in Claude
 ```
 
-Pass a path relative to the Mind checkout. Prompts live under
-`draft/<work-type>/<target>/` (see REFERENCE.md "Prompt taxonomy");
-pre-migration `<target>/<name>.md` paths still resolve. Examples:
-`draft/bug/autofit/factor_graph_instance_iteration.md` and
-`draft/feature/autoarray/oversampling.md`. The skill argument stays Mind-relative
-in grouped and flat layouts. Use `PYAUTO_MIND` when the checkout is elsewhere.
+Pass a Mind-relative path, `draft/<work-type>/<target>/<name>.md`, in every
+layout ([reference.md](reference.md) → "Prompt paths").
 
 From either workspace root, resolve the checkout once for the shell examples
 below (an existing `PYAUTO_MIND` override takes precedence):
@@ -149,24 +142,10 @@ date (schema in [REFERENCE.md](../../REFERENCE.md) → "`active.md` schema"):
 `issued:` is the issue's creation date: write it now — `lifecycle.py dates
 --write` can only infer it later, and the dashboard's "Recent" table reads it.
 
-**If nothing will start the task yet** — the caller only files the issue and
-no `/start_dev` routing follows (a community filing, for example) — mark the
-row `status: filed`. If it names repos, write them as a block list with the
-`(no branch …)` marker, so the row claims nothing:
-
-```markdown
-## <task-name>
-- issue: <issue-url>
-- issued: <YYYY-MM-DD>
-- status: filed
-- prompt: active/<filename>
-- repos:
-  - <RepoName> (no branch — filed, not started)
-```
-
-The rules (why an inline or bare repos line blocks other tasks, and what
-must stay out of the marker) are in [REFERENCE.md](../../REFERENCE.md) →
-"Filed, not started (`status: filed`)".
+**If nothing will start the task yet** (no `/start_dev` routing follows, e.g. a
+community filing), mark the row `status: filed`, and write any repos as a block
+list with the `(no branch …)` marker so the row claims nothing. Entry format and
+rules: [reference.md](reference.md) → "Filed, not started".
 
 **If the caller is handling registration itself** — e.g. `$start-dev` routing a
 conflicted task to `planned.md` — skip this step and let it register (that
