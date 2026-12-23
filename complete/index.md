@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2898 records across 12 buckets.
+2899 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -303,6 +303,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p4c](2026/12/joint-inversion-p4c.md) — the `multi_dataset/delaunay_joint` validation chain: the five SLaM stages of `multi_dataset/delaunay`, each on…
 - [joint-inversion-p5](2026/12/joint-inversion-p5.md)
 - [joint-inversion-p6](2026/12/joint-inversion-p6.md)
+- [joint-inversion-p7b](2026/12/joint-inversion-p7b.md) — Joint-inversion phase 7b. The reference dataset builds a rectangular mesh once (`aa.RectangularSharedMesh`) an…
 - [joint-inversion-p8a](2026/12/joint-inversion-p8a.md) — the multi-wavelength joint figures (two F814W and two F160W exposures, red-centred source in a bluer disk). Ey…
 - [joint-inversion-p8b](2026/12/joint-inversion-p8b.md) — the `multi_dataset/delaunay_joint_colour/hst_f160w` profiling cell: JAX and numba runtime and breakdown script…
 - [joint-inversion-p8c](2026/12/joint-inversion-p8c.md) — the validation chain for `multi_dataset/delaunay_joint_colour` (HST F814W and WFC3 F160W), sharing its stage b…

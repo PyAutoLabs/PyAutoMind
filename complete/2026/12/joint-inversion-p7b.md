@@ -1,3 +1,14 @@
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/779
+- issues: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/908, https://github.com/PyAutoLabs/PyAutoLens/issues/974
+- completed: 2026-12-23
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/780, https://github.com/PyAutoLabs/PyAutoGalaxy/pull/909, https://github.com/PyAutoLabs/PyAutoLens/pull/975
+- summary: Joint-inversion phase 7b. The reference dataset builds a rectangular mesh once (`aa.RectangularSharedMesh`) and every dataset maps onto it, in joint fits and in `shared_preloads`. All five rectangular meshes are supported.
+- release-note: `shared_preloads` fits with a rectangular mesh change, because each exposure used to rebuild its own mesh (numbers in PyAutoLens#975).
+- checked: one dataset equals an ordinary fit; no mesh edge differs between offset and rolled exposures; sparse equals mapping; JAX equals NumPy except the follow-up; colour regularization.
+- follow-up: draft/bug/autoarray/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
+
+## Original prompt
+
 # Joint inversion: rectangular meshes built from a mesh-defining grid
 
 Type: feature
