@@ -7,6 +7,7 @@ epic: cluster-usability
 # Cluster likelihood compile time: stack the profiles at the observed positions
 
 Filed: 2026-12-23
+Issued: 2026-12-23
 
 Requested by the human in PyAutoLens#969 ("profile where compile time goes, but file a fix as its own task").
 
