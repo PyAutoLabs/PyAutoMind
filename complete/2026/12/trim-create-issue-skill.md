@@ -1,3 +1,11 @@
+`skills/create_issue/SKILL.md` is under its 200-line budget (219 to 199); the long-form detail is in the new `skills/create_issue/reference.md`. Merged by [PyAutoMind#660](https://github.com/PyAutoLabs/PyAutoMind/pull/660) (issue #659).
+
+- Patch written by shift 2026-12-23-am, which could not commit PyAutoMind code and parked as Q72; shipped from an attended chat on the human's answer (option 1).
+- Independent review CLEAN; 1,091 tests passed. One line of headroom is left: put further detail in `reference.md`.
+- Not yet seen: the Witness, the key absent from a fresh hygiene ledger day.
+
+## Original prompt
+
 # Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the `skill-200` token-load budget (219 > 20
 
 Type: maintenance
