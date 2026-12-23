@@ -4,6 +4,7 @@ Type: feature
 Target: PyAutoArray
 Repos:
 - PyAutoArray
+- PyAutoGalaxy
 - PyAutoLens
 Themes:
 - multi-band
@@ -20,6 +21,9 @@ Lane: any
 Epic: joint-inversion
 Phase: 7b
 Filed: 2026-12-11
+Issued: 2026-12-23
+
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/779
 
 A follow-up found by phase 0 of the `joint-inversion` epic (design note D7,
 https://github.com/PyAutoLabs/PyAutoArray/issues/733#issuecomment-7626706949;
@@ -55,3 +59,10 @@ between exposures although the examples imply it does.
 
 The Delaunay relocate-once fix (phase 1, design note D7b); the combined adapt
 image (`joint_inversion_combined_adapt_image.md`); interferometer datacubes.
+
+## Approved plan (human, chat 2026-12-23)
+
+- The reference dataset builds the mesh once; every dataset uses it, for all five rectangular meshes. Data outside it moves to its edge.
+- PyAutoGalaxy also changes: it holds the refusal. Issues: https://github.com/PyAutoLabs/PyAutoArray/issues/779, https://github.com/PyAutoLabs/PyAutoGalaxy/issues/908, https://github.com/PyAutoLabs/PyAutoLens/issues/974.
+- The human accepted that `shared_preloads` factor graphs with rectangular meshes change: in the pilot by 3 to 10 in log evidence per non-lead exposure for the adaptive meshes, and by -160 and +336 for `RectangularUniform`.
+- Pilot (three offset exposures): 0 of 50 edges differ between exposures, a joint fit of one dataset equals `FitImaging`, and JAX equals NumPy except for `RectangularBilinearAdaptImage` (0.014 joint, 0.0009 in a single fit today).

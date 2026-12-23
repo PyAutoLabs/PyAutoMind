@@ -1,5 +1,6 @@
 
 ## matern-evidence-without-jitter
+- conflict-override: joint-inversion-p7b may share PyAutoArray on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
@@ -14,6 +15,7 @@
   - PyAutoArray: feature/matern-evidence-without-jitter
 
 ## matern-relative-jitter
+- conflict-override: joint-inversion-p7b may share PyAutoArray on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), ~/Code/PyAutoLabs session (Opus 5.6)
@@ -28,6 +30,19 @@
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
+
+## joint-inversion-p7b
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/779
+- issues: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/908, https://github.com/PyAutoLabs/PyAutoLens/issues/974
+- prompt: active/joint_inversion_rectangular_mesh_defining_grid.md
+- epic: joint-inversion (phase 7b)
+- status: library-dev
+- autonomy: supervised
+- worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p7b
+- repos:
+  - PyAutoArray: feature/joint-inversion-p7b
+  - PyAutoGalaxy: feature/joint-inversion-p7b
+  - PyAutoLens: feature/joint-inversion-p7b
 
 ## joint-inversion-p7
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
@@ -252,6 +267,7 @@
   - PyAutoBrain: feature/remodelling-discovery
 
 ## cluster-stacked-deflections
+- conflict-override: joint-inversion-p7b may share PyAutoGalaxy and PyAutoLens on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
 - issued: 2026-12-23
 - session: claude-code desktop (WSL), Opus 5.6; session ID unavailable
