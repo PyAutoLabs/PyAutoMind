@@ -66,6 +66,11 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-23: phase 6 merged by the human ("Merge it"): autolens_profiling#581, a34f1f205. Next for phase 9: autolens_profiling publishes both points, then the first experiments.
 - 2026-12-23: phase 9 Pulse half PR open, reviewed CLEAN: PyAutoPulse#122. It merges before the autolens_profiling half. The campaign `laptop-checks` stays parked until the human makes it active. Merged by the human the same day ("Merge it"), 65f6adae5.
 - 2026-12-23: phase 9 autolens_profiling half merged by the human ("Merge it"): autolens_profiling#582, 24050efbb. Left: the human makes `laptop-checks` active, then one property and one gradient experiment run and reach Pulse.
+- 2026-12-23: paused before any experiment result, because the laptop was being turned off. The human had approved "Run and merge": run the first two experiments and merge both PRs if the review is clean and checks are green; stop and ask if a run fails or looks wrong; publish a "no" or "unclear" too. The Sibson experiment was left for later. To resume, on the laptop with its GPU, in `PyAutoLabs-wt/pulse-experiment-cards` (branches `feature/laptop-checks-first-results`, empty):
+  1. PyAutoPulse PR: in `campaigns.yaml` set `laptop-checks` to active and `mge_gradient_wrong_only_at_circle` to ready.
+  2. Run the commands in PyAutoPulse `tasks/properties_same_on_gpu.md` and `tasks/mge_gradient_wrong_only_at_circle.md`, one at a time (about 15 minutes).
+  3. Judge by each card's rules, rebuild the catalogue, open the autolens_profiling results PR, review, merge on green.
+  4. Refresh Pulse, check both results on the live page, close PyAutoPulse#121 and this phase. Then ask about deleting the leftover folders `lens-gradient-continuity` and `pulse-experiment-cards`.
 
 ## Plan (2026-12-22)
 

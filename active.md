@@ -214,12 +214,13 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/122
 - workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/582
 - next: PyAutoPulse#122 merged 2026-12-23 (65f6adae5); autolens_profiling#582 merged 2026-12-23 (24050efbb); PyAutoPulse#121 stays open until one property and one gradient experiment have run
+- resume: PAUSED 2026-12-23, laptop off. Both code halves are merged. The human approved "Run and merge" for the first two experiments (steps in the epic log). No result exists: the first run was stopped before it wrote anything, and was not looked at.
 - prompt: active/pulse_experiment_cards.md
 - worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
 - repos:
-  - PyAutoPulse: feature/pulse-experiment-cards
-  - autolens_profiling: feature/pulse-experiment-cards
+  - PyAutoPulse: feature/laptop-checks-first-results
+  - autolens_profiling: feature/laptop-checks-first-results
 
 ## insight-gaussian-x3-release-drift-verdict-20261222
 - adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
