@@ -144,8 +144,9 @@ date (schema in [REFERENCE.md](../../REFERENCE.md) → "`active.md` schema"):
 
 **If nothing will start the task yet** (no `/start_dev` routing follows, e.g. a
 community filing), mark the row `status: filed`, and write any repos as a block
-list with the `(no branch …)` marker so the row claims nothing. Entry format and
-rules: [reference.md](reference.md) → "Filed, not started".
+list with the marker `(no branch — filed, not started)` so the row claims
+nothing. Copy the entry format from [reference.md](reference.md) → "Filed, not
+started".
 
 **If the caller is handling registration itself** — e.g. `$start-dev` routing a
 conflicted task to `planned.md` — skip this step and let it register (that
