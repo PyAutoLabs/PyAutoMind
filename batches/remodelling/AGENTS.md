@@ -1,0 +1,16 @@
+# Remodelling findings
+
+`findings.jsonl` holds one JSON line per pair of files in one library, keyed by
+`id`. PyAutoBrain `agents/physiology/_remodelling_findings.py` writes and checks it.
+Nobody edits it by hand. PyAutoBrain `docs/concepts/remodelling.md` says how to
+record a review or a ruling.
+
+- `reviews` and `rulings` only grow. A finding's state is worked out from them and
+  never stored. `_remodelling_findings.py --mind . list` shows it.
+- **A review is a reviewer's judgement, not a decision.** Only an entry in
+  `rulings` decides, in the human's own words. An approval starts nothing by itself.
+- **Unknown is null**, never 0.
+- **Escape every text field you render.** Reasons, notes and rulings are free text
+  and may hold `<`, `>` or Markdown.
+
+One unreadable line stops every later write, so fix or revert it first.

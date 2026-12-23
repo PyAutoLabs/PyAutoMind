@@ -92,3 +92,14 @@ The [discovery replay](https://github.com/PyAutoLabs/PyAutoBrain/blob/7e1b899f4c
 Test-file pairs no longer become leads. The Sibson replay gives 8 leads and excludes 11 pairs. For the second case, chosen by the human, a blind reviewer saw PyAutoFit history ending at a7f2aa98, before Emcee and Zeus shared their chain conversion. From 84 leads it proposed that pair first, held an NSS change that would alter behaviour, and preserved seven pairs. PyAutoFit aeadaae4 later confirmed the suspected NSS assertion failure. The rules were committed before the replay and corrected afterwards, as recorded in the docs on PR #945.
 
 One case picked for a known cost does not show how often the method succeeds. Open question for the human: counting commits before confidence and impact can favour a minor change. Filed as [a held follow-up](remodelling_ranking_order.md). Fixes that reach only one copy are still not reported. Phase 4 remains held.
+
+## Gate B evidence, 2026-12-23
+
+A fresh reviewer read PyAutoGalaxy as it is now: 255 commits, 65 leads, no gaps, 840ffde0 to d7886d59. The 13 findings are in `batches/remodelling/findings.jsonl` and await the human's rulings.
+
+- **Repeat findings.** Two proposals. The stored interferometer format is spelled out in both its writer and its reader, and two fields had been lost on reload (6c6c8755, 3119bdb2). Two analysis constructors only forward their arguments; removing them is safe but of low benefit. Nine pairs were preserved and two deferred. 52 leads were not assessed. About 19 leads came from four causes.
+- **Maintenance overlap.** A text search of open Mind drafts found no prompt for either proposal. Homeostasis works from CI, noise, docstring and similar sources, none of which reads joint edits. The Refactor Agent ranks prompts that already exist and does not look for new ones.
+- **Review burden.** The review used about 334,000 tokens and seven minutes. The reviewer guessed 20 to 30 minutes of human reading for the proposals, deferrals and bug note.
+- **By-product.** A suspected bug, read and not run: `nfw_virial_mass_conc.kappa_s_and_scale_radius` chooses NumPy or JAX from mass and concentration only, so a traced redshift would reach NumPy. `xp_from` says to pass every parameter. Not filed.
+
+**Assessment:** the costs are distinct from existing maintenance, but the case for a dedicated process is thin: two libraries reviewed, one of them a case chosen for its known cost, and one proposal here with real benefit. This supports an opt-in process that runs rarely. It does not support scheduling one. The human's ruling on this evidence is still open.
