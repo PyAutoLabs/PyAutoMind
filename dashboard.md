@@ -2045,7 +2045,7 @@ Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md
 
 </details>
 
-<details><summary>📋 <a href="active/maintenance_shifts_skip_mind_code_tasks.md">Maintenance shifts skip PyAutoMind code tasks; Recovery line reads in words</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/942">issue #942</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/maintenance_shifts_skip_mind_code_tasks.md">Maintenance shifts skip PyAutoMind code tasks; Recovery line reads in words</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/942">issue #942</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/943">PyAutoBrain#943</a></summary>
 
 ```
 Use the start-dev skill. active/maintenance_shifts_skip_mind_code_tasks.md

@@ -246,7 +246,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/942
 - issued: 2026-12-23
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8RmGdrk7cbvWarNhtc
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/943
 - prompt: active/maintenance_shifts_skip_mind_code_tasks.md
 - tier: judge, merge mode: human /prm
 - coordination: remodelling-discovery may share PyAutoBrain on its own branch (its PR PyAutoBrain#941 touches three other files)
