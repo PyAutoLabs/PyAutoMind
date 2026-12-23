@@ -241,7 +241,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/936
 - issued: 2026-12-22
 - session: Codex (WSL), ID unavailable
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/941
 - prompt: active/remodelling_discovery.md
 - worktree: ~/Code/PyAutoLabs-wt/remodelling-discovery
 - tier: supervised, human /prm
