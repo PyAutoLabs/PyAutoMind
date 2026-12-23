@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 26 in flight",
-  "updated": "2026-12-23T12:21:47Z",
+  "headline": "RED \u2014 22 picks \u00b7 23 in flight",
+  "updated": "2026-12-23T12:23:08Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -64,18 +64,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Maintenance: library config key `label.label.mass_ap` is absent from autogalaxy_workspace/config/notati \u2014 workspace-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/297",
-      "prompt": "Use the start-dev skill. active/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Maintenance: NEEDS_FIX since 2026-08-03: EP parked as not release-ready alongside graphical/ep.py \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autofit_workspace_test/pull/137",
-      "prompt": "Use the start-dev skill. active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Compute the Matern evidence without the diagonal jitter \u2014 library-shipped, awaiting-merge (human in chat 2026-12-22: \"Build it\", to an open PR)",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/776",
       "prompt": "Use the start-dev skill. active/matern_evidence_without_jitter.md"
@@ -127,6 +115,18 @@
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Sparse (w-tilde) inversion fits the unsubtracted image when a regular light profile\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md",
+      "prompt": "Use the start-dev skill. draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
+      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
     }
   ]
 }
