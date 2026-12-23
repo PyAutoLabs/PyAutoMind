@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 26 |
@@ -19,7 +19,7 @@
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_14 queued · 1 question_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -46,11 +46,9 @@ _LIVE · 0 in progress_
 
 - Q72 — Shift workers cannot commit PyAutoMind code, so the finished create_issue SKILL.md trim (219 to 198 lines) has no PR. How should it ship? (https://github.com/PyAutoLabs/PyAutoMind/issues/659#issuecomment-7989862407, today)
 
-**Shift** (2026-12-23-am · Homeostasis (maintenance orchestrator) — 0 in progress · 0 awaiting review)
+**Shift**
 
-Live: LIVE · 6 finished · tokens 584440 of 5000000 (cache-read 6378969) · review-at 2026-12-23T12:30Z (as of 2026-12-23T11:05:09Z) · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658#issuecomment-7989809866)
-
-_(nothing to review yet)_
+_(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658))_
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
