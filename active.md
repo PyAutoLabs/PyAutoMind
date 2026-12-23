@@ -331,7 +331,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/938
 - issued: 2026-12-22
 - session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: library-dev
+- status: awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/939
 - prompt: active/hold_clock_unregistered_modules.md
 - worktree: ~/Code/PyAutoLabs-wt/hold-clock-unregistered
 - tier: supervised, human /prm; the human asked for it in chat 2026-12-22, from a brief that named the other PyAutoBrain claims
