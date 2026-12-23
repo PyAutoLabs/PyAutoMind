@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2891 records across 12 buckets.
+2893 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -141,6 +141,7 @@ markers; everything below GENERATED is rebuilt.
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
+- [autogalaxy-multi-dataset-mask-loop](2026/12/autogalaxy-multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [autolens-test-smoke-repins](2026/12/autolens-test-smoke-repins.md)
 - [autonomic-early-close-held-shift](2026/12/autonomic-early-close-held-shift.md) — merged 2026-12-19, 825a04b7f
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
@@ -350,6 +351,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
+- [multi-dataset-mask-loop](2026/12/multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
 - [multi-galaxy-hard-pixelized](2026/12/multi-galaxy-hard-pixelized.md) — the pixelized-source versions of `multi_galaxy_hard` (Delaunay N=35, rectangular N=37): profiling rows, eight …
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)

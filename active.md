@@ -29,18 +29,7 @@
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
 
-## multi-dataset-mask-loop
-- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/770
-- prompt: active/multi_dataset_mask_loop_repeats_last_dataset.md
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/771
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/multi-dataset-mask-loop
-- repos:
-  - autolens_workspace: feature/multi-dataset-mask-loop
-
 ## joint-inversion-p7
-- conflict-override: multi-dataset-mask-loop may share autolens_workspace on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
 - issued: 2026-12-22
 - session: claude-code desktop (WSL), Opus 5.6, --auto; session ID unavailable
@@ -264,18 +253,7 @@
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
-## autogalaxy-multi-dataset-mask-loop
-- issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298
-- prompt: active/autogalaxy_multi_dataset_mask_loop.md
-- status: workspace-shipped, awaiting-merge
-- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/299
-- autonomy: supervised
-- worktree: ~/Code/PyAutoLabs-wt/autogalaxy-multi-dataset-mask-loop
-- repos:
-  - autogalaxy_workspace: feature/autogalaxy-multi-dataset-mask-loop
-
 ## notation-aperture-mass-labels
-- conflict-override: autogalaxy-multi-dataset-mask-loop may share autogalaxy_workspace on its own branch (human, in chat 2026-12-23)
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/296
 - issued: 2026-12-23
 - session: shift worker 2026-12-23-am (c1da9f9c-7692-428d-93c8-171c6c0da44e)

@@ -1,3 +1,12 @@
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/770
+- completed: 2026-12-23
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/771
+- summary: the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise map.
+- not checked: a real fit (the scripts were run in test mode, which skips the sampler)
+- follow-up: draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md
+
+## Original prompt
+
 # Five multi_dataset tutorials fit their last dataset several times, not every dataset
 
 Type: bug

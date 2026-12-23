@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 27 in flight",
-  "updated": "2026-12-23T11:29:11Z",
+  "headline": "RED \u2014 22 picks \u00b7 25 in flight",
+  "updated": "2026-12-23T11:36:28Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,12 +52,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Six autogalaxy multi_dataset tutorials fit their last dataset several times \u2014 workspace-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/299",
-      "prompt": "Use the start-dev skill. active/autogalaxy_multi_dataset_mask_loop.md"
-    },
-    {
-      "severity": "yellow",
       "text": "--- \u2014 library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907",
       "prompt": "Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md"
@@ -94,12 +88,6 @@
     },
     {
       "severity": "yellow",
-      "text": "Five multi_dataset tutorials fit their last dataset several times, not every dataset \u2014 workspace-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/771",
-      "prompt": "Use the start-dev skill. active/multi_dataset_mask_loop_repeats_last_dataset.md"
-    },
-    {
-      "severity": "yellow",
       "text": "Remodelling \u2014 Find recurring maintenance costs independently \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/941",
       "prompt": "Use the start-dev skill. active/remodelling_discovery.md"
@@ -127,6 +115,18 @@
       "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoLens's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
+      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
     }
   ]
 }
