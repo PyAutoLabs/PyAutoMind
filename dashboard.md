@@ -2053,7 +2053,7 @@ Use the start-dev skill. active/joint_inversion_rectangular_mesh_defining_grid.m
 
 </details>
 
-<details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md">Maintenance: PyAutoMind/skills/create_issue/SKILL.md breaks the <code>skill-200</code> token-load budget (219 &gt; 20</a> — <a href="https://github.com/PyAutoLabs/PyAutoMind/issues/659">issue #659</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoMind/pull/660">PyAutoMind#660</a></summary>
 
 ```
 Use the start-dev skill. active/maint_tokens_pyautomind_skills_create_issue_skill_md_skill_200.md
