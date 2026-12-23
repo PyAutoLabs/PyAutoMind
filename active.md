@@ -45,7 +45,8 @@
 ## joint-colour-covariance-jax
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/777
 - prompt: active/joint_colour_covariance_fails_after_jax_fit.md
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/778
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-colour-covariance-jax
 - repos:
@@ -54,7 +55,8 @@
 ## joint-inversion-p8c
 - issue: https://github.com/PyAutoLabs/autolens_inference/issues/93
 - prompt: active/joint_inversion_p8c_colour_inference.md
-- status: workspace-dev, PAUSED 2026-12-23: code pushed, no PR yet. Chain passes in test mode on numba, and on JAX only with the fix in active/joint_colour_covariance_fails_after_jax_fit.md. Left: full unit suite, regenerate exports and commit, open the PR
+- status: workspace-shipped, awaiting-merge; its JAX legs need https://github.com/PyAutoLabs/PyAutoArray/pull/778
+- workspace-pr: https://github.com/PyAutoLabs/autolens_inference/pull/94
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/joint-inversion-p8c
 - repos:

@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 28 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 350 |
+| [Backlog](#backlog) | 351 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -2045,7 +2045,7 @@ Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp6
 
 </details>
 
-<details><summary>📋 <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX fit</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/777">issue #777</a> — issued 2026-12-23 — library-dev</summary>
+<details><summary>📋 <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX fit</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/777">issue #777</a> — issued 2026-12-23 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/778">PyAutoArray#778</a></summary>
 
 ```
 Use the start-dev skill. active/joint_colour_covariance_fails_after_jax_fit.md
@@ -2093,7 +2093,7 @@ Use the start-dev skill. active/joint_inversion_p8b_colour_profiling.md
 
 </details>
 
-<details><summary>📋 <a href="active/joint_inversion_p8c_colour_inference.md">Joint inversion phase 8c: validation chain for the multi-wavelength likelihood</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/93">issue #93</a> — issued 2026-12-22 — workspace-dev, PAUSED 2026-12-23: code pushed, no PR yet. Chain passes in test mode on numba, and on JAX only with the fix in…</summary>
+<details><summary>📋 <a href="active/joint_inversion_p8c_colour_inference.md">Joint inversion phase 8c: validation chain for the multi-wavelength likelihood</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/93">issue #93</a> — issued 2026-12-22 — workspace-shipped, awaiting-merge; its JAX legs need https://github.com/PyAutoLabs/PyAutoArray/pull/778 — PRs: <a href="https://github.com/PyAutoLabs/autolens_inference/pull/94">autolens_inference#94</a></summary>
 
 ```
 Use the start-dev skill. active/joint_inversion_p8c_colour_inference.md
@@ -2232,7 +2232,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 264 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
+Lanes: any 265 · local-dev 36 · ral 29 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2283,7 +2283,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 53</summary>
+<summary><b>feature</b> — 54</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2673,6 +2673,14 @@ Use the start-dev skill. draft/feature/autoarray/matern_nu_gradient_via_bessel_k
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/adaptation_pulse_insight_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md">---</a> — autolens</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md
 ```
 
 </details>
@@ -3887,6 +3895,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-23 | issued | <a href="active/joint_colour_covariance_fails_after_jax_fit.md">Joint fits with colour regularization crash when plotting after a JAX…</a> |
+| 2026-12-23 | filed | <a href="draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md">jax.jit gives different evidences from NumPy on Delaunay fits at low…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_profiling/committed_hst_dataset_has_no_row_order_card.md">autolens_profiling: every hst imaging cell fails to load its…</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autogalaxy/analysis_interferometer_ignores_dataset_model.md"><code>AnalysisInterferometer</code> ignores the <code>dataset_model</code> of the model</a> |
@@ -3895,12 +3904,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | filed | <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — continuous architectural improvement across PyAutoLabs</a> |
 | 2026-12-22 | issued | <a href="active/remodelling_discovery.md">Remodelling — Find recurring maintenance costs independently</a> |
 | 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
-| 2026-12-22 | issued | <a href="active/joint_inversion_p8c_colour_inference.md">Joint inversion phase 8c: validation chain for the multi-wavelength…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | issued | <a href="active/joint_inversion_p8c_colour_inference.md">Joint inversion phase 8c: validation chain for the multi-wavelength…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p8b_colour_profiling.md">Joint inversion phase 8b: profile the multi-wavelength likelihood</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p8a_colour_figures.md">Joint inversion phase 8a: multi-wavelength figures and their Eyes…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
@@ -3910,12 +3919,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/small_datasets_interpolated_source_plot_reshape.md">Interpolated source plot fails to reshape under PYAUTO_SMALL_DATASETS</a> |
 | 2026-12-22 | issued | <a href="active/heart_incident_verification_and_dashboard.md">Heart incidents: verified recovery and the dashboard section</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autolens_workspace/multi_dataset_mask_loop_repeats_last_dataset.md">Five multi_dataset tutorials fit their last dataset several times…</a> |
-| 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-22 | issued | <a href="active/cluster_usability_certified_solve_speed.md">---</a> |
 | 2026-12-21 | filed | <a href="draft/bug/autolens_workspace_developer/jax_profiling_delaunay_log_det_h_after_682.md">jax_profiling delaunay scripts: step-by-step log evidence is -inf…</a> |
@@ -3925,12 +3934,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | issued | <a href="active/positions_source_jacobian_default_rerun_note.md">Note in autolens_profiling that plain source-plane lane values…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy_workspace/maint_config_autogalaxy_workspace_config_notation_yaml_label_label.md">Maintenance: library config key <code>label.label.mass_ap</code> is absent from…</a> |
-| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
@@ -3940,12 +3949,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
-| 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-16 | filed | <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
@@ -3955,7 +3964,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
-| 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
 
 </details>
 
@@ -3969,11 +3977,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 ## Hygiene
 
-7 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
+8 prompt(s) without a metadata header — they show no facets above. Re-home or re-run intake on them when touched.
 
 <details>
 <summary>Headerless prompts</summary>
 
+- `draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md`
 - `draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough.md`
 - `draft/docs/autolens_assistant/cosmos_web_ring_guided_walkthrough_p2_greeting.md`
@@ -3984,7 +3993,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-140 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+141 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3995,6 +4004,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit/model_figures_epic.md`
 - `draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md`
 - `draft/feature/autogalaxy/piemass_potential.md`
+- `draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md`
 - `draft/feature/autolens/cluster_usability.md`
 - `draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md`
 - `draft/feature/autolens/magnification_maps_visualization.md`
@@ -4028,8 +4038,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
-- _… and 100 more_
+- _… and 101 more_
 
 </details>
 

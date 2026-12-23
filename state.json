@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 28 in flight",
-  "updated": "2026-12-23T04:14:48Z",
+  "updated": "2026-12-23T09:35:48Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,6 +46,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Joint fits with colour regularization crash when plotting after a JAX fit \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/778",
+      "prompt": "Use the start-dev skill. active/joint_colour_covariance_fails_after_jax_fit.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Joint figures: one source and one stack grid per band \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/906",
       "prompt": "Use the start-dev skill. active/joint_figures_one_source_and_stack_per_band.md"
@@ -73,6 +79,12 @@
       "text": "Joint inversion phase 8b: profile the multi-wavelength likelihood \u2014 workspace-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/575",
       "prompt": "Use the start-dev skill. active/joint_inversion_p8b_colour_profiling.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Joint inversion phase 8c: validation chain for the multi-wavelength likelihood \u2014 workspace-shipped, awaiting-merge; its JAX legs need https://github.com/PyAutoLabs/PyAutoArray/pull/778",
+      "url": "https://github.com/PyAutoLabs/autolens_inference/pull/94",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p8c_colour_inference.md"
     },
     {
       "severity": "yellow",
@@ -113,18 +125,6 @@
     {
       "severity": "yellow",
       "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoLens's release: Joint inversion phase 3: same_wavelength examples in autolens_workspace",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/766",
       "prompt": "Use the start-dev skill. active/joint_inversion_p3_same_wavelength.md"
     }
