@@ -8,11 +8,13 @@ Autonomy: supervised
 Consequence: judge
 Unattended: never
 Difficulty: large
+Issue: https://github.com/PyAutoLabs/autolens_profiling/issues/579
+Issued: 2026-12-23
 Epic: adaptation-pulse-insight
 Phase: 6
 Witness: quadratic, near-zero, kinked and wrong-gradient cases are told apart; every existing gradient record and the frozen snapshot stay valid
 
-Phase 6 of [Adaptation](../pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
+Phase 6 of [Adaptation](../draft/feature/pyautobrain/adaptation_pulse_insight_epic.md). Read "Plan (2026-12-22)" there first. The human merges.
 
 Extend `scripts/misc/tooling/gradient_witness.py`, `scripts/misc/gradient/harness.py` and `fd_sweep.py`. Cost, first-run time, memory and a 13-step check at one point already exist.
 

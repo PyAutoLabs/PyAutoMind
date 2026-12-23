@@ -24,7 +24,7 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 3. [Show gradients on Pulse from the existing records](../../../complete/2026/12/pulse-gradient-section.md)
 4. [Cards for small local experiments](../../../complete/2026/12/adaptation-local-cards.md)
 5. [Measure likelihood properties](../../../complete/2026/12/lens-likelihood-properties.md)
-6. [Measure gradient smoothness at more than one point](../autolens_profiling/lens_gradient_continuity.md)
+6. [Measure gradient smoothness at more than one point](../../../active/lens_gradient_continuity.md)
 7. [Show likelihood properties on Pulse](../../../complete/2026/12/pulse-likelihood-properties.md)
 8. [Run bounded inference experiments](../../../complete/2026/12/insight-local-experiments.md)
 9. [Schedule runtime, property and gradient experiments](../pyautopulse/pulse_experiment_cards.md)
@@ -60,6 +60,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - 'change it to "Not yet" when it isn't smooth': the gradient advice, when the smoothness check has failed.
   - "prm phases 5 and 7 when green", then "publish the first two results once everything is merged".
 - 2026-12-23: phases 5 and 7 merged (autolens_profiling#574, PyAutoPulse#119) and closed out. The first two results were published the same day (autolens_profiling#577): weak lensing is Stable, Smooth and Agrees; the source-plane point source is Stable, Rough and Unclear, so its gradient advice is "Not yet". **Next: phase 6.**
+- 2026-12-23: phase 6 started in auto mode on the human's word ("Phase 6 and 7 auto mode"): https://github.com/PyAutoLabs/autolens_profiling/issues/579. Phase 7 was already merged, so the human chose phase 9 to follow it.
 
 ## Plan (2026-12-22)
 
