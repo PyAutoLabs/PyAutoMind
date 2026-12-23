@@ -267,7 +267,8 @@
 ## autogalaxy-multi-dataset-mask-loop
 - issue: https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298
 - prompt: active/autogalaxy_multi_dataset_mask_loop.md
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/299
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/autogalaxy-multi-dataset-mask-loop
 - repos:

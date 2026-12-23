@@ -1973,7 +1973,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/autogalaxy_multi_dataset_mask_loop.md">Six autogalaxy multi_dataset tutorials fit their last dataset several times</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298">issue #298</a> — issued 2026-12-23 — workspace-dev</summary>
+<details><summary>📋 <a href="active/autogalaxy_multi_dataset_mask_loop.md">Six autogalaxy multi_dataset tutorials fit their last dataset several times</a> — <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/issues/298">issue #298</a> — issued 2026-12-23 — workspace-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autogalaxy_workspace/pull/299">autogalaxy_workspace#299</a></summary>
 
 ```
 Use the start-dev skill. active/autogalaxy_multi_dataset_mask_loop.md
