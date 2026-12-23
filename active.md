@@ -226,19 +226,6 @@
 - repos:
   - PyAutoBrain: feature/remodelling-discovery
 
-## heart-incident-dashboard
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/933
-- issued: 2026-12-22
-- session: Claude desktop (WSL), e6929bc0-0574-455f-b302-a5e438df4f40
-- status: awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/940
-- prompt: active/heart_incident_verification_and_dashboard.md
-- worktree: ~/Code/PyAutoLabs-wt/heart-incident-dashboard
-- tier: supervised, --auto launched by the human in chat 2026-12-22 ("Continue auto mode"); ends at PR-open; merge mode: human /prm
-- coordination: stacked on heart-recovery-in-auto (PyAutoBrain#937), same epic and session; merges after it; shares PyAutoBrain with remodelling-discovery, approved by the human in chat 2026-12-22
-- repos:
-  - PyAutoBrain: feature/heart-incident-dashboard
-
 ## cluster-stacked-deflections
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/972
 - issued: 2026-12-23
