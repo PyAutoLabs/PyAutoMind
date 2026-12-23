@@ -32,7 +32,8 @@
 ## multi-dataset-mask-loop
 - issue: https://github.com/PyAutoLabs/autolens_workspace/issues/770
 - prompt: active/multi_dataset_mask_loop_repeats_last_dataset.md
-- status: workspace-dev
+- status: workspace-shipped, awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/771
 - autonomy: supervised
 - worktree: ~/Code/PyAutoLabs-wt/multi-dataset-mask-loop
 - repos:

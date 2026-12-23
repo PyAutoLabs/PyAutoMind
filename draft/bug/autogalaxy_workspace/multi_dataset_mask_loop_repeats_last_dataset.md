@@ -1,0 +1,19 @@
+# Six autogalaxy multi_dataset tutorials fit their last dataset several times
+
+Type: bug
+Target: autogalaxy_workspace
+Repos:
+- autogalaxy_workspace
+Difficulty: small
+Autonomy: supervised
+Priority: high
+Status: formalised
+Consequence: judge
+Witness: after masking, each entry of `dataset_list` equals its own dataset's data and noise map
+Unattended: ready
+Lane: any
+Filed: 2026-12-23
+
+The same bug as PyAutoLabs/autolens_workspace#770: `dataset.apply_mask(mask=mask) for imaging, mask in zip(dataset_list, mask_list)` never uses `imaging`. On `main` on 2026-12-23, under `scripts/multi_dataset/`: `modeling.py`, and `modeling.py` in `features/dataset_offsets`, `features/one_by_one`, `features/pixelization`, `features/same_wavelength` and `features/wavelength_dependence`.
+
+Fix: `for dataset, mask in zip(...)`, then regenerate the notebooks.
