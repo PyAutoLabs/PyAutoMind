@@ -247,13 +247,17 @@
 - issues: https://github.com/PyAutoLabs/PyAutoLens/issues/976
 - issued: 2026-12-23
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8PXUNALSzQU4s6LdWh
-- status: library-dev
+- status: library-shipped, workspace-pending
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/977
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/977
 - prompt: active/joint_inversion_combined_adapt_image.md
 - epic: joint-inversion (phase 8d)
-- note: the witness script (autolens_workspace_developer) follows the library PRs and is not claimed yet
-- progress: library code pushed to both branches 2026-12-23, full test suites pass, no PRs opened yet; next: PRs (PyAutoGalaxy first), then the witness script
+- progress: library PRs open 2026-12-23 (merge PyAutoGalaxy#911 first); the witness script is being written in autolens_workspace_developer
 - tier: judge — merge mode: human /prm
 - coordination: cluster-stacked-deflections shares both repos on its own branch; the files do not overlap (human override, in chat 2026-12-23)
 - repos:
   - PyAutoGalaxy: claude/youthful-davinci-ow77ul
   - PyAutoLens: claude/youthful-davinci-ow77ul
+  - autolens_workspace_developer: claude/youthful-davinci-ow77ul
