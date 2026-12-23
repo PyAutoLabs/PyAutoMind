@@ -1,3 +1,11 @@
+`hold_clock` now holds the clock in modules a test loaded unregistered, so `test_the_cards_are_unchanged_without_a_results_site` no longer fails when a second ticks over. Test code only. Merged on the human's "Merge when green".
+
+- `load_module(..., register=False)` leaves a module out of `sys.modules`, which is where `hold_clock` looked. The helper now remembers those modules itself, so no test has to ask.
+- Full suite 5,972 passed; independent review CLEAN. The new test compares exact times, so it fails without the fix with no luck involved.
+- Survey: a second full run with a clock that moves one second at every read found no other such test. It can miss output that shows only minutes, and subprocesses.
+
+## Original prompt
+
 # Hold the clock in modules loaded unregistered
 
 Type: bug
