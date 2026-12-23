@@ -274,3 +274,12 @@
 - note: no repo claim, branch or worktree. Tested patch (219 to 198 lines) is in the question comment; the worker commit hook refuses every PyAutoMind commit and the ledger refuses skills/, so a shift cannot ship it.
 - next: on option 1, a non-shift --auto session applies the patch on feature/trim-create-issue-skill, runs the review and opens the PR for /prm
 - tier: judge — merge mode: human /prm
+
+## maint-no-run-ep-parity
+- issue: https://github.com/PyAutoLabs/autofit_workspace_test/issues/136
+- session: shift worker 2026-12-23-am (863fe324-8fcd-464d-955d-bdfa9a755f42)
+- status: workspace-dev
+- prompt: active/maint_no_run_autofit_workspace_test_graphical_ep_parity_py.md
+- worktree: ~/Code/PyAutoLabs-wt/maint-no-run-ep-parity
+- repos:
+  - autofit_workspace_test: feature/maint-no-run-ep-parity
