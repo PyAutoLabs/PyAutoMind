@@ -1,3 +1,18 @@
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/978
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/979
+- related-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912, https://github.com/PyAutoLabs/PyAutoHeart/pull/419
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/979
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912
+- summary: `negative_kappa_from` solves the truncation radius for all concentration nodes at once (Newton in the logs) on 40 fixed Gauss-Legendre nodes, in place of one `fsolve` per point of a nested adaptive integral. Signature, mass integral, halo sampling and seeds unchanged; `quad_limit` / `quad_epsrel` now apply only to the mass integral.
+- witness: default `LOSSampler(...).galaxies_from()` 17.6 s to 0.4 s (local), same 1354 galaxies; `negative_kappa_from` equal to the previous implementation to 5e-15 relative in six cases of redshift, mass range, scatter and truncation factor.
+- also merged from the same session: CI speed. The autolens and autogalaxy suites were made safe under pytest-xdist (PyAutoLens#979, PyAutoGalaxy#912), then `lib-tests.yml` was set to run them on 4 workers and to use sysmon coverage for every package (PyAutoHeart#419). Local, warm caches: autolens 249-307 s, autogalaxy 154 s.
+- also in PyAutoHeart#419: `ci_timing` skips elapsed times over 24 h, because GitHub rewrites `updated_at` on runs about 3.5 months after they end.
+- not verified at close-out: the parallel workflow on GitHub runners. The merge runs on `main` started on the old workflow.
+- not run: independent review and workspace smoke tests.
+
+## Original prompt
+
 # Speed up the LOSSampler negative-kappa integral
 
 Type: refactor

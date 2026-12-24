@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2906 records across 12 buckets.
+2907 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -321,6 +321,7 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-multi-plane](2026/12/los-shear-multi-plane.md)
 - [los-shear-prediction](2026/12/los-shear-prediction.md)
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
+- [lossampler-negative-kappa-speed](2026/12/lossampler-negative-kappa-speed.md) — `negative_kappa_from` solves the truncation radius for all concentration nodes at once (Newton in the logs) on…
 - [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
 - [maint-artifacts-certified-jax-tables](2026/12/maint-artifacts-certified-jax-tables.md)
 - [maint-ci-pyautoeyes-pages-dashboard](2026/12/maint-ci-pyautoeyes-pages-dashboard.md)

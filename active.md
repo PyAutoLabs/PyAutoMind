@@ -228,19 +228,6 @@
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
-## lossampler-negative-kappa-speed
-- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/978
-- issued: 2026-12-24
-- session: claude-code cloud, https://claude.ai/code/session_016nhQ8PUwJckd6spMeohEWA
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/979
-- related-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912 (merge first, with the PyAutoLens PR), https://github.com/PyAutoLabs/PyAutoHeart/pull/419 (merge last: turns on parallel library tests)
-- prompt: active/speed_up_the_lossampler_negative_kappa_integral.md
-- conflict-override: cluster-stacked-deflections shares PyAutoLens on its own branch (different files; the human asked for this task here, 2026-12-24)
-- tier: supervised — merge mode: human /prm
-- repos:
-  - PyAutoLens: claude/eloquent-newton-grvqn6
-
 ## remodelling-digest
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/952
 - issued: 2026-12-24
