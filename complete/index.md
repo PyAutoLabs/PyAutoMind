@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2918 records across 12 buckets.
+2920 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -500,8 +500,10 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
+- [sparse-inversion-ignores-profile-subtracted-image](2026/12/sparse-inversion-ignores-profile-subtracted-image.md)
 - [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
 - [sparse-terms-field-test](2026/12/sparse-terms-field-test.md)
+- [sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light](2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md)
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
