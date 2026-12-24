@@ -8,6 +8,8 @@ Difficulty: small
 Autonomy: human-required
 Priority: normal
 Status: formalised
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/913
 Consequence: judge
 Witness: The checks below give the same results before and after the change.
 Review-minutes: 9
