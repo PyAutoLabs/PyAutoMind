@@ -1,19 +1,4 @@
 
-## metacognition-pilot
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/956
-- issued: 2026-12-24
-- session: claude-code cloud session, https://claude.ai/code/session_016nhQ8NtqDigmk9ecXNtPTc
-- location: cloud container (no task worktree)
-- status: library-shipped, awaiting-merge (human in chat 2026-12-24: "yes write up phase 4 and file the cost test draft do the second half of the orchestrator one shot")
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/957
-- prompt: active/metacognition_independent_scientific_critique.md
-- repos:
-  - PyAutoBrain: claude/peaceful-keller-77yzxy
-- summary: |
-    All four phases built. Recommendation: run it on request before an Adaptation verdict is ruled, not as its own process. An independent code review found eight issues, all fixed.
-    Human in chat 2026-12-24: do not change the actual solver without consent. No solver was changed or run. The cost test is filed as draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md and needs a human go.
-- tier: judge — merge mode: human /prm (effective level supervised)
-
 ## matern-evidence-without-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22
