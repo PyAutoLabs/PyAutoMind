@@ -1,5 +1,23 @@
 # Consolidation: software lessons only
 
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/961
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/962 (merged `56706f0f`)
+- memory-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/161 (merged `e1293e05`)
+- summary: |
+    Consolidation is a software-only process. Lessons about science go to `out_of_scope` with a reason, including lessons supplied by hand. Cortex records never count and are never opened. A development record that names a science project counts only if the independent reviewer says the lesson is software. Every Memory wiki can be read, but only `wiki/methods` can be suggested for changes. The finder reads PyAutoMind only and includes work on our own organs.
+- experiment steps: `adaptation resume` refuses a merged results step whose prompt has no `## Step result`. Before this, Consolidation treated that section as part of the request and missed the result.
+- pilot: the first batch ran under a broader scope. Its data files are unchanged and labelled as history; replay them at `e5ec5d06`. The human had the SLACS shear lesson removed from Memory because it is science. The other six stay, including Lenstool, which guides point-source development.
+- evidence: full Brain suite 6189 passed, 452 skipped; Memory 295 passed; CI green on f323a9a0 and 8249db4a.
+- review: one independent review of the first commit gave five findings, all fixed. The fixes and the experiment-step rule had no further review.
+- limits: code cannot judge purpose, so a scientific lesson from an ordinary software record that names a real library is only caught by the reviewer. Quotes are checked against the Mind record, not the results table behind it. No real batch has run under the new scope.
+- open: Memory has no wiki for lessons about testing, releases and workflows. Each one goes to the human until a real batch shows how many there are.
+- merge: human in chat, "Prm", with both PRs green.
+
+## Original prompt
+
+# Consolidation: software lessons only
+
 Type: refactor
 Target: PyAutoBrain
 Repos:
@@ -18,7 +36,7 @@ Review-minutes: 14
 Unattended: never
 Lane: any
 
-Follows [the pilot](../complete/2026/12/consolidation-pilot.md), whose first batch ran under the earlier, broader scope. That record and its results are history and stay as they are.
+Follows [the pilot](consolidation-pilot.md), whose first batch ran under the earlier, broader scope. That record and its results are history and stay as they are.
 
 ## Request
 
