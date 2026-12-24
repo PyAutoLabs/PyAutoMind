@@ -1,3 +1,12 @@
+# NFWVirialMassConcSph under JAX when only a redshift is free
+
+Merged PyAutoGalaxy#918 at 273ddaa1. Closes PyAutoGalaxy#915.
+kappa_s_and_scale_radius passes all five inputs to xp_from, so a free redshift with a fixed mass and concentration no longer raises a tracer error. It was an error, never a wrong number, and NumPy results are unchanged. A test covers the value and gradient of each input by itself. The related Ludlow and Duffy limits are filed separately.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918
+
+## Original prompt
+
 # `NFWVirialMassConcSph` fails under JAX when only a redshift is free
 
 Type: bug

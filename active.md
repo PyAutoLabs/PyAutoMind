@@ -240,22 +240,10 @@
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
 - worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
-- conflict-override: nfw-virial-traced-redshift may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
 - repos:
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
-
-## nfw-virial-traced-redshift
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915
-- issued: 2026-12-24
-- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918
-- prompt: active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
-- tier: judge — merge mode: human /prm
-- repos:
-  - PyAutoGalaxy: claude/magical-feynman-hwvm7c
 
 ## rank-cdf-rounding-ties
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/781
