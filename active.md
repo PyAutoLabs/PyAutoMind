@@ -213,3 +213,13 @@
 - proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
+
+## metacognition-software-only
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/963
+- issued: 2026-12-24
+- session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
+- status: library-dev
+- prompt: active/metacognition_software_only.md
+- repos:
+  - PyAutoBrain: claude/gracious-euler-akbiby
+- tier: judge — merge mode: human /prm
