@@ -218,8 +218,33 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/963
 - issued: 2026-12-24
 - session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964
 - prompt: active/metacognition_software_only.md
+- repos:
+  - PyAutoBrain: claude/gracious-euler-akbiby
+- tier: judge — merge mode: human /prm
+
+## adaptation-no-cortex-results
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/965
+- issued: 2026-12-24
+- session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
+- status: library-dev
+- prompt: active/adaptation_no_cortex_results.md
+- conflict-override: shares PyAutoBrain#964 and its branch with metacognition-software-only (same session, one branch per repository)
+- repos:
+  - PyAutoBrain: claude/gracious-euler-akbiby
+  - PyAutoPulse: claude/gracious-euler-akbiby
+  - PyAutoInsight: claude/gracious-euler-akbiby
+- tier: judge — merge mode: human /prm
+
+## metacognition-sampler-validation-form
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/966
+- issued: 2026-12-24
+- session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
+- status: library-dev
+- prompt: active/metacognition_sampler_validation_form.md
+- conflict-override: shares PyAutoBrain#964 and its branch with metacognition-software-only (same session, one branch per repository)
 - repos:
   - PyAutoBrain: claude/gracious-euler-akbiby
 - tier: judge — merge mode: human /prm
