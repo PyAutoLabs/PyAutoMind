@@ -250,7 +250,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev (built and reviewed; PyAutoGalaxy#916 merged 2026-12-24, so one PR can open now)
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/917
 - prompt: active/test_that_no_sparseterms_field_is_silently.md
 - tier: judge — merge mode: human /prm
 - coordination: shares PyAutoGalaxy with nfw-virial-traced-redshift (same session, one PR at a time)
