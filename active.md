@@ -223,7 +223,40 @@
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
 - worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
+- conflict-override: analysis-constructor-forwarders may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
+- conflict-override: sparse-terms-field-test may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
+- conflict-override: nfw-virial-traced-redshift may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
 - repos:
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
+
+## analysis-constructor-forwarders
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/913
+- issued: 2026-12-24
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
+- status: library-dev
+- prompt: active/remodelling_b8fc81191b5a.md
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoGalaxy: claude/magical-feynman-hwvm7c
+
+## sparse-terms-field-test
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914
+- issued: 2026-12-24
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
+- status: library-dev
+- prompt: active/test_that_no_sparseterms_field_is_silently.md
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoGalaxy: claude/magical-feynman-hwvm7c
+
+## nfw-virial-traced-redshift
+- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915
+- issued: 2026-12-24
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
+- status: library-dev
+- prompt: active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoGalaxy: claude/magical-feynman-hwvm7c

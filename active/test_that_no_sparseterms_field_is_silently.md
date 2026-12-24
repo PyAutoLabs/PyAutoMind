@@ -8,6 +8,8 @@ Difficulty: small
 Autonomy: supervised
 Priority: normal
 Status: formalised
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914
 Consequence: judge
 Witness: Adding a field to `aa.SparseTerms` without saving it, or listing it as deliberately not saved, fails a named test. Removing any one saved field from the reader or the writer fails it too.
 Review-minutes: 9
