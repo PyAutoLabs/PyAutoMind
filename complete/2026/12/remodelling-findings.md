@@ -1,3 +1,10 @@
+# Remodelling findings and rulings — phase 4
+
+Merged PyAutoBrain#947 at dcff7a1. Closes PyAutoBrain#946.
+One record per reviewed pair of files, in `batches/remodelling/findings.jsonl`. Reviews and the human's rulings only grow, and new evidence reopens a deferred or declined finding. Discovery is run again before a review is recorded. The PyAutoGalaxy review for Gate B is recorded with 13 findings; two proposals wait for a ruling. All four checks passed. The fixes made after code review were not independently reviewed again. A quoted comment's author is not checked.
+
+## Original prompt
+
 # Remodelling — Remember findings and human decisions
 
 Type: feature
