@@ -229,7 +229,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/965
 - issued: 2026-12-24
 - session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
-- status: library-dev
+- status: library-shipped, awaiting-merge; Pulse and Insight branches pushed, no PRs opened yet
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964
 - prompt: active/adaptation_no_cortex_results.md
 - conflict-override: shares PyAutoBrain#964 and its branch with metacognition-software-only (same session, one branch per repository)
 - repos:
@@ -242,7 +243,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/966
 - issued: 2026-12-24
 - session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964
 - prompt: active/metacognition_sampler_validation_form.md
 - conflict-override: shares PyAutoBrain#964 and its branch with metacognition-software-only (same session, one branch per repository)
 - repos:
