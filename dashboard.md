@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 345 |
+| [Backlog](#backlog) | 346 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -179,7 +179,7 @@ Use the start-dev skill. draft/bug/workspaces/restore_multiple_sources_lensing_o
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 75
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 76
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2150,7 +2150,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 258 · local-dev 37 · ral 32 · wsl-data 22 · gpu 2
+Lanes: any 259 · local-dev 37 · ral 32 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3509,7 +3509,7 @@ Use the start-dev skill. draft/maintenance/science_projects/hardware_auto_select
 </details>
 
 <details>
-<summary><b>docs</b> — 20</summary>
+<summary><b>docs</b> — 21</summary>
 
 <details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
 
@@ -3531,6 +3531,14 @@ Use the start-dev skill. draft/docs/workspaces/preloads_advanced_workspace_guide
 
 ```
 Use the start-dev skill. draft/docs/autolens_workspace/interferometer_primary_beam_example.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/docs/autofit/say_how_many_inner_steps_af_nss.md">Say how many inner steps af.NSS needs</a> — autofit · small · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/docs/autofit/say_how_many_inner_steps_af_nss.md
 ```
 
 </details>
@@ -3926,7 +3934,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-136 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+137 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3971,7 +3979,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md`
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
-- _… and 96 more_
+- _… and 97 more_
 
 </details>
 
