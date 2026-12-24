@@ -52,8 +52,8 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
 5. [Register the Remodelling review process](../../../complete/2026/12/remodelling-process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949) merged at d6ed888 on 2026-12-24.
 6. [Allocate bounded read-only reviews in Auto](../../../complete/2026/12/remodelling-shift-reviews.md) — approved on 2026-12-23, [#950](https://github.com/PyAutoLabs/PyAutoBrain/issues/950) → [PR #951](https://github.com/PyAutoLabs/PyAutoBrain/pull/951) merged at c6fafe0 on 2026-12-24.
-7. [Report reviews in the shift digest and activity feed](../../../active/remodelling_digest_and_activity.md) — approved on 2026-12-23, [#952](https://github.com/PyAutoLabs/PyAutoBrain/issues/952)
-8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
+7. [Report reviews in the shift digest and activity feed](../../../active/remodelling_digest_and_activity.md) — approved on 2026-12-24, [#952](https://github.com/PyAutoLabs/PyAutoBrain/issues/952) → [PR #953](https://github.com/PyAutoLabs/PyAutoBrain/pull/953) open.
+8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — approved on 2026-12-24. Built; its issue and PR wait for phase 7 to merge.
 9. [Publish the dedicated Remodelling dashboard](remodelling_dashboard.md) — held
 10. [Measure whether subsequent changes became simpler](remodelling_effectiveness.md) — held
 11. [Extend review coverage one repository boundary at a time](remodelling_cross_repo_coverage.md) — held
@@ -109,3 +109,15 @@ A fresh reviewer read PyAutoGalaxy as it is now: 255 commits, 65 leads, no gaps,
 - **Phase 5** registers Remodelling (architecture orchestrator) with a read-only `review` executor that the registry never lets merge.
 - **Phase 6** lets a brief opt in by naming reviews. One runs at a time, in room no task wants, within 45 minutes and 500,000 tokens. The process becomes `live`, so naming the block is the only switch.
 - **For Gate C:** a review waits while any task claims its library, and unused share moves to busy processes. On 2026-12-23 PyAutoGalaxy and PyAutoLens were both claimed. Busy shifts may therefore run few reviews. No real shift has run one yet.
+
+## Gate C evidence, 2026-12-24
+
+Gate C follows phase 7 and is the human's to rule on. This is the evidence so far. **All of it comes from replayed shifts in tests. No real shift has run a review.**
+
+- **Mixed work:** in a replayed shift with development, maintenance and a review, the review started no PR worker and took no lease. It held one session slot and gave it up when a task needed it.
+- **Budget:** each review is capped at 45 minutes, 500,000 tokens and its process's share. Tests cover each cap, a stop that fails, an unreadable review and the end of the shift.
+- **Attribution:** the digest and the feed agree on reviews, findings and tokens, and no work is borrowed from another process. A mismatch is published as a problem.
+- **Known gap:** no test covers losing the note written straight after a session launches. A crash at that moment could leave a session the shift does not know about.
+- **Open doubt:** a review waits while any task claims its library, and busy processes take unused share first. Busy shifts may run few reviews.
+
+**Assessment:** the limits and accounting are ready for one real trial. They do not yet show that reviews are useful or affordable in a real shift. The cheapest real evidence is one shift whose brief names one review.
