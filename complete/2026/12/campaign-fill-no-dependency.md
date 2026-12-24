@@ -1,3 +1,14 @@
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1893
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1893
+- epic: hpc-campaign (phase 5e, last item)
+- summary: `submit --no-dependency` resubmits missing campaign tasks without waiting on the upstream array. It is refused, naming the stage, unless every output of the upstream stage passes its success check. The default submit is unchanged.
+- decision: the whole upstream stage must be complete, not only the tasks being resubmitted, so one permanently failed upstream object blocks the mode for that stage.
+- not verified: real Slurm.
+- not run: independent review and workspace smoke tests. Before merging, the PR was tested merged with that day's main: campaign, sneaky-map and mcmc tests, 301 passed, 1 skipped, together with #1890.
+
+## Original prompt
+
 # autofit.campaign: a fill or straggler submit with no dependency on the upstream array
 
 Type: feature

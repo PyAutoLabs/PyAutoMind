@@ -1,3 +1,12 @@
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/764
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/764
+- summary: `Mapper.mapping_matrix_over_sampled` returns one row per sub-pixel for adaptive over-sampling. It used the first pixel's sub-size for all of them. No production code calls the property, so no fit was affected.
+- the prompt's main claim was dropped, not fixed: the JAX compile cost of a non-uniform `over_sample_size_pixelization` did not reproduce (median compile 4.17 s uniform, 4.14 s adaptive on `source_pix2`; 5.18 s and 5.38 s on `mass_total`). What caused the original 12 s against 38 s is unknown. Not tested: `simultaneous.py`, a Delaunay mesh, a GPU, the September JAX version.
+- not run: independent review and workspace smoke tests. Before merging, the PR was tested merged with that day's main: `test_autoarray/inversion`, 1749 passed, 7 skipped.
+
+## Original prompt
+
 # A non-uniform `over_sample_size` costs several times more JAX compile than a uniform one
 
 Type: bug

@@ -283,6 +283,7 @@ Propose other features that would make large-scale analysis better. Candidates t
 - 2026-12-14 — 5f SED status_root COMPLETE (human /prm): euclid#152 merged (aab34ded), issue euclid#149 closed, record `complete/2026/12/dr1-campaign-sed-status-root.md`; PyAutoFit per-stage status_root released in 2026.12.14.1. 5f remaining: `draft/feature/euclid/dr1_campaign_zip_success_checks.md`.
 - 2026-12-18 — 5e zip_complete pattern COMPLETE (human /prm): PyAutoFit#1881 merged (c777c191), issue #1880 closed, record `complete/2026/12/campaign-zip-complete-pattern.md`; not yet released. 5f `draft/feature/euclid/dr1_campaign_zip_success_checks.md` is unblocked (its Blocked-by removed). 5e remaining: `campaign_fill_submit_without_dependency.md`.
 - 2026-12-19 — 5f zip success checks COMPLETE (human /prm): euclid#154 merged, issue euclid#153 closed, record `complete/2026/12/dr1-campaign-zip-success-checks.md`; `dr1.yaml` declares a `zip_complete` check on vis_lp, vis_pix and sed (`sersic_lens_model/vis`). Phase 5f is done; the checks need a PyAutoFit release carrying #1881 on RAL. 5e remaining: `campaign_fill_submit_without_dependency.md`.
+- 2026-12-24 — 5e no-dependency submit COMPLETE (human /prm): PyAutoFit#1893 merged (6ac3ed41), record `complete/2026/12/campaign-fill-no-dependency.md`; not yet released. Phase 5e is done.
 
 ## Answers from the human
 - Q7 (2026-11-18, ruling no-next-phase, shift ready-2026-11-18): (a) file the next phase's prompt — the human asked for it to be done now

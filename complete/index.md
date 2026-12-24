@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2912 records across 12 buckets.
+2916 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -151,6 +151,7 @@ markers; everything below GENERATED is rebuilt.
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
 - [brief-unblock-table](2026/12/brief-unblock-table.md)
+- [campaign-fill-no-dependency](2026/12/campaign-fill-no-dependency.md) — `submit --no-dependency` resubmits missing campaign tasks without waiting on the upstream array. It is refused…
 - [campaign-per-stage-status-root](2026/12/campaign-per-stage-status-root.md)
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
 - [campaign-zip-complete-pattern](2026/12/campaign-zip-complete-pattern.md)
@@ -350,6 +351,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-causes](2026/12/maintenance-causes.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
 - [maintenance-shifts-skip-mind-code-tasks](2026/12/maintenance-shifts-skip-mind-code-tasks.md) — Maintenance shifts still file findings that edit PyAutoMind files, but never name them or spend a cap slot on …
+- [mapping-matrix-over-sampled-adaptive](2026/12/mapping-matrix-over-sampled-adaptive.md) — `Mapper.mapping_matrix_over_sampled` returns one row per sub-pixel for adaptive over-sampling. It used the fir…
 - [mapping-overlay-follow-ups](2026/12/mapping-overlay-follow-ups.md) — Mapping overlay follow-ups: empty mappings raise, one label per piece, regions zoom (PyAutoArray); regions=/in…
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
@@ -373,6 +375,7 @@ markers; everything below GENERATED is rebuilt.
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [north-arrow-dataset-plots](2026/12/north-arrow-dataset-plots.md)
 - [north-arrow-fit-subplots](2026/12/north-arrow-fit-subplots.md)
+- [north-arrow-point-source](2026/12/north-arrow-point-source.md) — `PointDataset` gains `sky_frame` ("unknown" by default, or "north_up"). Point-source position panels draw the …
 - [north-up-a1-dataset-stamps](2026/12/north-up-a1-dataset-stamps.md)
 - [north-up-a2-coordinate-conversion](2026/12/north-up-a2-coordinate-conversion.md)
 - [north-up-b-default-switch](2026/12/north-up-b-default-switch.md)
@@ -406,6 +409,7 @@ markers; everything below GENERATED is rebuilt.
 - [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
 - [point-json-regime](2026/12/point-json-regime.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
+- [pooled-emcee-zeus-wrong-likelihoods](2026/12/pooled-emcee-zeus-wrong-likelihoods.md) — `SneakyPool` returns results in the order of its arguments. It returned them in finishing order, so multi-core…
 - [positions-source-jacobian-default-rerun-note](2026/12/positions-source-jacobian-default-rerun-note.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
