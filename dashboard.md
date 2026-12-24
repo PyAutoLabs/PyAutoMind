@@ -1955,7 +1955,7 @@ Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.m
 
 </details>
 
-<details><summary>📋 <a href="active/consolidation_retain_reusable_lessons.md">Consolidation — retain reusable lessons</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/958">issue #958</a> — issued 2026-12-24 — library-dev</summary>
+<details><summary>📋 <a href="active/consolidation_retain_reusable_lessons.md">Consolidation — retain reusable lessons</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/958">issue #958</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/959">PyAutoBrain#959</a></summary>
 
 ```
 Use the start-dev skill. active/consolidation_retain_reusable_lessons.md
