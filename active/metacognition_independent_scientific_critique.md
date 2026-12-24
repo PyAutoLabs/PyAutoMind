@@ -7,7 +7,10 @@ Repos:
 Difficulty: large
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
+Filed: 2026-12-22
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/956
 Consequence: judge
 Witness: Replay a mesh speed comparison with missing accuracy controls and a matched comparison. Flag the missing control only in the former and propose a discriminating test without submitting compute.
 Review-minutes: 14

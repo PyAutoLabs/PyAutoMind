@@ -1,4 +1,18 @@
 
+## metacognition-pilot
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/956
+- issued: 2026-12-24
+- session: claude-code cloud session, https://claude.ai/code/session_016nhQ8NtqDigmk9ecXNtPTc
+- location: cloud container (no task worktree)
+- status: awaiting-input, halfway check-in (human in chat 2026-12-24: "one shot metacognition to half way through and ill then check in")
+- prompt: active/metacognition_independent_scientific_critique.md
+- repos:
+  - PyAutoBrain: claude/peaceful-keller-77yzxy
+- summary: |
+    Four phases on one branch. Phase 1 (control check) and phase 2 (independent review and draft Adaptation card) are built and pushed: `agents/physiology/_metacognition.py`, `docs/concepts/metacognition.md`. Full Brain suite 6006 passed. No PR open and no independent code review yet.
+    Next, after the human's check-in: phase 3, an independent session reviews one completed claim the human picks; then phase 4, the recommendation.
+- tier: judge — merge mode: human /prm (effective level supervised)
+
 ## matern-evidence-without-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22
