@@ -238,6 +238,7 @@
 - status: library-dev
 - prompt: active/remodelling_b8fc81191b5a.md
 - tier: judge — merge mode: human /prm
+- coordination: shares PyAutoGalaxy with sparse-terms-field-test and nfw-virial-traced-redshift (same session, one PR at a time)
 - repos:
   - PyAutoGalaxy: claude/magical-feynman-hwvm7c
 
@@ -248,6 +249,7 @@
 - status: library-dev
 - prompt: active/test_that_no_sparseterms_field_is_silently.md
 - tier: judge — merge mode: human /prm
+- coordination: shares PyAutoGalaxy with analysis-constructor-forwarders and nfw-virial-traced-redshift (same session, one PR at a time)
 - repos:
   - PyAutoGalaxy: claude/magical-feynman-hwvm7c
 
@@ -258,5 +260,6 @@
 - status: library-dev
 - prompt: active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
 - tier: judge — merge mode: human /prm
+- coordination: shares PyAutoGalaxy with analysis-constructor-forwarders and sparse-terms-field-test (same session, one PR at a time)
 - repos:
   - PyAutoGalaxy: claude/magical-feynman-hwvm7c
