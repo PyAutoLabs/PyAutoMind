@@ -2128,7 +2128,7 @@ Use the start-dev skill. active/start_here_multistart_compile_time.md
 
 </details>
 
-<details><summary>📋 <a href="active/test_that_no_sparseterms_field_is_silently.md">Test that no <code>SparseTerms</code> field is silently lost on reload</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914">issue #914</a> — issued 2026-12-24 — library-dev (built and reviewed; PyAutoGalaxy#916 merged 2026-12-24, so one PR can open now)</summary>
+<details><summary>📋 <a href="active/test_that_no_sparseterms_field_is_silently.md">Test that no <code>SparseTerms</code> field is silently lost on reload</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914">issue #914</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/917">PyAutoGalaxy#917</a></summary>
 
 ```
 Use the start-dev skill. active/test_that_no_sparseterms_field_is_silently.md
