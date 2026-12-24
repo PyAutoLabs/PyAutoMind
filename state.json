@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 24 in flight",
-  "updated": "2026-12-24T13:03:40Z",
+  "updated": "2026-12-24T13:08:08Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,6 +76,12 @@
     },
     {
       "severity": "yellow",
+      "text": "RectangularBilinearAdaptImage: JAX and NumPy give different log evidences \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
+      "prompt": "Use the start-dev skill. active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Test that no `SparseTerms` field is silently lost on reload \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/917",
       "prompt": "Use the start-dev skill. active/test_that_no_sparseterms_field_is_silently.md"
@@ -100,6 +106,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#782 \u2014 RectangularBilinearAdaptImage: JAX and NumPy give different log evidences",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
@@ -114,18 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#912 \u2014 lossampler-negative-kappa-speed",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoGalaxy's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoLens PyAutoLens#979 \u2014 lossampler-negative-kappa-speed",
-      "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/979",
       "prompt": null
     }
   ]

@@ -2112,7 +2112,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md">RectangularBilinearAdaptImage: JAX and NumPy give different log evidences</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/781">issue #781</a> — issued 2026-12-24 — library-dev</summary>
+<details><summary>📋 <a href="active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md">RectangularBilinearAdaptImage: JAX and NumPy give different log evidences</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/781">issue #781</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/782">PyAutoArray#782</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
@@ -4074,6 +4074,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#782](https://github.com/PyAutoLabs/PyAutoArray/pull/782) — `active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md`
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 **PyAutoGalaxy**

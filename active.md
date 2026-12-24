@@ -273,7 +273,9 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/781
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8PXUNALSzQU4s6LdWh
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/782
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/782
 - prompt: active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
 - epic: joint-inversion
 - tier: merge mode: human /prm
