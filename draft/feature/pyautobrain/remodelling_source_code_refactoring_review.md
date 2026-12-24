@@ -53,7 +53,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 5. [Register the Remodelling review process](../../../complete/2026/12/remodelling-process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949) merged at d6ed888 on 2026-12-24.
 6. [Allocate bounded read-only reviews in Auto](../../../complete/2026/12/remodelling-shift-reviews.md) — approved on 2026-12-23, [#950](https://github.com/PyAutoLabs/PyAutoBrain/issues/950) → [PR #951](https://github.com/PyAutoLabs/PyAutoBrain/pull/951) merged at c6fafe0 on 2026-12-24.
 7. [Report reviews in the shift digest and activity feed](../../../complete/2026/12/remodelling-digest.md) — approved on 2026-12-24, [#952](https://github.com/PyAutoLabs/PyAutoBrain/issues/952) → [PR #953](https://github.com/PyAutoLabs/PyAutoBrain/pull/953) merged at e4f400ea on 2026-12-24.
-8. [Route explicitly approved findings to Growth](../../../active/remodelling_growth_handoff.md) — approved on 2026-12-24, [#954](https://github.com/PyAutoLabs/PyAutoBrain/issues/954)
+8. [Route explicitly approved findings to Growth](../../../active/remodelling_growth_handoff.md) — approved on 2026-12-24, [#954](https://github.com/PyAutoLabs/PyAutoBrain/issues/954) → [PR #955](https://github.com/PyAutoLabs/PyAutoBrain/pull/955) open.
 9. [Publish the dedicated Remodelling dashboard](remodelling_dashboard.md) — held
 10. [Measure whether subsequent changes became simpler](remodelling_effectiveness.md) — held
 11. [Extend review coverage one repository boundary at a time](remodelling_cross_repo_coverage.md) — held
