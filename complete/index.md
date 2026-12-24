@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2917 records across 12 buckets.
+2918 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -356,6 +356,7 @@ markers; everything below GENERATED is rebuilt.
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
+- [metacognition-pilot](2026/12/metacognition-pilot.md)
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
