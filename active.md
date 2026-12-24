@@ -240,3 +240,14 @@
 - tier: supervised — merge mode: human /prm
 - repos:
   - PyAutoLens: claude/eloquent-newton-grvqn6
+
+## remodelling-shift-reviews
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/950
+- issued: 2026-12-24
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
+- status: library-dev
+- prompt: active/remodelling_auto_integration.md
+- epic: remodelling (phase 6)
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoBrain: claude/magical-feynman-hwvm7c
