@@ -228,17 +228,6 @@
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
-## remodelling-process
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/948
-- issued: 2026-12-24
-- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev
-- prompt: active/remodelling_physiology_process.md
-- epic: remodelling (phase 5)
-- tier: judge — merge mode: human /prm
-- repos:
-  - PyAutoBrain: claude/magical-feynman-hwvm7c
-
 ## lossampler-negative-kappa-speed
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/978
 - issued: 2026-12-24

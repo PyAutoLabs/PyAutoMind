@@ -42,7 +42,7 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 4 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23. Phase 7 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 5 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23, and phases 7 and 8 on 2026-12-24 ("then do 8 and 7 in auto mode"). Phase 9 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
@@ -50,7 +50,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
 4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
-5. [Register the Remodelling review process](../../../active/remodelling_physiology_process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949), open; the human approved merging it once green
+5. [Register the Remodelling review process](../../../complete/2026/12/remodelling-process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949) merged at d6ed888 on 2026-12-24.
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
 8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
@@ -104,9 +104,7 @@ A fresh reviewer read PyAutoGalaxy as it is now: 255 commits, 65 leads, no gaps,
 
 **Assessment:** the costs are distinct from existing maintenance, but the case for a dedicated process is thin: two libraries reviewed, one of them a case chosen for its known cost, and one proposal here with real benefit. This supports an opt-in process that runs rarely. It does not support scheduling one. The human was given this evidence and told Gate B was theirs to rule on. On 2026-12-24 they answered "yes merge 947 then 5 and 6 when green", so phases 5 and 6 go ahead. The two PyAutoGalaxy proposals still wait for their own rulings.
 
-## Phases 5 and 6, built and not yet published, 2026-12-23
-
-Both are stacked on PR #947 and wait for it to merge, because each child gets its own issue and PR in order. They exist only in the building session and a bundle file given to the human.
+## Phases 5 and 6 evidence
 
 - **Phase 5** registers Remodelling (architecture orchestrator) with a read-only `review` executor that the registry never lets merge.
 - **Phase 6** lets a brief opt in by naming reviews. One runs at a time, in room no task wants, within 45 minutes and 500,000 tokens. The process becomes `live`, so naming the block is the only switch.
