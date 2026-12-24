@@ -2088,7 +2088,7 @@ Use the start-dev skill. active/matern_relative_jitter_default.md
 
 </details>
 
-<details><summary>📋 <a href="active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md"><code>NFWVirialMassConcSph</code> fails under JAX when only a redshift is free</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915">issue #915</a> — issued 2026-12-24 — library-dev</summary>
+<details><summary>📋 <a href="active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md"><code>NFWVirialMassConcSph</code> fails under JAX when only a redshift is free</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915">issue #915</a> — issued 2026-12-24 — library-dev (built and reviewed; its PR waits for PyAutoGalaxy#916)</summary>
 
 ```
 Use the start-dev skill. active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
@@ -2112,7 +2112,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/remodelling_b8fc81191b5a.md">Simplify imaging/model/analysis.py and interferometer/model/analysis.py</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/913">issue #913</a> — issued 2026-12-24 — library-dev</summary>
+<details><summary>📋 <a href="active/remodelling_b8fc81191b5a.md">Simplify imaging/model/analysis.py and interferometer/model/analysis.py</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/913">issue #913</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916">PyAutoGalaxy#916</a></summary>
 
 ```
 Use the start-dev skill. active/remodelling_b8fc81191b5a.md
@@ -2128,7 +2128,7 @@ Use the start-dev skill. active/start_here_multistart_compile_time.md
 
 </details>
 
-<details><summary>📋 <a href="active/test_that_no_sparseterms_field_is_silently.md">Test that no <code>SparseTerms</code> field is silently lost on reload</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914">issue #914</a> — issued 2026-12-24 — library-dev</summary>
+<details><summary>📋 <a href="active/test_that_no_sparseterms_field_is_silently.md">Test that no <code>SparseTerms</code> field is silently lost on reload</a> — <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914">issue #914</a> — issued 2026-12-24 — library-dev (built and reviewed; its PR waits for PyAutoGalaxy#916)</summary>
 
 ```
 Use the start-dev skill. active/test_that_no_sparseterms_field_is_silently.md

@@ -235,7 +235,8 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/913
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916
 - prompt: active/remodelling_b8fc81191b5a.md
 - tier: judge — merge mode: human /prm
 - coordination: shares PyAutoGalaxy with sparse-terms-field-test and nfw-virial-traced-redshift (same session, one PR at a time)
@@ -246,7 +247,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev
+- status: library-dev (built and reviewed; its PR waits for PyAutoGalaxy#916)
 - prompt: active/test_that_no_sparseterms_field_is_silently.md
 - tier: judge — merge mode: human /prm
 - coordination: shares PyAutoGalaxy with analysis-constructor-forwarders and nfw-virial-traced-redshift (same session, one PR at a time)
@@ -257,7 +258,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev
+- status: library-dev (built and reviewed; its PR waits for PyAutoGalaxy#916)
 - prompt: active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
 - tier: judge — merge mode: human /prm
 - coordination: shares PyAutoGalaxy with analysis-constructor-forwarders and sparse-terms-field-test (same session, one PR at a time)
