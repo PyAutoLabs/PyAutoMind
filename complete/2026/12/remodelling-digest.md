@@ -1,3 +1,10 @@
+# Remodelling digest and activity feed — phase 7
+
+Merged PyAutoBrain#953 at e4f400e. Closes PyAutoBrain#952.
+The shift digest lists each review's proposals, deferrals, code left alone, missing evidence, cost and next action. The Brain board publishes `remodelling/activity.json` (version 1) from the shift records and the findings ledger, and names any mismatch. All four checks passed. An independent review found faults, all fixed; the fixes were not reviewed again. Gate C evidence is in the ledger. No real shift has run a review yet.
+
+## Original prompt
+
 # Remodelling — Report reviews in the shift digest and activity feed
 
 Type: feature
