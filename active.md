@@ -240,33 +240,20 @@
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent)
 - prompt: active/cluster_likelihood_compile_time_stack_profiles.md
 - worktree: ~/Code/PyAutoLabs-wt/cluster-stacked-deflections
-- conflict-override: sparse-terms-field-test may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
 - conflict-override: nfw-virial-traced-redshift may share PyAutoGalaxy on its own branch (different files; the human was told of this claim and asked for the task, in chat 2026-12-24)
 - repos:
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
 
-## sparse-terms-field-test
-- issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/914
-- issued: 2026-12-24
-- session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/917
-- prompt: active/test_that_no_sparseterms_field_is_silently.md
-- tier: judge — merge mode: human /prm
-- coordination: shares PyAutoGalaxy with nfw-virial-traced-redshift (same session, one PR at a time)
-- repos:
-  - PyAutoGalaxy: claude/magical-feynman-hwvm7c
-
 ## nfw-virial-traced-redshift
 - issue: https://github.com/PyAutoLabs/PyAutoGalaxy/issues/915
 - issued: 2026-12-24
 - session: claude-code cloud, https://claude.ai/code/session_016nhQ8NMjCCb3n8ijbNK9V5
-- status: library-dev (built and reviewed; PyAutoGalaxy#916 merged 2026-12-24, so one PR can open now)
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918
 - prompt: active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md
 - tier: judge — merge mode: human /prm
-- coordination: shares PyAutoGalaxy with sparse-terms-field-test (same session, one PR at a time)
 - repos:
   - PyAutoGalaxy: claude/magical-feynman-hwvm7c
 
