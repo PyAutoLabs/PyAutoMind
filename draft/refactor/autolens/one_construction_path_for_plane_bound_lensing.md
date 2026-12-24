@@ -43,6 +43,19 @@ carries its answer to the solver as `plane_redshift = planes[plane_index].redshi
 name -> index -> redshift -> index round trip across two modules. It happens to be consistent (there
 is now a test pinning it), but nothing structural makes it so.
 
+**Checked 2026-12-24 against PyAutoLens main (`81017d04a`): still open, and wider than filed.** No
+single accessor exists. `intake reconcile` flags this prompt only because it shares names with the #480
+record, which spun it off. The three sites above still build their own `LensCalc`, and three more now do:
+
+- the `magnification_filter` branch in `autolens/point/fit/positions/image/pair_repeat.py` -- the same
+  block as `AbstractFitPoint` and `_lens_calc_for`;
+- the caustic helper in `autolens/point/plot/source_plane_panel.py` -- the same `len(planes) > 2` switch;
+- `_lens_calc_for_plane` in `autolens/cluster/plot/cluster_plots.py` -- by plane index.
+
+In `abstract.py` the block sits in the property next to `magnifications_at_positions`, not in it. Both
+smells below still hold. The Witness names only the first three files; decide in the task whether the
+other three move too.
+
 Two further smells worth folding in:
 
 - `use_multi_plane = len(planes) > 2` is a no-op distinction. `Tracer.deflections_yx_2d_from`
