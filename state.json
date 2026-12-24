@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 22 in flight",
-  "updated": "2026-12-24T14:28:46Z",
+  "headline": "RED \u2014 22 picks \u00b7 21 in flight",
+  "updated": "2026-12-24T14:44:33Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,12 +76,6 @@
     },
     {
       "severity": "yellow",
-      "text": "RectangularBilinearAdaptImage: JAX and NumPy give different log evidences \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
-      "prompt": "Use the start-dev skill. active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md"
-    },
-    {
-      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [over budget] 2 unit tests in `test_autolens/point/solver/certified/test_refusal.py` (PyAu (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md",
       "prompt": "`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/point-gradient-mode-test-speed.md `## Original prompt` matches this draft's body (0.81): \"Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_m\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-24 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md \u2014 2026-12-24 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -100,14 +94,14 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#782 \u2014 RectangularBilinearAdaptImage: JAX and NumPy give different log evidences",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
+      "text": "pending release: PyAutoArray PyAutoArray#764 \u2014 mapping-matrix-over-sampled-adaptive",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/764",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#764 \u2014 mapping-matrix-over-sampled-adaptive",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/764",
+      "text": "pending release: PyAutoArray PyAutoArray#782 \u2014 rank-cdf-rounding-ties",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
       "prompt": null
     },
     {
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1890 \u2014 pooled-emcee-zeus-wrong-likelihoods",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1890",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#916 \u2014 analysis-constructor-forwarders",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916",
       "prompt": null
     }
   ]

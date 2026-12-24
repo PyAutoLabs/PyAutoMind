@@ -1,3 +1,21 @@
+## rank-cdf-rounding-ties
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/781
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/782
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/782
+- epic: joint-inversion
+- repos: PyAutoArray
+
+- **Cause:** a lens which is exactly symmetric about a grid axis traces mirrored pixels to equal coordinates. Border relocation separates a few of them by about 4e-16, and not the same ones in NumPy and JAX. The rank CDF stepped by a whole pixel's weight across that gap. The bug was reported for `RectangularBilinearAdaptImage`; `RectangularBilinearAdaptDensity` had it too.
+- **Fix:** coordinates within 1e-12 are put back on one shared coordinate before the CDF is built (`_tied_coordinates_shared_from`). JAX and NumPy agree to 1e-9 for symmetric lenses, where they differed by up to 8e-3.
+- **What changes:** nothing for lenses without an exact symmetry (transforms bit-identical for 60 random lenses). At most 0.005 in log evidence for exactly symmetric lenses, in the fits tested.
+- **Trap:** the approved plan also gave the points of a tie one shared CDF value in the Density mesh, as in the Image mesh. The full suite caught that it made mesh magnifications on an unlensed grid about 3.5 times less accurate, so the rank staircase was kept and is now pinned by a test.
+- **Known, not changed:** the evidence of the Density mesh is noisy at exactly symmetric lenses (about 0.07 rms at steps of 2e-6 in the Einstein radius), as before, because of that staircase.
+- **Known, not changed:** JAX moves a free ellipticity or shear of exactly zero by 1e-8 (`_nudge_off_origin`), which changed the evidence of a tiny test dataset by up to 0.02 at the prior medians.
+- **Not run:** no independent review.
+
+## Original prompt
+
 # RectangularBilinearAdaptImage: JAX and NumPy give different log evidences
 
 Type: bug
