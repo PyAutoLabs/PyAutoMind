@@ -54,7 +54,7 @@ Human request (2026-11-02): "find all gradient related issues that investigate b
    - Symptom: gNFW / MGE-30 deflection with the centre on a grid coordinate: `jax.grad` gives NaN, `jacfwd` is finite.
    - It's the same family as #671's Isothermal-core finding (a grid point on the profile centre). Check whether it still reproduces.
 4. **Same-class ellipticity gradient sites.**
-   - Source: `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md` (filed 2026-09-27).
+   - Source: `complete/2026/12/dpie-potential-ell-comps-gradient.md` (filed 2026-09-27 as a draft). **Done 2026-12-24:** the one real fault left was the dPIE potential's gradient below 1e-5 ellipticity, fixed by PyAutoGalaxy#923. The other sites were measured and need no change.
    - The sites: dPIE `MAX_ELLIP` clamps and bare `sqrt` ellipticity sites left over after PyAutoGalaxy#631.
 5. **Interferometer sparse inversion: the gradient with respect to the regularization coefficient is off FD by 1.3 % (unverified).**
    - Source: `draft/research/autoarray/interferometer_sparse_jax_grad_vs_finite_difference_1pct.md`.

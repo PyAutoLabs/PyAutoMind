@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-24T18:47:20Z",
+  "updated": "2026-12-24T19:08:52Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -94,6 +94,24 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#785 \u2014 eager-lax-recompiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/785",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#784 \u2014 jit-pixel-signals-delaunay",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/784",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#786 \u2014 lenscalc-masked-grid-caustic",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/786",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#764 \u2014 mapping-matrix-over-sampled-adaptive",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/764",
       "prompt": null
@@ -106,26 +124,8 @@
     },
     {
       "severity": "yellow",
-      "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1893 \u2014 campaign-fill-no-dependency",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1893",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1890 \u2014 pooled-emcee-zeus-wrong-likelihoods",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1890",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#916 \u2014 analysis-constructor-forwarders",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916",
+      "text": "pending release: PyAutoArray PyAutoArray#783 \u2014 small-datasets-source-plot",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/783",
       "prompt": null
     }
   ]

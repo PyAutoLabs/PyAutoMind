@@ -1,3 +1,15 @@
+## einstein-radius-spurious-loops
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/920 (merged a61936285d)
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/980 (merged 5aa345ea51)
+- approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
+- review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/920
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/980
+- summary: The Einstein radius of a lens with several tangential critical curves is that of the largest curve, not the sum (the human confirmed the rule on 2026-12-24). Most spurious multi-plane loops are dropped. Single-curve lenses are unchanged; **group, cluster and satellite values get smaller**, including stored effective_einstein_radius latents. Release note needed. PyAutoLens#980 only updates a test count. Follow-ups filed: einstein_radius_wrong_when_mask_cuts_critical_curve, einstein_radius_jit_reads_low_and_nan_gradient.
+
+## Original prompt
+
 # einstein_radius_from adds up every critical curve, including spurious loops in multi-plane lenses
 
 Type: bug

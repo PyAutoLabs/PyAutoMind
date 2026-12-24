@@ -1,3 +1,13 @@
+## dpie-potential-ell-comps-gradient
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/923 (merged aed413bfdf)
+- approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
+- review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/923
+- summary: The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including at (0, 0). It is now interpolated to the exact circular potential. Spherical dPIE potentials move by up to 1e-5 relative. The rest of the sweep was measured on main and needs no change: the bare square roots are already fixed, the 0.99999 clamps act only at extreme ellipticity, and __model_constraint__ is never differentiated. Follow-ups filed: dpie_potential_profile_fails_under_jax, dpie_potential_nan_at_default_zero_core.
+
+## Original prompt
+
 # Same-class q-clamp and bare-sqrt ellipticity gradient sites (follow-up to PyAutoGalaxy#631)
 
 Type: bug

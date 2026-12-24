@@ -16,7 +16,7 @@ Witness: a second eager fit_for_visualization compiles 0 programs for DelaunayNN
 Review-minutes: 8
 Unattended: ready
 Lane: any
-Blocked-by: PyAutoArray#785, PyAutoArray#772, PyAutoArray#776
+Blocked-by: PyAutoArray#772, PyAutoArray#776
 Filed: 2026-12-24
 
 PyAutoArray#785 stopped quick updates from recompiling on rectangular and Delaunay sources, with a `lazy_jit` decorator. What is left has the same cause, loop bodies defined inside functions:

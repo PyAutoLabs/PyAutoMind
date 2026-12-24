@@ -15,7 +15,6 @@ Witness: for an SIE it agrees with einstein_radius_from to 1e-4 relative, and ja
 Review-minutes: 8
 Unattended: ready
 Lane: any
-Blocked-by: PyAutoGalaxy#920
 Filed: 2026-12-24
 
 `einstein_radius_jit_from` computes the `effective_einstein_radius` latent under JAX. Two faults, both the same on `main`:

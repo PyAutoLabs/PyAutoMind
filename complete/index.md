@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2920 records across 12 buckets.
+2932 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -211,10 +211,13 @@ markers; everything below GENERATED is rebuilt.
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
+- [dpie-potential-ell-comps-gradient](2026/12/dpie-potential-ell-comps-gradient.md) — The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including …
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
+- [eager-lax-recompiles](2026/12/eager-lax-recompiles.md) — Repeat fit_for_visualization calls compile nothing on rectangular and Delaunay sources (1.99 to 0.36 s and 2.5…
 - [effective-los-shear](2026/12/effective-los-shear.md)
 - [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
+- [einstein-radius-spurious-loops](2026/12/einstein-radius-spurious-loops.md) — The Einstein radius of a lens with several tangential critical curves is that of the largest curve, not the su…
 - [elliptical-power-law-multipoles](2026/12/elliptical-power-law-multipoles.md) — Added `PowerLawMultipoleElliptical`, an m=1, 3 or 4 multipole that follows the elliptical contours of a `Power…
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
@@ -284,11 +287,14 @@ markers; everything below GENERATED is rebuilt.
 - [insight-local-experiments](2026/12/insight-local-experiments.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
+- [interferometer-dataset-model](2026/12/interferometer-dataset-model.md) — AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as Analy…
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
 - [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
+- [jit-pixel-signals-delaunay](2026/12/jit-pixel-signals-delaunay.md) — Jitted Delaunay fits count the same data points per source pixel as NumPy, through a zero-weight tolerance of …
+- [joint-check-fixed-cosmology](2026/12/joint-check-fixed-cosmology.md) — The joint model check compares fixed cosmologies and the classes of fixed mass profiles between datasets. No n…
 - [joint-colour-covariance-jax](2026/12/joint-colour-covariance-jax.md) — joint fits with colour regularization no longer crash when plotting after a JAX fit. The bug is in release 202…
 - [joint-figures-per-band](2026/12/joint-figures-per-band.md) — joint-fit figures for bands with different pixel sizes. `fit_stack.png` no longer has holes, and `fit_combined…
 - [joint-fit-combined](2026/12/joint-fit-combined.md) — joint fits write `fit_combined.png` (one row per dataset, the one shared source at the top right) and `fit_sta…
@@ -316,6 +322,7 @@ markers; everything below GENERATED is rebuilt.
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
 - [lens-gradient-continuity](2026/12/lens-gradient-continuity.md)
 - [lens-likelihood-properties](2026/12/lens-likelihood-properties.md)
+- [lenscalc-masked-grid-caustic](2026/12/lenscalc-masked-grid-caustic.md) — Grid2DContour uses the origin of its grid, so critical curves and caustics are right for masks not centred on …
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
@@ -356,11 +363,13 @@ markers; everything below GENERATED is rebuilt.
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
+- [mcr-helpers-traced-inputs](2026/12/mcr-helpers-traced-inputs.md) — The Ludlow and Duffy mass-concentration helpers can be traced by JAX over any of their inputs. A fourth helper…
 - [metacognition-pilot](2026/12/metacognition-pilot.md)
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
+- [model-identifier-array-values](2026/12/model-identifier-array-values.md) — The model identifier hashes JAX arrays and NumPy scalars by value, like the equal Python value. Before, differ…
 - [multi-dataset-mask-loop](2026/12/multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
 - [multi-galaxy-hard-pixelized](2026/12/multi-galaxy-hard-pixelized.md) — the pixelized-source versions of `multi_galaxy_hard` (Delaunay N=35, rectangular N=37): profiling rows, eight …
@@ -416,6 +425,7 @@ markers; everything below GENERATED is rebuilt.
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
 - [prior-exit-sampler-coverage](2026/12/prior-exit-sampler-coverage.md) — Prior-exit coverage audit across every search (test-only): 36 new tests pass plus 263 neighbours; targeted smo…
+- [prior-logpdf-physical-density](2026/12/prior-logpdf-physical-density.md) — Public Prior.logpdf and Prior.pdf return the physical density for Uniform, LogUniform and LogGaussian priors. …
 - [prior-vectorized-ep-cavity](2026/12/prior-vectorized-ep-cavity.md)
 - [profile-identity-py314-union-repr](2026/12/profile-identity-py314-union-repr.md) — `test_profile_identity.py` recorded `str(inspect.signature(cls))`; Python 3.14 prints `Union[A, B]` as `A | B`…
 - [profile-prior-constant-cosmology](2026/12/profile-prior-constant-cosmology.md)
@@ -496,6 +506,7 @@ markers; everything below GENERATED is rebuilt.
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
+- [small-datasets-source-plot](2026/12/small-datasets-source-plot.md) — The interpolated source plot no longer fails to reshape under PYAUTO_SMALL_DATASETS. The witness workspace scr…
 - [smoke-env-output-locks](2026/12/smoke-env-output-locks.md) — Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe c…
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
@@ -511,6 +522,7 @@ markers; everything below GENERATED is rebuilt.
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [top-level-map](2026/12/top-level-map.md)
 - [trim-create-issue-skill](2026/12/trim-create-issue-skill.md)
+- [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
 - [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
