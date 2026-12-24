@@ -1,3 +1,10 @@
+# Remodelling handoff to Growth — phase 8
+
+Merged PyAutoBrain#955 at 738022f8. Closes PyAutoBrain#954.
+`_remodelling_handoff.py` writes one refactor prompt for one standing approval, through Intake, when a person runs it outside a shift. It refuses withdrawn, out-of-date, differently reviewed and already-filed approvals. An approval now names the exact review it answered. The feed's `handoffs` follow the work to its record. All four checks passed. An independent review found faults, and the high and medium ones are fixed; the fixes were not reviewed again. No real approval has been filed yet.
+
+## Original prompt
+
 # Remodelling — Route explicitly approved findings to Growth
 
 Type: feature
