@@ -1,3 +1,13 @@
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1890
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1890
+- summary: `SneakyPool` returns results in the order of its arguments. It returned them in finishing order, so multi-core points could be stored with another point's log likelihood. The pool also gained `close`, `terminate`, `join` and context-manager support, and fits shut it down, so multi-core Emcee no longer hangs at exit.
+- affected before the fix: Emcee and Zeus on more than 1 core; the initial live points of multi-core Dynesty, whose default has been "auto" cores since 2026-11-26. Release 2026.12.20.1 contains the bug, so multi-core Dynesty fits may be wrong and are worth re-running. 1-core, JAX and Nautilus fits are not affected.
+- known limit: a worker killed mid-job still leaves the parent waiting forever.
+- not run: independent review and workspace smoke tests. Before merging, the PR was tested merged with that day's main: campaign, sneaky-map and mcmc tests, 301 passed, 1 skipped, together with #1893.
+
+## Original prompt
+
 # Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its worker pool running
 
 Type: bug

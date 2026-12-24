@@ -13,9 +13,9 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 345 |
+| [Backlog](#backlog) | 341 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 3 |
+| [Pending release](#pending-release) | 4 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -179,7 +179,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 61
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -515,20 +515,12 @@ Use the start-dev skill. draft/feature/autolens/lenstwin_epic.md
 </details>
 
 <details>
-<summary><b>HPC campaign — run large PyAutoFit modelling campaigns efficiently, token-cheaply and low-carbon: per-fit status records, declarative <code>campaign.yaml</code> with Slurm/Local/Fake adapters, evidence-graded planning, carbon reporting</b> — 2 queued prompt(s), in order</summary>
+<summary><b>HPC campaign — run large PyAutoFit modelling campaigns efficiently, token-cheaply and low-carbon: per-fit status records, declarative <code>campaign.yaml</code> with Slurm/Local/Fake adapters, evidence-graded planning, carbon reporting</b> — 1 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>HPC campaign — run large PyAutoFit modelling campaigns efficiently, token-cheaply and low-carbon: per-fit status records, declarative <code>campaign.yaml</code> with Slurm/Local/Fake adapters, evidence-graded planning, carbon reporting</b> — ledger: <code>draft/research/autofit/hpc_campaign_epic.md</code> — STARTED 2026-10-28 — concurrent with results-library; phase 0 shared, owned by results-library. Rulings F1–F12 recorded in the…</summary>
 
 ```
 Continue the 'HPC campaign — run large PyAutoFit modelling campaigns efficiently, token-cheaply and low-carbon: per-fit status records, declarative `campaign.yaml` with Slurm/Local/Fake adapters, evidence-graded planning, carbon reporting' epic. Its canonical state lives in draft/research/autofit/hpc_campaign_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: amended phase map (2026-10-28): 0 → issued as results-library phase 0; 1 status record + failure record + `states.py` + Nerves `site.yaml` (merges after results-library PR 0a); 2 campaign core + Slurm/Local/Fake adapters + collector + partition lint + retrospective mode from a sacct dump; 3 evidence readers (Pulse/Insight JSON with evidence grades) + `plan` + `pilot`; 4 carbon + report (parallel with 3); 5 organism integration (assistant template v2 + sync verbs + skill, Cortex `sync-runs` under decision 62, Brain conductor + governance hook, pipeline adoption after DR1 v1.0); 6 generalisation. Hard constraint: never CPU arrays on RAL `gpu`. Report: draft/research/autofit/hpc_campaign_epic_report.md; surveys hpc_campaign_epic_surveys/; scoping review Workspace/Science/scratch/pyautolens_ii_campaign_results_scoping_2026-10-28/REVIEW.md.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/campaign_fill_submit_without_dependency.md">autofit.campaign: a fill or straggler submit with no dependency on the upstream…</a> — autofit · small · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/campaign_fill_submit_without_dependency.md
 ```
 
 </details>
@@ -1599,24 +1591,11 @@ Use the start-dev skill. draft/research/autoreduce/rerun_p6a_witness_gaia_online
 
 </details>
 
-<details>
-<summary><b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — 1 queued prompt(s), in order</summary>
-
 <details><summary>📋 <b>Plot a north arrow on every data image (imaging, interferometer, point source)</b> — ledger: <code>draft/feature/autoarray/plot_a_north_arrow_on_every_data.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 3 children (s1 DONE 2026-12-18: PyAutoArray#752…</summary>
 
 ```
 Continue the 'Plot a north arrow on every data image (imaging, interferometer, point source)' epic. Its canonical state lives in draft/feature/autoarray/plot_a_north_arrow_on_every_data.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 Arrow in the shared plotting layer, on dataset plots (PyAutoArray) → 2 Fit subplots show it on their data panel (PyAutoArray, PyAutoGalaxy, PyAutoLens) → 3 Point-source data plots (PyAutoLens)
 ```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autoarray/plot_a_north_arrow_on_every_data_s3_point_source_data_plots.md">Point-source data plots</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_data_s3_point_source_data_plots.md
-```
-
-</details>
 
 </details>
 
@@ -2195,7 +2174,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 257 · local-dev 38 · ral 32 · wsl-data 23 · gpu 1
+Lanes: any 253 · local-dev 38 · ral 32 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -2667,7 +2646,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 50</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2757,14 +2736,6 @@ Use the start-dev skill. draft/bug/autoarray/sparse_vs_dense_log_likelihood_mism
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md">Pooled Emcee and Zeus return wrong likelihoods, and Emcee leaves its worker…</a> — autofit · medium · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/pooled_emcee_zeus_wrong_likelihoods.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/bug/autogalaxy/einstein_radius_sums_spurious_multi_plane_loops.md">einstein_radius_from adds up every critical curve, including spurious loops in multi-plane lenses</a> — autogalaxy · medium · supervised · medium</summary>
 
 ```
@@ -2849,14 +2820,6 @@ Use the start-dev skill. draft/bug/autoarray/eager_lax_control_flow_recompiles_p
 
 ```
 Use the start-dev skill. draft/bug/autoarray/jit_pixel_signals_differ_from_numpy_delaunay.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md">A non-uniform <code>over_sample_size</code> costs several times more JAX compile than a uniform…</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md
 ```
 
 </details>
@@ -3947,7 +3910,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-143 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+142 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3992,11 +3955,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md`
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
-- _… and 103 more_
+- _… and 102 more_
 
 </details>
 
-50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+49 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -4017,7 +3980,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md — unknown theme keyword(s): colab`
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md — unknown theme keyword(s): jax, inversion`
 - `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
-- `draft/bug/autoarray/non_uniform_over_sample_jax_compile_cost.md — unknown theme keyword(s): jax`
 - `draft/bug/autoarray/sparse_inversion_ignores_profile_subtracted_image.md — unknown theme keyword(s): inversion, sparse-operator, correctness`
 - `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md — unknown theme keyword(s): source-reconstruction`
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
@@ -4059,7 +4021,13 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#782](https://github.com/PyAutoLabs/PyAutoArray/pull/782) — `active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md`
+- [PyAutoArray#764](https://github.com/PyAutoLabs/PyAutoArray/pull/764) — `complete/2026/12/mapping-matrix-over-sampled-adaptive.md`
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
+
+**PyAutoFit**
+
+- [PyAutoFit#1893](https://github.com/PyAutoLabs/PyAutoFit/pull/1893) — `complete/2026/12/campaign-fill-no-dependency.md`
+- [PyAutoFit#1890](https://github.com/PyAutoLabs/PyAutoFit/pull/1890) — `complete/2026/12/pooled-emcee-zeus-wrong-likelihoods.md`
 
 **PyAutoGalaxy**
 
@@ -4072,6 +4040,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#979](https://github.com/PyAutoLabs/PyAutoLens/pull/979) — `complete/2026/12/lossampler-negative-kappa-speed.md`
+- [PyAutoLens#956](https://github.com/PyAutoLabs/PyAutoLens/pull/956) — `complete/2026/12/north-arrow-point-source.md`
 - ⏸ waiting: [Joint inversion phase 7: wavelength_dependence examples and SLaM](active/joint_inversion_p7_wavelength_dependence.md)
 
 

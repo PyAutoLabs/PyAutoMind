@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 22 in flight",
-  "updated": "2026-12-24T13:16:24Z",
+  "updated": "2026-12-24T13:42:16Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -106,26 +106,26 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#764 \u2014 mapping-matrix-over-sampled-adaptive",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/764",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#916 \u2014 analysis-constructor-forwarders",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916",
+      "text": "pending release: PyAutoFit PyAutoFit#1893 \u2014 campaign-fill-no-dependency",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1893",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#912 \u2014 lossampler-negative-kappa-speed",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#918 \u2014 nfw-virial-traced-redshift",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918",
+      "text": "pending release: PyAutoFit PyAutoFit#1890 \u2014 pooled-emcee-zeus-wrong-likelihoods",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1890",
       "prompt": null
     }
   ]
