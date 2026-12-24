@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-24T22:04:09Z",
+  "updated": "2026-12-24T22:12:54Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "severity": "yellow",
-      "text": "Adaptation: stop sending results to the Cortex \u2014 library-shipped, awaiting-merge; Pulse and Insight branches pushed, no PRs opened yet",
+      "text": "Adaptation: stop sending results to the Cortex \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/964",
       "prompt": "Use the start-dev skill. active/adaptation_no_cortex_results.md"
     },

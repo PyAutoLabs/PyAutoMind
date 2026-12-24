@@ -1923,7 +1923,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_chat_cockpit.md
 
 ## In flight
 
-<details><summary>📋 <a href="active/adaptation_no_cortex_results.md">Adaptation: stop sending results to the Cortex</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/965">issue #965</a> — issued 2026-12-24 — library-shipped, awaiting-merge; Pulse and Insight branches pushed, no PRs opened yet — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/964">PyAutoBrain#964</a></summary>
+<details><summary>📋 <a href="active/adaptation_no_cortex_results.md">Adaptation: stop sending results to the Cortex</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/965">issue #965</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/964">PyAutoBrain#964</a></summary>
 
 ```
 Use the start-dev skill. active/adaptation_no_cortex_results.md
