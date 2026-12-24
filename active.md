@@ -10,6 +10,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/matern-evidence-without-jitter
 - note: stacked on matern-relative-jitter (PyAutoArray#772), same session
 - conflict-override: joint-colour-covariance-jax may share PyAutoArray on its own branch (human, in chat 2026-12-23)
+- conflict-override: rank-cdf-rounding-ties may share PyAutoArray on its own branch (human, in chat 2026-12-24)
 - repos:
   - PyAutoArray: feature/matern-evidence-without-jitter
 
@@ -25,6 +26,7 @@
 - worktree: ~/Code/PyAutoLabs-wt/matern-relative-jitter
 - conflict-override: matern-evidence-without-jitter shares PyAutoArray on its own branch, stacked on this one (same session, 2026-12-22)
 - conflict-override: joint-colour-covariance-jax may share PyAutoArray on its own branch (human, in chat 2026-12-23)
+- conflict-override: rank-cdf-rounding-ties may share PyAutoArray on its own branch (human, in chat 2026-12-24)
 - repos:
   - PyAutoArray: feature/matern-relative-jitter
 - tier: judge — merge mode: human /prm
@@ -264,3 +266,15 @@
 - coordination: shares PyAutoGalaxy with analysis-constructor-forwarders and sparse-terms-field-test (same session, one PR at a time)
 - repos:
   - PyAutoGalaxy: claude/magical-feynman-hwvm7c
+
+## rank-cdf-rounding-ties
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/781
+- issued: 2026-12-24
+- session: claude-code cloud, https://claude.ai/code/session_016nhQ8PXUNALSzQU4s6LdWh
+- status: library-dev
+- prompt: active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md
+- epic: joint-inversion
+- tier: merge mode: human /prm
+- coordination: matern-relative-jitter and matern-evidence-without-jitter share PyAutoArray on their own branches; the files do not overlap (human override, in chat 2026-12-24)
+- repos:
+  - PyAutoArray: claude/youthful-davinci-ow77ul
