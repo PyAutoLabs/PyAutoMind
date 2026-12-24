@@ -64,3 +64,11 @@ Follows [the pilot](../../../complete/2026/12/consolidation-pilot.md), whose fir
 > Do not introduce an ecosystem-wide domain framework as part of this task. Keep the change focused on Consolidation.
 >
 > Follow the normal PyAutoScientist development workflow. Implement the changes, run the relevant tests and provide a high-level summary of what changed, remaining limitations and any architectural decisions requiring my input.
+
+## Decisions, 2026-12-24
+
+The human answered three questions in chat after the first summary:
+
+- Remove the SLACS shear lesson from Memory. Keep the Lenstool lesson, which is about software because it guides point-source development.
+- Experiment steps must record their result in Mind.
+- Where lessons about testing, releases and workflows belong is still open.
