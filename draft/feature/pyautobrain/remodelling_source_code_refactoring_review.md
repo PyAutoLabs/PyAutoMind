@@ -42,7 +42,7 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 5 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23, and phases 7 and 8 on 2026-12-24 ("then do 8 and 7 in auto mode"). Phase 9 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 6 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23, and phases 7 and 8 on 2026-12-24 ("then do 8 and 7 in auto mode"). Phase 9 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
@@ -51,7 +51,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
 4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
 5. [Register the Remodelling review process](../../../complete/2026/12/remodelling-process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949) merged at d6ed888 on 2026-12-24.
-6. [Allocate bounded read-only reviews in Auto](../../../active/remodelling_auto_integration.md) — approved on 2026-12-23, [#950](https://github.com/PyAutoLabs/PyAutoBrain/issues/950)
+6. [Allocate bounded read-only reviews in Auto](../../../complete/2026/12/remodelling-shift-reviews.md) — approved on 2026-12-23, [#950](https://github.com/PyAutoLabs/PyAutoBrain/issues/950) → [PR #951](https://github.com/PyAutoLabs/PyAutoBrain/pull/951) merged at c6fafe0 on 2026-12-24.
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
 8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
 9. [Publish the dedicated Remodelling dashboard](remodelling_dashboard.md) — held

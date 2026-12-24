@@ -1,3 +1,10 @@
+# Remodelling reviews in a shift — phase 6
+
+Merged PyAutoBrain#951 at c6fafe0. Closes PyAutoBrain#950.
+A brief opts in by naming reviews. One read-only session runs at a time, in room no task wants, within 45 minutes, 500,000 tokens and its share. It has no lease, PR or merge path. The watcher checks its result and queues findings for the Mind. All four checks passed. Two independent reviews found faults, all fixed; the last fix was not reviewed again. No real shift has run a review yet.
+
+## Original prompt
+
 # Remodelling — Allocate bounded read-only reviews in Auto
 
 Type: feature
