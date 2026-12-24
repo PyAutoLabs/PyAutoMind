@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 22 in flight",
-  "updated": "2026-12-24T21:59:38Z",
+  "updated": "2026-12-24T22:04:09Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,6 +46,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Adaptation: stop sending results to the Cortex \u2014 library-shipped, awaiting-merge; Pulse and Insight branches pushed, no PRs opened yet",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/964",
+      "prompt": "Use the start-dev skill. active/adaptation_no_cortex_results.md"
+    },
+    {
+      "severity": "yellow",
       "text": "Joint inversion phase 7: wavelength_dependence examples and SLaM \u2014 workspace-shipped, awaiting-merge (after the next library release, which must hold PyAutoArray#778; 2026.12.23.1 does not)",
       "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/769",
       "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
@@ -61,6 +67,12 @@
       "text": "Matern kernels fail at small coefficients and large scales: make the jitter\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/772",
       "prompt": "Use the start-dev skill. active/matern_relative_jitter_default.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Metacognition: a claim form for sampler validation \u2014 library-shipped, awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/964",
+      "prompt": "Use the start-dev skill. active/metacognition_sampler_validation_form.md"
     },
     {
       "severity": "yellow",
@@ -115,18 +127,6 @@
       "text": "pending release: PyAutoArray PyAutoArray#782 \u2014 rank-cdf-rounding-ties",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
       "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#783 \u2014 small-datasets-source-plot",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/783",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
-      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
-      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
     }
   ]
 }
