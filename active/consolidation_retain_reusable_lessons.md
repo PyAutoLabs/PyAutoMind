@@ -7,7 +7,10 @@ Repos:
 Difficulty: large
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
+Filed: 2026-12-22
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/958
 Consequence: judge
 Witness: Replay a bounded numerical lesson twice plus a contradictory record. Produce one attributed candidate, preserve its limits, flag the conflict and leave Memory unchanged.
 Review-minutes: 14

@@ -1,4 +1,17 @@
 
+## consolidation-pilot
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/958
+- issued: 2026-12-24
+- session: claude-code cloud session, https://claude.ai/code/session_016nhQ8QMcpARMf7PoUYFGdP
+- location: cloud container (no task worktree)
+- status: library-dev
+- prompt: active/consolidation_retain_reusable_lessons.md
+- repos:
+  - PyAutoBrain: claude/trusting-fermat-wo31x1
+- summary: |
+    Four phases. The human asked in chat on 2026-12-24 to one-shot it "half the way there" and then get a high-level summary, so this run stops after phase 2.
+- tier: judge — merge mode: human /prm (effective level supervised)
+
 ## matern-evidence-without-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22
