@@ -1,3 +1,10 @@
+# Remodelling review process — phase 5
+
+Merged PyAutoBrain#949 at d6ed888. Closes PyAutoBrain#948.
+Registers Remodelling (architecture orchestrator) with a read-only `review` executor. The registry refuses a merge tier for it, whatever its status. Status `building`, so no brief can name it until phase 6. All four checks passed, after one re-run the human approved because GitHub's runner shut down.
+
+## Original prompt
+
 # Remodelling — Register the Remodelling review process
 
 Type: feature
