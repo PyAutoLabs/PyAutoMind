@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 23 in flight",
-  "updated": "2026-12-24T13:10:56Z",
+  "headline": "RED \u2014 22 picks \u00b7 22 in flight",
+  "updated": "2026-12-24T13:15:56Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,12 +76,6 @@
     },
     {
       "severity": "yellow",
-      "text": "`NFWVirialMassConcSph` fails under JAX when only a redshift is free \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918",
-      "prompt": "Use the start-dev skill. active/nfwvirialmassconcsph_fails_under_jax_when_only_a.md"
-    },
-    {
-      "severity": "yellow",
       "text": "RectangularBilinearAdaptImage: JAX and NumPy give different log evidences \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/782",
       "prompt": "Use the start-dev skill. active/rectangular_bilinear_adapt_image_jax_numpy_mismatch.md"
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#912 \u2014 lossampler-negative-kappa-speed",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/912",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#918 \u2014 nfw-virial-traced-redshift",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/918",
       "prompt": null
     }
   ]
