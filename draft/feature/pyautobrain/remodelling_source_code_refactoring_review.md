@@ -42,14 +42,14 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 3 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23. Phase 7 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 4 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23. Phase 7 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
 1. [Replay a bounded interferometer architecture review](../../../complete/2026/12/remodelling-pilot.md) — approved, [#934](https://github.com/PyAutoLabs/PyAutoBrain/issues/934) → [PR #935](https://github.com/PyAutoLabs/PyAutoBrain/pull/935) merged at 8e3015a. Gate A approved on 2026-12-22.
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
-4. [Remember findings and human decisions](../../../active/remodelling_findings_history.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947), waiting for the human to merge
+4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
 5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
@@ -60,7 +60,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 
 ## Decisions required
 
-Gate A passed on 2026-12-22. Gate B: on 2026-12-23 the human asked for phases 4, 5 and 6 together ("Do 4 5 6 auto mode"), having been told that Gate B follows phase 4. That instruction came before the Gate B evidence existed, so the evidence is still gathered and reported here. Gates C and D are pending. At each gate record the human ruling and supporting evidence. A hold keeps later work paused.
+Gate A passed on 2026-12-22. Gate B: on 2026-12-23 the human asked for phases 4, 5 and 6 together ("Do 4 5 6 auto mode"), having been told that Gate B follows phase 4. That instruction came before the Gate B evidence existed, so the evidence was gathered and reported below, and the human then said to go ahead on 2026-12-24. Gates C and D are pending. At each gate record the human ruling and supporting evidence. A hold keeps later work paused.
 
 - A after 1. Does the pilot distinguish genuine duplication from necessary differences and produce actionable evidence? Decide whether to continue or host reviews in an existing process.
 - B after 4. Do distinct recurring costs justify a dedicated process beyond Homeostasis and existing reviews? Compare repeat findings, maintenance overlap and review burden.
@@ -102,7 +102,7 @@ A fresh reviewer read PyAutoGalaxy as it is now: 255 commits, 65 leads, no gaps,
 - **Review burden.** The review used about 334,000 tokens and seven minutes. The reviewer guessed 20 to 30 minutes of human reading for the proposals, deferrals and bug note.
 - **By-product.** A suspected bug, read and not run: `nfw_virial_mass_conc.kappa_s_and_scale_radius` chooses NumPy or JAX from mass and concentration only, so a traced redshift would reach NumPy. `xp_from` says to pass every parameter. Not filed.
 
-**Assessment:** the costs are distinct from existing maintenance, but the case for a dedicated process is thin: two libraries reviewed, one of them a case chosen for its known cost, and one proposal here with real benefit. This supports an opt-in process that runs rarely. It does not support scheduling one. The human's ruling on this evidence is still open.
+**Assessment:** the costs are distinct from existing maintenance, but the case for a dedicated process is thin: two libraries reviewed, one of them a case chosen for its known cost, and one proposal here with real benefit. This supports an opt-in process that runs rarely. It does not support scheduling one. The human was given this evidence and told Gate B was theirs to rule on. On 2026-12-24 they answered "yes merge 947 then 5 and 6 when green", so phases 5 and 6 go ahead. The two PyAutoGalaxy proposals still wait for their own rulings.
 
 ## Phases 5 and 6, built and not yet published, 2026-12-23
 
