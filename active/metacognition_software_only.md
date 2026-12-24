@@ -72,3 +72,10 @@ Follows [the pilot](../complete/2026/12/metacognition-pilot.md), whose record st
 > Do not introduce an ecosystem-wide domain framework as part of this task. Keep the change focused on Metacognition.
 >
 > Follow the normal PyAutoScientist development workflow. Implement the changes, run the relevant tests and provide a high-level summary of what changed, remaining limitations and any architectural decisions requiring my input.
+
+## Decisions, 2026-12-24
+
+The human answered two questions in chat after the first summary:
+
+- Adaptation should not be able to send results to the Cortex. Filed as `draft/refactor/pyautobrain/adaptation_no_cortex_results.md`.
+- Sampler validation gets the next claim form, once the pilot has been tried on the next two Adaptation verdicts. Filed as `draft/feature/pyautobrain/metacognition_sampler_validation_form.md`.
