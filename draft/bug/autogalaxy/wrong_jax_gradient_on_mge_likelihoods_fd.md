@@ -32,7 +32,7 @@ Measured locally on `imaging/mge/hst` (scripts + JSON: `Science/scratch/gradient
 - **Value offset at exactly 0** of ~2.5e-4 in log L (one-sided FD, forward − backward ∝ 1/h), consistent with `convert._nudge_off_origin`'s 1e-8 nudge of e₁ for traced values.
 - **Open:** small-scale structure inside |e| ≲ 1e-5 (local slope 8329.3 vs across-origin 8336 along direction 0). No light-profile near-round clamp exists, so the locus is the light geometry path (`convert.axis_ratio_and_angle_from`, the `where` guards, `geometry_profiles` rotation) near round.
 
-Locus is **PyAutoGalaxy** (`convert.py` / light-profile geometry), same family as `draft/bug/autogalaxy/q_clamp_and_bare_sqrt_ellipticity_grad_sweep.md`; work them together. New witness: on `imaging/mge/hst` at the prior medians, autodiff along the harness's 3 seeded directions agrees with the FD plateau (h = 1e-4..1e-6) to <= 1e-6 relative, and the log L at exactly `ell_comps` = 0 matches its own limit to <= 1e-8. Also confirm `interferometer/mge/sma` (74 % in one direction) is this mechanism.
+Locus is **PyAutoGalaxy** (`convert.py` / light-profile geometry), same family as `complete/2026/12/dpie-potential-ell-comps-gradient.md` (closed 2026-12-24); work them together. New witness: on `imaging/mge/hst` at the prior medians, autodiff along the harness's 3 seeded directions agrees with the FD plateau (h = 1e-4..1e-6) to <= 1e-6 relative, and the log L at exactly `ell_comps` = 0 matches its own limit to <= 1e-8. Also confirm `interferometer/mge/sma` (74 % in one direction) is this mechanism.
 
 ## Original finding (kept)
 

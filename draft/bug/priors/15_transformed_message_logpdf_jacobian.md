@@ -21,6 +21,8 @@ Found 2026-08-18 while implementing the #1497 property sweep (prompt
 generic-interface density path is silently wrong while the direct paths are
 right.
 
+**Partly shipped 2026-12-24** (PyAutoFit#1894, `complete/2026/12/prior-logpdf-physical-density.md`): public `Prior.logpdf` and `Prior.pdf` now return the physical density. What remains is the message level: the `TransformedMessage` contract, `PriorFactor` and `logpdf_gradient`, which wait for PyAutoFit#1500.
+
 ## The finding
 
 `TransformedMessage` inherits `MessageInterface.logpdf` (the natural-parameter

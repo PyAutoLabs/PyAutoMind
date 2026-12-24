@@ -13,14 +13,13 @@ Witness: for an SIE of Einstein radius 1.4906, masks of radius 3.5 to 1.4 arcsec
 Review-minutes: 8
 Unattended: ready
 Lane: any
-Blocked-by: PyAutoGalaxy#920
 Filed: 2026-12-24
 
 When a mask cuts through the tangential critical curve, the contour splits into open arcs. `LensCalc.einstein_radius_from` treats each arc as a closed curve and returns a wrong radius. The log only says that there are several critical curves.
 
 SIE with `einstein_radius=1.5`, circular masks, 0.05" pixels, measured 2026-12-24:
 
-| Mask radius | Curves found | main (sum) | PyAutoGalaxy#920 (largest) |
+| Mask radius | Curves found | Before PyAutoGalaxy#920 (sum) | main (largest) |
 |---|---|---|---|
 | 3.5" | 1 | 1.4906 | 1.4906 |
 | 1.8" | 1 | 1.4906 | 1.4906 |

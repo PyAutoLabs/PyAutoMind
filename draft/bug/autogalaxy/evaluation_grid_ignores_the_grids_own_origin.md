@@ -14,7 +14,6 @@ Witness: a 6x6 arcsec grid with origin (2.5, 2.5) and a lens at its centre gives
 Review-minutes: 5
 Unattended: ready
 Lane: any
-Blocked-by: PyAutoArray#786, PyAutoGalaxy#920
 Filed: 2026-12-24
 
 `evaluation_grid` (`@PyAutoGalaxy/autogalaxy/operate/lens_calc.py`) places its grid at `zoom.offset_scaled`, which is relative to the mask's centre and leaves out `mask.origin`. A grid which is itself centred away from (0, 0) is therefore evaluated around (0, 0).

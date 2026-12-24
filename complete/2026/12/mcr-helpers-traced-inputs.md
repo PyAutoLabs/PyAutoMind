@@ -1,3 +1,13 @@
+## mcr-helpers-traced-inputs
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/919 (merged ad6365822f)
+- approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
+- review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/919
+- summary: The Ludlow and Duffy mass-concentration helpers can be traced by JAX over any of their inputs. A fourth helper has the same fault, filed: draft/bug/autogalaxy/radius_at_200_arcsec_fails_with_traced_redshift.md.
+
+## Original prompt
+
 # The Ludlow and Duffy mass-concentration helpers fail under JAX when only…
 
 Type: bug

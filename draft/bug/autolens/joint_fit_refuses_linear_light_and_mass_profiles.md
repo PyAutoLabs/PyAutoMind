@@ -15,7 +15,6 @@ Witness: a joint fit of two datasets with an al.lmp_linear.Sersic lens passes jo
 Review-minutes: 5
 Unattended: ready
 Lane: any
-Blocked-by: PyAutoLens#982
 Filed: 2026-12-24
 
 `joint_model_check` (`@PyAutoLens/autolens/imaging/model/joint/model_check.py`) raises for any joint model with an `al.lmp_linear.*` profile, even when the datasets are built with `base.copy()`:

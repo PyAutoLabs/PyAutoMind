@@ -1,3 +1,13 @@
+## eager-lax-recompiles
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/785 (merged fe4c121e12)
+- approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
+- review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/785
+- summary: Repeat fit_for_visualization calls compile nothing on rectangular and Delaunay sources (1.99 to 0.36 s and 2.55 to 0.37 s), and no longer grow memory. Jitted likelihoods are bit-identical. New decorator: autoarray/util/lazy_jit.py. Remaining (DelaunayNN, Matern, interferometer), filed: draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md.
+
+## Original prompt
+
 # Eager lax control flow recompiles on every fit_for_visualization call
 
 Type: bug
