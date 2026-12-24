@@ -5,8 +5,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/977
 - workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/155
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/911
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/977
 - epic: joint-inversion (phase 8d)
 - summary: `ResultImagingJoint.adapt_images_list_from(image_mesh, combine_bands=True)` adapts the shared mesh of the next joint fit to the source in every band. `FitImagingJoint.fit_on_dataset_from(index, dataset_index)` evaluates one dataset's galaxies on another's grid without resampling. PyAutoArray needed no change.
 - witness: 8 noise seeds at the true lens, F814W and F160W, `AdaptSplit` optimized per fit (`autolens_workspace_developer/joint_inversion/README.md`). Red clump: the combined mesh gains 1203 to 2379 in F160W log evidence. 8b source: no change beyond the scatter of redrawing the mesh. A combined regularization image lowers the red clump's F160W evidence by 107 to 196.
