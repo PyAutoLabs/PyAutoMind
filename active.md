@@ -4,13 +4,14 @@
 - issued: 2026-12-24
 - session: claude-code cloud session, https://claude.ai/code/session_016nhQ8NtqDigmk9ecXNtPTc
 - location: cloud container (no task worktree)
-- status: awaiting-input, halfway check-in (human in chat 2026-12-24: "one shot metacognition to half way through and ill then check in")
+- status: awaiting-input, phase 3 read (human in chat 2026-12-24: "one shot metacognition to half way through and ill then check in")
 - prompt: active/metacognition_independent_scientific_critique.md
 - repos:
   - PyAutoBrain: claude/peaceful-keller-77yzxy
 - summary: |
-    Four phases on one branch. Phase 1 (control check) and phase 2 (independent review and draft Adaptation card) are built and pushed: `agents/physiology/_metacognition.py`, `docs/concepts/metacognition.md`. Full Brain suite 6006 passed. No PR open and no independent code review yet.
-    Next, after the human's check-in: phase 3, an independent session reviews one completed claim the human picks; then phase 4, the recommendation.
+    Four phases on one branch, all in PyAutoBrain. Phases 1 and 2 (control check, independent review and draft card) and phase 3 (a real review of the Jacobi Mapper default, `docs/research/metacognition_jacobi_2026_12_24/`) are built and pushed. Full Brain suite 6007 passed. No PR open and no independent code review yet.
+    Human in chat 2026-12-24: do not change the actual solver without consent. No solver was changed or run, and neither proposed experiment is filed.
+    Next: phase 4, the recommendation, once the human has read phase 3.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
 ## matern-evidence-without-jitter
