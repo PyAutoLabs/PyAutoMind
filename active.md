@@ -1,21 +1,4 @@
 
-## consolidation-pilot
-- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/958
-- issued: 2026-12-24
-- session: claude-code cloud session, https://claude.ai/code/session_016nhQ8QMcpARMf7PoUYFGdP
-- location: cloud container (no task worktree)
-- status: library-shipped, awaiting-merge
-- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/959
-- prompt: active/consolidation_retain_reusable_lessons.md
-- repos:
-  - PyAutoBrain: claude/trusting-fermat-wo31x1
-- summary: |
-    Four phases. The human asked in chat on 2026-12-24 to one-shot it "half the way there" and then get a high-level summary, so this run stops after phase 2.
-    Phases 1 and 2 built and pushed at edf33b9.
-    Human in chat 2026-12-24, asked whether to run phase 3 with a small finder and one batch of about 10 records it picks itself: "Yes do that run to end of 4 in auto mode". The run ends at an open PR for the human's /prm.
-    All four phases built, two rounds of independent code review. Recommendation: a batch by hand once a month, not its own process. The human accepted the seven lessons in chat 2026-12-24 ("yes i do") and typed /prm for #959. The first CI run was red on the tenant firewall; fixed at 481dbab, CI rerunning. The lessons are in PyAutoMemory#160, to merge after #959.
-- tier: judge — merge mode: human /prm (effective level supervised)
-
 ## matern-evidence-without-jitter
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
 - issued: 2026-12-22

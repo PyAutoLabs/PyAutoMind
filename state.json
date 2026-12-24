@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 21 in flight",
-  "updated": "2026-12-24T19:08:52Z",
+  "headline": "RED \u2014 23 picks \u00b7 20 in flight",
+  "updated": "2026-12-24T19:39:46Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -49,12 +49,6 @@
       "text": "--- \u2014 library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907",
       "prompt": "Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Consolidation \u2014 retain reusable lessons \u2014 library-shipped, awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/959",
-      "prompt": "Use the start-dev skill. active/consolidation_retain_reusable_lessons.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pending release: PyAutoArray PyAutoArray#783 \u2014 small-datasets-source-plot",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/783",
       "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "waiting on PyAutoArray's release: Joint inversion phase 7: wavelength_dependence examples and SLaM",
+      "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/768",
+      "prompt": "Use the start-dev skill. active/joint_inversion_p7_wavelength_dependence.md"
     }
   ]
 }
