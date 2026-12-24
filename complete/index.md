@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2933 records across 12 buckets.
+2934 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -177,6 +177,7 @@ markers; everything below GENERATED is rebuilt.
 - [cluster-script-timings](2026/12/cluster-script-timings.md) — cluster usability 4c
 - [cluster-shared-family-tracing](2026/12/cluster-shared-family-tracing.md) — cluster usability 3.8
 - [cluster-solver-grid-default](2026/12/cluster-solver-grid-default.md)
+- [cluster-stacked-deflections](2026/12/cluster-stacked-deflections.md) — A cluster's same-type dPIE deflections and Hessian are evaluated in one batched call shared by all families, a…
 - [cluster-tutorial-timing](2026/12/cluster-tutorial-timing.md)
 - [cluster-visualization-hessians](2026/12/cluster-visualization-hessians.md) — cluster usability 4d
 - [cnfw-mass-fix](2026/12/cnfw-mass-fix.md) — `cNFWMCRLudlow(Sph)` and `cNFWMCRScatterLudlow(Sph)` enclose the `mass_at_200` they are given. They were too m…

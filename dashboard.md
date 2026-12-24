@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 20 |
+| [In flight](#in-flight) | 19 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 347 |
+| [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -795,7 +795,7 @@ Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens
 </details>
 
 <details>
-<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — ledger: <code>draft/feature/autolens/cluster_usability.md</code> — Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 (autolens_profiling#537). Phase…</summary>
 
@@ -809,6 +809,14 @@ Continue the 'Cluster usability — three datasets for visualization, profiling,
 
 ```
 Use the start-dev skill. draft/feature/autolens/cluster_usability.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens/cluster_stacked_deflections_ral_timings.md">Read the RAL timings of the batched cluster deflections</a> — autolens · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens/cluster_stacked_deflections_ral_timings.md
 ```
 
 </details>
@@ -1939,14 +1947,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/972">issue #972</a> — issued 2026-12-23 — library-shipped, awaiting-merge (RAL timing jobs 425172 A100 and 425175 CPU submitted 2026-12-23, human-approved; results in… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907">PyAutoGalaxy#907</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/973">PyAutoLens#973</a></summary>
-
-```
-Use the start-dev skill. active/cluster_likelihood_compile_time_stack_profiles.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2150,7 +2150,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 260 · local-dev 37 · ral 32 · wsl-data 22 · gpu 2
+Lanes: any 260 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3880,16 +3880,15 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-23 | issued | <a href="active/cluster_likelihood_compile_time_stack_profiles.md">---</a> |
 | 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/pyautobrain/remodelling_source_code_refactoring_review.md">Remodelling — continuous architectural improvement across PyAutoLabs</a> |
+| 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-22 | issued | <a href="active/matern_relative_jitter_default.md">Matern kernels fail at small coefficients and large scales: make the…</a> |
 | 2026-12-22 | issued | <a href="active/joint_inversion_p7_wavelength_dependence.md">Joint inversion phase 7: wavelength_dependence examples and SLaM</a> |
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | issued | <a href="active/matern_evidence_without_jitter.md">Compute the Matern evidence without the diagonal jitter</a> |
@@ -3899,12 +3898,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
+| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
@@ -3914,6 +3913,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-17 | filed | <a href="draft/bug/autogalaxy/sersic_cse_fit_stops_at_seven_arcsec.md">Sersic deflections drift beyond about 7 arcsec, where the CSE fit…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">---</a> |
+| 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 
 </details>
 
@@ -4067,6 +4067,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoGalaxy**
 
 - [PyAutoGalaxy#916](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916) — `complete/2026/12/analysis-constructor-forwarders.md`
+- [PyAutoGalaxy#907](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907) — `complete/2026/12/cluster-stacked-deflections.md`
 - [PyAutoGalaxy#923](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/923) — `complete/2026/12/dpie-potential-ell-comps-gradient.md`
 - [PyAutoGalaxy#920](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/920) — `complete/2026/12/einstein-radius-spurious-loops.md`
 - [PyAutoGalaxy#921](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/921) — `complete/2026/12/interferometer-dataset-model.md`
@@ -4079,6 +4080,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoLens**
 
+- [PyAutoLens#973](https://github.com/PyAutoLabs/PyAutoLens/pull/973) — `complete/2026/12/cluster-stacked-deflections.md`
 - [PyAutoLens#980](https://github.com/PyAutoLabs/PyAutoLens/pull/980) — `complete/2026/12/einstein-radius-spurious-loops.md`
 - [PyAutoLens#981](https://github.com/PyAutoLabs/PyAutoLens/pull/981) — `complete/2026/12/interferometer-dataset-model.md`
 - [PyAutoLens#982](https://github.com/PyAutoLabs/PyAutoLens/pull/982) — `complete/2026/12/joint-check-fixed-cosmology.md`

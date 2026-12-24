@@ -142,4 +142,4 @@ The cold Pandora tutorial fit now finishes in 1351 s, within the 30-minute cap. 
 ### 2026-12-23 — certified solve run times: PyAutoLens#969
 
 - On an A100 with refinement on: Pandora 2.6 ms per model, MACS J0416 0.12 s per call at 88 families (12 CPUs: 7.6 s). The human ruled to skip cheaper sampling settings. Record: `complete/2026/12/certified-solve-speed.md`.
-- Compile time is the next cost: `draft/feature/autolens/cluster_likelihood_compile_time_stack_profiles.md`.
+- Compile time was the next cost: same-type dPIE deflections are now batched (PyAutoGalaxy#907 and PyAutoLens#973, merged 2026-12-24, `complete/2026/12/cluster-stacked-deflections.md`). The speed-up on RAL is not read yet: `draft/research/autolens/cluster_stacked_deflections_ral_timings.md`.
