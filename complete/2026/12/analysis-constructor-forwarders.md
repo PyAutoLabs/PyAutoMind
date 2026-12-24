@@ -1,3 +1,13 @@
+# Inherit the dataset analysis constructor
+
+Merged PyAutoGalaxy#916 at c000cddf on 2026-12-24. Closes PyAutoGalaxy#913.
+`AnalysisImaging` and `AnalysisInterferometer` now inherit `AnalysisDataset.__init__` instead of forwarding to it, so a constructor option is changed in one place instead of three. This is the first refactor to ship from an approved Remodelling finding (approval b8fc81191b5a). Behaviour is unchanged. The `dataset` annotation on both classes widens to `Union[aa.Imaging, aa.Interferometer]`. Per the PR, the PyAutoGalaxy suite (3,737 passed) and the related PyAutoLens tests (460 passed) passed and an independent review found no fault. Workspace scripts were not run. The CI checks passed before merge.
+Whether later constructor edits are simpler is not yet known.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/916
+
+## Original prompt
+
 # Simplify imaging/model/analysis.py and interferometer/model/analysis.py
 
 Type: refactor
