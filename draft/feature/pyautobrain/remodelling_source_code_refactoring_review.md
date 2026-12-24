@@ -50,7 +50,7 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 2. [Find recurring maintenance costs independently](../../../complete/2026/12/remodelling-discovery.md) — [#936](https://github.com/PyAutoLabs/PyAutoBrain/issues/936) → [PR #941](https://github.com/PyAutoLabs/PyAutoBrain/pull/941) merged at b114fe4 on 2026-12-23.
 3. [Rank changes by demonstrated maintenance benefit](../../../complete/2026/12/remodelling-judgement.md) — approved, [#944](https://github.com/PyAutoLabs/PyAutoBrain/issues/944). Second case: Emcee and Zeus chain conversion. [PR #945](https://github.com/PyAutoLabs/PyAutoBrain/pull/945) merged at 43f3054 on 2026-12-23.
 4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
-5. [Register the Remodelling review process](remodelling_physiology_process.md) — held
+5. [Register the Remodelling review process](../../../active/remodelling_physiology_process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948)
 6. [Allocate bounded read-only reviews in Auto](remodelling_auto_integration.md) — held
 7. [Report reviews in the shift digest and activity feed](remodelling_digest_and_activity.md) — held
 8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
