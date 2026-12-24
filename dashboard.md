@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 22 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 347 |
+| [Backlog](#backlog) | 346 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -705,7 +705,7 @@ Use the start-dev skill. draft/research/autolens_profiling/cluster_point_solver_
 </details>
 
 <details>
-<summary><b>Expectation propagation (EP) campaign</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Expectation propagation (EP) campaign</b> — 1 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Expectation propagation (EP) campaign</b> — ledger: <code>https://github.com/PyAutoLabs/PyAutoInsight/blob/main/tasks/ep_campaign.md</code></summary>
 
@@ -719,14 +719,6 @@ Continue the 'Expectation propagation (EP) campaign' epic. Its canonical state l
 
 ```
 Use the start-dev skill. draft/feature/autofit/ep_lbfgs_jax.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/ep_moments_truncation_limit_outer_variables.md">EP moments projection: a distant truncation limit makes a variable an outer…</a> — autofit · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/ep_moments_truncation_limit_outer_variables.md
 ```
 
 </details>
@@ -2174,7 +2166,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 259 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 258 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -4076,6 +4068,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoFit**
 
 - [PyAutoFit#1893](https://github.com/PyAutoLabs/PyAutoFit/pull/1893) — `complete/2026/12/campaign-fill-no-dependency.md`
+- [PyAutoFit#1891](https://github.com/PyAutoLabs/PyAutoFit/pull/1891) — `complete/2026/12/ep-moments-truncation-limit-outer-variables.md`
 - [PyAutoFit#1895](https://github.com/PyAutoLabs/PyAutoFit/pull/1895) — `complete/2026/12/model-identifier-array-values.md`
 - [PyAutoFit#1890](https://github.com/PyAutoLabs/PyAutoFit/pull/1890) — `complete/2026/12/pooled-emcee-zeus-wrong-likelihoods.md`
 - [PyAutoFit#1894](https://github.com/PyAutoLabs/PyAutoFit/pull/1894) — `complete/2026/12/prior-logpdf-physical-density.md`

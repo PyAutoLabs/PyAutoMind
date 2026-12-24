@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2935 records across 12 buckets.
+2936 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -230,6 +230,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-log-evidence-without-factor-evidence](2026/12/ep-log-evidence-without-factor-evidence.md)
 - [ep-moments-loggaussian-transformed-scatter](2026/12/ep-moments-loggaussian-transformed-scatter.md)
 - [ep-moments-transform-jacobian](2026/12/ep-moments-transform-jacobian.md)
+- [ep-moments-truncation-limit-outer-variables](2026/12/ep-moments-truncation-limit-outer-variables.md) — EP's moments projection keeps a bounded variable inner when at most 1e-6 of its cavity lies beyond the limit (…
 - [ep-moments-uniform-scale-outer-window](2026/12/ep-moments-uniform-scale-outer-window.md)
 - [ep-output-identity](2026/12/ep-output-identity.md) — closed
 - [ep-refuse-point-searches](2026/12/ep-refuse-point-searches.md) — closed
