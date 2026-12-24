@@ -1,3 +1,20 @@
+# Metacognition pilot
+
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/956
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/957 (merged `89ec1c48`)
+- summary: |
+    All four phases shipped. `agents/physiology/_metacognition.py` checks a performance claim's accuracy, sample, setup and repeats, checks an independent reviewer's judgement, and drafts one Adaptation card. It is read-only, run by hand, and not registered, scheduled or dispatched.
+- recommendation: run it on request before an Adaptation verdict is ruled, not as its own process. Try it by hand on the next two verdicts.
+- trial: the decision to keep `pdip_jacobi` for Mapper inversions still looks reasonable. Its cost advantage may come from how the timed batch was made up. The review is `docs/research/metacognition_jacobi_2026_12_24/` in PyAutoBrain.
+- human constraint (2026-12-24): "dont change the actual solver without my consent". No solver was changed or run.
+- evidence: 6007 passed, 452 skipped locally before the review fixes; then 61 targeted tests, and all four PR checks green on the final commit. An independent review found eight issues, all fixed. The fixes had no second independent review.
+- trap: the independent reviewer read only the cited evidence and missed an earlier study that answered part of its criticism. Its brief now asks for a wider search.
+- follow-up: `draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md` needs a human go for the A100. The 32-system stability test is only a card in the review and is not filed.
+- merge: human in chat 2026-12-24, "Watch it fix them then when ready prm and finish".
+
+## Original prompt
+
 # Metacognition — independent scientific critique
 
 Type: feature
