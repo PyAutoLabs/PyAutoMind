@@ -9,8 +9,10 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
 Filed: 2026-12-24
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/965
 Consequence: judge
 Witness: A card whose routes include `cortex` is refused with a reason by the Brain, Pulse and Insight card checks alike, and `adaptation rule` no longer takes or returns a Cortex line. A card with `pulse`, `insight` or `memory` behaves as before.
 Review-minutes: 10

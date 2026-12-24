@@ -7,14 +7,16 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
 Filed: 2026-12-24
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/966
 Consequence: judge
 Witness: A synthetic claim that a sampler recovers a known posterior is checked against its controls and reads differently when a control is missing. A claim about a real galaxy still gets only its `out_of_scope` reasons, and existing comparison claims read as before.
 Review-minutes: 14
 Unattended: never
 Lane: any
-Gate: the Metacognition pilot has been tried by hand on the next two Adaptation verdict proposals, and the human still wants it
+Gate: lifted by the human in chat, 2026-12-24 ("Do the two filed things")
 
 ## Decision
 

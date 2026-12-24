@@ -77,5 +77,5 @@ Follows [the pilot](../complete/2026/12/metacognition-pilot.md), whose record st
 
 The human answered two questions in chat after the first summary:
 
-- Adaptation should not be able to send results to the Cortex. Filed as `draft/refactor/pyautobrain/adaptation_no_cortex_results.md`.
-- Sampler validation gets the next claim form, once the pilot has been tried on the next two Adaptation verdicts. Filed as `draft/feature/pyautobrain/metacognition_sampler_validation_form.md`.
+- Adaptation should not be able to send results to the Cortex. Filed as `active/adaptation_no_cortex_results.md`.
+- Sampler validation gets the next claim form, once the pilot has been tried on the next two Adaptation verdicts. Filed as `active/metacognition_sampler_validation_form.md`.
