@@ -229,8 +229,11 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/965
 - issued: 2026-12-24
 - session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
-- status: library-shipped, awaiting-merge; Pulse and Insight branches pushed, no PRs opened yet
+- status: library-shipped, awaiting-merge
 - library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964
+- insight-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/60
+- pulse-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/123
+- merge-order: PyAutoBrain, then PyAutoInsight, then PyAutoPulse
 - prompt: active/adaptation_no_cortex_results.md
 - conflict-override: shares PyAutoBrain#964 and its branch with metacognition-software-only (same session, one branch per repository)
 - repos:
