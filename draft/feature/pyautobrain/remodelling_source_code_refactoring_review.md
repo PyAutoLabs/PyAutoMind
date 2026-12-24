@@ -123,3 +123,5 @@ Gate C follows phase 7 and is the human's to rule on. This is the evidence so fa
 **Assessment:** the limits and accounting are ready for one real trial. They do not yet show that reviews are useful or affordable in a real shift. The cheapest real evidence is one shift whose brief names one review.
 
 **Ruling:** none yet. On 2026-12-24 the human was shown this evidence and the advice to try one real shift first. Asked whether to merge phase 7 and then open and merge phase 8, they answered "Merge prm". That is the go-ahead for phase 8, not a Gate C pass.
+
+**PyAutoGalaxy proposals, 2026-12-24:** the human ruled "yes approve the constructors, defer the table, file the test". The constructors are filed as a refactor prompt, the first real handoff. The `SparseTerms` table is deferred. The test the review suggested instead is filed as its own prompt. Neither has been started.
