@@ -42,7 +42,7 @@ PyAutoBrain research/future_orchestrators.md, Remodelling. Human request after s
 
 ## Approved direction, 2026-12-22
 
-This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 6 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23, and phases 7 and 8 on 2026-12-24 ("then do 8 and 7 in auto mode"). Phase 9 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
+This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to 7 have shipped. The human approved phases 4, 5 and 6 on 2026-12-23, and phases 7 and 8 on 2026-12-24 ("then do 8 and 7 in auto mode"). Phase 9 needs human approval to start. Work in order with one issue and PR per child. Record evidence, decisions, dates and updated links here as each phase ships. Do not schedule or automatically advance children.
 
 ## Phases
 
@@ -52,8 +52,8 @@ This is the ledger for epic `remodelling`. Never issue the umbrella. Phases 1 to
 4. [Remember findings and human decisions](../../../complete/2026/12/remodelling-findings.md) — approved on 2026-12-23, [#946](https://github.com/PyAutoLabs/PyAutoBrain/issues/946) → [PR #947](https://github.com/PyAutoLabs/PyAutoBrain/pull/947) merged at dcff7a1 on 2026-12-24.
 5. [Register the Remodelling review process](../../../complete/2026/12/remodelling-process.md) — approved on 2026-12-23, [#948](https://github.com/PyAutoLabs/PyAutoBrain/issues/948) → [PR #949](https://github.com/PyAutoLabs/PyAutoBrain/pull/949) merged at d6ed888 on 2026-12-24.
 6. [Allocate bounded read-only reviews in Auto](../../../complete/2026/12/remodelling-shift-reviews.md) — approved on 2026-12-23, [#950](https://github.com/PyAutoLabs/PyAutoBrain/issues/950) → [PR #951](https://github.com/PyAutoLabs/PyAutoBrain/pull/951) merged at c6fafe0 on 2026-12-24.
-7. [Report reviews in the shift digest and activity feed](../../../active/remodelling_digest_and_activity.md) — approved on 2026-12-24, [#952](https://github.com/PyAutoLabs/PyAutoBrain/issues/952) → [PR #953](https://github.com/PyAutoLabs/PyAutoBrain/pull/953) open.
-8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — approved on 2026-12-24. Built; its issue and PR wait for phase 7 to merge.
+7. [Report reviews in the shift digest and activity feed](../../../complete/2026/12/remodelling-digest.md) — approved on 2026-12-24, [#952](https://github.com/PyAutoLabs/PyAutoBrain/issues/952) → [PR #953](https://github.com/PyAutoLabs/PyAutoBrain/pull/953) merged at e4f400ea on 2026-12-24.
+8. [Route explicitly approved findings to Growth](remodelling_growth_handoff.md) — held
 9. [Publish the dedicated Remodelling dashboard](remodelling_dashboard.md) — held
 10. [Measure whether subsequent changes became simpler](remodelling_effectiveness.md) — held
 11. [Extend review coverage one repository boundary at a time](remodelling_cross_repo_coverage.md) — held
@@ -121,3 +121,5 @@ Gate C follows phase 7 and is the human's to rule on. This is the evidence so fa
 - **Open doubt:** a review waits while any task claims its library, and busy processes take unused share first. Busy shifts may run few reviews.
 
 **Assessment:** the limits and accounting are ready for one real trial. They do not yet show that reviews are useful or affordable in a real shift. The cheapest real evidence is one shift whose brief names one review.
+
+**Ruling:** none yet. On 2026-12-24 the human was shown this evidence and the advice to try one real shift first. Asked whether to merge phase 7 and then open and merge phase 8, they answered "Merge prm". That is the go-ahead for phase 8, not a Gate C pass.
