@@ -9,6 +9,7 @@ record a review or a ruling.
   never stored. `_remodelling_findings.py --mind . list` shows it.
 - **A review is a reviewer's judgement, not a decision.** Only an entry in
   `rulings` decides, in the human's own words. An approval starts nothing by itself.
+  Each ruling names the exact review it answered.
 - **Unknown is null**, never 0.
 - **Escape every text field you render.** Reasons, notes and rulings are free text
   and may hold `<`, `>` or Markdown.
