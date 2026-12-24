@@ -1,3 +1,20 @@
+# Consolidation pilot
+
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/958
+- completed: 2026-12-24
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/959 (merged `e5ec5d06`)
+- memory-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/160 (merged `f885d662`)
+- summary: |
+    All four phases shipped. A finder picks finished work likely to hold a lesson, an author session writes lessons, a checker tests each against its record and Memory, and an independent reviewer session judges them. The scripts are `_consolidation_finder.py` and `_consolidation.py` in `agents/physiology/`. They are read-only, started by hand, and not registered, scheduled or dispatched.
+- trial: 15 December records (10 picked by the finder, 5 random) gave 7 lessons. The reviewer kept 2 and narrowed 5. The human accepted all seven with the reviewer's wording, and they are in PyAutoMemory. The write-up is `docs/research/consolidation_batch_2026_12/` in PyAutoBrain.
+- recommendation: run a batch by hand once a month, not as its own process yet. After two more, count the lessons accepted and the ones later work used, and stop if few.
+- limits: all 7 lessons passed the automatic checks, including one with a wrong number (5.6% where the shear error was 16%), so the independent reviewer is essential. The finder looks useful but 15 records are too few to show it. One batch cost about 590,000 tokens.
+- evidence: full suite 6148 passed, 452 skipped at bc64997; all four PR checks green on 481dbab. Two rounds of independent code review, both with findings. All were fixed or documented. The last fixes, and 481dbab, had no further review.
+- trap: the first CI run was red although every test passed. The tenant firewall check, which refuses organisation names in shared code, runs in CI after pytest. Run `python3 PyAutoMind/scripts/repos_sync.py --check --only "tenant firewall (organ code)" --root <workspace>` before opening a Brain PR.
+- merge: human in chat 2026-12-24, "Prm and yes i do", then "Prm" once CI was green.
+
+## Original prompt
+
 # Consolidation — retain reusable lessons
 
 Type: feature
