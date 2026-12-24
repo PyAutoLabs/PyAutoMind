@@ -2059,7 +2059,7 @@ Use the start-dev skill. active/matern_relative_jitter_default.md
 
 </details>
 
-<details><summary>📋 <a href="active/metacognition_independent_scientific_critique.md">Metacognition — independent scientific critique</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/956">issue #956</a> — issued 2026-12-24 — awaiting-input, phase 3 read (human in chat 2026-12-24: "one shot metacognition to half way through and ill then check in")</summary>
+<details><summary>📋 <a href="active/metacognition_independent_scientific_critique.md">Metacognition — independent scientific critique</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/956">issue #956</a> — issued 2026-12-24 — library-shipped, awaiting-merge (human in chat 2026-12-24: "yes write up phase 4 and file the cost test draft do the second half… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/957">PyAutoBrain#957</a></summary>
 
 ```
 Use the start-dev skill. active/metacognition_independent_scientific_critique.md

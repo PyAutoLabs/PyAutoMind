@@ -4,14 +4,14 @@
 - issued: 2026-12-24
 - session: claude-code cloud session, https://claude.ai/code/session_016nhQ8NtqDigmk9ecXNtPTc
 - location: cloud container (no task worktree)
-- status: awaiting-input, phase 3 read (human in chat 2026-12-24: "one shot metacognition to half way through and ill then check in")
+- status: library-shipped, awaiting-merge (human in chat 2026-12-24: "yes write up phase 4 and file the cost test draft do the second half of the orchestrator one shot")
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/957
 - prompt: active/metacognition_independent_scientific_critique.md
 - repos:
   - PyAutoBrain: claude/peaceful-keller-77yzxy
 - summary: |
-    Four phases on one branch, all in PyAutoBrain. Phases 1 and 2 (control check, independent review and draft card) and phase 3 (a real review of the Jacobi Mapper default, `docs/research/metacognition_jacobi_2026_12_24/`) are built and pushed. Full Brain suite 6007 passed. No PR open and no independent code review yet.
-    Human in chat 2026-12-24: do not change the actual solver without consent. No solver was changed or run, and neither proposed experiment is filed.
-    Next: phase 4, the recommendation, once the human has read phase 3.
+    All four phases built. Recommendation: run it on request before an Adaptation verdict is ruled, not as its own process. An independent code review found eight issues, all fixed.
+    Human in chat 2026-12-24: do not change the actual solver without consent. No solver was changed or run. The cost test is filed as draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md and needs a human go.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
 ## matern-evidence-without-jitter

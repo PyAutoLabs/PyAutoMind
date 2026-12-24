@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 21 in flight",
-  "updated": "2026-12-24T14:52:20Z",
+  "updated": "2026-12-24T14:53:18Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -24,12 +24,6 @@
       "text": "`JAX_ENABLE_X64=False` is overridden to True, so the fp32 inference leg runs fp64\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/issues/1879",
       "prompt": "Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"
-    },
-    {
-      "severity": "red",
-      "text": "Metacognition \u2014 independent scientific critique \u2014 awaiting-input, phase 3 read (human in chat 2026-12-24: \"one shot metacognition to half way through and ill then check in\")",
-      "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/956",
-      "prompt": "Use the start-dev skill. active/metacognition_independent_scientific_critique.md"
     },
     {
       "severity": "red",
@@ -73,6 +67,12 @@
       "text": "Matern kernels fail at small coefficients and large scales: make the jitter\u2026 \u2014 library-shipped, awaiting-merge",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/772",
       "prompt": "Use the start-dev skill. active/matern_relative_jitter_default.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Metacognition \u2014 independent scientific critique \u2014 library-shipped, awaiting-merge (human in chat 2026-12-24: \"yes write up phase 4 and file the cost test draft do the second half\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/957",
+      "prompt": "Use the start-dev skill. active/metacognition_independent_scientific_critique.md"
     },
     {
       "severity": "yellow",
