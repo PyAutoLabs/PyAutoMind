@@ -8,15 +8,17 @@ Repos:
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
-Status: formalised
+Status: active
 Filed: 2026-12-24
+Issued: 2026-12-24
+Issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/961
 Consequence: judge
 Witness: A software lesson from a completed development record stays a candidate. A lesson from a Cortex record, about a science project, or judged scientific by the reviewer is set aside with the reason, even when supplied by hand and naming a real library.
 Review-minutes: 14
 Unattended: never
 Lane: any
 
-Follows [the pilot](../../../complete/2026/12/consolidation-pilot.md), whose first batch ran under the earlier, broader scope. That record and its results are history and stay as they are.
+Follows [the pilot](../complete/2026/12/consolidation-pilot.md), whose first batch ran under the earlier, broader scope. That record and its results are history and stay as they are.
 
 ## Request
 

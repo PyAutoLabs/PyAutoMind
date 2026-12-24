@@ -227,3 +227,16 @@
   - PyAutoGalaxy: feature/cluster-stacked-deflections
   - PyAutoLens: feature/cluster-stacked-deflections
 - tier: judge — merge mode: human /prm
+
+## consolidation-software-only
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/961
+- issued: 2026-12-24
+- session: claude-code web (https://claude.ai/code/session_016nhQ8QXD1u262aWJWWEu98)
+- status: library-shipped, awaiting-merge
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/962
+- memory-pr: https://github.com/PyAutoLabs/PyAutoMemory/pull/161
+- prompt: active/consolidation_software_only.md
+- repos:
+  - PyAutoBrain: claude/trusting-gates-6pkhe3
+  - PyAutoMemory: claude/trusting-gates-6pkhe3
+- tier: judge — merge mode: human /prm
