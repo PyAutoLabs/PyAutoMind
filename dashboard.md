@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 14 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 35 |
-| [In flight](#in-flight) | 19 |
+| [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 348 |
+| [Backlog](#backlog) | 347 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -1947,6 +1947,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/consolidation_software_only.md">Consolidation: software lessons only</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/961">issue #961</a> — issued 2026-12-24 — library-shipped, awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoBrain/pull/962">PyAutoBrain#962</a></summary>
+
+```
+Use the start-dev skill. active/consolidation_software_only.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level…</a> — <a href="https://github.com/PyAutoLabs/PyAutoFit/issues/1823">issue #1823</a> — issued 2026-12-03 — filed (umbrella; each PR is its own /start_dev at pick-up)</summary>
 
 ```
@@ -2150,7 +2158,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 260 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 259 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3682,7 +3690,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 11</summary>
+<summary><b>refactor</b> — 10</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
@@ -3712,14 +3720,6 @@ Use the start-dev skill. draft/refactor/autogalaxy/one_cosmology_module_across_p
 
 ```
 Use the start-dev skill. draft/refactor/autolens/one_construction_path_for_plane_bound_lensing.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/refactor/pyautobrain/consolidation_software_only.md">Consolidation: software lessons only</a> — pyautobrain · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/refactor/pyautobrain/consolidation_software_only.md
 ```
 
 </details>
@@ -3864,7 +3864,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-24 | filed | <a href="draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md">DelaunayNN, Matern and interferometer fits still recompile on every…</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autogalaxy/critical_curve_overlay_ignores_dataset_model.md">Critical curves are drawn in the wrong place when a fit has…</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autogalaxy/evaluation_grid_ignores_the_grids_own_origin.md">Critical curves are cut short on a grid not centred on…</a> |
-| 2026-12-24 | filed | <a href="draft/refactor/pyautobrain/consolidation_software_only.md">Consolidation: software lessons only</a> |
+| 2026-12-24 | issued | <a href="active/consolidation_software_only.md">Consolidation: software lessons only</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autogalaxy/analysis_ellipse_ignores_dataset_model.md">AnalysisEllipse silently ignores a dataset_model</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autolens/subhalo_traced_with_analysis_cosmology.md">A subhalo is ray-traced with the analysis's cosmology, not the model's</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autogalaxy/einstein_radius_wrong_when_mask_cuts_critical_curve.md">A mask which cuts the critical curve gives a wrong Einstein radius…</a> |
