@@ -13,7 +13,7 @@
 | [Epics](#epics) | 35 |
 | [In flight](#in-flight) | 20 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 346 |
+| [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 3 |
 
@@ -179,7 +179,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 61
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2187,7 +2187,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 258 · local-dev 38 · ral 32 · wsl-data 23 · gpu 1
+Lanes: any 260 · local-dev 38 · ral 32 · wsl-data 23 · gpu 1
 
 <a id="human-review"></a>
 <details>
@@ -3687,12 +3687,20 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 10</summary>
+<summary><b>refactor</b> — 11</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
 ```
 Use the start-dev skill. draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autogalaxy/remodelling_b8fc81191b5a.md">Simplify imaging/model/analysis.py and interferometer/model/analysis.py</a> — autogalaxy · small · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autogalaxy/remodelling_b8fc81191b5a.md
 ```
 
 </details>
@@ -3772,7 +3780,7 @@ Use the start-dev skill. draft/refactor/autolens/certified_solver_rename_to_poin
 </details>
 
 <details>
-<summary><b>test</b> — 6</summary>
+<summary><b>test</b> — 7</summary>
 
 <details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
 
@@ -3786,6 +3794,14 @@ Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speedin
 
 ```
 Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autogalaxy/test_that_no_sparseterms_field_is_silently.md">Test that no <code>SparseTerms</code> field is silently lost on reload</a> — autogalaxy · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autogalaxy/test_that_no_sparseterms_field_is_silently.md
 ```
 
 </details>
