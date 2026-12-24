@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2909 records across 12 buckets.
+2910 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -137,6 +137,7 @@ markers; everything below GENERATED is rebuilt.
 - [adaptation-verdict-review-fixes](2026/12/adaptation-verdict-review-fixes.md)
 - [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
 - [ai-options-autolens-leg](2026/12/ai-options-autolens-leg.md) — autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifi…
+- [analysis-constructor-forwarders](2026/12/analysis-constructor-forwarders.md)
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
