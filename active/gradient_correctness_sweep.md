@@ -78,7 +78,7 @@ Human request (2026-11-02): "find all gradient related issues that investigate b
 
 ### D. Adjacent value bug (do it if it falls out of item 2)
 
-14. **Sparse vs dense log L mismatch with a non-linear lens light.** Source: `draft/bug/autoarray/sparse_vs_dense_log_likelihood_mismatch_nonlinear_lens_light.md`. A value bug, not a gradient one, but it lives on the same sparse path as item 2.
+14. **Sparse vs dense log L mismatch with a non-linear lens light.** Source: `complete/2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md` (filed 2026-11-02 as a draft). **Retired 2026-12-24 as already fixed** by PyAutoArray#681: sparse and dense now agree. A value bug, not a gradient one, but it lives on the same sparse path as item 2.
 
 ### Out of scope
 

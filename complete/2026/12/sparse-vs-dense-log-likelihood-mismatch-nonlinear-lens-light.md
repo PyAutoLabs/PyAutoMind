@@ -1,3 +1,21 @@
+# Sparse and dense log L mismatch with a non-linear lens light: retired as already fixed
+
+Not shipped as its own task. It is the same fault as `sparse_inversion_ignores_profile_subtracted_image`, fixed by PyAutoArray#681 (merged 2026-11-09, a week after this was filed). Retired 2026-12-24 on the human's instruction, after a cloud Growth run found it stale.
+
+Evidence on PyAutoArray main 6a471c8b, the prompt's setup rebuilt on simulated data (3.5" mask, os_lp=4, os_pix=1, `RectangularBilinearAdaptImage` 20x20 + Constant, border relocator, Sersic light). "Old code" is the method from before #681 put back on main:
+
+| Library | Dense log evidence | Largest relative difference, sparse on main | Sparse, old code |
+|---|---|---|---|
+| PyAutoLens | 3447.190 | 2.4e-15 | -10733.5 |
+| PyAutoGalaxy | -4338.680 | 9.1e-14 | -67902.5 |
+
+- The witness asked for 1e-8 relative.
+- The "No blurring_image provided" warning is not the cause. It is still raised where the two paths agree.
+
+Not checked: the original `repro.py` and the `jax_test` data, which are on the laptop.
+
+## Original prompt
+
 # Imaging sparse-operator path gives a very different log L from dense when the lens light is a non-linear light profile
 
 Type: bug
