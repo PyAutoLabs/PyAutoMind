@@ -10,6 +10,7 @@
   - PyAutoBrain: claude/trusting-fermat-wo31x1
 - summary: |
     Four phases. The human asked in chat on 2026-12-24 to one-shot it "half the way there" and then get a high-level summary, so this run stops after phase 2.
+    Phases 1 and 2 built and pushed at edf33b9; no PR yet. Next, once the human agrees: phase 3 (an independent session reviews the EP moments records), then phase 4 (recommendation) and an independent code review before the PR.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
 ## matern-evidence-without-jitter
