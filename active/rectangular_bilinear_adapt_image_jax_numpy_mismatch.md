@@ -25,6 +25,8 @@ or explain the difference. The cause has not been investigated.
 
 It needs a lens which is exactly symmetric about a grid axis. Mirrored pixels then trace to equal coordinates, border relocation separates a few of them by up to 4e-16, and not the same ones in NumPy and JAX. The rank CDF steps by a whole pixel's weight across that gap. The weight map and the mappings are otherwise the same in both backends. `RectangularBilinearAdaptDensity` has the same defect (up to 0.008).
 
-The human approved fixing both Bilinear meshes in their own PR: coordinates within 1e-12 are tied, and every point of a tie takes the CDF of the whole tie. Fits without an exact symmetry are bit-identical. For exactly symmetric lenses the evidence changes, by 3.8 in one `RectangularBilinearAdaptDensity` test and by less than 0.001 for `RectangularBilinearAdaptImage`.
+The human approved fixing both Bilinear meshes in their own PR. Coordinates within 1e-12 are put back on one shared coordinate before the CDF is built. Fits without an exact symmetry do not change. For exactly symmetric lenses the evidence changes by at most 0.005 in the fits tested.
+
+The approved plan also gave the points of a tie one shared CDF value in `RectangularBilinearAdaptDensity`. That was dropped: it made mesh magnifications on an unlensed grid about 3.5 times less accurate, and changed the evidence of a symmetric lens by several nats.
 
 Found on the way, not changed: JAX moves a free ellipticity or shear of exactly zero by 1e-8 (`_nudge_off_origin`), which changed the evidence of a tiny test dataset by up to 0.02 at the prior medians.
