@@ -218,7 +218,7 @@
 - issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/963
 - issued: 2026-12-24
 - session: claude-code web (https://claude.ai/code/session_016nhQ8PqnwDVyMpeYjmZVXS)
-- status: library-dev
+- status: library-dev, built and pushed; no PR opened yet, waits for the human
 - prompt: active/metacognition_software_only.md
 - repos:
   - PyAutoBrain: claude/gracious-euler-akbiby
