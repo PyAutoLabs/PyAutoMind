@@ -155,3 +155,24 @@
 - proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
+
+## insight-nss-release-pairing-nss-release-paired-review-20261225-0929
+- adaptation-step: insight/nss-release-pairing/nss_release_paired_review
+- issued: 2026-12-25
+- session: claude-code web (https://claude.ai/code/session_016nhQ8QvwGxJDpBNnFdJH6w)
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/26
+- prompt: active/insight-nss-release-pairing-nss-release-paired-review-20261225-0929.md
+- repos:
+  - autofit_inference: claude/admiring-albattani-qvd9ju
+
+## pulse-laptop-checks-mge-gradient-wrong-only-at-circle-20261225-0929
+- adaptation-step: pulse/laptop-checks/mge_gradient_wrong_only_at_circle
+- issued: 2026-12-25
+- session: claude-code web (https://claude.ai/code/session_016nhQ8QvwGxJDpBNnFdJH6w)
+- status: awaiting-merge
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/583
+- prompt: active/pulse-laptop-checks-mge-gradient-wrong-only-at-circle-20261225-0929.md
+- note: one of the experiments pulse-experiment-cards was waiting to run; it ran in the cloud, so the laptop must not run it again
+- repos:
+  - autolens_profiling: claude/admiring-albattani-qvd9ju
