@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 325 |
+| [Backlog](#backlog) | 326 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 4 |
 
@@ -2143,7 +2143,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 238 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 239 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2559,7 +2559,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>research</b> — 30</summary>
+<summary><b>research</b> — 31</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2637,6 +2637,14 @@ Use the start-dev skill. draft/research/pyautohands/git_docs.md
 
 ```
 Use the start-dev skill. draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">Is the block start for the CPU positive-only solve good enough…</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/nnls_block_start_wider_tests.md
 ```
 
 </details>
@@ -3615,6 +3623,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 | 2026-12-25 | filed | <a href="draft/bug/autoarray/jax_delaunay_walk_misses_points_on_the_hull_edge.md">JAX says a point on the edge of a Delaunay mesh…</a> |
+| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">Is the block start for the CPU positive-only solve good enough…</a> |
 | 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autoarray/jax_log_det_curvature_reg_inaccurate_at_tiny_coefficients.md">JAX log det of F+H is inaccurate at tiny regularization coefficients</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md">DelaunayNN, Matern and interferometer fits still recompile on every…</a> |
@@ -3622,12 +3631,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 | 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
@@ -3637,12 +3646,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
-| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
@@ -3652,12 +3661,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">Cluster usability 5b: MACS J0416 source-plane inference, and a…</a> |
-| 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
@@ -3667,12 +3676,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
 | 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 | 2026-12-06 | issued | <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of…</a> |
-| 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-03 | filed | <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the…</a> |
 | 2026-12-03 | issued | <a href="active/ep_scaling_community_48.md">Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor…</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md">dPIEMassB0Sph analytical Hessian cancels near the centre</a> |
 | 2026-12-02 | filed | <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> |
@@ -3682,7 +3691,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-11-30 | filed | <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> |
 | 2026-11-29 | issued | <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the…</a> |
 | 2026-11-27 | filed | <a href="draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md">Nautilus refuses one-parameter PriorFactors, so EP never updates them</a> |
-| 2026-11-26 | filed | <a href="draft/maintenance/autolens_inference/place_pre_migration_leftover_runs.md">Place or retire the autolens_inference runs left behind by the…</a> |
 
 </details>
 
@@ -3711,7 +3719,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-134 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+135 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3756,7 +3764,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md`
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
-- _… and 94 more_
+- _… and 95 more_
 
 </details>
 
