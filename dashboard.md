@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 13 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 35 |
+| [Epics](#epics) | 34 |
 | [In flight](#in-flight) | 15 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 342 |
+| [Backlog](#backlog) | 341 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 2 |
 
@@ -348,35 +348,6 @@ Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_s
 ## Epics
 
 Long-running multi-phase programmes. Each epic's 📋 prompt has the assistant read its ledger, work out where it stands, and continue from the next logical point. Members are worked in order through the epic's ledger — continue the epic rather than starting one standalone. Full record in [`epics.md`](epics.md).
-
-<details>
-<summary><b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — 2 queued prompt(s), in order</summary>
-
-<details><summary>📋 <b>Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration</b> — ledger: <code>draft/feature/autofit/nautilus_fast_likelihood_development_epic.md</code> — Independent 30D matched-ESS check #35 complete. Phase 0b #37 found 110–156 calls per ESS from within-shell concentration and…</summary>
-
-```
-Continue the 'Nautilus for fast likelihoods — CPU overhead and worker utilisation, asynchronous experiments, combined CPU/GPU execution and selective JAX acceleration' epic. Its canonical state lives in draft/feature/autofit/nautilus_fast_likelihood_development_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Implementation epic; never issue the umbrella. Phase 0a complete: complete/2026/11/nautilus-cpu-profiling-baseline.md (autofit_profiling#8 → PR#9 merged); experimental phase 0b.1 complete: complete/2026/11/nautilus-cpu-campaign-setup.md (PR#11 merged); wider phase 0b remains pending, Pulse promotion deferred by human choice. Then measured CPU serial costs → worker utilisation → gated asynchronous experiment → combined CPU/GPU execution → selective JAX kernels → higher-dimensional efficiency → integration. Phase 4 explicitly explores CPU sampler pools feeding GPUs, concurrent CPU/GPU likelihood workers and multiple GPUs where available. Dimension diagnostics belong to phase 0b; 0a completion alone does not complete phase 0. Preserve neural bounds and existing pool safety fixes; reuse the variable-batch compilation task. Pulse/Insight retain profiling/inference campaign ownership; link canonical domain tasks before campaign execution. No replacement-sampler survey is required.
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/nautilus_fast_likelihood_development_epic.md">Nautilus fast likelihood development epic</a> — autofit · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/nautilus_fast_likelihood_development_epic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_inference/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — autolens_inference</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_inference/nautilus_ring_latent_placement.md
-```
-
-</details>
-
-</details>
 
 <details>
 <summary><b>CTI upkeep parity — release-train wiring and first modern <code>autocti</code> release, arcticpy modernisation (upstream 2.7 / wheels, DNA, docs), integration-test parity (smoke coverage, workspace_test rebuild, 3.12–3.14 matrix, docs build), <code>autocti_profiling</code> + Pulse <code>cti</code> row, figures/assistant/docs currency, hygiene</b> — 3 queued prompt(s), in order</summary>
@@ -1789,7 +1760,7 @@ Use the start-dev skill. draft/feature/pyautobrain/adaptation_physiology_links.m
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_propose_experiments.md">Propose the next experiments</a> — pyautobrain · large · supervised</summary>
+<details><summary>📋 <a href="draft/feature/pyautobrain/adaptation_propose_experiments.md">Adaptation finds its own experiments</a> — pyautobrain · large · supervised</summary>
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/adaptation_propose_experiments.md
@@ -2109,7 +2080,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 254 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 253 · local-dev 37 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2970,7 +2941,7 @@ Use the start-dev skill. draft/bug/autolens/point_source_plot_script_residual_sh
 </details>
 
 <details>
-<summary><b>research</b> — 33</summary>
+<summary><b>research</b> — 34</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -3216,6 +3187,14 @@ Use the start-dev skill. draft/research/pyautoreduce/legacy_flux_scale_parity.md
 
 ```
 Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_inference/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — autolens_inference</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_inference/nautilus_ring_latent_placement.md
 ```
 
 </details>

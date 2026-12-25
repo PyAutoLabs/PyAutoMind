@@ -1,4 +1,4 @@
-# Propose the next experiments
+# Adaptation finds its own experiments
 
 Type: feature
 Target: pyautobrain
@@ -23,7 +23,36 @@ Today the human names every campaign and every step gets the same score. Adaptat
 - Rank by expected value, cost, uncertainty reduced and relevance to current work. Show the reasons, not only a number.
 - Use findings from one programme to raise or stop work in the other.
 - Record negative and unclear results so they are not repeated.
-- **It proposes; the human picks**, until there is a track record (recommended; the human confirms).
+- **When no carded task is ready, Adaptation picks its own work** (human direction, 2026-12-25, below). This replaces "it proposes; the human picks".
 - Slice before starting.
 
 **Order:** after phases 1, 8 and 9, and several recorded experiments.
+
+## Human direction, 2026-12-25 (chat)
+
+> Adaptation should only touch software not science [...] the goal should often be the speed up likelihood functions (e.g. pulse) or produce research that can help with that, same for Insight. There's also stuff on gradients and likelihood smoothness.
+
+> Having tasks is good but when tasks are empty Adaptation should be good at working out tasks for itself which are either picking likelihoods from Pulse and researching and trying to speed them up [...] and researching and trying out samplers in Insight and also the pulse likelihood checks like smoothness. I think Adaptation will be a very autonomously solo thing a lot of the time
+
+### Proposed shape (for review when this phase is sliced)
+
+Order of work: carded ready tasks first. When there are none, choose from three sources:
+
+1. **Speed up a likelihood (Pulse).** Choose one by its cost, how much it is used and how long since it was last worked on. Read its breakdown, the Pulse knowledge notes and PyAutoMemory, change the largest step, and compare old and new code in alternating pairs on one machine. The log likelihood must agree within the likelihood's existing tolerance.
+2. **Try a sampler or setting (Insight).** Start from the sampler candidates and the known failures, on problems with a known answer, with the number of runs fixed in advance.
+3. **Check a likelihood (Pulse).** Smoothness, gradients and the other property checks, for likelihoods with no record or a stale one.
+
+Before starting, it searches past results, findings and open bugs, and drops a question that is already answered. The 2026-12-25 session is the example to avoid: it chose the two tasks that had complete cards and could run on the machine. One was a regression check; the other mostly repeated what notes from 2026-11-02 and 2026-12-23 already said. The bug those notes point to (`draft/bug/autogalaxy/wrong_jax_gradient_on_mge_likelihoods_fd.md`) was the more useful task.
+
+It writes the card, with its decision rule, before it runs anything. It records negative and unclear results.
+
+### Machines
+
+- The 2026-12-25 cloud session had 4 CPU cores, 15 GB of memory, no GPU and no RAL. Treat cloud as CPU only unless a GPU is detected.
+- Cloud suits CPU code changes, paired before/after comparisons, correctness, gradients and smoothness. Its timings are never reference speeds.
+- GPU timing needs the laptop or RAL. A cloud session can write the GPU change and leave a card for a machine that has one.
+
+### Still for the human
+
+- May it merge anything itself, or does every change to a library end at a PR? Default until answered: every change ends at a PR.
+- May it make a campaign active itself, and what may it spend per session?

@@ -33,7 +33,7 @@ Never issue this file. It is the ledger for epic `adaptation-pulse-insight`; eac
 12. [Publish a Pulse digest and an Insight digest](adaptation_digests.md)
 13. [Publish the Adaptation dashboard](adaptation_boards.md)
 14. [Link Adaptation from the Cockpit and PyAutoScientist](adaptation_physiology_links.md)
-15. [Propose the next experiments](adaptation_propose_experiments.md)
+15. [Adaptation finds its own experiments](adaptation_propose_experiments.md)
 16. [Pair PyAutoFit likelihoods with the same checks](../autofit_profiling/fit_likelihood_probes.md)
 
 Filing order is not start order: see "Order around Heart recovery" in the plan. Shortest useful route: 1, 2, 3.
@@ -71,6 +71,8 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   2. Run the commands in PyAutoPulse `tasks/properties_same_on_gpu.md` and `tasks/mge_gradient_wrong_only_at_circle.md`, one at a time (about 15 minutes).
   3. Judge by each card's rules, rebuild the catalogue, open the autolens_profiling results PR, review, merge on green.
   4. Refresh Pulse, check both results on the live page, close PyAutoPulse#121 and this phase. Then ask about deleting the leftover folders `lens-gradient-continuity` and `pulse-experiment-cards`.
+- 2026-12-25: a cloud session ran `mge_gradient_wrong_only_at_circle` (autolens_profiling#583) and Insight's `nss_release_paired_review` (autofit_inference#26); both merged on the human's word. The other approved Pulse experiment, `properties_same_on_gpu`, was not run (no GPU). Pulse does not show the gradient result, because its catalogue has no cloud machine type.
+- 2026-12-25: human direction for phase 15: software, not science; likelihood speed, samplers and likelihood checks; when no task is ready Adaptation chooses its own. This settles decision 5 ("Who chooses experiments"). Recorded in [the phase 15 draft](adaptation_propose_experiments.md).
 
 ## Plan (2026-12-22)
 
