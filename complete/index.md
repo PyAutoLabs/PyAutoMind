@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2966 records across 12 buckets.
+2967 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -318,6 +318,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-colour-covariance-jax](2026/12/joint-colour-covariance-jax.md) — joint fits with colour regularization no longer crash when plotting after a JAX fit. The bug is in release 202…
 - [joint-figures-per-band](2026/12/joint-figures-per-band.md) — joint-fit figures for bands with different pixel sizes. `fit_stack.png` no longer has holes, and `fit_combined…
 - [joint-fit-combined](2026/12/joint-fit-combined.md) — joint fits write `fit_combined.png` (one row per dataset, the one shared source at the top right) and `fit_sta…
+- [joint-fit-linear-light-and-mass-profiles](2026/12/joint-fit-linear-light-and-mass-profiles.md) — joint imaging fits accept `al.lmp_linear.*` profiles. The result of such a fit now keeps the mass that was fit…
 - [joint-inversion-6r](2026/12/joint-inversion-6r.md)
 - [joint-inversion-p0-design](2026/12/joint-inversion-p0-design.md)
 - [joint-inversion-p1](2026/12/joint-inversion-p1.md)
