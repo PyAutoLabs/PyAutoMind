@@ -18,6 +18,16 @@ PyAutoArray#788 (draft) starts `fnnls_cholesky` from a better passive set. It ma
 
 What the first tests did not cover: one thread, one cloud machine, three imaging and group cells, systems of about 1,300 values, 10 to 20 draws each. The slowest single draw took 53% longer.
 
+## Cloud half done, 2026-12-25: not ready
+
+Items 1, 2, 4 and 6 are done, except that cluster cells have no such solve to test (autolens_profiling `wiki/research/adaptation_nnls_block_start_wider.md`).
+
+- #788 as it stands makes five likelihoods 3 to 7% slower when the memo's seed is good. **Do not merge it.**
+- Version 3, a patch beside those results, passes 31 of 32 checks. Datacube Delaunay is 3.9% slower. That loss is outside the solver and went away with glibc's memory trimming off.
+- The solver itself can stop early, with or without this change: `draft/bug/autoarray/fnnls_stops_before_the_solution.md`.
+
+**Left:** the datacube memory effect, then items 3, 5 and 7 on the laptop or RAL, with version 3.
+
 ## What to find out
 
 The list below was proposed by the session that did the first tests; the human has not reviewed it.
