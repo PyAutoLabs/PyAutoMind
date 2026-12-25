@@ -47,7 +47,7 @@ The `Tracer`, the analyses and `af.Model(al.cosmo.FlatLambdaCDM)` took a cosmolo
 
 ## Status, 2026-12-25
 
-All four phases are written on branch `claude/epic-archimedes-fgmt47` of PyAutoGalaxy, PyAutoLens and autolens_workspace. The PyAutoLens suite passes. The PyAutoGalaxy suite has only the 16 `test__lmp_linear__result_keeps_the_mass_of_the_fit` failures it had before. No pull request is open. PyAutoGalaxy merges first, then PyAutoLens, then the workspace.
+All four phases are written on branch `claude/epic-archimedes-fgmt47` of PyAutoGalaxy, PyAutoLens and autolens_workspace. The PyAutoLens suite passes. The PyAutoGalaxy suite has only the 16 `test__lmp_linear__result_keeps_the_mass_of_the_fit` failures it had before. The pull requests merge in this order: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926, https://github.com/PyAutoLabs/PyAutoLens/pull/986, https://github.com/PyAutoLabs/autolens_workspace/pull/773.
 
 ## Follow-ups
 
