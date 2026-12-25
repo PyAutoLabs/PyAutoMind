@@ -2918,7 +2918,7 @@ Use the start-dev skill. draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_co
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autoarray/fnnls_stops_before_the_solution.md">The CPU positive-only solver can stop before the best solution on nearly…</a> — autoarray · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/bug/autoarray/fnnls_stops_before_the_solution.md">The CPU positive-only solver can stop before the best solution when regularization…</a> — autoarray · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autoarray/fnnls_stops_before_the_solution.md
@@ -3629,7 +3629,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-25 | filed | <a href="draft/bug/autoarray/fnnls_stops_before_the_solution.md">The CPU positive-only solver can stop before the best solution on…</a> |
+| 2026-12-25 | filed | <a href="draft/bug/autoarray/fnnls_stops_before_the_solution.md">The CPU positive-only solver can stop before the best solution when…</a> |
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 | 2026-12-25 | filed | <a href="draft/bug/autoarray/jax_delaunay_walk_misses_points_on_the_hull_edge.md">JAX says a point on the edge of a Delaunay mesh…</a> |
 | 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">Is the block start for the CPU positive-only solve good enough…</a> |

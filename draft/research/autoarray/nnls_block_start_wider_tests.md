@@ -28,6 +28,14 @@ Items 1, 2, 4 and 6 are done, except that cluster cells have no such solve to te
 
 **Left:** the datacube memory effect, then items 3, 5 and 7 on the laptop or RAL, with version 3.
 
+## Early stop explained, and no-memory test, 2026-12-25
+
+autolens_profiling `wiki/research/adaptation_nnls_tolerance.md` (autolens_profiling#589).
+
+- The early stop has a small fix. Use `block_start_and_tolerance_fix.patch` there in place of version 3 from now on.
+- The block start needs no earlier fit. Without the memo, independent models are never more than 1.1% slower and up to 45% faster, but 9 of 16 likelihoods are 7 to 34% slower between close models. Keep the memo unless a replayed search (item 5) says otherwise.
+- The datacube walk was 1.7% slower on new models, within the limit. The earlier 3.9% result stands for its own runs.
+
 ## What to find out
 
 The list below was proposed by the session that did the first tests; the human has not reviewed it.
