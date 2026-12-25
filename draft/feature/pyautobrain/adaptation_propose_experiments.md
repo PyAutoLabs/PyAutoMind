@@ -52,7 +52,16 @@ It writes the card, with its decision rule, before it runs anything. It records 
 - Cloud suits CPU code changes, paired before/after comparisons, correctness, gradients and smoothness. Its timings are never reference speeds.
 - GPU timing needs the laptop or RAL. A cloud session can write the GPU change and leave a card for a machine that has one.
 
-### Still for the human
+### Decided by the human, 2026-12-25 (chat)
 
-- May it merge anything itself, or does every change to a library end at a PR? Default until answered: every change ends at a PR.
-- May it make a campaign active itself, and what may it spend per session?
+> Doesn't merge own work i agree PR and most work would be research anyway many thing we won't merge into source code unless it speeds it up. I guess we input tokens but getting them from input shift time is good. Yes do that and well ultimately build it
+
+- Adaptation never merges its own work. Every result ends at a PR.
+- Most output is research. A speed experiment reaches library source only when it measurably speeds the likelihood up.
+- The budget comes from the shift: the human gives the shift's time, and the tokens are worked out from it.
+
+Still open: whether Adaptation may make a campaign active itself.
+
+### First trial by hand, 2026-12-25
+
+The MGE gradient "bug" was chosen as the first self-directed task and turned out not to be one: the likelihood has a real kink at zero ellipticity. The filed diagnosis was a hypothesis, and testing it first avoided a needless library change. So the loop needs a step that tests a filed cause before any code is written.
