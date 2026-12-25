@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1897 (merged 037a39f2a6)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1897
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: HowToLens runs in the browser. All of chapter 1 ran in headless Chrome, and a Nautilus lens fit took under 5 minutes in Node. Full report: https://github.com/PyAutoLabs/PyAutoMind/issues/665#issuecomment-8064328846
+- witness: met: tutorial 2 ran in headless Node Pyodide in 6.1 s. Ruled 2026-12-25: put chapter 1 on JupyterLite beside Colab, filed as draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md.
+
+## Original prompt
+
 # Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
 
 Type: research

@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: the traced Einstein radius was 0.3 to 0.4% low with a NaN gradient. It is now within 5e-5 of `einstein_radius_from` and its gradient matches finite differences.
+- witness: met. Not fixed: above a radius of about 8 arcsec the traced curve does not close and the result is wrong with no warning.
+
+## Original prompt
+
 # einstein_radius_jit_from reads slightly low and has a NaN gradient
 
 Type: bug

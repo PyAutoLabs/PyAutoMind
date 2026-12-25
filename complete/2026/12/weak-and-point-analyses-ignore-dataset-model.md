@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/984 (merged c06f11430d)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/984
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: `AnalysisWeak` and `AnalysisPoint` raise when the model has a `dataset_model`, which they ignored. A fit that is already complete still loads, with a warning.
+- witness: met.
+
+## Original prompt
+
 # Weak lensing and point source fits silently ignore a dataset_model
 
 Type: bug

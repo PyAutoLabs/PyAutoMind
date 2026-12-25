@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: the potential at the default `ra=0` is the zero-core limit instead of NaN, and equals the line integral of the deflections.
+- witness: met.
+
+## Original prompt
+
 # The dPIEMassB0 potential is NaN with its default core radius
 
 Type: bug

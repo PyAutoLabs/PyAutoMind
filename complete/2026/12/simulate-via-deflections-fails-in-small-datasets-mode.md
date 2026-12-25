@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/984 (merged c06f11430d)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/984
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: both simulators run with `PYAUTO_SMALL_DATASETS=1` and give the same output as with it off.
+- witness: met.
+
+## Original prompt
+
 # Simulating via deflections fails in small-datasets mode
 
 Type: bug
