@@ -24,7 +24,7 @@ Items 1, 2, 4 and 6 are done, except that cluster cells have no such solve to te
 
 - #788 as it stands makes five likelihoods 3 to 7% slower when the memo's seed is good. **Do not merge it.**
 - Version 3, a patch beside those results, passes 31 of 32 checks. Datacube Delaunay is 3.9% slower. That loss is outside the solver and went away with glibc's memory trimming off.
-- The solver itself can stop early, with or without this change: `draft/bug/autoarray/fnnls_stops_before_the_solution.md`.
+- The solver itself can stop early, with or without this change: `complete/2026/12/fnnls-stops-before-the-solution.md`.
 
 **Left:** the datacube memory effect, then items 3, 5 and 7 on the laptop or RAL, with version 3.
 
@@ -32,7 +32,7 @@ Items 1, 2, 4 and 6 are done, except that cluster cells have no such solve to te
 
 autolens_profiling `wiki/research/adaptation_nnls_tolerance.md` (autolens_profiling#589).
 
-- The early stop has a small fix. Use `block_start_and_tolerance_fix.patch` there in place of version 3 from now on.
+- The early stop is fixed on `main` (PyAutoArray#789). #788 now holds version 3 on top of that fix: use its branch for the remaining tests.
 - The block start needs no earlier fit. Without the memo, independent models are never more than 1.1% slower and up to 45% faster, but 9 of 16 likelihoods are 7 to 34% slower between close models. Keep the memo unless a replayed search (item 5) says otherwise.
 - The datacube walk was 1.7% slower on new models, within the limit. The earlier 3.9% result stands for its own runs.
 

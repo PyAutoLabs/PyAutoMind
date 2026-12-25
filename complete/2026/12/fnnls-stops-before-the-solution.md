@@ -1,3 +1,19 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/789
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/789
+
+PyAutoArray#789 merged on 2026-12-25. There was no GitHub issue.
+
+- **Cause:** `fnnls_cholesky` treated any value at or below `2.2e-16 x n` as zero. Strong regularization makes some correct values smaller, so they were added, dropped at once, and after three such steps the solver stopped.
+- **Fix:** the threshold follows each value's scale, `2.2e-16 x n / sqrt(diagonal)` (`value_tolerance_from`).
+- **Result:** 0 of 239 models across the priors ended short of the best solution, against 57 before. Ordinary models agree to 6e-14, and none of 16 likelihoods is more than 1.0% slower.
+- **Trap:** the first diagnosis, a nearly singular matrix, was wrong. Rescaled, the matrices were ordinary.
+- **Not checked:** whether any past fit was affected.
+
+Evidence: autolens_profiling `wiki/research/adaptation_nnls_tolerance.md` (autolens_profiling#589). The faster start stays on hold in PyAutoArray#788: `draft/research/autoarray/nnls_block_start_wider_tests.md`.
+
+## Original prompt
+
 # The CPU positive-only solver can stop before the best solution when regularization is strong
 
 Type: bug
