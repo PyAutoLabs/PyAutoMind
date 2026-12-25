@@ -1,8 +1,9 @@
 # Experiment record
 
 `experiments.jsonl` holds one JSON line per Adaptation experiment, keyed by
-`id`. A shift's close writes it through the one Mind writer; nobody edits it by
-hand. The code and the field checks are PyAutoBrain
+`id`. A shift's close writes it through the one Mind writer, and a session outside a
+shift adds its own row with `pyauto-brain adaptation record` (slot `<day>-solo`);
+nobody edits it by hand. The code and the field checks are PyAutoBrain
 `agents/physiology/_experiments.py`.
 
 - `kind: experiment`, id `<slot>/<step>`: one campaign step a worker ran. It is

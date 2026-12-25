@@ -79,6 +79,8 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - `speed-group-rectangular-cpu-curvature-matrix-f-numba`: **unclear**, 6% faster from accumulating in the image plane. Dropping negligible PSF pairs gives 14%, but only for a Gaussian PSF, so no library change.
   - Lesson: the library memoises by parameter value (deflections, operated light matrices, the solver seed), so a paired timing must empty those memos before every call.
   - Lead, not tested: `psf_weighted_data` is rebuilt on every call; the data vector is about 20% of the group rectangular call.
+- 2026-12-25: autolens_profiling#586 merged on the human's word. PyAutoArray#788 stays an open draft ("good research but not ready for merge it needs more expansive research"); plan in `draft/research/autoarray/nnls_block_start_wider_tests.md`.
+- 2026-12-25: solo sessions can record what they tried (`adaptation record`): PyAutoBrain#{"message":"Validation, PR open for the human. The three experiments of that day are recorded with it.
 
 ## Plan (2026-12-22)
 
