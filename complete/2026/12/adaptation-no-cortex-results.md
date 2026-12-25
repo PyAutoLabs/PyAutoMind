@@ -1,3 +1,14 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/965
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964 (merged 6094db0753)
+- insight-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/60 (merged 458d583c54)
+- pulse-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/123 (merged 3d3d81741f)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- merge order: PyAutoBrain, PyAutoInsight, PyAutoPulse, as the PRs asked.
+- summary: a campaign card can no longer route its results to the Cortex. The one live card that did, `multi_galaxy_hard_nss_phase1`, lost only that route.
+
+## Original prompt
+
 # Adaptation: stop sending results to the Cortex
 
 Type: refactor

@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/764 (merged ef51051fd4)
+- workspace-test-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/400 (merged 7571647931)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- summary: the walkthrough now charges an unmatched image its distance to the nearest model image, as the library does, and asserts that the two agree. The cluster test simulator solves each source at its own redshift, which takes the `point_0` truth chi squared from 8.5e6 to 0.034, and `likelihood_sanity.py` now enforces its checks.
+- known limits: neither script is in `smoke_tests.txt`, so CI does not run them.
+
+## Original prompt
+
 # Cluster likelihood scripts: image-plane manual check disagrees with the library; point_0 truth χ² is 8.5e6
 
 Type: bug

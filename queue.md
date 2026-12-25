@@ -135,11 +135,6 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 17. imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
-- kind: prompt
-- ref: draft/bug/autolens_workspace/start_here_multistart_compile_time.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## 22. Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
 - kind: prompt
 - ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
@@ -149,6 +144,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
+- shipped-as: complete/2026/12/start-here-multistart-compile-time.md (2026-12-25)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### Delaunay-family JAX modules never hit the persistent compilation cache
 - shipped-as: complete/2026/12/delaunay-callback-cache-miss.md (2026-12-21)
