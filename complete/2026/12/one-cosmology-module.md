@@ -15,7 +15,7 @@ All four phases merged on 2026-12-25, in this order: PyAutoGalaxy#926, PyAutoLen
 
 ## Broken on main by these merges
 
-The new default broke two `autolens_workspace_test` scripts and three `autolens_profiling` tests, and the removed arguments broke `los/simulator.py` in `autolens_workspace_developer`. The fixes are in autolens_workspace_test#405, autolens_profiling#587 and autolens_workspace_developer#156, which were open when this record was written. The remaining work is in `draft/refactor/autogalaxy/cosmology_module_follow_ups.md`.
+The new default broke two `autolens_workspace_test` scripts and three `autolens_profiling` tests, and the removed arguments broke `los/simulator.py` in `autolens_workspace_developer`. The fixes are in autolens_workspace_test#405, autolens_profiling#587 and autolens_workspace_developer#156, merged the same day. So did the PRs which bring the other repos in step: autogalaxy_workspace#300, HowToLens#146, HowToGalaxy#112, autogalaxy_workspace_test#146, autolens_visualization#29 and autolens_assistant#217. The remaining work is in `draft/refactor/autogalaxy/cosmology_module_follow_ups.md`.
 
 ## Original prompt
 
