@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: `dPIEPotential.potential_2d_from` runs under JAX with every parameter traced, with a finite `ell_comps` gradient.
+- witness: not met in this PR: JAX matched NumPy to about 3e-7, not 1e-10. The closed-form potential in PyAutoLabs/PyAutoGalaxy#925 (open) matches to 1e-12.
+
+## Original prompt
+
 # dPIEPotential's potential fails under JAX
 
 Type: bug

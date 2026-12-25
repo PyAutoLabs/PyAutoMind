@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: critical curves on a grid not centred on (0, 0) are the curves of the centred grid, shifted.
+- witness: met.
+
+## Original prompt
+
 # Critical curves are cut short on a grid not centred on (0, 0)
 
 Type: bug

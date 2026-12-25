@@ -26,3 +26,7 @@ Filed: 2026-12-24
 PyAutoLens#982 adds `BOOKKEEPING_NAMES`, the attributes the check skips. Adding `"pytree_token"` to it makes this model pass the check (tried). Whether the fit itself then works was not tried: check that too, and that each dataset solves its own intensity while the mass stays shared.
 
 Source: cloud Growth run, 2026-12-24 (12 bugs); filed at the human's request.
+
+## Update, 2026-12-25
+
+Fixed in PyAutoLabs/PyAutoLens#985 (open), which needs PyAutoLabs/PyAutoFit#1898 and PyAutoLabs/PyAutoGalaxy#925 (open) merged first. The human ruled that the mass uses the fixed intensity from the light stage, not the solved one; PyAutoGalaxy#925 makes a result's tracer do so. Close this prompt when PyAutoLens#985 merges.

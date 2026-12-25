@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/787 (merged 667d382f68)
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/787
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: NumPy and JAX map tied points on symmetric Delaunay grids to the same source pixel. Random lenses are bit-identical to before.
+- witness: partly met: 2 of 10 rotated or shifted lattices still disagree. Refiled as draft/bug/autoarray/jax_delaunay_walk_misses_points_on_the_hull_edge.md.
+
+## Original prompt
+
 # NumPy and JAX map points to different source pixels on symmetric Delaunay grids
 
 Type: bug

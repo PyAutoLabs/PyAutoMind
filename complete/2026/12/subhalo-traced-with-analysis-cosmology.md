@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/984 (merged c06f11430d)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/984
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: a subhalo behind the lens is traced with the model's cosmology, not the analysis's.
+- witness: met.
+
+## Original prompt
+
 # A subhalo is ray-traced with the analysis's cosmology, not the model's
 
 Type: bug

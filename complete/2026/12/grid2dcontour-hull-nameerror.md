@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/787 (merged 667d382f68)
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/787
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: `Grid2DContour.hull` no longer raises `NameError`.
+- witness: met.
+
+## Original prompt
+
 # Grid2DContour.hull raises NameError
 
 Type: bug

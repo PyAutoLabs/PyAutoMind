@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/984 (merged c06f11430d)
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/984
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: a warning is logged and written to `positions.info` when positions look upside down. No warning does not prove they are right: with noise it caught 132 of 300 flipped sets.
+- witness: met in simulations. Not checked on the SLACS data that prompted it. The optional frame-check utility was not built.
+
+## Original prompt
+
 # PositionsLH should warn when the input positions do not trace together
 
 Type: feature

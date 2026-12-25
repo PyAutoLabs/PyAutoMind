@@ -168,7 +168,7 @@ epic, never picked standalone.
 ## stars-gnfw-lens-model-in-the-mass-s5-user-facing-migration
 - title: Move user-facing code to the split halo API
 - ledger: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md
-- status: SLICED 2026-12-18 by `batch slice` into 4 children (draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s1_autolens_workspace_scripts_and_notebooks.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s2_howtolens_tutorials.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md); the parent is unchanged and stays the ledger
+- status: SLICED 2026-12-18 by `batch slice` into 4 children (complete/2026/12/autolens-workspace-m200-halo-classes.md, complete/2026/12/howtolens-m200-halo-classes.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md, draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s4_autolens_workspace_test_keeps_the.md); the parent is unchanged and stays the ledger
 - notes: phases in order: 1 autolens_workspace scripts and notebooks (autolens_workspace) → 2 HowToLens tutorials (HowToLens) → 3 Assistant mass-profile pages (autolens_assistant, autogalaxy_assistant) → 4 autolens_workspace_test keeps the old and gains the new (autolens_workspace_test)
 
 ## model-stars-in-real-reduced-data-with

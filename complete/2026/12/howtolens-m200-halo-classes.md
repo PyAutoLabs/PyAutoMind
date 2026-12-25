@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/145 (merged cff313007b)
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: the cluster tutorial and its simulator use `NFWM200Sph`; the halo is identical. HowToLens now needs library version 2026.12.18.1 or later.
+- witness: met.
+
+## Original prompt
+
 # HowToLens tutorials
 
 Type: docs

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2949 records across 12 buckets.
+2966 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -139,12 +139,14 @@ markers; everything below GENERATED is rebuilt.
 - [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
 - [ai-options-autolens-leg](2026/12/ai-options-autolens-leg.md) — autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifi…
 - [analysis-constructor-forwarders](2026/12/analysis-constructor-forwarders.md)
+- [analysis-ellipse-ignores-dataset-model](2026/12/analysis-ellipse-ignores-dataset-model.md) — ellipse fits apply a `dataset_model`, which had no effect before. A known offset of (0.5, -0.3) is recovered.
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
 - [audit-signature-cache-id-reuse](2026/12/audit-signature-cache-id-reuse.md) — The API audit's call-argument check cached `inspect.signature` by `id(obj)`. `resolve()` returns a new bound m…
 - [autogalaxy-multi-dataset-mask-loop](2026/12/autogalaxy-multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [autolens-test-smoke-repins](2026/12/autolens-test-smoke-repins.md)
+- [autolens-workspace-m200-halo-classes](2026/12/autolens-workspace-m200-halo-classes.md) — 28 scripts and their notebooks use the M200 halo classes; the halos are identical. The workspace now needs lib…
 - [autonomic-early-close-held-shift](2026/12/autonomic-early-close-held-shift.md) — merged 2026-12-19, 825a04b7f
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
@@ -152,6 +154,7 @@ markers; everything below GENERATED is rebuilt.
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
 - [brief-unblock-table](2026/12/brief-unblock-table.md)
+- [browser-native-howtolens-trial](2026/12/browser-native-howtolens-trial.md) — HowToLens runs in the browser. All of chapter 1 ran in headless Chrome, and a Nautilus lens fit took under 5 m…
 - [campaign-fill-no-dependency](2026/12/campaign-fill-no-dependency.md) — `submit --no-dependency` resubmits missing campaign tasks without waiting on the upstream array. It is refused…
 - [campaign-per-stage-status-root](2026/12/campaign-per-stage-status-root.md)
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
@@ -219,12 +222,16 @@ markers; everything below GENERATED is rebuilt.
 - [delaunay-profiling-log-det-h](2026/12/delaunay-profiling-log-det-h.md) — the Delaunay profiling scripts compute log det H as the library does: only the source-mesh block, without its …
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dpie-potential-ell-comps-gradient](2026/12/dpie-potential-ell-comps-gradient.md) — The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including …
+- [dpie-potential-nan-at-default-zero-core](2026/12/dpie-potential-nan-at-default-zero-core.md) — the potential at the default `ra=0` is the zero-core limit instead of NaN, and equals the line integral of the…
+- [dpie-potential-profile-fails-under-jax](2026/12/dpie-potential-profile-fails-under-jax.md) — `dPIEPotential.potential_2d_from` runs under JAX with every parameter traced, with a finite `ell_comps` gradie…
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
 - [eager-lax-recompiles](2026/12/eager-lax-recompiles.md) — Repeat fit_for_visualization calls compile nothing on rectangular and Delaunay sources (1.99 to 0.36 s and 2.5…
 - [effective-los-shear](2026/12/effective-los-shear.md)
 - [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
+- [einstein-radius-jit-reads-low-and-nan-gradient](2026/12/einstein-radius-jit-reads-low-and-nan-gradient.md) — the traced Einstein radius was 0.3 to 0.4% low with a NaN gradient. It is now within 5e-5 of `einstein_radius_…
 - [einstein-radius-spurious-loops](2026/12/einstein-radius-spurious-loops.md) — The Einstein radius of a lens with several tangential critical curves is that of the largest curve, not the su…
+- [einstein-radius-wrong-when-mask-cuts-critical-curve](2026/12/einstein-radius-wrong-when-mask-cuts-critical-curve.md) — a critical curve cut by the mask is followed on a grid 2x then 4x as large, with a warning if it still does no…
 - [elliptical-power-law-multipoles](2026/12/elliptical-power-law-multipoles.md) — Added `PowerLawMultipoleElliptical`, an m=1, 3 or 4 multipole that follows the elliptical contours of a `Power…
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
@@ -242,6 +249,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-tutorial-converging-search](2026/12/ep-tutorial-converging-search.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
 - [epsf-local-background](2026/12/epsf-local-background.md)
+- [evaluation-grid-ignores-the-grids-own-origin](2026/12/evaluation-grid-ignores-the-grids-own-origin.md) — critical curves on a grid not centred on (0, 0) are the curves of the centred grid, shifted.
 - [f160w-exposure-stars](2026/12/f160w-exposure-stars.md)
 - [f160w-write-up](2026/12/f160w-write-up.md)
 - [f814w-exposures-stars](2026/12/f814w-exposures-stars.md)
@@ -261,6 +269,7 @@ markers; everything below GENERATED is rebuilt.
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
+- [grid2dcontour-hull-nameerror](2026/12/grid2dcontour-hull-nameerror.md) — `Grid2DContour.hull` no longer raises `NameError`.
 - [group-los-halos](2026/12/group-los-halos.md)
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)
 - [group-subhalo-sensitivity](2026/12/group-subhalo-sensitivity.md)
@@ -288,6 +297,7 @@ markers; everything below GENERATED is rebuilt.
 - [homeostasis-selection](2026/12/homeostasis-selection.md)
 - [homeostasis-shift-publish](2026/12/homeostasis-shift-publish.md)
 - [homeostasis-trends](2026/12/homeostasis-trends.md)
+- [howtolens-m200-halo-classes](2026/12/howtolens-m200-halo-classes.md) — the cluster tutorial and its simulator use `NFWM200Sph`; the halo is identical. HowToLens now needs library ve…
 - [hpc-keep-temp-off-home-phase-b](2026/12/hpc-keep-temp-off-home-phase-b.md) — Phase B of hpc-keep-off-home: the fill-if-unset TMPDIR line (same text as phase A, complete/2026/11/hpc-keep-o…
 - [hst-dataset-orientation](2026/12/hst-dataset-orientation.md) — `config/general.yaml` reads FITS rows as stored, so the committed `hst` and `source_complex` imaging datasets …
 - [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
@@ -304,6 +314,7 @@ markers; everything below GENERATED is rebuilt.
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
 - [jit-pixel-signals-delaunay](2026/12/jit-pixel-signals-delaunay.md) — Jitted Delaunay fits count the same data points per source pixel as NumPy, through a zero-weight tolerance of …
 - [joint-check-fixed-cosmology](2026/12/joint-check-fixed-cosmology.md) — The joint model check compares fixed cosmologies and the classes of fixed mass profiles between datasets. No n…
+- [joint-check-misses-fixed-values-within-a-band](2026/12/joint-check-misses-fixed-values-within-a-band.md) — the joint model check raises when fixed regularization, mesh or linear light values differ between datasets of…
 - [joint-colour-covariance-jax](2026/12/joint-colour-covariance-jax.md) — joint fits with colour regularization no longer crash when plotting after a JAX fit. The bug is in release 202…
 - [joint-figures-per-band](2026/12/joint-figures-per-band.md) — joint-fit figures for bands with different pixel sizes. `fit_stack.png` no longer has holes, and `fit_combined…
 - [joint-fit-combined](2026/12/joint-fit-combined.md) — joint fits write `fit_combined.png` (one row per dataset, the one shared source at the top right) and `fit_sta…
@@ -410,6 +421,7 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [notation-aperture-mass-labels](2026/12/notation-aperture-mass-labels.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
+- [numpy-jax-mapping-ties-on-symmetric-source-grids](2026/12/numpy-jax-mapping-ties-on-symmetric-source-grids.md) — NumPy and JAX map tied points on symmetric Delaunay grids to the same source pixel. Random lenses are bit-iden…
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [o-riordan-m-max-to-virial-mass](2026/12/o-riordan-m-max-to-virial-mass.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
@@ -435,6 +447,7 @@ markers; everything below GENERATED is rebuilt.
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
 - [pooled-emcee-zeus-wrong-likelihoods](2026/12/pooled-emcee-zeus-wrong-likelihoods.md) — `SneakyPool` returns results in the order of its arguments. It returned them in finishing order, so multi-core…
 - [positions-source-jacobian-default-rerun-note](2026/12/positions-source-jacobian-default-rerun-note.md)
+- [positionslh-should-warn-when-the-input-positions](2026/12/positionslh-should-warn-when-the-input-positions.md) — a warning is logged and written to `positions.info` when positions look upside down. No warning does not prove…
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
@@ -458,6 +471,7 @@ markers; everything below GENERATED is rebuilt.
 - [pyautoreduce-final-scale-source-is-recorded-only](2026/12/pyautoreduce-final-scale-source-is-recorded-only.md)
 - [pyautoreduce-release-train](2026/12/pyautoreduce-release-train.md) — data-reduction phase 9a
 - [pytree-sub-model-classification](2026/12/pytree-sub-model-classification.md)
+- [radius-at-200-arcsec-fails-with-traced-redshift](2026/12/radius-at-200-arcsec-fails-with-traced-redshift.md) — the radius works with a traced redshift; `jit` and gradients match NumPy.
 - [ral-packets-shared-gateway](2026/12/ral-packets-shared-gateway.md)
 - [rank-cdf-rounding-ties](2026/12/rank-cdf-rounding-ties.md)
 - [raw-docstring-mge-likelihood](2026/12/raw-docstring-mge-likelihood.md)
@@ -519,6 +533,7 @@ markers; everything below GENERATED is rebuilt.
 - [shift-reliability-p4b-regenerable](2026/12/shift-reliability-p4b-regenerable.md)
 - [shift-reliability-ral-worker-agent](2026/12/shift-reliability-ral-worker-agent.md)
 - [sibson-serial-kernel-loses-allocation-hoisting](2026/12/sibson-serial-kernel-loses-allocation-hoisting.md) — serial build as fast as prange@1
+- [simulate-via-deflections-fails-in-small-datasets-mode](2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md) — both simulators run with `PYAUTO_SMALL_DATASETS=1` and give the same output as with it off.
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
@@ -536,12 +551,14 @@ markers; everything below GENERATED is rebuilt.
 - [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [sub-slim-indexes-for-pix-index-padding](2026/12/sub-slim-indexes-for-pix-index-padding.md)
+- [subhalo-traced-with-analysis-cosmology](2026/12/subhalo-traced-with-analysis-cosmology.md) — a subhalo behind the lens is traced with the model's cosmology, not the analysis's.
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [top-level-map](2026/12/top-level-map.md)
 - [trim-create-issue-skill](2026/12/trim-create-issue-skill.md)
 - [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
+- [weak-and-point-analyses-ignore-dataset-model](2026/12/weak-and-point-analyses-ignore-dataset-model.md) — `AnalysisWeak` and `AnalysisPoint` raise when the model has a `dataset_model`, which they ignored. A fit that …
 - [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)
 - [workspace-sweep-red-50264623743](2026/12/workspace-sweep-red-50264623743.md)

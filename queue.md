@@ -135,15 +135,14 @@ phase is `local-dev` by construction.
 - ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
 
-## 22. Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
-- kind: prompt
-- ref: draft/research/howtolens/browser_native_pyodide_jupyterlite_howtolens_alo.md
-- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
-
 ## Retired
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
+- shipped-as: complete/2026/12/browser-native-howtolens-trial.md (2026-12-25)
+- note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach — retired by `lifecycle.py close`
 
 ### imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
 - shipped-as: complete/2026/12/start-here-multistart-compile-time.md (2026-12-25)

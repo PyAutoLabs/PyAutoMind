@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: ellipse fits apply a `dataset_model`, which had no effect before. A known offset of (0.5, -0.3) is recovered.
+- witness: met.
+
+## Original prompt
+
 # AnalysisEllipse silently ignores a dataset_model
 
 Type: bug

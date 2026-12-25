@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/772 (merged 06932ff156)
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: 28 scripts and their notebooks use the M200 halo classes; the halos are identical. The workspace now needs library version 2026.12.18.1 or later.
+- witness: met: no old class is left outside the prior configs, and the smoke list passes. The changed notebooks were not executed.
+
+## Original prompt
+
 # autolens_workspace scripts and notebooks
 
 Type: docs

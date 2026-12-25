@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924 (merged 80903defd0)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924
+- approved: merged on the human's message in chat, "yes prm on all"
+- shift: cloud Growth run, https://github.com/PyAutoLabs/PyAutoMind/issues/665
+- summary: a critical curve cut by the mask is followed on a grid 2x then 4x as large, with a warning if it still does not close. An SIE of radius 1.4906 gave 1.0221 with a 1.6 arcsec mask.
+- witness: met. Ruled 2026-12-25: when a neighbour is partly inside the mask, `einstein_radius_from` returns the largest radius, with a warning, as built.
+
+## Original prompt
+
 # A mask which cuts the critical curve gives a wrong Einstein radius with no warning
 
 Type: bug

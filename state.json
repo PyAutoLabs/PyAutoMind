@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 15 in flight",
-  "updated": "2026-12-25T11:39:00Z",
+  "updated": "2026-12-25T11:56:09Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -58,6 +58,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#787 \u2014 grid2dcontour-hull-nameerror",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/787",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#776 \u2014 matern-evidence-without-jitter",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/776",
       "prompt": null
@@ -70,63 +76,57 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#899 \u2014 sersic-cse-range",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899",
+      "text": "pending release: PyAutoArray PyAutoArray#787 \u2014 numpy-jax-mapping-ties-on-symmetric-source-grids",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/787",
       "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
-      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1897 \u2014 browser-native-howtolens-trial",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1897",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: Nautilus on the CPU pool: sampler work runs serially in the parent\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md",
-      "prompt": "Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 analysis-ellipse-ignores-dataset-model",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
-      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 dpie-potential-nan-at-default-zero-core",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: Workspace sweep red on main: run 48998392754",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autonerves/workspace_sweep_red_48998392754.md",
-      "prompt": "Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 dpie-potential-profile-fails-under-jax",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 einstein-radius-jit-reads-low-and-nan-gradient",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: Physical model check when speeding up smoke tests",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
-      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 einstein-radius-wrong-when-mask-cuts-critical-curve",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md",
-      "prompt": "Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 evaluation-grid-ignores-the-grids-own-origin",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     },
     {
-      "severity": "info",
-      "text": "pick: euclid_dr1: run the positions gate over DR1 and submit the remodel set",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md",
-      "prompt": "Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Homeostasis \u2014 dedicated dashboard, shift digest, maintenance metrics and effectiveness",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_effectiveness_epic.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md"
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 joint-check-misses-fixed-values-within-a-band",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
     }
   ]
 }
