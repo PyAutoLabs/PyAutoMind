@@ -81,7 +81,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
   - Lead, not tested: `psf_weighted_data` is rebuilt on every call; the data vector is about 20% of the group rectangular call.
 - 2026-12-25: autolens_profiling#586 merged on the human's word. PyAutoArray#788 stays an open draft ("good research but not ready for merge it needs more expansive research"); plan in `draft/research/autoarray/nnls_block_start_wider_tests.md`.
 - 2026-12-25: solo sessions can record what they tried (`adaptation record`): PyAutoBrain#969, merged on the human's word. The three experiments of that day are recorded with it.
-- 2026-12-25: solo session on the wider solver tests, autolens_profiling#588, PR open for the human. Outcome no: #788 is not ready. Found a solver fault on the way (`draft/bug/autoarray/fnnls_stops_before_the_solution.md`). Lesson: test a warm start on good seeds too; the first tests only met poor ones.
+- 2026-12-25: solo session on the wider solver tests, autolens_profiling#588, PR open for the human. Outcome no: #788 is not ready. Found a solver fault on the way (`complete/2026/12/fnnls-stops-before-the-solution.md`). Lesson: test a warm start on good seeds too; the first tests only met poor ones.
 
 ## Plan (2026-12-22)
 
