@@ -1,5 +1,15 @@
 # Adaptation step pulse-laptop-checks-mge_gradient_wrong_only_at_circle
 
+Campaign `laptop-checks` (pulse), task `mge_gradient_wrong_only_at_circle`: one local step, its results committed on a branch by a cloud session and merged on the human's instruction in chat on 2026-12-25.
+
+- results-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/583 (merged 2026-12-25T11:04:05Z by Jammy2211, dbc5e0238a51)
+- refresh: `pulse-refresh` dispatched to PyAutoLabs/PyAutoPulse
+- next: the campaign is eligible again; its board's task status is the human's to move
+
+## Original prompt
+
+# Adaptation step pulse-laptop-checks-mge_gradient_wrong_only_at_circle
+
 Type: experiment
 Target: autolens_profiling
 Consequence: judge

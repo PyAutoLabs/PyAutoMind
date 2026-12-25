@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2948 records across 12 buckets.
+2949 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -451,6 +451,7 @@ markers; everything below GENERATED is rebuilt.
 - [publish-first-properties](2026/12/publish-first-properties.md)
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-gradient-section](2026/12/pulse-gradient-section.md)
+- [pulse-laptop-checks-mge-gradient-wrong-only-at-circle-20261225-0929](2026/12/pulse-laptop-checks-mge-gradient-wrong-only-at-circle-20261225-0929.md)
 - [pulse-lifecycle-group-headings](2026/12/pulse-lifecycle-group-headings.md)
 - [pulse-likelihood-properties](2026/12/pulse-likelihood-properties.md)
 - [pulse-probe-contract](2026/12/pulse-probe-contract.md)
