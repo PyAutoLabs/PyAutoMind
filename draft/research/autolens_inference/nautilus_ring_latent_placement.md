@@ -2,7 +2,6 @@
 
 Type: research
 Target: @autolens_inference
-Epic: nautilus-fast-likelihoods
 Consequence: judge
 Lane: local-dev
 
@@ -19,3 +18,7 @@ no change since 2026-11-25 and blocked 13 drafts. The uncommitted work (3 script
 `scripts/imaging/mge/samplers/nautilus_ring_latent_placement/` and `results/misc/nautilus_ring_latent_placement/{inputs,replay}.json`)
 is committed as `77ad6c6` on `feature/nautilus-ring-latent-placement`, pushed to autolens_inference
 (no PR). Resume from that branch. Issue: autolens_inference#76.
+
+## Standalone since 2026-12-25
+
+The epic `nautilus-fast-likelihoods` was closed on 2026-12-25; its ledger is in `complete/archive/epics/`. This check stays because it was the one unfinished member with a measured gain: computing the derived outputs on the CPU after GPU sampling cut that stage from about 46 s to 21 s on both saved posteriors. The four end-to-end fits were never recorded.
