@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 22 picks \u00b7 15 in flight",
-  "updated": "2026-12-25T11:56:09Z",
+  "updated": "2026-12-25T12:05:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -88,6 +88,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1898 \u2014 joint-fit-linear-light-and-mass-profiles",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1898",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 analysis-ellipse-ignores-dataset-model",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
@@ -119,12 +125,6 @@
     {
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 evaluation-grid-ignores-the-grids-own-origin",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 joint-check-misses-fixed-values-within-a-band",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
     }
