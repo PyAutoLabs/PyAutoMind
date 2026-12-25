@@ -64,7 +64,7 @@ Whether Adaptation may make a campaign active itself: the build avoids the quest
 
 ### Built, 2026-12-25
 
-PR open, for the human to merge: https://github.com/PyAutoLabs/PyAutoBrain/pull/968. It covers the whole phase in one PR. PyAutoPulse and PyAutoInsight needed no change.
+Merged 2026-12-25 on the human's word: https://github.com/PyAutoLabs/PyAutoBrain/pull/968. It covers the whole phase in one PR. PyAutoPulse and PyAutoInsight needed no change.
 
 ### First trial by hand, 2026-12-25
 
