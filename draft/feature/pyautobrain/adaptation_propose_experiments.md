@@ -60,7 +60,11 @@ It writes the card, with its decision rule, before it runs anything. It records 
 - Most output is research. A speed experiment reaches library source only when it measurably speeds the likelihood up.
 - The budget comes from the shift: the human gives the shift's time, and the tokens are worked out from it.
 
-Still open: whether Adaptation may make a campaign active itself.
+Whether Adaptation may make a campaign active itself: the build avoids the question. The human names `pulse:self-directed` or `insight:self-directed` in the brief, and no campaign's status changes.
+
+### Built, 2026-12-25
+
+PR open, for the human to merge: https://github.com/PyAutoLabs/PyAutoBrain/pull/968. It covers the whole phase in one PR. PyAutoPulse and PyAutoInsight needed no change.
 
 ### First trial by hand, 2026-12-25
 
