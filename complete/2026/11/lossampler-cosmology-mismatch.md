@@ -4,7 +4,7 @@ Witness: on main, WMAP9 + default planck15 silently returned the Planck15 fit (B
 
 Not checked: colossus cosmologies other than planck15, planck18 and WMAP9 (the tolerances accept planck13 against Planck15).
 
-Related: `draft/refactor/autogalaxy/one_cosmology_module_across_pyautogalaxy_and_pya.md` removes `cosmology_astropy` altogether, and this check with it.
+Related: `complete/2026/12/one-cosmology-module.md` removed `cosmology_astropy` altogether, and this check with it.
 
 Shipped in PyAutoLens#874 (https://github.com/PyAutoLabs/PyAutoLens/pull/874), merged 2026-11-20 by human /prm. Issue https://github.com/PyAutoLabs/PyAutoLens/issues/873. Done by shift worker 2026-11-19-pm2 (2040fb28).
 

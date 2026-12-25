@@ -1,3 +1,24 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/986
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/773
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/986
+
+All four phases merged on 2026-12-25, in this order: PyAutoGalaxy#926, PyAutoLens#986, autolens_workspace#773. There was no GitHub issue.
+
+- The default cosmology is `Planck18`, set only in `default_cosmology()`.
+- Mass profiles use the cosmology of their `Tracer` or analysis, fixed or free, and a user never inputs one. A profile given a different one raises a `ProfileException`.
+- `Ludlow16`, `Duffy08` and `LOSSampler` read the same object. `cosmology_astropy` and `cosmology_name_colossus` are removed.
+- The dPIE `H0` / `Om0` arguments work with a `FutureWarning` for one release.
+- Default NFW deflections move by at most 0.4% and dPIE deflections by 0.04% in the cases tried.
+
+## Broken on main by these merges
+
+The new default broke two `autolens_workspace_test` scripts and three `autolens_profiling` tests, and the removed arguments broke `los/simulator.py` in `autolens_workspace_developer`. The fixes are in autolens_workspace_test#405, autolens_profiling#587 and autolens_workspace_developer#156, which were open when this record was written. The remaining work is in `draft/refactor/autogalaxy/cosmology_module_follow_ups.md`.
+
+## Original prompt
+
 # One cosmology module across PyAutoGalaxy and PyAutoLens; remove `cosmology_astropy`
 
 Type: refactor

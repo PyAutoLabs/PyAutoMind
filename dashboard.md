@@ -3477,10 +3477,10 @@ Use the start-dev skill. draft/refactor/autofit/ep_analysis_level_compile_cache.
 
 </details>
 
-<details><summary>📋 <a href="draft/refactor/autogalaxy/one_cosmology_module_across_pyautogalaxy_and_pya.md">One cosmology module across PyAutoGalaxy and PyAutoLens; remove <code>cosmology_astropy</code></a> — autogalaxy · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/refactor/autogalaxy/cosmology_module_follow_ups.md">Remove the dPIE <code>H0</code> / <code>Om0</code> arguments and finish the cosmology follow-ups</a> — autogalaxy · medium · supervised · normal</summary>
 
 ```
-Use the start-dev skill. draft/refactor/autogalaxy/one_cosmology_module_across_pyautogalaxy_and_pya.md
+Use the start-dev skill. draft/refactor/autogalaxy/cosmology_module_follow_ups.md
 ```
 
 </details>
@@ -3838,12 +3838,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/evaluation-grid-ignores-the-grids-own-origin.md`
 - [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/joint-check-misses-fixed-values-within-a-band.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
+- [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/radius-at-200-arcsec-fails-with-traced-redshift.md`
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
 
 **PyAutoLens**
 
 - [PyAutoLens#985](https://github.com/PyAutoLabs/PyAutoLens/pull/985) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
+- [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`

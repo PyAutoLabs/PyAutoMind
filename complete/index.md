@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2967 records across 12 buckets.
+2968 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -426,6 +426,7 @@ markers; everything below GENERATED is rebuilt.
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [o-riordan-m-max-to-virial-mass](2026/12/o-riordan-m-max-to-virial-mass.md)
 - [objfunclist-regularization-default](2026/12/objfunclist-regularization-default.md) — `LightProfileLinearObjFuncList.__init__` declared `regularization=Optional[aa.reg.Regularization]` (`=` for `:…
+- [one-cosmology-module](2026/12/one-cosmology-module.md)
 - [orchestrator-agent-portability](2026/12/orchestrator-agent-portability.md) — Added explicit Codex support sessions for independent review, close-out, branch updates and attention. Legacy …
 - [orientation-wording-north-up](2026/12/orientation-wording-north-up.md)
 - [pages-deploy-retry](2026/12/pages-deploy-retry.md)
