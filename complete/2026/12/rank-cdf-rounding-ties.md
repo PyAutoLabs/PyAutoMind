@@ -2,7 +2,6 @@
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/781
 - completed: 2026-12-24
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/782
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/782
 - epic: joint-inversion
 - repos: PyAutoArray
 

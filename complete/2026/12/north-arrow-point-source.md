@@ -1,6 +1,5 @@
 - completed: 2026-12-24
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/956
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/956
 - epic: plot-a-north-arrow-on-every-data (slice 3 of 3)
 - summary: `PointDataset` gains `sky_frame` ("unknown" by default, or "north_up"). Point-source position panels draw the north arrow only when the frame is known.
 - what users see: existing point datasets show no arrow on positions panels until someone sets `sky_frame="north_up"`. No workspace script or simulator sets it yet.

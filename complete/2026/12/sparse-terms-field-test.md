@@ -3,7 +3,6 @@
 Merged PyAutoGalaxy#917 at 3d549886. Closes PyAutoGalaxy#914.
 A test takes the field names from the dataclass, saves and reloads them through dataset.fits, and compares value and type. A new field fails it until it is saved, or listed as not saved with a reason. Dropping each stored field in turn from the reader and the writer was caught. No field is lost today.
 
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/917
 
 ## Original prompt
 

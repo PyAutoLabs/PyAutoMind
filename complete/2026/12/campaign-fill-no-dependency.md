@@ -1,6 +1,5 @@
 - completed: 2026-12-24
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1893
-- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1893
 - epic: hpc-campaign (phase 5e, last item)
 - summary: `submit --no-dependency` resubmits missing campaign tasks without waiting on the upstream array. It is refused, naming the stage, unless every output of the upstream stage passes its success check. The default submit is unchanged.
 - decision: the whole upstream stage must be complete, not only the tasks being resubmitted, so one permanently failed upstream object blocks the mode for that stage.

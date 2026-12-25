@@ -4,8 +4,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/981 (merged 1c65ff869f)
 - approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
 - review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/921
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/981
 - summary: AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as AnalysisImaging does. **Past interferometer fits with a non-default transform are wrong**, and their output folder name should not change, so delete or rename them. Release note needed. New error: shared_preloads=True with different transforms per channel raises. Follow-ups filed: analysis_ellipse_ignores_dataset_model, weak_and_point_analyses_ignore_dataset_model, critical_curve_overlay_ignores_dataset_model.
 
 ## Original prompt

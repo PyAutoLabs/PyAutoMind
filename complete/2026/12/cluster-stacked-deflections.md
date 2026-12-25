@@ -3,8 +3,6 @@
 - completed: 2026-12-24
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907 (merged 5d8d0a1437)
 - library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/973 (merged 30d23e2842)
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/907
-- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/973
 - related-pr: https://github.com/PyAutoLabs/PyAutoPulse/pull/120 (Pulse hand-off, independent; its state was not checked at close-out)
 - approved: merged on the human's message "yes, merge #907 then #973", before the RAL timings were read
 - summary: A cluster's same-type dPIE deflections and Hessian are evaluated in one batched call shared by all families, and the certified solver's starting-grid check tests each point only against triangles at its height (40.2 s to 0.2-0.4 s on 24,157 triangles). No galaxy is dropped and no triangle skipped.

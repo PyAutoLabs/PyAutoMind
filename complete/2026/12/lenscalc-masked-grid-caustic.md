@@ -4,8 +4,6 @@
 - library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/922 (merged 620e978078)
 - approved: cloud Growth run of 12 bugs, launched by the human 2026-12-24; merged on the human's message "merge the green PRs in the right order"
 - review: by the orchestrating session, not a separate review agent; CI green. Before merging, the 15 PRs of the run were merged together and all four library suites run: PyAutoArray, PyAutoGalaxy (3791) and PyAutoLens (1657) passed with no failure; PyAutoFit had only the 18 failures main has in that container. The merged mains equal the tested trees.
-- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/786
-- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/922
 - summary: Grid2DContour uses the origin of its grid, so critical curves and caustics are right for masks not centred on (0, 0). **Past caustic shapes from off-centre masks change** (ellipticity was 1.24 to 1.32 times too large for a mask 1-2 pixels off centre). Einstein radii are unchanged. Release note needed. PyAutoGalaxy#922 is the test. Not confirmed on the original euclid fit, whose data were not available. Follow-up filed: evaluation_grid_ignores_the_grids_own_origin.
 
 ## Original prompt
