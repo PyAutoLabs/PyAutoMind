@@ -768,7 +768,7 @@ close-out since PyAutoBrain#364) stays listed below and is named as uncounted.
 Its protocol, power calculation and pre-registered rule are in
 `complete/2026/09/prm-shadow-row-notify-tier.md` (under `## Original prompt`).
 
-Count toward 20: 71 (stage 1: 71, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 147; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
+Count toward 20: 71 (stage 1: 71, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 148; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 91; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 
 **Re-marked 2026-11-12 (human ruling on the M1.4 recount, programme session):** 30 rows of the 2026-10-02 → 11-03 window whose completion records say the merge was a human-typed `/prm` now carry merge actor `human-/prm` and are left out of the count (AUTONOMY.md "Ledger accuracy"; "Merge actor and random audit — 2026-11-12"). The recount named 31; `fixed-model-json` (PyAutoFit#1708) stays counted under the 2026-11-04 ruling that names it. Recount: `python3 scripts/lifecycle.py shadow-recount -v`.
@@ -1032,6 +1032,7 @@ week, never a hand-picked one.
 | 2026-12-24 | north-arrow-point-source (PyAutoLens#956) | glance | witness held per PR body/tests CI GREEN + 163 passed on merged main/smoke not run/review by the shipping session only/heart green per PR body | merged-unchanged | 1 | human-/prm |  |
 | 2026-12-24 | small-datasets-source-plot (PyAutoArray#783) | glance | tests new cases fail on main, full suites pass / smoke not run / review orchestrating session only / heart RED (release validation incomplete) told to human / witness partly held (direct script, workspace script not run) | merged-unchanged | 1 | in-turn-human-commanded |  |
 | 2026-12-24 | lenscalc-masked-grid-caustic (PyAutoArray#786 / PyAutoGalaxy#922) | glance | tests new cases fail on main, full suites pass / smoke not run / review orchestrating session only / heart RED (release validation incomplete) told to human / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
+| 2026-12-25 | start-here-multistart-compile-time (autolens_workspace#763) | glance | tests n/a (config only)/smoke green (8/8 CI checks)/review not recorded/heart green (scoped, from the PR)/witness not run (release-integrate) | merged-unchanged | 1 | in-turn-human-commanded |  |
 
 ## Unattended `glance` sub-window (stage 2) — opened 2026-11-04
 

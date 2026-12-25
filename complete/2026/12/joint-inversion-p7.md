@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/768
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/769 (merged 3d062f98d0)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- release gate: met before merging. Release 2026.12.25.1 holds PyAutoArray#778.
+- summary: new examples `multi_dataset/features/wavelength_dependence/pixelization.py` (g, r and I bands with a `ColourDifference`) and `multi_dataset/features/slam/joint.py` (the SLaM pipeline for two bands). At the true lens model the I-band source error falls from 0.155 to 0.029.
+- known limits: no full-length search has been run. There is no example with many bands, because the coupled solve grows with the cube of their number.
+
+## Original prompt
+
 # Joint inversion phase 7: wavelength_dependence examples and SLaM
 
 Type: feature

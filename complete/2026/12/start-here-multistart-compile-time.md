@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/autolens_workspace/issues/757
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/763 (merged 8ab59cfb19)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"; option (b) was the human's answer to Q70
+- summary: dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-minute compile did not reproduce (10 of 10 CI runs at 64-106 s), so the script uses the run-wide 1800 s cap.
+- not run: a release-integrate run with the new cap.
+
+## Original prompt
+
 # imaging/start_here: 26-minute XLA compile of the 48-start Prodigy multi-start on CPU
 
 Type: bug

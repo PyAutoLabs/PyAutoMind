@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/966
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964 (merged 6094db0753)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- summary: a Metacognition claim with `kind: recovery` says that a sampler recovers a known answer. It has eight controls and an exact binomial test, so a few perfect runs settle nothing.
+- known limits: tried only on synthetic examples. The controls, the 5% chance of error and the 0.5 minimum share were the author's choices.
+
+## Original prompt
+
 # Metacognition: a claim form for sampler validation
 
 Type: feature

@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/771
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/772 (merged b13b00f9f9)
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/772
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- summary: `MaternAdaptKernel` and `MaternAdaptPowerKernel` now default to `jitter_relative=True`, which adds 1e-8 of each pixel's own variance instead of a fixed 1e-8. Failed fits went from 92 to 0 of 1,200 points in NumPy and from 58 to 0 of 800 in JAX.
+- behaviour change: fits with these two classes get a new model identifier, so an unfinished or stored fit starts again. `jitter_relative=False` restores the old behaviour.
+
+## Original prompt
+
 # Matern kernels fail at small coefficients and large scales: make the jitter relative by default
 
 Type: bug

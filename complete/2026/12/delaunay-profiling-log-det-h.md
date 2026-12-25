@@ -1,3 +1,11 @@
+- completed: 2026-12-25
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/152 (merged 4a58540431)
+- approved: merged on the human's message in chat, "yes merge the Delaunay profiling PR and do the Mind close-out"; the repo has no CI, so no check ran on it
+- summary: the Delaunay profiling scripts compute log det H as the library does: only the source-mesh block, without its constant mode. The PR reports that all six scripts pass, with new expected values attributed change by change.
+- kNN-barycentric: expected value 26872.33 replaced by 26490.50 and the verdict changed from abandon to marginal, chosen by the human on 2026-12-22. 378 of the gap has no known cause.
+
+## Original prompt
+
 # jax_profiling delaunay scripts: step-by-step log evidence is -inf (log det H not grounded after #682)
 
 Type: bug

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2936 records across 12 buckets.
+2947 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -128,6 +128,7 @@ markers; everything below GENERATED is rebuilt.
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-experiment-record](2026/12/adaptation-experiment-record.md)
 - [adaptation-local-cards](2026/12/adaptation-local-cards.md)
+- [adaptation-no-cortex-results](2026/12/adaptation-no-cortex-results.md) — a campaign card can no longer route its results to the Cortex. The one live card that did, `multi_galaxy_hard_…
 - [adaptation-only-brief-composer](2026/12/adaptation-only-brief-composer.md) — `batch brief --new --processes adaptation=K --campaigns <ids>` composes an Adaptation-only shift brief (one Ad…
 - [adaptation-orchestrator-plan](2026/12/adaptation-orchestrator-plan.md)
 - [adaptation-process-live](2026/12/adaptation-process-live.md)
@@ -163,10 +164,12 @@ markers; everything below GENERATED is rebuilt.
 - [certified-tables-artifact-false-positive](2026/12/certified-tables-artifact-false-positive.md)
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
+- [ci-timing-execution-coverage](2026/12/ci-timing-execution-coverage.md) — Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate wi…
 - [clock-tick-tests](2026/12/clock-tick-tests.md)
 - [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
 - [cluster-inference-tiers](2026/12/cluster-inference-tiers.md)
+- [cluster-likelihood-mismatches](2026/12/cluster-likelihood-mismatches.md) — the walkthrough now charges an unmatched image its distance to the nearest model image, as the library does, a…
 - [cluster-likelihood-retrace](2026/12/cluster-likelihood-retrace.md) — cluster usability 4e
 - [cluster-list-from](2026/12/cluster-list-from.md)
 - [cluster-macs-full-rows](2026/12/cluster-macs-full-rows.md) — cluster usability 3.10
@@ -213,6 +216,7 @@ markers; everything below GENERATED is rebuilt.
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
+- [delaunay-profiling-log-det-h](2026/12/delaunay-profiling-log-det-h.md) — the Delaunay profiling scripts compute log det H as the library does: only the source-mesh block, without its …
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dpie-potential-ell-comps-gradient](2026/12/dpie-potential-ell-comps-gradient.md) — The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including …
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
@@ -315,6 +319,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p4c](2026/12/joint-inversion-p4c.md) — the `multi_dataset/delaunay_joint` validation chain: the five SLaM stages of `multi_dataset/delaunay`, each on…
 - [joint-inversion-p5](2026/12/joint-inversion-p5.md)
 - [joint-inversion-p6](2026/12/joint-inversion-p6.md)
+- [joint-inversion-p7](2026/12/joint-inversion-p7.md) — new examples `multi_dataset/features/wavelength_dependence/pixelization.py` (g, r and I bands with a `ColourDi…
 - [joint-inversion-p7b](2026/12/joint-inversion-p7b.md) — Joint-inversion phase 7b. The reference dataset builds a rectangular mesh once (`aa.RectangularSharedMesh`) an…
 - [joint-inversion-p8a](2026/12/joint-inversion-p8a.md) — the multi-wavelength joint figures (two F814W and two F160W exposures, red-centred source in a bluer disk). Ey…
 - [joint-inversion-p8b](2026/12/joint-inversion-p8b.md) — the `multi_dataset/delaunay_joint_colour/hst_f160w` profiling cell: JAX and numba runtime and breakdown script…
@@ -367,8 +372,12 @@ markers; everything below GENERATED is rebuilt.
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
+- [matern-evidence-without-jitter](2026/12/matern-evidence-without-jitter.md) — inversions regularized by a Matern kernel compute the source and the evidence from the covariance matrix itsel…
+- [matern-relative-jitter](2026/12/matern-relative-jitter.md) — `MaternAdaptKernel` and `MaternAdaptPowerKernel` now default to `jitter_relative=True`, which adds 1e-8 of eac…
 - [mcr-helpers-traced-inputs](2026/12/mcr-helpers-traced-inputs.md) — The Ludlow and Duffy mass-concentration helpers can be traced by JAX over any of their inputs. A fourth helper…
 - [metacognition-pilot](2026/12/metacognition-pilot.md)
+- [metacognition-sampler-validation-form](2026/12/metacognition-sampler-validation-form.md) — a Metacognition claim with `kind: recovery` says that a sampler recovers a known answer. It has eight controls…
+- [metacognition-software-only](2026/12/metacognition-software-only.md) — Metacognition challenges only software claims. A claim about science is reported as out of scope, with no read…
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
@@ -490,6 +499,7 @@ markers; everything below GENERATED is rebuilt.
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
 - [sersic-cse-potential](2026/12/sersic-cse-potential.md)
+- [sersic-cse-range](2026/12/sersic-cse-range.md) — the fitted range of `mp.Sersic` deflections now scales with the effective radius instead of stopping at about …
 - [sersic-gradient-remove-dead-mge](2026/12/sersic-gradient-remove-dead-mge.md)
 - [shift-launch-from-phone](2026/12/shift-launch-from-phone.md)
 - [shift-reliability-p1a-filing-text](2026/12/shift-reliability-p1a-filing-text.md)
@@ -521,6 +531,7 @@ markers; everything below GENERATED is rebuilt.
 - [sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light](2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md)
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
+- [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
 - [sub-slim-indexes-for-pix-index-padding](2026/12/sub-slim-indexes-for-pix-index-padding.md)
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)

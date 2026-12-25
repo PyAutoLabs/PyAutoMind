@@ -1,3 +1,13 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899 (merged e11ae29eec)
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- summary: the fitted range of `mp.Sersic` deflections now scales with the effective radius instead of stopping at about 7 arcsec. The largest error between 7 and 40 arcsec falls from 4e-2 to at most 4e-5 over the tested cases, at the same cost.
+- witness: met beyond 7 arcsec. Not met to the letter for n=1, where a few radii inside 7 arcsec are up to 2.5 times worse, at errors of 2.2e-6 or less.
+- not fixed: `sersic_index` of 0.9 and below still drifts (draft/bug/autogalaxy/sersic_mass_profiles_with_index_0_9.md), and `SersicGradient` with gradient above 0.5 is unchanged.
+
+## Original prompt
+
 # Sersic deflections drift beyond about 7 arcsec, where the CSE fit stops
 
 Type: bug

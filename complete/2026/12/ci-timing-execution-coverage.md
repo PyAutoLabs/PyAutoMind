@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- library-pr: https://github.com/PyAutoLabs/PyAutoHeart/pull/412 (merged 2962f867c0)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate", then "push the fixes and merge them once CI is green"
+- merge: a conflict in `ci_timing.py` was resolved by keeping both sets of constants, and a newer test on `main` was given the job evidence this change needs. CI passed on the result.
+- summary: Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate with nothing comparable reads `unknown`.
+- not done: reconciling the two Heart IDs (`ci_timing:HowToLens/Smoke Tests:` and `ci_timing:coverage`), which needs a heart-health run. Every gate reads `unknown` on the first refresh. Whether the refresh token can read job lists in every repo was not checked.
+
+## Original prompt
+
 # CI timing must compare equivalent executed job coverage
 
 Type: bug

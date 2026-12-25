@@ -1,3 +1,12 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/PyAutoBrain/issues/963
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/964 (merged 6094db0753)
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate"
+- summary: Metacognition challenges only software claims. A claim about science is reported as out of scope, with no reading, test or card, and Cortex evidence never counts.
+- review: two independent reviews found 11 problems across the three tasks of #964. All were fixed; the fixes were not reviewed again.
+
+## Original prompt
+
 # Metacognition: software claims only
 
 Type: refactor
@@ -77,5 +86,5 @@ Follows [the pilot](../complete/2026/12/metacognition-pilot.md), whose record st
 
 The human answered two questions in chat after the first summary:
 
-- Adaptation should not be able to send results to the Cortex. Filed as `active/adaptation_no_cortex_results.md`.
-- Sampler validation gets the next claim form, once the pilot has been tried on the next two Adaptation verdicts. Filed as `active/metacognition_sampler_validation_form.md`.
+- Adaptation should not be able to send results to the Cortex. Filed as `complete/2026/12/adaptation-no-cortex-results.md`.
+- Sampler validation gets the next claim form, once the pilot has been tried on the next two Adaptation verdicts. Filed as `complete/2026/12/metacognition-sampler-validation-form.md`.

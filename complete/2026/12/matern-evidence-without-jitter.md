@@ -1,3 +1,14 @@
+- completed: 2026-12-25
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/775
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/776 (merged 254d35e532)
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/776
+- approved: merged on the human's message in chat, "make sure on all PyAuto repos all prs are merged up to tondate", then "push the fixes and merge them once CI is green"
+- merge: GitHub reported a conflict after #772 merged; `main` was merged into the branch with no manual conflicts, and CI passed on the result.
+- summary: inversions regularized by a Matern kernel compute the source and the evidence from the covariance matrix itself, on NumPy and JAX, so the evidence no longer depends on the jitter that the inverse needed.
+- known limits: joint inversions, the matrix-free interferometer, Matern mixed with another scheme, `reconstruction_covariance_matrix` and the Gaussian and Exponential kernels still use the jittered H. An evidence takes about 1.7 to 2.1 times the CPU time on NumPy; JAX and GPU speed were not compared.
+
+## Original prompt
+
 # Compute the Matern evidence without the diagonal jitter
 
 Type: feature
