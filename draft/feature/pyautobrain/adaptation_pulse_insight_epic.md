@@ -74,6 +74,11 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-25: a cloud session ran `mge_gradient_wrong_only_at_circle` (autolens_profiling#583) and Insight's `nss_release_paired_review` (autofit_inference#26); both merged on the human's word. The other approved Pulse experiment, `properties_same_on_gpu`, was not run (no GPU). Pulse does not show the gradient result, because its catalogue has no cloud machine type.
 - 2026-12-25: human direction for phase 15: software, not science; likelihood speed, samplers and likelihood checks; when no task is ready Adaptation chooses its own. This settles decision 5 ("Who chooses experiments"). Recorded in [the phase 15 draft](adaptation_propose_experiments.md).
 - 2026-12-25: phase 15 built in auto mode on the human's word ("build the Adaptation suggestion command do all of 15 auto mode"), PR open: https://github.com/PyAutoLabs/PyAutoBrain/pull/968. `adaptation suggest` ranks what to try next. A brief that names `pulse:self-directed` or `insight:self-directed` lets a shift take the top suggestion once no planned task it names is ready. Independent review done, its findings fixed. Not yet tried in a real shift.
+- 2026-12-25: PyAutoBrain#968 (phase 15) merged by the human's word. First self-directed 90-minute cloud session run the same day from `adaptation suggest`. Results: autolens_profiling#586. Library change: PyAutoArray#788 (draft). Both wait for the human. Questions answered:
+  - `speed-imaging-delaunay-cpu-reconstruction-solve-blas`: **yes**. A block start for the CPU positive-only solve makes the Delaunay `euclid` call about 47% faster with the same answer.
+  - `speed-group-rectangular-cpu-curvature-matrix-f-numba`: **unclear**, 6% faster from accumulating in the image plane. Dropping negligible PSF pairs gives 14%, but only for a Gaussian PSF, so no library change.
+  - Lesson: the library memoises by parameter value (deflections, operated light matrices, the solver seed), so a paired timing must empty those memos before every call.
+  - Lead, not tested: `psf_weighted_data` is rebuilt on every call; the data vector is about 20% of the group rectangular call.
 
 ## Plan (2026-12-22)
 
