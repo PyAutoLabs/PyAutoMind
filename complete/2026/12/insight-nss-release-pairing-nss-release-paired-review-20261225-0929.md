@@ -1,5 +1,15 @@
 # Adaptation step insight-nss-release-pairing-nss_release_paired_review
 
+Campaign `nss-release-pairing` (insight), task `nss_release_paired_review`: one local step, its results committed on a branch by a cloud session and merged on the human's instruction in chat on 2026-12-25.
+
+- results-pr: https://github.com/PyAutoLabs/autofit_inference/pull/26 (merged 2026-12-25T10:59:15Z by Jammy2211, 028a9be12945)
+- refresh: `insight-refresh` dispatched to PyAutoLabs/PyAutoInsight
+- next: the campaign is eligible again; its board's task status is the human's to move
+
+## Original prompt
+
+# Adaptation step insight-nss-release-pairing-nss_release_paired_review
+
 Type: experiment
 Target: autofit_inference
 Consequence: judge
