@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-24",
-  "scanned": 352,
+  "generated": "2026-12-25",
+  "scanned": 337,
   "repos": [
     "ECLIPSE_lens_catalogue",
     "HowToFit",
@@ -70,8 +70,8 @@
           "evidence": "complete/2026/12/point-gradient-mode-test-speed.md `## Original prompt` matches this draft's body (0.81): \"Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_m\""
         }
       ],
-      "close": "python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-24 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply",
-      "dismiss": "echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md \u2014 2026-12-24 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
+      "close": "python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-25 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply",
+      "dismiss": "echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md \u2014 2026-12-25 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md"
     }
   ]
 }
