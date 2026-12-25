@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 15 in flight",
-  "updated": "2026-12-25T11:14:50Z",
+  "headline": "RED \u2014 22 picks \u00b7 15 in flight",
+  "updated": "2026-12-25T11:39:00Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -124,9 +124,9 @@
     },
     {
       "severity": "info",
-      "text": "pick: Homeostasis Recovery \u2014 autonomous Heart failure diagnosis, repair and restoration of operational\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/heart_recovery_epic.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/heart_recovery_epic.md"
+      "text": "pick: Homeostasis \u2014 dedicated dashboard, shift digest, maintenance metrics and effectiveness",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautobrain/homeostasis_effectiveness_epic.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md"
     }
   ]
 }

@@ -8,7 +8,7 @@ Repos:
 - autolens_profiling
 Difficulty: medium
 Autonomy: supervised
-Priority: high
+Priority: low
 Memory: wiki/galaxies/sources/massive-ellipticals.md; reading-queue.md; wiki/galaxies/sources/light-profile-fitting.md
 Status: formalised
 Narrowed: 2026-11-02 by autolens_profiling#517 (gradient-correctness sweep, item 1) — see "Narrowed" below; the original finding is kept beneath it
@@ -20,6 +20,13 @@ Consequence: judge
 Review-minutes: 20
 Unattended: never
 Lane: ral
+
+
+## Found not to be a bug (2026-12-25): do not start this
+
+The likelihood has a real kink at `ell_comps` = 0. `lp.Gaussian`'s width is `sigma / sqrt(q)`, which depends on |e|, so autodiff gives the slope on one side and the central difference averages both. With that term removed, the checks pass at the circle on `imaging/mge/hst` and `interferometer/mge/sma`. The 2.5e-4 value offset is the 1e-8 nudge times the gradient. No library change is needed. "The likelihood is smooth through e = 0" below is wrong.
+
+Evidence: https://github.com/PyAutoLabs/autolens_profiling/pull/585. Close this prompt once that PR is merged. AO, Euclid and JWST were not rerun with the term removed.
 
 
 ## Narrowed (2026-11-02, autolens_profiling#517 item 1)
