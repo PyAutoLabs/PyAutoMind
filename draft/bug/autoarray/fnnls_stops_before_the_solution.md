@@ -31,5 +31,5 @@ Making the threshold follow each value's scale fixes it: 0 of 239 new models fel
 
 ## What to do
 
-1. **The human chooses:** the threshold fix alone (recommended first), or together with the block start of PyAutoArray#788. It changes the likelihood of models where `main` stops early.
-2. Apply `results/misc/likelihood_breakdown/nnls_tolerance/tolerance_fix.patch` in autolens_profiling. It includes tests that fail on `main`, and passes the whole PyAutoArray suite.
+1. **Chosen 2026-12-25:** the threshold fix alone, now PyAutoArray#789, waiting for the human to merge. The block start stays on hold in PyAutoArray#788.
+2. Once #789 is merged, close this prompt.
