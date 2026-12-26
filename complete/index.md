@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2997 records across 12 buckets.
+2998 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -596,6 +596,7 @@ markers; everything below GENERATED is rebuilt.
 - [workspace-sweep-red-50778088927](2026/12/workspace-sweep-red-50778088927.md) — The red workspace sweep (PyAutoHeart run 50778088927) had two causes. (1) PyAutoArray#756 (correct: adaptive r…
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 - [xdist-test-isolation](2026/12/xdist-test-isolation.md)
+- [xla-stage-map-names-library-functions](2026/12/xla-stage-map-names-library-functions.md)
 - [zoom2d-loses-the-centre-of-an-off-centre-mask](2026/12/zoom2d-loses-the-centre-of-an-off-centre-mask.md)
 
 ## 2026/11
