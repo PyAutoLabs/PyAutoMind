@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2970 records across 12 buckets.
+2971 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -250,6 +250,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [evaluation-grid-ignores-the-grids-own-origin](2026/12/evaluation-grid-ignores-the-grids-own-origin.md) — critical curves on a grid not centred on (0, 0) are the curves of the centred grid, shifted.
+- [evidence-determinants-reuse-solver-factor](2026/12/evidence-determinants-reuse-solver-factor.md)
 - [f160w-exposure-stars](2026/12/f160w-exposure-stars.md)
 - [f160w-write-up](2026/12/f160w-write-up.md)
 - [f814w-exposures-stars](2026/12/f814w-exposures-stars.md)

@@ -82,6 +82,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-25: autolens_profiling#586 merged on the human's word. PyAutoArray#788 stays an open draft ("good research but not ready for merge it needs more expansive research"); plan in `draft/research/autoarray/nnls_block_start_wider_tests.md`.
 - 2026-12-25: solo sessions can record what they tried (`adaptation record`): PyAutoBrain#969, merged on the human's word. The three experiments of that day are recorded with it.
 - 2026-12-25: solo session on the wider solver tests, autolens_profiling#588, PR open for the human. Outcome no: #788 is not ready. Found a solver fault on the way (`complete/2026/12/fnnls-stops-before-the-solution.md`). Lesson: test a warm start on good seeds too; the first tests only met poor ones.
+- 2026-12-26: PyAutoArray#788 merged on the human's word, then tested in a whole Nautilus search: 13% saved, nearly all early. Profiling the late models gave PyAutoArray#794, about 19% off a late imaging Delaunay model. #794 and the research (autolens_profiling#591) merged on the human's word: `complete/2026/12/evidence-determinants-reuse-solver-factor.md`. Next lead: the positive-only solve, now the largest cost.
 
 ## Plan (2026-12-22)
 
