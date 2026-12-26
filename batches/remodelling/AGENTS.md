@@ -16,9 +16,12 @@ record a review or a ruling.
 
 One unreadable line stops every later write, so fix or revert it first.
 
-`unread_leads_2026-12-26.jsonl` lists the 211 discovery leads that shift did not
-read, one per line, most joint edits first within each library. They are not
-findings: nobody has judged them. `process_remodelling.py` starts at the last
-reviewed tip, so it never offers them. To read them, name the row's `base` with a
-newer tip in a brief, or run discovery on the row's `base` and `tip` by hand and
-`record` the assessment. A pair in `findings.jsonl` reviewed since is no longer unread.
+`unread.jsonl` holds the discovery leads a review did not read, one line per reviewed
+range (`library`, `base`, `tip`), its `pairs` best first. They are not findings: nobody
+has judged them. PyAutoBrain `agents/physiology/_remodelling_leads.py` keeps it, and
+`process_remodelling.py` offers each range as `<library> <base>..<tip> unread` once the
+Brain checkout has that file. The first four lines are the 211 leads the cloud shift of
+2026-12-26 left. A pair in `findings.jsonl` reviewed since is no longer unread.
+
+`bugs.jsonl`, once a review notices one, holds each bug until a person says which
+prompt it was filed as or why it was dropped (`_remodelling_bugs.py`).
