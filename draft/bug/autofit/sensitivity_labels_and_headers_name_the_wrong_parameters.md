@@ -24,6 +24,6 @@ Reproduced on `main` (13fa2013ce91) with `centre` in 100 to 200 and `sigma` in 0
 
 The fits use consistent values; only the names are wrong. Maps with one perturbed parameter are not affected.
 
-Decide what happens to existing output: the label is the folder name, so correcting it means a resumed sensitivity run will not find its old folders.
+Decided by the human, chat 2026-12-26 ("sensitivity thing js fine"): correct the labels, and accept that a resumed sensitivity run will not find folders written under the old, wrong names. No migration is needed. Say so in the PR and release note.
 
 Source: cloud Remodelling shift, 2026-12-26; filed at the human's request.
