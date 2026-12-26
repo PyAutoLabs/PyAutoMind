@@ -15,14 +15,14 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 333 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 18 |
+| [Pending release](#pending-release) | 4 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
 
 1 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
 
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code>…</a> — record-duplicates-draft — complete/2026/12/point-gradient-mode-test-speed.md <code>## Original prompt</code> matches this draft's body (0.81): "Maintenance: [over…</summary>
+<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code> (PyAu</a> — record-duplicates-draft — complete/2026/12/point-gradient-mode-test-speed.md <code>## Original prompt</code> matches this draft's body (0.81): "Maintenance: [over…</summary>
 
 ```
 `draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
@@ -297,7 +297,7 @@ Use the start-dev skill. draft/maintenance/autogalaxy/maint_timing_unit_pyautoga
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/model/test_analysis_point_family.py</code>…</a> — autolens · small · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in <code>test_autolens/point/model/test_analysis_point_family.py</code> (Py</a> — autolens · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md
@@ -305,7 +305,7 @@ Use the start-dev skill. draft/maintenance/autolens/maint_slow_unit_pyautolens_t
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code>…</a> — autolens · small · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code> (PyAu</a> — autolens · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md
@@ -321,7 +321,7 @@ Use the start-dev skill. draft/maintenance/autolens_workspace/maint_ci_autolens_
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver…</a> — autogalaxy · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md">Maintenance: [noise] UserWarning from autoarray.operators.convolver (PyAutoGalaxy, first-party, 50 reco</a> — autogalaxy · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_userwarning_autoarray_operators_convolver.md
@@ -329,7 +329,7 @@ Use the start-dev skill. draft/maintenance/autogalaxy/maint_noise_pyautogalaxy_u
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> — howtogalaxy · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc (HowToGalaxy, first-party, 4 recor</a> — howtogalaxy · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md
@@ -337,7 +337,7 @@ Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_s
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> — howtogalaxy · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc (HowToGalaxy, first-party, 2 recor</a> — howtogalaxy · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md
@@ -830,7 +830,7 @@ Use the start-dev skill. draft/feature/autolens/magnification_maps_visualization
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/workspaces/cluster_source_science.md">Cluster source_science.py: robust magnification science at cluster scale…</a> — workspaces · large · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/workspaces/cluster_source_science.md">Cluster source_science.py: robust magnification science at cluster scale (no meshes</a> — workspaces · large · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/feature/workspaces/cluster_source_science.md
@@ -846,7 +846,7 @@ Use the start-dev skill. draft/feature/workspaces/cluster_pixelized_analysisfact
 
 </details>
 
-<details><summary>📋 <a href="draft/docs/howtolens/cluster_pixelized_source.md">HowToLens cluster tutorial: show a pixelized source + fix…</a> — howtolens · large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/docs/howtolens/cluster_pixelized_source.md">HowToLens cluster tutorial: show a pixelized source + fix the</a> — howtolens · large · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/docs/howtolens/cluster_pixelized_source.md
@@ -2455,7 +2455,7 @@ Use the start-dev skill. draft/feature/autolens_assistant/fiducial_lens_and_pixe
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/jax_substructure/5_prng_key_vmap_noise.md">Context: PyAutoLens issue #542 follow-up…</a> — jax_substructure · too-large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/feature/jax_substructure/5_prng_key_vmap_noise.md">Context: PyAutoLens issue #542 follow-up (Gap 1, deferred during the</a> — jax_substructure · too-large · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/jax_substructure/5_prng_key_vmap_noise.md
@@ -2463,7 +2463,7 @@ Use the start-dev skill. draft/feature/jax_substructure/5_prng_key_vmap_noise.md
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/jax_substructure/6_deflection_equivalence_test.md">Context: PyAutoLens issue #542 follow-up…</a> — jax_substructure · too-large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/feature/jax_substructure/6_deflection_equivalence_test.md">Context: PyAutoLens issue #542 follow-up (Gap 2, deferred during the</a> — jax_substructure · too-large · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/feature/jax_substructure/6_deflection_equivalence_test.md
@@ -3824,57 +3824,57 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 <details>
 <summary>Unknown theme keywords</summary>
 
-- `draft/feature/autoarray/adapt_linear_default_flip.md` — unknown theme keyword(s): inference
-- `draft/feature/autoarray/matern_nu_gradient_via_bessel_k_order.md` — unknown theme keyword(s): jax
-- `draft/feature/autofit/certified_solver_batched_guard_c2.md` — unknown theme keyword(s): inversion
-- `draft/feature/autofit/results_library_epic.md` — unknown theme keyword(s): hpc, euclid, results, aggregator
-- `draft/feature/autofit/results_library_p6_project_results_website.md` — unknown theme keyword(s): results, hpc
-- `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md` — unknown theme keyword(s): measurement-tools
-- `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md` — unknown theme keyword(s): euclid, sky-orientation
-- `draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md` — unknown theme keyword(s): euclid, catalogue
-- `draft/feature/pyautobrain/autonomous_orchestrators_epic.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/feature/pyautobrain/physiology_life_cap_per_process.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/feature/pyautobrain/physiology_life_epic.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/feature/pyautobrain/physiology_life_p7b_intervention_window_ruling.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md` — unknown theme keyword(s): colab
-- `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md` — unknown theme keyword(s): jax, inversion
-- `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md` — unknown theme keyword(s): inversion, jax
-- `draft/bug/autoarray/numba_sparse_operator_drops_negative_psf_pairs.md` — unknown theme keyword(s): inversion, numba
-- `draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md` — unknown theme keyword(s): sampler
-- `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
-- `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
-- `draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md` — unknown theme keyword(s): sampler
-- `draft/bug/autofit/sneaky_pool_hangs_when_a_worker_dies.md` — unknown theme keyword(s): sampler
-- `draft/bug/autofit/zeus_and_dynesty_hang_forever_when_a.md` — unknown theme keyword(s): sampler
-- `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
-- `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md` — unknown theme keyword(s): mass-profiles
-- `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md` — unknown theme keyword(s): mass-profiles, jax
-- `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md` — unknown theme keyword(s): mass-profiles, jax
-- `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md` — unknown theme keyword(s): jax
-- `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md` — unknown theme keyword(s): autonomy, orchestration
-- `draft/refactor/autofit/ep_analysis_level_compile_cache.md` — unknown theme keyword(s): jax
-- `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md` — unknown theme keyword(s): critical-curves
-- `draft/refactor/autolens/cache_readers_fall_back_to_zip_member.md` — unknown theme keyword(s): aggregator, paths
-- `draft/refactor/autolens/witt_wynne_solver_library_home.md` — unknown theme keyword(s): euclid
-- `draft/release/arcticpy/upstream_packaging_pr.md` — unknown theme keyword(s): install, upstream
-- `draft/maintenance/autocti/cti_upkeep_epic.md` — unknown theme keyword(s): infrastructure
-- `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md` — unknown theme keyword(s): euclid, simulation
-- `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md` — unknown theme keyword(s): dependencies
-- `draft/maintenance/pyautoheart/arcticpy_pin_bump_after_upstream_release.md` — unknown theme keyword(s): install
-- `draft/maintenance/pyautomind/witness_backfill_scan.md` — unknown theme keyword(s): autonomy
-- `draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md` — unknown theme keyword(s): inversion
-- `draft/research/autofit/hpc_campaign_epic.md` — unknown theme keyword(s): hpc, euclid, carbon
-- `draft/research/autofit/search_extensibility_epic.md` — unknown theme keyword(s): searches, jax, documentation, inference
-- `draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md` — unknown theme keyword(s): critical-curves
-- `draft/research/autolens/point_solver_root_refinement.md` — unknown theme keyword(s): jax
-- `draft/research/autolens_assistant/free_agent_harness_evaluation.md` — unknown theme keyword(s): assistant, support-policy
-- `draft/research/autolens_inference/kernel_regularization_distances_adaptive_rectangular.md` — unknown theme keyword(s): regularization
-- `draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md` — unknown theme keyword(s): critical-curves, jax
-- `draft/research/autoreduce/rerun_p6a_witness_gaia_online_real_download.md` — unknown theme keyword(s): psf
-- `draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md` — unknown theme keyword(s): euclid, hpc
-- `draft/triage/autolens/jit_fit_from_is_vacuous.md` — unknown theme keyword(s): testing, jax
+- `draft/feature/autoarray/adapt_linear_default_flip.md — unknown theme keyword(s): inference`
+- `draft/feature/autoarray/matern_nu_gradient_via_bessel_k_order.md — unknown theme keyword(s): jax`
+- `draft/feature/autofit/certified_solver_batched_guard_c2.md — unknown theme keyword(s): inversion`
+- `draft/feature/autofit/results_library_epic.md — unknown theme keyword(s): hpc, euclid, results, aggregator`
+- `draft/feature/autofit/results_library_p6_project_results_website.md — unknown theme keyword(s): results, hpc`
+- `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md — unknown theme keyword(s): measurement-tools`
+- `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md — unknown theme keyword(s): euclid, sky-orientation`
+- `draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md — unknown theme keyword(s): euclid, catalogue`
+- `draft/feature/pyautobrain/autonomous_orchestrators_epic.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_cap_per_process.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_epic.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_p7b_intervention_window_ruling.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/feature/pyautohands/bump_colab_urls_autolens_assistant.md — unknown theme keyword(s): colab`
+- `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md — unknown theme keyword(s): jax, inversion`
+- `draft/bug/autoarray/interferometer_log_evidence_large_regularization_coefficient_cholesky.md — unknown theme keyword(s): inversion, jax`
+- `draft/bug/autoarray/numba_sparse_operator_drops_negative_psf_pairs.md — unknown theme keyword(s): inversion, numba`
+- `draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md — unknown theme keyword(s): sampler`
+- `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md — unknown theme keyword(s): nautilus`
+- `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md — unknown theme keyword(s): samples, factor-graph`
+- `draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md — unknown theme keyword(s): sampler`
+- `draft/bug/autofit/sneaky_pool_hangs_when_a_worker_dies.md — unknown theme keyword(s): sampler`
+- `draft/bug/autofit/zeus_and_dynesty_hang_forever_when_a.md — unknown theme keyword(s): sampler`
+- `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md — unknown theme keyword(s): mass-profiles`
+- `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md — unknown theme keyword(s): mass-profiles`
+- `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md — unknown theme keyword(s): mass-profiles, jax`
+- `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md — unknown theme keyword(s): mass-profiles, jax`
+- `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md — unknown theme keyword(s): jax`
+- `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md — unknown theme keyword(s): autonomy, orchestration`
+- `draft/refactor/autofit/ep_analysis_level_compile_cache.md — unknown theme keyword(s): jax`
+- `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md — unknown theme keyword(s): critical-curves`
+- `draft/refactor/autolens/cache_readers_fall_back_to_zip_member.md — unknown theme keyword(s): aggregator, paths`
+- `draft/refactor/autolens/witt_wynne_solver_library_home.md — unknown theme keyword(s): euclid`
+- `draft/release/arcticpy/upstream_packaging_pr.md — unknown theme keyword(s): install, upstream`
+- `draft/maintenance/autocti/cti_upkeep_epic.md — unknown theme keyword(s): infrastructure`
+- `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md — unknown theme keyword(s): euclid, simulation`
+- `draft/maintenance/pyautodna/record_spherical_geometry_tweakwcs_pin_for_skymatch.md — unknown theme keyword(s): dependencies`
+- `draft/maintenance/pyautoheart/arcticpy_pin_bump_after_upstream_release.md — unknown theme keyword(s): install`
+- `draft/maintenance/pyautomind/witness_backfill_scan.md — unknown theme keyword(s): autonomy`
+- `draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md — unknown theme keyword(s): inversion`
+- `draft/research/autofit/hpc_campaign_epic.md — unknown theme keyword(s): hpc, euclid, carbon`
+- `draft/research/autofit/search_extensibility_epic.md — unknown theme keyword(s): searches, jax, documentation, inference`
+- `draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md — unknown theme keyword(s): critical-curves`
+- `draft/research/autolens/point_solver_root_refinement.md — unknown theme keyword(s): jax`
+- `draft/research/autolens_assistant/free_agent_harness_evaluation.md — unknown theme keyword(s): assistant, support-policy`
+- `draft/research/autolens_inference/kernel_regularization_distances_adaptive_rectangular.md — unknown theme keyword(s): regularization`
+- `draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md — unknown theme keyword(s): critical-curves, jax`
+- `draft/research/autoreduce/rerun_p6a_witness_gaia_online_real_download.md — unknown theme keyword(s): psf`
+- `draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md — unknown theme keyword(s): euclid, hpc`
+- `draft/triage/autolens/jit_fit_from_is_vacuous.md — unknown theme keyword(s): testing, jax`
 
 </details>
 
@@ -3883,12 +3883,14 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
+- [PyAutoArray#795](https://github.com/PyAutoLabs/PyAutoArray/pull/795) — `complete/2026/12/cpu-solver-corrects-wrong-values-together.md`
 - [PyAutoArray#794](https://github.com/PyAutoLabs/PyAutoArray/pull/794) — `complete/2026/12/evidence-determinants-reuse-solver-factor.md`
 - [PyAutoArray#788](https://github.com/PyAutoLabs/PyAutoArray/pull/788) — `complete/2026/12/evidence-determinants-reuse-solver-factor.md`
 - [PyAutoArray#789](https://github.com/PyAutoLabs/PyAutoArray/pull/789) — `complete/2026/12/fnnls-stops-before-the-solution.md`
-- [PyAutoArray#787](https://github.com/PyAutoLabs/PyAutoArray/pull/787) — `complete/2026/12/grid2dcontour-hull-nameerror.md`, `complete/2026/12/numpy-jax-mapping-ties-on-symmetric-source-grids.md`
+- [PyAutoArray#787](https://github.com/PyAutoLabs/PyAutoArray/pull/787) — `complete/2026/12/grid2dcontour-hull-nameerror.md`
 - [PyAutoArray#776](https://github.com/PyAutoLabs/PyAutoArray/pull/776) — `complete/2026/12/matern-evidence-without-jitter.md`
 - [PyAutoArray#772](https://github.com/PyAutoLabs/PyAutoArray/pull/772) — `complete/2026/12/matern-relative-jitter.md`
+- [PyAutoArray#787](https://github.com/PyAutoLabs/PyAutoArray/pull/787) — `complete/2026/12/numpy-jax-mapping-ties-on-symmetric-source-grids.md`
 
 **PyAutoFit**
 
@@ -3897,10 +3899,17 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoGalaxy**
 
-- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/analysis-ellipse-ignores-dataset-model.md`, `complete/2026/12/dpie-potential-nan-at-default-zero-core.md`, `complete/2026/12/dpie-potential-profile-fails-under-jax.md`, `complete/2026/12/einstein-radius-jit-reads-low-and-nan-gradient.md`, `complete/2026/12/einstein-radius-wrong-when-mask-cuts-critical-curve.md`, `complete/2026/12/evaluation-grid-ignores-the-grids-own-origin.md`, `complete/2026/12/joint-check-misses-fixed-values-within-a-band.md`, `complete/2026/12/radius-at-200-arcsec-fails-with-traced-redshift.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/analysis-ellipse-ignores-dataset-model.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/dpie-potential-nan-at-default-zero-core.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/dpie-potential-profile-fails-under-jax.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/einstein-radius-jit-reads-low-and-nan-gradient.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/einstein-radius-wrong-when-mask-cuts-critical-curve.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/evaluation-grid-ignores-the-grids-own-origin.md`
 - [PyAutoGalaxy#928](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/joint-check-misses-fixed-values-within-a-band.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
+- [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/radius-at-200-arcsec-fails-with-traced-redshift.md`
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
 
 **PyAutoLens**
@@ -3908,7 +3917,10 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#989](https://github.com/PyAutoLabs/PyAutoLens/pull/989) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoLens#985](https://github.com/PyAutoLabs/PyAutoLens/pull/985) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
-- [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`, `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`, `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`, `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
+- [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`
+- [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`
+- [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`
+- [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
 
 
 Boards: [organism](https://pyautolabs.github.io/PyAutoScientist/) · [brain](https://pyautolabs.github.io/PyAutoBrain/) · [cortex](https://pyautolabs.github.io/PyAutoCortex/) · [broca](https://pyautolabs.github.io/PyAutoBroca/) · [memory](https://pyautolabs.github.io/PyAutoMemory/) · [eyes](https://pyautolabs.github.io/PyAutoEyes/) · [ears](https://pyautolabs.github.io/PyAutoEars/) · [heart](https://pyautolabs.github.io/PyAutoHeart/) · [hands](https://pyautolabs.github.io/PyAutoHands/) · [pulse](https://pyautolabs.github.io/PyAutoPulse/) · [insight](https://pyautolabs.github.io/PyAutoInsight/) · [dna](https://pyautolabs.github.io/PyAutoDNA/) · [nerves](https://pyautolabs.github.io/PyAutoNerves/) · [gut](https://pyautolabs.github.io/PyAutoGut/)
