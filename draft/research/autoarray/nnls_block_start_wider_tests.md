@@ -1,4 +1,4 @@
-# Is the block start for the CPU positive-only solve good enough to merge?
+# The CPU block start is merged: finish the search test and check threads and hardware
 
 Type: research
 Target: autoarray
@@ -12,9 +12,21 @@ Status: draft
 Filed: 2026-12-25
 Consequence: judge
 
+## Merged on the human's word, 2026-12-26
+
+"I think we can just go ahead and put this speed up in the source code". PyAutoArray#788 merged as `e8948e4a`. The notes below that say not to merge are history.
+
+Evidence then: two seeded Nautilus searches of imaging Delaunay, old and new code, tried the same first 26,000 models. 27% of the likelihood time saved, log likelihoods within 4 parts in 10^11. The saving was 39 to 53% early and about nothing between 13,000 and 21,000 models. Neither search had finished.
+
+**Left:**
+
+1. Finish that test: autolens_profiling `wiki/research/adaptation_nnls_nautilus.md` (running).
+2. Threads and hardware (item 3), on the laptop or RAL.
+3. The datacube on very similar models, once measured 3.9% slower.
+
 ## Why
 
-PyAutoArray#788 (draft) starts `fnnls_cholesky` from a better passive set. It made the Delaunay `euclid` likelihood 47% faster on CPU with the same answer (autolens_profiling#586). The human's word on 2026-12-25: "its good research but not ready for merge it needs more expansive research". Do not merge it on the evidence so far.
+PyAutoArray#788 (draft) starts `fnnls_cholesky` from a better passive set. It made the Delaunay `euclid` likelihood 47% faster on CPU with the same answer (autolens_profiling#586). The human's word on 2026-12-25: "its good research but not ready for merge it needs more expansive research". That held until 2026-12-26, see below.
 
 What the first tests did not cover: one thread, one cloud machine, three imaging and group cells, systems of about 1,300 values, 10 to 20 draws each. The slowest single draw took 53% longer.
 

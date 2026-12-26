@@ -3026,7 +3026,7 @@ Use the start-dev skill. draft/research/autoarray/adaptive_mesh_magnification_af
 
 </details>
 
-<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">Is the block start for the CPU positive-only solve good enough…</a> — autoarray · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: finish the search test and check…</a> — autoarray · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/research/autoarray/nnls_block_start_wider_tests.md
@@ -3746,9 +3746,9 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 |------|-------|------|
 | 2026-12-26 | filed | <a href="draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md">A resumed Emcee or Zeus run stops early even with convergence…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autolens/none_in_positions_likelihood_list_crashes_visualizers.md">A None in positions_likelihood_list crashes the visualizers</a> |
+| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: finish the search test and check…</a> |
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 | 2026-12-25 | filed | <a href="draft/bug/autoarray/jax_delaunay_walk_misses_points_on_the_hull_edge.md">JAX says a point on the edge of a Delaunay mesh…</a> |
-| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">Is the block start for the CPU positive-only solve good enough…</a> |
 | 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autoarray/jax_log_det_curvature_reg_inaccurate_at_tiny_coefficients.md">JAX log det of F+H is inaccurate at tiny regularization coefficients</a> |
 | 2026-12-24 | filed | <a href="draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md">DelaunayNN, Matern and interferometer fits still recompile on every…</a> |
