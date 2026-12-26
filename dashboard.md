@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 340 |
+| [Backlog](#backlog) | 345 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 13 |
 
@@ -181,7 +181,7 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 67
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2139,7 +2139,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 253 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 258 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2555,7 +2555,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 48</summary>
+<summary><b>bug</b> — 53</summary>
 
 <details><summary>📋 <a href="draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md">A resumed Emcee or Zeus run stops early even with convergence checking…</a> — autofit · small · supervised · high</summary>
 
@@ -2685,6 +2685,14 @@ Use the start-dev skill. draft/bug/autofit/nautilus_refuses_one_parameter_prior_
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autofit/results_library_ignores_a_stage_status_root.md">The results library reports finished fits as missing when a stage has…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/results_library_ignores_a_stage_status_root.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md">autofit: Samples.with_paths / without_paths break on factor-graph fits with shared priors</a> — autofit · small · supervised · normal</summary>
 
 ```
@@ -2717,6 +2725,22 @@ Use the start-dev skill. draft/bug/autolens/twins_lose_the_north_up_sky_frame.md
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoreduce/deepcr_frame_manifest_says_stack_rejection_ran.md">The frame manifest says stack rejection ran for a deepCR reduction</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/deepcr_frame_manifest_says_stack_rejection_ran.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/keck_target_pixel_is_y_x_not_x_y.md">Keck frame manifests write target_pixel as y, x; HST and JWST write…</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/keck_target_pixel_is_y_x_not_x_y.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> — autoarray · medium · supervised · normal</summary>
 
 ```
@@ -2745,6 +2769,14 @@ Use the start-dev skill. draft/bug/autoarray/should_simulate_deletes_unmarked_da
 
 ```
 Use the start-dev skill. draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md">Emcee, Zeus and BFGS fail on every rerun when their resume file…</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md
 ```
 
 </details>
@@ -2873,6 +2905,14 @@ Use the start-dev skill. draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.
 
 ```
 Use the start-dev skill. draft/bug/autolens/analysis_point_fit_from_fails_under_jit_for_default_fluxes_and_time_delays.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoreduce/faint_jwst_injections_are_skipped_silently.md">JWST injections below about 1 nJy per chip are skipped silently</a> — autoreduce · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autoreduce/faint_jwst_injections_are_skipped_silently.md
 ```
 
 </details>
@@ -3733,72 +3773,72 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-26 | filed | <a href="draft/bug/autoarray/source_zoom_ignores_imshow_origin_lower.md">Zoomed source plots look at the wrong place with imshow_origin: lower</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autoarray/zoom2d_loses_the_centre_of_an_off_centre_mask.md">Zoom2D gives the wrong coordinates, misplacing lens maps for…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autolens/twins_lose_the_north_up_sky_frame.md">Twins read a north-up mask as having an unknown sky frame</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autofit/results_library_ignores_a_stage_status_root.md">The results library reports finished fits as missing when a stage has…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autolens/source_panel_blank_with_an_extra_plane.md">The pixelized source panel is blank when there is an extra plane…</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autoreduce/deepcr_frame_manifest_says_stack_rejection_ran.md">The frame manifest says stack rejection ran for a deepCR reduction</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autofit/sneaky_pool_hangs_when_a_worker_dies.md">SneakyPool.map waits forever when a worker process dies</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autofit/sensitivity_labels_and_headers_name_the_wrong_parameters.md">Sensitivity mapping labels and results.csv headers can name the wrong…</a> |
-| 2026-12-26 | filed | <a href="draft/bug/autolens/point_family_joint_fits_crash_with_weak_or_pixelized_factors.md">Joint fits using AnalysisPoint.list_from crash beside weak lensing or…</a> |
-| 2026-12-26 | filed | <a href="draft/bug/autolens/galaxy_model_visibilities_drop_ordinary_light.md">Interferometer fits drop a galaxy's ordinary light from its model…</a> |
-| 2026-12-26 | filed | <a href="draft/bug/autofit/model_analysis_does_not_forward_every_analysis_hook.md">An analysis wrapped by with_model loses its fallback likelihood…</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autoreduce/keck_target_pixel_is_y_x_not_x_y.md">Keck frame manifests write target_pixel as y, x; HST and JWST write…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-26 | filed | <a href="draft/bug/autolens/point_family_joint_fits_crash_with_weak_or_pixelized_factors.md">Joint fits using AnalysisPoint.list_from crash beside weak lensing or…</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autoreduce/faint_jwst_injections_are_skipped_silently.md">JWST injections below about 1 nJy per chip are skipped silently</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autolens/galaxy_model_visibilities_drop_ordinary_light.md">Interferometer fits drop a galaxy's ordinary light from its model…</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md">Emcee, Zeus and BFGS fail on every rerun when their resume file…</a> |
+| 2026-12-26 | filed | <a href="draft/bug/autofit/model_analysis_does_not_forward_every_analysis_hook.md">An analysis wrapped by with_model loses its fallback likelihood…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md">A resumed Emcee or Zeus run stops early even with convergence…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autolens/none_in_positions_likelihood_list_crashes_visualizers.md">A None in positions_likelihood_list crashes the visualizers</a> |
 | 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: finish the search test and check…</a> |
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 | 2026-12-25 | filed | <a href="draft/bug/autoarray/jax_delaunay_walk_misses_points_on_the_hull_edge.md">JAX says a point on the edge of a Delaunay mesh…</a> |
-| 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
-| 2026-12-24 | filed | <a href="draft/bug/autoarray/jax_log_det_curvature_reg_inaccurate_at_tiny_coefficients.md">JAX log det of F+H is inaccurate at tiny regularization coefficients</a> |
-| 2026-12-24 | filed | <a href="draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md">DelaunayNN, Matern and interferometer fits still recompile on every…</a> |
-| 2026-12-24 | filed | <a href="draft/bug/autogalaxy/critical_curve_overlay_ignores_dataset_model.md">Critical curves are drawn in the wrong place when a fit has…</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
+| 2026-12-24 | filed | <a href="draft/bug/autoarray/jax_log_det_curvature_reg_inaccurate_at_tiny_coefficients.md">JAX log det of F+H is inaccurate at tiny regularization coefficients</a> |
+| 2026-12-24 | filed | <a href="draft/bug/autoarray/remaining_eager_recompiles_delaunaynn_matern_interferometer.md">DelaunayNN, Matern and interferometer fits still recompile on every…</a> |
+| 2026-12-24 | filed | <a href="draft/bug/autogalaxy/critical_curve_overlay_ignores_dataset_model.md">Critical curves are drawn in the wrong place when a fit has…</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 | 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
-| 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
-| 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
-| 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
+| 2026-12-22 | filed | <a href="draft/bug/autoarray/adapt_fixed_jitter_wrong_at_tiny_coefficients.md">The fixed 1e-8 jitter makes log det H wrong for the Adapt…</a> |
+| 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
+| 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
+| 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
-| 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
-| 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
-| 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
-| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
-| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
+| 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
+| 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
+| 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
+| 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">Cluster usability 5b: MACS J0416 source-plane inference, and a…</a> |
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-12 | filed | <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
-| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
-| 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s1_candidate_interferometer_s_n_adapt.md">Candidate interferometer S/N adapt images, offline</a> |
-| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/unblock_table_in_digest_and_answered_rulings.md">Unblock table in the digest, and rulings answered on an issue…</a> |
-| 2026-12-10 | filed | <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> |
-| 2026-12-08 | issued | <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> |
 
 </details>
 
@@ -3876,7 +3916,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+51 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3901,6 +3941,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md` — unknown theme keyword(s): sampler
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
+- `draft/bug/autofit/searches_raise_on_every_rerun_of_an_unreadable_resume_file.md` — unknown theme keyword(s): sampler
 - `draft/bug/autofit/sneaky_pool_hangs_when_a_worker_dies.md` — unknown theme keyword(s): sampler
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md` — unknown theme keyword(s): mass-profiles
