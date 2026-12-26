@@ -1,0 +1,29 @@
+# Sensitivity mapping labels and results.csv headers can name the wrong parameters
+
+Type: bug
+Target: PyAutoFit
+Repos:
+- PyAutoFit
+Difficulty: small
+Autonomy: supervised
+Priority: high
+Status: formalised
+Consequence: judge
+Witness: with a perturb model whose priors were created in a different order from its attributes, every label and every `results.csv` column matches the values in the corresponding perturb instance.
+Review-minutes: 10
+Unattended: ready
+Lane: any
+Filed: 2026-12-26
+
+`Sensitivity._labels` and `_headers` (`autofit/non_linear/grid/sensitivity/__init__.py:384`, `:392`) walk `perturb_model.prior_tuples`, which is attribute order. `_physical_values`, `_perturb_instances` and `_perturb_models` use prior-id order. When the two orders differ, labels and headers are paired with the wrong values.
+
+Reproduced on `main` (13fa2013ce91) with `centre` in 100 to 200 and `sigma` in 0 to 1, where the `sigma` prior was created first:
+
+- headers: `centre, sigma`; the row they head: `0.25, 175.0`
+- label: `centre_125.0_sigma_0.75`; instance fitted: centre 175, sigma 0.25
+
+The fits use consistent values; only the names are wrong. Maps with one perturbed parameter are not affected.
+
+Decide what happens to existing output: the label is the folder name, so correcting it means a resumed sensitivity run will not find its old folders.
+
+Source: cloud Remodelling shift, 2026-12-26; filed at the human's request.

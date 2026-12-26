@@ -82,55 +82,75 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
+## 1. Interferometer fits drop a galaxy's ordinary light from its model visibilities when it also has linear light
+- kind: prompt
+- ref: draft/bug/autolens/galaxy_model_visibilities_drop_ordinary_light.md
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
+
+## 2. Sensitivity mapping labels and results.csv headers can name the wrong parameters
+- kind: prompt
+- ref: draft/bug/autofit/sensitivity_labels_and_headers_name_the_wrong_parameters.md
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
+
+## 3. A resumed Emcee or Zeus run stops early even with convergence checking off
+- kind: prompt
+- ref: draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
+
+## 4. An analysis wrapped by with_model loses its fallback likelihood, saved attributes and other hooks
+- kind: prompt
+- ref: draft/bug/autofit/model_analysis_does_not_forward_every_analysis_hook.md
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
+
+## 5. Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
 - kind: prompt
 - ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
 - note: Prioritise the existing four phases in order. Verify the P1-inv model used by the EP project against the prototype before the HST shear analysis.
 
-## 2. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
+## 6. Joint inversions across datasets — same-wavelength multi-image and multi-wavelength with colour regularization
 - kind: prompt
 - ref: draft/feature/autoarray/joint_inversion_epic.md
 - note: Epic queued by the human in chat 2026-12-11 after the phase 0 sign-off; next phase is 1 (PyAutoArray joint inversion, summed case).
 
-## 3. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+## 7. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 - kind: prompt
 - ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
 - note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27; PyAutoFit claim by parked #1811 (no branch).
 
-## 4. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
+## 8. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
 
-## 5. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
+## 9. HPC campaign epic: run large modelling campaigns efficiently, token-cheaply and low-carbon
 - kind: prompt
 - ref: draft/research/autofit/hpc_campaign_epic.md
 
-## 6. Results library — index, complete, export and ship thousands of PyAutoFit results
+## 10. Results library — index, complete, export and ship thousands of PyAutoFit results
 - kind: prompt
 - ref: draft/feature/autofit/results_library_epic.md
 
-## 7. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
+## 11. CTI upkeep parity — bring PyAutoCTI and its satellites to the same level of upkeep as the other libraries
 - kind: prompt
 - ref: draft/maintenance/autocti/cti_upkeep_epic.md
 
-## 8. Cluster usability — from the first plot to a paper-scale fit
+## 12. Cluster usability — from the first plot to a paper-scale fit
 - kind: prompt
 - ref: draft/feature/autolens/cluster_usability.md
 
-## 9. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
+## 13. Adaptive rectangular meshes: repeat the adapt-image experiment and compare with Delaunay
 - kind: prompt
 - ref: draft/research/autoarray/adaptive_rectangular_meshes_repeat_the_adapt_ima.md
 
-## 10. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
+## 14. Interferometer adapt image: get the imaging mesh / AdaptSplit adaptation on visibility…
 - kind: prompt
 - ref: draft/research/autoarray/interferometer_adapt_image_get_the_imaging_mesh.md
 
-## 11. Plot a north arrow on every data image (imaging, interferometer, point source)
+## 15. Plot a north arrow on every data image (imaging, interferometer, point source)
 - kind: prompt
 - ref: draft/feature/autoarray/plot_a_north_arrow_on_every_data.md
 - note: Epic sliced 2026-12-18 into 3 slices; queued by the human in chat
 
-## 14. Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens
+## 16. Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate pair carrying a 58.7 reconstruction spike on a real DR1 lens
 - kind: prompt
 - ref: draft/bug/autoarray/adaptive_mesh_degenerate_pixel_pair.md
 - note: queued 2026-12-19 from the shift review: beyond a shift's backlog reach
