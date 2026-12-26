@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 348 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 13 |
+| [Pending release](#pending-release) | 15 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -4006,6 +4006,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#794](https://github.com/PyAutoLabs/PyAutoArray/pull/794) — `complete/2026/12/evidence-determinants-reuse-solver-factor.md`
+- [PyAutoArray#788](https://github.com/PyAutoLabs/PyAutoArray/pull/788) — `complete/2026/12/evidence-determinants-reuse-solver-factor.md`
 - [PyAutoArray#789](https://github.com/PyAutoLabs/PyAutoArray/pull/789) — `complete/2026/12/fnnls-stops-before-the-solution.md`
 - [PyAutoArray#787](https://github.com/PyAutoLabs/PyAutoArray/pull/787) — `complete/2026/12/grid2dcontour-hull-nameerror.md`, `complete/2026/12/numpy-jax-mapping-ties-on-symmetric-source-grids.md`
 - [PyAutoArray#776](https://github.com/PyAutoLabs/PyAutoArray/pull/776) — `complete/2026/12/matern-evidence-without-jitter.md`
