@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/792
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of six fixes in PyAutoArray#792, merged on 2026-12-26 on the human's `/prm`. Its pending release is tracked in `adapt-fixed-jitter-wrong-at-tiny-coefficients.md`.
+
+- **Witness met:** a second visualization compiles nothing for DelaunayNN, Matern, interferometer and sparse-operator fits. Jitted likelihoods are bit-identical.
+- **Rough times, before and now:** DelaunayNN 2.21 s and 0.23 s, Matern 1.40 s and 0.18 s, imaging sparse operator 0.46 s and 0.33 s, interferometer sparse operator 0.48 s and 0.21 s.
+- **Left, not filed:** `KNearestNeighbor` and `KNNBarycentric` meshes still recompile on every visualization.
+
+## Original prompt
+
 # DelaunayNN, Matern and interferometer fits still recompile on every visualization
 
 Type: bug

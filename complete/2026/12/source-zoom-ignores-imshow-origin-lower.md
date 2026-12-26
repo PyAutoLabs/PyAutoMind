@@ -1,3 +1,14 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/792
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of six fixes in PyAutoArray#792, merged on 2026-12-26 on the human's `/prm`. Its pending release is tracked in `adapt-fixed-jitter-wrong-at-tiny-coefficients.md`.
+
+- **What changed:** the zoomed view is reflected with the image, and contours follow `origin_imshow`.
+- **Witness met:** with `imshow_origin: lower` the bright pixel is drawn inside the view. `upper`, the default, is unchanged.
+
+## Original prompt
+
 # Zoomed source plots look at the wrong place with imshow_origin: lower
 
 Type: bug
