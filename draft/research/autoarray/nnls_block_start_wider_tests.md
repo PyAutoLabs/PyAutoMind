@@ -1,4 +1,4 @@
-# The CPU block start is merged: finish the search test and check threads and hardware
+# The CPU block start is merged: check threads and hardware
 
 Type: research
 Target: autoarray
@@ -18,11 +18,12 @@ Consequence: judge
 
 Evidence then: two seeded Nautilus searches of imaging Delaunay, old and new code, tried the same first 26,000 models. 27% of the likelihood time saved, log likelihoods within 4 parts in 10^11. The saving was 39 to 53% early and about nothing between 13,000 and 21,000 models. Neither search had finished.
 
+**The search test is done** (autolens_profiling#591, `wiki/research/adaptation_nnls_nautilus.md`): 13% of the likelihood time saved over a whole search of 96,400 models, nearly all in the first 13,000, nothing later. Same answer. The solver's memory stays: without it, late models take 41 to 46% longer.
+
 **Left:**
 
-1. Finish that test: autolens_profiling `wiki/research/adaptation_nnls_nautilus.md` (running).
-2. Threads and hardware (item 3), on the laptop or RAL.
-3. The datacube on very similar models, once measured 3.9% slower.
+1. Threads and hardware (item 3), on the laptop or RAL.
+2. The datacube on very similar models, once measured 3.9% slower.
 
 ## Why
 
