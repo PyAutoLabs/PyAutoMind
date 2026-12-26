@@ -3074,7 +3074,7 @@ Use the start-dev skill. draft/research/autoarray/adaptive_mesh_magnification_af
 
 </details>
 
-<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: finish the search test and check…</a> — autoarray · medium · supervised · normal</summary>
+<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> — autoarray · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/research/autoarray/nnls_block_start_wider_tests.md
@@ -3800,7 +3800,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-26 | filed | <a href="draft/bug/autofit/model_analysis_does_not_forward_every_analysis_hook.md">An analysis wrapped by with_model loses its fallback likelihood…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md">A resumed Emcee or Zeus run stops early even with convergence…</a> |
 | 2026-12-26 | filed | <a href="draft/bug/autolens/none_in_positions_likelihood_list_crashes_visualizers.md">A None in positions_likelihood_list crashes the visualizers</a> |
-| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: finish the search test and check…</a> |
+| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> |
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 
 <details><summary>… 10 more (30 left)</summary>
