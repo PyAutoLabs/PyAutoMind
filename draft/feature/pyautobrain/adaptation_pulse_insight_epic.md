@@ -83,6 +83,7 @@ Filing order is not start order: see "Order around Heart recovery" in the plan. 
 - 2026-12-25: solo sessions can record what they tried (`adaptation record`): PyAutoBrain#969, merged on the human's word. The three experiments of that day are recorded with it.
 - 2026-12-25: solo session on the wider solver tests, autolens_profiling#588, PR open for the human. Outcome no: #788 is not ready. Found a solver fault on the way (`complete/2026/12/fnnls-stops-before-the-solution.md`). Lesson: test a warm start on good seeds too; the first tests only met poor ones.
 - 2026-12-26: PyAutoArray#788 merged on the human's word, then tested in a whole Nautilus search: 13% saved, nearly all early. Profiling the late models gave PyAutoArray#794, about 19% off a late imaging Delaunay model. #794 and the research (autolens_profiling#591) merged on the human's word: `complete/2026/12/evidence-determinants-reuse-solver-factor.md`. Next lead: the positive-only solve, now the largest cost.
+- 2026-12-26: The positive-only solve is done. PyAutoArray#795 (4 to 7% off late imaging Delaunay models, 12 to 16% off interferometer ones) and the research (autolens_profiling#593) merged on the human's word: `complete/2026/12/cpu-solver-corrects-wrong-values-together.md`. Little is left in that solver for late models, so the next task should pick another cost.
 
 ## Plan (2026-12-22)
 

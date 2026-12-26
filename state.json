@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-26T23:00:15Z",
+  "updated": "2026-12-26T23:09:52Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -54,6 +54,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#792 \u2014 adapt-fixed-jitter-wrong-at-tiny-coefficients",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/792",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#795 \u2014 cpu-solver-corrects-wrong-values-together",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/795",
       "prompt": null
     },
     {
@@ -119,12 +125,6 @@
     {
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 dpie-potential-nan-at-default-zero-core",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 dpie-potential-profile-fails-under-jax",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
     }
