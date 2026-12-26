@@ -64,7 +64,7 @@ Epics are filed as `<name>_epic.md` (ledger) + `_report.md` (this file) + `_surv
 - Pulse `setup-baseline` campaign and `tasks/setup_baseline_campaign.md` (→ phase 3 replaces its 1,044-slot draft manifest with the Optimal/Secondary matrix).
 - Pulse `tasks/gradient_cost_probe.md` (→ phase 6), `tasks/search_settings_estimation_infrastructure.md` (→ phase 5 estimator), `tasks/hst_mge_cpu_pilot.md` (→ phase 2 imaging/mge CPU cell).
 - Insight `hst-imaging-mass-samplers` campaign (clean-slate base rows → phase 4; wave plan → phase 7), `tasks/gradient_sampler_validated_likelihoods.md` (→ phase 7).
-- Mind `draft/research/autolens_profiling/matrix_free_interferometer_phase5.md` (→ phase 8 dogfood instance; it already says it is part of the human's profiling programme), `draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md` (→ phase 5A), `draft/feature/euclid/single_process_cpu_route_jax_vis_lp_numba_vis_pix.md` (→ phase 5H), `draft/feature/pyautoeyes/{multi_galaxy,group_cluster}_gallery.md` (→ phase 1 re-scope).
+- Mind `draft/research/autolens_profiling/matrix_free_interferometer_phase5.md` (→ phase 8 dogfood instance; it already says it is part of the human's profiling programme), `complete/2026/12/jax-enable-x64-fp32-leg.md` (→ phase 5A), `draft/feature/euclid/single_process_cpu_route_jax_vis_lp_numba_vis_pix.md` (→ phase 5H), `draft/feature/pyautoeyes/{multi_galaxy,group_cluster}_gallery.md` (→ phase 1 re-scope).
 - Adjacent, not touched: `hpc-campaign` phase 4 consumes this epic's estimates (its report §8 already asks for them); `results-library` owns post-run indexing; `search-extensibility` B5c scored waves continue on `autofit_inference`.
 
 ## 2. Critique of the asks

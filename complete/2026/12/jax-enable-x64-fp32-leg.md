@@ -1,3 +1,16 @@
+- completed: 2026-12-26
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1879
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1900 (merged d73d2c41a8)
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/231 (merged 9034df311d)
+- approved: merged on the human's `/prm` in chat
+- answered: Q65, option (b)
+- summary: the environment override itself was fixed earlier by PyAutoNerves#223. PyAutoFit#1900 adds the test that was still missing: in a fresh process, `JAX_ENABLE_X64=0` or `False` gives 32-bit JAX after `import autofit`, and unset gives 64-bit.
+- also changed: PyAutoNerves#231 turns 64-bit on even when `jax` was imported first (ruled in chat, shift digest PyAutoMind#666, question 3). `X64_WARNING` and `X64_REQUIRED_MESSAGE` said otherwise, so PyAutoFit#1900 corrects both.
+- witness: the text matches the behaviour and a test checks it. The `local_jax_cpu_fp32` half (`device.x64` False) was seen by the 2026-12-18-am shift worker and not run again here.
+- not done: option (c), an autofit_inference README note on 32-bit legs before PyAutoNerves#223, was not chosen.
+
+## Original prompt
+
 # `JAX_ENABLE_X64=False` is overridden to True, so the fp32 inference leg runs fp64 and the preflight's x64 warning is wrong
 
 Type: bug

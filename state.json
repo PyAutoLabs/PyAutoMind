@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 22 picks \u00b7 15 in flight",
-  "updated": "2026-12-26T12:14:04Z",
+  "headline": "RED \u2014 22 picks \u00b7 14 in flight",
+  "updated": "2026-12-26T12:29:23Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -18,12 +18,6 @@
       "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
       "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
-    },
-    {
-      "severity": "red",
-      "text": "`JAX_ENABLE_X64=False` is overridden to True, so the fp32 inference leg runs fp64\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/issues/1879",
-      "prompt": "Use the start-dev skill. active/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md"
     },
     {
       "severity": "red",
@@ -125,6 +119,12 @@
     {
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 einstein-radius-wrong-when-mask-cuts-critical-curve",
+      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 evaluation-grid-ignores-the-grids-own-origin",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
     }

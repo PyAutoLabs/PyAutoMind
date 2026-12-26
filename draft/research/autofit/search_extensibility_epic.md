@@ -213,7 +213,7 @@ Both post-merge astra reviews returned FINDINGS. None has been enacted. **The Py
 
 **Other open items carried forward:**
 - The B3 worktree `~/Code/PyAutoLabs-wt/search-ext-b3-pilot` holds 1.2 GB of worktree-only pilot output; the human needs to decide what to do with it before `worktree_remove`.
-- Draft `draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md`.
+- Draft `complete/2026/12/jax-enable-x64-fp32-leg.md`.
 - Draft `draft/feature/autofit_inference/nss_settings_for_wave2.md`.
 - Optional A0a(ii) gap: skips on full-extras CI legs when blackjax/optax are missing.
 
