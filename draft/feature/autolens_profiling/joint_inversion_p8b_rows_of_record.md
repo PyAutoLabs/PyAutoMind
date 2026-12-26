@@ -21,17 +21,23 @@ Filed: 2026-12-23
 
 The code half of phase 8b shipped as autolens_profiling#575 (record: `complete/2026/12/joint-inversion-p8b.md`): the `multi_dataset/delaunay_joint_colour/hst_f160w` cell, its scripts and laptop pilots. No row of record exists.
 
-Blocked until a tagged release contains PyAutoArray#778: in 2026.12.23.1, colour-regularized fits crash when plotting after a JAX fit. Campaign rows pin a release.
+The runs cover colour regularization, no colour regularization, and two exposures per band. The submits are drafted for release 2026.12.25.1 in autolens_profiling#590, and nothing is submitted. Submit only once that PR is merged:
+
+- CPU (`ral`): `hpc/batch_cpu/submit_campaign_delaunay_joint_colour_ral_cpu_hst_f160w_fp64`, 10 runs
+- A100: `hpc/batch_gpu/submit_campaign_delaunay_joint_colour_a100_hst_f160w_fp64`, 10 runs
+
+RAL needs a private checkout of the libraries at that release, with jax 0.12 or later. The time limits are guesses sized from CPU pilots, so check them against the first run of each packet.
 
 Then:
 
-1. Write the campaign submits for the runtime and breakdown scripts (JAX on GPU, numba sparse on CPU; CPU arrays on `--partition=ral` only), including both run variants: two exposures per band, and no colour regularization. Read `policy/hpc_ral.md` first.
-2. Get the human's go for each packet before anything is submitted.
-3. Commit the rows and rebuild the catalogue and dashboard.
-4. Add the PyAutoPulse designations from the measured rows.
+1. Get the human's go for each packet before anything is submitted. Read `policy/hpc_ral.md` first.
+2. Commit the rows and rebuild the catalogue and dashboard.
+3. Replace the provisional holds in `catalogue/designation_holds.json` (marked `unmeasured`) and add the PyAutoPulse designations from the measured rows.
 
 The rows decide whether to speed up the coupled solve. On a busy laptop with numba and 2,680 parameters it took 35.9 s against 4.3 s for independent bands, of which 32.6 s was the positive-only reconstruction. That points at the solver, not at a block-tridiagonal factorization.
 
-Not yet run at all: the GPU route, the JAX sparse route and a complete numba runtime row.
+CPU pilots on a 4-core cloud machine (`results/misc/likelihood_breakdown/multi_dataset_joint_cloud_cpu_2026_12_26/` in autolens_profiling, not reference timings): numba 8.49 s per call with colour regularization and 2.21 s without; JAX sparse 10.84 s and 2.73 s. The joint solve alone takes 7.72 s against 1.18 s in numba, of which 7.12 s is the positive-only reconstruction.
+
+Not yet run at all: the GPU routes.
 
 Can share a session with the 4b rows (`draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md`).
