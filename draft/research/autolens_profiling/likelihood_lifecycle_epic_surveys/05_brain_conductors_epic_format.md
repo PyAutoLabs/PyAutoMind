@@ -83,7 +83,7 @@ Files: `organs/PyAutoBrain/agents/conductors/intake/{AGENTS.md, INTAKE_TAXONOMY.
   - `draft/feature/autoarray/interferometer_curvature_preload_phase1.md`: interferometer-likelihood-campaign epic, fixed-mapper curvature reuse. That epic has 6 members but no `epics.md` entry.
   - `draft/feature/euclid/single_process_cpu_route_jax_vis_lp_numba_vis_pix.md` (euclid-dr1-prep): single-process CPU route with `number_of_cores`, a route/cores setup decision.
   - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md` (point-source-cpu-speed): runtime-cell single-JIT median and an A100 witness.
-  - `draft/bug/autonerves/jax_enable_x64_env_ignored_and_fp32_leg_runs_fp64.md`: the fp32 inference leg actually runs fp64.
+  - `complete/2026/12/jax-enable-x64-fp32-leg.md`: the fp32 inference leg actually runs fp64.
   - `draft/refactor/autoarray/sparse_operator_int32_indexes.md`: cuts the 172 MB sparse operator; `cpu_fast_modeling` parity.
   - `draft/bug/autofit/nautilus_ep_default_optimiser_reads_use_jax_unguarded.md`: EP Nautilus `number_of_cores=1` crash.
   - `draft/research/autofit_inference/search_ext_b5c2a_rerun.md` and `search_ext_b5c2b_scored_wave_submit.md`: search-extensibility B5c scored waves.
