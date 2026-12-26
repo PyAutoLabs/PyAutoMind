@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/792
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of six fixes in PyAutoArray#792, merged on 2026-12-26 on the human's `/prm`. Its pending release is tracked in `adapt-fixed-jitter-wrong-at-tiny-coefficients.md`.
+
+- **What changed:** `Zoom2D.extent_from` no longer mixes pixels and arcsec, `mask_2d_from` takes the zoomed origin, and `Grid2D.from_extent` records the centre of the extent as its origin.
+- **Witness met:** `tracer.fits`, `source_plane_images.fits` and the "Source Plane (No Zoom)" panel are centred on an off-centre mask. Centred masks are unchanged.
+- **Left, not filed:** a zoom that reaches past the frame marks the extra pixels as unmasked, zooming on a single bright pixel gives a view of zero width, and `Grid2D.from_extent` puts pixel centres on the edges of the extent.
+
+## Original prompt
+
 # Zoom2D gives the wrong coordinates, misplacing lens maps for off-centre masks
 
 Type: bug

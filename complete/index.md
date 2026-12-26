@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2971 records across 12 buckets.
+2977 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -124,6 +124,7 @@ markers; everything below GENERATED is rebuilt.
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
 - [adapt-constant-mode](2026/12/adapt-constant-mode.md) — - Phase 1 of epic regularization-evidence-precision. The constant mode of `F+H` is now its own variable, so ev…
+- [adapt-fixed-jitter-wrong-at-tiny-coefficients](2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md)
 - [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
 - [adaptation-campaign-card](2026/12/adaptation-campaign-card.md)
 - [adaptation-experiment-record](2026/12/adaptation-experiment-record.md)
@@ -313,7 +314,9 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
+- [jax-delaunay-walk-misses-points-on-the-hull-edge](2026/12/jax-delaunay-walk-misses-points-on-the-hull-edge.md)
 - [jax-enable-x64-fp32-leg](2026/12/jax-enable-x64-fp32-leg.md) — the environment override itself was fixed earlier by PyAutoNerves#223. PyAutoFit#1900 adds the test that was s…
+- [jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients](2026/12/jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients.md)
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
 - [jit-pixel-signals-delaunay](2026/12/jit-pixel-signals-delaunay.md) — Jitted Delaunay fits count the same data points per source pixel as NumPy, through a zero-weight tolerance of …
 - [joint-check-fixed-cosmology](2026/12/joint-check-fixed-cosmology.md) — The joint model check compares fixed cosmologies and the classes of fixed mass profiles between datasets. No n…
@@ -495,6 +498,7 @@ markers; everything below GENERATED is rebuilt.
 - [release-clear-pending-release](2026/12/release-clear-pending-release.md)
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [release-viz-dispatch](2026/12/release-viz-dispatch.md)
+- [remaining-eager-recompiles-delaunaynn-matern-interferometer](2026/12/remaining-eager-recompiles-delaunaynn-matern-interferometer.md)
 - [remodelling-digest](2026/12/remodelling-digest.md)
 - [remodelling-discovery](2026/12/remodelling-discovery.md)
 - [remodelling-findings](2026/12/remodelling-findings.md)
@@ -547,6 +551,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
+- [source-zoom-ignores-imshow-origin-lower](2026/12/source-zoom-ignores-imshow-origin-lower.md)
 - [sparse-inversion-ignores-profile-subtracted-image](2026/12/sparse-inversion-ignores-profile-subtracted-image.md)
 - [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
 - [sparse-terms-field-test](2026/12/sparse-terms-field-test.md)
@@ -571,6 +576,7 @@ markers; everything below GENERATED is rebuilt.
 - [workspace-sweep-red-50778088927](2026/12/workspace-sweep-red-50778088927.md) — The red workspace sweep (PyAutoHeart run 50778088927) had two causes. (1) PyAutoArray#756 (correct: adaptive r…
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 - [xdist-test-isolation](2026/12/xdist-test-isolation.md)
+- [zoom2d-loses-the-centre-of-an-off-centre-mask](2026/12/zoom2d-loses-the-centre-of-an-off-centre-mask.md)
 
 ## 2026/11
 

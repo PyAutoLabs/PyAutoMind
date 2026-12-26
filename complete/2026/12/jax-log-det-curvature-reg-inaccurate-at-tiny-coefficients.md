@@ -1,3 +1,16 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/792
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of six fixes in PyAutoArray#792, merged on 2026-12-26 on the human's `/prm`. Its pending release is tracked in `adapt-fixed-jitter-wrong-at-tiny-coefficients.md`.
+
+- **What changed:** where H is negligible (below 1e-7 of the data's constraint), JAX gives the constant mode's level to the pixel the data constrain most, not to the most regularized pixel.
+- **Witness met:** the largest error in `log det(F+H)` against 60-digit arithmetic, for coefficients of 1e-6 to 100, fell from 4.9e-3 to 4.7e-9 at default noise, and from 2.1 (6 of 36 NaN) to 5.0e-12 at 100 times lower noise.
+- **For users:** JAX evidences at tiny coefficients change by up to about 1.
+- **Left:** with two mappers at the lowest noise, an error of 0.03 to 0.1 remains, which looks like rounding in F.
+
+## Original prompt
+
 # JAX log det of F+H is inaccurate at tiny regularization coefficients
 
 Type: bug
