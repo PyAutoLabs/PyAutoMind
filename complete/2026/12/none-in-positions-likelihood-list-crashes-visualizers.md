@@ -1,3 +1,14 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **Witness met:** `visualize_before_fit` skips the `None` entries and draws the positions that exist. Lists with different numbers of positions work too.
+- An empty positions list no longer writes an empty figure.
+
+## Original prompt
+
 # A None in positions_likelihood_list crashes the visualizers
 
 Type: bug

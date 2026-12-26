@@ -82,11 +82,6 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 1. Interferometer fits drop a galaxy's ordinary light from its model visibilities when it also has linear light
-- kind: prompt
-- ref: draft/bug/autolens/galaxy_model_visibilities_drop_ordinary_light.md
-- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
-
 ## 2. Sensitivity mapping labels and results.csv headers can name the wrong parameters
 - kind: prompt
 - ref: draft/bug/autofit/sensitivity_labels_and_headers_name_the_wrong_parameters.md
@@ -159,6 +154,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Interferometer fits drop a galaxy's ordinary light from its model visibilities when it also has linear light
+- shipped-as: complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md (2026-12-26)
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26 — retired by `lifecycle.py close`
 
 ### Browser-native (Pyodide / JupyterLite) HowToLens alongside Colab
 - shipped-as: complete/2026/12/browser-native-howtolens-trial.md (2026-12-25)

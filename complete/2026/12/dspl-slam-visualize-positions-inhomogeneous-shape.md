@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+Not one of the shift's tasks: it was fixed by the same change as `none-in-positions-likelihood-list-crashes-visualizers.md`.
+
+- **Witness met:** in test mode the imaging and group double-source-plane `slam.py` scripts crash without the fix and run to the end with it. A unit test covers position lists of different lengths.
+
+## Original prompt
+
 # Double-source-plane SLaM fails in `visualize_before_fit`: `image_with_positions` gets inhomogeneous multi-plane positions
 
 Type: bug

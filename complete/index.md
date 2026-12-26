@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2977 records across 12 buckets.
+2986 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -141,6 +141,7 @@ markers; everything below GENERATED is rebuilt.
 - [ai-options-autolens-leg](2026/12/ai-options-autolens-leg.md) — autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifi…
 - [analysis-constructor-forwarders](2026/12/analysis-constructor-forwarders.md)
 - [analysis-ellipse-ignores-dataset-model](2026/12/analysis-ellipse-ignores-dataset-model.md) — ellipse fits apply a `dataset_model`, which had no effect before. A known offset of (0.5, -0.3) is recovered.
+- [analysis-point-fit-from-fails-under-jit-for-default-fluxes-and-time-delays](2026/12/analysis-point-fit-from-fails-under-jit-for-default-fluxes-and-time-delays.md)
 - [array-in-collection-json-reload](2026/12/array-in-collection-json-reload.md)
 - [assistant-prior-constant-redshift](2026/12/assistant-prior-constant-redshift.md)
 - [assistants-regime-extension](2026/12/assistants-regime-extension.md)
@@ -198,6 +199,7 @@ markers; everything below GENERATED is rebuilt.
 - [coolest-pixel-grid-export](2026/12/coolest-pixel-grid-export.md) — COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries…
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
 - [cortex-dashboard-drop-md-link](2026/12/cortex-dashboard-drop-md-link.md)
+- [critical-curve-overlay-ignores-dataset-model](2026/12/critical-curve-overlay-ignores-dataset-model.md)
 - [cse-loop-jax-compile](2026/12/cse-loop-jax-compile.md) — the sum over the 50 CSEs of a `Sersic`, `SersicCore` or `SersicGradient` mass was a Python loop, so JAX compil…
 - [cti-smoke-fpa-database-load-once](2026/12/cti-smoke-fpa-database-load-once.md)
 - [data-reduction-p0-close-the-loop](2026/12/data-reduction-p0-close-the-loop.md)
@@ -227,6 +229,7 @@ markers; everything below GENERATED is rebuilt.
 - [dpie-potential-profile-fails-under-jax](2026/12/dpie-potential-profile-fails-under-jax.md) — `dPIEPotential.potential_2d_from` runs under JAX with every parameter traced, with a finite `ell_comps` gradie…
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
+- [dspl-slam-visualize-positions-inhomogeneous-shape](2026/12/dspl-slam-visualize-positions-inhomogeneous-shape.md)
 - [eager-lax-recompiles](2026/12/eager-lax-recompiles.md) — Repeat fit_for_visualization calls compile nothing on rectangular and Delaunay sources (1.99 to 0.36 s and 2.5…
 - [effective-los-shear](2026/12/effective-los-shear.md)
 - [effective-los-shear-parent](2026/12/effective-los-shear-parent.md)
@@ -269,6 +272,7 @@ markers; everything below GENERATED is rebuilt.
 - [frame-registration-residuals](2026/12/frame-registration-residuals.md)
 - [frames-manifest-jacobian](2026/12/frames-manifest-jacobian.md)
 - [frames-manifest-pixel-scales](2026/12/frames-manifest-pixel-scales.md)
+- [galaxy-model-visibilities-drop-ordinary-light](2026/12/galaxy-model-visibilities-drop-ordinary-light.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
@@ -415,6 +419,7 @@ markers; everything below GENERATED is rebuilt.
 - [no-run-ep-deterministic](2026/12/no-run-ep-deterministic.md)
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
+- [none-in-positions-likelihood-list-crashes-visualizers](2026/12/none-in-positions-likelihood-list-crashes-visualizers.md)
 - [north-arrow-dataset-plots](2026/12/north-arrow-dataset-plots.md)
 - [north-arrow-fit-subplots](2026/12/north-arrow-fit-subplots.md)
 - [north-arrow-point-source](2026/12/north-arrow-point-source.md) — `PointDataset` gains `sky_frame` ("unknown" by default, or "north_up"). Point-source position panels draw the …
@@ -449,6 +454,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p6c-shift-door](2026/12/physiology-life-p6c-shift-door.md)
 - [physiology-life-p7a-intervention-evidence](2026/12/physiology-life-p7a-intervention-evidence.md)
 - [plus-y-north-at-fits-load](2026/12/plus-y-north-at-fits-load.md)
+- [point-family-joint-fits-crash-with-weak-or-pixelized-factors](2026/12/point-family-joint-fits-crash-with-weak-or-pixelized-factors.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
 - [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
 - [point-json-regime](2026/12/point-json-regime.md)
@@ -526,6 +532,7 @@ markers; everything below GENERATED is rebuilt.
 - [sersic-cse-potential](2026/12/sersic-cse-potential.md)
 - [sersic-cse-range](2026/12/sersic-cse-range.md) — the fitted range of `mp.Sersic` deflections now scales with the effective radius instead of stopping at about …
 - [sersic-gradient-remove-dead-mge](2026/12/sersic-gradient-remove-dead-mge.md)
+- [sersic-mass-profiles-with-index-0-9](2026/12/sersic-mass-profiles-with-index-0-9.md)
 - [shift-launch-from-phone](2026/12/shift-launch-from-phone.md)
 - [shift-reliability-p1a-filing-text](2026/12/shift-reliability-p1a-filing-text.md)
 - [shift-reliability-p1a-remainder](2026/12/shift-reliability-p1a-remainder.md)
@@ -551,6 +558,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
+- [source-panel-blank-with-an-extra-plane](2026/12/source-panel-blank-with-an-extra-plane.md)
 - [source-zoom-ignores-imshow-origin-lower](2026/12/source-zoom-ignores-imshow-origin-lower.md)
 - [sparse-inversion-ignores-profile-subtracted-image](2026/12/sparse-inversion-ignores-profile-subtracted-image.md)
 - [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
@@ -565,6 +573,7 @@ markers; everything below GENERATED is rebuilt.
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)
 - [top-level-map](2026/12/top-level-map.md)
 - [trim-create-issue-skill](2026/12/trim-create-issue-skill.md)
+- [twins-lose-the-north-up-sky-frame](2026/12/twins-lose-the-north-up-sky-frame.md)
 - [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)

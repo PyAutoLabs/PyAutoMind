@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **What changed:** the source panel finds the pixelization from its galaxy, not by counting planes.
+- **Witness met:** new tests cover a three-plane tracer with a pixelization only in the last plane, and fail without the fix.
+- **Left, not filed:** a hand-made fit whose galaxies were copied gets a blank panel; `subplot_detection_fits` always draws plane 1 as the source; `result.py` picks the wrong mapper with two pixelized galaxies in one plane (by reading).
+
+## Original prompt
+
 # The pixelized source panel is blank when there is an extra plane between lens and source
 
 Type: bug
