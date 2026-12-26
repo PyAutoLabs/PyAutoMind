@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 338 |
+| [Backlog](#backlog) | 340 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 13 |
 
@@ -2139,7 +2139,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 251 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 253 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3559,12 +3559,28 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 10</summary>
+<summary><b>refactor</b> — 12</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
 ```
 Use the start-dev skill. draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autofit/remodelling_7d82025721cb.md">Simplify nuts/search.py and smc/search.py</a> — autofit · small · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autofit/remodelling_7d82025721cb.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autoreduce/remodelling_9695fc5fb281.md">Simplify drizzle/combine.py and psf/stdpsf.py</a> — autoreduce · small · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autoreduce/remodelling_9695fc5fb281.md
 ```
 
 </details>
