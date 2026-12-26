@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- organ-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/971
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+PyAutoBrain#971, merged on 2026-12-26 on the human's word in chat.
+
+- **What changed:** a phase whose `Blocked-by:` names an open, later phase of its own epic is passed over when the next phase is chosen. The phase itself is still refused as blocked.
+- **Checked:** 9 new cases. On the Mind of 2026-12-26 every next phase and every refusal reason is the same before and after.
+- **Decisions taken:** a phase blocked by a release, an earlier phase or another epic still holds later phases back. A phase that waits for a later one is passed over for every later phase, not only its blocker, because two phases could otherwise deadlock.
+
+## Original prompt
+
 # The epic planner orders phases by number, so a lower-numbered phase that depends on a higher one sorts first
 
 Type: bug

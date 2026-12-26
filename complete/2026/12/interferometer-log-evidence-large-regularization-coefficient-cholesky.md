@@ -1,3 +1,13 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/770
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+Fixed by PyAutoArray#770 (merged 2026-12-22, record `adapt-constant-mode.md`), which solves for the constant mode of the regularization exactly. The cloud Growth shift of 2026-12-26 picked this prompt up, found it already fixed on `main`, and changed nothing.
+
+- **Checked by the shift:** NumPy and JAX agree on a finite evidence at the prompt's coefficient of 9.7e5, and up to 1e8.
+
+## Original prompt
+
 # Interferometer log_evidence fails (LinAlgError / NaN) at large regularization coefficients the jitted search accepted
 
 Type: bug

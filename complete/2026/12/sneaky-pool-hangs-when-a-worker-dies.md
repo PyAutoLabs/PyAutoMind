@@ -1,3 +1,16 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of five changes in PyAutoFit#1901, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `emcee-and-zeus-stop-early-on-resume.md`.
+
+- **Witness met:** with one of two workers killed, `SneakyPool.map` raises a `JobError` with the exit code, 2.5 s after the fit starts. The cost is about 20 microseconds per result.
+- A result that cannot be pickled also raises instead of hanging.
+- **Still hangs, not filed:** a job that cannot be pickled, and a worker killed part way through sending a result larger than about 64 KB.
+- **Filed:** Zeus and Dynesty have their own version of this fault, `draft/bug/autofit/zeus_and_dynesty_hang_forever_when_a.md`.
+
+## Original prompt
+
 # SneakyPool.map waits forever when a worker process dies
 
 Type: bug

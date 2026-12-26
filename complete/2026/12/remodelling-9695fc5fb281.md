@@ -1,3 +1,17 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/164
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+Approved Remodelling refactor (approval `9695fc5fb281`): the science, star-pass and library-PSF drizzles share one guarded AstroDrizzle run. PyAutoReduce#164 was merged on 2026-12-26 on the human's word in chat. Nothing changes for users.
+
+- **Real reductions, before and after:** one ACS F814W target (SLACS J0008-0004, 147 FITS arrays) and one WFC3/IR F160W target (programme 11663, 129 arrays) are identical, and so are the AstroDrizzle calls. `reduction.json` differs only in the git commit, times and whether the library PSF was already on disk.
+- **Fake AstroDrizzle:** 84 cases are identical before and after.
+- **Decision taken:** `combine` keeps its own drizzlepac import, so that a missing drizzlepac is noticed before the deepCR masks are written.
+- **Reviewed only by the orchestrating session.**
+- **Left, not filed:** `reject_crowded` in `psf/stars.py` needs memory that grows as the square of the number of candidates. An ACS reduction with `psf_star_pass="no_cr"` asked for 19 GB and failed. It happens before and after this change.
+
+## Original prompt
+
 # Simplify drizzle/combine.py and psf/stdpsf.py
 
 Type: refactor

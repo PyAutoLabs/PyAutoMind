@@ -1,3 +1,17 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+
+One of five changes in PyAutoFit#1901, merged on 2026-12-26 on the human's word in chat. The `pending-release` line above covers all five.
+
+- **What changed:** one rule for `check_for_convergence` and `check_size` covers running and resuming, and Zeus counts all its steps rather than those of its last chunk.
+- **Witness met:** an Emcee run of 3000 steps, interrupted at 1000 with checking off, reaches 3000 (it stopped at 1000). Zeus asked for 1500 reaches 1500 (it stopped at 500). A converged chain still stops when checking is on.
+- **For users (release note):** resumed runs take a different number of steps. A fresh Zeus run can also stop earlier if `iterations_per_full_update` is no larger than `check_size`.
+- **Left, not filed:** Zeus does not check `maxcall` when it resumes (by reading).
+
+## Original prompt
+
 # A resumed Emcee or Zeus run stops early even with convergence checking off
 
 Type: bug

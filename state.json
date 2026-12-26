@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-26T23:09:52Z",
+  "updated": "2026-12-26T23:15:11Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -112,6 +112,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoFit PyAutoFit#1901 \u2014 emcee-and-zeus-stop-early-on-resume",
+      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1901",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1898 \u2014 joint-fit-linear-light-and-mass-profiles",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1898",
       "prompt": null
@@ -119,12 +125,6 @@
     {
       "severity": "yellow",
       "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 analysis-ellipse-ignores-dataset-model",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 dpie-potential-nan-at-default-zero-core",
       "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
     }

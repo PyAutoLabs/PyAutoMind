@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2987 records across 12 buckets.
+2997 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -239,6 +239,7 @@ markers; everything below GENERATED is rebuilt.
 - [einstein-radius-wrong-when-mask-cuts-critical-curve](2026/12/einstein-radius-wrong-when-mask-cuts-critical-curve.md) — a critical curve cut by the mask is followed on a grid 2x then 4x as large, with a warning if it still does no…
 - [elliptical-power-law-multipoles](2026/12/elliptical-power-law-multipoles.md) — Added `PowerLawMultipoleElliptical`, an m=1, 3 or 4 multipole that follows the elliptical contours of a `Power…
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
+- [emcee-and-zeus-stop-early-on-resume](2026/12/emcee-and-zeus-stop-early-on-resume.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
 - [ep-conformance-stale-known-failure](2026/12/ep-conformance-stale-known-failure.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)
@@ -253,6 +254,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
 - [ep-tutorial-converging-search](2026/12/ep-tutorial-converging-search.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
+- [epic-planner-orders-by-phase-number](2026/12/epic-planner-orders-by-phase-number.md)
 - [epsf-local-background](2026/12/epsf-local-background.md)
 - [evaluation-grid-ignores-the-grids-own-origin](2026/12/evaluation-grid-ignores-the-grids-own-origin.md) — critical curves on a grid not centred on (0, 0) are the curves of the centred grid, shifted.
 - [evidence-determinants-reuse-solver-factor](2026/12/evidence-determinants-reuse-solver-factor.md)
@@ -316,6 +318,7 @@ markers; everything below GENERATED is rebuilt.
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [interferometer-dataset-model](2026/12/interferometer-dataset-model.md) — AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as Analy…
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
+- [interferometer-log-evidence-large-regularization-coefficient-cholesky](2026/12/interferometer-log-evidence-large-regularization-coefficient-cholesky.md)
 - [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
@@ -391,6 +394,7 @@ markers; everything below GENERATED is rebuilt.
 - [maintenance-causes](2026/12/maintenance-causes.md)
 - [maintenance-cli-noise-plan](2026/12/maintenance-cli-noise-plan.md) — Plan only (research, no code). The CLI-noise plan was approved by the human on 2026-11-29 and split into build…
 - [maintenance-shifts-skip-mind-code-tasks](2026/12/maintenance-shifts-skip-mind-code-tasks.md) — Maintenance shifts still file findings that edit PyAutoMind files, but never name them or spend a cap slot on …
+- [manifest-rendered-with-stale-in-mains-mode](2026/12/manifest-rendered-with-stale-in-mains-mode.md)
 - [mapping-matrix-over-sampled-adaptive](2026/12/mapping-matrix-over-sampled-adaptive.md) — `Mapper.mapping_matrix_over_sampled` returns one row per sub-pixel for adaptive over-sampling. It used the fir…
 - [mapping-overlay-follow-ups](2026/12/mapping-overlay-follow-ups.md) — Mapping overlay follow-ups: empty mappings raise, one label per piece, regions zoom (PyAutoArray); regions=/in…
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
@@ -405,6 +409,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
+- [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
 - [model-identifier-array-values](2026/12/model-identifier-array-values.md) — The model identifier hashes JAX arrays and NumPy scalars by value, like the equal Python value. Before, differ…
 - [multi-dataset-mask-loop](2026/12/multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
@@ -506,6 +511,8 @@ markers; everything below GENERATED is rebuilt.
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
 - [release-viz-dispatch](2026/12/release-viz-dispatch.md)
 - [remaining-eager-recompiles-delaunaynn-matern-interferometer](2026/12/remaining-eager-recompiles-delaunaynn-matern-interferometer.md)
+- [remodelling-7d82025721cb](2026/12/remodelling-7d82025721cb.md)
+- [remodelling-9695fc5fb281](2026/12/remodelling-9695fc5fb281.md)
 - [remodelling-digest](2026/12/remodelling-digest.md)
 - [remodelling-discovery](2026/12/remodelling-discovery.md)
 - [remodelling-findings](2026/12/remodelling-findings.md)
@@ -517,6 +524,7 @@ markers; everything below GENERATED is rebuilt.
 - [repos-sync-tenant-firewall-leg-scans-nested](2026/12/repos-sync-tenant-firewall-leg-scans-nested.md)
 - [rerender-galleries-north-up](2026/12/rerender-galleries-north-up.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
+- [restore-multiple-sources-lensing-of-lens](2026/12/restore-multiple-sources-lensing-of-lens.md)
 - [results-findings-feed](2026/12/results-findings-feed.md)
 - [results-library-p5c-dr1-census](2026/12/results-library-p5c-dr1-census.md)
 - [results-library-p6d-hosting](2026/12/results-library-p6d-hosting.md)
@@ -529,6 +537,7 @@ markers; everything below GENERATED is rebuilt.
 - [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [sensitivity-labels-and-headers-name-the-wrong-parameters](2026/12/sensitivity-labels-and-headers-name-the-wrong-parameters.md)
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
 - [sersic-cse-potential](2026/12/sersic-cse-potential.md)
 - [sersic-cse-range](2026/12/sersic-cse-range.md) — the fitted range of `mp.Sersic` deflections now scales with the effective radius instead of stopping at about …
@@ -556,6 +565,7 @@ markers; everything below GENERATED is rebuilt.
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [small-datasets-source-plot](2026/12/small-datasets-source-plot.md) — The interpolated source plot no longer fails to reshape under PYAUTO_SMALL_DATASETS. The witness workspace scr…
 - [smoke-env-output-locks](2026/12/smoke-env-output-locks.md) — Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe c…
+- [sneaky-pool-hangs-when-a-worker-dies](2026/12/sneaky-pool-hangs-when-a-worker-dies.md)
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
 - [source-label-switching](2026/12/source-label-switching.md)
