@@ -1,3 +1,18 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/989
+
+Fixed across PyAutoGalaxy#928 and PyAutoLens#989, both merged on 2026-12-26 on the human's word in chat. The two `pending-release` lines above cover all the fixes in both PRs.
+
+- **What changed:** a galaxy with both ordinary and linear light (or a pixelization) keeps both in `galaxy_model_visibilities_dict`.
+- **Witness met:** the sum over galaxies matches `model_data` to 2e-12, where it was off by 561.
+- **For users (release note):** likelihoods do not change. Per-galaxy visibilities do, and so do signal-to-noise adapt images made from such fits, so later pixelized fits that use them can change.
+
+## Original prompt
+
 # Interferometer fits drop a galaxy's ordinary light from its model visibilities when it also has linear light
 
 Type: bug

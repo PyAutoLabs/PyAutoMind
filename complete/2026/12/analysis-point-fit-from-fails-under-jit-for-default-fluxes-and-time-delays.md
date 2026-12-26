@@ -1,3 +1,14 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **Witness met:** `jax.jit(analysis.fit_from)` returns a fit for the default and the solved flux and time-delay classes, and its likelihood agrees with the unjitted call to 1e-8.
+- **Left, not filed:** it still fails when a point profile is a fixed instance, not a model.
+
+## Original prompt
+
 # jax.jit(AnalysisPoint.fit_from) fails with the default flux and time-delay fits
 
 Type: bug

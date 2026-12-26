@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **Witness met:** `AnalysisPoint.list_from` analyses run beside weak lensing, pixelized imaging, pixelized interferometer and joint imaging data. NumPy and JAX agree to 1e-9 for the graphs tested, and NumPy equals the sum of the separate likelihoods.
+- **Decision taken:** on JAX, a pixelized dataset with `shared_preloads=True` listed after point sources raises an error that says to list it first.
+- **Left, not filed:** with points first, then an `AnalysisImagingJoint`, then another pixelized dataset, NumPy shares the source mesh and JAX does not (-323.6036 against -323.6130). Listing points last avoids it. The real fix is in PyAutoFit, where a graph shares only one factor's state.
+
+## Original prompt
+
 # Joint fits using AnalysisPoint.list_from crash beside weak lensing or a pixelized dataset on JAX
 
 Type: bug

@@ -1,3 +1,17 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of three fixes in PyAutoGalaxy#928, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **What changed:** the fit that turns a low-index or steep-gradient Sersic profile into cored ellipsoids now holds the total mass.
+- **Witness met:** the worst relative deflection error from 0.01 to 40 arcsec, for effective radii of 0.1 to 20 arcsec, fell from 0.4 to 7e-4 at index 0.5, from 0.09 to 1e-4 at 0.6 and from 1e-3 to 9e-7 at 0.9. For gradients of 0.6, 1.0 and 1.5 it is now 2e-4, 4e-4 and 6e-4, from 1, 7 and 10.
+- **For users (release note):** deflections, likelihoods and evidences change for an index of 0.9 or below, or a gradient above 0.5. Other Sersic profiles move only by rounding.
+- **Limits:** gradients above about 1.6 are still inaccurate (0.18 at 1.9, index 4). With a negative gradient and a low index the relative error very near the centre is larger than before, but at most 1e-6 of the peak deflection.
+- **Decision taken:** one test tolerance, index 0.6 in `test__cse_amplitudes__numpy_matches_jax`, went from 1e-5 to 1e-4 (measured 2.8e-5).
+
+## Original prompt
+
 # Sersic mass profiles with index 0.9 or below, and SersicGradient with gradient…
 
 Type: bug

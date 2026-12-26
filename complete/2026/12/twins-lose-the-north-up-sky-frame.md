@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/989
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of seven fixes in PyAutoLens#989, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `galaxy-model-visibilities-drop-ordinary-light.md`.
+
+- **Witness met:** the twins and the aggregator read the same `sky_frame` from the same HDU, for the mask and for every array.
+- **Left, not filed:** `ObservationSetup` still drops the frame afterwards, so simulated twins keep an unknown one.
+- **Left, not filed:** the docstring of `Header.from_row_card` in PyAutoArray is out of date after this fix.
+
+## Original prompt
+
 # Twins read a north-up mask as having an unknown sky frame
 
 Type: bug
