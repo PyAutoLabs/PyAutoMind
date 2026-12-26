@@ -166,7 +166,7 @@ Library first; one issue per repo per phase; each phase routes through
 5. **Figures, assistant, docs currency.** 5a autocti_visualization: `render.yml`
    back to PyPI mode after phase 1 and the two bug members
    (`draft/bug/autocti_visualization/render_yml_blocked_until_pyautocti_release.md`,
-   `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`);
+   `complete/2026/12/manifest-rendered-with-stale-in-mains-mode.md` (DONE 2026-12-26));
    `/eyes` sign-off of the 135 figures. 5b autocti_assistant: `version.txt` to
    the released stack, `PENDING.md` (390 lines) triaged, wiki-currency on the
    release run (phase 1 wires it), Broca receipts current. 5c PyAutoCTI docs:
@@ -224,7 +224,7 @@ Library first; one issue per repo per phase; each phase routes through
   install docs DONE 2026-11-26 `complete/2026/11/installation_docs_arcticpy_recipe.md` (PyAutoCTI#134: pip/conda/arctic/troubleshooting pages give the pinned-commit recipe)
 - Phase 3 (started 2026-11-05 while 2b waits on upstream): five failing scripts DONE 2026-11-06 `complete/2026/11/cti-five-failing-scripts.md` (autocti_workspace#46; smoke 36→44; follow-up `complete/2026/11/cti-database-reruns.md`); 3b DONE 2026-11-06 `complete/2026/11/cti-workspace-test-rebuild.md` (autocti_workspace_test#27; legacy/ + imaging_ci/ via Gut; smoke 5→10); 3c DONE 2026-11-06 `complete/2026/11/cti-docs-yml-caller.md` (PyAutoHeart#325 + PyAutoCTI#126; docs build on PRs, baseline 15); 3a DONE 2026-11-05 `complete/2026/11/cti-smoke-breadth.md` (autocti_workspace#44; smoke 6→36); DONE 2026-11-05 `complete/2026/11/cti-fits-fit-output-dir.md` (PyAutoCTI#120 + autocti_workspace#41; FAST_PLOTS back to 1); dataset_1d results/database drift DONE 2026-11-05 `complete/2026/11/cti-database-examples-drift.md` (PyAutoCTI#122 + autocti_workspace#42; new follow-up `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md`)
 - Phase 5: `draft/bug/autocti_visualization/render_yml_blocked_until_pyautocti_release.md`,
-  `draft/bug/autocti_visualization/manifest_rendered_with_stale_in_mains_mode.md`;
+  `complete/2026/12/manifest-rendered-with-stale-in-mains-mode.md` (DONE 2026-12-26);
   5c docs/api rewrite DONE 2026-11-06 `complete/2026/11/cti-api-rst-rewrite.md` (PyAutoCTI#124 + PyAutoHeart#324)
 - Other phases: prompts filed when the preceding phase closes.
 

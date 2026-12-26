@@ -1,3 +1,16 @@
+- completed: 2026-12-26
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/774
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+autolens_workspace#774, merged on 2026-12-26 on the human's word in chat.
+
+- **What changed:** the `multiple_sources` example is no longer skipped, and its simulator takes the nearer source's magnification at its own plane (z=1), not at the furthest one.
+- **Witness:** the solver returns 4 positions for the nearer source at `plane_redshift=1.0`, and both `no_run.yaml` entries are gone. The model has 12 free parameters, not the 14 the witness expected, because it now solves for the source centres. The script already said 12.
+- **For users:** delete `dataset/point_source/multiple_sources` to get the corrected fluxes.
+- **Not checked:** no converged fit was run, and the three regenerated notebooks were not executed.
+
+## Original prompt
+
 # Restore lensing-of-lens in the multiple_sources workspace example
 
 Type: bug

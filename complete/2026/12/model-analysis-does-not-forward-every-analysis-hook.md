@@ -1,3 +1,16 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of five changes in PyAutoFit#1901, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `emcee-and-zeus-stop-early-on-resume.md`.
+
+- **Witness met:** `ModelAnalysis` forwards every hook, and a test walks them all, so a new hook cannot be missed.
+- **For users (release note):** `with_model` analyses with a fallback can give different samples and evidences, because failed points are re-scored, not resampled. They now match the unwrapped fit. Wrapped fits also write their attributes, results, latents and quick-update images, so they can take longer.
+- **Decision taken:** `modify_model` passes on the search's model, not the wrapper's.
+- **Left, not filed:** `FactorGraphModel` and `AnalysisFactor` do not forward `prepare_for_model`, `modify_after_fit`, `save_results_combined` or `dataset_identity`. Combined plots are missing when wrapped PyAutoLens analyses are joined in a graph.
+
+## Original prompt
+
 # An analysis wrapped by with_model loses its fallback likelihood, saved attributes and other hooks
 
 Type: bug

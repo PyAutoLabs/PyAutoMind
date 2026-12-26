@@ -1,3 +1,17 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of five changes in PyAutoFit#1901, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `emcee-and-zeus-stop-early-on-resume.md`.
+
+Approved Remodelling refactor (approval `7d82025721cb`): `backend_seed` and `__setstate__` of NUTS and SMC now live once, in `seed.py`. Nothing changes for users.
+
+- **Checked:** identifiers, old pickles and old `search.json` files are byte-identical. With `blackjax` 1.7.1 and seed 7, NUTS and SMC give identical samples before and after. With the default seed, NUTS matches once its starting points are fixed.
+- **Not checked:** SMC with the default seed.
+- Reviewed by an agent that did not write it, and merged by the human.
+
+## Original prompt
+
 # Simplify nuts/search.py and smc/search.py
 
 Type: refactor

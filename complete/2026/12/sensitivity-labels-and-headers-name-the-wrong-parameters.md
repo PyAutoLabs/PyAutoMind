@@ -1,3 +1,15 @@
+- completed: 2026-12-26
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1901
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/667
+
+One of five changes in PyAutoFit#1901, merged on 2026-12-26 on the human's word in chat. Its pending release is tracked in `emcee-and-zeus-stop-early-on-resume.md`.
+
+- **What changed:** labels and `results.csv` headers now follow the order of the values. The fits were always right; only the names were wrong.
+- **Witness met:** new tests with priors created in a different order from the attributes, which fail without the fix.
+- **For users (release note):** where the two orders differ, columns and job folder names change, so a resumed sensitivity run refits those cells. The human ruled this acceptable on 2026-12-26, so there is no migration.
+
+## Original prompt
+
 # Sensitivity mapping labels and results.csv headers can name the wrong parameters
 
 Type: bug

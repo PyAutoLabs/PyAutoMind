@@ -82,21 +82,6 @@ phase is `local-dev` by construction.
 
 <!-- first ranked list: human-approved at the programme M2 gate, 2026-11-13 -->
 
-## 2. Sensitivity mapping labels and results.csv headers can name the wrong parameters
-- kind: prompt
-- ref: draft/bug/autofit/sensitivity_labels_and_headers_name_the_wrong_parameters.md
-- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
-
-## 3. A resumed Emcee or Zeus run stops early even with convergence checking off
-- kind: prompt
-- ref: draft/bug/autofit/emcee_and_zeus_stop_early_on_resume.md
-- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
-
-## 4. An analysis wrapped by with_model loses its fallback likelihood, saved attributes and other hooks
-- kind: prompt
-- ref: draft/bug/autofit/model_analysis_does_not_forward_every_analysis_hook.md
-- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26
-
 ## 5. Stars + gNFW lens model in the mass-sheet-normalised frame (from stars_dm_slope)
 - kind: prompt
 - ref: draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass.md
@@ -154,6 +139,18 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### An analysis wrapped by with_model loses its fallback likelihood, saved attributes and other hooks
+- shipped-as: complete/2026/12/model-analysis-does-not-forward-every-analysis-hook.md (2026-12-26)
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26 — retired by `lifecycle.py close`
+
+### Sensitivity mapping labels and results.csv headers can name the wrong parameters
+- shipped-as: complete/2026/12/sensitivity-labels-and-headers-name-the-wrong-parameters.md (2026-12-26)
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26 — retired by `lifecycle.py close`
+
+### A resumed Emcee or Zeus run stops early even with convergence checking off
+- shipped-as: complete/2026/12/emcee-and-zeus-stop-early-on-resume.md (2026-12-26)
+- note: Found by the cloud Remodelling shift; queued on the human's instruction in chat 2026-12-26 — retired by `lifecycle.py close`
 
 ### Interferometer fits drop a galaxy's ordinary light from its model visibilities when it also has linear light
 - shipped-as: complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md (2026-12-26)
