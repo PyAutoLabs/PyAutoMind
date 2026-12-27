@@ -21,7 +21,7 @@ Filed: 2026-12-23
 
 The code half of phase 8b shipped as autolens_profiling#575 (record: `complete/2026/12/joint-inversion-p8b.md`): the `multi_dataset/delaunay_joint_colour/hst_f160w` cell, its scripts and laptop pilots. No row of record exists.
 
-The runs cover colour regularization, no colour regularization, and two exposures per band. The submits are drafted for release 2026.12.25.1 in autolens_profiling#590, and nothing is submitted. Submit only once that PR is merged:
+The runs cover colour regularization, no colour regularization, and two exposures per band. The submits are drafted for release 2026.12.25.1 in autolens_profiling#590 (merged 2026-12-27), and nothing is submitted:
 
 - CPU (`ral`): `hpc/batch_cpu/submit_campaign_delaunay_joint_colour_ral_cpu_hst_f160w_fp64`, 10 runs
 - A100: `hpc/batch_gpu/submit_campaign_delaunay_joint_colour_a100_hst_f160w_fp64`, 10 runs

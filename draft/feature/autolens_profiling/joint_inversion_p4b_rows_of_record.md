@@ -21,7 +21,7 @@ Filed: 2026-12-22
 
 The code half of phase 4b shipped as autolens_profiling#569 (record: `complete/2026/12/joint-inversion-p4b.md`): the `multi_dataset/delaunay_joint` cell, its scripts and laptop pilots. No row of record exists.
 
-The submits are drafted for release 2026.12.25.1 in autolens_profiling#590, and nothing is submitted. Submit only once that PR is merged:
+The submits are drafted for release 2026.12.25.1 in autolens_profiling#590 (merged 2026-12-27), and nothing is submitted:
 
 - CPU (`ral`): `hpc/batch_cpu/submit_campaign_delaunay_joint_ral_cpu_euclid_fp64`, 4 runs
 - A100: `hpc/batch_gpu/submit_campaign_delaunay_joint_a100_euclid_fp64`, 4 runs
