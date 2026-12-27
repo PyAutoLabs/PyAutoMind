@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/165
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** JWST injections with less than about 1 nJy on a chip are added (3a0c985). HST is unchanged.
+- **Side effect:** a bright source that only grazes a chip is now processed on that chip too. By reading, without `inject_psf` a chip with few stars could then raise `InsufficientStarsError`.
+- **Not tested on a real reduction.**
+
+## Original prompt
+
 # JWST injections below about 1 nJy per chip are skipped silently
 
 Type: bug

@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/973
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `/prm` pins its merge to the judged commit. A PR with no checks yet is PENDING for 120 s. Failed checks print a log link. `has_hooks` counts as clean (c349f1b, 84b7b8f).
+- **Item 5 needed nothing:** the batch collector it names was retired in 33fbcab.
+- **Known gap:** a check run from an outside app that passes before Actions registers can still read GREEN in the first 120 s.
+
+## Original prompt
+
 # ci-verdict: follow-ups from the M4.6 review
 
 Type: maintenance

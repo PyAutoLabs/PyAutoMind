@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoHands/pull/361
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** each release updates the Colab links in `autolens_assistant` (d934888). `autocti_assistant` is left out until releases tag it (df15c29).
+- **Still to do:** the two links on `README.md` line 11 and `docs/setup/first_prompts.md` line 53 use `blob/main` and need pinning once. It is asked in the summary issue of the shift.
+- **Not tested in a real release run:** rehearsals skip that job.
+
+## Original prompt
+
 # bump_colab_urls.sh: cover autolens_assistant Colab links
 
 Type: feature

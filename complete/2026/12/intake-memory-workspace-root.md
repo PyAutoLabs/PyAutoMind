@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/973
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** intake finds PyAutoMemory through `PYAUTO_MEMORY`, then the workspace root (0477f9d). If neither works, the prompt is filed without citations and one line says so.
+- **Follow-up, not filed:** intake still crashes if its root has no PyAutoMind.
+
+## Original prompt
+
 # intake --apply crashes on memory citations when the Mind is a worktree
 
 Type: bug

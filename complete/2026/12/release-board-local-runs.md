@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoHands/pull/361
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `autohands board --publish-local-runs` writes `state/local_runs.json`, which the release board shows (84ccdad, df15c29). It keeps the newest 10 runs of the last 14 days, built from an allowlist without paths, users or hosts.
+- **Still to do by a person:** no runs are published yet. Run the command on the machine that has `run_logs/` and commit the file.
+
+## Original prompt
+
 # Release board: local run_logs enrichment
 
 Type: feature

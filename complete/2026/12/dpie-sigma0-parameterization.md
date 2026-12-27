@@ -1,3 +1,16 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/930
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/930
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `dPIEMassSigma0` and `dPIEMassSigma0Sph` take the central velocity dispersion `sigma_0` (de804812). `dPIEMass` is unchanged.
+- **Checked:** they match `dPIEMass` with the converted dispersion to 4e-15. The Lenstool parity tests are untouched.
+- **Not done:** the example line in `cluster/mass_parameterizations.py`, refiled as `draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md`.
+
+## Original prompt
+
 # dPIE: optional central-dispersion (sigma_0) parameterization
 
 Type: feature

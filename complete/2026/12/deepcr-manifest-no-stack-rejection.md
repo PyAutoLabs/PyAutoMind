@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/165
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** deepCR reductions no longer record that stack rejection ran (9bd9966). No pixels change.
+- **Not tested on a real reduction.**
+
+## Original prompt
+
 # The frame manifest says stack rejection ran for a deepCR reduction
 
 Type: bug

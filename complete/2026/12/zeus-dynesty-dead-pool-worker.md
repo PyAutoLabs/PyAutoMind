@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** a killed Zeus or Dynesty pool worker stops the fit with an error (a2aee746f, 4725b454f, 714366f61).
+- **Checked:** seeded samples match `main` on 1 and 2 cores.
+
+## Original prompt
+
 # Zeus and Dynesty hang forever when a pool worker is killed
 
 Type: bug

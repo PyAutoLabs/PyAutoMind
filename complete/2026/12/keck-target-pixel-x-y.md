@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/165
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** Keck frame manifests write `target_pixel` as `[x, y]`, as HST and JWST do (82ed87f). `MANIFEST_VERSION` goes from 6 to 7.
+- **Old files:** Keck manifests already on disk keep `[y, x]`; `docs/design/fits_contract.md` says to swap them.
+- **Not tested on a real reduction.**
+
+## Original prompt
+
 # Keck frame manifests write target_pixel as y, x; HST and JWST write x, y
 
 Type: bug

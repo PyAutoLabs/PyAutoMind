@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-27T14:02:59Z",
+  "headline": "RED \u2014 23 picks \u00b7 13 in flight",
+  "updated": "2026-12-27T18:05:40Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -58,6 +58,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#797 \u2014 constant-jitter-wrong-at-tiny-coefficients",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#795 \u2014 cpu-solver-corrects-wrong-values-together",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/795",
       "prompt": null
@@ -100,6 +106,18 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#797 \u2014 north-arrow-colour-option",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#797 \u2014 numba-sparse-operator-negative-psf-pairs",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#787 \u2014 numpy-jax-mapping-ties-on-symmetric-source-grids",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/787",
       "prompt": null
@@ -108,24 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoFit PyAutoFit#1897 \u2014 browser-native-howtolens-trial",
       "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1897",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1901 \u2014 emcee-and-zeus-stop-early-on-resume",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1901",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1898 \u2014 joint-fit-linear-light-and-mass-profiles",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1898",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy PyAutoGalaxy#924 \u2014 analysis-ellipse-ignores-dataset-model",
-      "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924",
       "prompt": null
     }
   ]
