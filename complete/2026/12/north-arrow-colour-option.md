@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/797
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/797
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `draw_north_arrow` has colour options, so the arrow can be read on a white background (cb39f3ab). The default is unchanged.
+
+## Original prompt
+
 # Give draw_north_arrow a colour option so the north arrow is readable…
 
 Type: feature

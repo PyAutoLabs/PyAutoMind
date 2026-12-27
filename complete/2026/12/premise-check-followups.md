@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/973
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** items 1 to 4 (44bc23b, 84b7b8f). A recent `Verified:` stamp breaks ties, a negation ends at a dash, housekeeping on RAL infers `ral`, and a path removed before the draft was filed is not evidence.
+- **Item 5 is for a person:** whether to retire `draft/refactor/pyautofit/remove_eden_packaging_tooling.md`. It is asked in the summary issue of the shift.
+
+## Original prompt
+
 # Premise check and lane inference: follow-ups from M1.3
 
 Type: feature

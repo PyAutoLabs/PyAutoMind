@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** the `af.NSS` docs say how many inner steps it needs and why (173507c61). The default is still 5.
+
+## Original prompt
+
 # Say how many inner steps af.NSS needs
 
 Type: docs

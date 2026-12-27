@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-2999 records across 12 buckets.
+3019 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -122,6 +122,7 @@ markers; everything below GENERATED is rebuilt.
 ## 2026/12
 
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
+- [acs-star-selection-memory](2026/12/acs-star-selection-memory.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
 - [adapt-constant-mode](2026/12/adapt-constant-mode.md) — - Phase 1 of epic regularization-evidence-precision. The constant mode of `F+H` is now its own variable, so ev…
 - [adapt-fixed-jitter-wrong-at-tiny-coefficients](2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md)
@@ -157,6 +158,7 @@ markers; everything below GENERATED is rebuilt.
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
 - [brief-unblock-table](2026/12/brief-unblock-table.md)
 - [browser-native-howtolens-trial](2026/12/browser-native-howtolens-trial.md) — HowToLens runs in the browser. All of chapter 1 ran in headless Chrome, and a Nautilus lens fit took under 5 m…
+- [cache-readers-read-the-zip](2026/12/cache-readers-read-the-zip.md)
 - [campaign-fill-no-dependency](2026/12/campaign-fill-no-dependency.md) — `submit --no-dependency` resubmits missing campaign tasks without waiting on the upstream array. It is refused…
 - [campaign-per-stage-status-root](2026/12/campaign-per-stage-status-root.md)
 - [campaign-publish-stage](2026/12/campaign-publish-stage.md) — phase 6b; map draft/feature/autofit/results_library_p6_project_results_website.md; run-time half hpc-campaign
@@ -170,6 +172,7 @@ markers; everything below GENERATED is rebuilt.
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [ci-timing-execution-coverage](2026/12/ci-timing-execution-coverage.md) — Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate wi…
+- [ci-verdict-followups](2026/12/ci-verdict-followups.md)
 - [clock-tick-tests](2026/12/clock-tick-tests.md)
 - [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
@@ -191,10 +194,12 @@ markers; everything below GENERATED is rebuilt.
 - [cnfw-mass-fix](2026/12/cnfw-mass-fix.md) — `cNFWMCRLudlow(Sph)` and `cNFWMCRScatterLudlow(Sph)` enclose the `mass_at_200` they are given. They were too m…
 - [codex-shift-crash-reporting](2026/12/codex-shift-crash-reporting.md)
 - [colab-latest-release-branch](2026/12/colab-latest-release-branch.md)
+- [colab-links-autolens-assistant](2026/12/colab-links-autolens-assistant.md)
 - [colab-url-check-advice](2026/12/colab-url-check-advice.md)
 - [combined-effective-einstein-radius](2026/12/combined-effective-einstein-radius.md) — Combined-profile effective Einstein radius (radius where mean convergence = 1) in PyAutoGalaxy, Tracer.einstei…
 - [consolidation-pilot](2026/12/consolidation-pilot.md)
 - [consolidation-software-only](2026/12/consolidation-software-only.md)
+- [constant-jitter-wrong-at-tiny-coefficients](2026/12/constant-jitter-wrong-at-tiny-coefficients.md)
 - [coolest-fitsfile-import-guard](2026/12/coolest-fitsfile-import-guard.md) — `_attach_fits` imports `FitsFile` through `_coolest_modules()`, so a missing `coolest` package gives install i…
 - [coolest-pixel-grid-export](2026/12/coolest-pixel-grid-export.md) — COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries…
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
@@ -220,6 +225,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review2-fixes](2026/12/data-reduction-review2-fixes.md)
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
 - [dataset-grid-transforms](2026/12/dataset-grid-transforms.md) — `Grid2D.padded_grid_from` keeps a grid's shift, rotation and linear map, so data simulated on a transformed gr…
+- [deepcr-manifest-no-stack-rejection](2026/12/deepcr-manifest-no-stack-rejection.md)
 - [deflections-memo-numpy-grid](2026/12/deflections-memo-numpy-grid.md)
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
@@ -228,6 +234,7 @@ markers; everything below GENERATED is rebuilt.
 - [dpie-potential-ell-comps-gradient](2026/12/dpie-potential-ell-comps-gradient.md) — The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including …
 - [dpie-potential-nan-at-default-zero-core](2026/12/dpie-potential-nan-at-default-zero-core.md) — the potential at the default `ra=0` is the zero-core limit instead of NaN, and equals the line integral of the…
 - [dpie-potential-profile-fails-under-jax](2026/12/dpie-potential-profile-fails-under-jax.md) — `dPIEPotential.potential_2d_from` runs under JAX with every parameter traced, with a finite `ell_comps` gradie…
+- [dpie-sigma0-parameterization](2026/12/dpie-sigma0-parameterization.md)
 - [dr1-campaign-sed-status-root](2026/12/dr1-campaign-sed-status-root.md)
 - [dr1-campaign-zip-success-checks](2026/12/dr1-campaign-zip-success-checks.md)
 - [dspl-slam-visualize-positions-inhomogeneous-shape](2026/12/dspl-slam-visualize-positions-inhomogeneous-shape.md)
@@ -263,6 +270,7 @@ markers; everything below GENERATED is rebuilt.
 - [f814w-exposures-stars](2026/12/f814w-exposures-stars.md)
 - [f814w-write-up](2026/12/f814w-write-up.md)
 - [factor-graph-fallback](2026/12/factor-graph-fallback.md)
+- [faint-jwst-injections-added](2026/12/faint-jwst-injections-added.md)
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
 - [fit-caching-test-speed](2026/12/fit-caching-test-speed.md)
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
@@ -316,6 +324,7 @@ markers; everything below GENERATED is rebuilt.
 - [insight-nss-release-pairing-nss-release-paired-review-20261225-0929](2026/12/insight-nss-release-pairing-nss-release-paired-review-20261225-0929.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
+- [intake-memory-workspace-root](2026/12/intake-memory-workspace-root.md)
 - [interferometer-dataset-model](2026/12/interferometer-dataset-model.md) — AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as Analy…
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
 - [interferometer-log-evidence-large-regularization-coefficient-cholesky](2026/12/interferometer-log-evidence-large-regularization-coefficient-cholesky.md)
@@ -354,6 +363,7 @@ markers; everything below GENERATED is rebuilt.
 - [joint-inversion-p8d](2026/12/joint-inversion-p8d.md) — `ResultImagingJoint.adapt_images_list_from(image_mesh, combine_bands=True)` adapts the shared mesh of the next…
 - [joint-model-check-fields](2026/12/joint-model-check-fields.md) — a joint lens fit accepts one `MassField` (e.g. an external shear) shared by every dataset; the model check wro…
 - [keck-sky-angle](2026/12/keck-sky-angle.md)
+- [keck-target-pixel-x-y](2026/12/keck-target-pixel-x-y.md)
 - [latent-smoke-mass-sheet-frame](2026/12/latent-smoke-mass-sheet-frame.md)
 - [lens-calc-jacobian-rotation](2026/12/lens-calc-jacobian-rotation.md)
 - [lens-gradient-continuity](2026/12/lens-gradient-continuity.md)
@@ -426,6 +436,7 @@ markers; everything below GENERATED is rebuilt.
 - [noise-empirical-calibration](2026/12/noise-empirical-calibration.md)
 - [noise-expected-messages](2026/12/noise-expected-messages.md) — The maintenance `noise` source drops log lines the code emits on purpose before it files judge drafts. The rev…
 - [none-in-positions-likelihood-list-crashes-visualizers](2026/12/none-in-positions-likelihood-list-crashes-visualizers.md)
+- [north-arrow-colour-option](2026/12/north-arrow-colour-option.md)
 - [north-arrow-dataset-plots](2026/12/north-arrow-dataset-plots.md)
 - [north-arrow-fit-subplots](2026/12/north-arrow-fit-subplots.md)
 - [north-arrow-point-source](2026/12/north-arrow-point-source.md) — `PointDataset` gains `sky_frame` ("unknown" by default, or "north_up"). Point-source position panels draw the …
@@ -438,7 +449,9 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-p2b-dataset-frame](2026/12/north-up-p2b-dataset-frame.md)
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [notation-aperture-mass-labels](2026/12/notation-aperture-mass-labels.md)
+- [nss-inner-steps-docs](2026/12/nss-inner-steps-docs.md)
 - [nufft-non-square-pixel-scales](2026/12/nufft-non-square-pixel-scales.md)
+- [numba-sparse-operator-negative-psf-pairs](2026/12/numba-sparse-operator-negative-psf-pairs.md)
 - [numpy-jax-mapping-ties-on-symmetric-source-grids](2026/12/numpy-jax-mapping-ties-on-symmetric-source-grids.md) — NumPy and JAX map tied points on symmetric Delaunay grids to the same source pixel. Random lenses are bit-iden…
 - [nuts-diagnostics-jit](2026/12/nuts-diagnostics-jit.md)
 - [o-riordan-m-max-to-virial-mass](2026/12/o-riordan-m-max-to-virial-mass.md)
@@ -471,6 +484,7 @@ markers; everything below GENERATED is rebuilt.
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
+- [premise-check-followups](2026/12/premise-check-followups.md)
 - [prior-exit-sampler-coverage](2026/12/prior-exit-sampler-coverage.md) — Prior-exit coverage audit across every search (test-only): 36 new tests pass plus 263 neighbours; targeted smo…
 - [prior-logpdf-physical-density](2026/12/prior-logpdf-physical-density.md) — Public Prior.logpdf and Prior.pdf return the physical density for Uniform, LogUniform and LogGaussian priors. …
 - [prior-vectorized-ep-cavity](2026/12/prior-vectorized-ep-cavity.md)
@@ -481,6 +495,7 @@ markers; everything below GENERATED is rebuilt.
 - [profile-tests-parametrise-s5-mass-dark-rest](2026/12/profile-tests-parametrise-s5-mass-dark-rest.md) — the remaining mass/dark modules (`test_abstract.py`, `test_cnfw.py`, `test_gnfw.py`, `test_gnfw_virial_mass_co…
 - [profile-tests-parametrise-s6-mass-abstract-point-sheets-input](2026/12/profile-tests-parametrise-s6-mass-abstract-point-sheets-input.md) — `test_autogalaxy/profiles/mass/` abstract, point, sheets and input modules (plus scaling_relations, transform_…
 - [profiling-block-format](2026/12/profiling-block-format.md)
+- [prompt-sync-literal-paths](2026/12/prompt-sync-literal-paths.md)
 - [publish-first-properties](2026/12/publish-first-properties.md)
 - [pulse-dashboard-review-cleanup](2026/12/pulse-dashboard-review-cleanup.md)
 - [pulse-gradient-section](2026/12/pulse-gradient-section.md)
@@ -504,9 +519,11 @@ markers; everything below GENERATED is rebuilt.
 - [reduce-docs-corrections](2026/12/reduce-docs-corrections.md)
 - [reduce-induction-docs-health](2026/12/reduce-induction-docs-health.md)
 - [reduce-nerves-extra](2026/12/reduce-nerves-extra.md)
+- [reduce-optional-output-grid-centre](2026/12/reduce-optional-output-grid-centre.md)
 - [reduce-organ-lists](2026/12/reduce-organ-lists.md)
 - [reduction-research-ladder](2026/12/reduction-research-ladder.md)
 - [relative-cache-root-flat](2026/12/relative-cache-root-flat.md)
+- [release-board-local-runs](2026/12/release-board-local-runs.md)
 - [release-check-mode](2026/12/release-check-mode.md) — `--wave 2 --release-check` runs a wave-2 gaussian_x3 cell at the installed PyAutoFit instead of the wave pin; …
 - [release-clear-pending-release](2026/12/release-clear-pending-release.md)
 - [release-close-superseded-colab-prs](2026/12/release-close-superseded-colab-prs.md)
@@ -529,6 +546,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-findings-feed](2026/12/results-findings-feed.md)
 - [results-library-p5c-dr1-census](2026/12/results-library-p5c-dr1-census.md)
 - [results-library-p6d-hosting](2026/12/results-library-p6d-hosting.md)
+- [results-library-stage-status-root](2026/12/results-library-stage-status-root.md)
 - [results-pr-merge-human-read](2026/12/results-pr-merge-human-read.md)
 - [results-site-6e](2026/12/results-site-6e.md)
 - [results-site-export](2026/12/results-site-export.md) — phase 6a; map draft/feature/autofit/results_library_p6_project_results_website.md
@@ -587,6 +605,7 @@ markers; everything below GENERATED is rebuilt.
 - [trim-create-issue-skill](2026/12/trim-create-issue-skill.md)
 - [twins-lose-the-north-up-sky-frame](2026/12/twins-lose-the-north-up-sky-frame.md)
 - [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
+- [unreadable-resume-file-moved-aside](2026/12/unreadable-resume-file-moved-aside.md)
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
 - [weak-and-point-analyses-ignore-dataset-model](2026/12/weak-and-point-analyses-ignore-dataset-model.md) — `AnalysisWeak` and `AnalysisPoint` raise when the model has a `dataset_model`, which they ignored. A fit that …
@@ -598,6 +617,7 @@ markers; everything below GENERATED is rebuilt.
 - [worktree-activate-derive-libs](2026/12/worktree-activate-derive-libs.md)
 - [xdist-test-isolation](2026/12/xdist-test-isolation.md)
 - [xla-stage-map-names-library-functions](2026/12/xla-stage-map-names-library-functions.md)
+- [zeus-dynesty-dead-pool-worker](2026/12/zeus-dynesty-dead-pool-worker.md)
 - [zoom2d-loses-the-centre-of-an-off-centre-mask](2026/12/zoom2d-loses-the-centre-of-an-off-centre-mask.md)
 
 ## 2026/11

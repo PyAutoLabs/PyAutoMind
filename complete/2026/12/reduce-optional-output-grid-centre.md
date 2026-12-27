@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/165
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** optional `TargetSpec.final_ra` and `final_dec` centre the drizzled grid on a sky position (3c63e5e). Unset, the mosaics are byte-identical.
+- **Checked with real drizzlepac 3.11.0** on synthetic WFC3/IR exposures: on the centre pixel to better than 1e-9 pixels.
+- **Decision:** they also set the output size, because the two AstroDrizzle keywords alone put the position 0.68 and 1.39 pixels off centre and cut covered pixels.
+
+## Original prompt
+
 # PyAutoReduce: optional output grid centre (`final_ra` / `final_dec`)
 
 Type: feature

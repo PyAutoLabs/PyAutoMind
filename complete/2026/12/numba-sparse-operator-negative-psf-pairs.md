@@ -1,3 +1,15 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/797
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/797
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** the numba sparse operator keeps the pixel pairs whose PSF product is negative (bf6ac326).
+- **Effect:** evidences were wrong by up to 960 in the reviewer's tests and now match the dense calculation. A PSF without negative values gives the same result as before.
+
+## Original prompt
+
 # The numba sparse operator gives a wrong evidence for a PSF with negative values
 
 Type: bug

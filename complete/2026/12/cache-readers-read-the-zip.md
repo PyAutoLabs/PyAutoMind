@@ -1,3 +1,20 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/930
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/990
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/930
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/990
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** with `remove_files=True`, cached adapt images and multiple-image positions are read from the results zip instead of being computed again (PyAutoFit c6045d75c and the readers in PyAutoGalaxy and PyAutoLens).
+- **Grew during review:** each dataset of a joint fit now has its own cache. Before, every dataset was given the images and positions of whichever was cached first. Pipelines run with `remove_files=False` may have used the wrong ones: rerun them with a new `unique_tag` or output folder.
+- **For users:** adapt images and positions of existing fits are computed once more. The positions file is now `multiple_image_positions_v2[_plane_<z>].json`.
+
+## Original prompt
+
 # Post-completion cache readers should read the preserved zip member instead of recomputing
 
 Type: refactor

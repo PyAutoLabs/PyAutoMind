@@ -1,3 +1,14 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/165
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `reject_crowded` finds close pairs with a k-d tree (51462d1). 50,000 sources need 13 to 32 MB instead of about 40 GB. The mask matched the old one in about 80,000 random cases.
+- **Witness half open:** SLACS J0008-0004 with `psf_star_pass="no_cr"` has not been reduced again. When it is, look at the chosen stars: in a rough simulation about 20 to 30 cosmic rays passed the cuts for every star kept. `match_candidates` also needs a lot of memory.
+
+## Original prompt
+
 # ACS reductions with psf_star_pass="no_cr" run out of memory while choosing PSF stars
 
 Type: bug

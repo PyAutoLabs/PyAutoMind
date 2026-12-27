@@ -1,3 +1,17 @@
+- completed: 2026-12-27
+- pr: https://github.com/PyAutoLabs/PyAutoMind/pull/668
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/973
+- pr: https://github.com/PyAutoLabs/autolens_profiling/pull/599
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `prompt_sync` reads paths literally, so pushing `idea[1].md` no longer also commits `idea1.md` (PyAutoMind#668). The docs say what to do when it refuses (PyAutoBrain#973), and the `profile_likelihood` skill passes its paths (autolens_profiling#599).
+- **Item 3:** `test_grouped_organ_consumers.py` passes with `PYAUTO_MIND` exported.
+- **Not tested:** macOS bash 3.2.
+
+## Original prompt
+
 # prompt_sync_push explicit paths: follow-ups outside PyAutoMind#554
 
 Type: maintenance

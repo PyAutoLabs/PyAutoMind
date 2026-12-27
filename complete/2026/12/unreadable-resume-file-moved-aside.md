@@ -1,3 +1,16 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1902
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** a damaged resume file is moved aside and the fit starts fresh (e53b4aa3b, 1e32cc03c, 3660937a1, f05d93b68). Any other error is raised and the file stays. Intact files still resume.
+- **For users:** a resume file that refers to a renamed or moved class now raises. Dynesty and Nautilus also raise on a locked file.
+- **Known limits:** about 2 in 1,900 damaged files give an error that is not recognised as damage. On a full disk each rerun can add a `search_internal.failed_<utc>/` folder.
+
+## Original prompt
+
 # Emcee, Zeus and BFGS fail on every rerun when their resume file is unreadable
 
 Type: bug

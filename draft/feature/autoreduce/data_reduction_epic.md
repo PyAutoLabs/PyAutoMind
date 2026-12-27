@@ -527,7 +527,7 @@ one route. "New prompt" rows were filed through intake by phase 0.
 | A3 | Sky pedestal in the Poisson term | fixed, PyAutoReduce#95 (`complete/2026/12/residual-sky-pedestal-noise.md`) |
 | A4 | Provenance in `reduction.json` | fixed, PyAutoReduce#93 (`complete/2026/12/record-calibration-state.md`); the "drizzle grid used" tail -> phase 5 |
 | A5 | Detector-column weight stripes | fixed, PyAutoReduce#91 (`complete/2026/12/local-weight-deficit-detector-angle.md`) |
-| A6 | Output grid centre option | new prompt `draft/feature/autoreduce/pyautoreduce_optional_output_grid_centre_final_r.md` |
+| A6 | Output grid centre option | **merged 2026-12-27** (PyAutoReduce#165), record `complete/2026/12/reduce-optional-output-grid-centre.md` |
 | A7 | Held-out-star chi-squared per PSF route | phase 4 |
 | A8 | Blank-sky statistics | phase 5 |
 | A9 | Comparison against a reference dataset | new prompt `draft/feature/autoreduce/pyautoreduce_compare_a_reduction_against_a_refer.md` |

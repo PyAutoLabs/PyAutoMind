@@ -1,3 +1,18 @@
+- completed: 2026-12-27
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/797
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/797
+
+Cloud Growth shift of 2026-12-27. Merged on the human's approval in chat ("Yes do it all prm I approve").
+
+- **What changed:** `Constant` and `ConstantSplit` add no diagonal jitter by default (a80fa9d0). `jitter=1.0e-8` gives the old matrices.
+- **Effect:** the evidence was 7 to 26 too high at a coefficient of 1e-4. At 1 and above it is unchanged. Fits with either class start again when rerun, because their identifiers change.
+- **Needs PyAutoLens#990:** without it, potential correction with a `Constant` source gives wrong evidences.
+- **Known limit:** at 1e-6 with very high signal-to-noise, 12 of 768 one-source `Constant` fits fail, all on `RectangularUniform`. None did before.
+- **Same PR, not in this prompt:** the regression of PyAutoArray#792 for two or more pixelized sources. Their level difference is now held in the evidence calculation, weighted by the data (40400a62, 96839555).
+
+## Original prompt
+
 # Constant and ConstantSplit evidences are too high at tiny coefficients
 
 Type: bug
