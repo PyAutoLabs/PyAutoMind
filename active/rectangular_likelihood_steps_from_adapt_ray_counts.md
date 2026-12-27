@@ -41,3 +41,14 @@ Evidence and scripts: PyAutoLabs/autolens_profiling#598, `wiki/research/adaptati
 Related: `draft/research/autolens_profiling/densely_non_smooth_pixelized_likelihoods_what_gr.md`, `draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md`.
 
 Source: cloud Adaptation shift, 2026-12-27.
+
+## Decision and next test (2026-12-27, in chat)
+
+The human: "test whether it helps gradient searches on RTU but I am happy to be working towards that becoming default for Adapt it sounds like how it should behave". So the aim is `smooth_counts=True` as the default of `Adapt`. No default has been changed yet.
+
+**Plan, written before any of its runs.** One simulated Euclid-like lens (1528 pixels, peak S/N 32, no lens light), RTU image mesh 20x20, sub-size 2. Eight free parameters: Einstein radius, two ellipticities, two shears, and the three of `Adapt`. Each is mapped to an unbounded one, and the target is the posterior. The option off and on, everything else the same.
+
+1. *Optimisers.* L-BFGS and Adam from the same 12 starts. A start succeeds if it ends within 1 of the best log posterior its own arm found with either optimiser. The option helps if at least 4 more of the 12 starts succeed with it. A difference of 1 to 3 is unclear.
+2. *Hamiltonian trajectories.* From 32 draws of a Gaussian approximation at each arm's best model, the same momenta, 8 leapfrog steps, at step sizes 0.4, 0.2 and 0.1. The option helps if the mean acceptance is higher by at least 0.05 at any of them and the 95 % bootstrap interval of the paired difference excludes 0. Prediction: without it, the energy error stops falling as the step size falls.
+
+One lens and one noise draw, so a result is for this case only.
