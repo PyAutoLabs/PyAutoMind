@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 329 |
+| [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 24 |
 
@@ -177,7 +177,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 66
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 67
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2079,7 +2079,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 241 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 242 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2780,7 +2780,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 42</summary>
+<summary><b>bug</b> — 43</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -3098,6 +3098,14 @@ Use the start-dev skill. draft/bug/autoarray/a_source_mesh_split_into_separate_r
 
 ```
 Use the start-dev skill. draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> — autolens_profiling · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md
 ```
 
 </details>
@@ -3634,16 +3642,17 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-27 | filed | <a href="draft/bug/autolens/magnifications_from_can_list_an_image_outside.md">magnifications_from can list an image outside the mask</a> |
 | 2026-12-27 | filed | <a href="draft/bug/pyautobrain/ci_verdict_can_read_green_before_actions.md">ci-verdict can read GREEN before Actions has registered</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autogalaxy/ag_fitimaging_lacks_the_maps_of_the.md">ag.FitImaging lacks the maps of the default adapt images</a> |
+| 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/mge_breakdown_records_zero_linear_gaussians.md">The MGE breakdown records 0 linear Gaussians for a model with 40</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
 | 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
 | 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
-| 2026-12-27 | filed | <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_joint_aggregator_offset.md">Seed the Drawer in joint/aggregator_offset.py</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-27 | filed | <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_joint_aggregator_offset.md">Seed the Drawer in joint/aggregator_offset.py</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoarray/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting…</a> |
@@ -3653,12 +3662,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-27 | filed | <a href="draft/bug/autoarray/overlay_image_mesh_loses_points_if_the.md">Overlay image mesh loses points if the origin is not (0, 0)</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens/north_up_twins_accept_a_noise_map.md">North-up twins accept a noise map with unresolved rows</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autoarray/jax_sparse_imaging_operator_fails_with_two.md">JAX sparse imaging operator fails with two sources</a> |
-| 2026-12-27 | filed | <a href="draft/bug/pyautobrain/intake_crashes_if_the_workspace_root_has.md">Intake crashes if the workspace root has no PyAutoMind</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-27 | filed | <a href="draft/bug/pyautobrain/intake_crashes_if_the_workspace_root_has.md">Intake crashes if the workspace root has no PyAutoMind</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autofit/graph_fits_with_a_database_session_crash.md">Graph fits with a database session crash</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autofit/blackjax_nuts_crashes_on_models_with_assertions.md">BlackJAX NUTS crashes after sampling on any model with ordering…</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autogalaxy/an_imaging_fit_without_a_psf_fails.md">An imaging fit without a PSF fails when it saves</a> |
@@ -3668,12 +3677,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
 | 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
-| 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
@@ -3683,12 +3692,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
 | 2026-12-22 | issued | <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
-| 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
@@ -3698,7 +3707,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-18 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-17 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_model_test_analysis_508b7680.md">Maintenance: [over budget] 1 unit test in…</a> |
 | 2026-12-17 | filed | <a href="draft/feature/autolens/cluster_usability_p5b_macs_and_pandora_inference.md">Cluster usability 5b: MACS J0416 source-plane inference, and a…</a> |
-| 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 
 </details>
 
@@ -3776,7 +3784,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+61 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3811,6 +3819,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autolens/north_up_twins_accept_a_noise_map.md` — unknown theme keyword(s): twins, orientation
 - `draft/bug/autolens/potential_correction_should_use_the_pseudo_deter.md` — unknown theme keyword(s): potential-correction, regularization
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md` — unknown theme keyword(s): jax
+- `draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md` — unknown theme keyword(s): inversion
 - `draft/bug/autoreduce/match_candidates_builds_a_full_distance_array.md` — unknown theme keyword(s): psf, memory
 - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/bug/pyautobrain/ci_verdict_can_read_green_before_actions.md` — unknown theme keyword(s): ci-verdict
