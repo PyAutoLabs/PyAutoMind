@@ -179,8 +179,8 @@ _prompt_sync_push_current() {
 # draft/ are swept normally.
 #
 # Contract: new untracked prompt files ONLY. The commit names exactly those
-# files (`git commit -- <files>`), so anything else already staged in a shared
-# checkout stays staged and uncommitted.
+# files (`git commit -- :(literal)<file>...`), so anything else already staged
+# in a shared checkout stays staged and uncommitted.
 prompt_sync_new_prompts() {
   _prompt_sync_require_repo || return 1
   local -a files=()
@@ -201,10 +201,10 @@ prompt_sync_new_prompts() {
   body=$(printf -- '- %s\n' "${files[@]}")
 
   _prompt_sync_push_preflight || return 1
-  git -C "$PROMPT_REPO" add -- "${files[@]}" || return 1
+  git -C "$PROMPT_REPO" add -- "${files[@]/#/:(literal)}" || return 1
   git -C "$PROMPT_REPO" commit \
     -m "$(printf 'prompt: sync new task ideas\n\n%s\n' "$body")" \
-    -- "${files[@]}" || return 1
+    -- "${files[@]/#/:(literal)}" || return 1
   _prompt_sync_push_current
 }
 
@@ -328,15 +328,17 @@ prompt_sync_push() {
 
   # Stage only the given paths. A path already gone from both worktree and
   # index (the source of a `git mv`) is staged already; `git add` would reject it.
+  # Every pathspec from here on is literal: git reads `*`, `?` and `[...]` in a
+  # name as a glob, which would take a sibling written since the check above.
   local -a to_add=()
   for p in "${paths[@]}"; do
     if [ -e "$repo_root/$p" ] \
-        || [ -n "$(git -C "$PROMPT_REPO" ls-files -- "$p")" ]; then
+        || [ -n "$(git -C "$PROMPT_REPO" ls-files -- ":(literal)$p")" ]; then
       to_add+=("$p")
     fi
   done
   if [ "${#to_add[@]}" -gt 0 ]; then
-    git -C "$PROMPT_REPO" add -- "${to_add[@]}" || return 1
+    git -C "$PROMPT_REPO" add -- "${to_add[@]/#/:(literal)}" || return 1
   fi
 
   # Still a no-op when nothing is staged — the early return must come BEFORE the
@@ -358,6 +360,6 @@ prompt_sync_push() {
 
   # Commit with an explicit pathspec (`--only`), so anything staged after the
   # check above stays staged and never rides along in this commit.
-  git -C "$PROMPT_REPO" commit -m "$subject" -- "${staged[@]}" || return 1
+  git -C "$PROMPT_REPO" commit -m "$subject" -- "${staged[@]/#/:(literal)}" || return 1
   _prompt_sync_push_current
 }
