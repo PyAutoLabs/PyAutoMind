@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3021 records across 12 buckets.
+3022 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -176,6 +176,7 @@ markers; everything below GENERATED is rebuilt.
 - [ci-verdict-followups](2026/12/ci-verdict-followups.md)
 - [clock-tick-tests](2026/12/clock-tick-tests.md)
 - [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
+- [cloud-adaptation-shift-20261227](2026/12/cloud-adaptation-shift-20261227.md)
 - [cluster-critical-curve-speed](2026/12/cluster-critical-curve-speed.md)
 - [cluster-inference-tiers](2026/12/cluster-inference-tiers.md)
 - [cluster-likelihood-mismatches](2026/12/cluster-likelihood-mismatches.md) — the walkthrough now charges an unmatched image its distance to the nearest model image, as the library does, a…
