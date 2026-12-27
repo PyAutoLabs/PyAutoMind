@@ -8,7 +8,7 @@ Approved Remodelling refactor (approval `9695fc5fb281`): the science, star-pass 
 - **Fake AstroDrizzle:** 84 cases are identical before and after.
 - **Decision taken:** `combine` keeps its own drizzlepac import, so that a missing drizzlepac is noticed before the deepCR masks are written.
 - **Reviewed only by the orchestrating session.**
-- **Left, not filed:** `reject_crowded` in `psf/stars.py` needs memory that grows as the square of the number of candidates. An ACS reduction with `psf_star_pass="no_cr"` asked for 19 GB and failed. It happens before and after this change.
+- **Filed on 2026-12-27 as `draft/bug/autoreduce/acs_reductions_with_psf_star_pass_no.md`:** `reject_crowded` in `psf/stars.py` needs memory that grows as the square of the number of candidates. An ACS reduction with `psf_star_pass="no_cr"` asked for 19 GB and failed. It happens before and after this change.
 
 ## Original prompt
 
