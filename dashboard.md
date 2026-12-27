@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 13 |
+| [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 330 |
+| [Backlog](#backlog) | 329 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 26 |
 
@@ -177,7 +177,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 67
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 66
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2004,6 +2004,14 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
+<details><summary>📋 <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting rays in <code>Adapt</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/798">issue #798</a> — issued 2026-12-27 — library-dev</summary>
+
+```
+Use the start-dev skill. active/rectangular_likelihood_steps_from_adapt_ray_counts.md
+```
+
+</details>
+
 ## Planned
 
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
@@ -2079,7 +2087,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 242 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 241 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2487,7 +2495,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>research</b> — 36</summary>
+<summary><b>research</b> — 35</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2605,14 +2613,6 @@ Use the start-dev skill. draft/research/autoarray/pixelized_fits_that_fail_at_th
 
 ```
 Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_defaults.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting rays in <code>Adapt</code></a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/rectangular_likelihood_steps_from_adapt_ray_counts.md
 ```
 
 </details>
@@ -3655,7 +3655,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-27 | filed | <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_joint_aggregator_offset.md">Seed the Drawer in joint/aggregator_offset.py</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
-| 2026-12-27 | filed | <a href="draft/research/autoarray/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting…</a> |
+| 2026-12-27 | issued | <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting…</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens/potential_correction_should_use_the_pseudo_deter.md">Potential correction should use the pseudo-determinant</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoarray/pixelized_fits_that_fail_at_the_smallest.md">Pixelized fits that fail at the smallest coefficients</a> |
@@ -3784,7 +3784,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-61 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3837,7 +3837,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/maintenance/pyautomind/witness_backfill_scan.md` — unknown theme keyword(s): autonomy
 - `draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md` — unknown theme keyword(s): inversion
 - `draft/research/autoarray/pixelized_fits_that_fail_at_the_smallest.md` — unknown theme keyword(s): regularization
-- `draft/research/autoarray/rectangular_likelihood_steps_from_adapt_ray_counts.md` — unknown theme keyword(s): inversion
 - `draft/research/autofit/hpc_campaign_epic.md` — unknown theme keyword(s): hpc, euclid, carbon
 - `draft/research/autofit/search_extensibility_epic.md` — unknown theme keyword(s): searches, jax, documentation, inference
 - `draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md` — unknown theme keyword(s): critical-curves
