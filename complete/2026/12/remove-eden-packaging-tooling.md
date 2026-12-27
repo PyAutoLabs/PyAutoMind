@@ -1,3 +1,13 @@
+- completed: 2026-12-27
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/669
+
+Retired on 2026-12-27 on the human's "yes" in chat (question 2 of PyAutoMind#669). No new work was needed.
+
+- **Already done:** `autofit/tools/edenise` was gone by 2026-08-09, and `eden.yaml` was deleted from PyAutoFit on 2026-11-10 (fd1e76d65).
+- **Checked on 2026-12-27:** no file or word `eden` or `edenise` is left on `main` of PyAutoFit or PyAutoNerves.
+
+## Original prompt
+
 # Remove the dead EDEN packaging tooling from PyAutoFit
 
 Type: refactor

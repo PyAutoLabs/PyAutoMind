@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 311 |
+| [Backlog](#backlog) | 310 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 24 |
 
@@ -177,7 +177,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 48
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 47
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -207,14 +207,6 @@ Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
 
 ```
 Use the start-dev skill. draft/docs/howtolens/howtolens_tutorial_4_point_sources_make_image.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/refactor/pyautofit/remove_eden_packaging_tooling.md">Remove the dead EDEN packaging tooling from PyAutoFit</a> — pyautofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/refactor/pyautofit/remove_eden_packaging_tooling.md
 ```
 
 </details>
@@ -271,6 +263,14 @@ Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_componen
 
 ```
 Use the start-dev skill. draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md">PointSolver figure: source-plane view of the triangles</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md
 ```
 
 </details>
@@ -2079,7 +2079,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 224 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
+Lanes: any 223 · local-dev 36 · ral 33 · wsl-data 22 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3339,7 +3339,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>refactor</b> — 9</summary>
+<summary><b>refactor</b> — 8</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
@@ -3369,14 +3369,6 @@ Use the start-dev skill. draft/refactor/autogalaxy/cosmology_module_follow_ups.m
 
 ```
 Use the start-dev skill. draft/refactor/autolens/one_construction_path_for_plane_bound_lensing.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/refactor/pyautofit/remove_eden_packaging_tooling.md">Remove the dead EDEN packaging tooling from PyAutoFit</a> — pyautofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/refactor/pyautofit/remove_eden_packaging_tooling.md
 ```
 
 </details>
