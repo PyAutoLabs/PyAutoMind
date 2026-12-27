@@ -142,6 +142,9 @@
 - session: Claude Code on the web, https://claude.ai/code/session_016nhQ8QuwkJubUJ11ekq2Wb
 - location: cloud session (no worktree on the laptop)
 - status: library-dev
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/799
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/799
+- next: add the comparison of whole fits to the draft PR; then the human decides
 - prompt: active/rectangular_likelihood_steps_from_adapt_ray_counts.md
 - tier: supervised (interactive); the human merges
 - heart-red-override: live human, 2026-12-27, this session: "yes go ahead with Adapt while Heart is RED" (issue, branch and draft PR in PyAutoArray, no merge). RED: release validation FAILED (stage integrate); PyAutoHeart/workflows/Release Integrate: failure; PyAutoHeart/workflows/Workspace Smoke: failure; Release readiness: release validation FAILED (stage integrate); autolens_test: red; Workspace validation: NOT ready — 1657p / 3f / 99s @ cloud#52091287913; test_run: red; Release validation: NOT release_ready — v2026.12.27.1.dev95301 profile=release (2026-12-27T02:01:35+00:00); validation_report/stages/integrate: fail; PyAutoBrain: red; autolens_inference: red; Worktree drift: 3 orphan / 0 missing / 2 dirty

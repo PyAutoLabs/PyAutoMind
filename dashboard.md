@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 329 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 26 |
+| [Pending release](#pending-release) | 27 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -2004,7 +2004,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting rays in <code>Adapt</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/798">issue #798</a> — issued 2026-12-27 — library-dev</summary>
+<details><summary>📋 <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting rays in <code>Adapt</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/798">issue #798</a> — issued 2026-12-27 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/799">PyAutoArray#799</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/rectangular_likelihood_steps_from_adapt_ray_counts.md
@@ -3856,6 +3856,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `active/rectangular_likelihood_steps_from_adapt_ray_counts.md`
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
 - [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoArray#797](https://github.com/PyAutoLabs/PyAutoArray/pull/797) — `complete/2026/12/constant-jitter-wrong-at-tiny-coefficients.md`, `complete/2026/12/north-arrow-colour-option.md`, `complete/2026/12/numba-sparse-operator-negative-psf-pairs.md`
