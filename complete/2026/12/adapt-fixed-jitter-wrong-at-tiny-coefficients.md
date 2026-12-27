@@ -11,7 +11,7 @@ Merged on 2026-12-26 on the human's `/prm`. The human chose to remove the jitter
 - **Bright flux units: the jitter did harm.** With source values of about 1e4 (images in counts) evidences were wrong by tens to over a hundred. At 1e5 they were thousands too low. Past `AdaptSplit` fits to such data are worth rerunning.
 - **Fits get a new identifier,** so rerunning a script starts them again. Do not update PyAutoArray under a running SLaM chain.
 - **Rejected:** with more mesh pixels than the data constrain, `Adapt` and `AdaptSplit` fits fail at coefficients of about 1e-4 and below. Searches reject these points and carry on.
-- **Not changed:** `Constant` and `ConstantSplit` still add 1e-8, which is wrong below about 0.01.
+- **Not changed:** `Constant` and `ConstantSplit` still add 1e-8. Filed on 2026-12-27 as `draft/bug/autoarray/constant_and_constantsplit_evidences_are_too_hig.md`.
 - **Not tested:** interferometer data, and a full SLaM pipeline with the mass free.
 - **Follow-up, not filed:** on the COSMOS-Web ring Nautilus with 75 live points reports convergence but lands on different parts of a narrow ridge, with a log evidence that varies by about 12 between seeds. It happens with and without the jitter.
 - **Open half:** PyAutoLens#989 updates two pinned `AdaptSplit` values. Until it merges, `test__simulate_imaging_data_and_fit__linear_light_profiles_and_pixelization__delaunay_split` fails on PyAutoLens `main`.
