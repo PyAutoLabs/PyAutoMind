@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-27T20:53:11Z",
+  "updated": "2026-12-27T21:49:57Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -54,6 +54,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#792 \u2014 adapt-fixed-jitter-wrong-at-tiny-coefficients",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/792",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#796 \u2014 cloud-adaptation-shift-20261227",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/796",
       "prompt": null
     },
     {
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#787 \u2014 numpy-jax-mapping-ties-on-symmetric-source-grids",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/787",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoFit PyAutoFit#1897 \u2014 browser-native-howtolens-trial",
-      "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1897",
       "prompt": null
     }
   ]

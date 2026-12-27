@@ -26,7 +26,7 @@ Asked whether the point source should move to the certified solver, the human sa
 | Triangle, 1e-5 | 0.002 | 2.8 to 3.4 ms |
 | Certified | none | 17 to 18 ms |
 
-A finer triangle grid removes the steps for about 25 % more time per batched call. The certified solver costs 7 to 8 times as much. **The human has not chosen yet.** To check first:
+A finer triangle grid removes the steps for about 25 % more time per batched call. The certified solver costs 7 to 8 times as much. **Decided by the human, 2026-12-27, in chat: use the finer triangle grid, once it has been checked on the A100 and RAL.** To check first:
 
 - the same on the A100 and RAL CPU;
 - a harder lens, where the triangle solver may miss an image. A finer grid does not fix that, and the certified solver does.

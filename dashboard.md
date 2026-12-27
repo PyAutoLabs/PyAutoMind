@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 24 |
+| [Pending release](#pending-release) | 26 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -3858,6 +3858,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoArray**
 
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
+- [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoArray#797](https://github.com/PyAutoLabs/PyAutoArray/pull/797) — `complete/2026/12/constant-jitter-wrong-at-tiny-coefficients.md`, `complete/2026/12/north-arrow-colour-option.md`, `complete/2026/12/numba-sparse-operator-negative-psf-pairs.md`
 - [PyAutoArray#795](https://github.com/PyAutoLabs/PyAutoArray/pull/795) — `complete/2026/12/cpu-solver-corrects-wrong-values-together.md`
 - [PyAutoArray#794](https://github.com/PyAutoLabs/PyAutoArray/pull/794) — `complete/2026/12/evidence-determinants-reuse-solver-factor.md`
@@ -3878,6 +3879,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 - [PyAutoGalaxy#924](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/924) — `complete/2026/12/analysis-ellipse-ignores-dataset-model.md`, `complete/2026/12/dpie-potential-nan-at-default-zero-core.md`, `complete/2026/12/dpie-potential-profile-fails-under-jax.md`, `complete/2026/12/einstein-radius-jit-reads-low-and-nan-gradient.md`, `complete/2026/12/einstein-radius-wrong-when-mask-cuts-critical-curve.md`, `complete/2026/12/evaluation-grid-ignores-the-grids-own-origin.md`, `complete/2026/12/joint-check-misses-fixed-values-within-a-band.md`, `complete/2026/12/radius-at-200-arcsec-fails-with-traced-redshift.md`
 - [PyAutoGalaxy#930](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/930) — `complete/2026/12/cache-readers-read-the-zip.md`, `complete/2026/12/dpie-sigma0-parameterization.md`
+- [PyAutoGalaxy#929](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/929) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoGalaxy#928](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
