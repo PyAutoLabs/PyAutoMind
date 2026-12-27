@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3019 records across 12 buckets.
+3020 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -539,6 +539,7 @@ markers; everything below GENERATED is rebuilt.
 - [remodelling-pilot](2026/12/remodelling-pilot.md)
 - [remodelling-process](2026/12/remodelling-process.md)
 - [remodelling-shift-reviews](2026/12/remodelling-shift-reviews.md)
+- [remove-eden-packaging-tooling](2026/12/remove-eden-packaging-tooling.md)
 - [repos-sync-tenant-firewall-leg-scans-nested](2026/12/repos-sync-tenant-firewall-leg-scans-nested.md)
 - [rerender-galleries-north-up](2026/12/rerender-galleries-north-up.md)
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
