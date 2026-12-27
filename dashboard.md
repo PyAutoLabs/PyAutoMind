@@ -2044,7 +2044,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/rectangular_runtime_vmap_batch_sweep.md">Let the rectangular runtime cell time a list of batch sizes</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/596">issue #596</a> — issued 2026-12-27 — workspace-dev</summary>
+<details><summary>📋 <a href="active/rectangular_runtime_vmap_batch_sweep.md">Let the rectangular runtime cell time a list of batch sizes</a> — <a href="https://github.com/PyAutoLabs/autolens_profiling/issues/596">issue #596</a> — issued 2026-12-27 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/597">autolens_profiling#597</a></summary>
 
 ```
 Use the start-dev skill. active/rectangular_runtime_vmap_batch_sweep.md
