@@ -29,7 +29,21 @@ Asked whether the point source should move to the certified solver, the human sa
 A finer triangle grid removes the steps for about 25 % more time per batched call. The certified solver costs 7 to 8 times as much. **Decided by the human, 2026-12-27, in chat: use the finer triangle grid, once it has been checked on the A100 and RAL.** To check first:
 
 - the same on the A100 and RAL CPU;
-- a harder lens, where the triangle solver may miss an image. A finer grid does not fix that, and the certified solver does.
+- ~~a harder lens, where the triangle solver may miss an image~~ checked 2026-12-27, below.
+
+**Harder lenses (one cloud CPU core, positions only).** 1500 random models per row; the reference is the certified solver. Images fainter than magnification 0.1 are left out by both. Lens: isothermal ellipse with shear. "Two galaxies" adds an isothermal sphere of 0.2 to 0.6 arcsec at a random place within 2 arcsec.
+
+| Triangle solver | One galaxy: models with a lost image | Two galaxies |
+|---|---:|---:|
+| Precision 0.001, starting grid 0.2 arcsec (now) | 3 of 1500 | 183 of 1499 |
+| Precision 1e-5, starting grid 0.2 | 3 of 1500 | 183 of 1499 |
+| Precision 1e-5, starting grid 0.1 | not run | 82 of 1499 |
+| Precision 1e-5, starting grid 0.05 | not run | 26 of 1043 |
+
+- The finer precision removes the steps but recovers no lost image. A finer starting grid recovers some, at 2 and 7 times the cost per solve (6.2, 13.7 and 44.9 ms).
+- With the starting grid of 0.2, 159 of the 185 lost images are within 0.3 arcsec of the small galaxy.
+- So the finer precision suits a lens with one galaxy. With several, the certified solver is the safe one. It refuses a `PowerLaw` mass, though.
+- How bright the lost images are was not looked at.
 
 Evidence: PyAutoLabs/autolens_profiling#598, `wiki/research/adaptation_point_and_cluster_properties.md`.
 
