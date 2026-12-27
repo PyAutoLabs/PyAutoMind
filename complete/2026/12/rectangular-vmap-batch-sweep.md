@@ -1,3 +1,25 @@
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/596
+- completed: 2026-12-27
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/597
+- repos: autolens_profiling
+- summary: |
+    The rectangular imaging runtime cell takes `--vmap-batches`. It times each vmap batch size, fits
+    `time = fixed + extra * B` and reports the most that batching can gain. `--vmap-holdout` sizes are
+    timed but not fitted, and `--vmap-draws` compares copies of a model with different models in one
+    compiled program. The sweep writes its own JSON and refuses a row of record. The helper is
+    `scripts/misc/likelihood_runtime/vmap_sweep.py`.
+
+    Merged 2026-12-27 (41062636) on the human's command in chat: "yes, merge PR #597 despite Heart RED".
+    Development-only Heart RED override; recorded in autonomy_log.md. CI `lint` green on the merged head.
+
+    Not done: no GPU run and no independent review. The submit script and the A100 job (at most 1 GPU
+    hour) belong to the Pulse task `gpu_batch_gain_pilot` and need the human's go.
+
+    Seen, not investigated: at the default HST size the cell warns that its likelihood is 28934.33
+    against a pinned 28621.13 (1.1%), in the eager value too, so before the new code runs.
+
+## Original prompt
+
 # Let the rectangular runtime cell time a list of batch sizes
 
 Type: feature
