@@ -133,6 +133,7 @@
 - prompt: active/pulse_experiment_cards.md
 - worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
+- coordination: rectangular-vmap-batch-sweep shares autolens_profiling with this task; HUMAN 2026-12-27 (chat): "yes, go ahead despite Heart RED and share the repo"
 - repos:
   - PyAutoPulse: feature/laptop-checks-first-results
   - autolens_profiling: feature/laptop-checks-first-results
@@ -144,3 +145,15 @@
 - proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
 - workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
 - prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
+
+## rectangular-vmap-batch-sweep
+- issue: https://github.com/PyAutoLabs/autolens_profiling/issues/596
+- issued: 2026-12-27
+- session: Claude Code cloud session, https://claude.ai/code/session_016nhQ8PkyDxwo4ob2vkknu1
+- location: cloud clone (no task worktree)
+- status: workspace-dev
+- prompt: active/rectangular_runtime_vmap_batch_sweep.md
+- tier: supervised; merge mode: human /prm
+- heart-red-override: HUMAN 2026-12-27 (chat): "yes, go ahead despite Heart RED and share the repo". Planning and local code only; pushing needs a second yes after the tests pass. The RED reasons are quoted on the issue.
+- repos:
+  - autolens_profiling: claude/charming-hawking-stg7kb
