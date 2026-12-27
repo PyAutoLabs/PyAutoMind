@@ -22,6 +22,8 @@ Fictional fixtures only, per `test_spawn_privacy.py`.
 import subprocess
 from pathlib import Path
 
+import pytest
+
 SYNC = Path(__file__).resolve().parents[1] / "scripts" / "prompt_sync.sh"
 
 
@@ -260,3 +262,42 @@ def test_a_file_staged_just_before_the_commit_does_not_ride_along(tmp_path):
     assert res.returncode == 0, res.stderr
     assert _committed_paths(repo) == {"active.md"}
     assert _git(repo, "diff", "--cached", "--name-only") == "planned.md"
+
+
+@pytest.mark.parametrize("window", ["status --porcelain", "diff --cached --name-only"],
+                         ids=["before-the-add", "before-the-commit"])
+def test_a_name_with_glob_characters_is_read_literally(tmp_path, window):
+    """`draft/idea[1].md` is also a glob that matches `draft/idea1.md`. A sibling
+    another session writes after the scope check must stay out of the commit."""
+    repo, remote = _repo_with_remote(tmp_path)
+    for name in ("idea[1].md", "idea1.md"):
+        (repo / "draft" / name).write_text("# Idea\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-m", "two ideas")
+    _git(repo, "push", "origin", "main")
+    (repo / "draft" / "idea[1].md").write_text("# Mine\n")
+    # The other session's edit lands inside the race window.
+    race = (f'git() {{ command git "$@"; local rc=$?; case "$*" in *"{window}"*) '
+            f'echo "# Theirs" > "{repo}/draft/idea1.md" ;; esac; return $rc; }}; ')
+
+    res = _run(repo, race + 'prompt_sync_push "prompt: mine" "draft/idea[1].md"')
+
+    assert res.returncode == 0, res.stderr
+    assert _committed_paths(repo) == {"draft/idea[1].md"}
+    assert (repo / "draft" / "idea1.md").read_text() == "# Theirs\n"
+    assert _git(repo, "status", "--porcelain") == "M draft/idea1.md"    # theirs, unstaged
+    assert _git(remote, "rev-parse", "main") == _git(repo, "rev-parse", "HEAD")
+
+
+def test_a_new_prompt_with_glob_characters_takes_no_sibling(tmp_path):
+    """`prompt_sync_new_prompts` names files the same way: a tracked sibling's
+    edit is neither staged nor committed."""
+    repo, _ = _repo_with_remote(tmp_path)
+    (repo / "draft" / "an_idea.md").write_text("# Someone else's edit\n")
+    (repo / "draft" / "an_ide[a].md").write_text("# New\n")
+
+    res = _run(repo, "prompt_sync_new_prompts")
+
+    assert res.returncode == 0, res.stderr
+    assert _committed_paths(repo) == {"draft/an_ide[a].md"}
+    assert _git(repo, "status", "--porcelain") == "M draft/an_idea.md"    # not staged
