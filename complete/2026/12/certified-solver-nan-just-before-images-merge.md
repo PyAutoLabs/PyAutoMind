@@ -1,3 +1,13 @@
+- completed: 2026-12-27
+
+Withdrawn on 2026-12-27, the day it was filed, by the session that filed it. **It is not a bug.** No code changed.
+
+The certified solver returns NaN there on purpose. Within 6e-7 of the merger it cannot prove that it has found every image, so it raises its flag. Its fallback raises it too. A flagged solve makes the log likelihood NaN, and the search draws another model (`AnalysisPoint.fallback_analysis`). At 1e-6 from the merger neither is flagged and the log likelihood is finite.
+
+The research note in PyAutoLabs/autolens_profiling#598 is corrected.
+
+## Original prompt
+
 # The point-source log likelihood is NaN just before two images merge, with the certified solver
 
 Type: bug
