@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** `result_a.search_internal` and `result_a.samples` belong to fit A, or are `None`, after the same search object has fitted model B. They could be those of B.
+- **Not fixed:** with a database `session`, the second fit still returns the result of the first.
+
+## Original prompt
+
 # search_internal of a result can return another fit's sampler
 
 Type: bug

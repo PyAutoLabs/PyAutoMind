@@ -1,3 +1,18 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/991
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/991
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** an imaging dataset without a PSF can be fitted with ordinary light profiles, saved, loaded, and made into a twin.
+- **Decision:** a linear light profile or a pixelization without a PSF stops before the search with a clear error. The human ruled that these need no support: use `al.Convolver.no_blur(pixel_scales=...)`.
+- **API change:** `blurred_image_2d_from` needs its `psf` argument. `psf=None` works.
+
+## Original prompt
+
 # An imaging fit without a PSF fails when it saves
 
 Type: bug

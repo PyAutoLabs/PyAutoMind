@@ -1,3 +1,14 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** `BlackJAXNUTS` finishes on a model with an ordering assertion. It crashed after all the sampling. The other 14 searches tested did not have the fault.
+
+## Original prompt
+
 # BlackJAX NUTS crashes after sampling on any model with ordering assertions
 
 Type: bug

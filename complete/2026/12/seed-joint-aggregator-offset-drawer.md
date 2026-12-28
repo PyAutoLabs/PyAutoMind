@@ -1,3 +1,13 @@
+- completed: 2026-12-28
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/408
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the `Drawer` has a fixed seed. **Witness held:** repeated runs give log evidences 3293.975657 and 1674.764303.
+
+## Original prompt
+
 # Seed the Drawer in joint/aggregator_offset.py
 
 Type: test

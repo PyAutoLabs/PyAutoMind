@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** `ag.FitImaging` has `subtracted_signal_to_noise_maps_of_galaxies_dict`, so the default adapt images can be made from its results.
+- **Known difference:** PyAutoGalaxy subtracts the sky background from these maps, and PyAutoLens keeps it.
+
+## Original prompt
+
 # ag.FitImaging lacks the maps of the default adapt images
 
 Type: bug

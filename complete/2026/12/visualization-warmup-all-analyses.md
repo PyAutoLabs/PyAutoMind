@@ -1,3 +1,18 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/991
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/931
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/991
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the visualization warm-up completes for ellipse, joint imaging, point source and weak lensing fits. It failed there without a message.
+- **Witness held** on merged `main`: the ellipse and point source `modeling_visualization_jit.py` scripts pass under the release profile and log "Visualization warm-up complete."
+- **Not covered:** graph fits get no warm-up.
+
+## Original prompt
+
 # Visualization warm-up swallowed for ellipse and point-source analyses
 
 Type: bug

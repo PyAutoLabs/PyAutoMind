@@ -73,7 +73,7 @@ passed on both legs with the script live.
   may be slow.` on every run — `PyAutoFit/autofit/non_linear/fitness.py` `_warmup_visualization`
   swallows the exception with a bare `except Exception` and logs no reason. Consistent with
   point_source's weakest cache ratio (7.9x). →
-  `draft/bug/autofit/visualization_warmup_swallowed_exception.md`.
+  `complete/2026/12/visualization-warmup-all-analyses.md`.
 - point_source also logs `lens_calc.py:565 LensCalc Hessian: 1 of 625 points did not converge
   after 20 halvings (largest relative error estimate 2.58e+00); values kept` on every run.
 
@@ -316,7 +316,7 @@ a bare `except Exception` and logs no reason. Imaging and interferometer warm up
 point_source's weakest cache ratio (7.9x) and its 7.4 s first quick update vs 2.8 s later ones. Also
 seen twice in point_source: `lens_calc.py:565 LensCalc Hessian: 1 of 625 points did not converge
 after 20 halvings (largest relative error estimate 2.58e+00); values kept`.
-→ `draft/bug/autofit/visualization_warmup_swallowed_exception.md`.
+→ `complete/2026/12/visualization-warmup-all-analyses.md`.
 
 ## Plan (2026-09-15) — DEFERRED, NOT STARTED
 

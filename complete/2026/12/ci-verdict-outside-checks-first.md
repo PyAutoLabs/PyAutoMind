@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/974
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** a head commit under 120 s old whose only checks come from outside apps reads PENDING. It could read GREEN.
+- **Decision:** repositories with only outside checks can wait up to two minutes.
+- **Follow-up filed:** `draft/bug/pyautobrain/ci_verdict_ignores_how_recently_a_commit.md`, for an old commit that was only just pushed.
+
+## Original prompt
+
 # ci-verdict can read GREEN before Actions has registered
 
 Type: bug

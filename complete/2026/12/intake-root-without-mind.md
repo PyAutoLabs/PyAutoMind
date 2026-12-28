@@ -1,3 +1,14 @@
+- completed: 2026-12-28
+- pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/974
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** intake works from a root without a PyAutoMind if `--mind` or `PYAUTO_MIND` names one. With none, or two and none named, it gives a one-line error and exit code 4.
+- **Not fixed:** `feature`, `bug`, `batch` and `refactor` still give a traceback there.
+
+## Original prompt
+
 # Intake crashes if the workspace root has no PyAutoMind
 
 Type: bug

@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/991
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/991
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the magnifications are those of the same images, in the same order, as the multiple image positions.
+- **Premise:** the exact case of the prompt did not occur on the default grid. The wrong order and length did.
+
+## Original prompt
+
 # magnifications_from can list an image outside the mask
 
 Type: bug

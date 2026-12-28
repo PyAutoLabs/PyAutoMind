@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Cloud Growth shift of 2026-12-27. Research only.
+
+- **Report:** https://github.com/PyAutoLabs/PyAutoMind/issues/670#issuecomment-8133429986. No library was changed.
+- **Recommendation:** leave the prior limits alone and take the fixed 1e-8 out of `ConstantZeroth`. The human agreed, if its use with an MGE is tested: `draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md`.
+- **Why the limits can stay:** where `Adapt` and `Constant` fail, the evidence is 1200 to 7000 below the best. No finite evidence there was more than 2.4 too high.
+- **Found on the way:** a failed NumPy fit ends a PyAutoGalaxy search, because its analyses do not turn a `LinAlgError` into a resample.
+
+## Original prompt
+
 # Pixelized fits that fail at the smallest coefficients
 
 Type: research
