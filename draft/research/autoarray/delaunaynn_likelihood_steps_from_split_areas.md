@@ -59,3 +59,11 @@ The human, in chat: "i want you to investigate the jumps in NN". The same cause 
 - `power4` left jumps of 0.02 or less. At the four looked at, no triangle changes: an image ray outside the hull, or crossing it, changes its nearest vertex.
 - `edge` is added for those: a point outside the hull is interpolated at the nearest point of the hull's boundary, between the two vertices of that edge. It takes the four jumps to 1e-7 or less.
 - The optimiser is run for `power4` and `edge` together, with the rule above. The trajectory test of `complete/2026/12/smooth-ray-counts-default.md` is run from its best model: it helps if the mean acceptance is higher by at least 0.05 at any step size than with the present code, with a 95 % interval which excludes 0.
+
+### Scans with `power4` and `edge`
+
+Jumps above 1e-6 along lines through two models: one of 0.02 near the first, and a pair of 0.58 on one line near the second. The present code has 1.9 and 2.8 there.
+
+- *The 0.02.* A pixel of the image mesh comes out through the hull, so the edge which outside points use changes. Not fixed.
+- *The 0.58.* Not a mesh problem. The last ray leaves a pixel, and with smooth counts the pixel keeps the signal of that ray until its weight is exactly zero, then has none. Its regularization weight went from 0.24 to 5244. **This is in the default merged today (PyAutoArray#802)**, for every mesh; the old count fell to zero smoothly there.
+- *Trial fix.* Below `f` rays of total weight, multiply the signal by `2x / (1 + x^2)` with `x = weight / f`. Pixels above `f` are unchanged. The pair falls to about 0.01, which is steep and not a jump: the signal is raised to a power below 1. The log likelihood changes by at most 0.1 for `f = 0.1` and 1.8 for `f = 1` at the two models. On RTU nothing changes at 6 models.
