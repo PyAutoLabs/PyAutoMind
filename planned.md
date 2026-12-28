@@ -10,6 +10,7 @@
 - [latent-nan-guard-honest-run](#latent-nan-guard-honest-run)
 - [point-plots-yaml-keys-assistant](#point-plots-yaml-keys-assistant)
 - [delaunay-nn-numba-remeasure](#delaunay-nn-numba-remeasure)
+- [make-delaunay-smooth](#make-delaunay-smooth)
 
 <!-- toc:end -->
 
@@ -126,3 +127,18 @@
   2. Submit autolens_profiling_p677/hpc/batch_cpu/submit_p1112_dnn_numba_remeasure_ral_cpu_hst_fp64 via `hpc/sync submit --cpu` from a copy of hpc/ whose sync.conf sets PROJECT_NAME=autolens_profiling_p677 (raw sbatch is hook-blocked). Risk: RAL venv jax 0.11.2 vs the release's jax floor.
   3. Ingest: old rows → results/imaging/delaunay_nn/hst/numba_cpu_sparse_fp64/hpc_ral_cpu/history/2026.10.23.1_2026-10-25/, new rows current; re-key catalogue/peak_rss_backfill.json to the history path; add the tag to catalogue/release_revisions.json; build_catalogue → build_dashboard (PYAUTO_BRAIN set) → coverage_matrix; commit all of dashboard/; PR closes #528.
   4. Pulse: update tasks/numba_num_threads_pin_and_delaunay_nn_remeasure.md (no longer blocked; day-zero rows were 2026.10.23.1 carried to .25.1). Frozen day_zero snapshot is never rewritten.
+
+## make-delaunay-smooth
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/806
+- planned: 2026-12-28
+- session: claude.ai cloud session
+- classification: research (library only if a variant passes, and only after asking again)
+- prompt: draft/research/autoarray/make_delaunay_smooth.md
+- suggested-branch: claude/tender-mayer-0qwj5w
+- blocked-by: pulse-experiment-cards (using autolens_profiling; its PR #582 there is merged and its branch is deleted, the entry is paused)
+- status: phases 1-3 run in the cloud session on copies of the scripts. Nothing is written to autolens_profiling until the human frees it
+- heart-red-override: live human, 2026-12-28, this session: asked "Do you override Heart RED for `make_delaunay_smooth`, so that I can open the issue, run phases 1–3 and push the scripts, results and notes to `claude/tender-mayer-0qwj5w` in `autolens_profiling` and PyAutoMind, with no library change and no merge?" and answered "Yes, override Heart RED and run phases 1–3". RED reasons: listed on the issue
+- affected-repos:
+  - autolens_profiling
+  - PyAutoArray
+- tier: judge — merge mode: human /prm
