@@ -38,6 +38,15 @@ Failures in 256 draws from the prior, on library `main` of 2026-12-28:
 
 ## Do
 
+**Decided by the human, 2026-12-28: do the test (step 1).** Done the same day, on PyAutoLabs/autolens_profiling#602 (`wiki/research/adaptation_far_apart_coefficients.md`):
+
+- **Not every returned value is right.** Of 168, 11 are too high by 0.3 to 24. All have an outer coefficient at least 1e7 times the inner. Up to 1e6 the largest error in imaging is 0.006.
+- **It does not seem to matter for a search.** Those 11 are at least 11,000 below the best model in log evidence, and the failed models at least 3,400 below. Dimming the group's source to a signal-to-noise of 15 does not change that.
+- **Options:** leave it; limit the outer coefficient to 1e5 times the inner, which removes every wrong value and failed imaging draw found but cuts 16% to 21% of the prior; or narrower priors, which cut 74% or more. Rejecting by an estimated rounding error does not work: it misses 3 of the 11.
+- **Recommendation: leave it.**
+
+**Only step 3 is left: the human decides.** If they agree, close this.
+
 1. Test whether values that *do* come back at ratios of 1e4 to 1e7 are accurate. Nobody has. The coefficients enter the matrix at the fourth power, so 1e4 is already near the limit of double precision. A wrong finite value is worse than a rejected model.
 2. Compare: leave as it is, narrower priors, or an assertion on the ratio.
 3. Put the choice to the human. No library default changes without them.
