@@ -138,3 +138,10 @@ The existing optimiser runs were made before the fade of #805, which changed the
 | Matern, edge points as they are | fails by about 0.02, from pixels which join the outer edge |
 | ring + Matern | passes |
 | `KNNBarycentric` as it is | fails |
+
+**Changes to the scan, 2026-12-28, after the first lines.** It first tested only the 12 largest steps of a line, which left ten of 1.2e-4 to 2.7e-4 untested on the first one. Every step above 7e-5 is now tested, and the earlier scans were completed. The halving stops when less than 2e-5 is left, so 2e-5 is the smallest jump it can rule out. Control: on the default it finds a jump of 2.8 on each of its three lines.
+
+**Search tests: arms and predictions, written before they run.** Every ring variant which passes the scan on lenses 1 and 2 gets the same 12 starts and 32 draws on lens 1, in this order: penalty on the gradient, `voronoi`, Matern, `distance`. Trajectories share the one curvature of phase 1. Scale of the Matern kernel fixed at 0.1.
+
+- Rules: those of phase 4. At least 5 of 12 starts within 1 of the best of their own arm; acceptance higher than the default's by 0.05 at any step, 95 % interval excluding 0. RTU did 11 of 12 and 0.77 / 0.97 / 0.997 in the same tests.
+- Prediction: 8 to 10 starts for each, as `distance` + `edge` had 8 with jumps of 0.02 only, and the starts it lost ended far from the best, which jumps of that size do not explain. Acceptance at the middle step between 0.74 and 0.97. The penalty on the gradient a little lower than `voronoi`, for its kinks.
