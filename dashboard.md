@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 332 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 33 |
 
@@ -177,7 +177,7 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2079,7 +2079,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 244 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 246 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2772,7 +2772,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
 
@@ -2962,6 +2962,14 @@ Use the start-dev skill. draft/bug/autolens_workspace/multi_galaxy_start_here_re
 
 ```
 Use the start-dev skill. draft/bug/priors/15_transformed_message_logpdf_jacobian.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_profiling/the_hazard_scan_of_autolens_profiling_stops.md">The hazard scan of autolens_profiling stops with an error, and lists two…</a> — autolens_profiling · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_profiling/the_hazard_scan_of_autolens_profiling_stops.md
 ```
 
 </details>
@@ -3334,7 +3342,7 @@ Use the start-dev skill. draft/maintenance/science_projects/hardware_auto_select
 </details>
 
 <details>
-<summary><b>docs</b> — 21</summary>
+<summary><b>docs</b> — 22</summary>
 
 <details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
 
@@ -3396,6 +3404,14 @@ Use the start-dev skill. draft/docs/howtolens/howtolens_stored_results_phase_2_c
 
 ```
 Use the start-dev skill. draft/docs/workspaces/demo_subplot_ellipse_errors.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/docs/autolens_workspace/workspace_configs_have_an_mge_setting_which.md">Workspace configs have an MGE setting which is no longer read</a> — autolens_workspace · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/docs/autolens_workspace/workspace_configs_have_an_mge_setting_which.md
 ```
 
 </details>
@@ -3751,7 +3767,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-130 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+132 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3796,7 +3812,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 90 more_
+- _… and 92 more_
 
 </details>
 
