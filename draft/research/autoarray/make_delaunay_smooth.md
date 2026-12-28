@@ -24,7 +24,7 @@ The human, 2026-12-28, in chat: "give me a follow up prompt to more extensively 
 
 ## What is known
 
-One simulated Euclid-like lens, 430 mesh points, `AdaptSplit` with smooth ray counts. Full record: `active/delaunaynn_likelihood_steps_from_split_areas.md`, or `complete/2026/12/` once it is closed. Library: PyAutoLabs/PyAutoArray#805.
+One simulated Euclid-like lens, 430 mesh points, `AdaptSplit` with smooth ray counts. Full record: `complete/2026/12/delaunaynn-smooth-options.md`. Library: PyAutoLabs/PyAutoArray#805, merged.
 
 | | L-BFGS starts at the best fit | Trajectory acceptance, middle step | Largest jump |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ Do not repeat these. Do not judge a variant by its best log posterior: `distance
 
 ## Before anything else
 
-- Check that #805 is merged, or work on its branch.
+- Work from `main` of PyAutoArray, which has #805.
 - Scripts and results: `scripts/misc/hazards/delaunay_smooth/` on the branch `claude/optimistic-lamport-a2t7zf` of `autolens_profiling` (no PR). Start with its `README.md`. `dcheck.py` must reproduce the stored scores.
 - Write the variants, the rules and the predictions here before the runs that decide.
 
