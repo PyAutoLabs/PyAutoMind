@@ -1903,7 +1903,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/delaunaynn_likelihood_steps_from_split_areas.md">DelaunayNN: remove the likelihood steps caused by the split regularization's areas</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/804">issue #804</a> — issued 2026-12-28 — draft PR open, PyAutoLabs/PyAutoArray#805; waits for the human's review</summary>
+<details><summary>📋 <a href="active/delaunaynn_likelihood_steps_from_split_areas.md">DelaunayNN: remove the likelihood steps caused by the split regularization's areas</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/804">issue #804</a> — issued 2026-12-28 — draft PR open, PyAutoLabs/PyAutoArray#805; waits for the human's review — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/805">PyAutoArray#805</a></summary>
 
 ```
 Use the start-dev skill. active/delaunaynn_likelihood_steps_from_split_areas.md
