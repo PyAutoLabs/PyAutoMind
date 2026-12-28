@@ -17,6 +17,7 @@ Witness: a `FactorGraphModel` with a `LinearGaussianFactor` between its priors i
 Review-minutes: 10
 Unattended: needs-slicing
 Lane: any
+Issued: 2026-12-28
 Filed: 2026-12-28
 
 `LinearGaussianFactor`, `TruncatedNormalFactor`, `PoissonCountFactor` and `BinomialFactor` exist in `autofit.graphical` with exact updates. What is left of the plan in PyAutoFit#1338:

@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 13 |
+| [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 42 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 73
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1925,6 +1925,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1910">PyAutoFit#1910</a></summary>
+
+```
+Use the start-dev skill. active/constant_cost_per_update_for_an_ep.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -1973,6 +1981,14 @@ Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed
 
 </details>
 
+<details><summary>📋 <a href="active/laplace_fits_of_ep_factors_on_gamma.md">Laplace fits of EP factors on Gamma and Beta variables fail</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1912">PyAutoFit#1912</a></summary>
+
+```
+Use the start-dev skill. active/laplace_fits_of_ep_factors_on_gamma.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — research; phases 1-3 running in the cloud session, no library change</summary>
 
 ```
@@ -2001,6 +2017,22 @@ Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 
 ```
 Use the start-dev skill. active/pulse_experiment_cards.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> — issued 2026-12-28 — validating, PR follows the full checks</summary>
+
+```
+Use the start-dev skill. active/reuse_the_compiled_likelihood_for_every_kind.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/use_the_exact_ep_factors_in_a.md">Use the exact EP factors in a FactorGraphModel, with an IC50 example</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1911">PyAutoFit#1911</a>, <a href="https://github.com/PyAutoLabs/autofit_workspace_test/pull/138">autofit_workspace_test#138</a></summary>
+
+```
+Use the start-dev skill. active/use_the_exact_ep_factors_in_a.md
 ```
 
 </details>
@@ -2080,7 +2112,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 247 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
+Lanes: any 243 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2131,7 +2163,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 49</summary>
+<summary><b>feature</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2249,22 +2281,6 @@ Use the start-dev skill. draft/feature/autoarray/multiwavelength_inversion.md
 
 ```
 Use the start-dev skill. draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/constant_cost_per_update_for_an_ep.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/use_the_exact_ep_factors_in_a.md">Use the exact EP factors in a FactorGraphModel, with an IC50 example</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/use_the_exact_ep_factors_in_a.md
 ```
 
 </details>
@@ -2449,14 +2465,6 @@ Use the start-dev skill. draft/feature/autogalaxy/name_the_no_blur_kernel_in_the
 
 ```
 Use the start-dev skill. draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> — autofit · medium · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md
 ```
 
 </details>
@@ -2813,7 +2821,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 46</summary>
+<summary><b>bug</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2923,14 +2931,6 @@ Use the start-dev skill. draft/bug/autoarray/should_simulate_deletes_unmarked_da
 
 ```
 Use the start-dev skill. draft/bug/autofit/database_fits_fail_when_a_name_a.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/laplace_fits_of_ep_factors_on_gamma.md">Laplace fits of EP factors on Gamma and Beta variables fail</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/laplace_fits_of_ep_factors_on_gamma.md
 ```
 
 </details>
@@ -3702,15 +3702,15 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-28 | filed | <a href="draft/feature/autofit/use_the_exact_ep_factors_in_a.md">Use the exact EP factors in a FactorGraphModel, with an IC50 example</a> |
-| 2026-12-28 | filed | <a href="draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> |
+| 2026-12-28 | issued | <a href="active/use_the_exact_ep_factors_in_a.md">Use the exact EP factors in a FactorGraphModel, with an IC50 example</a> |
+| 2026-12-28 | issued | <a href="active/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md">Measure the committed sma results again, now that the dataset has…</a> |
 | 2026-12-28 | issued | <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> |
-| 2026-12-28 | filed | <a href="draft/bug/autofit/laplace_fits_of_ep_factors_on_gamma.md">Laplace fits of EP factors on Gamma and Beta variables fail</a> |
+| 2026-12-28 | issued | <a href="active/laplace_fits_of_ep_factors_on_gamma.md">Laplace fits of EP factors on Gamma and Beta variables fail</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autoarray/faster_kernel_sum_for_the_rtu_mesh.md">Faster kernel sum for the RTU rectangular mesh</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md">Do the large Delaunay jumps with several galaxies disturb a nested…</a> |
-| 2026-12-28 | filed | <a href="draft/feature/autofit/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> |
+| 2026-12-28 | issued | <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> |
 | 2026-12-28 | filed | <a href="draft/bug/autofit/adding_a_grid_or_graph_folder_twice.md">Adding a grid search or graph fit folder twice fails</a> |
 
 <details><summary>… 10 more (40 left)</summary>
@@ -3849,7 +3849,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-62 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+61 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3860,7 +3860,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md` — unknown theme keyword(s): jax
 - `draft/feature/autofit/results_library_epic.md` — unknown theme keyword(s): hpc, euclid, results, aggregator
 - `draft/feature/autofit/results_library_p6_project_results_website.md` — unknown theme keyword(s): results, hpc
-- `draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md` — unknown theme keyword(s): jax
 - `draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md` — unknown theme keyword(s): psf
 - `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md` — unknown theme keyword(s): measurement-tools
 - `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md` — unknown theme keyword(s): euclid, sky-orientation

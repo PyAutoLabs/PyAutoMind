@@ -16,6 +16,7 @@ Witness: `LaplaceOptimiser` fits a non-conjugate factor on a variable with a `Ga
 Review-minutes: 8
 Unattended: ready
 Lane: any
+Issued: 2026-12-28
 Filed: 2026-12-28
 
 `PoissonCountFactor` and `BinomialFactor` have exact updates, but any other factor on the same variable cannot be fitted by `LaplaceOptimiser`:

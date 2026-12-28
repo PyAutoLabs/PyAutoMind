@@ -137,3 +137,56 @@
 - tier: judge — merge mode: human /prm
 - repos:
   - autolens_profiling: claude/tender-mayer-0qwj5w
+
+## ep-laplace-gamma-beta
+- issue: none; follow-up of PyAutoMind#671 (closed)
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- location: cloud session with clones, no task worktree
+- status: PR open, awaiting /prm
+- prompt: active/laplace_fits_of_ep_factors_on_gamma.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1912
+- note: task 1 of 4. LaplaceOptimiser fits Gamma and Beta variables in log/logit space, with the mean and variance summed over a lattice. Task 2's workspace script does not need it
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoFit: claude/funny-heisenberg-79rkza-gamma-beta-laplace
+
+## ep-exact-factors-in-factor-graph
+- issue: none; follow-up of PyAutoMind#671 (closed)
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- location: cloud session with clones, no task worktree
+- status: PR open, awaiting /prm
+- prompt: active/use_the_exact_ep_factors_in_a.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1911
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/138
+- note: task 2 of 4, both slices. Merge the library PR first: the script needs it
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoFit: claude/funny-heisenberg-79rkza-exact-in-factor-graph
+  - autofit_workspace_test: claude/funny-heisenberg-79rkza
+
+## ep-constant-cost-per-update
+- issue: none; follow-up of PyAutoMind#671 (closed)
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- location: cloud session with clones, no task worktree
+- status: PR open, awaiting /prm
+- prompt: active/constant_cost_per_update_for_an_ep.md
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1910
+- note: task 3 of 4, both slices. Results change by rounding with more than 100 factors per variable (accepted on PyAutoMind#671, question 3); Laplace fits amplify that, up to 1.5e-7 sigma. CI: test_sigusr1_then_sigterm_in_a_fitting_process failed on two legs, not reproduced in 104 runs; the human decides on a re-run
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoFit: claude/funny-heisenberg-79rkza-constant-cost
+
+## ep-compile-once-every-search
+- issue: none; follow-up of PyAutoMind#671 (closed)
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- location: cloud session with clones, no task worktree
+- status: validating, PR follows the full checks
+- prompt: active/reuse_the_compiled_likelihood_for_every_kind.md
+- note: task 4 of 4. Latent variables are compiled once by default. Emcee and Zeus reuse the likelihood only with PYAUTO_JAX_EP_REUSE_LOG_POSTERIOR=1, as the last digit of some log posteriors changes: the human decides on the default
+- tier: judge — merge mode: human /prm
+- repos:
+  - PyAutoFit: claude/funny-heisenberg-79rkza-compile-once
