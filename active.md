@@ -1,4 +1,16 @@
 
+## make-delaunay-smooth
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/806
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- location: cloud session with clones, no task worktree
+- status: research; phases 1-3 running in the cloud session, no library change
+- prompt: active/make_delaunay_smooth.md
+- heart-red-override: live human, 2026-12-28, this session: asked "Do you override Heart RED for `make_delaunay_smooth`, so that I can open the issue, run phases 1–3 and push the scripts, results and notes to `claude/tender-mayer-0qwj5w` in `autolens_profiling` and PyAutoMind, with no library change and no merge?" and answered "Yes, override Heart RED and run phases 1–3". RED reasons: listed on the issue
+- tier: judge — merge mode: human /prm
+- repos:
+  - autolens_profiling: claude/tender-mayer-0qwj5w
+
 ## delaunaynn-smooth-options
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/804
 - issued: 2026-12-28
@@ -121,6 +133,7 @@
 - next: PyAutoPulse#122 merged 2026-12-23 (65f6adae5); autolens_profiling#582 merged 2026-12-23 (24050efbb); PyAutoPulse#121 stays open until one property and one gradient experiment have run
 - resume: PAUSED 2026-12-23, laptop off. Both code halves are merged. The human approved "Run and merge" for the first two experiments (steps in the epic log). No result exists: the first run was stopped before it wrote anything, and was not looked at.
 - prompt: active/pulse_experiment_cards.md
+- conflict-override: make-delaunay-smooth — live human, 2026-12-28, asked "Do you want me to override the `pulse-experiment-cards` claim on `autolens_profiling` for this task, so I can push the scripts and results to `claude/tender-mayer-0qwj5w` there?" and answered "Yes, override the pulse-experiment-cards claim and push the scripts"
 - worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
 - repos:
