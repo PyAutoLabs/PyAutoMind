@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 12 |
-| [Planned](#planned) | 9 |
-| [Backlog](#backlog) | 337 |
+| [In flight](#in-flight) | 13 |
+| [Planned](#planned) | 8 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 40 |
 
@@ -1973,6 +1973,14 @@ Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed
 
 </details>
 
+<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — research; phases 1-3 running in the cloud session, no library change</summary>
+
+```
+Use the start-dev skill. active/make_delaunay_smooth.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -2002,7 +2010,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 Scoped but not started; some are not yet prompt files. Full detail in [`planned.md`](planned.md).
 
 <details>
-<summary><b>9</b> task(s)</summary>
+<summary><b>8</b> task(s)</summary>
 
 <details><summary>📋 <b>issue-templates-route-bugs-to-hub</b> — filed 2026-11-17 — ready — all blocking claims released 2026-11-18</summary>
 
@@ -2068,19 +2076,11 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 </details>
 
-<details><summary>📋 <b>make-delaunay-smooth</b> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — planned 2026-12-28 — phases 1-3 run in the cloud session on copies of the scripts. Nothing is written to autolens_profiling until the human frees it</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/make_delaunay_smooth.md
-```
-
-</details>
-
 </details>
 
 ## Backlog
 
-Lanes: any 249 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 248 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2528,7 +2528,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>research</b> — 36</summary>
+<summary><b>research</b> — 35</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2694,14 +2694,6 @@ Use the start-dev skill. draft/research/pyautoinsight/slim_inference_repo_output
 
 ```
 Use the start-dev skill. draft/research/pyautomemory/checkerboard_psf_mismatch_residual_diagnostic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — autoarray · large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/make_delaunay_smooth.md
 ```
 
 </details>
@@ -3710,11 +3702,11 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-28 | planned | <a href="planned.md#make-delaunay-smooth">make-delaunay-smooth</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autofit/use_the_exact_ep_factors_in_a.md">Use the exact EP factors in a FactorGraphModel, with an IC50 example</a> |
 | 2026-12-28 | filed | <a href="draft/bug/autolens_profiling/sma_dataset_contains_no_signal.md">The sma dataset of autolens_profiling contains no signal</a> |
 | 2026-12-28 | filed | <a href="draft/research/autoarray/adapt_coefficients_far_apart_fail_or_mislead.md">Should models with far-apart Adapt coefficients still be allowed?</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> |
+| 2026-12-28 | issued | <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> |
 | 2026-12-28 | filed | <a href="draft/bug/autofit/laplace_fits_of_ep_factors_on_gamma.md">Laplace fits of EP factors on Gamma and Beta variables fail</a> |
 | 2026-12-28 | filed | <a href="draft/bug/autofit/sensitivity_and_ep_fits_share_a_database.md">Fits of sensitivity mapping and EP share a database row</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
