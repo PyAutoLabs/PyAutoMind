@@ -1,3 +1,16 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+
+Merged on the human's command in chat.
+
+- **What changed:** a search with a database `session` which is used again for another model or analysis tag gets a row of its own. It returned the result of the first fit.
+- **Existing databases:** one written by such a search has only the first fit. The later ones must be run again.
+- **Known:** `search.fit`, `SearchGridSearch(search).fit`, then `search.fit` of the first model raises `FileNotFoundError` with a session too now: `draft/bug/autofit/a_single_fit_fails_after_a_grid.md`.
+
+## Original prompt
+
 # A search with a database session returns the first fit's result…
 
 Type: bug

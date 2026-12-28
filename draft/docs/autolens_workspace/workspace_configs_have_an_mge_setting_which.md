@@ -31,7 +31,7 @@ not have it. A config with the old key does no harm, but a user who edits it cha
   `Settings` of the DFT one, so it uses another solver, which is the likely cause. Give both the same settings, and
   tighten the tolerance if they then agree.
 
-Only after the PyAutoArray change is merged and released.
+Only after the PyAutoArray change (PyAutoArray#803, merged on 2026-12-28) is released.
 
 Target: autolens_workspace
 

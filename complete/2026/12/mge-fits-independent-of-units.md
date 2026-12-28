@@ -1,3 +1,24 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/803
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/932 (tests, a docstring)
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/993 (tests)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/410
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/601
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/803
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/932
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/993
+
+Merged on the human's command in chat, after they saw the size of the change.
+
+- **What changed:** the value added to the curvature matrix diagonal of linear light is 1e-11 of its largest entry, not a fixed 1e-3, so an MGE fit does not depend on the units of its data. The config key is `no_regularization_add_to_curvature_diag_fraction`. A fixed value can still be given in Python.
+- **Size of the change in log evidence:** 0 to 0.23 for good models with data around 1, 19 for a poor one, 25 to 137 for poor models if negative intensities are allowed. Data 10,000 times larger were wrong by 55,000 to 71,000. Six pinned scripts moved, five by 0.4 to 5 and one by 66.
+- **Do not** compare MGE evidences across this change, or resume an unfinished MGE fit with the new code.
+- **Also:** the JAX positive-only solve without a pixelization does not depend on the units either.
+- **Left:** `draft/docs/autolens_workspace/workspace_configs_have_an_mge_setting_which.md` and `draft/bug/autolens_profiling/the_hazard_scan_of_autolens_profiling_stops.md`.
+
+## Original prompt
+
 # MGE fits are wrong for data in counts
 
 Type: bug

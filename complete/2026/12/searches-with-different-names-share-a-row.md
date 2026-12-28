@@ -1,3 +1,18 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+
+Decided by the human on 2026-12-28: raise an error. Merged on their command in chat.
+
+- **What changed:** `FitNameMismatch` if the database row of a fit was made with another `name` or `path_prefix`. It is raised before anything is written, and says to use another `unique_tag`. A grid search checks all of its cells before the first is fitted.
+- **Still found:** other spellings of the same folder, and rows of releases until 2024, which have the unique tag in the path prefix.
+- **New refusal:** a grid search with a cell that has the model of another fit in the database, also with the same name.
+- **Left:** rows scraped from output folders do not record the path prefix: `draft/bug/autofit/fits_with_the_same_name_in_different.md`.
+- **Review:** the last commit, which fixes four findings of the review, was not reviewed again.
+
+## Original prompt
+
 # Two searches with different names share one result in a database
 
 Type: bug
