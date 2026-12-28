@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1905
+
+Merged on the human's command in chat.
+
+- **What changed:** the child analyses of a graph fit are read from its output folder in the order of the factors (`analysis_2` before `analysis_10`), not that of the file system, so datasets stay with their factors.
+- **Existing databases:** one built from such folders can have the wrong order. Delete the file and build it again.
+
+## Original prompt
+
 # Loading a graph fit's output folder can swap the datasets between factors
 
 Type: bug

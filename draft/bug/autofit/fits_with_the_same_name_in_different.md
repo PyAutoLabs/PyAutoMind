@@ -11,7 +11,7 @@ Status: formalised
 Consequence: judge
 Witness: scraping `lens_0/a` and `lens_1/a` with different data never gives a row with values of both.
 Review-minutes: 6
-Unattended: needs-decision
+Unattended: ready
 Lane: any
 
 # Fits with the same name in different folders are mixed if they are added to a database
@@ -23,7 +23,8 @@ A later fit with a `session` and a third prefix is then given this row, without 
 Reproduced on 2026-12-28 with data whose best log likelihoods are about 10 (`lens_0`), 510 (`lens_1`) and 910 (`lens_2`): after scraping the first two, fits of all three with a session return 494.
 
 - Record the path prefix of every scraped fit, so that `check_name` works for them.
-- Decide what the scraper does with the second folder: an error like the one for a custom identifier (`_check_custom_identity`), or a warning which names both folders and skips the second. An error stops people who add such folders now, whose databases are wrong.
+- **Decided by the human on 2026-12-28: raise an error** when a second folder would be put in the row of another fit, like the one for a custom identifier (`_check_custom_identity`). It names both folders and says to use a different `unique_tag` for each. It must leave the database as it was before the call.
+- Rows of databases which were scraped before have no path prefix. Do not refuse these for that alone.
 - Adding the same folder twice must stay possible where it is now.
 
 Witness: scraping `lens_0/a` and `lens_1/a` with different data never gives a row with values of both.

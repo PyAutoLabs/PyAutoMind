@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3043 records across 12 buckets.
+3047 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -121,6 +121,7 @@ markers; everything below GENERATED is rebuilt.
 
 ## 2026/12
 
+- [a-search-with-a-database-session](2026/12/a-search-with-a-database-session.md)
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [acs-star-selection-memory](2026/12/acs-star-selection-memory.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
@@ -293,6 +294,7 @@ markers; everything below GENERATED is rebuilt.
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
+- [graph-fit-folder-order](2026/12/graph-fit-folder-order.md)
 - [graph-fits-database-session](2026/12/graph-fits-database-session.md)
 - [grid2dcontour-hull-nameerror](2026/12/grid2dcontour-hull-nameerror.md) — `Grid2DContour.hull` no longer raises `NameError`.
 - [group-los-halos](2026/12/group-los-halos.md)
@@ -431,6 +433,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-breakdown-linear-gaussians](2026/12/mge-breakdown-linear-gaussians.md)
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
+- [mge-fits-independent-of-units](2026/12/mge-fits-independent-of-units.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
@@ -575,6 +578,7 @@ markers; everything below GENERATED is rebuilt.
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
 - [search-internal-of-its-own-fit](2026/12/search-internal-of-its-own-fit.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [searches-with-different-names-share-a-row](2026/12/searches-with-different-names-share-a-row.md)
 - [seed-joint-aggregator-offset-drawer](2026/12/seed-joint-aggregator-offset-drawer.md)
 - [sensitivity-labels-and-headers-name-the-wrong-parameters](2026/12/sensitivity-labels-and-headers-name-the-wrong-parameters.md)
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)

@@ -44,7 +44,7 @@ One simulated lens, 30 Gaussians regularized by `ConstantZeroth` (neighbour coef
 
 So the solution did not need it unless the zeroth coefficient is exactly zero. The intensities themselves were not compared.
 
-An MGE **without** a regularization does not use this value. It uses `no_regularization_add_to_curvature_diag_value`, which has its own prompt: `draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md`.
+An MGE **without** a regularization does not use this value. It uses a fraction of the curvature matrix's own scale since PyAutoArray#803: `complete/2026/12/mge-fits-independent-of-units.md`.
 
 Source: the research report in the first comment of PyAutoMind#670.
 

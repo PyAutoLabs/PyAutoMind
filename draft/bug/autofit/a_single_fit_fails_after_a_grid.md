@@ -21,7 +21,7 @@ Lane: any
 
 `GridSearch.fit` sets `self.paths.search = self` (`autofit/non_linear/grid/grid_search/__init__.py`, line 196) and does not set it back. The later single fit then has the identifier of the grid search and finds its completed output.
 
-Without a session this fails on `main` too. With a session it worked before the fix of `a_search_with_a_database_session_returns.md`, only because the database paths kept the row of the first fit.
+Without a session this fails on `main` too. With a session it worked before the fix of `complete/2026/12/a-search-with-a-database-session.md`, only because the database paths kept the row of the first fit.
 
 Source: review of the PyAutoFit database fixes, 2026-12-28 (follow-up of PyAutoMind#670).
 

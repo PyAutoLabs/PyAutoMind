@@ -18,9 +18,9 @@ Review-minutes: 6
 Unattended: ready
 Lane: any
 
-PyAutoLens#991 makes north-up twins refuse a noise map or PSF loaded with `orientation="native"` whose rows were never resolved. Two gaps remained, both without a message:
+PyAutoLens#991 makes north-up twins refuse a noise map or PSF loaded with `orientation="native"` whose rows were never resolved. Two gaps remained, both without a message. **The first is done, only the second is to do:**
 
-1. **`aa.Imaging`** accepts such a noise map or PSF with north-up data, so an ordinary fit can use an upside-down PSF. The human decided on 2026-12-28 that it **warns** and does not refuse. Done on the PyAutoArray branch `claude/epic-allen-jsb774`, not merged yet.
+1. **`aa.Imaging`** accepts such a noise map or PSF with north-up data, so an ordinary fit can use an upside-down PSF. The human decided on 2026-12-28 that it **warns** and does not refuse. Merged in PyAutoArray#803.
 2. **The mirror case for twins** (still to do): a setup of unresolved orientation accepts a north-up noise map.
 
 Use the test of PyAutoLens#991, which accepts arrays that are the same upside down.

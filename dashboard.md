@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 340 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 33 |
+| [Pending release](#pending-release) | 37 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -79,36 +79,12 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 19
-
-<details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/loading_a_graph_fit_s_output_folder.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 15
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md">MGE fits are wrong for data in counts</a> — autoarray · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/a_search_with_a_database_session_returns.md">A search with a database session returns the first fit's result…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
 ```
 
 </details>
@@ -125,14 +101,6 @@ Use the start-dev skill. draft/bug/autofit/fits_with_the_same_name_in_different.
 
 ```
 Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/two_searches_with_different_names_share_one.md">Two searches with different names share one result in a database</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/two_searches_with_different_names_share_one.md
 ```
 
 </details>
@@ -177,7 +145,39 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
+<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_effectiveness_epic.md">Homeostasis — dedicated dashboard, shift digest, maintenance metrics and effectiveness</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md">Investigate Euclid Einstein-radius latent uncertainty collapse</a> — autofit · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
+```
+
+</details>
+
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2079,7 +2079,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 252 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 248 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2527,36 +2527,289 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>bug</b> — 49</summary>
+<summary><b>research</b> — 34</summary>
 
-<details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
+<details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/bug/autofit/loading_a_graph_fit_s_output_folder.md
+Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md
 ```
 
 </details>
+
+<details><summary>📋 <a href="draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md">euclid_dr1: run the positions gate over DR1 and submit the remodel set</a> — euclid · large · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md">Unexplained autodiff-vs-FD gaps in the phase-6 gradient records: CPU-sparse Delaunay, imaging MGE…</a> — autolens_profiling · medium · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens/cdm_dark_matter_sightlines_research.md">CDM dark matter sightlines (research)</a> — autolens · large · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/research/autolens/cdm_dark_matter_sightlines_research.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/matrix_free_interferometer_phase5.md">Matrix-free interferometer inversion, phase 5b: profiling note (Pulse); 5c workspace example dropped…</a> — autolens_profiling · large · supervised · medium</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/matrix_free_interferometer_phase5.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats marching squares for complex…</a> — autolens_profiling · too-large · human-required · medium</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run visualization in autolens_profiling and PyAutoPulse</a> — autolens_profiling · too-large · human-required · medium</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> — autolens_profiling · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> — autoreduce · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautohands/git_docs.md">Use readthedocs or migrate to GitHub docs</a> — pyautohands · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautohands/git_docs.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification further…</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md">DelaunayNN: remove the likelihood steps caused by the split regularization's areas</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/nnls_block_start_wider_tests.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/rectangular_kernel_bandwidth_defaults.md">Kernel-CDF bandwidth defaults — config-dependent quality, investigate adaptivity</a> — autoarray · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_defaults.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit interferometer searches</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> — autolens_profiling · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/libraries/intel_macos_support_policy.md">Is Intel macOS a supported platform, and what is the numpy-only contract?</a> — libraries · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/research/libraries/intel_macos_support_policy.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md">Inventory every workspace run exception and propose which can be retired</a> — pyautohands · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautoinsight/slim_inference_repo_outputs_optional_zip_content.md">Slim inference-repo outputs: optional zip contents, visualize config, samples weights</a> — pyautoinsight · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautoinsight/slim_inference_repo_outputs_optional_zip_content.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautomemory/checkerboard_psf_mismatch_residual_diagnostic.md">Checkerboard PSF-mismatch residual diagnostic — research + document + ingest papers</a> — pyautomemory · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/research/pyautomemory/checkerboard_psf_mismatch_residual_diagnostic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens/roche_against_pyhalo_tidal_track_subhalo_strippi.md">Roche against pyHalo tidal-track subhalo stripping: explain the factor of 70</a> — autolens · large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens/roche_against_pyhalo_tidal_track_subhalo_strippi.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md">DelaunayNN: is a NaN likelihood the right response to failed natural-neighbour rows?</a> — autoarray · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_inference/prepared_problems_without_pickles_export_as_fits.md">Prepared problems without pickles: export as .fits + metadata</a> — autolens_inference · too-large · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_inference/prepared_problems_without_pickles_export_as_fits.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_assistant/free_agent_harness_evaluation.md">Record harness-smoke runs for free Codex, a named OpenCode configuration and Gemini…</a> — autolens_assistant · low-medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_assistant/free_agent_harness_evaluation.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> — autolens · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — autolens_profiling · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/warm_vag_deserialize_cost.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the beam…</a> — autoarray · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/primary_beam_matern_coefficient_check.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> — autofit · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/research/autofit/nuts_prior_wall_divergence.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/graphical_ep/transformed_message_declares_support.md">Should <code>TransformedMessage</code> carry its own support, rather than the prior?</a> — graphical_ep · medium · human-required · low</summary>
+
+```
+Use the start-dev skill. draft/research/graphical_ep/transformed_message_declares_support.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautoreduce/legacy_flux_scale_parity.md">Chase the ~6% flux scale between PyAutoReduce and legacy SLACS reductions</a> — pyautoreduce · medium · safe · low</summary>
+
+```
+Use the start-dev skill. draft/research/pyautoreduce/legacy_flux_scale_parity.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md">PyAutoArray Delaunay interpolator's <code>pure_callback</code> vs vmap — minor efficiency follow-up</a> — autoarray · too-large · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_inference/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — autolens_inference</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_inference/nautilus_ring_latent_placement.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — autolens_workspace_developer</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> — pyautobrain</summary>
+
+```
+Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan_report.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>bug</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md">MGE fits are wrong for data in counts</a> — autoarray · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/a_search_with_a_database_session_returns.md">A search with a database session returns the first fit's result…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
 ```
 
 </details>
@@ -2573,14 +2826,6 @@ Use the start-dev skill. draft/bug/autofit/fits_with_the_same_name_in_different.
 
 ```
 Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/two_searches_with_different_names_share_one.md">Two searches with different names share one result in a database</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/two_searches_with_different_names_share_one.md
 ```
 
 </details>
@@ -2917,283 +3162,6 @@ Use the start-dev skill. draft/bug/autofit/blas_thread_oversubscription_multipro
 
 ```
 Use the start-dev skill. draft/bug/autolens/point_source_plot_script_residual_shape_mismatch.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><b>research</b> — 34</summary>
-
-<details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md">euclid_dr1: run the positions gate over DR1 and submit the remodel set</a> — euclid · large · human-required · high</summary>
-
-```
-Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md">Unexplained autodiff-vs-FD gaps in the phase-6 gradient records: CPU-sparse Delaunay, imaging MGE…</a> — autolens_profiling · medium · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/unexplained_gradient_gaps_cpu_sparse_delaunay_and_mge.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens/cdm_dark_matter_sightlines_research.md">CDM dark matter sightlines (research)</a> — autolens · large · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autolens/cdm_dark_matter_sightlines_research.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/matrix_free_interferometer_phase5.md">Matrix-free interferometer inversion, phase 5b: profiling note (Pulse); 5c workspace example dropped…</a> — autolens_profiling · large · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/matrix_free_interferometer_phase5.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md">Critical-curve oracle: find the regime where zero-contour beats marching squares for complex…</a> — autolens_profiling · too-large · human-required · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/critical_curve_oracle_find_the_regime_where.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md">Visualization run-time campaign: measure and optimize modeling-run visualization in autolens_profiling and PyAutoPulse</a> — autolens_profiling · too-large · human-required · medium</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> — autolens_profiling · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> — autoreduce · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautohands/git_docs.md">Use readthedocs or migrate to GitHub docs</a> — pyautohands · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/pyautohands/git_docs.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification further…</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md">DelaunayNN: remove the likelihood steps caused by the split regularization's areas</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> — autoarray · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/nnls_block_start_wider_tests.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/rectangular_kernel_bandwidth_defaults.md">Kernel-CDF bandwidth defaults — config-dependent quality, investigate adaptivity</a> — autoarray · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_defaults.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit interferometer searches</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> — autolens_profiling · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/libraries/intel_macos_support_policy.md">Is Intel macOS a supported platform, and what is the numpy-only contract?</a> — libraries · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/research/libraries/intel_macos_support_policy.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md">Inventory every workspace run exception and propose which can be retired</a> — pyautohands · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/pyautohands/inventory_every_workspace_run_exception_and_prop.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautoinsight/slim_inference_repo_outputs_optional_zip_content.md">Slim inference-repo outputs: optional zip contents, visualize config, samples weights</a> — pyautoinsight · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/research/pyautoinsight/slim_inference_repo_outputs_optional_zip_content.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautomemory/checkerboard_psf_mismatch_residual_diagnostic.md">Checkerboard PSF-mismatch residual diagnostic — research + document + ingest papers</a> — pyautomemory · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/research/pyautomemory/checkerboard_psf_mismatch_residual_diagnostic.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens/roche_against_pyhalo_tidal_track_subhalo_strippi.md">Roche against pyHalo tidal-track subhalo stripping: explain the factor of 70</a> — autolens · large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autolens/roche_against_pyhalo_tidal_track_subhalo_strippi.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md">DelaunayNN: is a NaN likelihood the right response to failed natural-neighbour rows?</a> — autoarray · too-large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/delaunaynn_is_a_nan_likelihood_the_right.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_inference/prepared_problems_without_pickles_export_as_fits.md">Prepared problems without pickles: export as .fits + metadata</a> — autolens_inference · too-large · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_inference/prepared_problems_without_pickles_export_as_fits.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_assistant/free_agent_harness_evaluation.md">Record harness-smoke runs for free Codex, a named OpenCode configuration and Gemini…</a> — autolens_assistant · low-medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_assistant/free_agent_harness_evaluation.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md">Cluster figures miss small member-galaxy critical curves</a> — autolens · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autolens/cluster_figure_critical_curves_miss_member_curves.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — autolens_profiling · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_profiling/warm_vag_deserialize_cost.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/primary_beam_matern_coefficient_check.md">Primary beam: does the preferred Matérn coefficient shift when the beam…</a> — autoarray · medium · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/primary_beam_matern_coefficient_check.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> — autofit · medium · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autofit/nuts_prior_wall_divergence.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/graphical_ep/transformed_message_declares_support.md">Should <code>TransformedMessage</code> carry its own support, rather than the prior?</a> — graphical_ep · medium · human-required · low</summary>
-
-```
-Use the start-dev skill. draft/research/graphical_ep/transformed_message_declares_support.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautoreduce/legacy_flux_scale_parity.md">Chase the ~6% flux scale between PyAutoReduce and legacy SLACS reductions</a> — pyautoreduce · medium · safe · low</summary>
-
-```
-Use the start-dev skill. draft/research/pyautoreduce/legacy_flux_scale_parity.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md">PyAutoArray Delaunay interpolator's <code>pure_callback</code> vs vmap — minor efficiency follow-up</a> — autoarray · too-large · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/research/autoarray/delaunay_interpolator_pure_callback_vmap_memory.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_inference/nautilus_ring_latent_placement.md">Does CPU placement of posterior derived quantities shorten a GPU Nautilus fit?</a> — autolens_inference</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_inference/nautilus_ring_latent_placement.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md">PyAutoLens II case studies</a> — autolens_workspace_developer</summary>
-
-```
-Use the start-dev skill. draft/research/autolens_workspace_developer/pyautolens_ii_case_studies.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> — pyautobrain</summary>
-
-```
-Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan_report.md
 ```
 
 </details>
@@ -3864,7 +3832,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-67 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+63 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3887,16 +3855,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/arrays_of_unresolved_orientation_are_accepted_wi.md` — unknown theme keyword(s): orientation, twins
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md` — unknown theme keyword(s): jax, inversion
 - `draft/bug/autoarray/evidence_terms_are_slightly_off_for_a.md` — unknown theme keyword(s): regularization
-- `draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md` — unknown theme keyword(s): inversion
 - `draft/bug/autoarray/numpy_and_jax_evidences_differ_if_two.md` — unknown theme keyword(s): jax
 - `draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md` — unknown theme keyword(s): regularization, evidence
-- `draft/bug/autofit/a_search_with_a_database_session_returns.md` — unknown theme keyword(s): database
 - `draft/bug/autofit/a_single_fit_fails_after_a_grid.md` — unknown theme keyword(s): database, grid-search
 - `draft/bug/autofit/database_fits_fail_when_a_name_a.md` — unknown theme keyword(s): database, graphical
-- `draft/bug/autofit/loading_a_graph_fit_s_output_folder.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
-- `draft/bug/autofit/two_searches_with_different_names_share_one.md` — unknown theme keyword(s): database
 - `draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md` — unknown theme keyword(s): aggregator, graphical
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md` — unknown theme keyword(s): mass-profiles
@@ -3955,10 +3919,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#800](https://github.com/PyAutoLabs/PyAutoArray/pull/800) — `complete/2026/12/jax-sparse-imaging-several-mappers.md`, `complete/2026/12/overlay-mesh-mask-origin.md`, `complete/2026/12/split-delaunay-mesh-evidence.md`
 - [PyAutoArray#776](https://github.com/PyAutoLabs/PyAutoArray/pull/776) — `complete/2026/12/matern-evidence-without-jitter.md`
 - [PyAutoArray#772](https://github.com/PyAutoLabs/PyAutoArray/pull/772) — `complete/2026/12/matern-relative-jitter.md`
+- [PyAutoArray#803](https://github.com/PyAutoLabs/PyAutoArray/pull/803) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoArray#802](https://github.com/PyAutoLabs/PyAutoArray/pull/802) — `complete/2026/12/smooth-ray-counts-default.md`
 
 **PyAutoFit**
 
+- [PyAutoFit#1905](https://github.com/PyAutoLabs/PyAutoFit/pull/1905) — `complete/2026/12/a-search-with-a-database-session.md`, `complete/2026/12/graph-fit-folder-order.md`, `complete/2026/12/searches-with-different-names-share-a-row.md`
 - [PyAutoFit#1903](https://github.com/PyAutoLabs/PyAutoFit/pull/1903) — `complete/2026/12/blackjax-nuts-assertions.md`, `complete/2026/12/graph-fits-database-session.md`, `complete/2026/12/search-internal-of-its-own-fit.md`
 - [PyAutoFit#1897](https://github.com/PyAutoLabs/PyAutoFit/pull/1897) — `complete/2026/12/browser-native-howtolens-trial.md`
 - [PyAutoFit#1902](https://github.com/PyAutoLabs/PyAutoFit/pull/1902) — `complete/2026/12/cache-readers-read-the-zip.md`, `complete/2026/12/nss-inner-steps-docs.md`, `complete/2026/12/results-library-stage-status-root.md`, `complete/2026/12/unreadable-resume-file-moved-aside.md`, `complete/2026/12/zeus-dynesty-dead-pool-worker.md`
@@ -3973,6 +3939,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#929](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/929) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoGalaxy#928](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
+- [PyAutoGalaxy#932](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/932) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
 
@@ -3982,6 +3949,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#989](https://github.com/PyAutoLabs/PyAutoLens/pull/989) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoLens#991](https://github.com/PyAutoLabs/PyAutoLens/pull/991) — `complete/2026/12/imaging-fit-without-psf.md`, `complete/2026/12/magnifications-match-image-positions.md`, `complete/2026/12/north-up-twins-unresolved-companions.md`, `complete/2026/12/potential-correction-pseudo-determinant.md`, `complete/2026/12/visualization-warmup-all-analyses.md`
 - [PyAutoLens#985](https://github.com/PyAutoLabs/PyAutoLens/pull/985) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
+- [PyAutoLens#993](https://github.com/PyAutoLabs/PyAutoLens/pull/993) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`, `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`, `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`, `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
 

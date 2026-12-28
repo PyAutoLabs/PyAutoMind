@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-28T12:20:42Z",
+  "updated": "2026-12-28T12:50:26Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -124,8 +124,8 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#797 \u2014 north-arrow-colour-option",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
+      "text": "pending release: PyAutoArray PyAutoArray#803 \u2014 mge-fits-independent-of-units",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/803",
       "prompt": null
     }
   ]
