@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 41 |
+| [Pending release](#pending-release) | 42 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -3944,6 +3944,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#928](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoGalaxy#932](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/932) — `complete/2026/12/mge-fits-independent-of-units.md`
+- [PyAutoGalaxy#933](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/933) — `complete/2026/12/mge-image-and-weak-shear-jax-speedups.md`
 - [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
 
