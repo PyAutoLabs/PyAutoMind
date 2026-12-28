@@ -120,6 +120,8 @@ The existing optimiser runs were made before the fade of #805, which changed the
 - *Trajectories.* Mean acceptance of 32 draws at the middle step (0.2). An effect counts if it is at least 0.05 and its 95 % bootstrap interval over the draws excludes 0.
 - *Prediction.* The formula matters more than the size, because `voronoi` keeps jumps of up to 2.8 at the outer edge, whatever the size.
 
+**Changed after 3 of 32 trajectory draws of `voronoi`, before any other.** The step of the trajectories came from the curvature at the best model of each arm, by finite differences. The best model of `voronoi` is next to a model where a pixel reaches the outer edge, where its gradient is very steep, and the curvature came out with an eigenvalue of -24,562. The draws started up to 923 below the best. That tests the curvature and not the likelihood, so all new arms use one curvature, that of the stored `distance` arm, around their own best model. The three draws are thrown away. The stored arm of the default used its own curvature, which was sound.
+
 ## Phases 2 and 3: rules, written before their scans
 
 **Scan.** 301 points along each of six lines, three through the best model of the default and three through that of `distance` + `edge`. A step which the cubic through its neighbours does not have, above 3e-5, is halved down to 1e-10 of the unit cube. What is left is the jump. A kink leaves nothing.
