@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3023 records across 12 buckets.
+3024 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -615,6 +615,7 @@ markers; everything below GENERATED is rebuilt.
 - [weak-and-point-analyses-ignore-dataset-model](2026/12/weak-and-point-analyses-ignore-dataset-model.md) — `AnalysisWeak` and `AnalysisPoint` raise when the model has a `dataset_model`, which they ignored. A fit that …
 - [witt-wynne-b-norm-sky-pa](2026/12/witt-wynne-b-norm-sky-pa.md)
 - [workspace-prior-constant-redshift](2026/12/workspace-prior-constant-redshift.md)
+- [workspace-sweep-red-48998392754](2026/12/workspace-sweep-red-48998392754.md)
 - [workspace-sweep-red-50264623743](2026/12/workspace-sweep-red-50264623743.md)
 - [workspace-sweep-red-50308230156](2026/12/workspace-sweep-red-50308230156.md)
 - [workspace-sweep-red-50778088927](2026/12/workspace-sweep-red-50778088927.md) — The red workspace sweep (PyAutoHeart run 50778088927) had two causes. (1) PyAutoArray#756 (correct: adaptive r…

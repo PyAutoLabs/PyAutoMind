@@ -37,4 +37,15 @@ The magnitude check fires when a model instance is built eagerly (NumPy, checks 
 - HowToLens's `.github/scripts/stored_results.py` works around it by thinning only valid rows and always keeping the best valid one. That workaround can go once this is fixed, and the tutorial's warning disappears.
 - Related family: gradient-sweep item "ell_comps=0 point" (re-filed to PyAutoGalaxy), a different edge of the same constraint.
 
+## Checked and decided (28 December 2026)
+
+Confirmed by the cloud Growth shift of 27 December (PyAutoMind#670). Of 2,000 prior draws, 421 had a magnitude of 1 or more. NumPy fits reject all of them and JAX fits none.
+
+**The human said yes to rejecting them in JAX fits too** (question 1 of PyAutoMind#670):
+
+- PyAutoFit applies a validity test which a model class can declare. `EllProfile` declares `ell_comps[0]**2 + ell_comps[1]**2 < 1`.
+- The points rejected must be the same as on NumPy, one by one.
+- This changes JAX fits whose priors reach a magnitude of 1 or more: say so on the PR.
+- Not asked yet: whether gradient searches should reject such points as well, or stay inside the limit another way, because a rejection has no gradient.
+
 <!-- formalised by the Intake (Conception) Agent on 2026-11-11 from file:/tmp/claude-1000/-home-jammy-Code-PyAutoLabs/5ee98b5f-b187-4b0a-83a9-3ad898ce13b8/scratchpad/ell_bug.md -->
