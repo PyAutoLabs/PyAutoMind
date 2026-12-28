@@ -28,4 +28,6 @@ Nothing is written when this happens. All three were reproduced on `main` at `f8
 - Use the row which is there, as for ordinary fits.
 - Two different grid searches need different identifiers, or a clear error.
 
+The same is true of a sensitivity mapping, whose folder is marked as that of a grid search. Two mappings without a `unique_tag` also have the same rows for their cells (`_row_id_of`), so the row of the mapping must not be used for another one without the check of `Scraper._check_sub_fit`. Since PyAutoFit#1907 an unfinished output of a finished fit is skipped, so only a finished graph fit still fails.
+
 Source: review of the scraper error for shared rows, 2026-12-28.
