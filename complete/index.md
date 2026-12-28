@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3042 records across 12 buckets.
+3043 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -604,6 +604,7 @@ markers; everything below GENERATED is rebuilt.
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [small-datasets-source-plot](2026/12/small-datasets-source-plot.md) — The interpolated source plot no longer fails to reshape under PYAUTO_SMALL_DATASETS. The witness workspace scr…
 - [smoke-env-output-locks](2026/12/smoke-env-output-locks.md) — Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe c…
+- [smooth-ray-counts-default](2026/12/smooth-ray-counts-default.md)
 - [sneaky-pool-hangs-when-a-worker-dies](2026/12/sneaky-pool-hangs-when-a-worker-dies.md)
 - [source-clumps-robust-scale](2026/12/source-clumps-robust-scale.md)
 - [source-image-simulator-zero-pad-noop](2026/12/source-image-simulator-zero-pad-noop.md)
