@@ -17,6 +17,7 @@ Review-minutes: 25
 Unattended: needs-slicing
 Lane: any
 Filed: 2026-12-28
+Issued: 2026-12-28
 
 The human, 2026-12-28, in chat: "give me a follow up prompt to more extensively investigate how to make Delaunay smooth".
 
@@ -95,3 +96,26 @@ Phases 1 to 3 fit in a cloud session: one run with gradients takes about 3.5 GB,
 - New behaviour is an option which is off by default, and must not change the identifier of fits which do not use it. #805 shows how.
 - Changing a default is the human's decision, after a real lens.
 - Draft PRs only. If Heart is RED, ask before any library change.
+
+---
+
+# Record
+
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/806
+
+**Checks before the start, 2026-12-28.** #805 is merged. `dcheck.py` gives 1901.157, 1905.262 and 1935.118 on today's `main`, against 1901.167, 1905.241 and 1935.115 stored.
+
+## Phase 1: rules, written before its runs
+
+Median size of the crosses, over 3 best models and the 12 starts, as a fraction of the default's: `voronoi` 1.03, `distance` 0.70, each within 0.02 (standard deviation). So two of the four arms exist, and two are new:
+
+| | Default size | Smaller size |
+|---|---|---|
+| `voronoi` + `edge` | exists (`areas_factor` 0.5) | **new**, `areas_factor` 0.338 |
+| `distance` + `edge` | **new**, `areas_factor` 0.714 | exists (`areas_factor` 0.5) |
+
+The existing optimiser runs were made before the fade of #805, which changed their best scores by 0.02 or less. Trajectories of `voronoi` at the default size were never run and are new too.
+
+- *Optimiser.* Count the starts of 12 which end within 1 of the best of their own arm. The size matters if the two small arms together beat the two default-size arms by at least 7 of 24. The formula matters if the two `distance` arms together beat the two `voronoi` arms by at least 7 of 24. Less than 7 is unclear.
+- *Trajectories.* Mean acceptance of 32 draws at the middle step (0.2). An effect counts if it is at least 0.05 and its 95 % bootstrap interval over the draws excludes 0.
+- *Prediction.* The formula matters more than the size, because `voronoi` keeps jumps of up to 2.8 at the outer edge, whatever the size.
