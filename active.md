@@ -174,7 +174,7 @@
 - status: PR open, awaiting /prm
 - prompt: active/constant_cost_per_update_for_an_ep.md
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1910
-- note: task 3 of 4, both slices. Results change by rounding with more than 100 factors per variable (accepted on PyAutoMind#671, question 3); Laplace fits amplify that, up to 1.5e-7 sigma. CI: test_sigusr1_then_sigterm_in_a_fitting_process failed on two legs, which is draft/bug/autofit/a_fit_sometimes_ignores_sigterm_after_sigusr1.md; the human decides on a re-run
+- note: task 3 of 4, both slices. Results change by rounding with more than 100 factors per variable (accepted on PyAutoMind#671, question 3); Laplace fits amplify that, up to 1.5e-7 sigma (accepted by the human on 2026-12-28). CI: test_sigusr1_then_sigterm_in_a_fitting_process failed on two legs, which is draft/bug/autofit/a_fit_sometimes_ignores_sigterm_after_sigusr1.md; re-run on 2026-12-28 as the human allowed
 - tier: judge — merge mode: human /prm
 - repos:
   - PyAutoFit: claude/funny-heisenberg-79rkza-constant-cost
@@ -187,7 +187,7 @@
 - status: PR open, awaiting /prm
 - prompt: active/reuse_the_compiled_likelihood_for_every_kind.md
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1913
-- note: task 4 of 4. Latent variables are compiled once by default. Emcee and Zeus reuse the likelihood only with PYAUTO_JAX_EP_REUSE_LOG_POSTERIOR=1, as the last digit of some log posteriors changes: the human decides on the default
+- note: task 4 of 4. Latent variables, and the likelihood of Emcee and Zeus fits, are compiled once by default (the human accepted on 2026-12-28 that the last digit of some log posteriors changes). PYAUTO_JAX_EP_REUSE_LOG_POSTERIOR=0 turns the second off
 - tier: judge — merge mode: human /prm
 - repos:
   - PyAutoFit: claude/funny-heisenberg-79rkza-compile-once

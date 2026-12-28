@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 17 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 332 |
+| [Backlog](#backlog) | 333 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 42 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2112,7 +2112,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 243 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
+Lanes: any 244 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2821,7 +2821,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 45</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2939,6 +2939,14 @@ Use the start-dev skill. draft/bug/autofit/database_fits_fail_when_a_name_a.md
 
 ```
 Use the start-dev skill. draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/the_laplace_evidence_of_an_ep_factor.md">The Laplace evidence of an EP factor ignores correlations</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/the_laplace_evidence_of_an_ep_factor.md
 ```
 
 </details>
