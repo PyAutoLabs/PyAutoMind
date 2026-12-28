@@ -142,6 +142,9 @@
 - session: Claude Code on the web, https://claude.ai/code/session_016nhQ8QuwkJubUJ11ekq2Wb
 - location: cloud session (no worktree on the laptop)
 - status: library-dev
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/802
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/802
+- next: the Delaunay result and the list of workspace scripts to re-pin go on the PR; then the human decides on the merge
 - prompt: active/smooth_ray_counts_default.md
 - tier: supervised (interactive); the human merges
 - heart-red-override: live human, 2026-12-28, this session: asked to start this PR "as a draft with no merge, even if Heart is still RED", answered "Yes do the merge and then do the pr which makes it default." RED: release validation FAILED (stage integrate); PyAutoHeart/Release Integrate: failure; PyAutoHeart/workflows/Release Integrate: failure; PyAutoHeart/workflows/Workspace Smoke: failure; Release readiness: release validation FAILED (stage integrate); autolens_test: red; Workspace validation: NOT ready — 1657p / 3f / 99s @ cloud#52091287913; test_run: red; autolens: red; Release validation: NOT release_ready — v2026.12.28.1.dev95401 profile=release (2026-12-28T02:01:29+00:00); validation_report/stages/integrate: fail; PyAutoBrain: red; autolens_inference: red; Worktree drift: 3 orphan / 0 missing / 2 dirty

@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 329 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 27 |
+| [Pending release](#pending-release) | 28 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -2004,7 +2004,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/801">issue #801</a> — issued 2026-12-28 — library-dev</summary>
+<details><summary>📋 <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/801">issue #801</a> — issued 2026-12-28 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/802">PyAutoArray#802</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/smooth_ray_counts_default.md
@@ -3856,6 +3856,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#802](https://github.com/PyAutoLabs/PyAutoArray/pull/802) — `active/smooth_ray_counts_default.md`
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
 - [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `complete/2026/12/adapt-smooth-ray-counts.md`
 - [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
