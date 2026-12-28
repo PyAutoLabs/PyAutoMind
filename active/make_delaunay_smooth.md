@@ -145,3 +145,29 @@ The existing optimiser runs were made before the fade of #805, which changed the
 
 - Rules: those of phase 4. At least 5 of 12 starts within 1 of the best of their own arm; acceptance higher than the default's by 0.05 at any step, 95 % interval excluding 0. RTU did 11 of 12 and 0.77 / 0.97 / 0.997 in the same tests.
 - Prediction: 8 to 10 starts for each, as `distance` + `edge` had 8 with jumps of 0.02 only, and the starts it lost ended far from the best, which jumps of that size do not explain. Acceptance at the middle step between 0.74 and 0.97. The penalty on the gradient a little lower than `voronoi`, for its kinks.
+
+## Results so far, 2026-12-28
+
+**Phase 1, optimiser.** Starts of 12 within 1 of the best of their own arm:
+
+| | Default size | Smaller size | Together |
+|---|---:|---:|---:|
+| `voronoi` + `edge` | 5 | 3 | 8 of 24 |
+| `distance` + `edge` | 5 | 8 | 13 of 24 |
+| Together | 10 of 24 | 11 of 24 | |
+
+By the rule (a difference of at least 7) neither the size (1) nor the formula (5) has a clear effect. Best log posterior: `voronoi` 1905.2 and 1921.2, `distance` 1933.3 and 1935.1, in the order of the columns.
+
+**Phase 2, scan.** Largest jump on the lines done, where 2e-5 is the smallest the scan can rule out:
+
+| | Lens 1 | Lens 2 |
+|---|---:|---:|
+| Default | 2.8 (3 lines) | not run |
+| Ring + `voronoi` + `edge` | below 2e-5 (6 lines) | below 2e-5 (6 lines) |
+| Ring + penalty on the gradient | below 2e-5 (6 lines) | below 2e-5 (6 lines) |
+| Ring + `distance` + `edge` | below 2e-5 (6 lines) | below 2e-5 (3 lines so far) |
+| Ring + Matern | below 2e-5 (3 lines so far) | not run |
+
+The ring works, so Voronoi cells cut off at the outer edge are not needed.
+
+**Phase 3, triangles held fixed.** Not worth a search test. The posterior is about 0.003 to 0.006 of the prior range wide. After a move of 0.003 a held triangle has folded over in 6 of 8 directions, after 0.001 in at most 1 of 8.
