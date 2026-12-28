@@ -1,3 +1,16 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+
+Cloud Growth shift on EP of 2026-12-28. Merged on the human's command in chat ("Yes prm and wrap this all up"), as 36a850779.
+
+- **What changed:** the JAX likelihood of an EP factor is compiled once for searches that sample the likelihood (nested samplers), not once per sweep. A Nautilus run with three factors that are slow to compile took 81 s instead of 169 s. `PYAUTO_JAX_EP_COMPILE_CACHE=0` turns it off.
+- **Left:** MCMC searches and minimizers, in `draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md`.
+- **Limit:** a compiled likelihood is not renewed if a module global or class attribute that it reads changes.
+
+## Original prompt
+
 # EP: cache the compiled JAX likelihood on the Analysis across factor steps
 
 Type: refactor

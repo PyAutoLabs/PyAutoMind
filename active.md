@@ -40,18 +40,6 @@
     Review and sliced plan in Science/scratch/maintenance_scope_review_2026-11-29/PLAN.md (copied into the issue). No repo claims: the review edits no repository.
 - tier: judge — merge mode: human /prm (effective level supervised)
 
-## ep-scaling-community-48
-- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
-- issued: 2026-12-03
-- user-facing: true
-- community: https://github.com/PyAutoLabs/.github/discussions/48
-- status: filed (umbrella; each PR is its own /start_dev at pick-up)
-- prompt: active/ep_scaling_community_48.md
-- repos:
-  - PyAutoFit (no branch — umbrella; each PR claims at its own /start_dev)
-- split: maintainers do all of it, crediting the reporter. PR 1a (name dedupe) was to be @mwiet's; none was open on 2026-12-28 and the human asked us to do it
-- next: PyAutoFit#1904 (open, waits for the human's review) does PRs 1a, 1b and 2-6 in one, from the cloud Growth shift PyAutoMind#671. Left after its merge: PR 7 (batched factor_step), filed as `draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md`, and telling @mwiet that 1a is done and asking for a test at scale
-
 ## adopt-setup-flag-when-revived
 - issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1
 - issued: 2026-12-06

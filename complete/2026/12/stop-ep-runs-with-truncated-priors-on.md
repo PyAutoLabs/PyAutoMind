@@ -1,3 +1,16 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+
+Cloud Growth shift on EP of 2026-12-28. Merged on the human's command in chat ("Yes prm and wrap this all up"), as 36a850779.
+
+- **What changed:** `TruncatedNormalMessage.kl` is the exact divergence, also far outside the limits, where it was wrong and then NaN. The separate `exact_kl` is gone.
+- **Effect:** three runs that start far outside the limits stop after 6 updates instead of using all 90, with the same posterior. Ordinary runs stop at the same step.
+- **Not reviewed** by a separate agent. The full `test_autofit` passes.
+
+## Original prompt
+
 # Stop EP runs with truncated priors on the exact KL divergence
 
 Type: feature

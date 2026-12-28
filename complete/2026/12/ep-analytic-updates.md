@@ -1,3 +1,17 @@
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1338
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+
+Cloud Growth shift on EP of 2026-12-28. Merged on the human's command in chat ("Yes prm and wrap this all up"), as 36a850779.
+
+- **Work package 1** (exact updates of prior factors) was on `main` before.
+- **Work packages 2 to 4:** `LinearGaussianFactor`, `PoissonCountFactor`, `BinomialFactor` and `TruncatedNormalFactor`, with exact updates, and the exact KL of truncated messages.
+- **Left:** the IC50-shaped script and exact factors in a `FactorGraphModel`, in `draft/feature/autofit/use_the_exact_ep_factors_in_a.md`.
+
+## Original prompt
+
 # EP analytic updates — implement the four planned work packages
 
 Type: feature

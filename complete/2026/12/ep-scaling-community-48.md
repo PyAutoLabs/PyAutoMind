@@ -1,3 +1,21 @@
+- issue: https://github.com/PyAutoLabs/PyAutoFit/issues/1823
+- community: https://github.com/PyAutoLabs/.github/discussions/48
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+
+Cloud Growth shift on EP of 2026-12-28. Merged on the human's command in chat ("Yes prm and wrap this all up"), as 36a850779.
+
+- **Shipped:** PRs 1a, 1b and 2 to 6 of the plan below, in one PR: name dedupe, cached factor hash, cavity index by factor equality, history and diagnostics at a constant cost per update, `ScheduledUpdater`, `residual_tol`, and the Laplace options (32-bit warning, `n_gauss_hermite`, `invalid_projection`, `LinearGaussianFactor`).
+- **Numbers:** an update of a leaf factor takes 1.9 ms instead of 1081 ms with 200 leaves, and 1.3 ms with 12,800. A factor of 32,000 variables is built in 0.02 s instead of 3.8 s.
+- **PR 1a** was to be mwiet's. None was open, so the human asked us to do it. The commit credits them.
+- **Left, each its own prompt:** PR 7, the batched `factor_step` (`draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md`), and the factor on the shared variable, which still costs 449 ms per update with 12,800 leaves (`draft/feature/autofit/constant_cost_per_update_for_an_ep.md`).
+- **Not tested at the size of the reporter's graph** (289,488 leaves). mwiet offered on 2026-12-04 to test on it. The reply that asks for this was drafted for the human to post in the discussion.
+- **Review:** separate agents found no must-fix fault left. The last five commits were not reviewed: a limit on one grid, two test corrections, the name dedupe and the KL of truncated messages.
+
+## Original prompt
+
 # Scale EP to 10^5+ factors: equality-keyed cavity index, cached factor hash, sweep-level convergence, damping schedule, Laplace-site fixes
 
 Type: feature
