@@ -72,4 +72,14 @@ One lens and one noise draw, so a result is for this case only.
 - One start (of 12) still failed with the option on, stuck far from the lens.
 - Not tested: a full NUTS run, PyAutoFit's own gradient searches (this used SciPy's L-BFGS and Optax's Adam on the PyAutoLens likelihood), real data, lens light, or other meshes.
 
-Nautilus with the option on, seeds 1 and 2: log evidence 1905.39 and 1905.25. The two fits with it off were still running.
+**Whole fits: the evidence rises by about 3.3 and the lens moves by at most 0.4 sigma.** Nautilus on the same simulated lens, two seeds each. Seeds of the same option differ by about 0.2 in log evidence.
+
+| | Off, seed 1 | Off, seed 2 | On, seed 1 | On, seed 2 |
+|---|---:|---:|---:|---:|
+| Log evidence | 1902.11 | 1901.89 | 1905.39 | 1905.25 |
+| Best log likelihood | 1935.12 | 1935.01 | 1938.10 | 1938.05 |
+| Likelihood calls | 11,150 | 11,300 | 10,550 | 10,850 |
+| Einstein radius (true 1.2, error 0.0018) | 1.2008 | 1.2009 | 1.2015 | 1.2015 |
+| Inner coefficient, log10 (error 0.07 off, 0.05 on) | -0.564 | -0.559 | -0.481 | -0.484 |
+
+One lens, so neither the size nor the sign of the evidence change is general.
