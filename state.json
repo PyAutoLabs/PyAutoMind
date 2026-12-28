@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-28T17:28:09Z",
+  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
+  "updated": "2026-12-28T17:29:00Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -88,6 +88,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#805 \u2014 delaunaynn-smooth-options",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/805",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#794 \u2014 evidence-determinants-reuse-solver-factor",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/794",
       "prompt": null
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#776 \u2014 matern-evidence-without-jitter",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/776",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#772 \u2014 matern-relative-jitter",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/772",
       "prompt": null
     }
   ]

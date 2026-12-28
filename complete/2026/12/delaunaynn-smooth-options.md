@@ -1,3 +1,18 @@
+# `DelaunayNN`: options which remove the jumps of its likelihood, and a fade for the smooth ray count
+
+Shipped 2026-12-28 on the human's "yes watch it, then prm when green", for PyAutoLabs/PyAutoArray#804: PyAutoLabs/PyAutoArray#805. Heart was RED; the human approved the development while RED and then this merge. Every required GitHub check was green.
+
+- **Fade.** With smooth counts the signal of a mesh pixel jumped to zero as its last data point left (0.58 in log likelihood in the largest case, on `DelaunayNN`). Below 0.1 data points of summed weight it now falls to zero. This changes the evidence of fits made on `main` between #802 and #805, without a new identifier.
+- **Options of `DelaunayNN`, off by default.** `split_areas="voronoi"` or `"distance"`, and `outside_hull="edge"`. Fits which use neither keep their identifier.
+- **Result, one simulated lens.** L-BFGS starts at the best fit: 1 of 12 by default, 5 with `voronoi` and `edge`, 8 with `distance` and `edge`, 11 with RTU. `distance` is another regularization, so its higher score does not show a better search.
+- **Left.** A jump of about 0.02 when a pixel joins or leaves the outer edge, and up to 2.8 there with `voronoi`.
+
+**Not tested:** a real lens, a second simulated lens, a Nautilus fit with the options. All of it is in `draft/research/autoarray/make_delaunay_smooth.md`. Scripts and results: the branch `claude/optimistic-lamport-a2t7zf` of `autolens_profiling`, `scripts/misc/hazards/delaunay_smooth/`.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/805
+
+## Original prompt
+
 # DelaunayNN: remove the likelihood steps caused by the split regularization's areas
 
 Type: research
