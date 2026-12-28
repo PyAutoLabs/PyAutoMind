@@ -1,5 +1,35 @@
 # `Adapt` counts rays smoothly by default
 
+Shipped 2026-12-28 on the human's `/prm`, for PyAutoLabs/PyAutoArray#801: PyAutoLabs/PyAutoArray#802 (the change), PyAutoLabs/PyAutoLens#992 and PyAutoLabs/autolens_workspace_test#409 (test numbers only). Heart was RED; the human approved the development of each PR while RED and then typed `/prm`. Every required GitHub check was green.
+
+- `smooth_counts=True` is the default of the six `Adapt` schemes, `BrightnessZeroth` and the two Matern adapt kernels.
+- An unfinished fit made before this starts again, because its identifier changes. `smooth_counts=False` gives the earlier likelihood but does not resume an earlier fit.
+- Evidences from before and after must not be compared. The shift goes either way: about +3.3 in whole fits on RTU, -6.4 at fixed settings in the PyAutoLens `AdaptSplit` test.
+- 42 workspace scripts were run with the old and new default; one needed new numbers (#409). The scripts which pin likelihoods use equal inner and outer coefficients, so they do not test the new default.
+
+**Not tested: a real lens.** It should be done before the release which carries this.
+
+## `AdaptSplit` on Delaunay meshes: it helps, but not enough for a gradient search
+
+One simulated lens, 400 mesh points. The rules were written before the runs, except that the lines through one shared model were added after the first results.
+
+| | `Delaunay` off | `Delaunay` on | `DelaunayNN` off | `DelaunayNN` on |
+|---|---:|---:|---:|---:|
+| Largest jump in log likelihood on each of three lines through one model | 61, 61, 69 | 1.5, 2.2, 2.2 | 2.5, 10.3, 13.8 | 1.9, 1.9, 1.9 |
+| L-BFGS starts within 1 of the best of the same option | 1 of 12 | 1 of 12 | 1 of 12 | 1 of 12 |
+| Best log posterior found by any start | 1827.8 | 1867.9 | 1881.8 | 1901.2 |
+
+- By the rule set beforehand (4 more starts), the optimiser is not helped on either mesh.
+- `Delaunay`, on: at 14 of the 18 largest jumps two triangles swap their shared edge; the cause of the other 4 is unknown.
+- `DelaunayNN`, on: the 1.9 is one jump, at the shared model itself, where an L-BFGS start had stopped. Its cause is unknown. Every other jump found was 0.14 or less.
+- Trajectories: none useful on `Delaunay`, because neither option had a proper best fit to start from. Those on `DelaunayNN` had not finished when this was written.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/802
+
+## Original prompt
+
+# `Adapt` counts rays smoothly by default
+
 Type: feature
 Target: PyAutoArray
 Repos:
