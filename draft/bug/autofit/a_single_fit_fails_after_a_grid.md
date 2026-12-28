@@ -1,0 +1,28 @@
+# A single fit fails after a grid search with the same search…
+
+Type: bug
+Target: PyAutoFit
+Repos:
+- PyAutoFit
+Themes:
+- database
+- grid-search
+Difficulty: small
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: `search.fit(model)`, then `af.SearchGridSearch(search).fit(model, ...)`, then `search.fit(model)` again returns the first fit's result, with and without a session.
+Review-minutes: 4
+Unattended: ready
+Lane: any
+
+`search.fit(M)`, then `af.SearchGridSearch(search=search).fit(M, ...)`, then `search.fit(M)` again raises `FileNotFoundError: No samples_summary saved for fit ...`.
+
+`GridSearch.fit` sets `self.paths.search = self` (`autofit/non_linear/grid/grid_search/__init__.py`, line 196) and does not set it back. The later single fit then has the identifier of the grid search and finds its completed output.
+
+Without a session this fails on `main` too. With a session it worked before the fix of `a_search_with_a_database_session_returns.md`, only because the database paths kept the row of the first fit.
+
+Source: review of the PyAutoFit database fixes, 2026-12-28 (follow-up of PyAutoMind#670).
+
+<!-- formalised by the Intake (Conception) Agent on 2026-12-28 from file:/tmp/claude-0/s/430080212897/scratchpad/file3/grid_then_single.md -->
