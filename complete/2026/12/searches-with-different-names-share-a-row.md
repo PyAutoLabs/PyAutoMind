@@ -8,7 +8,7 @@ Decided by the human on 2026-12-28: raise an error. Merged on their command in c
 - **What changed:** `FitNameMismatch` if the database row of a fit was made with another `name` or `path_prefix`. It is raised before anything is written, and says to use another `unique_tag`. A grid search checks all of its cells before the first is fitted.
 - **Still found:** other spellings of the same folder, and rows of releases until 2024, which have the unique tag in the path prefix.
 - **New refusal:** a grid search with a cell that has the model of another fit in the database, also with the same name.
-- **Left:** rows scraped from output folders do not record the path prefix: `draft/bug/autofit/fits_with_the_same_name_in_different.md`.
+- **Left:** rows scraped from output folders do not record the path prefix: `complete/2026/12/scraped-fits-with-the-same-name.md`.
 - **Review:** the last commit, which fixes four findings of the review, was not reviewed again.
 
 ## Original prompt
@@ -44,7 +44,7 @@ Without a session the name gives each fit its own folder. Users are told to set 
 
 Decide between an error or a warning when the row found has another name or path prefix, and making them part of the row's id. The second would mean that fits in existing databases are not found again.
 
-**Decided 2026-12-28: raise an error.** Done in PyAutoLabs/PyAutoFit#1905, not merged yet. The scraped rows, which do not record the path prefix, are in `fits_with_the_same_name_in_different.md`.
+**Decided 2026-12-28: raise an error.** Done in PyAutoLabs/PyAutoFit#1905, not merged yet. The scraped rows, which do not record the path prefix, are in `complete/2026/12/scraped-fits-with-the-same-name.md`.
 
 Source: review of the PyAutoFit database fixes, 2026-12-28 (follow-up of PyAutoMind#670).
 
