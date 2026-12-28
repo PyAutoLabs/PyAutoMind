@@ -1,3 +1,16 @@
+# The `sma` dataset of autolens_profiling has a signal
+
+Shipped 2026-12-28 on the human's "1 yes" and then /prm: PyAutoLabs/autolens_profiling#602.
+
+- **Noise 1000 to 2.6 per visibility,** so the total signal-to-noise goes from 0.33 to 126. A checkout with the old copy simulates it again.
+- **The six pinned CPU values** are measured again and pass. Four of the old ones had already drifted.
+- **Checks repeated with the new noise:** the property checks of three likelihoods, and the gradient checks of Gaussian light and the rectangular mesh. Both gradient checks still fail.
+- **Timings:** the numba Delaunay likelihood is 60% to 75% slower on one CPU core, so new and old `sma` Delaunay rows cannot be compared. Rectangular and Gaussian light are unchanged.
+
+**Left, filed again:** the committed rows, parity witnesses and gradient records from RAL and the A100 have the old noise (`draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md`).
+
+## Original prompt
+
 # The sma dataset of autolens_profiling contains no signal
 
 Type: bug

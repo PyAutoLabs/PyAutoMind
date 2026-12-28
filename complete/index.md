@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3057 records across 12 buckets.
+3059 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -125,6 +125,7 @@ markers; everything below GENERATED is rebuilt.
 - [acceptance-noise-rebaseline](2026/12/acceptance-noise-rebaseline.md)
 - [acs-star-selection-memory](2026/12/acs-star-selection-memory.md)
 - [adapt-cache-zoom-miss](2026/12/adapt-cache-zoom-miss.md)
+- [adapt-coefficients-far-apart-fail-or-mislead](2026/12/adapt-coefficients-far-apart-fail-or-mislead.md)
 - [adapt-constant-mode](2026/12/adapt-constant-mode.md) — - Phase 1 of epic regularization-evidence-precision. The constant mode of `F+H` is now its own variable, so ev…
 - [adapt-fixed-jitter-wrong-at-tiny-coefficients](2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md)
 - [adapt-mesh-dataset-transform](2026/12/adapt-mesh-dataset-transform.md) — fits reloaded by the aggregator, and fits returned by `jax.jit(fit_from)`, move the image-plane mesh with the …
@@ -614,6 +615,7 @@ markers; everything below GENERATED is rebuilt.
 - [simulate-via-deflections-fails-in-small-datasets-mode](2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md) — both simulators run with `PYAUTO_SMALL_DATASETS=1` and give the same output as with it off.
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
+- [sma-dataset-contains-no-signal](2026/12/sma-dataset-contains-no-signal.md)
 - [small-datasets-covariance-cap](2026/12/small-datasets-covariance-cap.md)
 - [small-datasets-source-plot](2026/12/small-datasets-source-plot.md) — The interpolated source plot no longer fails to reshape under PYAUTO_SMALL_DATASETS. The witness workspace scr…
 - [smoke-env-output-locks](2026/12/smoke-env-output-locks.md) — Heart smoke runner locks the environment and output/ while a run uses them, so an env rebuild or output wipe c…
