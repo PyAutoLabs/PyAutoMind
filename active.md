@@ -50,7 +50,7 @@
 - repos:
   - PyAutoFit (no branch — umbrella; each PR claims at its own /start_dev)
 - split: @mwiet opens PR 1a (name dedupe, item 3); maintainers do PR 1b (matrixabs NotADirectoryError typo + factor_step catch) and PRs 2-7, crediting the reporter; tag @mwiet to test each at scale
-- next: PR 1b + PR 2 are XS/S and ready; PR 7 (batched factor_step) needs a human decision on the 2026-09-09 no-pool ruling; reply to @mwiet posted in discussions/48 links #1823
+- next: PyAutoFit#1904 (open, waits for the human's review) does PR 1b and PRs 2-6 in one, from the cloud Growth shift PyAutoMind#671. Left after its merge: PR 1a by @mwiet, PR 7 (batched factor_step), which needs a human decision on the 2026-09-09 no-pool ruling, and asking @mwiet to test at scale
 
 ## adopt-setup-flag-when-revived
 - issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1
