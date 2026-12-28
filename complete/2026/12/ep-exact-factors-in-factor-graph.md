@@ -1,3 +1,17 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1911
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace_test/pull/138
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1911
+
+Merged on the human's `/prm`. Both slices shipped.
+
+- **What changed:** `FactorGraphModel` accepts factors with a closed form EP update, and `optimise` uses that update.
+- **Example:** `scripts/graphical/ep_ic50.py` in autofit_workspace_test. The widths of the weights are 0.899 of exact with one factor per dataset, 1.000 with one factor over all datasets, and 1.004 with Emcee.
+- **Existing fits:** 41 EP runs are identical to the earlier `main` to the last bit.
+
+## Original prompt
+
 # Use the exact EP factors in a FactorGraphModel, with an IC50 example
 
 Type: feature

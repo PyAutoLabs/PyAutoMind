@@ -1,3 +1,19 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1912
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1912
+
+Merged on the human's `/prm`.
+
+- **What changed:** `LaplaceOptimiser` fits Gamma and Beta variables in log or logit space, then sums the density there on a lattice, so the projection has the mean and variance of the tilted distribution.
+- **Why this option:** worst errors on 45 one-parameter densities are 3e-6 std in the mean and 5e-6 in the variance. The fit in log or logit space alone is off by 0.56 std and 84%, and Gauss-Hermite there by 0.20 std and 54%. Gauss-Hermite in the variable itself often finds no peak.
+- **Existing fits:** `projection="moments"` with a Gamma scale changes: its variance was 4.5% too large in the case checked. Fits without Gamma or Beta variables are identical to the last bit.
+- **Limits:** up to three coupled parameters, and with three the update often falls back to the mode and curvature, with a warning.
+- **CI:** the first push showed that rounding could make a matrix singular and trigger that fallback; fixed before the merge.
+- **Left:** `draft/bug/autofit/the_laplace_evidence_of_an_ep_factor.md`, found here: the Laplace evidence ignores the correlation of the parameters.
+
+## Original prompt
+
 # Laplace fits of EP factors on Gamma and Beta variables fail
 
 Type: bug

@@ -1,3 +1,17 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1913
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1913
+
+Merged on the human's `/prm`.
+
+- **What changed:** the JAX likelihood of an EP factor is compiled once for Emcee and Zeus too, and the function of its latent variables once unless its trace changes. With 25 factors and 6 sweeps: 25 compilations, not 150, for about 21 MB of memory.
+- **Existing fits:** the last digit of some log posteriors can differ in Emcee and Zeus fits of EP factors with a JAX likelihood, which can change their samples. The human accepted this as the default on 2026-12-28. The samples were identical in every EP run compared, one of them with PyAutoGalaxy. `PYAUTO_JAX_EP_REUSE_LOG_POSTERIOR=0` turns it off.
+- **Not covered:** NUTS, SMC and NSS compile their own loop at every step. EP takes no minimizers, so nothing is reused for them.
+- **Not tested:** PyAutoLens likelihoods and GPU.
+
+## Original prompt
+
 # Reuse the compiled likelihood for every kind of EP factor fit
 
 Type: feature
