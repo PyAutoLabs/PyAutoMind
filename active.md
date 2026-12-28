@@ -1,4 +1,13 @@
 
+## delaunaynn-smooth-options
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/804
+- issued: 2026-12-28
+- session: claude.ai cloud session
+- status: draft PR open, PyAutoLabs/PyAutoArray#805; waits for the human's review
+- prompt: active/delaunaynn_likelihood_steps_from_split_areas.md
+- heart-red-override: live human, 2026-12-28, this session: asked "Do you want me to open a draft PR in PyAutoArray for step 1 only, the lost-ray fix, with no merge, even though Heart was RED when I last checked?", after a list with the options as step 3, and answered "Yes do all that and then give me a follow up prompt to more extensively investigate how to make Delaunay smooth". RED: release validation FAILED (stage integrate); PyAutoHands/workflows/Python Version Matrix: failure; PyAutoHeart/workflows/Release Integrate: failure; PyAutoHeart/workflows/Workspace Smoke: failure; Release readiness: release validation FAILED (stage integrate); autolens: red; Workspace validation: NOT ready — 1656p / 4f / 99s @ cloud#52280717974; test_run: red; Release validation: NOT release_ready — v2026.12.28.1.dev95401 profile=release (2026-12-28T02:01:29+00:00); validation_report/stages/integrate: fail; PyAutoBrain: red; autolens_inference: red; Worktree drift: 3 orphan / 0 missing / 2 dirty
+- tier: judge — merge mode: human /prm
+
 ## adapt-evidence-failures
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/766
 - issued: 2026-12-22

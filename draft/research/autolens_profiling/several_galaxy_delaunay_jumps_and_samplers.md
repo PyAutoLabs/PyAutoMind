@@ -27,6 +27,6 @@ A jump of 0.1 does not matter to nested sampling. One of 19 may. That was not te
 2. Find why they are larger than for one lens: HST resolution, or having two lenses. Run one lens at HST.
 3. Only then the sampler comparison.
 
-Another session is working on the jumps of the natural-neighbour mesh (`draft/research/autoarray/delaunaynn_likelihood_steps_from_split_areas.md`). Read its result first.
+Another session is working on the jumps of the natural-neighbour mesh (`active/delaunaynn_likelihood_steps_from_split_areas.md`). Read its result first.
 
 Source: cloud Adaptation shift, 2026-12-28 (PyAutoLabs/autolens_profiling#602). Note: `wiki/research/adaptation_multi_galaxy_pixelized_properties.md`.

@@ -7,17 +7,17 @@ Repos:
 - autolens_profiling
 Themes:
 - pixelization
-- inversion
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: with the new areas, the property check of the imaging DelaunayNN cell has smooth narrow slices on NumPy and JAX, and a results note compares the log evidence and lens parameters of at least one fit with the old and new areas.
+Witness: at a swap of two triangles the split areas of `voronoi` and `distance` do not jump, the signal of a pixel falls to zero as its last data point leaves, and a `DelaunayNN` without options keeps its identifier.
 Review-minutes: 15
 Unattended: ready
 Lane: any
 Filed: 2026-12-26
+Issue: https://github.com/PyAutoLabs/PyAutoArray/issues/804
 
 The roughness of Delaunay likelihoods was accepted as built in on 2026-11-02 (triangle flips). For `DelaunayNN` that is not the whole story. At a flip its image weights and chi-squared are continuous. The step, up to 0.43 in log evidence, is all in the regularization matrix.
 
@@ -93,3 +93,9 @@ One simulated Euclid-like lens, 430 mesh points, `AdaptSplit` with smooth counts
 - RTU did better in the same tests: 11 of 12 starts, acceptance 0.77 / 0.97 / 0.997.
 
 **Not tested:** a real lens, a second simulated lens, a Nautilus fit, `Delaunay`, larger meshes, the run time of the new formulas, `edge` on its own.
+
+## Built, 2026-12-28
+
+The human, in chat, to the list "fade fix now, keep RTU for gradient searches, add the edge fix and both areas as options": "Yes do all that and then give me a follow up prompt to more extensively investigate how to make Delaunay smooth".
+
+PyAutoLabs/PyAutoArray#805 (draft) has the fade and the options `split_areas` and `outside_hull`, off by default. `power4` is called `distance` there. The comparison on real fits, which this prompt first asked for, and everything else that is open moved to `draft/research/autoarray/make_delaunay_smooth.md`.
