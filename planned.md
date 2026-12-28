@@ -133,7 +133,7 @@
 - planned: 2026-12-28
 - session: claude.ai cloud session
 - classification: research (library only if a variant passes, and only after asking again)
-- prompt: active/make_delaunay_smooth.md
+- prompt: draft/research/autoarray/make_delaunay_smooth.md
 - suggested-branch: claude/tender-mayer-0qwj5w
 - blocked-by: pulse-experiment-cards (using autolens_profiling; its PR #582 there is merged and its branch is deleted, the entry is paused)
 - status: phases 1-3 run in the cloud session on copies of the scripts. Nothing is written to autolens_profiling until the human frees it
