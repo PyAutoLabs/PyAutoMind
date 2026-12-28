@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3055 records across 12 buckets.
+3056 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -237,6 +237,7 @@ markers; everything below GENERATED is rebuilt.
 - [deflections-simulator-no-psf-padding](2026/12/deflections-simulator-no-psf-padding.md)
 - [delaunay-callback-cache-miss](2026/12/delaunay-callback-cache-miss.md) — Delaunay-family JAX modules missed the persistent compilation cache. The fix needed no library change (the jax…
 - [delaunay-profiling-log-det-h](2026/12/delaunay-profiling-log-det-h.md) — the Delaunay profiling scripts compute log det H as the library does: only the source-mesh block, without its …
+- [delaunaynn-smooth-options](2026/12/delaunaynn-smooth-options.md)
 - [dpie-hessian-off-centre](2026/12/dpie-hessian-off-centre.md)
 - [dpie-potential-ell-comps-gradient](2026/12/dpie-potential-ell-comps-gradient.md) — The ell_comps gradient of the dPIE potential was up to 1000 times too large below 1e-5 ellipticity, including …
 - [dpie-potential-nan-at-default-zero-core](2026/12/dpie-potential-nan-at-default-zero-core.md) — the potential at the default `ra=0` is the zero-core limit instead of NaN, and equals the line integral of the…
