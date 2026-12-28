@@ -22,6 +22,8 @@ A later fit with a `session` and a third prefix is then given this row, without 
 
 Reproduced on 2026-12-28 with data whose best log likelihoods are about 10 (`lens_0`), 510 (`lens_1`) and 910 (`lens_2`): after scraping the first two, fits of all three with a session return 494.
 
+**Done in PyAutoLabs/PyAutoFit#1906, not merged yet.** Do not start this again; close it out after the merge.
+
 - Record the path prefix of every scraped fit, so that `check_name` works for them.
 - **Decided by the human on 2026-12-28: raise an error** when a second folder would be put in the row of another fit, like the one for a custom identifier (`_check_custom_identity`). It names both folders and says to use a different `unique_tag` for each. It must leave the database as it was before the call.
 - Rows of databases which were scraped before have no path prefix. Do not refuse these for that alone.
