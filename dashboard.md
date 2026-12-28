@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 42 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 73
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2080,7 +2080,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 245 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
+Lanes: any 247 · local-dev 36 · ral 34 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2813,7 +2813,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 45</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2859,6 +2859,14 @@ Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancel
 
 ```
 Use the start-dev skill. draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_fit_sometimes_ignores_sigterm_after_sigusr1.md">A fit sometimes ignores SIGTERM after SIGUSR1 and runs to the end</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_fit_sometimes_ignores_sigterm_after_sigusr1.md
 ```
 
 </details>
@@ -3548,7 +3556,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>test</b> — 7</summary>
+<summary><b>test</b> — 8</summary>
 
 <details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
 
@@ -3586,6 +3594,14 @@ Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
 
 ```
 Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/the_smc_test_of_ep_conformance_fails.md">The SMC test of EP conformance fails by chance about once…</a> — autofit · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/the_smc_test_of_ep_conformance_fails.md
 ```
 
 </details>
