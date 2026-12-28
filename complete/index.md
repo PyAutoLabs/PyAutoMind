@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3059 records across 12 buckets.
+3060 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -440,6 +440,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mge-fits-independent-of-units](2026/12/mge-fits-independent-of-units.md)
+- [mge-image-and-weak-shear-jax-speedups](2026/12/mge-image-and-weak-shear-jax-speedups.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
