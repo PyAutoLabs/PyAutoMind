@@ -228,4 +228,18 @@ This is chosen after seeing results, so it is weaker evidence than a first run.
 
 **Changed before any draw of the repeat.** The own curvature of the default (-701 and -41 at its best model) and of ring + penalty (-13) is negative in some directions, so their best models are not smooth maxima. `metric2.py` first replaced a negative curvature by 1, which would start draws far outside the posterior. It now takes the size of the curvature without its sign, at least 1.
 
-**Added 2026-12-29, after the human asked about alternatives to Delaunay: `KNearestNeighbor` with Matern, written before its scan.** It interpolates with a Wendland kernel over the 10 nearest mesh points, whose width is `radius_scale` times the distance to the tenth. At the default of 1.5 the tenth still has weight when it is exchanged for another point, so that should jump. At 1.0 its weight is zero there. Prediction: 1.5 fails and 1.0 passes, with the Matern regularization (no split crosses, so no triangles anywhere). Same scan, lens 1, both models for 1.0 and the first for 1.5.
+**Added 2026-12-28, after the human asked about alternatives to Delaunay: `KNearestNeighbor` with Matern, written before its scan.** It interpolates with a Wendland kernel over the 10 nearest mesh points, whose width is `radius_scale` times the distance to the tenth. At the default of 1.5 the tenth still has weight when it is exchanged for another point, so that should jump. At 1.0 its weight is zero there. Prediction: 1.5 fails and 1.0 passes, with the Matern regularization (no split crosses, so no triangles anywhere). Same scan, lens 1, both models for 1.0 and the first for 1.5.
+
+**Ripple, looked at after the scans, 2026-12-28 (not a rule).** Root mean square distance of the 301 points of a line from a polynomial of degree 4, lens 1 and lens 2. A real feature of the likelihood counts too, and the lines are few:
+
+| | Lens 1, first model | Lens 1, second model | Lens 2 |
+|---|---:|---:|---:|
+| Default | 0.48 to 0.52 | 0.06 to 3.69 | not run |
+| Ring + `voronoi` | 0.01 to 0.07 | 0.05 to 1.14 | 0.29 to 1.18 |
+| Ring + penalty on the gradient | 0.01 to 0.05 | 0.02 to 0.62 | 0.20 to 0.93 |
+| Ring + `distance` | 0.02 to 0.20 | 0.01 to 0.09 | 0.01 to 0.38 |
+| Matern + `edge` | 0.02 to 0.15 | 0.04 to 0.07 | 0.01 to 0.04 (2 lines) |
+
+The sharpest direction is the ellipticity against the shear, in every arm.
+
+**Test of the cause, written before its runs.** If the ripple comes from how few rays meet each source pixel, 4 x 4 rays per image pixel in place of 2 x 2 should at least halve the 1.14 of ring + `voronoi` on that line. One line (second model, line 0), ring + `voronoi` and Matern + `edge`.
