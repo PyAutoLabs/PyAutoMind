@@ -2021,7 +2021,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> — issued 2026-12-28 — validating, PR follows the full checks</summary>
+<details><summary>📋 <a href="active/reuse_the_compiled_likelihood_for_every_kind.md">Reuse the compiled likelihood for every kind of EP factor fit</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1913">PyAutoFit#1913</a></summary>
 
 ```
 Use the start-dev skill. active/reuse_the_compiled_likelihood_for_every_kind.md
