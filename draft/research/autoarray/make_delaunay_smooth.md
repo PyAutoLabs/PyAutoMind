@@ -119,3 +119,20 @@ The existing optimiser runs were made before the fade of #805, which changed the
 - *Optimiser.* Count the starts of 12 which end within 1 of the best of their own arm. The size matters if the two small arms together beat the two default-size arms by at least 7 of 24. The formula matters if the two `distance` arms together beat the two `voronoi` arms by at least 7 of 24. Less than 7 is unclear.
 - *Trajectories.* Mean acceptance of 32 draws at the middle step (0.2). An effect counts if it is at least 0.05 and its 95 % bootstrap interval over the draws excludes 0.
 - *Prediction.* The formula matters more than the size, because `voronoi` keeps jumps of up to 2.8 at the outer edge, whatever the size.
+
+## Phases 2 and 3: rules, written before their scans
+
+**Scan.** 301 points along each of six lines, three through the best model of the default and three through that of `distance` + `edge`. A step which the cubic through its neighbours does not have, above 3e-5, is halved down to 1e-10 of the unit cube. What is left is the jump. A kink leaves nothing.
+
+- *A variant passes* if its largest jump on the six lines is below 1e-4. Only variants which pass are scanned on a second and a third simulated lens, and only those which pass on two lenses get the optimiser and trajectory tests, with the rules of phase 4 (at least 4 more of 12 starts than the default's 1; acceptance higher by 0.05 at any step, 95 % interval excluding 0).
+- *Ring.* The 30 zeroed edge points sit on an ellipse 1.1 times as large as the smallest one which contains every ray and mesh point. Centre and shape are the mean and covariance of the mesh points, and the largest radius is a power mean, so it moves smoothly. The cross of a ring point gets the spacing of the ring as its size.
+- *Penalty on the gradient.* For the linear source on the triangles the integral of |grad s|^2 is a sum over edges of (length of the Voronoi edge / distance) (s_i - s_j)^2. The weight of an edge is zero at the moment it is swapped, so this has no jump and needs no split crosses. Half of it equals the split crosses on an even mesh, so it is close to the present regularization.
+
+| Variant (all with `outside_hull="edge"`) | Prediction |
+|---|---|
+| ring + `voronoi` | passes |
+| ring + `distance` | passes |
+| ring + penalty on the gradient | passes, with more kinks than `voronoi` |
+| Matern, edge points as they are | fails by about 0.02, from pixels which join the outer edge |
+| ring + Matern | passes |
+| `KNNBarycentric` as it is | fails |
