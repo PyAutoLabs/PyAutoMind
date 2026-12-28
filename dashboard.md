@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 330 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 33 |
 
@@ -79,7 +79,7 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 17
+**Highest priority** (filed as `high`) — showing 12 of 18
 
 <details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
 
@@ -117,6 +117,14 @@ Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_retu
 
 ```
 Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/two_searches_with_different_names_share_one.md">Two searches with different names share one result in a database</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/two_searches_with_different_names_share_one.md
 ```
 
 </details>
@@ -169,15 +177,7 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 69
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2087,7 +2087,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 242 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 244 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2780,7 +2780,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 44</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
 
@@ -2822,6 +2822,14 @@ Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stal
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autofit/two_searches_with_different_names_share_one.md">Two searches with different names share one result in a database</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/two_searches_with_different_names_share_one.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md">Investigate Euclid Einstein-radius latent uncertainty collapse</a> — autofit · too-large · supervised · high</summary>
 
 ```
@@ -2850,6 +2858,14 @@ Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancel
 
 ```
 Use the start-dev skill. draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_single_fit_fails_after_a_grid.md">A single fit fails after a grid search with the same search…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_single_fit_fails_after_a_grid.md
 ```
 
 </details>
@@ -3792,7 +3808,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-64 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+66 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3818,10 +3834,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/numpy_and_jax_evidences_differ_if_two.md` — unknown theme keyword(s): jax
 - `draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md` — unknown theme keyword(s): regularization, evidence
 - `draft/bug/autofit/a_search_with_a_database_session_returns.md` — unknown theme keyword(s): database
+- `draft/bug/autofit/a_single_fit_fails_after_a_grid.md` — unknown theme keyword(s): database, grid-search
 - `draft/bug/autofit/database_fits_fail_when_a_name_a.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/loading_a_graph_fit_s_output_folder.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
+- `draft/bug/autofit/two_searches_with_different_names_share_one.md` — unknown theme keyword(s): database
 - `draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md` — unknown theme keyword(s): aggregator, graphical
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md` — unknown theme keyword(s): mass-profiles
