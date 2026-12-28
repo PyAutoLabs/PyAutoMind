@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 330 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 33 |
 
@@ -79,7 +79,15 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 15
+**Highest priority** (filed as `high`) — showing 12 of 17
+
+<details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/loading_a_graph_fit_s_output_folder.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -93,6 +101,14 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_search_with_a_database_session_returns.md">A search with a database session returns the first fit's result…</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
 ```
 
 </details>
@@ -161,23 +177,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md">Investigate Euclid Einstein-radius latent uncertainty collapse</a> — autofit · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 52
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 68
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -227,10 +227,26 @@ Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_wi
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md">Name the no-blur kernel in the error for a fit…</a> — autogalaxy · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> — autolens_workspace · small · safe · low</summary>
 
 ```
 Use the start-dev skill. draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
 ```
 
 </details>
@@ -255,22 +271,6 @@ Use the start-dev skill. draft/refactor/autofit/ep_analysis_level_compile_cache.
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md">NFWTruncatedSph: constructors from physical parameters and derived masses</a> — autogalaxy · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md">PointSolver figure: source-plane view of the triangles</a> — autolens · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md
 ```
 
 </details>
@@ -2087,7 +2087,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 225 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 242 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2138,7 +2138,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 44</summary>
+<summary><b>feature</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2424,6 +2424,14 @@ Use the start-dev skill. draft/feature/jax_substructure/5_prng_key_vmap_noise.md
 
 ```
 Use the start-dev skill. draft/feature/jax_substructure/6_deflection_equivalence_test.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md">Name the no-blur kernel in the error for a fit…</a> — autogalaxy · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md
 ```
 
 </details>
@@ -2772,7 +2780,15 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 29</summary>
+<summary><b>bug</b> — 44</summary>
+
+<details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/loading_a_graph_fit_s_output_folder.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2786,6 +2802,14 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_search_with_a_database_session_returns.md">A search with a database session returns the first fit's result…</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
 ```
 
 </details>
@@ -2846,10 +2870,34 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autogalaxy/one_failed_numpy_fit_ends_a_pyautogalaxy.md">One failed NumPy fit ends a PyAutoGalaxy search</a> — autogalaxy · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/one_failed_numpy_fit_ends_a_pyautogalaxy.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/arrays_of_unresolved_orientation_are_accepted_wi.md">Arrays of unresolved orientation are accepted with north-up data</a> — autoarray · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/arrays_of_unresolved_orientation_are_accepted_wi.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as simulations</a> — autoarray · medium · human-required · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/database_fits_fail_when_a_name_a.md">Database fits fail when a name, a folder or a graph…</a> — autofit · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/database_fits_fail_when_a_name_a.md
 ```
 
 </details>
@@ -2862,10 +2910,34 @@ Use the start-dev skill. draft/bug/autofit/pool_workers_inherit_the_fit_s_sigter
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md">Aggregators fail on graphs with a HierarchicalFactor</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/fits_with_a_database_session_do_not.md">Fits with a database session do not store their adapt images</a> — autogalaxy · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/fits_with_a_database_session_do_not.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md">Searches score elliptical components with magnitude &gt;= 1, so results can't be…</a> — autogalaxy · medium · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/potential_correction_fits_fail_for_adapt_sources.md">Potential correction fits fail for adapt sources, linear light and rectangular plots</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/potential_correction_fits_fail_for_adapt_sources.md
 ```
 
 </details>
@@ -2926,10 +2998,26 @@ Use the start-dev skill. draft/bug/priors/z_features.md
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoarray/hilbert_uses_the_pixel_scale_of_the.md">Hilbert uses the pixel scale of the mask for an adapt image…</a> — autoarray · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/hilbert_uses_the_pixel_scale_of_the.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> — autogalaxy · small · supervised · low</summary>
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/latent_variables_on_numpy_fail_for_models.md">Latent variables on NumPy fail for models with assertions</a> — autogalaxy · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/latent_variables_on_numpy_fail_for_models.md
 ```
 
 </details>
@@ -2946,6 +3034,30 @@ Use the start-dev skill. draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivat
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/subtracted_images_of_galaxies_treat_the_sky.md">Subtracted images of galaxies treat the sky differently in the two libraries</a> — autolens · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/subtracted_images_of_galaxies_treat_the_sky.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens_profiling/the_mge_runtime_script_overstates_the_cost.md">The MGE runtime script overstates the cost of the Gaussians</a> — autolens_profiling · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens_profiling/the_mge_runtime_script_overstates_the_cost.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/brain_commands_give_a_traceback_if_the.md">Brain commands give a traceback if the workspace has no PyAutoMind</a> — pyautobrain · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/brain_commands_give_a_traceback_if_the.md
 ```
 
 </details>
@@ -2974,6 +3086,14 @@ Use the start-dev skill. draft/bug/pyautomind/generated_hooks_two_mismatches_on_
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_if_two.md">NumPy and JAX evidences differ if two mesh points coincide</a> — autoarray · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/numpy_and_jax_evidences_differ_if_two.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autoarray/reconstruction_noise_map_truncated_posterior.md">The reconstruction noise map is not the truncated posterior the NNLS solve…</a> — autoarray · medium · human-required · low</summary>
 
 ```
@@ -2986,6 +3106,14 @@ Use the start-dev skill. draft/bug/autoarray/reconstruction_noise_map_truncated_
 
 ```
 Use the start-dev skill. draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/evidence_terms_are_slightly_off_for_a.md">Evidence terms are slightly off for a source plane collapsed…</a> — autoarray · large · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/evidence_terms_are_slightly_off_for_a.md
 ```
 
 </details>
@@ -3371,6 +3499,67 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
+<summary><b>test</b> — 7</summary>
+
+<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/mge_group_dataset_with_real_group_members.md">Give imaging/jax_likelihood/mge_group.py a dataset that actually contains group members</a> — autolens_workspace_test · medium · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_with_real_group_members.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>refactor</b> — 8</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
@@ -3433,59 +3622,6 @@ Use the start-dev skill. draft/refactor/autolens/witt_wynne_solver_library_home.
 
 ```
 Use the start-dev skill. draft/refactor/autolens/certified_solver_rename_to_point_solver.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><b>test</b> — 6</summary>
-
-<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/mge_group_dataset_with_real_group_members.md">Give imaging/jax_likelihood/mge_group.py a dataset that actually contains group members</a> — autolens_workspace_test · medium · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/mge_group_dataset_with_real_group_members.md
 ```
 
 </details>
@@ -3656,7 +3792,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-49 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+64 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3666,6 +3802,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autofit/certified_solver_batched_guard_c2.md` — unknown theme keyword(s): inversion
 - `draft/feature/autofit/results_library_epic.md` — unknown theme keyword(s): hpc, euclid, results, aggregator
 - `draft/feature/autofit/results_library_p6_project_results_website.md` — unknown theme keyword(s): results, hpc
+- `draft/feature/autogalaxy/name_the_no_blur_kernel_in_the.md` — unknown theme keyword(s): psf
 - `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md` — unknown theme keyword(s): measurement-tools
 - `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md` — unknown theme keyword(s): euclid, sky-orientation
 - `draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md` — unknown theme keyword(s): euclid, catalogue
@@ -3674,23 +3811,37 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautobrain/physiology_life_epic.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/feature/pyautobrain/physiology_life_p7b_intervention_window_ruling.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/feature/pyautobrain/physiology_life_per_pick_stale_exemption.md` — unknown theme keyword(s): autonomy, orchestration
+- `draft/bug/autoarray/arrays_of_unresolved_orientation_are_accepted_wi.md` — unknown theme keyword(s): orientation, twins
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md` — unknown theme keyword(s): jax, inversion
+- `draft/bug/autoarray/evidence_terms_are_slightly_off_for_a.md` — unknown theme keyword(s): regularization
 - `draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md` — unknown theme keyword(s): inversion
+- `draft/bug/autoarray/numpy_and_jax_evidences_differ_if_two.md` — unknown theme keyword(s): jax
 - `draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md` — unknown theme keyword(s): regularization, evidence
+- `draft/bug/autofit/a_search_with_a_database_session_returns.md` — unknown theme keyword(s): database
+- `draft/bug/autofit/database_fits_fail_when_a_name_a.md` — unknown theme keyword(s): database, graphical
+- `draft/bug/autofit/loading_a_graph_fit_s_output_folder.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
+- `draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md` — unknown theme keyword(s): aggregator, graphical
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
 - `draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md` — unknown theme keyword(s): mass-profiles
+- `draft/bug/autogalaxy/fits_with_a_database_session_do_not.md` — unknown theme keyword(s): database, adapt-images
+- `draft/bug/autogalaxy/latent_variables_on_numpy_fail_for_models.md` — unknown theme keyword(s): latent
 - `draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivative.md` — unknown theme keyword(s): mass-profiles, jax
 - `draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md` — unknown theme keyword(s): mass-profiles, jax
+- `draft/bug/autogalaxy/one_failed_numpy_fit_ends_a_pyautogalaxy.md` — unknown theme keyword(s): analysis
+- `draft/bug/autolens/potential_correction_fits_fail_for_adapt_sources.md` — unknown theme keyword(s): potential-correction
 - `draft/bug/autolens/runtime_single_jit_median_reach_and_a100_witness.md` — unknown theme keyword(s): jax
+- `draft/bug/autolens/subtracted_images_of_galaxies_treat_the_sky.md` — unknown theme keyword(s): fit, adapt-images
 - `draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md` — unknown theme keyword(s): inversion
 - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md` — unknown theme keyword(s): autonomy, orchestration
+- `draft/bug/pyautobrain/brain_commands_give_a_traceback_if_the.md` — unknown theme keyword(s): intake
 - `draft/bug/pyautobrain/ci_verdict_ignores_how_recently_a_commit.md` — unknown theme keyword(s): ci-verdict
 - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md` — unknown theme keyword(s): jax
 - `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md` — unknown theme keyword(s): critical-curves
 - `draft/refactor/autolens/witt_wynne_solver_library_home.md` — unknown theme keyword(s): euclid
+- `draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md` — unknown theme keyword(s): latent
 - `draft/release/arcticpy/upstream_packaging_pr.md` — unknown theme keyword(s): install, upstream
 - `draft/maintenance/autocti/cti_upkeep_epic.md` — unknown theme keyword(s): infrastructure
 - `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md` — unknown theme keyword(s): euclid, simulation

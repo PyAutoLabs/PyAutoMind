@@ -18,7 +18,7 @@ Lane: any
 
 `ci-verdict` holds a head with no GitHub Actions run as PENDING for 120 s, so that it cannot read GREEN before Actions has registered (PyAutoBrain#974). The 120 s count from the **date of the commit**. If a commit was made some time ago and is pushed just now, the hold is already over, and the verdict can be GREEN too early.
 
-Count from the push instead. The date of the commit does not show it, so find a source that `gh api` REST offers, for example the time the PR's head last changed or the start of the oldest check suite. If none can be read, keep the present behaviour. The code is `bin/ci_verdict.py`. Do this after PyAutoBrain#974 has merged.
+Count from the push instead. The date of the commit does not show it, so find a source that `gh api` REST offers, for example the time the PR's head last changed or the start of the oldest check suite. If none can be read, keep the present behaviour. The code is `bin/ci_verdict.py`.
 
 The human said yes on 28 December 2026 (question 5 of PyAutoMind#670).
 
