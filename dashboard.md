@@ -20,7 +20,7 @@
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
 
-1 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
+2 draft(s) with strong evidence the work already shipped (`intake looks-shipped`). Held out of the pick lists and the batch planner until closed or dismissed in [`looks_shipped_dismissed.md`](looks_shipped_dismissed.md).
 
 <details><summary>📋 <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in <code>test_autolens/point/solver/certified/test_refusal.py</code>…</a> — record-duplicates-draft — complete/2026/12/point-gradient-mode-test-speed.md <code>## Original prompt</code> matches this draft's body (0.81): "Maintenance: [over…</summary>
 
@@ -34,9 +34,31 @@ Evidence (from `intake looks-shipped`):
    really is THIS draft's work, not a neighbour's.
 2. If it shipped, close it (write the record body first; the command is a dry
    run without --apply):
-   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-27 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply
+   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-28 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply
 3. If it did not, dismiss the flag so the batch planner may pick it again:
-   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md — 2026-12-27 — <why it is not shipped>' >> looks_shipped_dismissed.md
+   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md — 2026-12-28 — <why it is not shipped>' >> looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — witness-exists — Witness names <code>value_and_grad</code>, defined in autolens_profiling scripts/misc/gradient/rank_order.py:257; added by 1c946f331…</summary>
+
+```
+`draft/research/autolens_profiling/warm_vag_deserialize_cost.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- witness-exists: Witness names `value_and_grad`, defined in autolens_profiling scripts/misc/gradient/rank_order.py:257; added by 1c946f331 2026-12-27 Plan the imaging rectangular gradient experiment (Filed 2026-12-21)
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close warm-vag-deserialize-cost --date 2026-12-28 --from-file <record-body.md> --prompt draft/research/autolens_profiling/warm_vag_deserialize_cost.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/research/autolens_profiling/warm_vag_deserialize_cost.md — 2026-12-28 — <why it is not shipped>' >> looks_shipped_dismissed.md
 4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
 
 Report which you did and why.
@@ -177,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 75
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
