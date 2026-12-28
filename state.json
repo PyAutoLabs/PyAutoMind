@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-28T00:53:31Z",
+  "updated": "2026-12-28T09:28:15Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -52,14 +52,14 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#799 \u2014 Rectangular meshes: remove the likelihood steps caused by counting rays in `Adapt`",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/799",
+      "text": "pending release: PyAutoArray PyAutoArray#792 \u2014 adapt-fixed-jitter-wrong-at-tiny-coefficients",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/792",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#792 \u2014 adapt-fixed-jitter-wrong-at-tiny-coefficients",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/792",
+      "text": "pending release: PyAutoArray PyAutoArray#799 \u2014 adapt-smooth-ray-counts",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/799",
       "prompt": null
     },
     {

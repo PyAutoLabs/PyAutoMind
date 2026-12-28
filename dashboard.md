@@ -2004,10 +2004,10 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting rays in <code>Adapt</code></a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/798">issue #798</a> — issued 2026-12-27 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/799">PyAutoArray#799</a> — ⏳ pending release: PyAutoArray</summary>
+<details><summary>📋 <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/801">issue #801</a> — issued 2026-12-28 — library-dev</summary>
 
 ```
-Use the start-dev skill. active/rectangular_likelihood_steps_from_adapt_ray_counts.md
+Use the start-dev skill. active/smooth_ray_counts_default.md
 ```
 
 </details>
@@ -3637,6 +3637,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-28 | issued | <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autofit/search_internal_of_a_result_can_return.md">search_internal of a result can return another fit's sampler</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autoreduce/match_candidates_builds_a_full_distance_array.md">match_candidates builds a full distance array</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens/magnifications_from_can_list_an_image_outside.md">magnifications_from can list an image outside the mask</a> |
@@ -3646,16 +3647,15 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/mge_breakdown_records_zero_linear_gaussians.md">The MGE breakdown records 0 linear Gaussians for a model with 40</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
 | 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
-| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
 | 2026-12-27 | filed | <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_joint_aggregator_offset.md">Seed the Drawer in joint/aggregator_offset.py</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
-| 2026-12-27 | issued | <a href="active/rectangular_likelihood_steps_from_adapt_ray_counts.md">Rectangular meshes: remove the likelihood steps caused by counting…</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens/potential_correction_should_use_the_pseudo_deter.md">Potential correction should use the pseudo-determinant</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoarray/pixelized_fits_that_fail_at_the_smallest.md">Pixelized fits that fail at the smallest coefficients</a> |
@@ -3856,8 +3856,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
-- [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `active/rectangular_likelihood_steps_from_adapt_ray_counts.md`
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
+- [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `complete/2026/12/adapt-smooth-ray-counts.md`
 - [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoArray#797](https://github.com/PyAutoLabs/PyAutoArray/pull/797) — `complete/2026/12/constant-jitter-wrong-at-tiny-coefficients.md`, `complete/2026/12/north-arrow-colour-option.md`, `complete/2026/12/numba-sparse-operator-negative-psf-pairs.md`
 - [PyAutoArray#795](https://github.com/PyAutoLabs/PyAutoArray/pull/795) — `complete/2026/12/cpu-solver-corrects-wrong-values-together.md`
