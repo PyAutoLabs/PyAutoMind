@@ -1,3 +1,19 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1908
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1908
+
+Merged on the human's command in chat ("fix it and prm once it's green"). A CI job was red by chance (`draft/test/autofit/the_smc_test_of_ep_conformance_fails.md`), and was run again on the human's word.
+
+- **What changed:** the folder of a grid search, sensitivity mapping or finished graph fit can be added to a database again. Rows which are there are used again. A grid search is found by its cells, so different ones with the same `unique_tag`, or none, have a row each.
+- **Unfinished copies** do not replace a finished grid search. One which is being made again is marked as not finished, without its old result.
+- **Without cells on disk**, a grid search is skipped with a warning if its identifier is in the database.
+- **New error:** a child analysis whose identifier is the custom identifier of another fit is refused before anything is added.
+- **Left, very rare:** two copies of one grid search with other data, one of them unfinished, which are added in one call can be mixed.
+- **Review:** by a separate agent. It found that a grid search in the folder of another was merged into it, and cases which were mixed. These are fixed, except for the one above.
+
+## Original prompt
+
 # Adding a grid search or graph fit folder twice fails
 
 Type: bug
