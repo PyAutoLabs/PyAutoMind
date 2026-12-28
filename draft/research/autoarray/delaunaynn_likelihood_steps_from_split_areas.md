@@ -75,3 +75,21 @@ Jumps above 1e-6 along lines through two models: one of 0.02 near the first, and
 But `power4` is another regularization, not only a smoother one. Its cross points are about 30 % closer in for a typical pixel. At its best model the log likelihood is 1950.3, against 1845.4 with the present areas and 1839.7 with `voronoi`. So 1935 is not to be compared with the 1901 of the present code.
 
 **Added now, before its run:** the same 12 starts with `voronoi` and `edge`. It is close to the present regularization, so it tests whether smoothness alone is enough. Same rule.
+
+### All results, 2026-12-28
+
+One simulated Euclid-like lens, 430 mesh points, `AdaptSplit` with smooth counts.
+
+| | Present code | `voronoi` + `edge` | `power4` + `edge` |
+|---|---:|---:|---:|
+| L-BFGS starts within 1 of the best of their arm (needs 5) | 1 of 12 | 5 of 12 | 8 of 12 |
+| Best log posterior | 1903.2 (Nelder-Mead; L-BFGS 1901.2) | 1905.2 | 1935.1 |
+| Trajectory acceptance, step 0.4 / 0.2 / 0.1 | 0.11 / 0.50 / 0.75 | not run | 0.14 / 0.74 / 0.87 |
+
+- Both pass the optimiser rule, `voronoi` only just.
+- `power4` passes the trajectory rule at 0.2: +0.24, 95 % interval 0.08 to 0.41.
+- `power4` is a different regularization. The present code, searched from the best `power4` model without gradients, ends at 1903.1. So about 30 of the 34 is the regularization and not the search.
+- The trajectories of the two columns are around their own best models.
+- RTU did better in the same tests: 11 of 12 starts, acceptance 0.77 / 0.97 / 0.997.
+
+**Not tested:** a real lens, a second simulated lens, a Nautilus fit, `Delaunay`, larger meshes, the run time of the new formulas, `edge` on its own.
