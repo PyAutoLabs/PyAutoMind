@@ -1,3 +1,12 @@
+- completed: 2026-12-28
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+
+Closed on 2026-12-28 on the human's "yes" in chat (question 4 of PyAutoMind#671). No new work was needed.
+
+Already fixed on `main` by PyAutoLabs/PyAutoFit#1862: with Nautilus as the default search of an EP run, the prior factors with one parameter update.
+
+## Original prompt
+
 # Nautilus refuses one-parameter PriorFactors, so EP never updates them
 
 Type: bug

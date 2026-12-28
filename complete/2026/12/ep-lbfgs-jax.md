@@ -1,3 +1,12 @@
+- completed: 2026-12-28
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+
+Retired on 2026-12-28 on the human's "yes" in chat (question 4 of PyAutoMind#671). No work was done.
+
+It was a placeholder: it says that the IC50 fits with DynestyStatic are slow, and states no search, tolerance or runtime to reach. Faster IC50 fits by exact factors are in `draft/feature/autofit/use_the_exact_ep_factors_in_a.md`.
+
+## Original prompt
+
 # The project @z_projects/ic50_workspace is our IC50 use case which we
 
 Type: feature

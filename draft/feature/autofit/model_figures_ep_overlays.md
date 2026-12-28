@@ -16,6 +16,7 @@ Witness: With no overlays requested `graph_state.png` is pixel-identical to the 
 Review-minutes: 3
 Unattended: ready
 Lane: any
+Blocked-by: PyAutoFit#1904
 Epic: model-figures
 Filed: 2026-09-13
 
