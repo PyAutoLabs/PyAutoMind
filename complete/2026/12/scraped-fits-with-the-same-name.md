@@ -8,7 +8,7 @@ Decided by the human on 2026-12-28: raise an error. Merged on their command in c
 - **What changed:** `agg.add_directory` raises an `AggregatorException` if two fits with the same settings, model and unique tag have another `name` or `path_prefix`. All folders are checked before the first is added. The path prefix of every fit is recorded.
 - **New refusals:** a grid search cell, or a fit of a sensitivity mapping, with the settings and model of an ordinary fit.
 - **Existing databases:** one made from such folders is mixed. Build it again. A row without a path prefix is not refused for that, so the first folder added to an older database can still be mixed with it.
-- **Left:** `complete/2026/12/sensitivity-and-ep-database-rows.md`, `draft/bug/autofit/adding_a_grid_or_graph_folder_twice.md`.
+- **Left:** `complete/2026/12/sensitivity-and-ep-database-rows.md`, `complete/2026/12/database-folders-added-twice.md`.
 - **Review:** twice, nothing blocking. The last commit, which fixes two minor findings, was not reviewed again.
 
 ## Original prompt

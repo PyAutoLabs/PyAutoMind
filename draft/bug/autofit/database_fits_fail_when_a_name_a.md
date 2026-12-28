@@ -12,15 +12,15 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: a test for each of the three cases below fails on main and passes with the fix, or gives a clear error where the case is not supported.
+Witness: a test for each of the two open cases below (1 and 3) fails on main and passes with the fix, or gives a clear error where the case is not supported.
 Review-minutes: 8
 Unattended: ready
 Lane: any
 
-Three failures seen on `main`. Each one raises an error; none gives a wrong result.
+Failures seen on `main`, of which two are open. Each one raises an error; none gives a wrong result.
 
 1. **A folder fit after a database fit with the same name and output folder** fails with `KeyError: 'session'`. The checkpoint left behind holds a `DatabasePaths` without its session.
-2. **Adding the same graph folder to a database twice** raises `IntegrityError: UNIQUE constraint failed: fit.id`. The same happens if the database already holds that fit from a session.
+2. Fixed by PyAutoFit#1908 (`complete/2026/12/database-folders-added-twice.md`): adding the same graph folder to a database twice.
 3. **A `FactorGraphModel` inside another `FactorGraphModel`** fails with `AttributeError: Analysis has no attribute analysis`, also without a session.
 
 For the third, a clear error when the graph is made is enough if support is not simple.
