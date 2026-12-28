@@ -52,3 +52,24 @@ The human: "test whether it helps gradient searches on RTU but I am happy to be 
 2. *Hamiltonian trajectories.* From 32 draws of a Gaussian approximation at each arm's best model, the same momenta, 8 leapfrog steps, at step sizes 0.4, 0.2 and 0.1. The option helps if the mean acceptance is higher by at least 0.05 at any of them and the 95 % bootstrap interval of the paired difference excludes 0. Prediction: without it, the energy error stops falling as the step size falls.
 
 One lens and one noise draw, so a result is for this case only.
+
+## Result of the gradient search test (2026-12-28)
+
+**It helps gradient searches on RTU, in the one case tested.** One simulated Euclid-like lens (1528 pixels, peak S/N 32, no lens light), RTU image mesh 20x20, 8 free parameters. The rules were written in PyAutoMind before the runs.
+
+| Same starts and settings | Off (as now) | On |
+|---|---:|---:|
+| L-BFGS starts within 1 of the best log posterior found with the same option | 3 of 12 | 11 of 12 |
+| L-BFGS runs which stopped on an error or the call limit | 10 of 12 | 0 of 12 |
+| Adam (150 steps) starts within 1 of that best | 0 of 12 | 0 of 12 |
+| Trajectory acceptance, step size 0.4 | 0.42 | 0.77 |
+| Trajectory acceptance, step size 0.2 | 0.73 | 0.97 |
+| Trajectory acceptance, step size 0.1 | 0.71 | 0.997 |
+| Median energy error, step size 0.1 | 0.94 | 0.007 |
+
+- The trajectories are 32 sets of 8 leapfrog steps, the moves which NUTS makes. Without the option the energy error stops falling as the step gets smaller, which is what jumps do.
+- Each arm used the centre and scaling of its own best model. In a control added after seeing the results, off was given the centre and scaling of on: acceptance 0.23, 0.83 and 0.84, still lower at every step size.
+- One start (of 12) still failed with the option on, stuck far from the lens.
+- Not tested: a full NUTS run, PyAutoFit's own gradient searches (this used SciPy's L-BFGS and Optax's Adam on the PyAutoLens likelihood), real data, lens light, or other meshes.
+
+Nautilus with the option on, seeds 1 and 2: log evidence 1905.39 and 1905.25. The two fits with it off were still running.
