@@ -1,3 +1,17 @@
+# `Adapt` can count rays smoothly, as an option
+
+Shipped as PyAutoLabs/PyAutoArray#799 (merged 2026-12-28 on the human's explicit command), for PyAutoLabs/PyAutoArray#798. `smooth_counts=True` divides the signal of a mesh pixel by the summed interpolation weights instead of the number of rays. It is off by default.
+
+- The known RTU jump of 2.79 in log likelihood fell to 0.0000007.
+- Gradient searches on RTU, one simulated Euclid-like lens: 11 of 12 L-BFGS starts reached the best fit instead of 3 of 12, and leapfrog trajectories were accepted more often at every step size.
+- Whole Nautilus fits of the same lens, two seeds each: log evidence up by about 3.3, lens parameters moved by at most 0.4 sigma.
+
+Not in this PR: the change of the default and the Matern kernels, which are the follow-up task `smooth-ray-counts-default`. A real lens has not been tried.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/799
+
+## Original prompt
+
 # Rectangular meshes: remove the likelihood steps caused by counting rays in `Adapt`
 
 Type: research
