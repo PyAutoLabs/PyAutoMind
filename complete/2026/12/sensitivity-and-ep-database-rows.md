@@ -1,3 +1,19 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1907
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1907
+
+Merged on the human's command in chat ("prm it once it's green").
+
+- **What changed:** each fit of a sensitivity mapping or of expectation propagation has a database row of its own. Its identifier also depends on the run and the folder of the fit in it. What fits write to disk is the same.
+- **New errors:** two runs with the same identifier but other data (use a different `unique_tag`), and a database of an earlier version with a mixed row, if the run is added again (build it again).
+- **Any fit which is added again:** the row gets all values of the output added last. It kept the old log likelihood and samples. An unfinished output does not replace a finished fit, and the samples are kept if `samples.csv` was deleted.
+- **Older databases:** a row without a path prefix becomes entirely that of the output of the same name added last.
+- **Left:** `draft/bug/autofit/adding_a_grid_or_graph_folder_twice.md`. One cell of a mapping with a unique tag, copied without the folder of the mapping, gets new rows.
+- **Review:** after every commit, by a separate agent. It found three faults in the revisions, all fixed.
+
+## Original prompt
+
 # Fits of sensitivity mapping and EP share a database row
 
 Type: bug
