@@ -183,3 +183,45 @@ The ring works, so Voronoi cells cut off at the outer edge are not needed.
 At the middle step, which the rule is for, the formula has an effect and the size does not have a clear one. The optimiser counts point the same way but do not pass the rule. So `distance` did better because of its formula, which has no jump of 2.8 at the outer edge, and not because its crosses are smaller. The two formulas also differ in how the size is shared among the pixels, which this test does not separate from the jumps.
 
 **Search tests, optimiser, ring + penalty on the gradient: 4 of 12 starts within 1 of the best (1940.7). It fails the rule (5).** It has no jumps, so they are not the reason. Three of the other eight converged to a local maximum with the wrong lens (scores 1588, -661 and -1032) and five ran out of their 200 evaluations. Added after this result, as a diagnosis and not for the count: those of the five are continued with 400 more evaluations, and the default gets its trajectories again with the common curvature.
+
+## Correction, 2026-12-28: the trajectories with one shared curvature are not a fair comparison
+
+**The answer of phase 1 above is withdrawn.** All arms used the curvature of the `distance` arm. That favours the `distance` arms:
+
+- Ring + `voronoi` has no jumps, but accepts 0.03 at step 0.2, less than `voronoi` with them (0.36). Its energy errors there have a median of +243. That is a step too large for its curvature, and not roughness.
+- For the default and ring + `voronoi`, 68 % and 66 % of the draws at step 0.1 end with an energy lower by more than 0.5, because the draws start too far out. The usual acceptance counts each of those as 1, which gives 0.81 and 0.89. Counting an error of either sign, exp(-|dH|), gives 0.22 and 0.28. The other arms have 0.48 to 0.74.
+- On the lines scanned, `voronoi` + `edge` jumps by 0.004 at most (first model), and not by 2.8. The 2.8 is from the earlier record.
+
+So whether the formula or the jumps made `distance` better is open again. The optimiser counts do not depend on this.
+
+One job was also killed for lack of memory: the default has 28 draws of 32 with the shared curvature. Four runs with gradients were up at once; now at most three.
+
+**Repeat, rules written before its runs.** Each arm gets its own curvature at its own best model, from gradients half a standard deviation to each side, in two passes, so that single jumps and kinks average out (`metric2.py`). Same 32 draws, steps and length. All arms are rerun, the default included.
+
+- An effect counts if the usual acceptance passes the rule as before (at least 0.05, 95 % interval excluding 0; step 0.2 for phase 1, any step against the default for phase 4), and exp(-|dH|) changes in the same direction at the same step.
+- Phase 1 compares the same four arms. If ring + `voronoi` then beats `voronoi` at step 0.2, removing the jumps helps by itself.
+- Prediction: ring + `voronoi` between 0.6 and 0.95 at step 0.2. No prediction for phase 1.
+
+This is chosen after seeing results, so it is weaker evidence than a first run.
+
+## Results, 2026-12-28, second part
+
+**Scan, complete lines only** (largest jump; 2e-5 is the smallest the scan can rule out):
+
+| | Lens 1 | Lens 2 | Lens 3 (HST resolution) |
+|---|---:|---:|---:|
+| Default | 24 (6 lines) | not run | not run |
+| `KNNBarycentric` | 10 (3 lines) | not run | not run |
+| `voronoi` + `edge` | 0.004 (3 lines) | not run | not run |
+| Ring + `voronoi` | below 2e-5 (6 lines) | below 2e-5 (6 lines) | not run |
+| Ring + penalty on the gradient | below 2e-5 (6 lines) | below 2e-5 (6 lines) | below 2e-5 (2 lines) |
+| Ring + `distance` | below 2e-5 (6 lines) | below 2e-5 (6 lines) | not run |
+| Ring + Matern | below 2e-5 (6 lines) | not run | not run |
+| Matern + `edge`, no ring | below 2e-5 (6 lines) | not run | not run |
+
+- The prediction for Matern without the ring was wrong: it passes. All it needs is in the library already. So it takes the place of ring + Matern in the search tests, after a scan of lens 2.
+- `KNNBarycentric` fails, as predicted.
+
+**Optimiser.** Ring + `voronoi`: 6 of 12 starts within 1 of the best (1905.8). It passes the rule (5). `voronoi` without the ring had 5, so the ring itself adds little here.
+
+**Continued starts of ring + penalty on the gradient** (diagnosis, not counted). With up to 400 more evaluations one of the four tried reaches the best (1917 to 1940.7). The others stop at 1912, 1358 and 914. So most of what is lost is other local maxima, which smoothness does not cure.
