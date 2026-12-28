@@ -9,7 +9,7 @@ Autonomy: supervised
 Priority: normal
 Status: formalised
 Consequence: judge
-Witness: `test_sigusr1_then_sigterm_in_a_fitting_process` passes in 100 of 100 runs, and a new test sends SIGTERM while the handler of SIGUSR1 still runs.
+Witness: `test_sigusr1_then_sigterm_in_a_fitting_process` passes in 100 of 100 runs, and a new test in which SIGTERM comes inside a `__del__` exits with 143.
 Review-minutes: 9
 Unattended: ready
 Lane: any
@@ -23,9 +23,22 @@ A batch scheduler sends SIGUSR1 as a warning and SIGTERM to stop a fit. If SIGTE
 
 - It also failed in the CI of PyAutoFit#1910 (two legs) and PyAutoFit#1912 (one leg) on 2026-12-28, which change only `autofit/graphical` and the Gamma and Beta messages.
 
-## Where to look
+## Cause
 
-Not found yet. The test sends SIGTERM as soon as the state `timeout_pending` is on disk, so it can come while the handler of SIGUSR1 is still flushing the checkpoint or writing the record. Look for what swallows a `SystemExit` raised there.
+The handler of SIGTERM raises `SystemExit` wherever the main thread is. If that is inside a `__del__`, Python prints the exception and drops it, and the fit goes on. The stderr of a failed run (1 of 312 runs with forked fits, 2026-12-28):
+
+```
+Exception ignored in: <function ZipFile.__del__ at 0x7f1a9bfbe8e0>
+  File "autofit/non_linear/status/signals.py", line 80, in handler
+    sys.exit(EXIT_SIGTERM)
+SystemExit: 143
+```
+
+A `ZipFile` is deleted soon after SIGUSR1, probably by the checkpoint that its handler writes, and the test sends SIGTERM at that moment. The same can happen in a garbage collection callback.
+
+## What to do
+
+Do not depend on one exception. For instance, the handler also sets a flag that the next likelihood call checks and exits on. The new test can raise SIGTERM inside a `__del__`, which fails on `main` every time.
 
 The test can also turn CI red by chance.
 
