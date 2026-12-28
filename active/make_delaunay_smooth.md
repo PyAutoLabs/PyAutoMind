@@ -225,3 +225,5 @@ This is chosen after seeing results, so it is weaker evidence than a first run.
 **Optimiser.** Ring + `voronoi`: 6 of 12 starts within 1 of the best (1905.8). It passes the rule (5). `voronoi` without the ring had 5, so the ring itself adds little here.
 
 **Continued starts of ring + penalty on the gradient** (diagnosis, not counted). With up to 400 more evaluations one of the four tried reaches the best (1917 to 1940.7). The others stop at 1912, 1358 and 914. So most of what is lost is other local maxima, which smoothness does not cure.
+
+**Changed before any draw of the repeat.** The own curvature of the default (-701 and -41 at its best model) and of ring + penalty (-13) is negative in some directions, so their best models are not smooth maxima. `metric2.py` first replaced a negative curvature by 1, which would start draws far outside the posterior. It now takes the size of the curvature without its sign, at least 1.
