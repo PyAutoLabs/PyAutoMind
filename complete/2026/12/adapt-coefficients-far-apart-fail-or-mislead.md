@@ -1,3 +1,16 @@
+# Should models with far-apart Adapt coefficients still be allowed? Yes, by the human's decision
+
+Shipped 2026-12-28 on the human's "leave the far-apart coefficients allowed, then /prm": PyAutoLabs/autolens_profiling#602. The library is unchanged.
+
+- **Not every returned evidence is right.** Of 168 values over six likelihoods, 11 are too high by 0.3 to 24 against 32-digit arithmetic. All have an outer coefficient at least 1e7 times the inner. The error is in the determinant of the regularization matrix.
+- **None is near a good fit.** The 11 are at least 11,000 below the best model in log evidence. The failed models are at least 3,400 below, except two that even 32 digits cannot compute.
+- **Faint source.** With the group's source dimmed to a signal-to-noise of 15, every value near the top is right.
+- **Not chosen:** limiting the outer coefficient to 1e5 times the inner. It removes every wrong value and failed imaging draw found, but no interferometer failure, cuts 16% to 21% of the prior and changes every fit's evidence. Narrower priors cut 74% or more. Rejecting by an estimated rounding error misses 3 of the 11.
+
+**Not tested:** a full search, a faint source with several galaxies or interferometer data, the JAX route. Note: `wiki/research/adaptation_far_apart_coefficients.md` in autolens_profiling; script: `scripts/misc/hazards/exact_evidence.py`.
+
+## Original prompt
+
 # Should models with far-apart Adapt coefficients still be allowed?
 
 Type: research
