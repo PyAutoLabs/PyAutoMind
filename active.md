@@ -49,8 +49,8 @@
 - prompt: active/ep_scaling_community_48.md
 - repos:
   - PyAutoFit (no branch — umbrella; each PR claims at its own /start_dev)
-- split: @mwiet opens PR 1a (name dedupe, item 3); maintainers do PR 1b (matrixabs NotADirectoryError typo + factor_step catch) and PRs 2-7, crediting the reporter; tag @mwiet to test each at scale
-- next: PyAutoFit#1904 (open, waits for the human's review) does PR 1b and PRs 2-6 in one, from the cloud Growth shift PyAutoMind#671. Left after its merge: PR 1a by @mwiet, PR 7 (batched factor_step), which needs a human decision on the 2026-09-09 no-pool ruling, and asking @mwiet to test at scale
+- split: maintainers do all of it, crediting the reporter. PR 1a (name dedupe) was to be @mwiet's; none was open on 2026-12-28 and the human asked us to do it
+- next: PyAutoFit#1904 (open, waits for the human's review) does PRs 1a, 1b and 2-6 in one, from the cloud Growth shift PyAutoMind#671. Left after its merge: PR 7 (batched factor_step), filed as `draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md`, and telling @mwiet that 1a is done and asking for a test at scale
 
 ## adopt-setup-flag-when-revived
 - issue: https://github.com/PyAutoLabs/euclid_detailed/issues/1

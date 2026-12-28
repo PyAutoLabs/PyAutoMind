@@ -16,6 +16,7 @@ Witness: an EP run over N AnalysisFactors with a JAX likelihood logs "JAX jit co
 Review-minutes: 3
 Unattended: ready
 Lane: any
+Blocked-by: PyAutoFit#1904
 Filed: 2026-09-17
 
 **Cloud Growth shift on EP, 2026-12-28 (PyAutoMind#671):** done in PyAutoFit#1904 (open) for the searches that sample the likelihood (nested samplers). MCMC searches and minimizers are left, in `draft/feature/autofit/reuse_the_compiled_likelihood_for_every_kind.md`. Close this when #1904 is merged.

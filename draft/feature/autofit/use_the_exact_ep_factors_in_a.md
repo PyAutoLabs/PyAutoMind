@@ -17,14 +17,14 @@ Witness: a `FactorGraphModel` with a `LinearGaussianFactor` between its priors i
 Review-minutes: 10
 Unattended: needs-slicing
 Lane: any
+Blocked-by: PyAutoFit#1904
+Filed: 2026-12-28
 
 `LinearGaussianFactor`, `TruncatedNormalFactor`, `PoissonCountFactor` and `BinomialFactor` exist in `autofit.graphical` with exact updates. What is left of the plan in PyAutoFit#1338:
 
 1. The declarative interface was not made for them: `FactorGraphModel` expects factors with a `prior_model`, and they need `EPOptimiser.from_meanfield` or an explicit `ExactFactorFit()`.
 2. The IC50-shaped script of work package 2, with timings from `ep_history.csv`. One `LinearGaussianFactor` per dataset gives widths of the shared weights about 9% too small, because EP's messages are diagonal. One factor over all datasets is exact. The script should show both.
 3. `LinearGaussianFactor` has no plates, so a `StochasticEPOptimiser` cannot split it.
-
-Related: `draft/feature/autofit/ep_lbfgs_jax.md` asks for faster IC50 fits but states no target.
 
 ## Slices
 

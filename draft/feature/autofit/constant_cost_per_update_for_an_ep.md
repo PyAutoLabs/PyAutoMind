@@ -1,4 +1,4 @@
-# Constant cost per update for an EP variable shared by very many…
+# Constant cost per update for an EP variable shared by very many factors
 
 Type: feature
 Target: PyAutoFit
@@ -16,29 +16,13 @@ Witness: on a star graph the time per update of the factor on the shared variabl
 Review-minutes: 10
 Unattended: needs-slicing
 Lane: any
-
-# Constant cost per update for an EP variable shared by very many factors
-
-Type: feature
-Target: PyAutoFit
-Repos:
-- PyAutoFit
-Themes:
-- graphical-ep
-Difficulty: medium
-Autonomy: supervised
-Priority: normal
-Status: formalised
-Consequence: judge
-Witness: on a star graph the time per update of the factor on the shared variable is roughly the same with 800 and with 12,800 leaves, and the final means and sigmas agree with the present code to 1e-10.
-Review-minutes: 10
-Unattended: needs-slicing
-Lane: any
+Blocked-by: PyAutoFit#1904
+Filed: 2026-12-28
 Community: https://github.com/PyAutoLabs/.github/discussions/48
 
 After the index of PyAutoFit#1823, an update of a leaf factor takes about 2 ms whatever the size of the graph. The factor on the shared variable still multiplies all its messages: 15 ms with 200 leaves, 52 ms with 800, 193 ms with 3,200 and 449 ms with 12,800. With 10^5 leaves that is seconds per update.
 
-A running total of the natural parameters makes it constant. **This needs a decision, because it changes the rounding**, so results are no longer identical to the last bit. A total that is recomputed once per sweep bounds the drift.
+A running total of the natural parameters makes it constant. It changes the rounding, so results are no longer identical to the last bit. **The human accepted this on 2026-12-28 (PyAutoMind#671, question 3).** A total that is recomputed once per sweep bounds the drift.
 
 Smaller costs of the same kind: `DynamicUpdater` builds a full mean field on every update, `FactorGraph.all_variables` is quadratic once per graph, and a non-finite evidence (MCMC factors) falls back to a sum over all messages.
 
