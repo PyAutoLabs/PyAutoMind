@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3050 records across 12 buckets.
+3055 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -255,6 +255,8 @@ markers; everything below GENERATED is rebuilt.
 - [elliptical-singular-deflections](2026/12/elliptical-singular-deflections.md)
 - [emcee-and-zeus-stop-early-on-resume](2026/12/emcee-and-zeus-stop-early-on-resume.md)
 - [env-test-mode-token](2026/12/env-test-mode-token.md)
+- [ep-analysis-level-compile-cache](2026/12/ep-analysis-level-compile-cache.md)
+- [ep-analytic-updates](2026/12/ep-analytic-updates.md)
 - [ep-conformance-stale-known-failure](2026/12/ep-conformance-stale-known-failure.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)
 - [ep-lbfgs-jax](2026/12/ep-lbfgs-jax.md)
@@ -266,6 +268,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-moments-uniform-scale-outer-window](2026/12/ep-moments-uniform-scale-outer-window.md)
 - [ep-output-identity](2026/12/ep-output-identity.md) — closed
 - [ep-refuse-point-searches](2026/12/ep-refuse-point-searches.md) — closed
+- [ep-scaling-community-48](2026/12/ep-scaling-community-48.md)
 - [ep-tied-prior-count](2026/12/ep-tied-prior-count.md)
 - [ep-tutorial-converging-search](2026/12/ep-tutorial-converging-search.md)
 - [ep-workspace-unpark](2026/12/ep-workspace-unpark.md)
@@ -438,6 +441,7 @@ markers; everything below GENERATED is rebuilt.
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
+- [model-figures-ep-overlays](2026/12/model-figures-ep-overlays.md)
 - [model-identifier-array-values](2026/12/model-identifier-array-values.md) — The model identifier hashes JAX arrays and NumPy scalars by value, like the equal Python value. Before, differ…
 - [multi-dataset-mask-loop](2026/12/multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
@@ -627,6 +631,7 @@ markers; everything below GENERATED is rebuilt.
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
+- [stop-ep-runs-with-truncated-priors-on](2026/12/stop-ep-runs-with-truncated-priors-on.md)
 - [sub-slim-indexes-for-pix-index-padding](2026/12/sub-slim-indexes-for-pix-index-padding.md)
 - [subhalo-traced-with-analysis-cosmology](2026/12/subhalo-traced-with-analysis-cosmology.md) — a subhalo behind the lens is traced with the model's cosmology, not the analysis's.
 - [targetspec-final-scale](2026/12/targetspec-final-scale.md)

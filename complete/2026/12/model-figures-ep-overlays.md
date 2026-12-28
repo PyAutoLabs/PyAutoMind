@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1904
+
+Cloud Growth shift on EP of 2026-12-28. Merged on the human's command in chat ("Yes prm and wrap this all up"), as 36a850779.
+
+- **What changed:** `EPPlotter.figure(kind="state", overlays=("mean_std", "precision", "kl"))`, or the config key `model_figure_ep_overlays`. Off by default.
+- **Test of the default figure:** it compares the text and lines of the figure, not a hash of its pixels, which differs between machines.
+
+## Original prompt
+
 # Model figures — optional EP state overlays (mean ± std, precision, KL sparklines)
 
 Type: feature

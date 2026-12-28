@@ -17,7 +17,6 @@ Witness: none for the whole; each slice carries its own.
 Review-minutes: 20
 Unattended: needs-slicing
 Lane: any
-Blocked-by: PyAutoFit#1904
 Filed: 2026-12-28
 Community: https://github.com/PyAutoLabs/.github/discussions/48
 
