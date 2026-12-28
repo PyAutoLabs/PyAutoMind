@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3049 records across 12 buckets.
+3050 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -578,6 +578,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-site-stage-fit-gallery](2026/12/results-site-stage-fit-gallery.md)
 - [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
+- [scraped-fits-with-the-same-name](2026/12/scraped-fits-with-the-same-name.md)
 - [search-internal-of-its-own-fit](2026/12/search-internal-of-its-own-fit.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
 - [searches-with-different-names-share-a-row](2026/12/searches-with-different-names-share-a-row.md)
