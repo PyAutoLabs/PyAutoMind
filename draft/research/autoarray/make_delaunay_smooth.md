@@ -1,0 +1,97 @@
+# Make the likelihood of a Delaunay mesh smooth
+
+Type: research
+Target: PyAutoArray
+Repos:
+- PyAutoArray
+- autolens_profiling
+Themes:
+- pixelization
+Difficulty: large
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: a results note gives, for every variant tried on at least three lenses, the largest jump left, the L-BFGS and trajectory results against RTU and the cost of a likelihood, and names one variant to use or says that none is worth it.
+Review-minutes: 25
+Unattended: needs-slicing
+Lane: any
+Filed: 2026-12-28
+
+The human, 2026-12-28, in chat: "give me a follow up prompt to more extensively investigate how to make Delaunay smooth".
+
+**Question.** Can a Delaunay source have a likelihood with no jumps, so that gradient searches work on it as they do on RTU, without a worse source or a much slower likelihood? If so, which variant, and should it be a default?
+
+## What is known
+
+One simulated Euclid-like lens, 430 mesh points, `AdaptSplit` with smooth ray counts. Full record: `active/delaunaynn_likelihood_steps_from_split_areas.md`, or `complete/2026/12/` once it is closed. Library: PyAutoLabs/PyAutoArray#805.
+
+| | L-BFGS starts at the best fit | Trajectory acceptance, middle step | Largest jump |
+|---|---:|---:|---:|
+| `Delaunay` | 1 of 12 | none useful | 2.2 |
+| `DelaunayNN` | 1 of 12 | 0.50 | 2.8 |
+| `DelaunayNN`, `voronoi` + `edge` | 5 of 12 | not run | 2.8, rare |
+| `DelaunayNN`, `distance` + `edge` | 8 of 12 | 0.74 | 0.02 |
+| RTU with `Adapt` | 11 of 12 | 0.97 | below 1e-6 where the old count jumped by 2.8 |
+
+Where the jumps come from:
+
+1. **Interpolation** (`Delaunay` only). Linear interpolation in triangles jumps when two triangles swap their shared edge. The natural-neighbour weights of `DelaunayNN` do not. This is built into the triangles, so plain `Delaunay` cannot be repaired without replacing its weights or holding its triangles fixed.
+2. **Areas of the split cross** (both). A third of the area of the touching triangles jumps at a swap. `split_areas` replaces it.
+3. **The outer edge** (both). Outside points take the nearest vertex. `outside_hull="edge"` repairs that, on `DelaunayNN` only.
+4. **A pixel joining or leaving the outer edge** (both). Not repaired: 0.02 with `edge`, and up to 2.8 with `voronoi`, which switches its formula there.
+5. **The last ray leaving a pixel** (any mesh). Repaired by the fade in #805.
+
+Do not repeat these. Do not judge a variant by its best log posterior: `distance` scored 34 higher mostly because it is another regularization.
+
+## Before anything else
+
+- Check that #805 is merged, or work on its branch.
+- Scripts and results: `scripts/misc/hazards/delaunay_smooth/` on the branch `claude/optimistic-lamport-a2t7zf` of `autolens_profiling` (no PR). Start with its `README.md`. `dcheck.py` must reproduce the stored scores.
+- Write the variants, the rules and the predictions here before the runs that decide.
+
+## Phase 1: smooth, or smaller crosses?
+
+`distance` puts its crosses about 30 % closer in than the default. That alone may be why it did better than `voronoi`. Run both with `areas_factor` changed so that their median cross has the same size, at the default size and at the smaller one. Same 12 starts and 32 draws. This decides which of the next ideas matters.
+
+## Phase 2: remove the outer edge
+
+Try in this order and stop at the first which leaves no jump above 1e-4 along six lines through two models:
+
+1. **A ring of fixed outer points.** Put the zeroed edge points in the source plane, on a circle or ellipse which moves smoothly with the traced points and always contains them. The outer edge is then always the ring, no pixel can join it and no ray is outside it, so causes 3 and 4 both go. Check what a far ring does to pixels next to it, and that the ring stays zeroed.
+2. **Voronoi cells cut off at the outer edge.** Their area does not switch formula when a pixel reaches the edge.
+
+## Phase 3: other ways to the same end
+
+Each is a short trial with the jump scan first, and the search tests only if the scan is clean.
+
+- **No split cross at all.** `DelaunayNN` with a Matern kernel regularization (`MaternAdaptKernel`) uses only distances between pixels, so cause 2 is gone with code that exists today. Do this one first.
+- **Smoothness from the interpolation itself**: a penalty on the gradient of the natural-neighbour source, integrated over the source plane.
+- **Triangles held fixed.** Choose the triangles at one model, hold them while a search runs, then update them. Exact gradients for plain `Delaunay` between updates. Say when a held triangle folds over, and what the evidence then means.
+- **Cheaper smooth weights** (Laplace weights, from the lengths of Voronoi edges over distances) if natural neighbours turn out to be the slow part. `KNNBarycentric` exists: scan it as it is, for comparison.
+
+Also list the places where the likelihood has a kink and no jump (the largest-pixel normalisation of the signals, the positive-only solver, the border relocator, a ray passing through a mesh point). Say whether any of them limits the trajectories once the jumps are gone. This would explain the gap to RTU.
+
+## Phase 4: is it worth using?
+
+Take at most two variants, and compare them with `DelaunayNN` as it is and with RTU:
+
+- **Lenses:** the simulated one, a second simulated one with a different source and noise, one at HST resolution, one with several lens galaxies (jumps there have a median of 19: `draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md`), and at least one real lens.
+- **Rule for the optimiser:** at least 4 more of 12 starts within 1 of the best of their own variant than with the default.
+- **Rule for the trajectories:** mean acceptance higher by at least 0.05 at any step size, with a 95 % interval which excludes 0.
+- **Same science:** Nautilus, two seeds, old and new. Lens parameters within 1 sigma. Report the shift of the evidence, which will not be zero.
+- **Cost:** a whole likelihood and its gradient, at 400 and 1,500 mesh points, on a CPU and on the A100. The options in #805 add about 40 % to the mesh step alone on one CPU core.
+- **A real gradient sampler** (NUTS), as effective samples per second against RTU. Trajectories were only a stand-in.
+
+Phases 1 to 3 fit in a cloud session: one run with gradients takes about 3.5 GB, so at most three at once on 16 GB. The real lens, the A100 and the Nautilus fits at size need the laptop or RAL.
+
+## Stop early if
+
+- No variant leaves jumps under 1e-4 on two lenses. Then say what is left and recommend RTU.
+- The best variant is smooth but its trajectories stay well below RTU, and no kink explains it.
+
+## Rules
+
+- New behaviour is an option which is off by default, and must not change the identifier of fits which do not use it. #805 shows how.
+- Changing a default is the human's decision, after a real lens.
+- Draft PRs only. If Heart is RED, ask before any library change.
