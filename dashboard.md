@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 329 |
+| [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 28 |
 
@@ -89,6 +89,14 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md">MGE fits are wrong for data in counts</a> — autoarray · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> — autofit · medium · supervised · high</summary>
 
 ```
@@ -101,14 +109,6 @@ Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stal
 
 ```
 Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> — autonerves · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md
 ```
 
 </details>
@@ -177,7 +177,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 66
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 69
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2087,7 +2087,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 241 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 243 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2780,7 +2780,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 43</summary>
+<summary><b>bug</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2790,18 +2790,18 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> — autofit · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md">MGE fits are wrong for data in counts</a> — autoarray · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
+Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
 ```
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autonerves/workspace_sweep_red_48998392754.md">Workspace sweep red on main: run 48998392754</a> — autonerves · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> — autofit · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/bug/autonerves/workspace_sweep_red_48998392754.md
+Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
 ```
 
 </details>
@@ -2850,6 +2850,14 @@ Use the start-dev skill. draft/bug/autoarray/jax_sparse_imaging_operator_fails_w
 
 ```
 Use the start-dev skill. draft/bug/autoarray/overlay_image_mesh_loses_points_if_the.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md">Remove the fixed 1e-8 from ConstantZeroth</a> — autoarray · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md
 ```
 
 </details>
@@ -3058,6 +3066,14 @@ Use the start-dev skill. draft/bug/autoreduce/match_candidates_builds_a_full_dis
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/ci_verdict_can_read_green_before_actions.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/pyautobrain/ci_verdict_ignores_how_recently_a_commit.md">ci-verdict ignores how recently a commit was pushed</a> — pyautobrain · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/pyautobrain/ci_verdict_ignores_how_recently_a_commit.md
 ```
 
 </details>
@@ -3735,7 +3751,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-131 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+130 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3780,11 +3796,11 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 91 more_
+- _… and 90 more_
 
 </details>
 
-60 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+63 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3805,6 +3821,8 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/a_source_mesh_split_into_separate_regions.md` — unknown theme keyword(s): regularization
 - `draft/bug/autoarray/batched_jit_vmap_b50_wrong_log_likelihood_a100.md` — unknown theme keyword(s): jax, inversion
 - `draft/bug/autoarray/jax_sparse_imaging_operator_fails_with_two.md` — unknown theme keyword(s): inversion, jax
+- `draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md` — unknown theme keyword(s): inversion
+- `draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md` — unknown theme keyword(s): regularization, evidence
 - `draft/bug/autofit/graph_fits_with_a_database_session_crash.md` — unknown theme keyword(s): database, factor-graph
 - `draft/bug/autofit/nautilus_refuses_one_parameter_prior_factors_in_ep.md` — unknown theme keyword(s): nautilus
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
@@ -3823,6 +3841,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoreduce/match_candidates_builds_a_full_distance_array.md` — unknown theme keyword(s): psf, memory
 - `draft/bug/pyautobrain/attention_session_blocks_under_accept_edits.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/bug/pyautobrain/ci_verdict_can_read_green_before_actions.md` — unknown theme keyword(s): ci-verdict
+- `draft/bug/pyautobrain/ci_verdict_ignores_how_recently_a_commit.md` — unknown theme keyword(s): ci-verdict
 - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/bug/pyautobrain/intake_crashes_if_the_workspace_root_has.md` — unknown theme keyword(s): intake
 - `draft/refactor/autofit/ep_analysis_level_compile_cache.md` — unknown theme keyword(s): jax

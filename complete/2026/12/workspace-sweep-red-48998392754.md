@@ -1,3 +1,13 @@
+- completed: 2026-12-28
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Retired on 2026-12-28 on the human's "yes" in chat (question 6 of PyAutoMind#670). No new work was needed.
+
+- **Checked on 2026-12-27:** its three scripts (`interferometer/jax_likelihood/rectangular_dspl.py`, `interferometer/nufft.py`, `point_source/visualization/modeling_visualization_jit.py`) pass on `main` in smoke mode.
+- **Later sweeps:** those of 21 to 25 December were green. Those of 26 and 27 December were red only for the double source plane scripts, whose reference values were updated in PyAutoLabs/autolens_workspace_test#407.
+
+## Original prompt
+
 # Workspace sweep red on main: run 48998392754
 
 Type: bug
