@@ -1,3 +1,16 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoReduce/pull/166
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoReduce@https://github.com/PyAutoLabs/PyAutoReduce/pull/166
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** `match_candidates` uses a k-d tree. 50,000 candidates and 5,000 stars add 2 MB, where 300 stars added 458 MB before.
+- **Effect:** the same matches on about 29,000 random catalogues. The one difference: a candidate at a NaN position is ignored, where it used to remove every match.
+- **Not run:** a real ACS reduction.
+
+## Original prompt
+
 # match_candidates builds a full distance array
 
 Type: bug

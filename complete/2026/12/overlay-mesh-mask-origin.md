@@ -1,3 +1,16 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/800
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/800
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the `Overlay` image mesh covers a mask whose origin is not (0, 0). It lost points, or all of them. `Hilbert` had a similar fault, fixed too. Mesh points beyond the edge of the mask array no longer count as pixels on the opposite side.
+- **Effect:** `Overlay` and default `Hilbert` fits with such a mask get another mesh, so their evidences change. Other fits do not change.
+- **Follow-up:** `Hilbert(frame_independent=False)` uses the pixel scale of the mask, not of the adapt image.
+
+## Original prompt
+
 # Overlay image mesh loses points if the origin is not (0, 0)
 
 Type: bug

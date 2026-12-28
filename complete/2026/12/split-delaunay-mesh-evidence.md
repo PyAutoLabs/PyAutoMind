@@ -1,3 +1,17 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/800
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/800
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** a Delaunay mesh split into separate regions gives the right evidence. It raised a `LinAlgError` or gave a wrong one. The regions are joined by the shortest link between them.
+- **Decision:** handled, not rejected, because finding the regions costs about 0.05% of a fit.
+- **Checked:** split meshes agree with high-precision arithmetic to 1.3e-9 on NumPy and JAX. 832 ordinary one-source fits are bit-identical to `main`.
+- **Known limit:** a source plane that collapses to a line without splitting can have evidence terms off by up to 0.12 at a coefficient of 1000 on NumPy.
+
+## Original prompt
+
 # A source mesh split into separate regions breaks the evidence
 
 Type: bug

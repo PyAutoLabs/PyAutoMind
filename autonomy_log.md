@@ -772,7 +772,7 @@ close-out since PyAutoBrain#364) stays listed below and is named as uncounted.
 Its protocol, power calculation and pre-registered rule are in
 `complete/2026/09/prm-shadow-row-notify-tier.md` (under `## Original prompt`).
 
-Count toward 20: 71 (stage 1: 71, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 155; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
+Count toward 20: 71 (stage 1: 71, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 158; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 Count toward 20: 70 (stage 1: 70, stage 2: 0) — window re-scoped to tier `glance` 2026-10-02; first `glance` row: 2026-10-06; earlier rows not counted (the tier-`notify` window, closed 2026-10-02, and legacy): 14; left out by merge actor (human-/prm / in-turn-human-commanded): 91; window reached — ruled 2026-11-04: `glance` granted, narrowed (unattended merges count in the stage-2 sub-window below)
 
 **Re-marked 2026-11-12 (human ruling on the M1.4 recount, programme session):** 30 rows of the 2026-10-02 → 11-03 window whose completion records say the merge was a human-typed `/prm` now carry merge actor `human-/prm` and are left out of the count (AUTONOMY.md "Ledger accuracy"; "Merge actor and random audit — 2026-11-12"). The recount named 31; `fixed-model-json` (PyAutoFit#1708) stays counted under the 2026-11-04 ruling that names it. Recount: `python3 scripts/lifecycle.py shadow-recount -v`.
@@ -1044,6 +1044,9 @@ week, never a hand-picked one.
 | 2026-12-27 | ci-verdict-followups (PyAutoBrain#973) | glance | tests full suite 6428 passed / smoke n/a / review separate agent clean / heart not read / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
 | 2026-12-27 | premise-check-followups (PyAutoBrain#973) | glance | tests full suite 6428 passed / smoke n/a / review separate agent clean / heart not read / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
 | 2026-12-27 | prompt-sync-literal-paths (PyAutoMind#668 / PyAutoBrain#973 / autolens_profiling#599) | glance | tests full suite 1093 passed / smoke n/a / review separate agent clean / heart not read / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
+| 2026-12-28 | seed-joint-aggregator-offset-drawer (autolens_workspace_test#408) | glance | tests n/a (script only) / smoke green (48 scripts, CI) / review separate agent clean / heart not frozen, verdict not read / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
+| 2026-12-28 | visualization-warmup-all-analyses (PyAutoGalaxy#931 / PyAutoLens#991) | glance | tests full suites pass (Galaxy 4146, Lens 1929) / smoke green (48 scripts) / review separate agent clean / heart not frozen, verdict not read / witness held (run after the merge) | merged-unchanged | 1 | in-turn-human-commanded |  |
+| 2026-12-28 | mge-breakdown-linear-gaussians (autolens_profiling#600) | glance | tests tooling and gradient 609 passed / smoke n/a / review separate agent clean / heart not frozen, verdict not read / witness held | merged-unchanged | 1 | in-turn-human-commanded |  |
 
 ## Unattended `glance` sub-window (stage 2) — opened 2026-11-04
 

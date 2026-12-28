@@ -1,3 +1,17 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/991
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/991
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the potential correction evidence uses the pseudo-determinant of the regularization matrix, as `FitImaging` does.
+- **Effect:** log evidences with a `Constant` or `Adapt` type source rise by a constant 9.21, so do not compare them with earlier ones. At very small coefficients the old values were wrong by far more (258 in one test at 1e-6).
+- **Also:** two pixelizations that both leave the source level free, in one fit, now stop the search with a clear error.
+- **Checked:** high-precision arithmetic agrees to 3e-9. `subhalo_recovery_evidence.py` was run only for its one-shot half.
+
+## Original prompt
+
 # Potential correction should use the pseudo-determinant
 
 Type: bug

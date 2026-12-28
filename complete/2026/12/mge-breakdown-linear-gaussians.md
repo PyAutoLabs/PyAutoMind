@@ -1,3 +1,14 @@
+- completed: 2026-12-28
+- pr: https://github.com/PyAutoLabs/autolens_profiling/pull/600
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the MGE imaging breakdown and runtime scripts record 40 linear Gaussians, not 0. **Witness held.** The breakdown states the two limits the prompt named.
+- **Not updated:** 57 wiki setup pages keep a count of 0 until they are run again.
+
+## Original prompt
+
 # The MGE breakdown records 0 linear Gaussians for a model with 40
 
 Type: bug

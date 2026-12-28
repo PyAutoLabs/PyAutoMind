@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3024 records across 12 buckets.
+3042 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -139,6 +139,7 @@ markers; everything below GENERATED is rebuilt.
 - [adaptation-step-executor](2026/12/adaptation-step-executor.md)
 - [adaptation-verdict-proposal](2026/12/adaptation-verdict-proposal.md)
 - [adaptation-verdict-review-fixes](2026/12/adaptation-verdict-review-fixes.md)
+- [ag-fitimaging-subtracted-s2n-maps](2026/12/ag-fitimaging-subtracted-s2n-maps.md)
 - [aggregator-reload-sparse-operator](2026/12/aggregator-reload-sparse-operator.md)
 - [ai-options-autolens-leg](2026/12/ai-options-autolens-leg.md) — autolens_assistant gets the AI options stub and drops the legacy agent-setup pages; PyAutoBrain clone classifi…
 - [analysis-constructor-forwarders](2026/12/analysis-constructor-forwarders.md)
@@ -154,6 +155,7 @@ markers; everything below GENERATED is rebuilt.
 - [autonomic-early-close-held-shift](2026/12/autonomic-early-close-held-shift.md) — merged 2026-12-19, 825a04b7f
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
+- [blackjax-nuts-assertions](2026/12/blackjax-nuts-assertions.md)
 - [board-py310](2026/12/board-py310.md)
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
@@ -175,6 +177,7 @@ markers; everything below GENERATED is rebuilt.
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [ci-timing-execution-coverage](2026/12/ci-timing-execution-coverage.md) — Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate wi…
 - [ci-verdict-followups](2026/12/ci-verdict-followups.md)
+- [ci-verdict-outside-checks-first](2026/12/ci-verdict-outside-checks-first.md)
 - [clock-tick-tests](2026/12/clock-tick-tests.md)
 - [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
 - [cloud-adaptation-shift-20261227](2026/12/cloud-adaptation-shift-20261227.md)
@@ -290,6 +293,7 @@ markers; everything below GENERATED is rebuilt.
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
+- [graph-fits-database-session](2026/12/graph-fits-database-session.md)
 - [grid2dcontour-hull-nameerror](2026/12/grid2dcontour-hull-nameerror.md) — `Grid2DContour.hull` no longer raises `NameError`.
 - [group-los-halos](2026/12/group-los-halos.md)
 - [group-sensitivity-pin-cosmology](2026/12/group-sensitivity-pin-cosmology.md)
@@ -322,12 +326,14 @@ markers; everything below GENERATED is rebuilt.
 - [hpc-keep-temp-off-home-phase-b](2026/12/hpc-keep-temp-off-home-phase-b.md) — Phase B of hpc-keep-off-home: the fill-if-unset TMPDIR line (same text as phase A, complete/2026/11/hpc-keep-o…
 - [hst-dataset-orientation](2026/12/hst-dataset-orientation.md) — `config/general.yaml` reads FITS rows as stored, so the committed `hst` and `source_complex` imaging datasets …
 - [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
+- [imaging-fit-without-psf](2026/12/imaging-fit-without-psf.md)
 - [insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133](2026/12/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133.md)
 - [insight-local-experiments](2026/12/insight-local-experiments.md)
 - [insight-nss-release-pairing-nss-release-paired-review-20261225-0929](2026/12/insight-nss-release-pairing-nss-release-paired-review-20261225-0929.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
 - [insight-results-table](2026/12/insight-results-table.md) — phase 1
 - [intake-memory-workspace-root](2026/12/intake-memory-workspace-root.md)
+- [intake-root-without-mind](2026/12/intake-root-without-mind.md)
 - [interferometer-dataset-model](2026/12/interferometer-dataset-model.md) — AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as Analy…
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
 - [interferometer-log-evidence-large-regularization-coefficient-cholesky](2026/12/interferometer-log-evidence-large-regularization-coefficient-cholesky.md)
@@ -338,6 +344,7 @@ markers; everything below GENERATED is rebuilt.
 - [jax-enable-x64-fp32-leg](2026/12/jax-enable-x64-fp32-leg.md) — the environment override itself was fixed earlier by PyAutoNerves#223. PyAutoFit#1900 adds the test that was s…
 - [jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients](2026/12/jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients.md)
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
+- [jax-sparse-imaging-several-mappers](2026/12/jax-sparse-imaging-several-mappers.md)
 - [jit-pixel-signals-delaunay](2026/12/jit-pixel-signals-delaunay.md) — Jitted Delaunay fits count the same data points per source pixel as NumPy, through a zero-weight tolerance of …
 - [joint-check-fixed-cosmology](2026/12/joint-check-fixed-cosmology.md) — The joint model check compares fixed cosmologies and the classes of fixed mass profiles between datasets. No n…
 - [joint-check-misses-fixed-values-within-a-band](2026/12/joint-check-misses-fixed-values-within-a-band.md) — the joint model check raises when fixed regularization, mesh or linear light values differ between datasets of…
@@ -381,6 +388,7 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [lossampler-negative-kappa-speed](2026/12/lossampler-negative-kappa-speed.md) — `negative_kappa_from` solves the truncation radius for all concentration nodes at once (Newton in the logs) on…
 - [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
+- [magnifications-match-image-positions](2026/12/magnifications-match-image-positions.md)
 - [maint-artifacts-certified-jax-tables](2026/12/maint-artifacts-certified-jax-tables.md)
 - [maint-ci-pyautoeyes-pages-dashboard](2026/12/maint-ci-pyautoeyes-pages-dashboard.md)
 - [maint-ci-pyautoheart-heart-health](2026/12/maint-ci-pyautoheart-heart-health.md)
@@ -413,12 +421,14 @@ markers; everything below GENERATED is rebuilt.
 - [mass-sheet-frame](2026/12/mass-sheet-frame.md)
 - [mass-sheet-frame-example](2026/12/mass-sheet-frame-example.md) — slice 4 of the stars-gnfw epic. `scripts/imaging/features/advanced/mass_stellar_dark/mass_sheet_frame.py` and …
 - [mast-single-chip-footprint](2026/12/mast-single-chip-footprint.md)
+- [match-candidates-memory](2026/12/match-candidates-memory.md)
 - [matern-evidence-without-jitter](2026/12/matern-evidence-without-jitter.md) — inversions regularized by a Matern kernel compute the source and the evidence from the covariance matrix itsel…
 - [matern-relative-jitter](2026/12/matern-relative-jitter.md) — `MaternAdaptKernel` and `MaternAdaptPowerKernel` now default to `jitter_relative=True`, which adds 1e-8 of eac…
 - [mcr-helpers-traced-inputs](2026/12/mcr-helpers-traced-inputs.md) — The Ludlow and Duffy mass-concentration helpers can be traced by JAX over any of their inputs. A fourth helper…
 - [metacognition-pilot](2026/12/metacognition-pilot.md)
 - [metacognition-sampler-validation-form](2026/12/metacognition-sampler-validation-form.md) — a Metacognition claim with `kind: recovery` says that a sampler recovers a known answer. It has eight controls…
 - [metacognition-software-only](2026/12/metacognition-software-only.md) — Metacognition challenges only software claims. A claim about science is reported as out of scope, with no read…
+- [mge-breakdown-linear-gaussians](2026/12/mge-breakdown-linear-gaussians.md)
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
@@ -450,6 +460,7 @@ markers; everything below GENERATED is rebuilt.
 - [north-up-import](2026/12/north-up-import.md)
 - [north-up-p2a-fit-identifier](2026/12/north-up-p2a-fit-identifier.md)
 - [north-up-p2b-dataset-frame](2026/12/north-up-p2b-dataset-frame.md)
+- [north-up-twins-unresolved-companions](2026/12/north-up-twins-unresolved-companions.md)
 - [north-up-typed-writers](2026/12/north-up-typed-writers.md)
 - [notation-aperture-mass-labels](2026/12/notation-aperture-mass-labels.md)
 - [nss-inner-steps-docs](2026/12/nss-inner-steps-docs.md)
@@ -462,6 +473,7 @@ markers; everything below GENERATED is rebuilt.
 - [one-cosmology-module](2026/12/one-cosmology-module.md)
 - [orchestrator-agent-portability](2026/12/orchestrator-agent-portability.md) — Added explicit Codex support sessions for independent review, close-out, branch updates and attention. Legacy …
 - [orientation-wording-north-up](2026/12/orientation-wording-north-up.md)
+- [overlay-mesh-mask-origin](2026/12/overlay-mesh-mask-origin.md)
 - [pages-deploy-retry](2026/12/pages-deploy-retry.md)
 - [physical-units-profiles](2026/12/physical-units-profiles.md) — slice 3 of stars-gnfw-lens-model-in-the-mass. Halos set by M200 with the concentration as a separate input `c2…
 - [physiology-life-attention-live](2026/12/physiology-life-attention-live.md)
@@ -475,6 +487,7 @@ markers; everything below GENERATED is rebuilt.
 - [physiology-life-p6b-one-loop-budgets](2026/12/physiology-life-p6b-one-loop-budgets.md)
 - [physiology-life-p6c-shift-door](2026/12/physiology-life-p6c-shift-door.md)
 - [physiology-life-p7a-intervention-evidence](2026/12/physiology-life-p7a-intervention-evidence.md)
+- [pixelized-fits-smallest-coefficients](2026/12/pixelized-fits-smallest-coefficients.md)
 - [plus-y-north-at-fits-load](2026/12/plus-y-north-at-fits-load.md)
 - [point-family-joint-fits-crash-with-weak-or-pixelized-factors](2026/12/point-family-joint-fits-crash-with-weak-or-pixelized-factors.md)
 - [point-fit-caching](2026/12/point-fit-caching.md)
@@ -484,6 +497,7 @@ markers; everything below GENERATED is rebuilt.
 - [pooled-emcee-zeus-wrong-likelihoods](2026/12/pooled-emcee-zeus-wrong-likelihoods.md) — `SneakyPool` returns results in the order of its arguments. It returned them in finishing order, so multi-core…
 - [positions-source-jacobian-default-rerun-note](2026/12/positions-source-jacobian-default-rerun-note.md)
 - [positionslh-should-warn-when-the-input-positions](2026/12/positionslh-should-warn-when-the-input-positions.md) — a warning is logged and written to `positions.info` when positions look upside down. No warning does not prove…
+- [potential-correction-pseudo-determinant](2026/12/potential-correction-pseudo-determinant.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
@@ -559,7 +573,9 @@ markers; everything below GENERATED is rebuilt.
 - [results-site-stage-fit-gallery](2026/12/results-site-stage-fit-gallery.md)
 - [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
 - [scrape-scripts-test-mode](2026/12/scrape-scripts-test-mode.md)
+- [search-internal-of-its-own-fit](2026/12/search-internal-of-its-own-fit.md)
 - [search-warning-empty-message](2026/12/search-warning-empty-message.md) — `warn_if_threads_unpinned` (autofit/non_linear/search/runtime.py) no longer raises the empty `SearchWarning(""…
+- [seed-joint-aggregator-offset-drawer](2026/12/seed-joint-aggregator-offset-drawer.md)
 - [sensitivity-labels-and-headers-name-the-wrong-parameters](2026/12/sensitivity-labels-and-headers-name-the-wrong-parameters.md)
 - [sensitivity-test-mode-grid](2026/12/sensitivity-test-mode-grid.md)
 - [sersic-cse-potential](2026/12/sersic-cse-potential.md)
@@ -598,6 +614,7 @@ markers; everything below GENERATED is rebuilt.
 - [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
 - [sparse-terms-field-test](2026/12/sparse-terms-field-test.md)
 - [sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light](2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md)
+- [split-delaunay-mesh-evidence](2026/12/split-delaunay-mesh-evidence.md)
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
@@ -610,6 +627,7 @@ markers; everything below GENERATED is rebuilt.
 - [twins-lose-the-north-up-sky-frame](2026/12/twins-lose-the-north-up-sky-frame.md)
 - [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
 - [unreadable-resume-file-moved-aside](2026/12/unreadable-resume-file-moved-aside.md)
+- [visualization-warmup-all-analyses](2026/12/visualization-warmup-all-analyses.md)
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)
 - [weak-and-point-analyses-ignore-dataset-model](2026/12/weak-and-point-analyses-ignore-dataset-model.md) — `AnalysisWeak` and `AnalysisPoint` raise when the model has a `dataset_model`, which they ignored. A fit that …

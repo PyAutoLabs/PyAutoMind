@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/991
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/991
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** a north-up twin setup refuses a PSF or noise map of unresolved orientation, unless it is the same upside down. Plain arrays give a warning.
+- **Decision (2026-12-28):** saved setups, references and twins with such an array open with a warning. New ones are refused, also if made from the dataset of an opened twin.
+
+## Original prompt
+
 # North-up twins accept a noise map with unresolved rows
 
 Type: bug

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-28T09:41:58Z",
+  "updated": "2026-12-28T10:12:02Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -112,6 +112,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray PyAutoArray#800 \u2014 jax-sparse-imaging-several-mappers",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/800",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#776 \u2014 matern-evidence-without-jitter",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/776",
       "prompt": null
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray PyAutoArray#772 \u2014 matern-relative-jitter",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/772",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray PyAutoArray#797 \u2014 north-arrow-colour-option",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
       "prompt": null
     }
   ]

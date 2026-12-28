@@ -22,7 +22,7 @@ This is the open half of the witness of `complete/2026/12/acs-star-selection-mem
 
 **Look at the chosen stars, not only at whether it finishes.** In a rough simulation with that many detections, about 20 to 30 cosmic rays passed the cuts for every star kept. The later match to Gaia may remove them; that was not tested. Compare the PSF with the one from the default star pass.
 
-It needs the raw exposures and a working drizzlepac. If `match_candidates` runs out of memory, fix `match_candidates_builds_a_full_distance_array.md` first.
+It needs the raw exposures and a working drizzlepac. `match_candidates` no longer runs out of memory on a crowded field (PyAutoReduce#166).
 
 Source: follow-up of the cloud Growth shift of 2026-12-27 (PyAutoMind#669).
 

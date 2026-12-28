@@ -1,3 +1,15 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/800
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/800
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** the JAX sparse imaging operator fits two or more mappers. It raised an error. It agrees with the ordinary route to 4.2e-8.
+- **Already worked:** the interferometer sparse route.
+
+## Original prompt
+
 # JAX sparse imaging operator fails with two sources
 
 Type: bug

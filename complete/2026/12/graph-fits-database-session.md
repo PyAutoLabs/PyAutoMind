@@ -1,3 +1,17 @@
+- completed: 2026-12-28
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1903
+
+Cloud Growth shift of 2026-12-27. Merged on the human's command in chat ("Prm all").
+
+- **What changed:** a `FactorGraphModel` can be fitted with `session=...`, and its results load from the aggregator. The database schema is unchanged.
+- **Decision:** made to work, because the fix is contained.
+- **Limits:** a fit written with a session does not store its adapt images. `graph.optimise` with a session, a half-finished graph fit with a session, and PostgreSQL were not tested.
+- **Not fixed:** loading the output folder of a graph fit can swap the datasets between factors.
+
+## Original prompt
+
 # Graph fits with a database session crash
 
 Type: bug
