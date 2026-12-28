@@ -18,6 +18,8 @@ Review-minutes: 10
 Unattended: needs-slicing
 Lane: any
 
+**Cloud Growth shift on EP, 2026-12-28 (PyAutoMind#671):** already fixed on `main` by PyAutoFit#1862; nothing is left to do. Whether to close it is a question of that issue.
+
 Found by the PyAutoFit#1808 worker (shift 2026-11-26-pm; record `complete/2026/11/regression-test-nautilus-ep-default.md`).
 
 Nautilus refuses models with fewer than 2 parameters. A `PriorFactor` has 1 parameter, so every PriorFactor step under Nautilus as the EP `default_optimiser` raises `ValueError("Cannot run Nautilus with less than 2 parameters.")`. EP records the failure, skips it and flags those factors STALE, so Nautilus as the EP default never updates them.

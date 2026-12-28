@@ -16,6 +16,8 @@ Lane: any
 Blocked-by: PyAutoFit#1334, PyAutoFit#1331, PyAutoFit#1332   # WP1 gate (MERGED); WP3/WP4 gates (open)
 Filed: 2026-07-08 (backfilled from git)
 
+**Cloud Growth shift on EP, 2026-12-28 (PyAutoMind#671):** PyAutoFit#1904 (open) adds the factors of work packages 2 to 4 with exact updates: `LinearGaussianFactor`, `TruncatedNormalFactor`, `PoissonCountFactor` and `BinomialFactor`. The IC50-shaped script and the support in `FactorGraphModel` are left, in `draft/feature/autofit/use_the_exact_ep_factors_in_a.md`. Close this when #1904 is merged.
+
 The complete, self-contained implementation plan lives in
 **PyAutoFit#1338** (plan-only issue; nothing implemented). Scoping
 verdict behind it: PyAutoFit#1337 (EP review Phase 6); umbrella:

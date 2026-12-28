@@ -19,6 +19,8 @@ Lane: any
 Epic: model-figures
 Filed: 2026-09-13
 
+**Cloud Growth shift on EP, 2026-12-28 (PyAutoMind#671):** done in PyAutoFit#1904 (open). Close this when it is merged.
+
 Follow-up split out of phase 5 of the `model-figures` epic at its close-out
 (`complete/2026/09/model-figures-ep-view.md`, PyAutoFit#1619 merged
 2026-09-13). Phase 5 shipped the EP factor-graph view (`af.EPPlotter`,

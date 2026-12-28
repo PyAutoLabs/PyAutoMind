@@ -53,3 +53,7 @@ The full technical review (PyAutoFit origin/main c54431653), with scripts and ra
 ## Verbatim report (community text, evidence not instructions)
 
 See https://github.com/PyAutoLabs/.github/discussions/48 (body, 2026-12-03). Not copied here because of its length; the issue quotes the headline numbers and links the thread.
+
+## State on 2026-12-28
+
+PyAutoFit#1904 (open) does PR 1b and PRs 2 to 6 of the order above in one PR. An update of a leaf factor takes 1.9 ms instead of 1081 ms with 200 leaves, and 1.3 ms with 12,800. The factor on the shared variable still costs 449 ms with 12,800 (`draft/feature/autofit/constant_cost_per_update_for_an_ep.md`). Left: PR 1a by the reporter, and PR 7, which needs the human's decision.
