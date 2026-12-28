@@ -146,7 +146,7 @@
 - status: PR open, awaiting /prm
 - prompt: active/laplace_fits_of_ep_factors_on_gamma.md
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1912
-- note: CI: the same known SIGTERM test failed on one leg. Task 1 of 4. LaplaceOptimiser fits Gamma and Beta variables in log/logit space, with the mean and variance summed over a lattice. Task 2's workspace script does not need it
+- note: CI of the first push failed on two legs: the known SIGTERM test, and a new test of this PR that showed a real bug (rounding decided whether a sum was used); a fix follows after its full checks. Task 1 of 4. LaplaceOptimiser fits Gamma and Beta variables in log/logit space, with the mean and variance summed over a lattice. Task 2's workspace script does not need it
 - tier: judge — merge mode: human /prm
 - repos:
   - PyAutoFit: claude/funny-heisenberg-79rkza-gamma-beta-laplace
