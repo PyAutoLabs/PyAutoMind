@@ -67,3 +67,11 @@ Jumps above 1e-6 along lines through two models: one of 0.02 near the first, and
 - *The 0.02.* A pixel of the image mesh comes out through the hull, so the edge which outside points use changes. Not fixed.
 - *The 0.58.* Not a mesh problem. The last ray leaves a pixel, and with smooth counts the pixel keeps the signal of that ray until its weight is exactly zero, then has none. Its regularization weight went from 0.24 to 5244. **This is in the default merged today (PyAutoArray#802)**, for every mesh; the old count fell to zero smoothly there.
 - *Trial fix.* Below `f` rays of total weight, multiply the signal by `2x / (1 + x^2)` with `x = weight / f`. Pixels above `f` are unchanged. The pair falls to about 0.01, which is steep and not a jump: the signal is raised to a power below 1. The log likelihood changes by at most 0.1 for `f = 0.1` and 1.8 for `f = 1` at the two models. On RTU nothing changes at 6 models.
+
+### Optimiser
+
+`power4` and `edge`: 8 of 12 L-BFGS starts end within 1 of the best (1935.1), against 1 of 12 with the present code. By the rule it helps.
+
+But `power4` is another regularization, not only a smoother one. Its cross points are about 30 % closer in for a typical pixel. At its best model the log likelihood is 1950.3, against 1845.4 with the present areas and 1839.7 with `voronoi`. So 1935 is not to be compared with the 1901 of the present code.
+
+**Added now, before its run:** the same 12 starts with `voronoi` and `edge`. It is close to the present regularization, so it tests whether smoothness alone is enough. Same rule.

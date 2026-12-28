@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 335 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 33 |
 
@@ -79,7 +79,7 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 18
+**Highest priority** (filed as `high`) — showing 12 of 19
 
 <details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
 
@@ -109,6 +109,14 @@ Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
 
 ```
 Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/fits_with_the_same_name_in_different.md">Fits with the same name in different folders are mixed…</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/fits_with_the_same_name_in_different.md
 ```
 
 </details>
@@ -169,15 +177,7 @@ Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/pyautobrain/homeostasis_effectiveness_epic.md">Homeostasis — dedicated dashboard, shift digest, maintenance metrics and effectiveness</a> — pyautobrain · large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2079,7 +2079,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-Lanes: any 246 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
+Lanes: any 247 · local-dev 36 · ral 33 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2772,7 +2772,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 47</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/autofit/loading_a_graph_fit_s_output_folder.md">Loading a graph fit's output folder can swap the datasets between factors</a> — autofit · small · supervised · high</summary>
 
@@ -2802,6 +2802,14 @@ Use the start-dev skill. draft/bug/autoarray/mge_fits_are_wrong_for_data_in.md
 
 ```
 Use the start-dev skill. draft/bug/autofit/a_search_with_a_database_session_returns.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/fits_with_the_same_name_in_different.md">Fits with the same name in different folders are mixed…</a> — autofit · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/fits_with_the_same_name_in_different.md
 ```
 
 </details>
