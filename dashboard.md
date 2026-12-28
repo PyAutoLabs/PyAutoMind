@@ -2004,7 +2004,7 @@ Use the start-dev skill. active/pulse_experiment_cards.md
 
 </details>
 
-<details><summary>📋 <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/801">issue #801</a> — issued 2026-12-28 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/802">PyAutoArray#802</a> — ⏳ pending release: PyAutoArray</summary>
+<details><summary>📋 <a href="active/smooth_ray_counts_default.md"><code>Adapt</code> counts rays smoothly by default</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/801">issue #801</a> — issued 2026-12-28 — library-dev — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/802">PyAutoArray#802</a>, <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/992">PyAutoLens#992</a> — ⏳ pending release: PyAutoArray</summary>
 
 ```
 Use the start-dev skill. active/smooth_ray_counts_default.md
