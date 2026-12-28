@@ -171,3 +171,15 @@ By the rule (a difference of at least 7) neither the size (1) nor the formula (5
 The ring works, so Voronoi cells cut off at the outer edge are not needed.
 
 **Phase 3, triangles held fixed.** Not worth a search test. The posterior is about 0.003 to 0.006 of the prior range wide. After a move of 0.003 a held triangle has folded over in 6 of 8 directions, after 0.001 in at most 1 of 8.
+
+**Phase 1, trajectories, and the answer.** Mean acceptance of 32 draws, one curvature for all:
+
+| Step | `voronoi`, default size | `voronoi`, smaller | `distance`, default size | `distance`, smaller | Smaller minus default size | `distance` minus `voronoi` |
+|---|---:|---:|---:|---:|---:|---:|
+| 0.4 | 0.03 | 0.13 | 0.08 | 0.14 | +0.08 (-0.01 to 0.17) | +0.03 (-0.04 to 0.10) |
+| 0.2 | 0.36 | 0.47 | 0.61 | 0.74 | +0.12 (-0.03 to 0.27) | +0.26 (0.12 to 0.40) |
+| 0.1 | 0.75 | 0.72 | 0.92 | 0.87 | -0.04 (-0.16 to 0.07) | +0.16 (0.05 to 0.27) |
+
+At the middle step, which the rule is for, the formula has an effect and the size does not have a clear one. The optimiser counts point the same way but do not pass the rule. So `distance` did better because of its formula, which has no jump of 2.8 at the outer edge, and not because its crosses are smaller. The two formulas also differ in how the size is shared among the pixels, which this test does not separate from the jumps.
+
+**Search tests, optimiser, ring + penalty on the gradient: 4 of 12 starts within 1 of the best (1940.7). It fails the rule (5).** It has no jumps, so they are not the reason. Three of the other eight converged to a local maximum with the wrong lens (scores 1588, -661 and -1032) and five ran out of their 200 evaluations. Added after this result, as a diagnosis and not for the count: those of the five are continued with 400 more evaluations, and the default gets its trajectories again with the common curvature.
