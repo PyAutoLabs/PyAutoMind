@@ -52,3 +52,10 @@ The human, in chat: "i want you to investigate the jumps in NN". The same cause 
 
 1. *Jumps.* The largest jumps along lines through two models, for each area.
 2. *Optimiser.* The same 12 L-BFGS starts as before, for each candidate. It helps if at least 4 more starts than the 1 of 12 found with the present area end within 1 of the best log posterior of their own arm. A difference of 1 to 3 is unclear.
+
+**Changed before the optimiser runs, after the first scans:**
+
+- `voronoi` is dropped. A pixel which joins or leaves the hull switches between the two formulas, which left a jump of 2.8.
+- `power4` left jumps of 0.02 or less. At the four looked at, no triangle changes: an image ray outside the hull, or crossing it, changes its nearest vertex.
+- `edge` is added for those: a point outside the hull is interpolated at the nearest point of the hull's boundary, between the two vertices of that edge. It takes the four jumps to 1e-7 or less.
+- The optimiser is run for `power4` and `edge` together, with the rule above. The trajectory test of `complete/2026/12/smooth-ray-counts-default.md` is run from its best model: it helps if the mean acceptance is higher by at least 0.05 at any step size than with the present code, with a 95 % interval which excludes 0.
