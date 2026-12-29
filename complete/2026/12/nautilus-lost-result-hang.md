@@ -1,3 +1,19 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1916
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1916
+
+Merged on the human's command in chat.
+
+- **Cause:** an exception which cannot be unpickled ends the thread which receives the results of the pool, while every worker is alive, so `_LikelihoodWorkerPool.map` waited forever.
+- **Second cause, found in the same loop:** a `multiprocessing.TimeoutError` of the likelihood was taken for a result which is not ready yet.
+- **Fix:** the loop waits as `WatchedPool.map` does and shares its check for lost results. The fit raises a `JobError`, or the `TimeoutError`. The `SearchException` for a dead worker is unchanged.
+- **Evidence:** both hang on `main` in a test with real two-core fits. With the fix 20 of 20 fits raise the `JobError`. A seeded fit is identical to `main`.
+- **Left:** `test_logging` failed once in CI on the first commit and the cause was not found: `draft/test/autofit/test_logging_failed_once_in_ci_because.md`. PyAutoFit#1892 conflicts with this and with PyAutoFit#1915; the pull requests say how to resolve it.
+- **Review:** by a separate agent, nothing blocking. It found one inaccurate phrase in the error message, which is fixed.
+
+## Original prompt
+
 # A Nautilus fit on several cores waits forever if the likelihood raises…
 
 Type: bug
