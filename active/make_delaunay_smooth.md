@@ -391,3 +391,7 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 - *Runs* (`knobs.py`): the best model again with 6, 8, 15 and 20 neighbours, `radius_scale` 1.5, and Matern `scale` 0.05 and 0.2, on lenses 1, 2 and 3.
 - *A setting matters* if a lens parameter moves by more than 1 posterior sd, or the source error by more than 10 %, between 6 and 20 neighbours. If it does on any lens, `KNearestNeighbor` is not recommended without a rule for the number of neighbours.
 - *Prediction:* the source error depends on it on lens 3, and the lens parameters by 0.5 to 1.5 sd.
+
+**The human asked: can `AdaptSplit` itself be made smoother, and should its crosses turn with the source plane or the triangles?** Total ripple on the same line (line 0 through the second model of lens 1), with the ring: `voronoi` 1.14, `distance` 0.09, against 0.07 for Matern + `edge` and 0.05 for `KNearestNeighbor`. So the formula of the size makes the difference there, and `AdaptSplit` with `distance` is as smooth as Matern. Turning every cross by 45 degrees leaves it at 0.09. A cross which is stretched along its own mesh, without triangles (`"cross":"local"`), is being tried. One line, so a lead.
+
+**Knobs, lens 1.** Source error with 6, 8, 15 and 20 neighbours: 0.066, 0.063, 0.061, 0.058 (10: 0.062). From 6 to 20 it changes by 12 %, so by the rule *the number of neighbours matters*. The lens parameters move by 0.9 sd at most between 6 and 20. `ell_comps_1` is 2.2 to 3.0 sd from the truth at every setting, so that offset does not come from the number of neighbours.
