@@ -479,3 +479,9 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 **COSMOS-Web ring at 400 points and 2 x 2 rays, not complete:** `distance` + `edge` 0.28 after 45 of 50 draws, Matern + `edge` 0.40 after 20, default 0.12 after 20. RTU 0.80, so 0.56 is needed.
 
 *Change of the plan for the ring, before its runs:* the second chains at 400 points are dropped, and the ring is run with the settings of the pipelines instead: RTU 28 x 28 and `distance` + `edge` two chains, Matern + `edge` one. Same rule, 0.7 of the mean of RTU at these settings. Prediction: `distance` 0.35 to 0.5 of RTU, Matern the same, so neither passes.
+
+**Second chains with the settings of the pipelines, lens 1.** RTU 0.58 / 0.76, mean 0.67, so 0.47 is needed. `distance` + `edge` 0.41 / 0.52, the second after 35 of its 50 draws: mean 0.46, 69 % of RTU, again on the limit. The two RTU chains differ by 30 %, much more than the distance to the limit, so two chains cannot decide this.
+
+*Written before their runs:* chains 2 and 3 for both arms. The rule stays (0.7 of the mean of RTU), now with the mean of four chains each, and all four count. If the share is between 0.6 and 0.8, the report says that it is on the limit, not passed or failed. Prediction: 0.6 to 0.8.
+
+**COSMOS-Web ring at 400 points and 2 x 2 rays, complete, one chain each:** `distance` + `edge` 0.27, Matern + `edge` 0.27, default 0.14, RTU 0.80 (two). So 33 %, 34 % and 17 % of RTU; far from the 0.56 needed. The value for Matern after 20 draws (0.40) did not hold.
