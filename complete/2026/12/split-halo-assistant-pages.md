@@ -1,3 +1,14 @@
+- completed: 2026-12-29
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/219
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_assistant/pull/55
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** The mass profile pages of both assistants teach the split halo API.
+
+## Original prompt
+
 # Assistant mass-profile pages
 
 Type: docs
