@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 13 in flight",
-  "updated": "2026-12-29T12:34:36Z",
+  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
+  "updated": "2026-12-29T12:39:57Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -37,12 +37,6 @@
       "text": "Fable review: the maintenance orchestrator should pick up all the organism's upkeep\u2026 \u2014 research \u2014 plan approved by the human 2026-11-29; slices M1\u2013M8 filed as drafts; awaiting human close",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/769",
       "prompt": "Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check \u2014 proposal \u2014 awaiting-merge",
-      "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/58",
-      "prompt": "Use the start-dev skill. active/insight-gaussian-x3-release-drift-verdict-20261222.md"
     },
     {
       "severity": "yellow",
@@ -126,6 +120,12 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray#788 \u2014 evidence-determinants-reuse-solver-factor",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/788",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
+      "text": "pending release: PyAutoArray#789 \u2014 fnnls-stops-before-the-solution",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/789",
       "prompt": null
     }
   ]

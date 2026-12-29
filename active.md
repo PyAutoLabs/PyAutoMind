@@ -118,16 +118,6 @@
   - PyAutoPulse: feature/laptop-checks-first-results
   - autolens_profiling: feature/laptop-checks-first-results
 
-## insight-gaussian-x3-release-drift-verdict-20261222
-- adaptation-step: insight/gaussian-x3-release-drift/nss_blend_release_check
-- issued: 2026-12-22
-- status: awaiting-merge
-- proposal: PyAutoInsight/proposals/gaussian-x3-release-drift-nss-blend-release-check.md
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/58
-- prompt: active/insight-gaussian-x3-release-drift-verdict-20261222.md
-- verdict: PyAutoInsight/decisions/gaussian-x3-release-drift-nss-blend-release-check-verdict.md
-- workspace-pr: https://github.com/PyAutoLabs/PyAutoInsight/pull/62
-
 ## make-delaunay-smooth
 - issue: https://github.com/PyAutoLabs/PyAutoArray/issues/806
 - issued: 2026-12-28

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3074 records across 12 buckets.
+3075 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -344,6 +344,7 @@ markers; everything below GENERATED is rebuilt.
 - [hst-lensing-scripts](2026/12/hst-lensing-scripts.md)
 - [imaging-fit-without-psf](2026/12/imaging-fit-without-psf.md)
 - [insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133](2026/12/insight-gaussian-x3-release-drift-nss-blend-release-check-20261221-1133.md)
+- [insight-gaussian-x3-release-drift-verdict-20261222](2026/12/insight-gaussian-x3-release-drift-verdict-20261222.md)
 - [insight-local-experiments](2026/12/insight-local-experiments.md)
 - [insight-nss-release-pairing-nss-release-paired-review-20261225-0929](2026/12/insight-nss-release-pairing-nss-release-paired-review-20261225-0929.md)
 - [insight-results-project-groups](2026/12/insight-results-project-groups.md)
