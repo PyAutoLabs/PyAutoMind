@@ -143,10 +143,10 @@
 - issued: 2026-12-28
 - session: claude.ai cloud session
 - location: cloud session with clones, no task worktree
-- status: PR open, CI red on a known test, awaiting the human
+- status: PR open, awaiting /prm
 - prompt: active/constant_cost_per_update_for_an_ep.md
 - library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1910
-- note: task 3 of 4, both slices. Results change by rounding with more than 100 factors per variable (accepted on PyAutoMind#671, question 3); Laplace fits amplify that, up to 1.5e-7 sigma (accepted by the human on 2026-12-28). CI: test_sigusr1_then_sigterm_in_a_fitting_process failed on two legs, which is draft/bug/autofit/a_fit_sometimes_ignores_sigterm_after_sigusr1.md; two re-runs left the Python 3.12 leg red on the same test, so /prm did not merge it on 2026-12-28 with its three sibling PRs; the human decides (fix that bug first, or re-run)
+- note: task 3 of 4, both slices. Results change by rounding with more than 100 factors per variable (accepted on PyAutoMind#671, question 3); Laplace fits amplify that, up to 1.5e-7 sigma (accepted by the human on 2026-12-28). CI was red on the lost exit on SIGTERM, which PyAutoFit#1914 fixed; main with that fix was merged into the branch on 2026-12-29 and the full checks pass
 - tier: judge — merge mode: human /prm
 - repos:
   - PyAutoFit: claude/funny-heisenberg-79rkza-constant-cost
