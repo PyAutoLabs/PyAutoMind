@@ -1,3 +1,18 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1910
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/671 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1910
+
+Merged on the human's `/prm`. Both slices shipped. It is the last of the four follow-ups of the EP shift of 2026-12-28.
+
+- **What changed:** the cost of an EP update no longer grows with the number of factors on a variable. The messages of a variable are kept in a tree of sums, not in the running total that the prompt proposed.
+- **Existing fits:** with up to 100 factors per variable, the 41 EP runs compared are identical to the last bit. With more, results change by rounding (accepted on PyAutoMind#671, question 3): exact updates agree to 1e-12. Laplace fits amplify it, up to 1.5e-7 sigma in the means, which is above the 1e-10 asked for; the human accepted that on 2026-12-28.
+- **Pickles:** an `EPMeanField` pickled by an earlier version cannot be read.
+- **CI:** it was red on a lost exit on SIGTERM, a separate bug that PyAutoFit#1914 fixed.
+- **Not tested:** more than 12,800 leaves.
+
+## Original prompt
+
 # Constant cost per update for an EP variable shared by very many factors
 
 Type: feature
