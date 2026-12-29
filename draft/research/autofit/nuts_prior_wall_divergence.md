@@ -33,3 +33,16 @@ shape of fix.
 ## Out of scope
 
 - Any default change.
+
+## Tested 2026-12-29: not finished, one chain is missing
+
+By the Adaptation shift of 2026-12-29 (PyAutoLabs/autolens_profiling#603, `wiki/research/adaptation_nuts_prior_walls.md`), on Euclid and not HST. The outcome is **unclear**, because one of the eight counted chains did not finish.
+
+- **No wall near (the shipped cell):** 0 of 400 kept draws diverged. The nearest wall is over 100 standard deviations away.
+- **A wall put through the best fit:** 388 of 400 kept draws diverged at it in physical space, and 0 of 400 in logit space.
+- **The step size** at the wall was below half in one of two chains, so that part is unclear too.
+- **Against a logit default:** with no wall near, one logit chain was 6 to 8 times less efficient.
+
+**Next:** run the missing chain (`shipped`, logit, seed 11; about 10 minutes of one core) with `scripts/imaging/mge/nuts_prior_walls.py`, then `nuts_prior_walls_verdict.py`, and apply the committed rule. If it says yes, the change to consider is an optional `bijector` for `af.BlackJAXNUTS`, off by default. First fix `draft/bug/autofit/bijectorlogit_can_return_a_value_outside_the_box.md`.
+
+**A second lead, not tested:** blackjax pulls every variance of its metric towards 0.001. Six parameters here have standard deviations of 0.0004 to 0.002, so the metric may be mostly that floor. Rescaling the parameters may help the shipped cell more than any treatment of walls.
