@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 335 |
+| [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 52 |
+| [Pending release](#pending-release) | 53 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -2043,7 +2043,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-194 listed here · 141 under Epics. Lanes: any 245 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+193 listed here · 141 under Epics. Lanes: any 244 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3588,20 +3588,12 @@ Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_l
 </details>
 
 <details>
-<summary><b>refactor</b> — 8</summary>
+<summary><b>refactor</b> — 7</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium</summary>
 
 ```
 Use the start-dev skill. draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/refactor/autonerves/retire_unused_names.md">Deprecate four unused PyAutoNerves names and remove Config.push_site</a> — autonerves · small · human-required · normal</summary>
-
-```
-Use the start-dev skill. draft/refactor/autonerves/retire_unused_names.md
 ```
 
 </details>
@@ -3956,6 +3948,10 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#993](https://github.com/PyAutoLabs/PyAutoLens/pull/993) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`, `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`, `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`, `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
+
+**PyAutoNerves**
+
+- [PyAutoNerves#233](https://github.com/PyAutoLabs/PyAutoNerves/pull/233) — `complete/2026/12/retire-unused-names.md`
 
 **PyAutoReduce**
 

@@ -1,3 +1,18 @@
+## retire-unused-names
+
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/233
+- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/233
+
+From the first Digestion (software waste orchestrator) inspection. Merged on the human's command in chat ("Prm").
+
+- **What changed:** `make_config_for_class`, `Site.check_cpu_job`, `Site.cpu_partitions` and `Partition.accepts_cpu_jobs` keep working and give a `FutureWarning`. `Config.push_site` and `Config.site` are gone: use `load_site(site_path(name, config_paths=conf.instance.paths))`.
+- **Kept:** `Site.energy_accounting`, which the human plans to implement soon.
+- **Not checked:** the private repositories ECLIPSE_lens_catalogue, euclid_assistant and pyauto_results_site were not searched before the merge. A `push_site` call there now fails with an `AttributeError`.
+- **Still open:** taking the four deprecated names out needs its own approval.
+
+## Original prompt
+
 # Deprecate four unused PyAutoNerves names and remove Config.push_site
 
 Type: refactor
