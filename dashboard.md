@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 331 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 48 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -237,6 +237,14 @@ Use the start-dev skill. draft/docs/howtolens/howtolens_tutorial_4_point_sources
 
 ```
 Use the start-dev skill. draft/docs/workspaces/demo_subplot_ellipse_errors.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/test_logging_failed_once_in_ci_because.md">test_logging failed once in CI because search.log did not exist</a> — autofit · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/test_logging_failed_once_in_ci_because.md
 ```
 
 </details>
@@ -285,14 +293,6 @@ Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_d
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/searches_score_elliptical_components_with_magnit.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md">NFWTruncatedSph: constructors from physical parameters and derived masses</a> — autogalaxy · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md
 ```
 
 </details>
@@ -2080,7 +2080,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-188 listed here · 143 under Epics. Lanes: any 241 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+189 listed here · 143 under Epics. Lanes: any 242 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3516,7 +3516,7 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>test</b> — 8</summary>
+<summary><b>test</b> — 9</summary>
 
 <details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
 
@@ -3554,6 +3554,14 @@ Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
 
 ```
 Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/test_logging_failed_once_in_ci_because.md">test_logging failed once in CI because search.log did not exist</a> — autofit · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/test_logging_failed_once_in_ci_because.md
 ```
 
 </details>
