@@ -365,3 +365,21 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 **Lens 2, final.** Four chains each: RTU 0.63 / 0.48 / 0.53 / 0.51, mean 0.54. `KNearestNeighbor` 1.0 + Matern 0.42 / 0.37 / 0.38 / 0.38, mean 0.39, which is 0.72 of RTU, so it *holds* (0.70 needed), narrowly. Ring + `voronoi` 0.24 / 0.27, mean 0.25, 0.47 of RTU. One ellipticity component differs between the chains of every arm (by 2.1 sd for RTU, 1.3 for `KNearestNeighbor`, 3.6 for ring + `voronoi`), so 50 draws are few for this lens.
 
 **Lens 3, so far.** `KNearestNeighbor` 1.0 + Matern 0.64 / 0.67, mean 0.65, the two chains agree within 0.1 on the lens. RTU 0.87, one chain. The other one was killed for lack of memory, with three chains of this larger lens at once, and is run again after the timings. 0.65 is 0.75 of the one RTU chain.
+
+**Source on lenses 2 and 3.** Rms error against the simulated source. Lens 2: `KNearestNeighbor` 1.0 + Matern 0.066, ring + `voronoi` 0.095, RTU 0.104, so *not worse* (0.70 times ring + `voronoi`). Lens 3: 0.047 against 0.042 for RTU, and its chi squared is 6476 for 6092 pixels, against 6069 for RTU. So on the sharper image it seems to blur the source a little. The rule named no comparison for lens 3. *Added before its runs:* the default `DelaunayNN` and Matern + `edge` on lens 3, from the model of the list taken up by L-BFGS. The first is the comparison (1.1 times), the second tells the mesh from the regularization.
+
+**To check.** In `gcheck.py` the gradient of `KNearestNeighbor` 1.0 + Matern differed from central differences by 5e-3 (relative) on lens 1 and 7e-4 on lens 3, where the others are at 1e-4 or less apart from RTU on lens 3 (4e-4). Rounding, a kink, or a wrong gradient: `fdcheck.py` looks at several steps and places.
+
+**Speed** (`time1.py`, CPU of the cloud container, 4 cores, nothing else running, median of 7, seconds for a value / a value and gradient):
+
+| | Lens 1 (1528 pixels) | Lens 3 (6092 pixels) |
+|---|---:|---:|
+| RTU | 0.20 / 0.55 | 1.76 / 5.17 |
+| Default `DelaunayNN` | 0.47 / 2.23 | 1.46 / 5.78 |
+| `KNearestNeighbor` 1.0 + Matern | 0.20 / 0.66 | 0.74 / 2.18 |
+| Ring + `voronoi` | 0.53 / 1.73 | 1.47 / 7.39 |
+| Matern + `edge` | 0.46 / 1.54 | 1.67 / 7.24 |
+
+`KNearestNeighbor` is *not much slower*: it takes 0.3 to 0.5 times as long as the default. The numbers of a GPU can be different, which is for phase 4.
+
+**The gradient of `KNearestNeighbor` is right** (`fdcheck.py`, four models on lens 1 and four on lens 3, a random direction each). Its difference from central differences falls with the step, from up to 15 at 1e-4 to 0.02 to 0.31 at 1e-6 (on gradients of 42 to 3446), and grows again at 1e-7, where rounding takes over. A wrong gradient would keep the same difference. The fall is as expected from curvature and from small kinks where the tenth neighbour is exchanged.
