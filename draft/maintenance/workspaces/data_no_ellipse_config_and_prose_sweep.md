@@ -35,7 +35,7 @@ PyAutoGalaxy#698 (`feature/ellipse-fit-filenames`) removed the `fit_ellipse.data
 `disable_data_contours` flag. Its outputs were byte-identical duplicates of the `data` images. The library no longer
 reads the key, so the copies left behind are inert, but they mislead readers.
 
-**Gate:** start only after PyAutoGalaxy#698 is merged and released (library-first).
+**Gate met:** PyAutoGalaxy#698 is in the release 2026.11.12.1.
 
 ## Work
 
