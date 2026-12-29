@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 334 |
+| [Backlog](#backlog) | 333 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 53 |
+| [Pending release](#pending-release) | 54 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -101,20 +101,12 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 15
+**Highest priority** (filed as `high`) — showing 12 of 14
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
 ```
 
 </details>
@@ -195,6 +187,14 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 ```
 Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/health_fixes/samples_parameter_paths.md">Fix release result/sample parameter-path regressions</a> — health_fixes · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 ```
 
 </details>
@@ -2043,7 +2043,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-193 listed here · 141 under Epics. Lanes: any 244 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+192 listed here · 141 under Epics. Lanes: any 243 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2760,20 +2760,12 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 47</summary>
+<summary><b>bug</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md">Nautilus on the CPU pool: sampler work runs serially in the parent…</a> — autofit · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/nautilus_cpu_pool_serial_sampler_stall.md
 ```
 
 </details>
@@ -3763,7 +3755,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-132 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+131 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3808,7 +3800,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 92 more_
+- _… and 91 more_
 
 </details>
 
@@ -3921,6 +3913,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1912](https://github.com/PyAutoLabs/PyAutoFit/pull/1912) — `complete/2026/12/ep-laplace-gamma-beta.md`
 - [PyAutoFit#1898](https://github.com/PyAutoLabs/PyAutoFit/pull/1898) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoFit#1914](https://github.com/PyAutoLabs/PyAutoFit/pull/1914) — `complete/2026/12/lost-exit-on-sigterm.md`
+- [PyAutoFit#1892](https://github.com/PyAutoLabs/PyAutoFit/pull/1892) — `complete/2026/12/nautilus-cpu-pool-serial-sampler-stall.md`
 - [PyAutoFit#1916](https://github.com/PyAutoLabs/PyAutoFit/pull/1916) — `complete/2026/12/nautilus-lost-result-hang.md`
 - [PyAutoFit#1915](https://github.com/PyAutoLabs/PyAutoFit/pull/1915) — `complete/2026/12/pool-workers-and-sigterm.md`
 - [PyAutoFit#1906](https://github.com/PyAutoLabs/PyAutoFit/pull/1906) — `complete/2026/12/scraped-fits-with-the-same-name.md`

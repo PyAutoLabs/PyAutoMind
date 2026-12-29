@@ -1,3 +1,19 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1892
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/674 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1892
+
+Merged on the human's command in chat.
+
+- **Fix:** Nautilus now trains its networks and draws new points on its worker pool, with the check for dead workers. They ran on one core in the parent, which could leave every worker idle for hours.
+- **Users:** seeded NumPy fits give different samples from before, also on 1 core (approved by the maintainer on 2026-12-22). JAX and `force_x1_cpu` fits are unchanged.
+- **Not verified:** the pull request asks for one real fit on RAL before merging. The merging session saw no record of one. The stall of job 416981, a real 24-core run and a lens likelihood were not tested by the sessions that worked on it.
+- **Speed (3 workers, noisy):** 10D fit 490 to 466 s, 6D fits 57-70 s against 80-117 s, one 8D fit on a busy machine slower (204 to 245 s). Total CPU rises by 5-30%. A draw uses at most 24 cores.
+- **Before the merge:** `main` was merged in, keeping its `WatchedPool` and lost-result check (PyAutoFit#1915, PyAutoFit#1916). The test of a worker which dies while drawing hung once in CI: a plain `multiprocessing.Pool.terminate` can block forever while a large job is being sent. Fits use a `WatchedPool`, which got out in about 4 s in 8 of 8 forced hangs, and the test now does too.
+- **Left:** checking points against later bounds, and splitting bounds, still run in the parent.
+
+## Original prompt
+
 # Nautilus on the CPU pool: sampler work runs serially in the parent and stalls 24-worker fits for hours
 
 Type: bug
