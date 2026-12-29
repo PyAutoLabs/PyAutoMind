@@ -463,3 +463,7 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 **First chains, 2026-12-29 afternoon** (`distance` + `edge`, lens 1, one chain each so far, against 0.25 / 0.25 before): with 4 x 4 rays everywhere 0.43, and with `HilbertSNR` at 400 points and 2 x 2 rays 0.40. Both are above the 0.375 which counts as help, if the second chains agree. RTU at 2 x 2 rays has 0.62.
 
 **Real lens, step 2** (`real2.py`), COSMOS-Web ring: RTU with the mass centre free gives the same log posterior (5447.7) from three starts, and a chi squared of 712 for 2010 pixels. That is far below the number of pixels, so its noise map is probably too large or correlated between pixels. It is the same for every arm.
+
+**`HilbertSNR` at 400 points and 2 x 2 rays, lens 1, complete.** `distance` + `edge` 0.40 / 0.35 (mean 0.37, 60 % of RTU's 0.62), Matern + `edge` 0.36 / 0.34 (mean 0.35, 56 %). Against 0.25 / 0.25 and 0.17 / 0.25 with the old mesh. By the rule (both chains at 0.375 or more) neither counts as help: `distance` passes with one chain of two, Matern with none. All four are above every chain of their arm at the old mesh, so there is probably a gain of about 1.5 times, smaller than the first chain alone suggested. The prediction was 0.25 to 0.4.
+
+*Bookkeeping:* `sched.py` emptied its own queue when its time ran out at 15:27; the list was rebuilt from the earlier commands and no result was lost. The first chain at 1250 points stood at 45 of 100 draws after about 70 minutes, with one other job next to it.
