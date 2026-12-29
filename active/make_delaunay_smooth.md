@@ -473,3 +473,9 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 **COSMOS-Web ring.** RTU, chain 0: 0.74. The Delaunay chains failed at the start: `Hilbert` wants a circular mask, and a neighbouring galaxy is masked out here. The points are now placed in the full circle with no signal in the hole (9 of 400 fall in it), and the data which is fitted is the same as for RTU. The default is added as an arm, since the rule compares with it.
 
 **More chains, 2026-12-29 evening.** Matern + `edge` with the settings of the pipelines (1250 points), lens 1, chain 0: 0.24, against 0.36 / 0.34 with `HilbertSNR` at 400 points and 2 x 2 rays. `distance` + `edge` had 0.41. COSMOS-Web ring, RTU: 0.74 / 0.86, mean 0.80, the two chains agree within 0.4 on every parameter, so *as good as RTU* needs 0.56 there. The Delaunay chains on the ring now start and run. RTU with the settings of the pipelines is moved to the front, since the shares at 1250 points wait for it.
+
+**RTU with the settings of the pipelines** (28 x 28, same rays), lens 1, chain 0: 0.58, against 0.61 / 0.63 at 20 x 20 and 2 x 2 rays. So RTU gains nothing from more rays, as predicted. From one chain each, `distance` + `edge` is at 0.405 / 0.581 = 70 % of RTU (0.697, on the limit) and Matern + `edge` at 41 %. The second chains of `distance` and RTU decide, and go first.
+
+**COSMOS-Web ring at 400 points and 2 x 2 rays, not complete:** `distance` + `edge` 0.28 after 45 of 50 draws, Matern + `edge` 0.40 after 20, default 0.12 after 20. RTU 0.80, so 0.56 is needed.
+
+*Change of the plan for the ring, before its runs:* the second chains at 400 points are dropped, and the ring is run with the settings of the pipelines instead: RTU 28 x 28 and `distance` + `edge` two chains, Matern + `edge` one. Same rule, 0.7 of the mean of RTU at these settings. Prediction: `distance` 0.35 to 0.5 of RTU, Matern the same, so neither passes.
