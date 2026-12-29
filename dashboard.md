@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 332 |
+| [Backlog](#backlog) | 331 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 47 |
+| [Pending release](#pending-release) | 48 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -2080,7 +2080,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-189 listed here · 143 under Epics. Lanes: any 242 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+188 listed here · 143 under Epics. Lanes: any 241 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2789,7 +2789,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 45</summary>
+<summary><b>bug</b> — 44</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2891,14 +2891,6 @@ Use the start-dev skill. draft/bug/autoarray/should_simulate_deletes_unmarked_da
 
 ```
 Use the start-dev skill. draft/bug/autofit/database_fits_fail_when_a_name_a.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md">Pool workers inherit the fit's SIGTERM handler, so a pooled fit…</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md
 ```
 
 </details>
@@ -3919,6 +3911,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1912](https://github.com/PyAutoLabs/PyAutoFit/pull/1912) — `complete/2026/12/ep-laplace-gamma-beta.md`
 - [PyAutoFit#1898](https://github.com/PyAutoLabs/PyAutoFit/pull/1898) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoFit#1914](https://github.com/PyAutoLabs/PyAutoFit/pull/1914) — `complete/2026/12/lost-exit-on-sigterm.md`
+- [PyAutoFit#1915](https://github.com/PyAutoLabs/PyAutoFit/pull/1915) — `complete/2026/12/pool-workers-and-sigterm.md`
 - [PyAutoFit#1906](https://github.com/PyAutoLabs/PyAutoFit/pull/1906) — `complete/2026/12/scraped-fits-with-the-same-name.md`
 - [PyAutoFit#1907](https://github.com/PyAutoLabs/PyAutoFit/pull/1907) — `complete/2026/12/sensitivity-and-ep-database-rows.md`
 
