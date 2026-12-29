@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-29T12:18:42Z",
+  "updated": "2026-12-29T12:19:27Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -100,6 +100,12 @@
     },
     {
       "severity": "yellow",
+      "text": "pending release: PyAutoArray#808 \u2014 coincident-mesh-points-numpy-jax and 2 more",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/808",
+      "prompt": null
+    },
+    {
+      "severity": "yellow",
       "text": "pending release: PyAutoArray#797 \u2014 constant-jitter-wrong-at-tiny-coefficients and 2 more",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
       "prompt": null
@@ -120,12 +126,6 @@
       "severity": "yellow",
       "text": "pending release: PyAutoArray#794 \u2014 evidence-determinants-reuse-solver-factor",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/794",
-      "prompt": null
-    },
-    {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray#788 \u2014 evidence-determinants-reuse-solver-factor",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/788",
       "prompt": null
     }
   ]

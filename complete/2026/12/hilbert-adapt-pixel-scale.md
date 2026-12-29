@@ -1,3 +1,14 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/808
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/808
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** `Hilbert(frame_independent=False)` uses the pixel scale of the adapt image.
+
+## Original prompt
+
 # Hilbert uses the pixel scale of the mask for an adapt image…
 
 Type: bug

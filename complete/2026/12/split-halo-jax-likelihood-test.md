@@ -1,3 +1,13 @@
+- completed: 2026-12-29
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/412
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** New `scripts/imaging/jax_likelihood/m200_halo.py`. No case of an old class was removed.
+
+## Original prompt
+
 # autolens_workspace_test keeps the old and gains the new
 
 Type: docs
