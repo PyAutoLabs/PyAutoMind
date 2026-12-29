@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 336 |
+| [Backlog](#backlog) | 335 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 51 |
+| [Pending release](#pending-release) | 52 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 76
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2043,7 +2043,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-195 listed here · 141 under Epics. Lanes: any 246 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+194 listed here · 141 under Epics. Lanes: any 245 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2760,7 +2760,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 48</summary>
+<summary><b>bug</b> — 47</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2878,14 +2878,6 @@ Use the start-dev skill. draft/bug/autoarray/arrays_of_unresolved_orientation_ar
 
 ```
 Use the start-dev skill. draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/database_fits_fail_when_a_name_a.md">Database fits fail when a name, a folder or a graph…</a> — autofit · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/database_fits_fail_when_a_name_a.md
 ```
 
 </details>
@@ -3828,7 +3820,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-65 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+64 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3855,7 +3847,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md` — unknown theme keyword(s): jax
 - `draft/bug/autofit/a_single_fit_fails_after_a_grid.md` — unknown theme keyword(s): database, grid-search
 - `draft/bug/autofit/a_stopped_dynesty_fit_with_a_database.md` — unknown theme keyword(s): database, dynesty
-- `draft/bug/autofit/database_fits_fail_when_a_name_a.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
 - `draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md` — unknown theme keyword(s): aggregator, graphical
 - `draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md` — unknown theme keyword(s): mass-profiles
@@ -3928,6 +3919,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1903](https://github.com/PyAutoLabs/PyAutoFit/pull/1903) — `complete/2026/12/blackjax-nuts-assertions.md`, `complete/2026/12/graph-fits-database-session.md`, `complete/2026/12/search-internal-of-its-own-fit.md`
 - [PyAutoFit#1897](https://github.com/PyAutoLabs/PyAutoFit/pull/1897) — `complete/2026/12/browser-native-howtolens-trial.md`
 - [PyAutoFit#1902](https://github.com/PyAutoLabs/PyAutoFit/pull/1902) — `complete/2026/12/cache-readers-read-the-zip.md`, `complete/2026/12/nss-inner-steps-docs.md`, `complete/2026/12/results-library-stage-status-root.md`, `complete/2026/12/unreadable-resume-file-moved-aside.md`, `complete/2026/12/zeus-dynesty-dead-pool-worker.md`
+- [PyAutoFit#1918](https://github.com/PyAutoLabs/PyAutoFit/pull/1918) — `complete/2026/12/database-fits-same-name-and-nested-graphs.md`
 - [PyAutoFit#1908](https://github.com/PyAutoLabs/PyAutoFit/pull/1908) — `complete/2026/12/database-folders-added-twice.md`
 - [PyAutoFit#1901](https://github.com/PyAutoLabs/PyAutoFit/pull/1901) — `complete/2026/12/emcee-and-zeus-stop-early-on-resume.md`
 - [PyAutoFit#1904](https://github.com/PyAutoLabs/PyAutoFit/pull/1904) — `complete/2026/12/ep-analysis-level-compile-cache.md`, `complete/2026/12/ep-analytic-updates.md`, `complete/2026/12/ep-scaling-community-48.md`, `complete/2026/12/model-figures-ep-overlays.md`, `complete/2026/12/stop-ep-runs-with-truncated-priors-on.md`
