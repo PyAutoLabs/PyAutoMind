@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3065 records across 12 buckets.
+3066 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -511,6 +511,7 @@ markers; everything below GENERATED is rebuilt.
 - [point-gradient-mode-test-speed](2026/12/point-gradient-mode-test-speed.md)
 - [point-json-regime](2026/12/point-json-regime.md)
 - [point-solver-evidence](2026/12/point-solver-evidence.md)
+- [pool-workers-and-sigterm](2026/12/pool-workers-and-sigterm.md)
 - [pooled-emcee-zeus-wrong-likelihoods](2026/12/pooled-emcee-zeus-wrong-likelihoods.md) — `SneakyPool` returns results in the order of its arguments. It returned them in finishing order, so multi-core…
 - [positions-source-jacobian-default-rerun-note](2026/12/positions-source-jacobian-default-rerun-note.md)
 - [positionslh-should-warn-when-the-input-positions](2026/12/positionslh-should-warn-when-the-input-positions.md) — a warning is logged and written to `positions.info` when positions look upside down. No warning does not prove…

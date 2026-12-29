@@ -1,3 +1,20 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1915
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1915
+
+Merged on the human's command in chat.
+
+- **Order:** the prompt was blocked by PyAutoFit#1892, which is still open. The human asked to start anyway. The two now conflict where the pool of Nautilus is made; the pull request says how to resolve it.
+- **Hang on a likelihood error:** workers kept the Python SIGTERM handler of the fit and could miss the SIGTERM of `Pool.terminate`. Every process forked during a fit now gets back the handlers from before the fit (`os.register_at_fork`).
+- **Workers left behind:** an exit while a pool was made left its workers. It is now held until the fit can stop the pool (`signals.exit_held`).
+- **Nautilus on SIGTERM to the process group:** a killed worker could hold a lock of the pool. The pool of Nautilus is now a `WatchedPool`, as those of Dynesty and Zeus.
+- **Evidence, `main` against the fix:** Nautilus hung on a likelihood error in 5 of 114 fits against 0 of 258; workers were left in 13 of 81 against 0 of 79; Nautilus hung on SIGTERM to the group mid-fit in 6 of 6 against 0 of 16. With the fix no fit of Dynesty (209), Emcee (213) or Zeus (203) hung on a likelihood error.
+- **Left:** Nautilus waits forever for an exception which cannot be unpickled: `draft/bug/autofit/a_nautilus_fit_on_several_cores_waits.md`.
+- **Review:** by a separate agent, twice. It found the hang on SIGTERM to the group.
+
+## Original prompt
+
 # Pool workers inherit the fit's SIGTERM handler, so a pooled fit…
 
 Type: bug
