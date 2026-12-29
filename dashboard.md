@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 340 |
+| [Backlog](#backlog) | 339 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 49 |
 
@@ -1580,20 +1580,12 @@ Use the start-dev skill. draft/feature/autoarray/plot_a_north_arrow_on_every_dat
 </details>
 
 <details>
-<summary><b>Move user-facing code to the split halo API</b> — 2 queued prompt(s), in order</summary>
+<summary><b>Move user-facing code to the split halo API</b> — 1 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Move user-facing code to the split halo API</b> — ledger: <code>draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md</code> — SLICED 2026-12-18 by <code>batch slice</code> into 4 children (complete/2026/12/autolens-workspace-m200-halo-classes.md…</summary>
 
 ```
 Continue the 'Move user-facing code to the split halo API' epic. Its canonical state lives in draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: phases in order: 1 autolens_workspace scripts and notebooks (autolens_workspace) → 2 HowToLens tutorials (HowToLens) → 3 Assistant mass-profile pages (autolens_assistant, autogalaxy_assistant) → 4 autolens_workspace_test keeps the old and gains the new (autolens_workspace_test)
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md">Assistant mass-profile pages</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autogalaxy/stars_gnfw_lens_model_in_the_mass_s5_user_facing_migration_s3_assistant_mass_profile_pages.md
 ```
 
 </details>
@@ -2080,7 +2072,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-197 listed here · 143 under Epics. Lanes: any 250 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+197 listed here · 142 under Epics. Lanes: any 249 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>

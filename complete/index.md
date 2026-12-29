@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3067 records across 12 buckets.
+3068 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -640,6 +640,7 @@ markers; everything below GENERATED is rebuilt.
 - [sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light](2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md)
 - [split-delaunay-mesh-evidence](2026/12/split-delaunay-mesh-evidence.md)
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
+- [split-halo-assistant-pages](2026/12/split-halo-assistant-pages.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
