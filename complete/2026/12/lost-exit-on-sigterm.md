@@ -1,3 +1,18 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1914
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/670 (follow-up)
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1914
+
+Merged on the human's command in chat.
+
+- **Cause:** compiled code which calls Python can drop the `SystemExit` which the SIGTERM handler raises. It was seen in the first import of `scipy.special`. SIGUSR1 has nothing to do with it.
+- **Fix:** the exit is raised again every second until the fit has ended, but not while a `SystemExit` is being handled.
+- **Evidence:** the exit was lost in 9 of 44 fits on `main`, which all ran on, and in 14 of 62 with the fix, which all stopped. Real two-core fits stopped at random times: 8 of 90 did not stop on `main`, 0 of 108 with the fix.
+- **Left:** a fit inside another fit only repeats the exit until the inner one has ended. Worker processes can outlive a SIGTERM while a pool is made, as before: `draft/bug/autofit/pool_workers_inherit_the_fit_s_sigterm.md`.
+- **Review:** by a separate agent. It found that the handler could stay installed if the exit came while the fit closed, which is fixed.
+
+## Original prompt
+
 # A fit sometimes ignores SIGTERM after SIGUSR1 and runs to the end
 
 Type: bug
