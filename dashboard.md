@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 14 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 331 |
+| [Backlog](#backlog) | 332 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 47 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 70
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2080,7 +2080,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-188 listed here · 143 under Epics. Lanes: any 241 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+189 listed here · 143 under Epics. Lanes: any 242 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2789,7 +2789,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 44</summary>
+<summary><b>bug</b> — 45</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2835,6 +2835,14 @@ Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancel
 
 ```
 Use the start-dev skill. draft/bug/autoarray/remove_the_fixed_1e_8_from_constantzeroth.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_nautilus_fit_on_several_cores_waits.md">A Nautilus fit on several cores waits forever if the likelihood raises…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_nautilus_fit_on_several_cores_waits.md
 ```
 
 </details>
