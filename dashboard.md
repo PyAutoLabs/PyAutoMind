@@ -300,7 +300,7 @@ Use the start-dev skill. draft/bug/pyautobrain/pending_releases_push_the_picks_o
 <details>
 <summary><b>Promoted from Homeostasis (maintenance orchestrator)</b> — 7</summary>
 
-<details><summary>📋 <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in PyAutoArray/pyproject.toml excludes the newe</a> — autoarray · small · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in PyAutoArray/pyproject.toml excludes the newe…</a> — autoarray · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md
@@ -308,7 +308,7 @@ Use the start-dev skill. draft/maintenance/autoarray/maint_deps_pyautoarray_pypr
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy: test_autogalaxy/profiles/mass/dark/test_m200.py::tes</a> — autogalaxy · small · supervised · normal</summary>
+<details><summary>📋 <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy: test_autogalaxy/profiles/mass/dark/test_m200.py::tes…</a> — autogalaxy · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md
@@ -1450,7 +1450,7 @@ Use the start-dev skill. draft/feature/autoarray/joint_inversion_epic.md
 </details>
 
 <details>
-<summary><b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — 12 queued prompt(s), in order</summary>
+<summary><b>Data reduction formalised around PyAutoReduce</b> — 12 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Data reduction formalised around PyAutoReduce: research write-ups in autoreduce_workspace, no autolens/autogalaxy in the reduction repos, a two-bar maturity record (stars, lensing), a per-dataset reduction.png + reduction.md, the research ladder, promoted PSF/sky/exposure routes, a north-up FITS contract, an autoreduce_assistant gated by the record, the first PyAutoReduce release and induction into the whole PyAuto ecosystem</b> — ledger: <code>draft/feature/autoreduce/data_reduction_epic.md</code> — ACTIVE; DONE: 0, 1, 1b, 2, 4, 5, 6 (6a-6e), 7 (2026-12-18) and both Astra reviews; D1-D4 ruled; phase 3 DONE 2026-12-21; phase 8…</summary>
 
