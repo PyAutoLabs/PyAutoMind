@@ -344,3 +344,20 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 - *Speed* (`gcheck.py`, idle machine). *Not much slower* if a value and a gradient take at most 1.5 times those of the default `DelaunayNN`. Prediction: faster, as there are no triangles.
 
 **Source on lens 1.** Rms error against the simulated source: `KNearestNeighbor` 1.0 + Matern 0.062, default `DelaunayNN` 0.069, RTU 0.068. So 0.91 times the default: *not worse* on this lens, and the prediction (1.0 to 1.2) was too high. One simulated lens, one noise realisation.
+
+**Phase 1, answered by the self-tuning chains: it is smoothness, not the size of the crosses** (lens 1). Scores, chain 0 / chain 1:
+
+| | Default size | Smaller |
+|---|---:|---:|
+| `voronoi`, no ring | 0.19 / 0.01 | 0.13 / 0.01 |
+| `distance`, no ring | 0.26 / 0.27 | 0.25 / 0.25 |
+| `voronoi`, ring | 0.30 / 0.26 | 0.26 / 0.26 |
+| `distance`, ring | not run | 0.23 / 0.27 |
+
+- *Size does not count*, for either formula, without the ring or with it.
+- *Formula*, no ring: `distance` counts at the smaller size (1.9 times), and falls just short at the default size (1.37 and 1.44 times, 1.5 needed). With the ring it does not count (0.23 and 0.27 against 0.26).
+- So the gain of `distance` over `voronoi` disappears once the ring takes away the jumps at the outer edge. This fits jumps as the cause. The two chains of `voronoi` without the ring differ by 20 times, while every arm with the ring gives 0.23 to 0.30.
+- Predictions held: neither counts with the ring. Without it only `voronoi` was as scattered as I expected.
+- Ring + penalty on the gradient: 0.28 / 0.24, as predicted. All Delaunay arms without jumps end at 0.21 to 0.28 on average. So there is a ceiling for Delaunay at under half of RTU which is not made by jumps.
+
+**Lens 2.** RTU 0.63 / 0.48, mean 0.56. `KNearestNeighbor` 1.0 + Matern 0.42 / 0.37, mean 0.39. Ring + `voronoi` 0.24, second chain running. `KNearestNeighbor` *holds by the letter* (0.389 needed, 0.393 found), which is too close to call. RTU's two chains also disagree on the lens there, by 3.7 sd in one ellipticity component, and both had an acceptance of 0.97 or more, from which the step at 0.8 is a long extrapolation. *Decided now, before the runs:* two more chains for both arms on lens 2, and the mean of all four counts, whatever it says.
