@@ -1,0 +1,28 @@
+# Potential correction ignores ordinary light profiles of the lens
+
+Type: bug
+Target: PyAutoLens
+Repos:
+- PyAutoLens
+Themes:
+- potential-correction
+Difficulty: medium
+Autonomy: supervised
+Priority: high
+Status: formalised
+Consequence: judge
+Witness: with dpsi pinned to 0, the evidence of `FitDpsiSrcImaging` for a lens with an `lp.Sersic` equals `FitImaging.log_evidence` of the same model to 1e-8, or the model is refused with a clear error; the same holds for the iterative and interferometer fits.
+Review-minutes: 6
+Unattended: ready
+Lane: any
+Filed: 2026-12-29
+
+An ordinary (not linear) light profile on `lens_start` has no effect in any joint fit of the source and the potential correction, and there is no message. **The result is silently wrong:** the light stays in the data, so the source and the potential have to explain it.
+
+Confirmed on `main` by a separate reviewer: the evidence of the one-shot imaging fit is -13.686702923089635 with and without an `lp.Sersic`. The other fits behave the same way.
+
+The cause is in `autolens/potential_correction/fit.py`: `data_vector` uses the raw data, not the data with the image of the lens light subtracted.
+
+Either subtract the light, blurred by the PSF, from the data, or refuse such a model as linear light without a regularization is refused.
+
+Source: cloud Growth shift of 2026-12-29.
