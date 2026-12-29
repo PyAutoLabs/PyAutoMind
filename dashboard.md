@@ -1917,7 +1917,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> — issued 2026-12-28 — PR open, CI red on a known test, awaiting the human — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1910">PyAutoFit#1910</a></summary>
+<details><summary>📋 <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1910">PyAutoFit#1910</a></summary>
 
 ```
 Use the start-dev skill. active/constant_cost_per_update_for_an_ep.md
