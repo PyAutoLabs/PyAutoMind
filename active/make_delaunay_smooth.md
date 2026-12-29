@@ -332,3 +332,15 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 - *Smoothness* is ring + `voronoi` against `voronoi` + `edge`: 0.26 and 0.30 against a largest of 0.19, so 1.36 and 1.6 times. By the same rule that falls just short.
 - *Prediction:* with the ring neither counts. Without it the two chains of an arm differ too much to tell.
 - Ring + penalty on the gradient gets its two chains too. Prediction 0.2 to 0.4.
+
+**Chains, now complete for the six arms.** `KNearestNeighbor` 1.0 + Matern: 0.54 / 0.49, mean 0.51, the two chains agree within 0.2 on the lens. It is *as good as RTU* by the rule (0.43 needed), the only variant which is. Matern + `edge`: 0.17 / 0.25, mean 0.21, agree within 0.2; *helps*, not as good as RTU.
+
+**Continued starts** (diagnosis, not counted). Matern + `edge`: 3 of the 6 get to the best (1984.4), the others stop at -217, 836 and 1264, so 9 of 12 with up to 600 evaluations. `KNearestNeighbor`: 0 of 4, all four stop where they were. So the starts it loses are in other maxima, and are not slow. Predictions were 2 or 3 of 6, which held, and 1 of 4, which did not.
+
+**Next for `KNearestNeighbor` 1.0 + Matern, rules written before the runs.**
+
+- *Sampling on two more lenses.* Two chains each for RTU and `KNearestNeighbor` on lens 2 and lens 3, ring + `voronoi` on lens 2. Holds if its mean score is at least 0.7 of RTU's on both. Prediction: holds on lens 2, not sure on lens 3 (HST resolution, more rays per source pixel).
+- *Source* (`quality.py`). Reconstruction at the best model found, in the image plane before the PSF, against the simulated source, over the pixels above 5 % of its peak. *Not worse* if the rms error is at most 1.1 times that of the default `DelaunayNN` on lens 1, and of ring + `voronoi` on lens 2. RTU's number on lens 1 (0.068) was seen while testing the script; no other. Prediction: 1.0 to 1.2 times, so it can go either way.
+- *Speed* (`gcheck.py`, idle machine). *Not much slower* if a value and a gradient take at most 1.5 times those of the default `DelaunayNN`. Prediction: faster, as there are no triangles.
+
+**Source on lens 1.** Rms error against the simulated source: `KNearestNeighbor` 1.0 + Matern 0.062, default `DelaunayNN` 0.069, RTU 0.068. So 0.91 times the default: *not worse* on this lens, and the prediction (1.0 to 1.2) was too high. One simulated lens, one noise realisation.
