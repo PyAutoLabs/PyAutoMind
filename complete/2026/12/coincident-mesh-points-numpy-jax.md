@@ -1,3 +1,15 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/808
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/808
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** Data outside a Delaunay mesh map only to points in the triangulation, so NumPy and JAX agree if mesh points coincide.
+- **Note:** Perfectly symmetric meshes still differ: `draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md`.
+
+## Original prompt
+
 # NumPy and JAX evidences differ if two mesh points coincide
 
 Type: bug

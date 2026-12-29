@@ -1,3 +1,13 @@
+- completed: 2026-12-29
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/412
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** `mge_group.py` has a dataset with five real satellites. Its pinned value changes from 1185.535713 to 1164.773243.
+
+## Original prompt
+
 # Give imaging/jax_likelihood/mge_group.py a dataset that actually contains group members
 
 Type: test

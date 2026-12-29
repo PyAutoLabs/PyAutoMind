@@ -1,3 +1,15 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/808
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/808
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("A intake issue for it then prm").
+
+- **What changed:** `ConstantZeroth` adds 1e-8 only if the zeroth coefficient is exactly zero (`jitter=None`). Finished fits start again when rerun.
+- **Note:** The MGE check the human asked for holds: near the best evidence an MGE gives the same result without it. Two extreme corners of the prior mostly fail or are inaccurate, at least 69 below the best evidence; the docstring says so.
+
+## Original prompt
+
 # Remove the fixed 1e-8 from ConstantZeroth
 
 Type: bug

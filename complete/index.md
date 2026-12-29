@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3068 records across 12 buckets.
+3073 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -201,6 +201,7 @@ markers; everything below GENERATED is rebuilt.
 - [cluster-visualization-hessians](2026/12/cluster-visualization-hessians.md) — cluster usability 4d
 - [cnfw-mass-fix](2026/12/cnfw-mass-fix.md) — `cNFWMCRLudlow(Sph)` and `cNFWMCRScatterLudlow(Sph)` enclose the `mass_at_200` they are given. They were too m…
 - [codex-shift-crash-reporting](2026/12/codex-shift-crash-reporting.md)
+- [coincident-mesh-points-numpy-jax](2026/12/coincident-mesh-points-numpy-jax.md)
 - [colab-latest-release-branch](2026/12/colab-latest-release-branch.md)
 - [colab-links-autolens-assistant](2026/12/colab-links-autolens-assistant.md)
 - [colab-url-check-advice](2026/12/colab-url-check-advice.md)
@@ -208,6 +209,7 @@ markers; everything below GENERATED is rebuilt.
 - [consolidation-pilot](2026/12/consolidation-pilot.md)
 - [consolidation-software-only](2026/12/consolidation-software-only.md)
 - [constant-jitter-wrong-at-tiny-coefficients](2026/12/constant-jitter-wrong-at-tiny-coefficients.md)
+- [constantzeroth-no-fixed-jitter](2026/12/constantzeroth-no-fixed-jitter.md)
 - [coolest-fitsfile-import-guard](2026/12/coolest-fitsfile-import-guard.md) — `_attach_fits` imports `FitsFile` through `_coolest_modules()`, so a missing `coolest` package gives install i…
 - [coolest-pixel-grid-export](2026/12/coolest-pixel-grid-export.md) — COOLEST export of MGE lens light and pixelized sources as pixel grids (PyAutoLens), files/coolest.json carries…
 - [coord-func-f-approx-fix](2026/12/coord-func-f-approx-fix.md) — `test_autogalaxy/profiles/mass/dark/test_abstract.py::test__coord_function_f__from__r_less_than_1` asserted `p…
@@ -319,6 +321,7 @@ markers; everything below GENERATED is rebuilt.
 - [heart-reason-identity](2026/12/heart-reason-identity.md)
 - [heart-recovery-in-auto](2026/12/heart-recovery-in-auto.md)
 - [heart-targeted-smoke-race](2026/12/heart-targeted-smoke-race.md)
+- [hilbert-adapt-pixel-scale](2026/12/hilbert-adapt-pixel-scale.md)
 - [hilbert-snr-repin](2026/12/hilbert-snr-repin.md)
 - [hold-clock-unregistered](2026/12/hold-clock-unregistered.md)
 - [homeostasis-activity](2026/12/homeostasis-activity.md)
@@ -445,6 +448,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-clamp-ell-comps-gradient](2026/12/mge-clamp-ell-comps-gradient.md)
 - [mge-deflections-reverse-mode-nan-at-grid-centre](2026/12/mge-deflections-reverse-mode-nan-at-grid-centre.md) — already fixed
 - [mge-fits-independent-of-units](2026/12/mge-fits-independent-of-units.md)
+- [mge-group-real-satellites](2026/12/mge-group-real-satellites.md)
 - [mge-image-and-weak-shear-jax-speedups](2026/12/mge-image-and-weak-shear-jax-speedups.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
@@ -641,6 +645,7 @@ markers; everything below GENERATED is rebuilt.
 - [split-delaunay-mesh-evidence](2026/12/split-delaunay-mesh-evidence.md)
 - [split-fitness-batch-size](2026/12/split-fitness-batch-size.md)
 - [split-halo-assistant-pages](2026/12/split-halo-assistant-pages.md)
+- [split-halo-jax-likelihood-test](2026/12/split-halo-jax-likelihood-test.md)
 - [stars-gnfw-building-blocks](2026/12/stars-gnfw-building-blocks.md)
 - [start-here-multistart-compile-time](2026/12/start-here-multistart-compile-time.md) — dropped the `BUILD_SCRIPT_TIMEOUT: "3600"` override for `imaging/start_here` from the release profile. The 26-…
 - [stdpsf-ivm-sky](2026/12/stdpsf-ivm-sky.md)
