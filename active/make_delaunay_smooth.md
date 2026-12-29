@@ -263,3 +263,31 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 **Ring + penalty on the gradient.** Lens 3 passes: below 2e-5 on three lines.
 
 **More rays.** With 4 x 4 rays the ripple of ring + `voronoi` on its worst line falls from 1.14 to 0.48, so by more than half, as the test asked. Matern + `edge`: 0.07 to 0.04. One line each. The scans took 2.4 and 1.9 times as long, on a machine with other runs.
+
+**Trajectories of the other arms, each with its own curvature: the test itself is not good enough.** Acceptance at steps 0.4 / 0.2 / 0.1, then how far below their best model the draws start (median; 3.7 is right for 8 parameters):
+
+| | Acceptance | exp(-\|dH\|) | Start |
+|---|---|---|---:|
+| Default | 0.28 / 0.61 / 0.61 | 0.12 / 0.18 / 0.09 | 9.1 |
+| `voronoi`, default size | 0.23 / 0.65 / 0.81 | 0.18 / 0.53 / 0.72 | 4.3 |
+| `voronoi`, smaller | 0.36 / 0.74 / 0.80 | 0.25 / 0.56 / 0.66 | 2.9 |
+| `distance`, default size | 0.55 / 0.73 / 0.80 | 0.30 / 0.58 / 0.69 | 4.8 |
+| `distance`, smaller | 0.00 / 0.25 / 0.59 | 0.00 / 0.06 / 0.28 | 19.8 |
+| Ring + `voronoi` | 0.51 / 0.96 / 0.99 | 0.42 / 0.82 / 0.95 | 3.1 |
+| Ring + penalty on the gradient | 0.28 / 0.59 / 0.85 | 0.14 / 0.36 / 0.71 | 5.8 |
+
+- By the letter of the rule both effects of phase 1 now count with the opposite sign: smaller crosses -0.19 (-0.31 to -0.08), `distance` -0.20 (-0.31 to -0.10). With the shared curvature they were +0.12 and +0.26.
+- `distance` with smaller crosses went from 0.74 to 0.25 with nothing changed but the recipe for the curvature, and its draws start far too wide. So the test measures the recipe at least as much as the mesh.
+- **Phase 1 is not decided by the trajectories, and the optimiser counts were unclear.** Whether smoothness or smaller crosses helped cannot be told from these runs.
+- The gain from the ring reported above has the same weakness: ring + `voronoi` is the arm with the best calibrated curvature. It is a lead until the next test.
+
+**Replacement, rules written before its runs: short HMC chains which tune themselves** (`chain.py`). Same code for every arm and for RTU. The metric comes from the draws and their gradients, the step from an acceptance of 0.8. 50 draws of warm-up, 50 kept, 8 leapfrog steps, two chains per arm, one from the best model and one from beside it. On Gaussians whose widths were wrong by up to 10 times it finds the metric, and its step at an acceptance of 0.8 comes out between 0.98 and 1.28 (8 chains).
+
+- *Measure.* The step at an acceptance of 0.8, in units of the tuned metric: the tuned step times (q(0.4) / q(a / 2))^(1/2), with q the normal quantile and a the acceptance of the kept draws. About 1.1 is a perfect Gaussian. Next to it: whether the two chains agree on the lens parameters, within 1 standard deviation.
+- *Helps:* both chains at least 1.5 times the larger of the two of the default.
+- *As good as RTU:* the mean of the two at least 0.7 times the mean of RTU's.
+- *Arms:* RTU, default, `voronoi` + `edge`, ring + `voronoi`, Matern + `edge`, `KNearestNeighbor` 1.0 + Matern. The last three have no jumps.
+- *Prediction:* RTU 0.8 to 1.1, the three without jumps 0.5 to 0.9, default below 0.3.
+- RTU also gets the 12 optimiser starts again here, for a like for like count.
+
+**Scans.** `KNearestNeighbor` 1.0 + Matern passes lens 2: below 2e-5 on six lines. Matern + `edge` on lens 3: below 2e-5 on two lines so far. `voronoi` + `edge` on lens 1: at most 0.011 on six lines, so the 2.8 of the earlier record did not turn up on them.
