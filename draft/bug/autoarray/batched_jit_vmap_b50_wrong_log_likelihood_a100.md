@@ -54,6 +54,78 @@ not a solver question: every solver shows it (library PDIP, certified+PDIP, cert
 - B=100 does not run at all (73.3 / 74.3 GiB single allocation, RESOURCE_EXHAUSTED) — a separate,
   honest OOM, not this bug.
 
+## Cause (found 2026-12-29 on a CPU; not yet confirmed on a GPU)
+
+A known XLA bug, not allocator pressure and not PyAuto code. After an inverse FFT, XLA applies
+the 1/N scaling through a cuBLAS call that takes a 32-bit length. Past 2^31 - 1 output values
+the length wraps negative, cuBLAS does nothing, and XLA reports success
+([openxla/xla#45009](https://github.com/openxla/xla/issues/45009), seen on jaxlib 0.10.2 with the
+same allocator warning). The fix ([#55357](https://github.com/openxla/xla/pull/55357)) landed on
+2026-12-21. jaxlib 0.12.2, the newest release, pins XLA `b154f088`, which still has the 32-bit call;
+JAX main has the fix.
+
+Here it hits the `irfft2` in `Convolver.convolved_mapping_matrix_from`, whose output has
+batch x source pixels x frame values. On the HST cell the blurred mapping matrix comes out 180
+times too large (one side of the 180x180 frame: only the last FFT stage crosses the limit).
+
+Evidence: on a CPU, at the C1 library revisions and jax 0.10.2, multiplying that `irfft2` by a
+factor and changing nothing else gives:
+
+| Lane | A100 one at a time | CPU x1 | A100 B=50 | CPU x180 |
+|---|---|---|---|---|
+| 17 | 19481.557 | 19481.557 | 13360.531 | 13360.503 |
+| 18 | 18812.947 | 18812.947 | 12594.119 | 12594.124 |
+| 31 | 19182.856 | 19182.856 | 13020.245 | 13020.240 |
+| 46 | 19139.566 | 19139.566 | 12905.386 | 12905.404 |
+
+Factors 10, 60 and 1000 miss by 1000 nats or more; 32400 (the whole frame) gives NaN. These are the
+four Delaunay lanes whose parameters could be regenerated: the capture `.npz` was never committed,
+and the other lanes did not reproduce the recorded one-at-a-time values, so they test nothing. The
+rectangular mesh was not tested.
+
+First batch that is wrong, HST, 3.5" mask:
+
+| Source pixels | Release 2026.12.25.1 (180x180) | main (160x160, PyAutoArray#796) |
+|---|---|---|
+| 500 | 133 | 168 |
+| 1000 | 67 | 84 |
+| 1500 | 45 | 56 |
+
+`af.Nautilus` defaults to `n_batch=100`, so a 1000-pixel HST fit on a GPU with enough memory would
+be silently wrong. The multi-start gradient searches also vmap every start unless `batch_size` is
+set. Among the committed `autolens_profiling` imaging rows only the six B=50 tasks are affected.
+
+Check without PyAuto code (A100; float32 to save memory, same length limit):
+
+```python
+"""Does this jaxlib skip the 1/N of an inverse FFT past 2**31 output elements?
+
+Run on an 80 GB GPU with nothing else on it. Round-trips ones through rfft2/irfft2 at the HST
+frame and 1500 source pixels: every value should be 1. An affected jaxlib prints
+1 at batch 44 and 180 at batch 45 (the last FFT stage loses its 1/180).
+"""
+import jax
+import jax.numpy as jnp
+
+
+@jax.jit
+def round_trip(x):
+    y = jnp.fft.irfft2(jnp.fft.rfft2(x), s=(180, 180))
+    return y.min(), y.max()
+
+
+print(jax.__version__, jax.devices()[0])
+for batch in (44, 45):
+    lo, hi = round_trip(jnp.ones((batch, 1500, 180, 180), jnp.float32))
+    print(batch, batch * 1500 * 180 * 180 > 2**31 - 1, float(lo), float(hi))
+```
+
+To regenerate the lanes, `lensed_source.fits` must be rebuilt with the old `[4, 2, 1]` light-profile
+over-sampling: RAL held a cached copy from before autolens_profiling#235. Rebuilt that way, the S3
+evidence is 29155.000167 (recorded: 29155.000174); with `[4, 2, 2]` it is 29140.2959. That stale,
+git-ignored cache probably also explains the open HST `adapt_split` pin drift in
+`wiki/campaigns/imaging/imaging_over_sampling.md`, which has the same two values.
+
 ## Evidence
 
 - autolens_profiling commit `e38f645` (on main via autolens_profiling#309; record `complete/2026/09/certified-solver-phase-c1-lane-rate.md`):
@@ -73,13 +145,9 @@ currently prevents a larger batch, and nothing reports the failure — XLA says 
 
 ## What
 
-1. Reproduce with the minimal witness script on the A100 (RAL `gpu` partition); confirm scalar vs
-   vmap disagreement and the allocator warning together.
-2. Bisect the conditions: CPU; allocator modes (`platform`, `cuda_malloc_async`); preallocation
-   off / smaller mem fraction; B between 20 and 50 (find the threshold); Delaunay vs rectangular;
-   PDIP vs certified solve.
-3. Localise inside the likelihood (mapping cube, curvature matrix, solve, log det) by comparing
-   intermediate arrays between the two compositions on one lane.
-4. Decide: library fix, library-side guard (cap or chunk the vmap batch), and/or upstream XLA
-   report. Any C2 batched-guard work must keep a gated cross-composition check so this class of
-   fault is visible.
+1. Run the check above on the A100 to confirm the cause.
+2. Until a jaxlib with the fix can be the floor, guard the library: on a GPU, refuse or split a
+   batch when batch x source pixels x frame reaches 2^31. The human picks which.
+3. Raise the jaxlib floor once a release carries the fix, then rerun the six B=50 tasks.
+4. Any C2 batched-guard work must keep a gated cross-composition check so this class of fault is
+   visible.
