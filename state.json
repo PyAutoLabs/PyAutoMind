@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 14 in flight",
-  "updated": "2026-12-29T12:09:50Z",
+  "updated": "2026-12-29T12:18:42Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -18,12 +18,6 @@
       "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
       "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
       "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
-    },
-    {
-      "severity": "red",
-      "text": "Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check \u2014 proposal \u2014 awaiting-ruling",
-      "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/58",
-      "prompt": "Use the start-dev skill. active/insight-gaussian-x3-release-drift-verdict-20261222.md"
     },
     {
       "severity": "red",
@@ -49,6 +43,12 @@
       "text": "Fable review: the maintenance orchestrator should pick up all the organism's upkeep\u2026 \u2014 research \u2014 plan approved by the human 2026-11-29; slices M1\u2013M8 filed as drafts; awaiting human close",
       "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/769",
       "prompt": "Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md"
+    },
+    {
+      "severity": "yellow",
+      "text": "Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check \u2014 proposal \u2014 awaiting-merge",
+      "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/58",
+      "prompt": "Use the start-dev skill. active/insight-gaussian-x3-release-drift-verdict-20261222.md"
     },
     {
       "severity": "yellow",

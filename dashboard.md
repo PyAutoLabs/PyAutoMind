@@ -1933,7 +1933,7 @@ Use the start-dev skill. active/hilbert_snr_adaptivity_at_high_snr.md
 
 </details>
 
-<details><summary>📋 <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check — proposal</a> — issued 2026-12-22 — awaiting-ruling — PRs: <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/58">PyAutoInsight#58</a></summary>
+<details><summary>📋 <a href="active/insight-gaussian-x3-release-drift-verdict-20261222.md">Adaptation step insight-gaussian-x3-release-drift-nss_blend_release_check — proposal</a> — issued 2026-12-22 — awaiting-merge — PRs: <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/58">PyAutoInsight#58</a>, <a href="https://github.com/PyAutoLabs/PyAutoInsight/pull/62">PyAutoInsight#62</a></summary>
 
 ```
 Use the start-dev skill. active/insight-gaussian-x3-release-drift-verdict-20261222.md

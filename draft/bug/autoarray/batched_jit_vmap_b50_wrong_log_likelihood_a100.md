@@ -146,8 +146,11 @@ currently prevents a larger batch, and nothing reports the failure — XLA says 
 ## What
 
 1. Run the check above on the A100 to confirm the cause.
-2. Until a jaxlib with the fix can be the floor, guard the library: on a GPU, refuse or split a
-   batch when batch x source pixels x frame reaches 2^31. The human picks which.
-3. Raise the jaxlib floor once a release carries the fix, then rerun the six B=50 tasks.
+2. Merge the guard: PyAutoArray branch `claude/fervent-cannon-9dkchs` (human-approved 2026-12-29)
+   adds `autoarray/operators/fft_jax.py`, which splits an FFT whose batch would pass the limit. It
+   also covers gradients, because the gradient of a forward FFT is an inverse FFT. It is tested on a
+   CPU with the GPU path forced on; an A100 run at B=50 against one model at a time must still
+   confirm it and time it.
+3. Raise the jaxlib floor once a release carries the fix and delete the guard. Rerun the six B=50 tasks.
 4. Any C2 batched-guard work must keep a gated cross-composition check so this class of fault is
    visible.
