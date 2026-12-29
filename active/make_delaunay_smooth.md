@@ -291,3 +291,22 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 - RTU also gets the 12 optimiser starts again here, for a like for like count.
 
 **Scans.** `KNearestNeighbor` 1.0 + Matern passes lens 2: below 2e-5 on six lines. Matern + `edge` on lens 3: below 2e-5 on two lines so far. `voronoi` + `edge` on lens 1: at most 0.011 on six lines, so the 2.8 of the earlier record did not turn up on them.
+
+**Lens 3, all scans done.** Ring + `voronoi`, ring + `distance`, Matern + `edge` and `KNearestNeighbor` 1.0 + Matern: no jump above 2e-5 on three lines each. With ring + penalty on the gradient, five variants now pass on three lenses.
+
+**Optimiser, 12 starts, lens 1.** Starts within 1 of the arm's own best, with RTU run again in the same code:
+
+| | Starts | Best | Evaluations, median of those starts | Other starts which ran out of evaluations (200) |
+|---|---:|---:|---:|---:|
+| RTU | 11 | 1922.7 | 70 | 0 of 1 |
+| Ring + `voronoi` | 6 | 1905.8 | 170 | 4 of 6 (a fifth ran out of iterations) |
+| Matern + `edge` | 6 | 1984.4 | 138 | 6 of 6 |
+| `KNearestNeighbor` 1.0 + Matern | 6 | 1968.1 | 116 | 4 of 6 |
+| Ring + penalty on the gradient | 4 | 1940.7 | 114 | see above |
+| `voronoi` + `edge`, small jumps | 5 | 1905.2 | 95 | not looked at |
+| Default | 1 | 1901.2 | 124 | not looked at |
+
+- Three of the variants without jumps pass the rule (5). None comes near RTU, which needs about half the evaluations. The prediction for `KNearestNeighbor` (5 to 8) held.
+- They do no better than `voronoi` + `edge` with its small jumps, so getting rid of the last jumps is not what limits the optimiser.
+- The best values of different regularizations are not to be compared as a measure of quality.
+- Most of the lost starts ran out of evaluations. So they may be slow and not stuck. *Diagnosis, not counted, written before its runs:* go on with up to 400 more evaluations from the lost starts of the two Matern arms which ran out. Prediction, from ring + penalty where 1 of 4 got there: 2 or 3 of 6 for Matern + `edge`, 1 of 4 for `KNearestNeighbor`.
