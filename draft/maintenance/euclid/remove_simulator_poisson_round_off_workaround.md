@@ -25,8 +25,7 @@ used, and clip PSF-convolution round-off negatives before the draw. The pipeline
 behaviour: euclid_strong_lens_modeling_pipeline PR #87 (issue #77, merge `dc91d9a`). `simulated_image_from`
 convolves the image itself, clips the round-off and passes `image_is_convolved=True`.
 
-**Gate:** PyAutoArray#688 merged 2026-11-10; start only once it is released, and the pipeline's dependency floor includes that
-release.
+**Gate:** PyAutoArray#688 is in the release 2026.11.12.1. Start once the pipeline's dependency floor includes that release.
 
 ## Work
 
