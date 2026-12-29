@@ -11,11 +11,11 @@
 | [Autopilot](#autopilot) | 12 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 14 |
+| [In flight](#in-flight) | 13 |
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 334 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 50 |
+| [Pending release](#pending-release) | 51 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -1896,14 +1896,6 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> — issued 2026-12-28 — PR open, awaiting /prm — PRs: <a href="https://github.com/PyAutoLabs/PyAutoFit/pull/1910">PyAutoFit#1910</a></summary>
-
-```
-Use the start-dev skill. active/constant_cost_per_update_for_an_ep.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
 ```
@@ -3700,18 +3692,17 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autoarray/faster_kernel_sum_for_the_rtu_mesh.md">Faster kernel sum for the RTU rectangular mesh</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md">Do the large Delaunay jumps with several galaxies disturb a nested…</a> |
-| 2026-12-28 | issued | <a href="active/constant_cost_per_update_for_an_ep.md">Constant cost per update for an EP variable shared by very many…</a> |
 | 2026-12-28 | filed | <a href="draft/bug/autofit/zeus_removes_the_handlers_of_the_root.md">A Zeus test fails if its file is run alone</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
 | 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
 | 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
+| 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
 | 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> |
@@ -3721,12 +3712,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
 | 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
@@ -3736,12 +3727,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
 | 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> |
 | 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
+| 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-21 | filed | <a href="draft/research/autofit/nuts_prior_wall_divergence.md">BlackJAXNUTS and prior support — divergence, not lane death</a> |
 | 2026-12-21 | issued | <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a…</a> |
 | 2026-12-20 | filed | <a href="draft/research/pyautobrain/adaptation_orchestrator_plan_report.md">Adaptation (experiment orchestrator): the plan</a> |
 | 2026-12-18 | filed | <a href="draft/maintenance/autolens/fit_caching_test_speed_remainder.md">Maintenance: finish speeding up <code>test_fit_caching.py</code>'s JAX parity…</a> |
@@ -3751,6 +3742,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-13 | filed | <a href="draft/bug/autoarray/should_simulate_deletes_unmarked_datasets.md"><code>should_simulate</code> can delete dataset folders that are not marked as…</a> |
 | 2026-12-11 | filed | <a href="draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md">Nautilus rejects ~all candidates on 3-parameter AdaptSplit…</a> |
 | 2026-12-11 | issued | <a href="active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md">Interferometer fit arms, prepared not submitted</a> |
+| 2026-12-11 | issued | <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds…</a> |
 
 </details>
 
@@ -3931,6 +3923,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1901](https://github.com/PyAutoLabs/PyAutoFit/pull/1901) — `complete/2026/12/emcee-and-zeus-stop-early-on-resume.md`
 - [PyAutoFit#1904](https://github.com/PyAutoLabs/PyAutoFit/pull/1904) — `complete/2026/12/ep-analysis-level-compile-cache.md`, `complete/2026/12/ep-analytic-updates.md`, `complete/2026/12/ep-scaling-community-48.md`, `complete/2026/12/model-figures-ep-overlays.md`, `complete/2026/12/stop-ep-runs-with-truncated-priors-on.md`
 - [PyAutoFit#1913](https://github.com/PyAutoLabs/PyAutoFit/pull/1913) — `complete/2026/12/ep-compile-once-every-search.md`
+- [PyAutoFit#1910](https://github.com/PyAutoLabs/PyAutoFit/pull/1910) — `complete/2026/12/ep-constant-cost-per-update.md`
 - [PyAutoFit#1911](https://github.com/PyAutoLabs/PyAutoFit/pull/1911) — `complete/2026/12/ep-exact-factors-in-factor-graph.md`
 - [PyAutoFit#1912](https://github.com/PyAutoLabs/PyAutoFit/pull/1912) — `complete/2026/12/ep-laplace-gamma-beta.md`
 - [PyAutoFit#1898](https://github.com/PyAutoLabs/PyAutoFit/pull/1898) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`

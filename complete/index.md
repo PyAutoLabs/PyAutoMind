@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3073 records across 12 buckets.
+3074 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -265,6 +265,7 @@ markers; everything below GENERATED is rebuilt.
 - [ep-compile-once-every-search](2026/12/ep-compile-once-every-search.md)
 - [ep-conformance-stale-known-failure](2026/12/ep-conformance-stale-known-failure.md)
 - [ep-conformance-suite](2026/12/ep-conformance-suite.md)
+- [ep-constant-cost-per-update](2026/12/ep-constant-cost-per-update.md)
 - [ep-exact-factors-in-factor-graph](2026/12/ep-exact-factors-in-factor-graph.md)
 - [ep-laplace-gamma-beta](2026/12/ep-laplace-gamma-beta.md)
 - [ep-lbfgs-jax](2026/12/ep-lbfgs-jax.md)
