@@ -310,3 +310,25 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 - They do no better than `voronoi` + `edge` with its small jumps, so getting rid of the last jumps is not what limits the optimiser.
 - The best values of different regularizations are not to be compared as a measure of quality.
 - Most of the lost starts ran out of evaluations. So they may be slow and not stuck. *Diagnosis, not counted, written before its runs:* go on with up to 400 more evaluations from the lost starts of the two Matern arms which ran out. Prediction, from ring + penalty where 1 of 4 got there: 2 or 3 of 6 for Matern + `edge`, 1 of 4 for `KNearestNeighbor`.
+
+**Self-tuning chains, first ten of twelve** (`chains.py`). Score = step at an acceptance of 0.8 in units of the tuned metric, chain 0 / chain 1:
+
+| | Score | Mean | Two chains agree on the lens within 1 sd |
+|---|---:|---:|---|
+| RTU | 0.61 / 0.63 | 0.62 | yes, 0.2 at most |
+| `KNearestNeighbor` 1.0 + Matern | 0.54 / running | | |
+| Ring + `voronoi` | 0.30 / 0.26 | 0.28 | yes, 0.1 at most |
+| Matern + `edge` | 0.17 / running | | |
+| `voronoi` + `edge` | 0.19 / 0.01 | 0.10 | no, up to 2.4 |
+| Default | 0.002 / 0.046 | 0.02 | no, up to 5.5 |
+
+- Ring + `voronoi` *helps* by the rule (both at least 0.07), and is not *as good as RTU* (0.43 needed).
+- `voronoi` + `edge` does not pass: one of its chains is as bad as the default, although its jumps are 0.011 at most on the scans.
+- The predictions for RTU (0.8 to 1.1) and for ring + `voronoi` (0.5 to 0.9) were too high.
+
+**Phase 1 again, with this test. Rules written before the runs.** Two chains each: `voronoi` smaller, `distance` default size, `distance` smaller; and with the ring, so without jumps, `voronoi` smaller and `distance` smaller (from the best model of ring + `voronoi`, taken up by L-BFGS first).
+
+- *Size counts* if both chains of the smaller crosses reach at least 1.5 times the larger of the two at the default size, same formula. *Formula counts* the same way, `distance` against `voronoi` at the same size. With the ring the two comparisons are smaller against default size for `voronoi`, and `distance` against `voronoi` at the smaller size.
+- *Smoothness* is ring + `voronoi` against `voronoi` + `edge`: 0.26 and 0.30 against a largest of 0.19, so 1.36 and 1.6 times. By the same rule that falls just short.
+- *Prediction:* with the ring neither counts. Without it the two chains of an arm differ too much to tell.
+- Ring + penalty on the gradient gets its two chains too. Prediction 0.2 to 0.4.
