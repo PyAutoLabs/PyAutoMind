@@ -123,7 +123,7 @@
 - issued: 2026-12-28
 - session: claude.ai cloud session
 - location: cloud session with clones, no task worktree
-- status: research; phases 1-3 running in the cloud session, no library change
+- status: research; phases 1-3 done, phase 4 running in the cloud session, no library change
 - prompt: active/make_delaunay_smooth.md
 - heart-red-override: live human, 2026-12-28, this session: asked "Do you override Heart RED for `make_delaunay_smooth`, so that I can open the issue, run phases 1–3 and push the scripts, results and notes to `claude/tender-mayer-0qwj5w` in `autolens_profiling` and PyAutoMind, with no library change and no merge?" and answered "Yes, override Heart RED and run phases 1–3". RED reasons: listed on the issue
 - tier: judge — merge mode: human /prm

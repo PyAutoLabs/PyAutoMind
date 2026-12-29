@@ -1936,7 +1936,7 @@ Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed
 
 </details>
 
-<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — research; phases 1-3 running in the cloud session, no library change</summary>
+<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — research; phases 1-3 done, phase 4 running in the cloud session, no library change</summary>
 
 ```
 Use the start-dev skill. active/make_delaunay_smooth.md
