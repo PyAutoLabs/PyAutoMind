@@ -383,3 +383,11 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 `KNearestNeighbor` is *not much slower*: it takes 0.3 to 0.5 times as long as the default. The numbers of a GPU can be different, which is for phase 4.
 
 **The gradient of `KNearestNeighbor` is right** (`fdcheck.py`, four models on lens 1 and four on lens 3, a random direction each). Its difference from central differences falls with the step, from up to 15 at 1e-4 to 0.02 to 0.31 at 1e-6 (on gradients of 42 to 3446), and grows again at 1e-7, where rounding takes over. A wrong gradient would keep the same difference. The fall is as expected from curvature and from small kinks where the tenth neighbour is exchanged.
+
+**Which term is rough** (`terms.py`, line 0 through the second model of lens 1, 101 points; root mean square from a polynomial of degree 4). Total / chi squared / regularization term / the two determinants together: default 3.69 / 1.65 / 2.10 / 0.39; ring + `voronoi` 1.13 / 0.36 / 1.15 / 0.37; Matern + `edge` 0.07 / 0.19 / 0.19 / 0.35; `KNearestNeighbor` 1.0 + Matern 0.05 / 0.04 / 0.02 / 0.01; RTU 0.02 / 0.01 / 0.01 / 0.001. So the split crosses are the largest part of what is left on Delaunay. One line.
+
+**Knobs of `KNearestNeighbor`, asked by the human, rules written before the runs.** In the human's experience it gave worse lens models, which depended on the number of neighbours, where Delaunay has no such setting. All results above are at one setting (10 neighbours, `radius_scale` 1.0, Matern `scale` 0.1). On lens 1 its posterior is 2.5 and 2.1 sd from the truth in `ell_comps_1` and `gamma_1`, more than the other arms (at most 2.1), which could be this.
+
+- *Runs* (`knobs.py`): the best model again with 6, 8, 15 and 20 neighbours, `radius_scale` 1.5, and Matern `scale` 0.05 and 0.2, on lenses 1, 2 and 3.
+- *A setting matters* if a lens parameter moves by more than 1 posterior sd, or the source error by more than 10 %, between 6 and 20 neighbours. If it does on any lens, `KNearestNeighbor` is not recommended without a rule for the number of neighbours.
+- *Prediction:* the source error depends on it on lens 3, and the lens parameters by 0.5 to 1.5 sd.
