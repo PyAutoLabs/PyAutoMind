@@ -243,3 +243,23 @@ This is chosen after seeing results, so it is weaker evidence than a first run.
 The sharpest direction is the ellipticity against the shear, in every arm.
 
 **Test of the cause, written before its runs.** If the ripple comes from how few rays meet each source pixel, 4 x 4 rays per image pixel in place of 2 x 2 should at least halve the 1.14 of ring + `voronoi` on that line. One line (second model, line 0), ring + `voronoi` and Matern + `edge`.
+
+## Results, 2026-12-29
+
+**Trajectories, each arm with its own curvature.** Acceptance of 32 draws (first two arms; the others are running):
+
+| Step | `voronoi` + `edge` | Ring + `voronoi` | Change (95 % interval) | exp(-\|dH\|), without and with the ring |
+|---|---:|---:|---:|---:|
+| 0.4 | 0.23 | 0.51 | +0.28 (0.05 to 0.49) | 0.18, 0.42 |
+| 0.2 | 0.65 | 0.96 | +0.30 (0.17 to 0.45) | 0.53, 0.82 |
+| 0.1 | 0.81 | 0.99 | +0.17 (0.07 to 0.30) | 0.72, 0.95 |
+
+By the rule, removing the outer-edge jumps helps by itself: the formula, the size of the crosses and the regularization are the same in both. Ring + `voronoi` is close to RTU's 0.97 at the middle step and 0.997 at the smallest, and below its 0.77 at the largest. RTU's numbers are from the earlier study with its own recipe for the curvature, so this is not yet a like for like comparison. The prediction (0.6 to 0.95 at step 0.2) was slightly low.
+
+**`KNearestNeighbor` with Matern.** Both predictions held on lens 1. `radius_scale` 1.0: no jump above 2e-5 on six lines. 1.5, the default: jumps of 0.11 to 0.12 on each of three lines. Ripple with 1.0: 0.00 to 0.05. So 1.0 goes on: scan of lens 2 and one model of lens 3, and if lens 2 passes, the 12 starts and 32 draws, with the rules as before. Prediction: 5 to 8 starts, 0.9 or more at step 0.2.
+
+**Matern + `edge`, no ring.** Lens 2 passes too: below 2e-5 on six lines. Its ripple there is 0.01 to 0.17 with all six lines (the table above had two).
+
+**Ring + penalty on the gradient.** Lens 3 passes: below 2e-5 on three lines.
+
+**More rays.** With 4 x 4 rays the ripple of ring + `voronoi` on its worst line falls from 1.14 to 0.48, so by more than half, as the test asked. Matern + `edge`: 0.07 to 0.04. One line each. The scans took 2.4 and 1.9 times as long, on a machine with other runs.
