@@ -431,3 +431,19 @@ A dash was not run. The jumps of lens 3 are from three lines, the others from si
 - **To stay with Delaunay and `AdaptSplit`:** `DelaunayNN(split_areas="distance", outside_hull="edge")`, which is in the library since #805. It has jumps of up to 0.02, and yet the most starts of any Delaunay variant, and the same chain scores as with the ring (0.25 and 0.25). So the ring is not worth adding for it. Matern + `edge` had the smallest source error of the Delaunay meshes where it was measured, but has a length to choose.
 
 **Phase 4** is not needed to choose a mesh for gradient searches. It is worth running only to decide whether `distance` + `edge` should become the default for other searches: a real lens, Nautilus evidence and parameters, and the A100, on the laptop or RAL.
+
+## Phase 4 and more on Delaunay, 2026-12-29
+
+The human, after the result above: "Do phase 4 and keep investigating delaunay isnkey". No computer can be attached to this session, so the A100 part cannot run here. The rest is tried in the cloud, with two real lenses which are in `autolens_workspace`: `slacs1430+4105` (HST) and `cosmos_web_ring` (JWST). Still no library change and no merge.
+
+**Two variants go on, both in the library today:** `DelaunayNN` with `distance` + `edge` and `AdaptSplit`, and with `edge` and Matern (`scale` 0.1). Against the default and RTU.
+
+**Rules, written before the runs.**
+
+- *Optimiser*, lens 2: at least 4 more of 12 starts within 1 of the best of their own arm than the default.
+- *Chains*, lenses 2 and 3: two each. Mean score as a share of RTU, which is known there (0.54 and 0.94).
+- *Real lens:* the lens light is fitted and taken off first, with the same result for every arm. Then the same 12 starts and chains. There is no truth, so the arms are compared with each other.
+- *Nautilus*, two seeds: the lens parameters within 1 sigma of the default.
+- *Prediction:* `distance` + `edge` 6 to 9 starts and 0.3 to 0.5 of RTU, Matern + `edge` 5 to 8 and 0.3 to 0.5, default 0 to 3 starts.
+
+**What holds Delaunay back: more rays.** With 4 x 4 rays per pixel in place of 2 x 2 the ripple of two variants fell by about half. This needs no new code. Chains of both variants and of RTU with 4 x 4, lens 1, two each. *It helps* if both chains reach at least 1.5 times the larger of the two at 2 x 2 (0.25 for both). Prediction: 0.3 to 0.45 for both, and RTU changes little.
