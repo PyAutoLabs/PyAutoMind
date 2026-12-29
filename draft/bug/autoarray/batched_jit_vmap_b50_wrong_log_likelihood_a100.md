@@ -146,7 +146,7 @@ currently prevents a larger batch, and nothing reports the failure — XLA says 
 ## What
 
 1. Run the check above on the A100 to confirm the cause.
-2. Merge the guard: PyAutoArray branch `claude/fervent-cannon-9dkchs` (human-approved 2026-12-29)
+2. Merge the guard: PyAutoArray#809, a draft until the A100 check passes (human-approved 2026-12-29). It
    adds `autoarray/operators/fft_jax.py`, which splits an FFT whose batch would pass the limit. It
    also covers gradients, because the gradient of a forward FFT is an inverse FFT. It is tested on a
    CPU with the GPU path forced on; an A100 run at B=50 against one model at a time must still
