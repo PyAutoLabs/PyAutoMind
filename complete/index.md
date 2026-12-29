@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3066 records across 12 buckets.
+3067 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -454,6 +454,7 @@ markers; everything below GENERATED is rebuilt.
 - [multi-dataset-mask-loop](2026/12/multi-dataset-mask-loop.md) — the `multi_dataset` tutorials mask every dataset; before, every entry held the last dataset's data and noise m…
 - [multi-galaxy-hard-n40](2026/12/multi-galaxy-hard-n40.md)
 - [multi-galaxy-hard-pixelized](2026/12/multi-galaxy-hard-pixelized.md) — the pixelized-source versions of `multi_galaxy_hard` (Delaunay N=35, rectangular N=37): profiling rows, eight …
+- [nautilus-lost-result-hang](2026/12/nautilus-lost-result-hang.md)
 - [nautilus-refuses-one-parameter-prior-factors-in-ep](2026/12/nautilus-refuses-one-parameter-prior-factors-in-ep.md)
 - [nfw-centre-clip](2026/12/nfw-centre-clip.md)
 - [nfw-jvp-second-order](2026/12/nfw-jvp-second-order.md)
