@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3075 records across 12 buckets.
+3076 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -234,6 +234,7 @@ markers; everything below GENERATED is rebuilt.
 - [data-reduction-review-group-b](2026/12/data-reduction-review-group-b.md)
 - [data-reduction-review2-fixes](2026/12/data-reduction-review2-fixes.md)
 - [data-reduction-review2-group-b](2026/12/data-reduction-review2-group-b.md)
+- [database-fits-same-name-and-nested-graphs](2026/12/database-fits-same-name-and-nested-graphs.md)
 - [database-folders-added-twice](2026/12/database-folders-added-twice.md)
 - [dataset-grid-transforms](2026/12/dataset-grid-transforms.md) — `Grid2D.padded_grid_from` keeps a grid's shift, rotation and linear map, so data simulated on a transformed gr…
 - [deepcr-manifest-no-stack-rejection](2026/12/deepcr-manifest-no-stack-rejection.md)

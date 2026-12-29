@@ -1,3 +1,15 @@
+- completed: 2026-12-29
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1918
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1918
+
+Follow-up of the cloud Growth shift PyAutoMind#670. Merged on the human's command in chat ("Prm").
+
+- **What changed:** Dynesty on one core with a database `session` no longer stops with `KeyError: 'session'` when it is restored from its checkpoint, and nor does a fit without a database which follows it. A `FactorGraphModel` inside another one is refused before the fit starts, with a message which says what to do instead.
+- **Earlier:** case 2 of the prompt was fixed by PyAutoFit#1908.
+- **Still open:** a stopped `DynestyStatic` fit with a database starts again, and a damaged `DynestyDynamic` checkpoint stops every later run: `draft/bug/autofit/a_stopped_dynesty_fit_with_a_database.md`.
+
+## Original prompt
+
 # Database fits fail when a name, a folder or a graph…
 
 Type: bug
