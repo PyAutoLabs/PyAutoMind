@@ -15,7 +15,7 @@ Lane: any
 
 The first Digestion (software waste orchestrator) inspection found these, and the human
 decided on them in chat on 2026-12-29. The change is written and tested on the PyAutoNerves
-branch `claude/vigilant-einstein-2qv0zs`. It has no pull request yet.
+branch `claude/vigilant-einstein-2qv0zs`: https://github.com/PyAutoLabs/PyAutoNerves/pull/233.
 
 ## Deprecate: "1 yes"
 
