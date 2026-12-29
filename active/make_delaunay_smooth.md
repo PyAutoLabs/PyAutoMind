@@ -401,3 +401,33 @@ By the rule, removing the outer-edge jumps helps by itself: the formula, the siz
 **Knobs, lens 2.** From 6 to 20 neighbours `ell_comps_0` moves by 1.9 posterior sd and `gamma_2` by 1.7, in steps of the same direction, and the source error by 9 %. So *the number of neighbours matters*, on the lens parameters here and on the source on lens 1: `KNearestNeighbor` is not recommended without a rule for it. The length of the Matern kernel matters more for the source on lens 2: 0.095, 0.066 and 0.061 at 0.05, 0.1 and 0.2 (lens 1: 0.064, 0.062, 0.063). The chi squared rises with every setting which smooths more.
 
 **Lens 3, final.** RTU 1.02 / 0.87, mean 0.94. `KNearestNeighbor` 1.0 + Matern 0.64 / 0.67, mean 0.65, which is 0.69 of RTU: *does not hold* (0.70 needed), narrowly. The chains agree on the lens within 0.3 for both. RTU's first chain had an acceptance of 0.96, so its score is a long extrapolation. Over the three lenses it is at 0.83, 0.72 and 0.69 of RTU.
+
+**Lens 3, source and knobs.** Rms error against the simulated source: Matern + `edge` 0.034, ring + `distance` 0.039, default `DelaunayNN` 0.040, RTU 0.042, `KNearestNeighbor` 1.0 + Matern 0.047. The last is 1.19 times the default, so its source is *worse* there by the rule (1.1). The same Matern on `DelaunayNN` gives the best source, so the loss comes from the nearest-neighbour interpolation. It is not the number of neighbours: 6 to 20 give 0.048 and move the lens by less than 0.3 sd, as do two other lengths of the kernel (0.3 sd at most between them).
+
+## Result of phases 1 to 3, 2026-12-29
+
+**Recommendation: RTU for gradient searches. No variant of the Delaunay mesh is worth changing the library for, and no default should change.** Everything here is on simulated lenses.
+
+| Variant | Largest jump, lens 1 / 2 / 3 | L-BFGS starts of 12, lens 1 | Chain score as a share of RTU, lens 1 / 2 / 3 | Source error, lens 1 / 2 / 3 | Value and gradient, lens 1 / 3 |
+|---|---|---:|---|---|---|
+| RTU | not scanned here | 11 | 1 | 0.068 / 0.104 / 0.042 | 0.55 / 5.2 s |
+| Default `DelaunayNN` | 24 / - / - | 1 | 0.04 / - / - | 0.069 / - / 0.040 | 2.2 / 5.8 s |
+| `voronoi` + `edge` | 0.011 / - / - | 5 | 0.16 / - / - | - | - |
+| `distance` + `edge` | 0.02 (earlier study) / - / - | 8 | 0.40 / - / - | - | - |
+| Ring + `voronoi` | below 2e-5 on all | 6 | 0.45 / 0.47 / - | 0.074 / 0.095 / - | 1.7 / 7.4 s |
+| Ring + `distance` | below 2e-5 on all | not run | 0.40 / - / - | - / - / 0.039 | - |
+| Ring + penalty on the gradient | below 2e-5 on all | 4 | 0.42 / - / - | - | - |
+| Matern + `edge` | below 2e-5 on all | 6 | 0.34 / - / - | 0.063 / - / 0.034 | 1.5 / 7.2 s |
+| `KNearestNeighbor` 1.0 + Matern | below 2e-5 on all | 6 | 0.83 / 0.72 / 0.69 | 0.062 / 0.066 / 0.047 | 0.66 / 2.2 s |
+
+A dash was not run. The jumps of lens 3 are from three lines, the others from six.
+
+- **Phase 1:** smoothness, not the size of the crosses.
+- **Phase 2:** the ring of outer points takes away the last jumps, so Voronoi cells cut off at the edge were not tried.
+- **Phase 3:** Matern and the penalty on the gradient have no jumps with the edge repaired. Triangles held fixed fold over within about one posterior width. `KNNBarycentric` jumps by 10. Laplace weights were not tried: they would make it faster, and speed is not what fails.
+- **The first reason to stop did not apply** (jumps are gone on three lenses). **The second mostly does:** every Delaunay variant without jumps samples at under half of RTU.
+- **Kinks.** RTU shares the normalisation by the largest pixel, the positive-only solver and the border relocator, so these cannot explain the gap to it. `KNearestNeighbor` with the same mesh points and the same Matern scores 2.5 times Matern + `edge` on lens 1. So the natural-neighbour interpolation is the main suspect. Whether by its kink where a ray passes a mesh point or by its strong curvature is *not settled*. A C1 natural-neighbour interpolant would tell, and is new code.
+- **`KNearestNeighbor` is not recommended**, although it samples best after RTU: its lens model depends on the number of neighbours (1.9 sd on lens 2), its source is blurred on lens 3, and it is under the mark there.
+- **To stay with Delaunay and `AdaptSplit`:** `DelaunayNN(split_areas="distance", outside_hull="edge")`, which is in the library since #805. It has jumps of up to 0.02, and yet the most starts of any Delaunay variant, and the same chain scores as with the ring (0.25 and 0.25). So the ring is not worth adding for it. Matern + `edge` had the smallest source error of the Delaunay meshes where it was measured, but has a length to choose.
+
+**Phase 4** is not needed to choose a mesh for gradient searches. It is worth running only to decide whether `distance` + `edge` should become the default for other searches: a real lens, Nautilus evidence and parameters, and the A100, on the laptop or RAL.
