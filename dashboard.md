@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 335 |
+| [Backlog](#backlog) | 336 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 51 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 76
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2043,7 +2043,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-194 listed here · 141 under Epics. Lanes: any 245 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
+195 listed here · 141 under Epics. Lanes: any 246 · ral 34 · local-dev 29 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2760,7 +2760,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 47</summary>
+<summary><b>bug</b> — 48</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2822,6 +2822,14 @@ Use the start-dev skill. draft/bug/autoarray/a_regularized_mge_with_another_line
 
 ```
 Use the start-dev skill. draft/bug/autofit/a_single_fit_fails_after_a_grid.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autofit/a_stopped_dynesty_fit_with_a_database.md">A stopped Dynesty fit with a database starts again or cannot be…</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autofit/a_stopped_dynesty_fit_with_a_database.md
 ```
 
 </details>
@@ -3820,7 +3828,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-64 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+65 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3846,6 +3854,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/autoarray/evidence_terms_are_slightly_off_for_a.md` — unknown theme keyword(s): regularization
 - `draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md` — unknown theme keyword(s): jax
 - `draft/bug/autofit/a_single_fit_fails_after_a_grid.md` — unknown theme keyword(s): database, grid-search
+- `draft/bug/autofit/a_stopped_dynesty_fit_with_a_database.md` — unknown theme keyword(s): database, dynesty
 - `draft/bug/autofit/database_fits_fail_when_a_name_a.md` — unknown theme keyword(s): database, graphical
 - `draft/bug/autofit/samples_with_paths_shared_prior_factor_graph.md` — unknown theme keyword(s): samples, factor-graph
 - `draft/bug/autogalaxy/aggregators_fail_on_graphs_with_a_hierarchicalfa.md` — unknown theme keyword(s): aggregator, graphical
