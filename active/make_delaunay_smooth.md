@@ -447,3 +447,7 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 - *Prediction:* `distance` + `edge` 6 to 9 starts and 0.3 to 0.5 of RTU, Matern + `edge` 5 to 8 and 0.3 to 0.5, default 0 to 3 starts.
 
 **What holds Delaunay back: more rays.** With 4 x 4 rays per pixel in place of 2 x 2 the ripple of two variants fell by about half. This needs no new code. Chains of both variants and of RTU with 4 x 4, lens 1, two each. *It helps* if both chains reach at least 1.5 times the larger of the two at 2 x 2 (0.25 for both). Prediction: 0.3 to 0.45 for both, and RTU changes little.
+
+**Changed before any draw of the test with more rays.** A gradient with 4 x 4 rays takes about 12 s and up to 9 GB, so a full chain would take three hours. Those chains now start from the best model at 2 x 2 rays, with the metric and the step of the chain at 2 x 2 rays with the same number, and tune only the step: 20 draws of warm-up, 30 kept. Same measure and rule. The first attempt was lost, when I started two more fits beside it and the memory ran out.
+
+**Real lenses, step 1** (`real1.py`). COSMOS-Web ring: lens light, isothermal mass with shear and a multi-Gaussian source reach a chi squared of 1346 for 2010 pixels, the same from 11 of 12 starts within 8 of each other. It is used first. SLACS J1430+4105: 44312 for 10545 pixels, as its source is far from smooth, so its adapt image needs a pixelized fit, which has five times the pixels and may be too slow here.
