@@ -24,6 +24,8 @@ Pool workers inherit the fit's SIGTERM handler, so a pooled fit can hang when it
 - Nautilus on main: 1 of 40 runs hung, using fits whose likelihood raises. PyAutoFit#1892 restores the default SIGTERM action in Nautilus's own workers: 0 of 60 hung with it.
 - The other pooled searches inherit the same handler. That they hang is inferred from the shared code and has not been measured. Reproduce it first.
 
+- SIGTERM while a pool is being made (inside `Pool.__init__`) can leave worker processes behind, although the fit exits with 143. When the signal was sent there on purpose, it happened in 30 of 38 fits on `main` and in 32 of 39 with PyAutoFit#1914 (review of that pull request, 2026-12-29).
+
 ## Suggested fix
 
 Fix it once in `status/signals.py` rather than per search, for example by restoring the default action in a forked child with `os.register_at_fork`. The module docstring says a worker passes the signal on "so workers behave exactly as they did without a status record", so update that too. Then remove the Nautilus-only version from PyAutoFit#1892.
