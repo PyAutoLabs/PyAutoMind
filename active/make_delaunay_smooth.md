@@ -591,3 +591,15 @@ The 2.4 sd of the default at 400 points may have the same cause: two climbs at 4
 Added, rule first: four random starts each on the ring at these settings (`dopt.py`), counted as good within 1 of the best posterior known for that arm. *As good as RTU* = at most one start fewer. Prediction: RTU 3 or 4, the Delaunay arms 0 to 2.
 
 **Optimiser on lens 2, all 12 random starts** (`HilbertSNR`, 400 points, 2 x 2 rays; good = within 1 of the best): RTU 10, `distance`+`edge` 5, Matern+`edge` 5, default 3. None is as good as RTU; removing the jumps gives 5 against 3.
+
+**Ring at the settings of the pipelines, chains from the best climbs.** RTU 0.548/0.589 (mean 0.568); default 0.266/0.296 (0.281, 49%); Matern+`edge` 0.276/0.279 (0.277, 49%); `distance`+`edge` 0.261 (46%), second chain running. All fail 0.7, and on this lens removing the jumps gives nothing over the default. Lens parameters: all three within 0.9 sd of RTU, so *the default disagrees* is not met.
+At 400 points the default climbs to 5438.4 from another start; its chain had started at 5420.2. So the 2.4 sd reported there was a poor start and is withdrawn.
+
+**RTU without the sparse operator** on the ring, 28 x 28: gradient 2.5 s against 13.6 s, value identical (5442.357789). CPU, 2010 pixels.
+
+**The queue was stopped by a time limit at 12:06** (only starts without a result were lost). From here all runs are at 1250 points (RTU 28 x 28), adaptive rays and `HilbertSNR`. Dropped, because these settings replace them: the SUB=4 chains and the 400-point chains of lens 3.
+Rules, before any of these results:
+- Jumps (lens 1, two models x three lines; ring, three lines): *no jumps* = largest below 1e-4. Prediction: Matern+`edge` yes; `distance`+`edge` no, about 0.01 as at 400 points; default far above 1.
+- Source error on lens 1: *not worse* = within 10% of the default. Prediction: all within 10%.
+- Random starts on the ring: rule above (at most one fewer than RTU).
+- Chains on lenses 2 and 3 (RTU, `distance`+`edge`, Matern+`edge`), and the default on lens 1: 0.7 of RTU. Prediction: 40 to 65% everywhere, so the 75% of lens 2 does not hold up.
