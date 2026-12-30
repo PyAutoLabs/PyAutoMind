@@ -634,3 +634,6 @@ model. It correlates at 0.975 with the usual signal at the best model of lens 1.
 - Sampling on lens 1: *as good as RTU* if the mean score of two chains is at least 0.7 of RTU's 0.630, which is 0.441. *Better than without it* if the mean is
   above 0.377 by more than the spread of the four chains there (0.340 to 0.405), so above 0.41. Predicted: 0.35 to 0.41, no clear gain, because removing jumps
   has not improved sampling so far. If it passes either rule, two more chains, and lens 2.
+
+**Default on lens 1 at the settings of the pipelines**: scores 0.332 and 0.227, mean 0.280 = 44% of RTU, inside the predicted 40 to 65%. `distance` + `edge` has 60%,
+Matern + `edge` 50%.
