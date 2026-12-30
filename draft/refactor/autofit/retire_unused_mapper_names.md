@@ -89,8 +89,8 @@ Digestion-approval: b858c31f7acd
 - 5: `lparam_shapes`, `_prior_owner_and_leaf_names` and `_new_for_base_message`.
 - 6: `MockDeferredClass`, with its line in `autofit/mock.py` and its test settings.
 
-The human's words above are the approval. Digestion can record a removal that it did not
-recommend once https://github.com/PyAutoLabs/PyAutoBrain/pull/982 is merged.
+The human's words above are the approval. Digestion's ledger has a ruling for each, with
+`remove` as the change the human chose.
 
 ## Simplify: "7 remove it"
 
@@ -105,5 +105,5 @@ Digestion-approval: 990cb7711d83
 - Three private repositories were not searched: ECLIPSE_lens_catalogue, euclid_assistant and
   pyauto_results_site. Search them for the names under "Remove".
 - A human merges the PR.
-- Then run `pyauto-brain digestion result "<id>" shipped <PR URL> --write` for each finding,
-  and record the rulings on the six removals.
+- Then run `pyauto-brain digestion result "<id>" shipped <PR URL> --write` for each of
+  the 25 findings.
