@@ -517,3 +517,23 @@ Neither rule applies: I predicted 3.5 to 4 for RTU, and no arm reaches 3. The er
 - A switch matters if it at least halves the error at step 0.075. If one does for Delaunay, a smooth form of it is the next variant.
 - If all three together leave more than half of the error of Delaunay, its own interpolation or regularization causes the rest, and C1 weights are the next thing to write.
 - Prediction: `free` does nothing (the value of a constrained minimum has a continuous slope), `max` and `reloc` take away up to a third each, and more than half of Delaunay's error stays.
+
+**Lens 1 at the settings of the pipelines, verdict (04:20 UTC).** `distance`+`edge`, 1250 points: 0.405, 0.358, 0.340, 0.404, mean 0.377. RTU 28x28: mean 0.630. **59.8%: below the 0.7, and just below the band 0.6 to 0.8 called "on the limit".** It fails there. My prediction (0.6 to 0.8) was slightly too high.
+
+**Shared kinks, first runs (04:40 UTC).** Error at steps 0.3 / 0.15 / 0.075:
+
+| Switched off | `distance`+`edge` | RTU |
+|---|---|---|
+| nothing | 0.115 / 0.050 / 0.020 | 0.042 / 0.017 / 0.009 |
+| `reloc` | 0.116 / 0.050 / 0.020 | 0.054 / 0.014 / 0.008 |
+| `free` | running | 0.053 / 0.020 / 0.007 |
+| `max` | 0.80 / 0.16 / 0.066, not a fair test | 0.067 / 0.027 / 0.008 |
+| all three | 0.96 / 0.24 / 0.062, not a fair test | 0.055 / 0.028 / 0.011 |
+
+No switch halves the error of RTU, and relocation does nothing for Delaunay. The `max` runs of Delaunay are not fair: with the soft S/N map about 42 pixels tie near the largest, so the 20-norm divided its signals by a further 1.20 (RTU 1.05), which moves the posterior away from the draws. Repeated with that constant ratio divided out (`KNORM`).
+
+**Weights without a kink at the mesh points** (`VARIANT='{"power":p}'`, trial code, rule before the runs). The Sibson weights are cones at the mesh points, so the slope jumps when a ray crosses one (0.67 to 2.28 in a test). The weights to the power p > 1, divided by their sum, have no slope there; the price is that a sloping plane is no longer reproduced exactly.
+Two chains each on lens 1 with `distance`+`edge`, `HilbertSNR` 400, 2x2 rays (that arm: 0.395, 0.352, mean 0.374; RTU at 2x2: 0.62) for p = 1.5 and 2.
+- *The kinks at mesh points matter* if the mean is at least 1.25 times 0.374 (0.47). Then a C1 form that keeps sloping planes exact is worth writing, and source error and jumps are checked first.
+- Between 0.34 and 0.47: they are not what holds Delaunay back. Below 0.34: worse.
+- Prediction: 0.40 to 0.45, some gain and not enough.
