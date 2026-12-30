@@ -537,3 +537,17 @@ Two chains each on lens 1 with `distance`+`edge`, `HilbertSNR` 400, 2x2 rays (th
 - *The kinks at mesh points matter* if the mean is at least 1.25 times 0.374 (0.47). Then a C1 form that keeps sloping planes exact is worth writing, and source error and jumps are checked first.
 - Between 0.34 and 0.47: they are not what holds Delaunay back. Below 0.34: worse.
 - Prediction: 0.40 to 0.45, some gain and not enough.
+
+**Shared kinks, complete (05:50 UTC).** `distance`+`edge` at steps 0.3 / 0.15 / 0.075: nothing off 0.115 / 0.050 / 0.020; `free` 0.080 / 0.041 / 0.013; `max` with the ratio divided out 0.094 / 0.036 / 0.013; `reloc` no change.
+RTU: `max` with the ratio divided out 0.045 / 0.018 / 0.008. By the rule none of them matters (none halves the error), though for Delaunay the largest-pixel normalisation and the positive-only solver each take away a third at the smallest step. The three together were not repeated with the ratio divided out.
+
+**Weights to a power: worse.** p = 2: 0.233, 0.206, mean 0.219 against 0.374. p = 1.5: 0.299 (first chain; the second runs). By the rule the kinks at the mesh points alone do not hold Delaunay back.
+Likely reason: these weights are wrong by an amount proportional to the slope of the source, where the usual ones are exact on a plane, so more ripple appears than the kinks gave.
+
+**Smooth and exact on a plane** (`VARIANT='{"nodal":2}'`, trial code, rule before the runs). Each mesh point carries a slope too, from a least-squares fit over all mesh points with smooth weights (about 6 neighbours count),
+and the planes are blended with the natural-neighbour weights to the power 2. Checked: exact on a plane to 5e-13, gradient against differences to 4e-4, full matrix without the sparse operator equal to the sparse one for the usual weights.
+First form failed: a scale from the nearest points collapses where mesh points of two images nearly coincide (1e-4 against 0.017), with entries of +-12. With a scale from a fixed effective number of neighbours the entries are -0.06 to 1.15.
+With Matern, as that has no split crosses, so only the interpolation of the image changes. Two chains on lens 1, `HilbertSNR` 400, 2x2 (Matern+`edge` there: 0.357, 0.335, mean 0.346; `KNearestNeighbor`+Matern 0.515).
+- *The interpolation holds Delaunay back* if the mean is at least 0.43 (1.25 times). It is then worth going on with only if its source error is within 10 % of that of Matern+`edge`.
+- Below that: neither kinks nor exactness of the interpolation is the reason. Stop work on the weights.
+- Prediction: 0.40 to 0.50, and a likelihood at its best model within 20 of Matern+`edge`.
