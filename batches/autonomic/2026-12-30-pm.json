@@ -228,10 +228,10 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-30T19:59:01Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:05:18Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "1890 passed, 0 failed on Python 3.14 once nautilus, zeus, astropy and blackjax were installed; the failing test was already fixed on main (c9955488d)",
    "keys": [
     "python_matrix:PyAutoFit 3.14"
    ]
@@ -244,6 +244,20 @@
    "path": "",
    "minutes": 35,
    "started": "2026-12-30T20:00:14Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-author-2",
+   "process": "reflection",
+   "task": "Review of lensing/lens-finding",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-30T20:05:20Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -306,7 +320,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:00:31Z",
+ "last-check": "2026-12-30T20:05:06Z",
  "closed": null,
- "saved": "2026-12-30T20:00:31Z"
+ "saved": "2026-12-30T20:05:20Z"
 }
