@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 297 |
+| [Backlog](#backlog) | 302 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 63 |
 
@@ -101,7 +101,23 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 13
+**Highest priority** (filed as `high`) — showing 12 of 15
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md">Light of lp_operated profiles inside a Basis is left out of fits</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md">The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -183,23 +199,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/health_fixes/samples_parameter_paths.md">Fix release result/sample parameter-path regressions</a> — health_fixes · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 60
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 65
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-178 listed here · 119 under Epics. Lanes: any 216 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
+183 listed here · 119 under Epics. Lanes: any 221 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2591,7 +2591,23 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 34</summary>
+<summary><b>bug</b> — 39</summary>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md">Light of lp_operated profiles inside a Basis is left out of fits</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md">The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF</a> — autogalaxy · small · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -2653,6 +2669,14 @@ Use the start-dev skill. draft/bug/autofit/stopped_nss_and_multistart_fits_with_
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/light_profile_gradient_is_nan_on_a_pixel_centre.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/via_source_image_from_leaves_out_the.md">via_source_image_from leaves out the lp_operated light of the lens</a> — autolens · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/via_source_image_from_leaves_out_the.md
 ```
 
 </details>
@@ -2753,6 +2777,14 @@ Use the start-dev skill. draft/bug/autofit/bijectorlogit_can_return_a_value_outs
 
 </details>
 
+<details><summary>📋 <a href="draft/bug/autogalaxy/a_basis_of_linear_profiles_is_treated.md">A Basis of linear profiles is treated as operated if its first…</a> — autogalaxy · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/a_basis_of_linear_profiles_is_treated.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> — autogalaxy · small · supervised · low</summary>
 
 ```
@@ -2773,6 +2805,14 @@ Use the start-dev skill. draft/bug/autogalaxy/nfw_g_and_dg_clip_tie_half_derivat
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/unmasked_images_of_each_galaxy_convolve_lp.md">Unmasked images of each galaxy convolve lp_operated profiles with the PSF</a> — autogalaxy · small · supervised · low</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/unmasked_images_of_each_galaxy_convolve_lp.md
 ```
 
 </details>
