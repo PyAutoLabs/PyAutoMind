@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/996
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/996
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** All four potential correction fits subtract the ordinary light profiles of the lens.
+- **Note:** For the release notes: if that light was already subtracted from the data and is still on `lens_start`, it is now subtracted twice.
+
+## Original prompt
+
 # Potential correction ignores ordinary light profiles of the lens
 
 Type: bug

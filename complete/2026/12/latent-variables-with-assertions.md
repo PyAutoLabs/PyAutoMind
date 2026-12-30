@@ -1,3 +1,16 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/995
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/995
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** Latent variables are computed for every sample of a model with an assertion.
+
+## Original prompt
+
 # Latent variables on NumPy fail for models with assertions
 
 Type: bug

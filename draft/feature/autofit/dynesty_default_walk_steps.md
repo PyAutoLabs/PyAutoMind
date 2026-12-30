@@ -32,7 +32,7 @@ So PyAutoFit's default for `walks` goes from 5 to 30, and lensing fits keep 5.
 2. Pass `walks=5` wherever lensing or galaxy fits use Dynesty. PyAutoGalaxy, PyAutoLens and PyAutoCTI do not build a Dynesty search themselves, so this is about scripts. Start with `scripts/guides/modeling/searches.py` in autolens_workspace and autogalaxy_workspace, and search for others.
 3. Correct `docs/cookbooks/search.md`, which shows `walks=25, facc=0.5` where the code has 5 and 0.2, and check `scripts/searches/nest.py` and `scripts/cookbooks/search.py` in autofit_workspace. `facc` was not part of the decision, so it stays at 0.2.
 
-**PyAutoFit#1917 changes the same files,** so start after it is merged.
+**PyAutoFit#1917 changes the same files,** so start after it is merged. It merged on 2026-12-30.
 
 ## What it does to existing fits
 

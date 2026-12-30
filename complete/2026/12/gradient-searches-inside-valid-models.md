@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** MultiStart moves a step which leaves the valid models back inside, BFGS and LBFGS get a smooth penalty beyond a magnitude of 0.999, and NUTS and SMC reject invalid models.
+- **Note:** MultiStart: every model with an elliptical profile has a new identifier. A MultiStart search which cannot keep its models valid raises an error (human, 2026-12-30: "stop"). Left over: `draft/bug/autofit/three_limits_of_gradient_searches_with_invalid.md`.
+
+## Original prompt
+
 # Keep every gradient search inside the valid models, by search type
 
 Type: feature

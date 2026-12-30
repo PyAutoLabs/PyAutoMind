@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/995
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/995
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** The subtracted image of a galaxy no longer includes the background sky.
+- **Note:** Default adapt images change for fits with a sky.
+
+## Original prompt
+
 # Subtracted images of galaxies treat the sky differently in the two libraries
 
 Type: bug

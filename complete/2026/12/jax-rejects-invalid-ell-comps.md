@@ -1,3 +1,16 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** JAX fits reject elliptical components with a magnitude of 1 or more, as NumPy fits do.
+
+## Original prompt
+
 # Searches score elliptical components with magnitude >= 1, so results can't be…
 
 Type: bug

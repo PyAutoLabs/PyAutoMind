@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/810
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/810
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** The kernel sum of RTU meshes is interpolated from a table: 5 to 17 times faster on one CPU core.
+- **Note:** Not run on a GPU.
+
+## Original prompt
+
 # Faster kernel sum for the RTU rectangular mesh
 
 Type: feature

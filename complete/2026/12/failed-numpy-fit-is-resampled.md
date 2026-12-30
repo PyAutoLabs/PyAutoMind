@@ -1,3 +1,18 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/995
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/995
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A fit whose linear algebra fails is resampled. A search in which nothing succeeds raises the first error after 1000 fits in one process.
+
+## Original prompt
+
 # One failed NumPy fit ends a PyAutoGalaxy search
 
 Type: bug
