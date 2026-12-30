@@ -122,10 +122,12 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoBrain",
    "minutes": 75,
    "started": "2026-12-30T19:20:51Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T19:51:53Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/984"
+   ],
+   "note": "Under independent review",
    "keys": []
   },
   {
@@ -136,6 +138,20 @@
    "path": "",
    "minutes": 17,
    "started": "2026-12-30T19:50:59Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-brain",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#984",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-30T19:51:54Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -178,7 +194,7 @@
   "worker-silent:smoke-galaxies-fits": {
    "first": "2026-12-30T19:38:31Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "smoke-galaxies-fits has changed nothing in /home/user/wt/PyAutoFit for 32 min",
    "reflex": "worker-silent"
   },
@@ -186,19 +202,19 @@
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
    "open": true,
-   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 25 min",
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 26 min",
    "reflex": "worker-silent"
   },
   "worker-silent:galaxy-light": {
    "first": "2026-12-30T19:49:47Z",
    "times": 1,
    "open": true,
-   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 21 min",
+   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 22 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:50:53Z",
+ "last-check": "2026-12-30T19:51:54Z",
  "closed": null,
- "saved": "2026-12-30T19:50:59Z"
+ "saved": "2026-12-30T19:51:54Z"
 }
