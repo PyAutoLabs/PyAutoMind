@@ -589,3 +589,5 @@ The best climb of every arm lies within 1.3 sd of RTU in all five lens parameter
 RTU on the ring: 0.548, 0.589, mean 0.568. Lens 1, Matern+`edge` second chain 0.398, mean 0.318 = 50% of RTU: fails.
 The 2.4 sd of the default at 400 points may have the same cause: two climbs at 400 points added.
 Added, rule first: four random starts each on the ring at these settings (`dopt.py`), counted as good within 1 of the best posterior known for that arm. *As good as RTU* = at most one start fewer. Prediction: RTU 3 or 4, the Delaunay arms 0 to 2.
+
+**Optimiser on lens 2, all 12 random starts** (`HilbertSNR`, 400 points, 2 x 2 rays; good = within 1 of the best): RTU 10, `distance`+`edge` 5, Matern+`edge` 5, default 3. None is as good as RTU; removing the jumps gives 5 against 3.
