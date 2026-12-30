@@ -116,9 +116,38 @@
  "moves": [],
  "dropped": [],
  "interventions": [],
- "seen": {},
+ "seen": {
+  "cannot-read:PyAutoBrain": {
+   "first": "2026-12-30T19:18:31Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoBrain is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoFit": {
+   "first": "2026-12-30T19:18:31Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoFit is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoGalaxy": {
+   "first": "2026-12-30T19:18:31Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoGalaxy is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoLens": {
+   "first": "2026-12-30T19:18:31Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoLens is not checked out here any more",
+   "reflex": "cannot-read"
+  }
+ },
  "stopped": false,
- "last-check": "2026-12-30T19:16:55Z",
+ "last-check": "2026-12-30T19:18:59Z",
  "closed": null,
- "saved": "2026-12-30T19:18:25Z"
+ "saved": "2026-12-30T19:18:59Z"
 }
