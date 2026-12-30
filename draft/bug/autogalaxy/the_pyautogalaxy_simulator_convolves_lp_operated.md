@@ -1,0 +1,23 @@
+# The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF
+
+Type: bug
+Target: PyAutoGalaxy
+Repos:
+- PyAutoGalaxy
+Difficulty: small
+Autonomy: supervised
+Priority: high
+Status: formalised
+Consequence: judge
+Witness: `via_galaxies_from` of a `lp_operated.Gaussian` gives data equal to its own image, for PSFs with and without oversampling.
+Review-minutes: 5
+Unattended: ready
+Lane: any
+
+`ag.SimulatorImaging.via_galaxies_from` blurs `lp_operated` profiles, which are already blurred, a second time. The peak of a Gaussian as wide as the PSF is 0.49 in place of 0.92. It is right only for a PSF with `convolve_over_sample_size` above 1.
+
+PyAutoLabs/PyAutoLens#987 fixes the same fault in PyAutoLens.
+
+Source: review of PyAutoLabs/PyAutoLens#987, 2026-12-30.
+
+<!-- formalised by the Intake (Conception) Agent on 2026-12-30 from file:/tmp/claude-0/s/601563151859/scratchpad/bugs/sim.md -->
