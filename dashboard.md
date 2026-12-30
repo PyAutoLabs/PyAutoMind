@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 296 |
+| [Backlog](#backlog) | 297 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 63 |
 
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-177 listed here · 119 under Epics. Lanes: any 215 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
+178 listed here · 119 under Epics. Lanes: any 216 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3238,65 +3238,20 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>test</b> — 6</summary>
-
-<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
-```
-
-</details>
-
-</details>
-
-<details>
-<summary><b>refactor</b> — 7</summary>
+<summary><b>refactor</b> — 8</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium — ⏸ waits for: human decision on whether zero-contour should draw interferometer/group figures (autolens_profiling#521 verdict, 2026-11-09)</summary>
 
 ```
 Use the start-dev skill. draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autofit/retire_unused_mapper_names.md">Deprecate 18 unused PyAutoFit mapper names and remove seven pieces of unused…</a> — autofit · small · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autofit/retire_unused_mapper_names.md
 ```
 
 </details>
@@ -3345,6 +3300,59 @@ Use the start-dev skill. draft/refactor/autolens/witt_wynne_solver_library_home.
 
 ```
 Use the start-dev skill. draft/refactor/autolens/certified_solver_rename_to_point_solver.md
+```
+
+</details>
+
+</details>
+
+<details>
+<summary><b>test</b> — 6</summary>
+
+<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
 ```
 
 </details>
