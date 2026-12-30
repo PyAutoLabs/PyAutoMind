@@ -37,7 +37,7 @@ What to do (library-first, through the normal dev workflow):
 5. Document it in the workspace auto_setup guide (scripts/guides/advanced/auto_setup.py),
    "What Auto Decides" -> Threads, and in the HPC submit-script templates.
 
-## Plan drafted in chat (2026-11-27, not yet approved; Feature Agent: large, split into phases)
+## Plan drafted in chat (2026-11-27, approved by the human in chat 2026-12-30; Feature Agent: large, split into phases)
 
 Tier + merge mode: effective level: human-required; merge mode: human /prm.
 
@@ -82,6 +82,7 @@ slacs_bells_subhalo_grid) already pin all five variables to 1 in their submit sc
 > **Update 2026-12-01 (PyAutoFit#1817, complete/2026/12/search-warning-empty-message.md):** the empty `SearchWarning("")` at runtime.py:114 is gone. The human ruled to drop it rather than give it a message, and the multiprocessing hint stays a `logger.warning`. The step above that fixes the empty SearchWarning is done that way. If this task wants a real warning (not only a log line) for the oversubscription case, raise one with the full message; do not restore the empty one.
 
 ## Answers from the human
+- 2026-12-30, in chat after the cloud Growth shift of 2026-12-29 (PyAutoMind#677): "4 yes" to "Do you approve the plan for queue entry 7 (BLAS threads)? No shift can start it without that." The plan above is approved. Phase 1 (PyAutoFit + PyAutoNerves) is not started. Merging stays with the human (/prm).
 - Q42 (2026-12-10, ruling claimed, shift 2026-11-27-pm): (a) wait for vmap-jit-recompiles-per-nautilus-batch-length to release PyAutoFit.
 - Q43 (2026-12-10, ruling unattended, shift 2026-11-27-pm): (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.
 - Q44 (2026-12-10, ruling human-required, shift 2026-11-27-pm): (b) keep for an attended session: library change in PyAutoFit (+ Nerves marker); the human starts it with /start_dev once PyAutoFit is free.

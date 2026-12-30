@@ -15,7 +15,7 @@ Status: formalised
 Consequence: judge
 Witness: the relative time delays of a two-plane tracer whose source has an `IsothermalSph` with an Einstein radius of 0.3" equal those of the same tracer computed by the route for three or more planes, to 1e-8 days.
 Review-minutes: 5
-Unattended: needs-decision
+Unattended: no — done in PyAutoLabs/PyAutoLens#996, closes when that merges
 Lane: any
 
 **The result is silently wrong, on `main`.** For two planes, `tracer_util.time_delays_from` adds the potential of every galaxy at the image position. The mass of the source plane is not in front of the source, so it should not count.
@@ -24,9 +24,9 @@ An independent reviewer confirmed it: for a source with an Einstein radius of 0.
 
 The route for more than two planes, added in the same shift, is correct, so the two disagree. The fix is to use only the mass of the lens plane for two planes as well.
 
-**Needs a decision first:** it changes the likelihood of every time-delay fit whose source has mass (e.g. a source with a `LightMassProfile`). Models with a massless source do not change.
+**Decided by the human in chat, 2026-12-30** ("ok fix"): fix it, with a note in the release. It is in PyAutoLabs/PyAutoLens#996 (4e3957850).
 
-Question for the human: fix it, with a note in the release?
+It changes the likelihood of every time-delay fit whose source has mass (e.g. a source with a `LightMassProfile`). Models with a massless source do not change.
 
 Source: cloud Growth shift of 2026-12-29, PyAutoLabs/PyAutoLens#996.
 
