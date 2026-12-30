@@ -380,6 +380,22 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoLens",
    "minutes": 25,
    "started": "2026-12-30T20:28:23Z",
+   "ended": "2026-12-30T20:30:21Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1001"
+   ],
+   "note": "A Basis is judged by what it contains; head a68de4878, last commit under review",
+   "keys": []
+  },
+  {
+   "name": "review-lens-3",
+   "process": "growth",
+   "task": "Review of PyAutoLens#1001, commit a68de4878",
+   "repos": [],
+   "path": "",
+   "minutes": 12,
+   "started": "2026-12-30T20:30:22Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -442,7 +458,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:28:06Z",
+ "last-check": "2026-12-30T20:30:07Z",
  "closed": null,
- "saved": "2026-12-30T20:28:23Z"
+ "saved": "2026-12-30T20:30:22Z"
 }
