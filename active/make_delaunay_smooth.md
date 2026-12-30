@@ -643,3 +643,17 @@ climbs, from the best points of `distance` + `edge` and of the default, reach th
 the first try stopped at once because my script did not know this arm.
 
 **Lens 2 at the settings of the pipelines so far**: RTU 0.741 and 0.715, mean 0.728. `distance` + `edge` 0.704 in its first of two runs.
+
+**Trial `signal: image`, sampling on lens 1**: 0.750 and 0.513, mean 0.631 = 100% of RTU's 0.630. It passes both rules, and my prediction (0.35 to 0.41) was wrong. The two chains agree to
+0.2 sd. `distance` + `edge` without the two changes: 0.340 to 0.405.
+
+**Lens 2 at the settings of the pipelines**: `distance` + `edge` 0.704 and 0.452, mean 0.578 = 79% of RTU's 0.728: passes. Matern + `edge` 0.240 in its first run.
+
+**Next runs, rules written before them.** Called *fixed* here: ring 1.1 + `distance` + `edge` + `signal: image`.
+1. *Fixed*, lens 1, two more chains. As good as RTU if the mean of all four is at least 0.441. Predicted: 0.5 to 0.7.
+2. Which change matters: `distance` + `edge` + `signal: image` without the ring, lens 1, two chains. The ring is not needed if the mean is at least 0.441. Predicted: not needed,
+   because the ring alone did nothing at 400 points (0.250 against 0.249).
+3. *Fixed* on lens 2 and on the COSMOS-Web ring, two chains each. As good as RTU: at least 0.510 on lens 2 and 0.398 on the COSMOS-Web ring. Predicted: passes on lens 2; not sure on the
+   COSMOS-Web ring, where 0.35 to 0.5.
+4. Source error of *fixed* on lens 1. *Not worse*: at most 10% above the default's 0.0681. Predicted: met, near the 0.0652 of `distance` + `edge`.
+5. If it passes on lens 1 and on one more lens: random optimiser starts on lens 2 (12) and the COSMOS-Web ring (4), against RTU's 10 of 12 and 3 of 4.
