@@ -57,11 +57,29 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 | Certified, before both PRs | 13.6 | 16.9 | 19.2 | not run | not run |
 
 - The last row ran beside other jobs, which made the triangle solver 10 to 30 % slower, so its gain is a little overstated. The table of 2026-12-27 is of another likelihood cell, so its times differ.
-- **One galaxy:** at 1e-5 the triangle solver gives the certified log likelihood to about 1e-4 (median) in all 900 models. The choice of 2026-12-27 still holds.
+- **One galaxy:** at 1e-5 the triangle solver gives the certified log likelihood to about 1e-4 (median) in all 900 models, which are close to the truth. Over wider priors it is wrong by more than 1 in 3 of 2800 (below). The choice of 2026-12-27 still holds.
 - **Two galaxies** (the second an isothermal sphere of 0.2 to 0.6 arcsec within 1.4 arcsec in y and x, no shear): the log likelihood is wrong by more than 1 in 32 of 800 random models with the starting grid of 0.2, 22 with 0.1 and 14 with 0.05. The certified solver is faster than both finer starting grids for 100 models.
-- **How bright the lost images are:** faint. In 31 of those 32 models the image lost with the grid of 0.2 has a magnification of 0.10 to 0.48 (median 0.20), within 0.2 arcsec of the second galaxy. In the other, a direct solve lost nothing; that is not explained. A `magnification_threshold` near 0.5 might therefore remove most of these differences. That was not tried.
+- **How bright the lost images are:** faint. In 31 of those 32 models the image lost with the grid of 0.2 has a magnification of 0.10 to 0.48 (median 0.20), within 0.2 arcsec of the second galaxy. In the other, JAX dropped a bright image at its limit of 20 triangles (below).
 - Where they disagree, a triangle grid of 0.02 agrees with the certified solver in all but one model. There the extra certified image traces back to the source to 1e-15.
 - Not covered: the A100, RAL CPUs, gradients. The random models do not fit the data, so 4 % is not the rate in a search.
+
+**A magnification threshold of 0.5 instead of 0.1 (2026-12-30, asked for by the human in chat).** It removes most of the triangle solver's errors with two galaxies and costs no time. Models with a log likelihood wrong by more than 1, precision 1e-5, against the certified solver at the same threshold:
+
+| Threshold | Two galaxies, starting grid 0.2 | Starting grid 0.1 | Starting grid 0.05 | One galaxy, starting grid 0.2 |
+|---|---:|---:|---:|---:|
+| 0.1 (now) | 190 of 4800 | not run | not run | 3 of 2800 |
+| 0.3 | 67 of 4800 | not run | not run | 3 of 2800 |
+| 0.5 | 10 of 4800 | 1 of 4000 | 0 of 4000 | 3 of 2800 |
+
+- 800 of the models are those above; the others are new. All are drawn from the central 96 % of the priors, so most do not fit the data.
+- **Models that fit.** Eight two-galaxy lenses for which the triangle solver had lost an image, with new data (images brighter than 0.5, 0.05 arcsec scatter) and models within 15 of the best log likelihood. Wrong by more than 0.1: 1157 of 2205 models at 0.1, and 63 at 0.5, of which 61 belong to one lens. No error is above 0.9, because one extra faint image changes this likelihood by at most 0.9 there.
+- **Time** per model, 100 in a batch, two galaxies: 2.8 ms at both thresholds; certified 7.2 ms at both.
+
+What 0.5 does not repair:
+
+- **JAX drops images without a warning.** In 3 of the 10 failures NumPy finds every image, but JAX keeps 20 triangles per step (`MAX_CONTAINING_SIZE` in PyAutoArray, `structures/triangles/array.py`) and cuts off the rest, here a whole image. With 60, all three are right and the 4000 new models have 7 errors instead of 9. That took 5.0 ms per model, against 2.8 ms.
+- **One galaxy:** the 3 failures each lose one very bright image (magnification 140 to 310) beside a critical curve. A starting grid of 0.05 finds them.
+- The other 7 lose an image of magnification 0.50 to 0.82 near the second galaxy.
 
 Evidence: PyAutoLabs/autolens_profiling#598, `wiki/research/adaptation_point_and_cluster_properties.md`.
 
