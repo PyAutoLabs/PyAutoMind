@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3104 records across 12 buckets.
+3105 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -156,6 +156,7 @@ markers; everything below GENERATED is rebuilt.
 - [autolens-test-smoke-repins](2026/12/autolens-test-smoke-repins.md)
 - [autolens-workspace-m200-halo-classes](2026/12/autolens-workspace-m200-halo-classes.md) — 28 scripts and their notebooks use the M200 halo classes; the halos are identical. The workspace now needs lib…
 - [autonomic-early-close-held-shift](2026/12/autonomic-early-close-held-shift.md) — merged 2026-12-19, 825a04b7f
+- [autonomic-from-the-cloud](2026/12/autonomic-from-the-cloud.md)
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
 - [blackjax-nuts-assertions](2026/12/blackjax-nuts-assertions.md)

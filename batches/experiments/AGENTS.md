@@ -20,7 +20,8 @@ nobody edits it by hand. The code and the field checks are PyAutoBrain
 which figures were measured, estimated or unknown.
 
 **`proposed_outcome` and `finding` are the worker's proposal.** Only `ruling`
-decides, and only `pyauto-brain adaptation rule` records it, in the human's words.
+decides, and only `pyauto-brain adaptation rule`, or `pyauto-brain autonomic rule` after a cloud
+shift, records it, in the human's words.
 `adaptation withdraw` of a verdict clears it.
 
 **Escape every text field you render.** `finding`, `machine`, `question`, `reason`,

@@ -38,4 +38,6 @@ Gathered on the laptop for the hosting ruling (question 1); per code.claude.com 
 
 Options laid out for the human (no ruling yet): laptop hardened as host (stopgap); **always-on host (VPS) running the existing watcher unchanged — recommended**, setup script plus a dated AUTONOMY amendment ("laptop-only" → "one always-on watcher host the human owns", same network surface); manual cloud lane; GitHub Actions (large); wait for a cloud-session API. With the host option, questions 2 and 3 resolve to "as today" (`claude --bg` workers, local slot dir). M4.1 evidence from the 2026-12-20 phone Growth mini-shift (its PyAutoMind digest issue) should be read before ruling.
 
+**2026-12-30: partly settled.** PyAutoLabs/PyAutoBrain#983 lets one cloud chat which a person starts supervise a whole shift, with in-session subagents as workers (`/shift --cloud`; `AUTONOMY.md`, amendment of 2026-12-30). It does not merge. Still open here: a tick with nobody starting it, and a host for the real watcher.
+
 <!-- filed by hand 2026-11-06; headers mirror intake's -->
