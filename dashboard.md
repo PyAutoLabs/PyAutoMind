@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 302 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 63 |
+| [Pending release](#pending-release) | 64 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -3702,6 +3702,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#993](https://github.com/PyAutoLabs/PyAutoLens/pull/993) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`, `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`, `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`, `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
+- [PyAutoLens#999](https://github.com/PyAutoLabs/PyAutoLens/pull/999) — `complete/2026/12/simulator-lp-operated-not-convolved.md`
 
 **PyAutoNerves**
 
