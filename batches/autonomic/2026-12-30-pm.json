@@ -152,10 +152,10 @@
    "path": "",
    "minutes": 25,
    "started": "2026-12-30T19:51:54Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T19:58:00Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoBrain#984: no must-fix; one should-fix sent back to the author (old Actions run on the same commit skips the hold)",
    "keys": []
   },
   {
@@ -180,6 +180,22 @@
    "path": "",
    "minutes": 18,
    "started": "2026-12-30T19:56:40Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "brain-fix",
+   "process": "growth",
+   "task": "PyAutoBrain#984: hold also when an older Actions run exists on the commit",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoBrain",
+   "minutes": 35,
+   "started": "2026-12-30T19:58:01Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -230,19 +246,19 @@
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
    "open": true,
-   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 30 min",
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 32 min",
    "reflex": "worker-silent"
   },
   "worker-silent:galaxy-light": {
    "first": "2026-12-30T19:49:47Z",
    "times": 1,
    "open": true,
-   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 26 min",
+   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 28 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:56:28Z",
+ "last-check": "2026-12-30T19:58:00Z",
  "closed": null,
- "saved": "2026-12-30T19:56:40Z"
+ "saved": "2026-12-30T19:58:01Z"
 }
