@@ -306,10 +306,12 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoLens",
    "minutes": 45,
    "started": "2026-12-30T20:09:15Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T20:22:20Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1001"
+   ],
+   "note": "Old searches resume; redshift error narrowed; body says to delete old output. Head c6e1adca4, under second review",
    "keys": []
   },
   {
@@ -352,6 +354,20 @@
    "outcome": "done",
    "prs": [],
    "note": "3 lookup answers, all narrowed, none rejected",
+   "keys": []
+  },
+  {
+   "name": "review-lens-2",
+   "process": "growth",
+   "task": "Review of PyAutoLens#1001, commits 2de78fdb7 and c6e1adca4",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-30T20:22:20Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
    "keys": []
   }
  ],
@@ -410,7 +426,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:17:52Z",
+ "last-check": "2026-12-30T20:22:01Z",
  "closed": null,
- "saved": "2026-12-30T20:17:52Z"
+ "saved": "2026-12-30T20:22:20Z"
 }
