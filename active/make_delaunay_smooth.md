@@ -657,3 +657,11 @@ the first try stopped at once because my script did not know this arm.
    COSMOS-Web ring, where 0.35 to 0.5.
 4. Source error of *fixed* on lens 1. *Not worse*: at most 10% above the default's 0.0681. Predicted: met, near the 0.0652 of `distance` + `edge`.
 5. If it passes on lens 1 and on one more lens: random optimiser starts on lens 2 (12) and the COSMOS-Web ring (4), against RTU's 10 of 12 and 3 of 4.
+
+**Results to 23:29 UTC, 30 December**, against the rules above. *Fixed* is ring 1.1 + `distance` + `edge` + `signal: image`.
+- Rule 1, *fixed* on lens 1: third chain 0.538. The three finished: 0.750, 0.513, 0.538, mean 0.600 = 95% of RTU. The fourth is still to run.
+- Rule 2, without the ring: first chain 0.407, below the 0.441 which the mean of two needs. The second is running. My prediction that the ring is not needed is in doubt.
+- Rule 4, source error of *fixed* on lens 1: 0.0666, against 0.0681 for the default, 0.0652 for `distance` + `edge` and 0.0580 for Matern + `edge`: *not worse*, as predicted.
+- *Fixed*, best log posteriors: lens 2 902.7 (`distance` + `edge` 903.5), COSMOS-Web ring 5454.9 (`distance` + `edge` 5447.6 in its chains). Both starts reach the same peak on
+  each lens. The sampling runs on both have begun but are not finished.
+- Lens 3, `distance` + `edge`: first chain 0.568. There is no RTU value to compare it with: RTU on lens 3 ran out of memory five times. It is at the end of the queue, to run alone.
