@@ -485,3 +485,8 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 *Written before their runs:* chains 2 and 3 for both arms. The rule stays (0.7 of the mean of RTU), now with the mean of four chains each, and all four count. If the share is between 0.6 and 0.8, the report says that it is on the limit, not passed or failed. Prediction: 0.6 to 0.8.
 
 **COSMOS-Web ring at 400 points and 2 x 2 rays, complete, one chain each:** `distance` + `edge` 0.27, Matern + `edge` 0.27, default 0.14, RTU 0.80 (two). So 33 %, 34 % and 17 % of RTU; far from the 0.56 needed. The value for Matern after 20 draws (0.40) did not hold.
+
+**Lens 1 at the settings of the pipelines, 2026-12-30 00:55 UTC.** RTU 28x28, four complete chains: 0.581, 0.763, 0.682, 0.494, mean 0.630.
+`distance`+`edge` with 1250 points, two complete chains: 0.405, 0.358, mean 0.382, **61% of RTU** so far. The 0.518 noted for its second chain
+was after 35 of 50 draws and did not hold: partial scores are not to be quoted again. Chains 2 and 3 are still running (chain 2 was killed for lack
+of memory beside chain 3 and goes on from its state; the scheduler now runs one 1250-point job at a time). The rule for four chains is unchanged.
