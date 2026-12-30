@@ -613,3 +613,24 @@ Rules, before any of these results:
 **Jumps at 1250 points, more arms** (largest per line). Matern+`edge` on lens 1: 0.069, 2e-5, 2e-5, 0.021, 2e-5, 2e-5, so *no jumps* is not met and my prediction was wrong; ring: 2e-5 on the one line done. `distance`+`edge` on the ring: 2e-5 on all three. Default on lens 1, one line: 0.17 (58 above 1e-4 of the 60 tested), prediction "far above 1" wrong on this line.
 *Cause* (`spot.py`): both arms jump at the same places, so it is the mesh. At t=-0.009137 of model 1, line 0, source pixel 1235 crosses the edge between two of the fixed edge points and becomes part of the hull. Rays outside the hull are put on the nearest hull edge: before, between two pixels held at zero; after, with weight up to 0.9 on pixel 1235. With 1250 points more of them lie near the edge than with 400.
 Test, before the result: the ring at 1.1 keeps every source pixel inside. Prediction: these lines then have no jump above 1e-4, for Matern and for `distance`. Also three more lines of the default, to see whether 0.17 is typical.
+
+**Jumps at 1250 points, results (30 December).** Largest jump per line, limit 1e-4:
+- Ring 1.1 + Matern: 2e-5 on both lines which had a jump: *none*, as predicted. Ring 1.1 + `distance`: 2e-5 on model 1 line 0, but 0.038 is left on
+  model 1 line 1, so the prediction fails for `distance`.
+- COSMOS-Web ring: Matern + `edge` 2e-5 on all three lines, the default 0.040 on line 0.
+- Default on lens 1: 0.26 (model 0 line 0), 0.17 (model 1 line 0), 0.069 (model 1 line 1), with 11 to 58 jumps above 1e-4 per line. So the settings of the
+  pipelines do make the default much smoother than the 2.8 to 24 of the 400-point tests, on every line repeated so far.
+
+**Second cause of leftover jumps** (`spotreg.py`, `spotreg2.py`; model 1 line 1). The interpolation does not change there. The signal of source pixel 489, in a bright
+part of the source, goes from 0.52 to 0 as the last ray leaves it, its regularization weight goes from 263 to 1232 and its entry in the matrix from 1.9e5 to 4.1e6.
+`smooth_counts` does fade the signal of such a pixel, but the signal is then raised to `signal_scale`, which is 0.09 in the best model of lens 1: S^0.09
+falls off a cliff at S = 0. The kernel regularization does not show it: a pixel which no ray sees has no effect on the evidence of a Gaussian
+process, whatever its weight.
+
+**Trial: `signal: image`** (in `variants.py`). The signal of a mesh point is the adapt image at its own place in the image plane, so it does not depend on the lens
+model. It correlates at 0.975 with the usual signal at the best model of lens 1. Rules, written before the runs, all at the settings of the pipelines with ring 1.1 +
+`distance` + `edge`:
+- Jumps: *none* (below 1e-4) on model 1 lines 0 and 1 and model 0 line 0. Predicted: none on all three.
+- Sampling on lens 1: *as good as RTU* if the mean score of two chains is at least 0.7 of RTU's 0.630, which is 0.441. *Better than without it* if the mean is
+  above 0.377 by more than the spread of the four chains there (0.340 to 0.405), so above 0.41. Predicted: 0.35 to 0.41, no clear gain, because removing jumps
+  has not improved sampling so far. If it passes either rule, two more chains, and lens 2.
