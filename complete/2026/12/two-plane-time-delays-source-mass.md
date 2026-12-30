@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/996
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/996
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** Time delays of two planes leave out the mass of the source.
+- **Note:** For the release notes: finished time-delay fits whose source has mass keep their identifier and are loaded with the old result.
+
+## Original prompt
+
 # Time delays of two planes are wrong if the source has mass
 
 Type: bug

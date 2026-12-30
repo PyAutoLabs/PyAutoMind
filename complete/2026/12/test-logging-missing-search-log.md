@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A finished test worker no longer deletes the logs of the others.
+
+## Original prompt
+
 # test_logging failed once in CI because search.log did not exist
 
 Type: test

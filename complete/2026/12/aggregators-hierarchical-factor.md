@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/935
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** The aggregators load graph fits with a `HierarchicalFactor`.
+
+## Original prompt
+
 # Aggregators fail on graphs with a HierarchicalFactor
 
 Type: bug

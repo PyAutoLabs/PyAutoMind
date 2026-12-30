@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** The Laplace evidence of an EP factor uses the whole covariance.
+
+## Original prompt
+
 # The Laplace evidence of an EP factor ignores correlations
 
 Type: bug

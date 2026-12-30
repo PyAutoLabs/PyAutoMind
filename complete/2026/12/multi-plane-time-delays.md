@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/996
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/996
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** `Tracer.time_delays_from` works for more than two planes, with `plane_j` for the plane of the source.
+
+## Original prompt
+
 # Multi-plane time delays
 
 Type: feature

@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A stopped `DynestyStatic` fit with a database resumes, and a damaged checkpoint is moved aside.
+- **Note:** A database fit whose likelihood has changed raises an error and keeps its checkpoint (human, 2026-12-30: "error"). Left over: `draft/bug/autofit/stopped_nss_and_multistart_fits_with_a.md`.
+
+## Original prompt
+
 # A stopped Dynesty fit with a database starts again or cannot be…
 
 Type: bug
