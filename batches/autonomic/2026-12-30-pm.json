@@ -160,10 +160,17 @@
    "open": false,
    "line": "PyAutoLens is not checked out here any more",
    "reflex": "cannot-read"
+  },
+  "worker-silent:smoke-galaxies-fits": {
+   "first": "2026-12-30T19:38:31Z",
+   "times": 1,
+   "open": true,
+   "line": "smoke-galaxies-fits has changed nothing in /home/user/wt/PyAutoFit for 20 min",
+   "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:20:35Z",
+ "last-check": "2026-12-30T19:38:31Z",
  "closed": null,
- "saved": "2026-12-30T19:20:51Z"
+ "saved": "2026-12-30T19:38:31Z"
 }
