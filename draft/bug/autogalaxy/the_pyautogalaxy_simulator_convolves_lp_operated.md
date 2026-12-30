@@ -18,6 +18,8 @@ Lane: any
 
 PyAutoLabs/PyAutoLens#987 fixes the same fault in PyAutoLens.
 
+**2026-12-30: done** on the branch `claude/nifty-bohr-nei3df` of PyAutoGalaxy (6d276f0a), not merged yet.
+
 Source: review of PyAutoLabs/PyAutoLens#987, 2026-12-30.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-30 from file:/tmp/claude-0/s/601563151859/scratchpad/bugs/sim.md -->

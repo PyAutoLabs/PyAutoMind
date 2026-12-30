@@ -16,6 +16,8 @@ Lane: any
 
 `Tracer.image_2d_via_input_plane_image_from` adds the light of the other planes with `operated_only=False`. The `via_source_image_from` methods of `SimulatorImaging` and `SimulatorInterferometer` therefore leave out `lp_operated` light of the lens, although the docstring says that light of the other galaxies is included.
 
+**2026-12-30: done** on the branch `claude/nifty-bohr-nei3df` of PyAutoLens, not merged yet.
+
 Source: review of PyAutoLabs/PyAutoLens#987, 2026-12-30.
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-30 from file:/tmp/claude-0/s/601563151859/scratchpad/bugs/src.md -->

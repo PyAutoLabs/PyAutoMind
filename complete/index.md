@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3106 records across 12 buckets.
+3107 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -650,6 +650,7 @@ markers; everything below GENERATED is rebuilt.
 - [shift-reliability-ral-worker-agent](2026/12/shift-reliability-ral-worker-agent.md)
 - [sibson-serial-kernel-loses-allocation-hoisting](2026/12/sibson-serial-kernel-loses-allocation-hoisting.md) — serial build as fast as prange@1
 - [simulate-via-deflections-fails-in-small-datasets-mode](2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md) — both simulators run with `PYAUTO_SMALL_DATASETS=1` and give the same output as with it off.
+- [simulator-lp-operated-not-convolved](2026/12/simulator-lp-operated-not-convolved.md)
 - [single-fit-after-grid-search](2026/12/single-fit-after-grid-search.md)
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
