@@ -138,10 +138,10 @@
    "path": "",
    "minutes": 17,
    "started": "2026-12-30T19:50:59Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T19:53:29Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "1 finding kept, 7 narrowed, 0 rejected",
    "keys": []
   },
   {
@@ -152,6 +152,20 @@
    "path": "",
    "minutes": 25,
    "started": "2026-12-30T19:51:54Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup",
+   "process": "reflection",
+   "task": "Lookup of papers for lensing/dark-matter-substructure (f1, f2, f3, f8)",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-30T19:53:29Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -202,19 +216,19 @@
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
    "open": true,
-   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 26 min",
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 27 min",
    "reflex": "worker-silent"
   },
   "worker-silent:galaxy-light": {
    "first": "2026-12-30T19:49:47Z",
    "times": 1,
    "open": true,
-   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 22 min",
+   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 23 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:51:54Z",
+ "last-check": "2026-12-30T19:53:26Z",
  "closed": null,
- "saved": "2026-12-30T19:51:54Z"
+ "saved": "2026-12-30T19:53:29Z"
 }
