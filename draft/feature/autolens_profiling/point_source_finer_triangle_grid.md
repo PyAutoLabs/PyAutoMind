@@ -45,6 +45,8 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 - So the finer precision suits a lens with one galaxy. With several, the certified solver is the safe one. It refuses a `PowerLaw` mass, though.
 - How bright the lost images are was not looked at.
 
+**The certified time above is out of date (2026-12-30).** PyAutoLens#997 and #998 made that solver faster. On one galaxy-scale source the solve alone fell from 17 to 2.5 ms on four cloud CPU cores. That is another model and not the whole likelihood, so it does not compare directly with the table. Time both solvers again before choosing: the decision rested on run time.
+
 Evidence: PyAutoLabs/autolens_profiling#598, `wiki/research/adaptation_point_and_cluster_properties.md`.
 
 Source: cloud Adaptation shift, 2026-12-27.

@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 295 |
+| [Backlog](#backlog) | 296 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 62 |
+| [Pending release](#pending-release) | 63 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -683,13 +683,21 @@ Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens
 </details>
 
 <details>
-<summary><b>Cluster usability</b> — 1 queued prompt(s), in order</summary>
+<summary><b>Cluster usability</b> — 2 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster usability — three datasets for visualization, profiling, inference and teaching</b> — ledger: <a href="draft/feature/autolens/cluster_usability.md"><code>draft/feature/autolens/cluster_usability.md</code></a> — Simple, Pandora and MACS J0416 figures live on PyAutoEyes. Simple CPU profiling merged 2026-11-28 (autolens_profiling#537). Phase…</summary>
 
 ```
 draft/feature/autolens/cluster_usability.md
 Continue the 'Cluster usability — three datasets for visualization, profiling, inference and teaching' epic. Its canonical state lives in draft/feature/autolens/cluster_usability.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: Prioritised ahead of cluster-strong-lensing. Simple → Pandora → MACS J0416 approved. autolens_profiling#445 closed via #532. The Simple cache validation and CPU benchmark results are tracked in autolens_profiling#536.
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens/certified_solver_live_cells_gpu_timing.md">Time the faster certified point solver on the A100</a> — autolens · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens/certified_solver_live_cells_gpu_timing.md
 ```
 
 </details>
@@ -1866,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-177 listed here · 118 under Epics. Lanes: any 215 · ral 28 · local-dev 25 · wsl-data 23 · gpu 2
+177 listed here · 119 under Epics. Lanes: any 215 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -3636,6 +3644,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#990](https://github.com/PyAutoLabs/PyAutoLens/pull/990) — `complete/2026/12/cache-readers-read-the-zip.md`
+- [PyAutoLens#998](https://github.com/PyAutoLabs/PyAutoLens/pull/998) — `complete/2026/12/certified-solver-live-cells.md`
 - [PyAutoLens#997](https://github.com/PyAutoLabs/PyAutoLens/pull/997) — `complete/2026/12/certified-solver-skips-empty-slots.md`
 - [PyAutoLens#995](https://github.com/PyAutoLabs/PyAutoLens/pull/995) — `complete/2026/12/failed-numpy-fit-is-resampled.md`, `complete/2026/12/latent-variables-with-assertions.md`, `complete/2026/12/potential-correction-adapt-sources.md`, `complete/2026/12/subtracted-images-leave-out-sky.md`, `complete/2026/12/unresolved-orientation-warnings.md`
 - [PyAutoLens#989](https://github.com/PyAutoLabs/PyAutoLens/pull/989) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
