@@ -76,10 +76,12 @@
    "path": "/home/user/wt/PyAutoGalaxy",
    "minutes": 80,
    "started": "2026-12-30T19:18:25Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T19:59:00Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/938"
+   ],
+   "note": "Three bugs fixed; under independent review",
    "keys": []
   },
   {
@@ -180,10 +182,10 @@
    "path": "",
    "minutes": 18,
    "started": "2026-12-30T19:56:40Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T19:58:40Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "f1 kept, f2 f3 f8 narrowed; f8 held (names papers nobody fetched)",
    "keys": []
   },
   {
@@ -201,6 +203,36 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-galaxy",
+   "process": "growth",
+   "task": "Review of PyAutoGalaxy#938",
+   "repos": [],
+   "path": "",
+   "minutes": 35,
+   "started": "2026-12-30T19:59:01Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "matrix-314",
+   "process": "homeostasis",
+   "task": "Python Version Matrix: rerun on 3.14 the tests whose packages were missing",
+   "repos": [],
+   "path": "",
+   "minutes": 30,
+   "started": "2026-12-30T19:59:01Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "python_matrix:PyAutoFit 3.14"
+   ]
   }
  ],
  "moves": [],
@@ -246,19 +278,19 @@
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
    "open": true,
-   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 32 min",
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 33 min",
    "reflex": "worker-silent"
   },
   "worker-silent:galaxy-light": {
    "first": "2026-12-30T19:49:47Z",
    "times": 1,
    "open": true,
-   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 28 min",
+   "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 29 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:58:00Z",
+ "last-check": "2026-12-30T19:59:00Z",
  "closed": null,
- "saved": "2026-12-30T19:58:01Z"
+ "saved": "2026-12-30T19:59:01Z"
 }
