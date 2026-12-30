@@ -334,6 +334,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-30T20:09:53Z",
+   "ended": "2026-12-30T20:13:19Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "f1 answered, f5 and f8 partly; waits for a second reader",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-second-2",
+   "process": "reflection",
+   "task": "Second reading of the lensing/lens-finding lookup",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-30T20:13:20Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -396,7 +410,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:12:10Z",
+ "last-check": "2026-12-30T20:13:11Z",
  "closed": null,
- "saved": "2026-12-30T20:12:29Z"
+ "saved": "2026-12-30T20:13:20Z"
 }
