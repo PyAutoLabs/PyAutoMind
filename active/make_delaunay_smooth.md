@@ -565,3 +565,10 @@ What has helped so far is averaging (more rays per pixel, or ten neighbours); wh
 | 4, COSMOS-Web ring, 400 points (1 each) | 1.3 | 1.0 | 2.4 |
 
 On lens 1 the sd of `distance`+`edge` is 0.75 to 0.9 of RTU's (0.7 for gamma_2). On the ring the default is 2.4 sd away in the Einstein radius and 2.2 in `ell_comps_0`; one chain each, so to be repeated at the settings of the pipelines.
+
+**The full matrix is faster here than the sparse operator (06:45 UTC).** Same likelihood to 7 decimals (three models on the ring, one on lens 1). JAX on this CPU, `distance`+`edge`, 1250 points and the rays of the pipelines, lens 1 (1528 pixels):
+gradient 3.3 s against 8.8 s, peak memory 2.9 GB against 7.1. On the ring (2010 pixels) 3.8 s and 3.4 GB, where the sparse one was killed twice. Both were timed beside another run. It says nothing about larger masks or the A100.
+All Delaunay runs left in the queue now use it (`DENSE=1`).
+
+**The ring at the settings of the pipelines.** Added to the plan before any of its Delaunay runs has given a draw: two chains each of Matern+`edge` and of the default, beside those of RTU and `distance`+`edge`. Rule for the scores as before (0.7 of RTU).
+Lens parameters: *the default disagrees* if its Einstein radius or an `ell_comps` is more than 2 combined sd from RTU's with both chains together, while the jump-free arms are within 1.5. Prediction: the 2.4 sd shrink to between 1 and 2 with 1250 points, so no clear disagreement.
