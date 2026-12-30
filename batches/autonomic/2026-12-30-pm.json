@@ -348,10 +348,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-30T20:13:20Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:15:10Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "3 lookup answers, all narrowed, none rejected",
    "keys": []
   }
  ],
@@ -410,7 +410,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:13:11Z",
+ "last-check": "2026-12-30T20:14:42Z",
  "closed": null,
- "saved": "2026-12-30T20:13:20Z"
+ "saved": "2026-12-30T20:15:10Z"
 }
