@@ -258,6 +258,20 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-30T20:05:20Z",
+   "ended": "2026-12-30T20:07:35Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "10 claims, 8 findings; waits for a second reader",
+   "keys": []
+  },
+  {
+   "name": "reflection-second-2",
+   "process": "reflection",
+   "task": "Second reading of the lensing/lens-finding review",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-30T20:07:36Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -320,7 +334,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:05:06Z",
+ "last-check": "2026-12-30T20:07:07Z",
  "closed": null,
- "saved": "2026-12-30T20:05:20Z"
+ "saved": "2026-12-30T20:07:36Z"
 }
