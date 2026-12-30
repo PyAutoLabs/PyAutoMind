@@ -428,6 +428,22 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoGalaxy",
    "minutes": 30,
    "started": "2026-12-30T20:47:10Z",
+   "ended": "2026-12-30T20:59:44Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/938"
+   ],
+   "note": "All five second-derivative modes NaN on the centre; a custom operated class warns instead of stopping a fit; head 989c1581",
+   "keys": []
+  },
+  {
+   "name": "review-galaxy-3",
+   "process": "growth",
+   "task": "Review of PyAutoGalaxy#938, last two commits",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-30T20:59:44Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -490,7 +506,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:47:05Z",
+ "last-check": "2026-12-30T20:59:41Z",
  "closed": null,
- "saved": "2026-12-30T20:47:10Z"
+ "saved": "2026-12-30T20:59:44Z"
 }
