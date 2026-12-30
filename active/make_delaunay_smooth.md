@@ -551,3 +551,17 @@ With Matern, as that has no split crosses, so only the interpolation of the imag
 - *The interpolation holds Delaunay back* if the mean is at least 0.43 (1.25 times). It is then worth going on with only if its source error is within 10 % of that of Matern+`edge`.
 - Below that: neither kinks nor exactness of the interpolation is the reason. Stop work on the weights.
 - Prediction: 0.40 to 0.50, and a likelihood at its best model within 20 of Matern+`edge`.
+
+**Interpolation trials closed (06:20 UTC).** `nodal` with Matern: 0.075, 0.202, mean 0.139 against 0.346, and a likelihood about 180 below that of Matern+`edge` at its own best, where I predicted within 20. p = 1.5: 0.283, 0.261, mean 0.272 against 0.374.
+By the rule the work on the weights stops. This shows that these smoother weights do not help, not that no interpolation could: `nodal` also fits much worse, so it is a poor interpolant as well as a smooth one.
+What has helped so far is averaging (more rays per pixel, or ten neighbours); what made it worse is weights which follow the mesh points more closely.
+
+**Lens parameters from the complete chains** (`lenspar.py`; difference from RTU in units of the combined sd, the largest of the five parameters of mass and shear):
+
+| Lens | `distance`+`edge` | Matern+`edge` | default |
+|---|---|---|---|
+| 1, settings of the pipelines (4 chains, 1 chain) | 0.2 | 0.2 | - |
+| 2, 400 points (2, 2) | 0.3 | 0.3 | - |
+| 4, COSMOS-Web ring, 400 points (1 each) | 1.3 | 1.0 | 2.4 |
+
+On lens 1 the sd of `distance`+`edge` is 0.75 to 0.9 of RTU's (0.7 for gamma_2). On the ring the default is 2.4 sd away in the Einstein radius and 2.2 in `ell_comps_0`; one chain each, so to be repeated at the settings of the pipelines.
