@@ -398,10 +398,10 @@
    "path": "",
    "minutes": 12,
    "started": "2026-12-30T20:30:22Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:31:36Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoLens#1001 at a68de4878: CLEAN",
    "keys": []
   },
   {
@@ -474,7 +474,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:30:37Z",
+ "last-check": "2026-12-30T20:31:07Z",
  "closed": null,
- "saved": "2026-12-30T20:30:43Z"
+ "saved": "2026-12-30T20:31:36Z"
 }
