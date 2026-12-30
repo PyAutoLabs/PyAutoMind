@@ -541,7 +541,7 @@ Two chains each on lens 1 with `distance`+`edge`, `HilbertSNR` 400, 2x2 rays (th
 **Shared kinks, complete (05:50 UTC).** `distance`+`edge` at steps 0.3 / 0.15 / 0.075: nothing off 0.115 / 0.050 / 0.020; `free` 0.080 / 0.041 / 0.013; `max` with the ratio divided out 0.094 / 0.036 / 0.013; `reloc` no change.
 RTU: `max` with the ratio divided out 0.045 / 0.018 / 0.008. By the rule none of them matters (none halves the error), though for Delaunay the largest-pixel normalisation and the positive-only solver each take away a third at the smallest step. The three together were not repeated with the ratio divided out.
 
-**Weights to a power: worse.** p = 2: 0.233, 0.206, mean 0.219 against 0.374. p = 1.5: 0.299 (first chain; the second runs). By the rule the kinks at the mesh points alone do not hold Delaunay back.
+**Weights to a power: worse.** p = 2: 0.233, 0.206, mean 0.219 against 0.374. p = 1.5: 0.283 (first chain; the second runs). By the rule the kinks at the mesh points alone do not hold Delaunay back.
 Likely reason: these weights are wrong by an amount proportional to the slope of the source, where the usual ones are exact on a plane, so more ripple appears than the kinks gave.
 
 **Smooth and exact on a plane** (`VARIANT='{"nodal":2}'`, trial code, rule before the runs). Each mesh point carries a slope too, from a least-squares fit over all mesh points with smooth weights (about 6 neighbours count),
