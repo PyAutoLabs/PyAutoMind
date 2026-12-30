@@ -293,7 +293,7 @@
   "worker-silent:lens-primary-beam": {
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 34 min",
    "reflex": "worker-silent"
   },
@@ -306,7 +306,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:00:01Z",
+ "last-check": "2026-12-30T20:00:31Z",
  "closed": null,
- "saved": "2026-12-30T20:00:14Z"
+ "saved": "2026-12-30T20:00:31Z"
 }
