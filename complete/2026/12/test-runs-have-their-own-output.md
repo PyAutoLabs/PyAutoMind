@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1919
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** Every test run has its own output folder.
+
+## Original prompt
+
 # A serial test run deletes the output of a parallel one in the same checkout
 
 Type: test

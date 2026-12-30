@@ -1,3 +1,15 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/995
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/995
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A twin setup of unresolved orientation warns if its noise map or PSF is north-up.
+- **Note:** The first part, the same warning of `aa.Imaging`, merged in PyAutoArray#803.
+
+## Original prompt
+
 # Arrays of unresolved orientation are accepted with north-up data
 
 Type: bug

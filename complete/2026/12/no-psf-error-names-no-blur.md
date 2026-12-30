@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/936
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/677
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/936
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** The error for a dataset without a PSF says how to fit without blurring.
+
+## Original prompt
+
 # Name the no-blur kernel in the error for a fit…
 
 Type: feature

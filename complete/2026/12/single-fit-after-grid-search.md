@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A search can fit on its own again after a grid search has used it.
+
+## Original prompt
+
 # A single fit fails after a grid search with the same search…
 
 Type: bug

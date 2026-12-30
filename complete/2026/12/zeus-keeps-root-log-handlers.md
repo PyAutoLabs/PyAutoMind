@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+- shift-issue: https://github.com/PyAutoLabs/PyAutoMind/issues/675
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1917
+
+Cloud Growth shift of 2026-12-29. Merged on the human's command in chat ("Merge last night prs").
+
+- **What changed:** A Zeus fit leaves the handlers and level of the root logger as they were.
+
+## Original prompt
+
 # A Zeus test fails if its file is run alone
 
 Type: bug

@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-30T12:24:56Z",
+  "updated": "2026-12-30T13:12:48Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -70,63 +70,63 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#792 \u2014 adapt-fixed-jitter-wrong-at-tiny-coefficients",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/792",
+      "text": "pending release: PyAutoArray \u2014 17 pull requests",
+      "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#799 \u2014 adapt-smooth-ray-counts",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/799",
+      "text": "pending release: PyAutoFit \u2014 21 pull requests",
+      "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#796 \u2014 cloud-adaptation-shift-20261227",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/796",
+      "text": "pending release: PyAutoGalaxy \u2014 12 pull requests",
+      "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#808 \u2014 coincident-mesh-points-numpy-jax and 2 more",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/808",
+      "text": "pending release: PyAutoLens \u2014 10 pull requests",
+      "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#797 \u2014 constant-jitter-wrong-at-tiny-coefficients and 2 more",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/797",
+      "text": "pending release: PyAutoNerves#233 \u2014 retire-unused-names",
+      "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/233",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray#795 \u2014 cpu-solver-corrects-wrong-values-together",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/795",
+      "text": "pending release: PyAutoReduce#166 \u2014 match-candidates-memory",
+      "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/166",
       "prompt": null
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray#805 \u2014 delaunaynn-smooth-options",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/805",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: Sparse potential correction ignores the primary beam",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md",
+      "prompt": "Use the start-dev skill. draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray#794 \u2014 evidence-determinants-reuse-solver-factor",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/794",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
+      "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray#788 \u2014 evidence-determinants-reuse-solver-factor",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/788",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
+      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
     },
     {
-      "severity": "yellow",
-      "text": "pending release: PyAutoArray#789 \u2014 fnnls-stops-before-the-solution",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/789",
-      "prompt": null
+      "severity": "info",
+      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
     }
   ]
 }

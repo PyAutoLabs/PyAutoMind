@@ -21,3 +21,5 @@ Source: PyAutoLabs/PyAutoArray#769 (scripts: Science/scratch/adapt_evidence_fail
 ## What
 
 PyAutoLabs/PyAutoArray#770 refines the positive-only solution exactly. With one source this is cheap. With two 324-pixel sources the NumPy linear algebra takes 75 to 236 ms at ordinary coefficients, against about 20 ms before, because the active set needs many passes from its starting point. Ideas: start from the solver's full solution at ordinary coefficients instead of the scaled `H`, or skip the refinement where the rounding of `H` is negligible.
+
+**2026-12-30: partly done.** PyAutoLabs/PyAutoArray#810 makes it faster (in one case 283 ms to 43 ms), with the exact optimum in 836 fits with several sources. Three of four cases still miss the witness, less than twice the time before PyAutoLabs/PyAutoArray#770. Decide whether that is still needed before starting again.
