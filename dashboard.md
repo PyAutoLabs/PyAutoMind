@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 343 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 54 |
+| [Pending release](#pending-release) | 55 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -2094,7 +2094,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 50</summary>
+<summary><b>feature</b> — 51</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2164,6 +2164,14 @@ Use the start-dev skill. draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna
 
 ```
 Use the start-dev skill. draft/feature/autoarray/lower_the_memory_of_pixelized_gradients_with.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> — autofit · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autofit/dynesty_default_walk_steps.md
 ```
 
 </details>
@@ -2920,7 +2928,7 @@ Use the start-dev skill. draft/bug/autolens/point_source_plot_script_residual_sh
 </details>
 
 <details>
-<summary><b>research</b> — 36</summary>
+<summary><b>research</b> — 35</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2974,14 +2982,6 @@ Use the start-dev skill. draft/research/autolens_profiling/critical_curve_oracle
 
 ```
 Use the start-dev skill. draft/research/autolens_profiling/visualization_run_time_campaign_measure_and_opti.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/research/autofit/dynesty_default_walk_steps.md">Should PyAutoFit's Dynesty take more than 5 walk steps by default?</a> — autofit · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/research/autofit/dynesty_default_walk_steps.md
 ```
 
 </details>
@@ -3738,7 +3738,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-29 | filed | <a href="draft/bug/autogalaxy/light_profile_gradient_is_nan_on_a_pixel_centre.md">The gradient of a light profile is NaN if its centre…</a> |
-| 2026-12-29 | filed | <a href="draft/research/autofit/dynesty_default_walk_steps.md">Should PyAutoFit's Dynesty take more than 5 walk steps by default?</a> |
 | 2026-12-29 | filed | <a href="draft/bug/autolens/potential_correction_ignores_ordinary_lens_light.md">Potential correction ignores ordinary light profiles of the lens</a> |
 | 2026-12-29 | filed | <a href="draft/bug/pyautobrain/pending_releases_push_the_picks_out_of.md">Pending releases push every suggested task out of the cockpit feed</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
@@ -3746,6 +3745,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-29 | filed | <a href="draft/bug/autogalaxy/other_limits_of_profiles_are_checked_on_numpy.md">Limits on the Sersic index, scale radius and redshift are checked…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/keep_every_gradient_search_inside_the_valid.md">Keep every gradient search inside the valid models, by search type</a> |
 | 2026-12-29 | filed | <a href="draft/bug/autogalaxy/ellipse_aggregators_on_graph_fits.md">Ellipse aggregators look wrong for graph fits</a> |
+| 2026-12-29 | filed | <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autoarray/blur_two_gaussian_images_in_each_transform.md">Blur two Gaussian images in each Fourier transform</a> |
 
 <details><summary>… 10 more (40 left)</summary>
@@ -4024,6 +4024,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 **PyAutoLens**
 
 - [PyAutoLens#990](https://github.com/PyAutoLabs/PyAutoLens/pull/990) — `complete/2026/12/cache-readers-read-the-zip.md`
+- [PyAutoLens#997](https://github.com/PyAutoLabs/PyAutoLens/pull/997) — `complete/2026/12/certified-solver-skips-empty-slots.md`
 - [PyAutoLens#989](https://github.com/PyAutoLabs/PyAutoLens/pull/989) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoLens#991](https://github.com/PyAutoLabs/PyAutoLens/pull/991) — `complete/2026/12/imaging-fit-without-psf.md`, `complete/2026/12/magnifications-match-image-positions.md`, `complete/2026/12/north-up-twins-unresolved-companions.md`, `complete/2026/12/potential-correction-pseudo-determinant.md`, `complete/2026/12/visualization-warmup-all-analyses.md`
 - [PyAutoLens#985](https://github.com/PyAutoLabs/PyAutoLens/pull/985) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
