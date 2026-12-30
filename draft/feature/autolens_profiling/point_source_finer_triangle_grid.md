@@ -45,7 +45,7 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 - So the finer precision suits a lens with one galaxy. With several, the certified solver is the safe one. It refuses a `PowerLaw` mass, though.
 - How bright the lost images are was not looked at.
 
-**Timed again after PyAutoLens#997 and #998 (2026-12-30, asked for by the human in chat).** The certified solver now costs about 2 to 3 times the finer triangle grid, not 5 to 7 times. Whole likelihood of `likelihood_runtime_solved.py`, one cloud CPU core, both solvers on the same models in turn, ms per model:
+**Timed again after PyAutoLens#997 and #998 (2026-12-30, asked for by the human in chat).** The certified solver now costs about 2 to 3 times the finer triangle grid, not 5 to 8 times. Whole likelihood of `likelihood_runtime_solved.py`, one cloud CPU core, both solvers on the same models in turn, ms per model:
 
 | Solver | One galaxy, 1 model | 3 in a batch | 100 in a batch | Two galaxies, 1 model | 100 in a batch |
 |---|---:|---:|---:|---:|---:|
