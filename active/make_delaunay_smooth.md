@@ -500,3 +500,20 @@ Arms: `distance`+`edge` and Matern+`edge` (both `HilbertSNR` 400, 2x2), `KNeares
 - Both falls above 3: the likelihood is smooth at the scale of the steps, its curvature changes too much, and smoother weights would not help. Do not write them.
 - A fall below 2.5 for Delaunay with RTU above 3: roughness holds it back, and smoother (C1) natural-neighbour weights are worth writing as trial code.
 - Prediction: RTU 3.5 to 4, `KNearestNeighbor` about 3.5, both Delaunay arms 2 to 3.
+
+**Result of the order test (03:26 UTC).** Median error along the path at steps 0.3 / 0.15 / 0.075, and the fall per halving:
+
+| Arm (lens 1) | 0.3 | 0.15 | 0.075 | falls |
+|---|---|---|---|---|
+| RTU | 0.042 | 0.017 | 0.009 | 2.5, 1.8 |
+| `KNearestNeighbor`+Matern | 0.059 | 0.033 | 0.019 | 1.8, 1.7 |
+| Matern+`edge` | 0.092 | 0.050 | 0.026 | 1.8, 1.9 |
+| `distance`+`edge` | 0.115 | 0.050 | 0.020 | 2.3, 2.5 |
+
+Neither rule applies: I predicted 3.5 to 4 for RTU, and no arm reaches 3. The error of **every** arm falls about 2 times per halving, as from kinks (steps in the gradient), and it is 2 to 3 times larger for Delaunay than for RTU.
+
+**Which kinks: the shared ones or the interpolation?** (`order.py` with `KINK=`, rule before the runs.) For `distance`+`edge` (`HilbertSNR` 400) and RTU, one at a time and all three together:
+`max`, the largest-pixel normalisation of the signals becomes a 20-norm; `free`, the solver may go negative; `reloc`, no relocation to the border.
+- A switch matters if it at least halves the error at step 0.075. If one does for Delaunay, a smooth form of it is the next variant.
+- If all three together leave more than half of the error of Delaunay, its own interpolation or regularization causes the rest, and C1 weights are the next thing to write.
+- Prediction: `free` does nothing (the value of a constrained minimum has a continuous slope), `max` and `reloc` take away up to a third each, and more than half of Delaunay's error stays.
