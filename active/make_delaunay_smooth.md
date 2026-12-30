@@ -490,3 +490,13 @@ The human, after the result above: "Do phase 4 and keep investigating delaunay i
 `distance`+`edge` with 1250 points, two complete chains: 0.405, 0.358, mean 0.382, **61% of RTU** so far. The 0.518 noted for its second chain
 was after 35 of 50 draws and did not hold: partial scores are not to be quoted again. Chains 2 and 3 are still running (chain 2 was killed for lack
 of memory beside chain 3 and goes on from its state; the scheduler now runs one 1250-point job at a time). The rule for four chains is unchanged.
+
+**Results 2026-12-30 03:00 UTC.** Lens 1 at the settings of the pipelines: `distance`+`edge` 0.405, 0.358, 0.340 (three complete chains, mean 0.368, 58% of RTU's 0.630); the fourth runs.
+Lens 2 (`HilbertSNR`, 400 points, 2x2 rays; RTU 20x20, 0.537 from four chains): `distance`+`edge` 0.366, 0.434, mean 0.400, **75%, above the 0.7**; Matern+`edge` 0.284, 0.353, mean 0.318, 59%.
+
+**What holds Delaunay back: order of the energy error** (`order.py`, rule before the run). From 12 draws of a finished chain on lens 1, trajectories of length 2.4 in steps of
+0.3, 0.15 and 0.075, own metric, same momenta. Per halving the error along the path falls 4 times on a smooth likelihood, and less if it comes from kinks or ripple finer than the step.
+Arms: `distance`+`edge` and Matern+`edge` (both `HilbertSNR` 400, 2x2), `KNearestNeighbor`+Matern (old mesh) and RTU (2x2).
+- Both falls above 3: the likelihood is smooth at the scale of the steps, its curvature changes too much, and smoother weights would not help. Do not write them.
+- A fall below 2.5 for Delaunay with RTU above 3: roughness holds it back, and smoother (C1) natural-neighbour weights are worth writing as trial code.
+- Prediction: RTU 3.5 to 4, `KNearestNeighbor` about 3.5, both Delaunay arms 2 to 3.
