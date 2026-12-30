@@ -200,10 +200,12 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoBrain",
    "minutes": 35,
    "started": "2026-12-30T19:58:01Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T20:09:25Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/984"
+   ],
+   "note": "Hold now covers an older Actions run on the same commit; commit d7a5130 under review",
    "keys": []
   },
   {
@@ -244,10 +246,10 @@
    "path": "",
    "minutes": 35,
    "started": "2026-12-30T20:00:14Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:09:14Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoLens#1001: beam fix exact; one must-fix sent back (an unfinished search from main cannot resume), and the new redshift error stops fits that were right",
    "keys": []
   },
   {
@@ -288,6 +290,36 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoGalaxy",
    "minutes": 40,
    "started": "2026-12-30T20:09:00Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "lens-fix",
+   "process": "growth",
+   "task": "PyAutoLens#1001: resume old searches, narrow the redshift error, exact PR body",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoLens",
+   "minutes": 45,
+   "started": "2026-12-30T20:09:15Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-brain-2",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#984, commit d7a5130",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-30T20:09:25Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -350,7 +382,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:08:38Z",
+ "last-check": "2026-12-30T20:09:09Z",
  "closed": null,
- "saved": "2026-12-30T20:09:00Z"
+ "saved": "2026-12-30T20:09:25Z"
 }
