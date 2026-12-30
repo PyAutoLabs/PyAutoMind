@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-30T15:30:01Z",
+  "updated": "2026-12-30T15:33:09Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoFit \u2014 21 pull requests",
+      "text": "pending release: PyAutoFit \u2014 22 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },

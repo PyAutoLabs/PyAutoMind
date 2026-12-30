@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3107 records across 12 buckets.
+3108 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -617,6 +617,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-site-multilens](2026/12/results-site-multilens.md) — PyAutoFit#1850
 - [results-site-prune](2026/12/results-site-prune.md) — autolens_assistant#211
 - [results-site-stage-fit-gallery](2026/12/results-site-stage-fit-gallery.md)
+- [retire-unused-mapper-names](2026/12/retire-unused-mapper-names.md)
 - [retire-unused-names](2026/12/retire-unused-names.md)
 - [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
 - [rtu-kernel-table](2026/12/rtu-kernel-table.md)
