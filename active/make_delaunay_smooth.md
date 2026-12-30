@@ -603,3 +603,9 @@ Rules, before any of these results:
 - Source error on lens 1: *not worse* = within 10% of the default. Prediction: all within 10%.
 - Random starts on the ring: rule above (at most one fewer than RTU).
 - Chains on lenses 2 and 3 (RTU, `distance`+`edge`, Matern+`edge`), and the default on lens 1: 0.7 of RTU. Prediction: 40 to 65% everywhere, so the 75% of lens 2 does not hold up.
+
+**Results at 1250 points (batch to 14:03).**
+- *Random starts on the ring* (within 1 of the best known): RTU 3 of 4, `distance`+`edge` 1, Matern+`edge` 1, default 1. None as good as RTU, as predicted. The good start (1) is the same for all; Matern's start 3 ended in the false peak (5444.2, `ell_comps_0` -0.52).
+- *Chains on the ring*: `distance`+`edge` 0.261/0.335, mean 0.298 = 52% of RTU. Fails, like Matern+`edge` (49%) and the default (49%).
+- *Source error on lens 1*: Matern+`edge` 0.0580, `distance`+`edge` 0.0652, RTU 0.0653, default 0.0681. *Not worse*: met by all; Matern is 15% better than the default.
+- *Jumps of `distance`+`edge` on lens 1* (six lines, largest per line): 0.11, 2e-5, 2e-5, 0.038, 0.038, 2e-5. Three lines have one jump each, so *no jumps* is not met, and it is up to ten times larger than predicted (0.01). Matern and the default are running.
