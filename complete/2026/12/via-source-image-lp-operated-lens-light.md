@@ -1,3 +1,13 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1000
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/1000
+
+Merged on the human's command in chat ("open both PRs and merge them when green"). No independent review.
+
+- **What changed:** `via_source_image_from` includes the `lp_operated` light of the lens, for imaging and interferometer data.
+
+## Original prompt
+
 # via_source_image_from leaves out the lp_operated light of the lens
 
 Type: bug

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3108 records across 12 buckets.
+3111 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -314,6 +314,7 @@ markers; everything below GENERATED is rebuilt.
 - [frames-manifest-jacobian](2026/12/frames-manifest-jacobian.md)
 - [frames-manifest-pixel-scales](2026/12/frames-manifest-pixel-scales.md)
 - [galaxy-model-visibilities-drop-ordinary-light](2026/12/galaxy-model-visibilities-drop-ordinary-light.md)
+- [galaxy-simulator-lp-operated-not-convolved](2026/12/galaxy-simulator-lp-operated-not-convolved.md)
 - [gitignore-output-test-results](2026/12/gitignore-output-test-results.md) — Restored the `output/` ignore rule in euclid_strong_lens_modeling_pipeline (commit 27aa372, 2026-10-29, had sw…
 - [gnfw-m200-inner-slope](2026/12/gnfw-m200-inner-slope.md)
 - [gnfw-mge-potential-steep-slopes](2026/12/gnfw-mge-potential-steep-slopes.md)
@@ -419,6 +420,7 @@ markers; everything below GENERATED is rebuilt.
 - [los-shear-weak-lensing](2026/12/los-shear-weak-lensing.md)
 - [lossampler-negative-kappa-speed](2026/12/lossampler-negative-kappa-speed.md) — `negative_kappa_from` solves the truncation radius for all concentration nodes at once (Newton in the logs) on…
 - [lost-exit-on-sigterm](2026/12/lost-exit-on-sigterm.md)
+- [lp-operated-in-basis-in-fits](2026/12/lp-operated-in-basis-in-fits.md)
 - [lp-sersic-elliptical-effective-radius](2026/12/lp-sersic-elliptical-effective-radius.md)
 - [magnifications-match-image-positions](2026/12/magnifications-match-image-positions.md)
 - [maint-artifacts-certified-jax-tables](2026/12/maint-artifacts-certified-jax-tables.md)
@@ -692,6 +694,7 @@ markers; everything below GENERATED is rebuilt.
 - [two-plane-time-delays-source-mass](2026/12/two-plane-time-delays-source-mass.md)
 - [unreadable-resume-file-moved-aside](2026/12/unreadable-resume-file-moved-aside.md)
 - [unresolved-orientation-warnings](2026/12/unresolved-orientation-warnings.md)
+- [via-source-image-lp-operated-lens-light](2026/12/via-source-image-lp-operated-lens-light.md)
 - [visualization-warmup-all-analyses](2026/12/visualization-warmup-all-analyses.md)
 - [vmap-jit-recompiles-per-nautilus-batch-length](2026/12/vmap-jit-recompiles-per-nautilus-batch-length.md)
 - [wcs-orientation-guide](2026/12/wcs-orientation-guide.md)

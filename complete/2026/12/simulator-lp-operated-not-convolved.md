@@ -9,4 +9,4 @@ Reported by tommaso-gallo (issue #925), fixed by seagrady22 (#987). Merged on th
 - **What changed:** `SimulatorImaging` no longer convolves `lp_operated` profiles with the PSF.
 - **Note for the release:** datasets already simulated with `lp_operated` profiles are wrong. All other simulations are bit-identical.
 - **Why two pull requests:** the branch on the contributor's fork was 88 commits behind and could not be updated from here. #999 carries their commits unchanged, merged with `main`.
-- **Left over:** five drafts of 2026-12-30 on `lp_operated` profiles, in `draft/bug/autogalaxy/` and `draft/bug/autolens/`.
+- **Left over:** three related faults, fixed in PyAutoGalaxy#937 and PyAutoLens#1000, and two drafts in `draft/bug/autogalaxy/`.

@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/937
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/937
+
+Merged on the human's command in chat ("open both PRs and merge them when green"). No independent review.
+
+- **What changed:** `ag.SimulatorImaging.via_galaxies_from` no longer convolves `lp_operated` profiles with the PSF.
+- **Note:** For the release notes: datasets simulated with `lp_operated` profiles are wrong.
+
+## Original prompt
+
 # The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF
 
 Type: bug
