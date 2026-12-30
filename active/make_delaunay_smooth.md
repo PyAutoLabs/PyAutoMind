@@ -637,3 +637,9 @@ model. It correlates at 0.975 with the usual signal at the best model of lens 1.
 
 **Default on lens 1 at the settings of the pipelines**: scores 0.332 and 0.227, mean 0.280 = 44% of RTU, inside the predicted 40 to 65%. `distance` + `edge` has 60%,
 Matern + `edge` 50%.
+
+**Trial `signal: image`, jumps**: ring 1.1 + `distance` + `edge` + fixed signals has no jump above 2e-5 on model 1 lines 0 and 1 and model 0 line 0: *none*, as predicted. Both
+climbs, from the best points of `distance` + `edge` and of the default, reach the same peak, 1944.9 (`distance` + `edge`: 1942.0). Its two sampling runs are still to come:
+the first try stopped at once because my script did not know this arm.
+
+**Lens 2 at the settings of the pipelines so far**: RTU 0.741 and 0.715, mean 0.728. `distance` + `edge` 0.704 in its first of two runs.
