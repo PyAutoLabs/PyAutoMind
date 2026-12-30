@@ -165,12 +165,19 @@
    "first": "2026-12-30T19:38:31Z",
    "times": 1,
    "open": true,
-   "line": "smoke-galaxies-fits has changed nothing in /home/user/wt/PyAutoFit for 20 min",
+   "line": "smoke-galaxies-fits has changed nothing in /home/user/wt/PyAutoFit for 27 min",
+   "reflex": "worker-silent"
+  },
+  "worker-silent:lens-primary-beam": {
+   "first": "2026-12-30T19:46:17Z",
+   "times": 1,
+   "open": true,
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 20 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:38:31Z",
+ "last-check": "2026-12-30T19:46:17Z",
  "closed": null,
- "saved": "2026-12-30T19:38:31Z"
+ "saved": "2026-12-30T19:46:17Z"
 }
