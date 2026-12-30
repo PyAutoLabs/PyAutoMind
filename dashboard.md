@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 299 |
+| [Backlog](#backlog) | 300 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 67 |
 
@@ -101,7 +101,7 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 14
+**Highest priority** (filed as `high`) — showing 12 of 15
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -131,6 +131,14 @@ Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unr
 
 ```
 Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/potential_correction_fits_place_the_source_at.md">Potential correction fits place the source at redshift 1, so a lens…</a> — autolens · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/potential_correction_fits_place_the_source_at.md
 ```
 
 </details>
@@ -191,15 +199,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
-```
-
-</details>
-
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 63
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 64
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-180 listed here · 119 under Epics. Lanes: any 218 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
+181 listed here · 119 under Epics. Lanes: any 219 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2591,7 +2591,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 37</summary>
+<summary><b>bug</b> — 38</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -2613,6 +2613,14 @@ Use the start-dev skill. draft/bug/autolens_workspace/the_results_guide_galaxies
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autolens/potential_correction_fits_place_the_source_at.md">Potential correction fits place the source at redshift 1, so a lens…</a> — autolens · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/autolens/potential_correction_fits_place_the_source_at.md
 ```
 
 </details>

@@ -364,6 +364,22 @@
    "path": "",
    "minutes": 25,
    "started": "2026-12-30T20:22:20Z",
+   "ended": "2026-12-30T20:28:23Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "PyAutoLens#1001 at c6e1adca4: resume fixed; one should-fix sent back (a light-only Basis counts as mass and is refused)",
+   "keys": []
+  },
+  {
+   "name": "lens-fix-2",
+   "process": "growth",
+   "task": "PyAutoLens#1001: a light-only Basis in front of the lens is not mass",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoLens",
+   "minutes": 25,
+   "started": "2026-12-30T20:28:23Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -426,7 +442,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:22:01Z",
+ "last-check": "2026-12-30T20:28:06Z",
  "closed": null,
- "saved": "2026-12-30T20:22:20Z"
+ "saved": "2026-12-30T20:28:23Z"
 }
