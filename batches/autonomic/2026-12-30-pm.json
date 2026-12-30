@@ -94,10 +94,12 @@
    "path": "/home/user/wt/PyAutoLens",
    "minutes": 75,
    "started": "2026-12-30T19:18:25Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T20:00:13Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1001"
+   ],
+   "note": "Sparse route now uses the beam; under independent review",
    "keys": []
   },
   {
@@ -233,6 +235,20 @@
    "keys": [
     "python_matrix:PyAutoFit 3.14"
    ]
+  },
+  {
+   "name": "review-lens",
+   "process": "growth",
+   "task": "Review of PyAutoLens#1001",
+   "repos": [],
+   "path": "",
+   "minutes": 35,
+   "started": "2026-12-30T20:00:14Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -278,19 +294,19 @@
    "first": "2026-12-30T19:46:17Z",
    "times": 1,
    "open": true,
-   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 33 min",
+   "line": "lens-primary-beam has changed nothing in /home/user/wt/PyAutoLens for 34 min",
    "reflex": "worker-silent"
   },
   "worker-silent:galaxy-light": {
    "first": "2026-12-30T19:49:47Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "galaxy-light has changed nothing in /home/user/wt/PyAutoGalaxy for 29 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:59:00Z",
+ "last-check": "2026-12-30T20:00:01Z",
  "closed": null,
- "saved": "2026-12-30T19:59:01Z"
+ "saved": "2026-12-30T20:00:14Z"
 }
