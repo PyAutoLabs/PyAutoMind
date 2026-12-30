@@ -1,3 +1,17 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1920
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1920
+
+From the second Digestion (software waste orchestrator) inspection. Merged on the human's command in chat ("Prm").
+
+- **Deprecated:** 18 names in `autofit/mapper` keep working and give a `FutureWarning`. The pull request lists each one and what to use instead.
+- **Removed:** `is_only_model`, `has_latent_parameters`, `lparam_shapes`, `_prior_owner_and_leaf_names`, `_new_for_base_message` and `MockDeferredClass`.
+- **Refuses now:** `RectVariableOperator.update` raises `NotImplementedError`. Its base class requires the method.
+- **Not checked:** the private repositories ECLIPSE_lens_catalogue, euclid_assistant and pyauto_results_site were not searched by this session. A call there to a removed name would now fail.
+- **Still open:** taking the 18 deprecated names out needs its own approval.
+
+## Original prompt
+
 # Deprecate 18 unused PyAutoFit mapper names and remove seven pieces of unused code
 
 Type: refactor
