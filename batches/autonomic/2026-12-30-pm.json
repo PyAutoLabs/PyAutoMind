@@ -1,0 +1,59 @@
+{
+ "slot": "2026-12-30-pm",
+ "started": "2026-12-30T19:16:55Z",
+ "minutes": 180,
+ "last-start": "2026-12-30T21:31:55Z",
+ "review-at": "2026-12-30T22:16:55Z",
+ "words": "Run a 3 hour Autonomic shift from this chat. Supervise it yourself for the whole time. / keep Adaptation idle and PyAutoFit on the smoke fix / 1 axkwnoldgeded 2 go",
+ "heart": "RED",
+ "heart-ack": "1 axkwnoldgeded 2 go",
+ "issue": "",
+ "max-workers": 4,
+ "attention": "on",
+ "attention-why": "",
+ "processes": {
+  "growth": {
+   "share": 50,
+   "minutes": 360,
+   "repos": [
+    "PyAutoGalaxy",
+    "PyAutoLens",
+    "PyAutoBrain"
+   ],
+   "paused": false
+  },
+  "homeostasis": {
+   "share": 20,
+   "minutes": 144,
+   "repos": [
+    "PyAutoFit",
+    "PyAutoHands"
+   ],
+   "paused": false
+  },
+  "adaptation": {
+   "share": 20,
+   "minutes": 144,
+   "repos": [],
+   "paused": false
+  },
+  "reflection": {
+   "share": 10,
+   "minutes": 72,
+   "repos": [
+    "PyAutoMemory"
+   ],
+   "paused": false
+  }
+ },
+ "accepted-pulls": [],
+ "workers": [],
+ "moves": [],
+ "dropped": [],
+ "interventions": [],
+ "seen": {},
+ "stopped": false,
+ "last-check": "2026-12-30T19:16:55Z",
+ "closed": null,
+ "saved": "2026-12-30T19:16:55Z"
+}
