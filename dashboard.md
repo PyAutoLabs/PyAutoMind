@@ -13,7 +13,7 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 300 |
+| [Backlog](#backlog) | 301 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 67 |
 
@@ -199,7 +199,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 64
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 65
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-181 listed here · 119 under Epics. Lanes: any 219 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
+182 listed here · 119 under Epics. Lanes: any 220 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2591,7 +2591,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 38</summary>
+<summary><b>bug</b> — 39</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -2661,6 +2661,14 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 ```
 Use the start-dev skill. draft/bug/autofit/stopped_nss_and_multistart_fits_with_a.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autogalaxy/basis_no_linear_from_and_mass_light.md">basis_no_linear_from and mass_light_dark_basis_from turn operated profiles into ordinary ones, so they…</a> — autogalaxy · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autogalaxy/basis_no_linear_from_and_mass_light.md
 ```
 
 </details>

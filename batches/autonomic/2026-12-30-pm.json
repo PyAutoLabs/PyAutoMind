@@ -412,6 +412,22 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-30T20:30:43Z",
+   "ended": "2026-12-30T20:47:10Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "PyAutoGalaxy#938 at 09d851f5: no must-fix; one should-fix and three small notes sent back",
+   "keys": []
+  },
+  {
+   "name": "galaxy-fix-2",
+   "process": "growth",
+   "task": "PyAutoGalaxy#938: Sersic jacfwd of jacfwd on the centre, clearer error for custom operated classes",
+   "repos": [
+    "PyAutoGalaxy"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoGalaxy",
+   "minutes": 30,
+   "started": "2026-12-30T20:47:10Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -474,7 +490,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:45:58Z",
+ "last-check": "2026-12-30T20:47:05Z",
  "closed": null,
- "saved": "2026-12-30T20:45:58Z"
+ "saved": "2026-12-30T20:47:10Z"
 }
