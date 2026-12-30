@@ -200,10 +200,12 @@
    "path": "/home/shift-worktrees-parent/wt/PyAutoBrain",
    "minutes": 35,
    "started": "2026-12-30T19:58:01Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-30T20:09:25Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/984"
+   ],
+   "note": "Hold now covers an older Actions run on the same commit; commit d7a5130 under review",
    "keys": []
   },
   {
@@ -309,6 +311,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-brain-2",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#984, commit d7a5130",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-30T20:09:25Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -368,5 +384,5 @@
  "stopped": false,
  "last-check": "2026-12-30T20:09:09Z",
  "closed": null,
- "saved": "2026-12-30T20:09:15Z"
+ "saved": "2026-12-30T20:09:25Z"
 }
