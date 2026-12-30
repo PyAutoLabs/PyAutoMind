@@ -15,7 +15,7 @@ Lane: any
 
 The second Digestion (software waste orchestrator) inspection found these, and the human
 decided on them in chat on 2026-12-30. The change is written and tested on the PyAutoFit
-branch `claude/vigilant-einstein-2qv0zs`.
+branch `claude/vigilant-einstein-2qv0zs`: https://github.com/PyAutoLabs/PyAutoFit/pull/1920.
 
 ## Deprecate: "1 yes"
 
