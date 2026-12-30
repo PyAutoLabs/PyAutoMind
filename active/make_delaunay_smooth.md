@@ -575,3 +575,17 @@ Lens parameters: *the default disagrees* if its Einstein radius or an `ell_comps
 
 **The ring at the settings of the pipelines: the starts were poor.** Finished chains: RTU 0.548, `distance`+`edge` 0.426, Matern+`edge` 0.276. But the climb of `distance`+`edge` stopped at 5424.2 and its chain then went to 5428.7, still moving during the kept draws; the default stopped at 5393.8 and its chain rose to 5411. So these two chains were not at their best model, and `distance`+`edge` lies 2.4 to 3.9 sd from RTU in both `ell_comps` and both shears (one chain; Matern+`edge` within 1.1).
 Test (`climb.py`), written before any result: L-BFGS of every arm from RTU's best model, from Matern's and from the highest point of the chains. *A local optimum* if the best climb of `distance`+`edge` (or the default) ends within 1.5 sd of RTU's `ell_comps` and shears; *a real preference* if the best climb stays more than 2 sd away and is at least 2 above the best one that ends near RTU. Any arm whose best climb is more than 2 above the start of its chain has its chains run again from there, and the old ones do not count, RTU included. Prediction: a local optimum for both.
+
+**Climbs on the ring: a local optimum, for both.** Posterior reached from each start (distance of `ell_comps_0` from RTU's, in RTU's sd):
+
+| Arm | from RTU's best | from Matern's best | from the high point of `distance`'s chain |
+|---|---|---|---|
+| RTU | 5433.0 (its own climb) | 5433.0 (+0.1) | 5433.0 (+0.1) |
+| Matern+`edge` | 5463.6 (+0.5) | 5463.7 (its own) | 5436.1 (-4.4) |
+| `distance`+`edge` | 5420.1 (-4.0, stopped by the limit) | **5447.6** (+0.5, limit) | 5429.6 (-5.1) |
+| default | **5445.9** (+0.4) | 5445.8 (+0.3) | 5426.8 (-4.3) |
+
+The best climb of every arm lies within 1.3 sd of RTU in all five lens parameters. There is a second, lower peak near `ell_comps_0` 4 to 5 sd away, 16 to 28 below the best, where all three Delaunay arms get stuck and RTU does not. So the disagreement of `distance`+`edge` was a poor start. By the rule its chains and the default's run again from the best climb; RTU's and Matern's stand.
+RTU on the ring: 0.548, 0.589, mean 0.568. Lens 1, Matern+`edge` second chain 0.398, mean 0.318 = 50% of RTU: fails.
+The 2.4 sd of the default at 400 points may have the same cause: two climbs at 400 points added.
+Added, rule first: four random starts each on the ring at these settings (`dopt.py`), counted as good within 1 of the best posterior known for that arm. *As good as RTU* = at most one start fewer. Prediction: RTU 3 or 4, the Delaunay arms 0 to 2.
