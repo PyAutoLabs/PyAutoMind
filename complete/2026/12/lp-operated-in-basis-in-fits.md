@@ -1,3 +1,14 @@
+- completed: 2026-12-30
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/937
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/937
+
+Merged on the human's command in chat ("open both PRs and merge them when green"). No independent review.
+
+- **What changed:** Blurred images, and so fits, include `lp_operated` profiles which are inside a `Basis`.
+- **Note:** For the release notes: the likelihood of these fits changes and old results are wrong. Their identifier does not change, so finished fits are loaded with the old result.
+
+## Original prompt
+
 # Light of lp_operated profiles inside a Basis is left out of fits
 
 Type: bug

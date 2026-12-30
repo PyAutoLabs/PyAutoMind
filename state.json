@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-30T17:55:29Z",
+  "updated": "2026-12-30T18:55:51Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -82,13 +82,13 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy \u2014 12 pull requests",
+      "text": "pending release: PyAutoGalaxy \u2014 13 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoLens \u2014 12 pull requests",
+      "text": "pending release: PyAutoLens \u2014 13 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
@@ -106,18 +106,6 @@
     },
     {
       "severity": "info",
-      "text": "pick: Light of lp_operated profiles inside a Basis is left out of fits",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md",
-      "prompt": "Use the start-dev skill. draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md",
-      "prompt": "Use the start-dev skill. draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md"
-    },
-    {
-      "severity": "info",
       "text": "pick: Sparse potential correction ignores the primary beam",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md",
       "prompt": "Use the start-dev skill. draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md"
@@ -127,6 +115,18 @@
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
+      "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
     }
   ]
 }

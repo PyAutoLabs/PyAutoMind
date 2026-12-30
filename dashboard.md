@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 301 |
+| [Backlog](#backlog) | 298 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 65 |
+| [Pending release](#pending-release) | 67 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -101,23 +101,7 @@ _(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](h
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 15
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md">Light of lp_operated profiles inside a Basis is left out of fits</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md">The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md
-```
-
-</details>
+**Highest priority** (filed as `high`) — showing 12 of 13
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -199,7 +183,23 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 65
+<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/health_fixes/samples_parameter_paths.md">Fix release result/sample parameter-path regressions</a> — health_fixes · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
+```
+
+</details>
+
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-182 listed here · 119 under Epics. Lanes: any 220 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
+179 listed here · 119 under Epics. Lanes: any 217 · ral 29 · local-dev 25 · wsl-data 23 · gpu 2
 
 <a id="human-review"></a>
 <details>
@@ -2591,23 +2591,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 39</summary>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md">Light of lp_operated profiles inside a Basis is left out of fits</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/light_of_lp_operated_profiles_inside_a.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md">The PyAutoGalaxy simulator convolves lp_operated profiles with the PSF</a> — autogalaxy · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/the_pyautogalaxy_simulator_convolves_lp_operated.md
-```
-
-</details>
+<summary><b>bug</b> — 36</summary>
 
 <details><summary>📋 <a href="draft/bug/autolens/sparse_potential_correction_ignores_the_primary.md">Sparse potential correction ignores the primary beam</a> — autolens · small · supervised · high</summary>
 
@@ -2669,14 +2653,6 @@ Use the start-dev skill. draft/bug/autofit/stopped_nss_and_multistart_fits_with_
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/light_profile_gradient_is_nan_on_a_pixel_centre.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens/via_source_image_from_leaves_out_the.md">via_source_image_from leaves out the lp_operated light of the lens</a> — autolens · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens/via_source_image_from_leaves_out_the.md
 ```
 
 </details>
@@ -3676,6 +3652,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#929](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/929) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
 - [PyAutoGalaxy#936](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/936) — `complete/2026/12/ellipse-aggregators-graph-fits.md`, `complete/2026/12/no-psf-error-names-no-blur.md`, `complete/2026/12/profile-limits-under-jax.md`, `complete/2026/12/regularized-mge-evidence-terms.md`
 - [PyAutoGalaxy#928](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/928) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
+- [PyAutoGalaxy#937](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/937) — `complete/2026/12/galaxy-simulator-lp-operated-not-convolved.md`, `complete/2026/12/lp-operated-in-basis-in-fits.md`
 - [PyAutoGalaxy#925](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/925) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoGalaxy#932](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/932) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoGalaxy#933](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/933) — `complete/2026/12/mge-image-and-weak-shear-jax-speedups.md`
@@ -3696,6 +3673,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoLens#984](https://github.com/PyAutoLabs/PyAutoLens/pull/984) — `complete/2026/12/positionslh-should-warn-when-the-input-positions.md`, `complete/2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md`, `complete/2026/12/subhalo-traced-with-analysis-cosmology.md`, `complete/2026/12/weak-and-point-analyses-ignore-dataset-model.md`
 - [PyAutoLens#999](https://github.com/PyAutoLabs/PyAutoLens/pull/999) — `complete/2026/12/simulator-lp-operated-not-convolved.md`
+- [PyAutoLens#1000](https://github.com/PyAutoLabs/PyAutoLens/pull/1000) — `complete/2026/12/via-source-image-lp-operated-lens-light.md`
 
 **PyAutoNerves**
 
