@@ -106,6 +106,22 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-30T19:18:25Z",
+   "ended": "2026-12-30T19:20:50Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "10 claims, 8 findings; waits for a second reader",
+   "keys": []
+  },
+  {
+   "name": "brain-bugs",
+   "process": "growth",
+   "task": "PyAutoBrain: pending releases crowd out picks, traceback without a Mind, ci-verdict hold time",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoBrain",
+   "minutes": 75,
+   "started": "2026-12-30T19:20:51Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -147,7 +163,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T19:18:59Z",
+ "last-check": "2026-12-30T19:20:35Z",
  "closed": null,
- "saved": "2026-12-30T19:18:59Z"
+ "saved": "2026-12-30T19:20:51Z"
 }
