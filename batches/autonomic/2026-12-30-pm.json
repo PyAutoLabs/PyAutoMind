@@ -274,10 +274,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-30T20:07:36Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:09:53Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "3 findings kept, 5 narrowed, 0 rejected",
    "keys": []
   },
   {
@@ -320,6 +320,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-30T20:09:25Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-2",
+   "process": "reflection",
+   "task": "Lookup of papers for lensing/lens-finding",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-30T20:09:53Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -382,7 +396,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:09:09Z",
+ "last-check": "2026-12-30T20:09:39Z",
  "closed": null,
- "saved": "2026-12-30T20:09:25Z"
+ "saved": "2026-12-30T20:09:53Z"
 }
