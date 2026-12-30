@@ -214,10 +214,10 @@
    "path": "",
    "minutes": 35,
    "started": "2026-12-30T19:59:01Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-30T20:09:00Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoGalaxy#938: no must-fix; two should-fixes sent back (solved lp_linear_operated becomes an ordinary profile; second derivative finite but wrong)",
    "keys": []
   },
   {
@@ -272,6 +272,22 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-30T20:07:36Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "galaxy-fix",
+   "process": "growth",
+   "task": "PyAutoGalaxy#938: keep operated when solved, and keep the wrong Hessian NaN",
+   "repos": [
+    "PyAutoGalaxy"
+   ],
+   "path": "/home/shift-worktrees-parent/wt/PyAutoGalaxy",
+   "minutes": 40,
+   "started": "2026-12-30T20:09:00Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -334,7 +350,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-30T20:07:07Z",
+ "last-check": "2026-12-30T20:08:38Z",
  "closed": null,
- "saved": "2026-12-30T20:07:36Z"
+ "saved": "2026-12-30T20:09:00Z"
 }
