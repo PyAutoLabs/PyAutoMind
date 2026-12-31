@@ -740,3 +740,17 @@ the best MGE fit, the regularization at the middle of its priors, and the MGE's 
 COSMOS-Web ring. *Works* if it ends within 1 of what a climb from the best known model reaches with the same adapt image. Predicted: works for *signal only* on all three, in at most 100 calls; for the
 default on two of three, because of its jumps. MGE from random starts: at least 8 of 12 reach its best score on lenses 1 and 2.
 Also: source error on lens 3: *signal only* 0.0384, `distance` + `edge` 0.0372: *not worse* (3% above), as predicted.
+
+**Starting Delaunay from an MGE fit, results (31 December)** (`mge.py`, `mgeclimb.py`). MGE source, random starts at its best score: 12 of 12 on lens 1 and on lens 2, each in seconds; COSMOS-Web ring
+11 of 12 close together (`real1.py`, stopped at 250 calls). Delaunay by L-BFGS from the MGE's mass, log posterior reached and calls, against a climb from the best known model with the same (MGE) adapt image:
+
+| | Lens 1 | Lens 2 | COSMOS-Web ring |
+|---|---|---|---|
+| *Signal only* | 1935.5 in 177 calls, 1935.3 | 886.7 in 130, 886.7 | 5438.3 in 61, 5438.4 |
+| Default | 1921.3 in 88, 1921.1 | 875.2 in 97, 874.1 | 5438.2 in 131, 5438.0 |
+
+*Works* for both on all three lenses: better than predicted for the default, but *signal only* took more than the predicted 100 calls on two of three. The MGE's mass was up to 0.05 off in an ellipticity component,
+and Delaunay corrected it. It has to start at the MGE's best model: from random draws over a prior Delaunay gets stuck (5 of 12, 1 of 4), and the priors passed on after a fit are wide
+(0.25 relative on `einstein_radius`, 0.2 on `ell_comps`). Not tested: an MGE start for sampling, several lens galaxies.
+The scores are not comparable with earlier ones, which had a better adapt image.
+RTU on lens 3 was stopped for this at 15 of 50 draws of its second chain, and goes on from there.
