@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "yellow",
   "headline": "YELLOW \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T19:09:52Z",
+  "updated": "2026-12-31T19:12:02Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -100,6 +100,12 @@
     },
     {
       "severity": "info",
+      "text": "pick: extract_attribute returns None for every galaxy when the first one lacks\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens/extract_attribute_none_if_first_galaxy_lacks_it.md",
+      "prompt": "Use the start-dev skill. draft/bug/autolens/extract_attribute_none_if_first_galaxy_lacks_it.md"
+    },
+    {
+      "severity": "info",
       "text": "pick: Config loaded by two threads at once: KeyError, or the default\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md",
       "prompt": "Use the start-dev skill. draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md"
@@ -121,12 +127,6 @@
       "text": "pick: Heart: the JAX compile cache of CI misses on another CPU\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md",
       "prompt": "Use the start-dev skill. draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
-      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
     }
   ]
 }
