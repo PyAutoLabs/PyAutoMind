@@ -195,10 +195,10 @@
    "path": "/home/user/shift/scratch/review-heart",
    "minutes": 45,
    "started": "2026-12-31T16:49:27Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T17:06:30Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "Six config PRs CLEAN, CI green; PyAutoHeart#429 at 5e2e2bee: no must-fix, two should-fixes sent back (main without an upstream reads as 0 behind; a clone with a failed checkout reads as green)",
    "keys": []
   },
   {
@@ -218,6 +218,22 @@
    "keys": [
     "slow:unit:PyAutoFit:test_autofit/database/test_resume.py"
    ]
+  },
+  {
+   "name": "heart-checks-3",
+   "process": "homeostasis",
+   "task": "PyAutoHeart#429: findings of the second review",
+   "repos": [
+    "PyAutoHeart"
+   ],
+   "path": "/home/user/shift/wt/PyAutoHeart",
+   "minutes": 30,
+   "started": "2026-12-31T17:06:30Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -275,7 +291,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T16:57:03Z",
+ "last-check": "2026-12-31T17:06:21Z",
  "closed": null,
- "saved": "2026-12-31T16:57:07Z"
+ "saved": "2026-12-31T17:06:30Z"
 }
