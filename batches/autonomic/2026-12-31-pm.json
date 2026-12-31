@@ -219,10 +219,10 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T13:25:00Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:28:44Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoGalaxy#939: fix right, no must-fix; sent back: an lp_snr basis goes blank, af.Model input now fails, three untrue sentences in the PR body",
    "keys": []
   },
   {
@@ -235,6 +235,22 @@
    "path": "/home/user/shift/wt/autolens_workspace",
    "minutes": 75,
    "started": "2026-12-31T13:27:22Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "galaxy-fix",
+   "process": "growth",
+   "task": "PyAutoGalaxy#939: findings of its review",
+   "repos": [
+    "PyAutoGalaxy"
+   ],
+   "path": "/home/user/shift/wt/PyAutoGalaxy",
+   "minutes": 40,
+   "started": "2026-12-31T13:28:44Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -283,7 +299,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:27:00Z",
+ "last-check": "2026-12-31T13:28:31Z",
  "closed": null,
- "saved": "2026-12-31T13:27:22Z"
+ "saved": "2026-12-31T13:28:44Z"
 }
