@@ -691,10 +691,10 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T15:16:12Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T15:58:32Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1921 at c5f36ad9: CLEAN; one sentence of the body corrected",
    "keys": []
   }
  ],
@@ -747,20 +747,20 @@
   "worker-overrun:review-fit-bugs-2": {
    "first": "2026-12-31T15:46:23Z",
    "times": 1,
-   "open": true,
-   "line": "review-fit-bugs-2 has run 40 min of 30",
+   "open": false,
+   "line": "review-fit-bugs-2 has run 41 min of 30",
    "reflex": "worker-overrun"
   },
   "state-not-pushed:2026-12-31-pm": {
    "first": "2026-12-31T15:56:32Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "the shift's state was last pushed 30 min ago: commit and push it",
    "reflex": "state-not-pushed"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T15:56:36Z",
- "closed": null,
- "saved": "2026-12-31T15:56:36Z"
+ "last-check": "2026-12-31T15:58:41Z",
+ "closed": "2026-12-31T15:58:41Z",
+ "saved": "2026-12-31T15:58:41Z"
 }
