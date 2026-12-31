@@ -29,3 +29,7 @@ The models take 0.025 from the prior configs. So 0.025 changes no model-fit, and
 **What changes:** image, mass and likelihood of 14 classes (the 12, `mp.SersicCore` and `mp.SersicCoreSph`) when built by hand without a `radius_break`. autolens_workspace has about 40 such calls, of which few set it, so check the guides which quote values. The November refactor kept the difference on purpose, so that no result changed: say in the PR that this one does.
 
 Source: cloud shift 2026-12-31-pm, work on PyAutoGalaxy#939.
+
+**Built on 2026-12-31, not merged:** PyAutoGalaxy branch `claude/quirky-mayer-ohrtpo`, head 23366b3f2. Do not start it again. Independently reviewed, clean. The PR must say:
+- `intensity` is the value at the break radius, so the whole profile changes, not only its core. From 0.01 to 0.025, at an effective radius of 0.6, the image is 1.05, 1.36 and 2.12 times brighter for a Sersic index of 1, 2 and 4, and the deflections of the mass versions grow by about the same.
+- Free cored profiles in a model fit keep their identifier. A model with a fixed cored profile made by hand without `radius_break` gets a new one, so its fit starts again.
