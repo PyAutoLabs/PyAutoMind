@@ -92,7 +92,7 @@ _LIVE · 3 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 3 in progress · 18 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 3 in progress · 19 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -113,10 +113,11 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `pin-drift` — awaiting review — Read-only diagnosis: why seven autolens_workspace_developer profiling s…
 - `review-batch-3` — awaiting review — Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer…
 - `review-array` — awaiting review — Review of PyAutoArray#812
-- `cti-flaky` — in progress — PyAutoCTI: tests which share one FITS folder fail at random under pytes…
+- `cti-flaky` — awaiting review — PyAutoCTI: tests which share one FITS folder fail at random under pytes…
 - `prior-sweep-2` — awaiting review — Duplicate prior entries in HowToGalaxy, HowToLens and both workspace_te…
 - `fit-leggauss` — in progress — PyAutoFit#1922: cache the fixed Gauss-Legendre table of truncated_normal
 - `review-priors-2` — in progress — Review of HowToGalaxy#113, HowToLens#147, autogalaxy_workspace_test#148…
+- `review-cti` — in progress — Review of PyAutoCTI#140
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 

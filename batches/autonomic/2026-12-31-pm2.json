@@ -372,10 +372,12 @@
    "path": "/home/user/shift/wt/PyAutoCTI",
    "minutes": 35,
    "started": "2026-12-31T18:27:40Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:52:54Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoCTI/pull/140"
+   ],
+   "note": "Tests shared fixed output folders: 10 of 10 parallel runs of test_image.py failed, now 0 of 10. CI runs without xdist, so it was not hit",
    "keys": []
   },
   {
@@ -426,6 +428,20 @@
    "path": "/home/user/shift/scratch/review5/autolens_workspace_test",
    "minutes": 45,
    "started": "2026-12-31T18:47:44Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-cti",
+   "process": "homeostasis",
+   "task": "Review of PyAutoCTI#140",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review6/PyAutoCTI",
+   "minutes": 30,
+   "started": "2026-12-31T18:53:04Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -559,13 +575,13 @@
   "cannot-read:/home/user/shift/scratch/review3/PyAutoFit": {
    "first": "2026-12-31T18:48:58Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "git cannot read /home/user/shift/scratch/review3/PyAutoFit",
    "reflex": "cannot-read"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:48:58Z",
+ "last-check": "2026-12-31T18:52:59Z",
  "closed": null,
- "saved": "2026-12-31T18:48:58Z"
+ "saved": "2026-12-31T18:53:04Z"
 }
