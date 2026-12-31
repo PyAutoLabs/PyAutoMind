@@ -583,6 +583,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T14:05:19Z",
+   "ended": "2026-12-31T14:12:00Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "4 papers read; f1, f2, f6 answered, f4 partly; waits for a second reader",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-second-3",
+   "process": "reflection",
+   "task": "Second reading of the cluster-lensing lookup",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-31T14:12:00Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -638,7 +652,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:04:59Z",
+ "last-check": "2026-12-31T14:11:31Z",
  "closed": null,
- "saved": "2026-12-31T14:05:19Z"
+ "saved": "2026-12-31T14:12:00Z"
 }
