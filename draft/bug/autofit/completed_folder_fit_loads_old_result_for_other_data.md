@@ -25,3 +25,9 @@ The identifier of a fit does not include its data. A completed folder fit which 
 - Find out whether a completed fit with a database does the same, and cover it if so.
 
 Source: cloud shift 2026-12-31-pm, work on PyAutoFit#1921.
+
+**Built on 2026-12-31, not merged:** PyAutoFit branch `claude/quirky-mayer-ohrtpo`, head 53f998f40. Do not start it again. Independently reviewed, clean. It covers fits with and without a database, and grid cells. The PR must say:
+- One likelihood call for each completed fit loaded. Three finished lens fits (20-Gaussian MGE, JAX) took 0.54/0.16/0.16 s to load on main and 3.25/0.59/0.78 s with the check, one run each on a busy machine.
+- Loading a completed JAX fit now starts JAX, so a later `Sensitivity(number_of_cores=4)` in the same process uses one core. `AnalysisImaging` did this before.
+- A grid search or sensitivity map gives one warning for each cell. A simulator without a noise seed triggers it on every rerun.
+- The error for an EP factor with changed data gave advice which led to the old posterior without an error. It now names the folder of the whole EP run.
