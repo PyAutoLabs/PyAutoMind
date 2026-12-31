@@ -645,10 +645,10 @@
    "path": "",
    "minutes": 40,
    "started": "2026-12-31T14:21:11Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:53:16Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1921 at 6a749d05: 1 must-fix (a folder fit continues from the checkpoint of a finished database fit of other data), 1 body correction",
    "keys": []
   },
   {
@@ -663,6 +663,22 @@
    "outcome": "done",
    "prs": [],
    "note": "BLAS part of PyAutoFit#1921 at 47235890: CLEAN",
+   "keys": []
+  },
+  {
+   "name": "fit-bugs-2",
+   "process": "growth",
+   "task": "PyAutoFit#1921: check a checkpoint against the data in folder fits too; body corrections",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 40,
+   "started": "2026-12-31T14:53:16Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
    "keys": []
   }
  ],
@@ -714,7 +730,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:40:38Z",
+ "last-check": "2026-12-31T14:52:47Z",
  "closed": null,
- "saved": "2026-12-31T14:40:42Z"
+ "saved": "2026-12-31T14:53:16Z"
 }
