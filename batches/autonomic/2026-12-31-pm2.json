@@ -356,10 +356,10 @@
    "path": "/home/user/shift/scratch/review4/PyAutoArray",
    "minutes": 35,
    "started": "2026-12-31T18:27:39Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T18:42:56Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoArray#812 CLEAN at 7362ec7c, CI green, merges with both drafts",
    "keys": []
   },
   {
@@ -391,6 +391,22 @@
    "path": "/home/user/shift/wt/HowToGalaxy",
    "minutes": 40,
    "started": "2026-12-31T18:33:23Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "fit-leggauss",
+   "process": "homeostasis",
+   "task": "PyAutoFit#1922: cache the fixed Gauss-Legendre table of truncated_normal",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 30,
+   "started": "2026-12-31T18:42:56Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -497,7 +513,7 @@
    "first": "2026-12-31T18:16:11Z",
    "times": 1,
    "open": true,
-   "line": "6 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
+   "line": "5 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
   },
   "worker-silent:array-tests": {
@@ -510,13 +526,20 @@
   "two-writers:/home/user/shift/scratch/review4/PyAutoArray": {
    "first": "2026-12-31T18:29:24Z",
    "times": 1,
-   "open": true,
-   "line": "3 changed file(s) in /home/user/shift/scratch/review4/PyAutoArray and no live worker holds PyAutoArray",
+   "open": false,
+   "line": "2 changed file(s) in /home/user/shift/scratch/review4/PyAutoArray and no live worker holds PyAutoArray",
    "reflex": "two-writers"
+  },
+  "worker-silent:review-batch-3": {
+   "first": "2026-12-31T18:39:59Z",
+   "times": 1,
+   "open": true,
+   "line": "review-batch-3 has changed nothing in /home/user/shift/scratch/review3/PyAutoLens for 26 min",
+   "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:34:15Z",
+ "last-check": "2026-12-31T18:42:42Z",
  "closed": null,
- "saved": "2026-12-31T18:34:15Z"
+ "saved": "2026-12-31T18:42:56Z"
 }
