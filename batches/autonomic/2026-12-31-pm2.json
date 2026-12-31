@@ -56,10 +56,12 @@
    "path": "/home/user/shift/wt/PyAutoLens",
    "minutes": 80,
    "started": "2026-12-31T16:24:37Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T17:42:39Z",
+   "outcome": "partial",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1004"
+   ],
+   "note": "Duplicate point-solve compiles removed: refusal, live_cells, triangles faster; the family test shows no clear gain; all still over 5 s. data_no_ellipse removed. Second worker to point at the CI JAX cache missing on another runner CPU. Review to come",
    "keys": [
     "slow:unit:PyAutoLens:test_autolens/point/model/test_analysis_point_family.py"
    ]
@@ -269,6 +271,22 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "array-tests",
+   "process": "homeostasis",
+   "task": "PyAutoArray: import time, slow unit tests, log noise, fit_util 0/0 warning",
+   "repos": [
+    "PyAutoArray"
+   ],
+   "path": "/home/user/shift/wt/PyAutoArray",
+   "minutes": 75,
+   "started": "2026-12-31T17:42:40Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -327,20 +345,34 @@
   "worker-silent:lens-tests": {
    "first": "2026-12-31T17:16:40Z",
    "times": 1,
-   "open": true,
-   "line": "lens-tests has changed nothing in /home/user/shift/wt/PyAutoLens for 29 min",
+   "open": false,
+   "line": "lens-tests has changed nothing in /home/user/shift/wt/PyAutoLens for 45 min",
    "reflex": "worker-silent"
   },
   "two-writers:/home/user/shift/scratch/review2/PyAutoGalaxy": {
    "first": "2026-12-31T17:26:05Z",
    "times": 1,
-   "open": true,
-   "line": "4 changed file(s) in /home/user/shift/scratch/review2/PyAutoGalaxy and no live worker holds PyAutoGalaxy",
+   "open": false,
+   "line": "5 changed file(s) in /home/user/shift/scratch/review2/PyAutoGalaxy and no live worker holds PyAutoGalaxy",
    "reflex": "two-writers"
+  },
+  "worker-silent:fit-tests": {
+   "first": "2026-12-31T17:42:43Z",
+   "times": 1,
+   "open": true,
+   "line": "fit-tests has changed nothing in /home/user/shift/wt/PyAutoFit for 20 min",
+   "reflex": "worker-silent"
+  },
+  "worker-silent:review-batch-2": {
+   "first": "2026-12-31T17:42:43Z",
+   "times": 1,
+   "open": true,
+   "line": "review-batch-2 has changed nothing in /home/user/shift/scratch/review2/PyAutoGalaxy for 20 min",
+   "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T17:26:05Z",
+ "last-check": "2026-12-31T17:42:43Z",
  "closed": null,
- "saved": "2026-12-31T17:26:05Z"
+ "saved": "2026-12-31T17:42:43Z"
 }
