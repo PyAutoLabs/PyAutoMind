@@ -199,7 +199,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 65
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 67
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2657,7 +2657,7 @@ Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancel
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md">A completed fit rerun with other data under the same name loads…</a> — autofit · small · supervised · normal</summary>
+<details><summary>📋 <a href="draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md">Warn when a completed fit is rerun with other data under…</a> — autofit · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md
@@ -2841,7 +2841,7 @@ Use the start-dev skill. draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md">SersicCore has two default values of radius_break</a> — autogalaxy · small · supervised · low</summary>
+<details><summary>📋 <a href="draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md">Give every cored light profile one default radius_break, 0.025</a> — autogalaxy · small · supervised · low</summary>
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md
@@ -3449,21 +3449,21 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2026-12-31 | filed | <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are…</a> |
+| 2026-12-31 | filed | <a href="draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md">Warn when a completed fit is rerun with other data under…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md">SersicCore has two default values of radius_break</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens/potential_correction_redshift_checks_differ.md">Potential correction refuses some lenses it could fit, and imaging…</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md">Mind dashboard and cloud shift check: small faults left after…</a> |
+| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md">Give every cored light profile one default radius_break, 0.025</a> |
 | 2026-12-31 | filed | <a href="draft/research/autolens_inference/compare_matern_with_adapt_regularization_on_rtu.md">Compare Matern with Adapt regularization on RTU meshes on a GPU</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/cosmos_web_ring_f277w_and_f444w_noise.md">COSMOS-Web ring F277W and F444W noise maps are too large</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md">BLAS thread guard phase 2: batch templates that ask for one thread…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-31 | filed | <a href="draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md">A completed fit rerun with other data under the same name loads…</a> |
+| 2026-12-31 | filed | <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
 | 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> |
