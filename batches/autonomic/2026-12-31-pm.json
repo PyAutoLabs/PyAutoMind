@@ -675,6 +675,22 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 40,
    "started": "2026-12-31T14:53:16Z",
+   "ended": "2026-12-31T15:16:12Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1921"
+   ],
+   "note": "Every checkpoint is compared with the data before a fit resumes; suite 6217 passed; head c5f36ad9",
+   "keys": []
+  },
+  {
+   "name": "review-fit-bugs-2",
+   "process": "growth",
+   "task": "Review of PyAutoFit#1921, commit c5f36ad9",
+   "repos": [],
+   "path": "",
+   "minutes": 30,
+   "started": "2026-12-31T15:16:12Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -730,7 +746,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:52:47Z",
+ "last-check": "2026-12-31T15:15:46Z",
  "closed": null,
- "saved": "2026-12-31T14:53:16Z"
+ "saved": "2026-12-31T15:16:12Z"
 }
