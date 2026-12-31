@@ -26,6 +26,6 @@ Checked on the branch of PyAutoGalaxy#939, for all 13 cored classes:
 
 The models take 0.025 from the prior configs. So 0.025 changes no model-fit, and makes a profile built by hand agree with the fitted one. Today a dataset simulated with `lp.SersicCore` and fitted by hand with `lp_linear.SersicCore` uses two different cores.
 
-**What changes:** images and likelihoods of the 12 classes when built by hand without a `radius_break`. autolens_workspace has about 40 such calls, of which few set it, so check the guides which quote values. The November refactor kept the difference on purpose, so that no result changed: say in the PR that this one does.
+**What changes:** image, mass and likelihood of 14 classes (the 12, `mp.SersicCore` and `mp.SersicCoreSph`) when built by hand without a `radius_break`. autolens_workspace has about 40 such calls, of which few set it, so check the guides which quote values. The November refactor kept the difference on purpose, so that no result changed: say in the PR that this one does.
 
 Source: cloud shift 2026-12-31-pm, work on PyAutoGalaxy#939.
