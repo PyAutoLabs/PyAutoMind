@@ -439,10 +439,10 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:52:59Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:56:15Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "4 papers read; f3 and f7 partly answered, f6 not found; waits for a second reader",
    "keys": []
   },
   {
@@ -453,6 +453,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:54:10Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-second",
+   "process": "reflection",
+   "task": "Second reading of the lens-statistics lookup",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-31T13:56:15Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -508,7 +522,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:53:44Z",
+ "last-check": "2026-12-31T13:55:45Z",
  "closed": null,
- "saved": "2026-12-31T13:54:10Z"
+ "saved": "2026-12-31T13:56:15Z"
 }
