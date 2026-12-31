@@ -483,10 +483,10 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:56:28Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:58:47Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "autolens_workspace#778 at 5f7bd6c7: CLEAN; two similar small faults left for a later task",
    "keys": []
   },
   {
@@ -497,6 +497,22 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T13:58:26Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "fit-bugs",
+   "process": "growth",
+   "task": "draft/bug/autofit/stopped_nss_and_multistart_fits_with_a.md, then draft/bug/autofit/bijectorlogit_can_return_a_value_outside_the_box.md",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 75,
+   "started": "2026-12-31T13:58:47Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -554,5 +570,5 @@
  "stopped": false,
  "last-check": "2026-12-31T13:58:17Z",
  "closed": null,
- "saved": "2026-12-31T13:58:26Z"
+ "saved": "2026-12-31T13:58:47Z"
 }
