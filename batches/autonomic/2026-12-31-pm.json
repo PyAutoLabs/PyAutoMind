@@ -611,10 +611,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T14:13:41Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:15:38Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "4 lookup answers, all narrowed, none rejected",
    "keys": []
   }
  ],
@@ -666,7 +666,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:13:32Z",
+ "last-check": "2026-12-31T14:15:33Z",
  "closed": null,
- "saved": "2026-12-31T14:13:51Z"
+ "saved": "2026-12-31T14:15:38Z"
 }
