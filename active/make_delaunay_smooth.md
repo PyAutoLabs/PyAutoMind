@@ -760,3 +760,6 @@ RTU on lens 3 was stopped for this at 15 of 50 draws of its second chain, and go
 
 **Phase 4 as far as it goes here.** *Signal only* against RTU: 75%, 71%, 70%, 87% on lenses 1, 2, 3 and the COSMOS-Web ring: passes on all four, on lenses 2 and 3 with no margin. The queue is empty.
 Left: A100 times and Nautilus evidence (RAL), several lens galaxies, SLACS J1430+4105, and the human's decision on a draft PR for the option in PyAutoArray.
+
+**Draft PR (31 December)**: https://github.com/PyAutoLabs/PyAutoArray/pull/811. The trial `signal: image` is now `DelaunayNN(pixel_signals="image")`, off by default, with the same likelihood to 1e-9.
+Correction: *signal only* agrees with RTU's lens parameters to within 0.4 of the combined sd on the simulated lenses, but 0.7 on the COSMOS-Web ring.
