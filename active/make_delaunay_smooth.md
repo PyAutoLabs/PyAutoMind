@@ -665,3 +665,24 @@ the first try stopped at once because my script did not know this arm.
 - *Fixed*, best log posteriors: lens 2 902.7 (`distance` + `edge` 903.5), COSMOS-Web ring 5454.9 (`distance` + `edge` 5447.6 in its chains). Both starts reach the same peak on
   each lens. The sampling runs on both have begun but are not finished.
 - Lens 3, `distance` + `edge`: first chain 0.568. There is no RTU value to compare it with: RTU on lens 3 ran out of memory five times. It is at the end of the queue, to run alone.
+
+**Results to 01:13 UTC, 31 December**, *fixed* = ring 1.1 + `distance` + `edge` + `signal: image`, pipeline settings:
+
+| Lens | *Fixed*, scores | mean | share of RTU | `distance` + `edge` | rule |
+|---|---|---:|---:|---:|---|
+| 1 | 0.750, 0.513, 0.538, 0.578 | 0.595 | 94% | 60% | passes (0.441), inside the predicted 0.5 to 0.7 |
+| 2 | 0.546, 0.484 | 0.515 | 71% | 79% | only just passes (0.510); no better than without the two changes |
+| COSMOS-Web ring | 0.544, 0.499 | 0.522 | 92% | 52% | passes (0.398), a little above the predicted 0.35 to 0.5 |
+
+- Lens parameters agree with RTU's to within 0.4 of the combined sd on all three lenses.
+- Rule 2, without the ring, lens 1: 0.407 and 0.539, mean 0.473 = 75% of RTU: passes 0.441, so by the rule the ring is not needed. The margin is small, and *fixed* has 0.595.
+- Matern + `edge`, lens 2: 0.240 and 0.291, mean 0.265 = 36% of RTU: fails.
+- Lens 3: two of its runs together ran out of memory again. From now on one at a time.
+
+**Next runs, rules written before them.** *Signal only* = `distance` + `edge` + `signal: image`, no ring.
+1. *Signal only* on the COSMOS-Web ring, two chains. The ring is not needed there if the mean is at least 0.398. Predicted: 0.40 to 0.55.
+2. *Signal only*, jumps on lens 1, the same three lines. Limit 1e-4. Predicted: one jump is left on model 1 line 0, where a source pixel crosses the hull.
+3. *Fixed*, random optimiser starts: 4 on the COSMOS-Web ring against RTU's 3 of 4; 12 on lens 2. RTU's 10 of 12 on lens 2 was at the old settings, so RTU is repeated there at the
+   settings of the pipelines. *As good as RTU* if it reaches its best score (within 1) from at least 0.7 times as many starts as RTU. Predicted: fails, 1 or 2 of 4 and 5 to 7 of 12, because the wrong
+   solutions are probably not caused by the signals.
+4. The default (`triangles`, `vertex`) + `signal: image`, lens 1, two chains. As good as RTU at 0.441. Predicted: fails, 0.3 to 0.4, because its jumps stay.
