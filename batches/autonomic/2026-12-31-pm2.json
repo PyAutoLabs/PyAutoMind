@@ -131,6 +131,22 @@
    "path": "/home/user/shift/scratch/review-heart",
    "minutes": 30,
    "started": "2026-12-31T16:34:38Z",
+   "ended": "2026-12-31T16:40:14Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "PyAutoHeart#429 at 914ad1f3: no must-fix; two should-fixes sent back (a missing sidecar counts as green; an empty reply counts as no file)",
+   "keys": []
+  },
+  {
+   "name": "heart-checks-2",
+   "process": "homeostasis",
+   "task": "PyAutoHeart#429: review findings; the same fault in repo_state, worktree_drift, release_run, profiling_drift, url_check",
+   "repos": [
+    "PyAutoHeart"
+   ],
+   "path": "/home/user/shift/wt/PyAutoHeart",
+   "minutes": 50,
+   "started": "2026-12-31T16:40:14Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -141,9 +157,17 @@
  "moves": [],
  "dropped": [],
  "interventions": [],
- "seen": {},
+ "seen": {
+  "two-writers:/home/user/shift/scratch/review-heart": {
+   "first": "2026-12-31T16:38:12Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/user/shift/scratch/review-heart and no live worker holds PyAutoHeart",
+   "reflex": "two-writers"
+  }
+ },
  "stopped": false,
- "last-check": "2026-12-31T16:34:36Z",
+ "last-check": "2026-12-31T16:40:23Z",
  "closed": null,
- "saved": "2026-12-31T16:34:38Z"
+ "saved": "2026-12-31T16:40:23Z"
 }
