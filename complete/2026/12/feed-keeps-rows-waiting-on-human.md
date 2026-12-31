@@ -1,3 +1,13 @@
+# The cockpit feed keeps every row which waits on the human
+
+Shipped 2026-12-31, merged on the human's `/prm`. From the cloud shift 2026-12-30-pm; reviewed independently until no blockers remained. PyAutoLabs/PyAutoBrain#984. No issue.
+
+One row per library for pending releases was already on main. What was left: `state.json` kept its first 20 rows whatever they said, so 24 waiting tasks dropped four of them and every suggested task. The limit now cuts only info rows, and at least three suggested tasks are listed (`STATE_PICK_FLOOR`; the human kept 3 on 2026-12-31).
+
+**Not checked:** how the phone or cockpit shows a feed of more than 20 rows.
+
+## Original prompt
+
 # Pending releases push every suggested task out of the cockpit feed
 
 Type: bug

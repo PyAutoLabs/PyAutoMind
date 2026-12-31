@@ -1,3 +1,11 @@
+# sizing and merge-mode give one line without a PyAutoMind
+
+Shipped 2026-12-31, merged on the human's `/prm`. From the cloud shift 2026-12-30-pm; reviewed independently until no blockers remained. PyAutoLabs/PyAutoBrain#984. No issue.
+
+`feature`, `bug`, `batch`, `refactor` and `intake --mind` were already right on main. `sizing` and `merge-mode`, which the prompt does not name, still gave a traceback. They now give one line and exit 4, also when the workspace holds two PyAutoMinds.
+
+## Original prompt
+
 # Brain commands give a traceback if the workspace has no PyAutoMind
 
 Type: bug

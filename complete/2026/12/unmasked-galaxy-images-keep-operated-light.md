@@ -1,3 +1,13 @@
+# Unmasked images of each galaxy no longer convolve operated light
+
+Shipped 2026-12-31, merged on the human's `/prm`. From the cloud shift 2026-12-30-pm; reviewed independently until no blockers remained. PyAutoLabs/PyAutoGalaxy#938. No issue.
+
+`unmasked_blurred_image_2d_list_from` now convolves only light which is not operated, so its images sum to `unmasked_blurred_image_2d_from`. An `lp_operated.Gaussian` which peaks at 0.10 peaked at 0.041 there. PyAutoLens calls the same function, so its images of single planes are fixed too. Likelihoods never depended on it.
+
+The pending release of PyAutoGalaxy#938 is on the record `light-profile-gradient-on-a-pixel-centre`.
+
+## Original prompt
+
 # Unmasked images of each galaxy convolve lp_operated profiles with the PSF
 
 Type: bug

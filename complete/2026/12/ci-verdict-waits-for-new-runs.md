@@ -1,3 +1,16 @@
+# ci-verdict waits for the checks of a new push or pull request
+
+Shipped 2026-12-31, merged on the human's `/prm`. From the cloud shift 2026-12-30-pm; reviewed independently until no blockers remained. PyAutoLabs/PyAutoBrain#984. No issue.
+
+- **Push time.** The 120 s wait now also counts from the time the PR's branch got the commit, read from the repository's `activity`.
+- **Older runs, found in review.** A verdict which would be GREEN is PENDING (`new-runs-awaited`) for up to 120 s after the last push, opening, reopening or ready mark, until a run made after that event is there. PyAutoMind#668, replayed from its real data, read GREEN too early before.
+
+**Still possible:** GREEN too early if the machine's clock is over 60 s slow, if a manual or scheduled run starts in the wait, or if `activity` cannot be read after a force-push. `skills/prm/prm.md` step 2 does not name the new wait yet, and the watcher's `pr_health` does not have it.
+
+**Not checked:** a live pull request in its first 120 s, or one from a fork.
+
+## Original prompt
+
 # ci-verdict ignores how recently a commit was pushed
 
 Type: bug
