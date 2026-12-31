@@ -659,10 +659,10 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T14:34:36Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:40:42Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "BLAS part of PyAutoFit#1921 at 47235890: CLEAN",
    "keys": []
   }
  ],
@@ -714,7 +714,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:34:33Z",
+ "last-check": "2026-12-31T14:40:38Z",
  "closed": null,
- "saved": "2026-12-31T14:34:36Z"
+ "saved": "2026-12-31T14:40:42Z"
 }
