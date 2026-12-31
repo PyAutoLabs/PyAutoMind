@@ -729,3 +729,7 @@ Lens 3: RTU runs when it is alone on the machine; 35 of 50 draws kept at 06:54 U
 **Results to 08:48 UTC, 31 December.**
 - Lens 3, first of two chains each: RTU 0.896, *signal only* 0.758 = 85%, `distance` + `edge` 0.568 = 63%. The second of each is still to run.
 - The default + `signal: image`, lens 1: 0.119 and 0.204, mean 0.162 = 26% of RTU: fails, as predicted, and below the default's own 0.280. So fixed signals only help together with `distance` + `edge`.
+
+**Results to 10:41 UTC, 31 December.** Lens 3, *signal only*: 0.758 and 0.645, mean 0.702 = 78% of RTU's first chain, 0.896: passes 0.627, as predicted. Its lens parameters are within 0.4 of
+the combined sd of RTU's. `distance` + `edge` is at 45 of 50 draws in its second chain. Left: that chain, RTU's second chain, and the source error on lens 3 of `distance` + `edge`, *signal only* and RTU
+(*not worse*: *signal only* at most 10% above `distance` + `edge`; predicted: met).
