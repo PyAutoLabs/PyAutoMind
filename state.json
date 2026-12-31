@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "red",
   "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T14:21:33Z",
+  "updated": "2026-12-31T14:29:31Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -46,6 +46,12 @@
     },
     {
       "severity": "yellow",
+      "text": "Make the likelihood of a Delaunay mesh smooth \u2014 draft PR open (option `pixel_signals` of `DelaunayNN`, off by default); phase 4 done in the cloud session but for the A100 times\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/811",
+      "prompt": "Use the start-dev skill. active/make_delaunay_smooth.md"
+    },
+    {
+      "severity": "yellow",
       "text": "looks shipped \u2014 confirm: Maintenance: [over budget] 2 unit tests in `test_autolens/point/solver/certified/test_refusal.py`\u2026 (record-duplicates-draft)",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md",
       "prompt": "`draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md` looks already shipped \u2014 confirm or dismiss it. Work in the PyAutoMind checkout.\n\nEvidence (from `intake looks-shipped`):\n- record-duplicates-draft: complete/2026/12/point-gradient-mode-test-speed.md `## Original prompt` matches this draft's body (0.81): \"Maintenance: [over budget] 4 unit tests in `test_autolens/point/model/test_analysis_point_gradient_m\"\n\n1. Check each cited line: open the commit / definition / record and confirm it\n   really is THIS draft's work, not a neighbour's.\n2. If it shipped, close it (write the record body first; the command is a dry\n   run without --apply):\n   python3 scripts/lifecycle.py close maint-slow-unit-pyautolens-test-autolens-point-solver-certified-te --date 2026-12-30 --from-file <record-body.md> --prompt draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md --apply\n3. If it did not, dismiss the flag so the batch planner may pick it again:\n   echo '- draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md \u2014 2026-12-30 \u2014 <why it is not shipped>' >> looks_shipped_dismissed.md\n4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.\n\nReport which you did and why."
@@ -70,7 +76,7 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoArray \u2014 17 pull requests",
+      "text": "pending release: PyAutoArray \u2014 18 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
@@ -121,12 +127,6 @@
       "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
       "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Potential correction fits place the source at redshift 1, so a lens\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens/potential_correction_fits_place_the_source_at.md",
-      "prompt": "Use the start-dev skill. draft/bug/autolens/potential_correction_fits_place_the_source_at.md"
     }
   ]
 }

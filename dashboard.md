@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 301 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 70 |
+| [Pending release](#pending-release) | 71 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -1701,7 +1701,7 @@ Use the start-dev skill. draft/feature/euclid/euclid_dr1_v2_north_up_conversion.
 
 ## In flight
 
-_5 wait for you (✋)_
+_6 wait for you (✋)_
 
 <details><summary>📋 <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/759">issue #759</a> — issued 2026-12-21 — ✋ awaiting-input</summary>
 
@@ -1743,6 +1743,14 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 </details>
 
+<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — ✋ draft PR open (option <code>pixel_signals</code> of <code>DelaunayNN</code>, off by default); phase 4 done in the cloud session but for the A100 times… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/811">PyAutoArray#811</a> — ⏳ pending release: PyAutoArray</summary>
+
+```
+Use the start-dev skill. active/make_delaunay_smooth.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/725">issue #725</a> — issued 2026-12-08 — workspace-dev (resumed after Q52: 6 arms; edits are local commits on main of Science/development/adapt_snr_cap, no remote)</summary>
 
 ```
@@ -1771,14 +1779,6 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 ```
 Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — research; phases 1-3 done, phase 4 running in the cloud session, no library change</summary>
-
-```
-Use the start-dev skill. active/make_delaunay_smooth.md
 ```
 
 </details>
@@ -3620,6 +3620,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
+- [PyAutoArray#811](https://github.com/PyAutoLabs/PyAutoArray/pull/811) — `active/make_delaunay_smooth.md`
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
 - [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `complete/2026/12/adapt-smooth-ray-counts.md`
 - [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
