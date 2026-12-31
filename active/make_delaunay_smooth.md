@@ -725,3 +725,7 @@ Predicted: *signal only* passes. The Matern runs on lens 3 are dropped, because 
 
 A gradient of *signal only* takes 1.29 and 1.33 times the default's: *not much slower* (limit 1.5), but not close to 1 as predicted. It takes 3.1 and 2.4 times RTU's.
 Lens 3: RTU runs when it is alone on the machine; 35 of 50 draws kept at 06:54 UTC, not finished.
+
+**Results to 08:48 UTC, 31 December.**
+- Lens 3, first of two chains each: RTU 0.896, *signal only* 0.758 = 85%, `distance` + `edge` 0.568 = 63%. The second of each is still to run.
+- The default + `signal: image`, lens 1: 0.119 and 0.204, mean 0.162 = 26% of RTU: fails, as predicted, and below the default's own 0.280. So fixed signals only help together with `distance` + `edge`.
