@@ -686,3 +686,17 @@ the first try stopped at once because my script did not know this arm.
    settings of the pipelines. *As good as RTU* if it reaches its best score (within 1) from at least 0.7 times as many starts as RTU. Predicted: fails, 1 or 2 of 4 and 5 to 7 of 12, because the wrong
    solutions are probably not caused by the signals.
 4. The default (`triangles`, `vertex`) + `signal: image`, lens 1, two chains. As good as RTU at 0.441. Predicted: fails, 0.3 to 0.4, because its jumps stay.
+
+**Results to 03:17 UTC, 31 December.**
+- Rule 1, *signal only* on the COSMOS-Web ring: 0.492 and 0.491, mean 0.492 = 87% of RTU: passes 0.398, as predicted. *Fixed* has 0.522 there.
+- Rule 2, *signal only*, jumps on lens 1: 0.28 (model 1 line 0), 2e-5 (model 1 line 1), 0.68 (model 0 line 0). One jump per bad line. More left than the one predicted, and larger than the
+  0.11 of `distance` + `edge`. So the ring is not needed for sampling, but without it the jump limit of 1e-4 is not met.
+- Rule 3, *fixed*, random starts on the COSMOS-Web ring: 1 of 4 (4939, 5454.9, 5364, 4263) against RTU's 3 of 4: fails, as predicted. Lens 2 so far: *fixed* 2 of 6, RTU 8 of 9 at the
+  same settings. The failed starts end at quite different lens models, 130 to 1300 below the best in log posterior; five of the seven (both lenses) had used up the 200 calls or stopped in the line search.
+- One gradient fit from a random start took RTU 110 to 360 s and *fixed* 330 to 1190 s, with other runs beside them, so rough.
+
+**Next, rules written before the runs.**
+1. Hand-over: go up with *fixed* from RTU's best model, on lenses 1, 2 and the COSMOS-Web ring. RTU's successful random starts all end at that model, so if this reaches the best score of
+   *fixed* (within 1), a search which starts with RTU and ends with Delaunay succeeds as often as RTU. Predicted: reaches it on all three, in fewer than 80 calls.
+2. *Signal only*, source error on lens 1: *not worse* if at most 0.0749 (10% above the default's 0.0681). Predicted: near 0.066.
+3. *Signal only*, lens 2, two chains: as good as RTU at 0.510. Predicted: 0.45 to 0.6, not sure.
