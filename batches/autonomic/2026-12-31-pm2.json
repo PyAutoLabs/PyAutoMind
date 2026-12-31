@@ -287,10 +287,12 @@
    "path": "/home/user/shift/wt/PyAutoArray",
    "minutes": 75,
    "started": "2026-12-31T17:42:40Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:27:39Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoArray/pull/812"
+   ],
+   "note": "Import time: no regression (one wall-clock sample per run, 0.40 to 1.58 s). Masked 0/0 fixed with identical values; two test files faster; three noise keys gone",
    "keys": []
   },
   {
@@ -336,6 +338,36 @@
    "path": "/home/user/shift/scratch/review3/PyAutoLens",
    "minutes": 60,
    "started": "2026-12-31T18:10:04Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-array",
+   "process": "homeostasis",
+   "task": "Review of PyAutoArray#812",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review4/PyAutoArray",
+   "minutes": 35,
+   "started": "2026-12-31T18:27:39Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "cti-flaky",
+   "process": "homeostasis",
+   "task": "PyAutoCTI: tests which share one FITS folder fail at random under pytest -n 2",
+   "repos": [
+    "PyAutoCTI"
+   ],
+   "path": "/home/user/shift/wt/PyAutoCTI",
+   "minutes": 35,
+   "started": "2026-12-31T18:27:40Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -444,10 +476,17 @@
    "open": true,
    "line": "5 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
+  },
+  "worker-silent:array-tests": {
+   "first": "2026-12-31T18:24:07Z",
+   "times": 1,
+   "open": true,
+   "line": "array-tests has changed nothing in /home/user/shift/wt/PyAutoArray for 23 min",
+   "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:23:36Z",
+ "last-check": "2026-12-31T18:27:20Z",
  "closed": null,
- "saved": "2026-12-31T18:23:36Z"
+ "saved": "2026-12-31T18:27:40Z"
 }
