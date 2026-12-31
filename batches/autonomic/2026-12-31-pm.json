@@ -88,10 +88,12 @@
    "path": "/home/user/shift/wt/PyAutoBrain",
    "minutes": 80,
    "started": "2026-12-31T12:41:08Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T13:04:00Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/985"
+   ],
+   "note": "Answered questions, cloud shifts and held drafts now shown correctly; under independent review",
    "keys": []
   },
   {
@@ -129,14 +131,36 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-brain",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#985",
+   "repos": [],
+   "path": "",
+   "minutes": 30,
+   "started": "2026-12-31T13:04:00Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
  "dropped": [],
  "interventions": [],
- "seen": {},
+ "seen": {
+  "work-not-pushed:/home/user/shift/wt/autolens_workspace": {
+   "first": "2026-12-31T12:59:24Z",
+   "times": 1,
+   "open": false,
+   "line": "1 commit(s) in /home/user/shift/wt/autolens_workspace on no remote branch, the oldest 10 min old: push them",
+   "reflex": "work-not-pushed"
+  }
+ },
  "stopped": false,
- "last-check": "2026-12-31T12:56:51Z",
+ "last-check": "2026-12-31T13:03:45Z",
  "closed": null,
- "saved": "2026-12-31T12:57:22Z"
+ "saved": "2026-12-31T13:04:00Z"
 }
