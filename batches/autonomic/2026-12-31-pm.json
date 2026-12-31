@@ -205,10 +205,10 @@
    "path": "",
    "minutes": 25,
    "started": "2026-12-31T13:24:17Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:27:22Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "autolens_workspace#778: crash fixed; two older faults in the same guide sent back (refits drop the external shear; ml_instance never used)",
    "keys": []
   },
   {
@@ -219,6 +219,22 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T13:25:00Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "workspace-fix",
+   "process": "homeostasis",
+   "task": "autolens_workspace#778: refits of the results guides keep the shear and use the right model; then the multi-plane and primary beam docs drafts",
+   "repos": [
+    "autolens_workspace"
+   ],
+   "path": "/home/user/shift/wt/autolens_workspace",
+   "minutes": 75,
+   "started": "2026-12-31T13:27:22Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -250,10 +266,24 @@
    "open": false,
    "line": "lens-behind has changed nothing in /home/user/shift/wt/PyAutoLens for 26 min",
    "reflex": "worker-silent"
+  },
+  "two-writers:/home/user/shift/scratch/review-galaxy/PyAutoGalaxy": {
+   "first": "2026-12-31T13:25:12Z",
+   "times": 1,
+   "open": false,
+   "line": "1485 changed file(s) in /home/user/shift/scratch/review-galaxy/PyAutoGalaxy and no live worker holds PyAutoGalaxy",
+   "reflex": "two-writers"
+  },
+  "two-writers:/home/user/shift/scratch/review-workspace/autolens_workspace": {
+   "first": "2026-12-31T13:26:48Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/user/shift/scratch/review-workspace/autolens_workspace and no live worker holds autolens_workspace",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:24:41Z",
+ "last-check": "2026-12-31T13:27:00Z",
  "closed": null,
- "saved": "2026-12-31T13:25:00Z"
+ "saved": "2026-12-31T13:27:22Z"
 }
