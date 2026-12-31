@@ -322,10 +322,10 @@
    "path": "/home/user/shift/scratch/pin-drift/autolens_workspace_developer",
    "minutes": 65,
    "started": "2026-12-31T18:00:30Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T18:20:22Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "No unexplained numerics change: all seven pins reproduce on the old library with their inputs. Three causes: intended library changes, script settings, and committed uv files which predate the v sign change of PyAutoArray#736 and so are mirrored north-south",
    "keys": []
   },
   {
@@ -428,12 +428,26 @@
    "first": "2026-12-31T18:01:24Z",
    "times": 1,
    "open": true,
-   "line": "8 changed file(s) in /home/user/shift/scratch/pin-drift/autolens_workspace_developer and no live worker holds autolens_workspace_developer",
+   "line": "12 changed file(s) in /home/user/shift/scratch/pin-drift/autolens_workspace_developer and no live worker holds autolens_workspace_developer",
+   "reflex": "two-writers"
+  },
+  "two-writers:/home/user/shift/scratch/review3/PyAutoLens": {
+   "first": "2026-12-31T18:16:03Z",
+   "times": 1,
+   "open": true,
+   "line": "7 changed file(s) in /home/user/shift/scratch/review3/PyAutoLens and no live worker holds PyAutoLens",
+   "reflex": "two-writers"
+  },
+  "two-writers:/home/user/shift/scratch/review3/PyAutoFit": {
+   "first": "2026-12-31T18:16:11Z",
+   "times": 1,
+   "open": true,
+   "line": "5 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:09:49Z",
+ "last-check": "2026-12-31T18:20:29Z",
  "closed": null,
- "saved": "2026-12-31T18:10:04Z"
+ "saved": "2026-12-31T18:20:29Z"
 }

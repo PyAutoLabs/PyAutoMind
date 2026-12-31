@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 4 |
+| [Autopilot](#autopilot) | 3 |
 | [Start here](#start-here) | 22 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 4 in progress_
+_LIVE · 3 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 12 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 3 in progress · 13 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -110,7 +110,7 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `review-batch-2` — awaiting review — Review of PyAutoGalaxy#940, autocti_workspace#54, PyAutoReduce#167, aut…
 - `array-tests` — in progress — PyAutoArray: import time, slow unit tests, log noise, fit_util 0/0 warn…
 - `smoke-time` — in progress — PyAutoHeart#429 wording; then smoke gates of autogalaxy_workspace_test…
-- `pin-drift` — in progress — Read-only diagnosis: why seven autolens_workspace_developer profiling s…
+- `pin-drift` — awaiting review — Read-only diagnosis: why seven autolens_workspace_developer profiling s…
 - `review-batch-3` — in progress — Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer…
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
