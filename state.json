@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "yellow",
   "headline": "YELLOW \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T18:53:34Z",
+  "updated": "2026-12-31T18:54:25Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -94,6 +94,12 @@
     },
     {
       "severity": "info",
+      "text": "pick: delta_ellipticity: the saved error is always negative, and arctic 2.7 made\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md",
+      "prompt": "Use the start-dev skill. draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md"
+    },
+    {
+      "severity": "info",
       "text": "pick: Config loaded by two threads at once: KeyError, or the default\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md",
       "prompt": "Use the start-dev skill. draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md"
@@ -121,12 +127,6 @@
       "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Physical model check when speeding up smoke tests",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
-      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
     }
   ]
 }
