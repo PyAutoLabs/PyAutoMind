@@ -45,7 +45,83 @@
   "https://github.com/PyAutoLabs/PyAutoArray/pull/809",
   "https://github.com/PyAutoLabs/PyAutoArray/pull/811"
  ],
- "workers": [],
+ "workers": [
+  {
+   "name": "lens-tests",
+   "process": "homeostasis",
+   "task": "PyAutoLens: slow unit tests; retired data_no_ellipse key",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/user/shift/wt/PyAutoLens",
+   "minutes": 80,
+   "started": "2026-12-31T16:24:37Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "slow:unit:PyAutoLens:test_autolens/point/model/test_analysis_point_family.py"
+   ]
+  },
+  {
+   "name": "galaxy-tests",
+   "process": "homeostasis",
+   "task": "PyAutoGalaxy: two timing regressions, then slow unit tests",
+   "repos": [
+    "PyAutoGalaxy"
+   ],
+   "path": "/home/user/shift/wt/PyAutoGalaxy",
+   "minutes": 80,
+   "started": "2026-12-31T16:24:37Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "slow:unit:PyAutoGalaxy:test_autogalaxy/operate/test_deflections.py"
+   ]
+  },
+  {
+   "name": "heart-checks",
+   "process": "homeostasis",
+   "task": "PyAutoHeart: a refused GitHub read counts as 0 open PRs; Workspace Smoke over budget",
+   "repos": [
+    "PyAutoHeart"
+   ],
+   "path": "/home/user/shift/wt/PyAutoHeart",
+   "minutes": 60,
+   "started": "2026-12-31T16:24:37Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "slow:gate:PyAutoHeart:Workspace Smoke"
+   ]
+  },
+  {
+   "name": "config-sweep",
+   "process": "homeostasis",
+   "task": "draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md and workspace_prior_configs_drop_variant_duplicates.md",
+   "repos": [
+    "autogalaxy_workspace",
+    "autolens_workspace",
+    "autogalaxy_workspace_test",
+    "autolens_workspace_test",
+    "HowToGalaxy",
+    "HowToLens"
+   ],
+   "path": "/home/user/shift/wt/autogalaxy_workspace",
+   "minutes": 60,
+   "started": "2026-12-31T16:24:37Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  }
+ ],
  "moves": [],
  "dropped": [],
  "interventions": [],
@@ -53,5 +129,5 @@
  "stopped": false,
  "last-check": "2026-12-31T16:21:55Z",
  "closed": null,
- "saved": "2026-12-31T16:21:55Z"
+ "saved": "2026-12-31T16:24:37Z"
 }
