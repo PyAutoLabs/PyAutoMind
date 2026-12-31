@@ -1,0 +1,25 @@
+# BLAS thread guard phase 2: batch templates that ask for one thread per process
+
+Type: docs
+Target: autolens_workspace
+Repos:
+- autolens_workspace
+- PyAutoNerves
+Difficulty: medium
+Autonomy: supervised
+Priority: normal
+Status: formalised
+Consequence: judge
+Witness: the submit templates and their README set the thread variables that suit a multi-process search, and agree with what `autofit` does by itself after PyAutoFit#1921.
+Review-minutes: 5
+Unattended: ready
+Lane: any
+Filed: 2026-12-31
+
+Phase 1 is PyAutoNerves#234 and PyAutoFit#1921: worker processes of a search are held to one BLAS thread each. Do this after both are merged and released.
+
+- The HPC submit templates and their README export `$SLURM_CPUS_PER_TASK` as the number of threads. With a multi-process search that is one full set of threads for each process.
+- The setup guide should say what `PYAUTO_SETUP=cpu` sets, and that a value the user sets is respected.
+- Say that a node with a tight limit on processes (`ulimit -u`) needs `OPENBLAS_NUM_THREADS=1` before Python starts: the main process and a Nautilus neural network start all threads, as they did before.
+
+Source: cloud shift 2026-12-31-pm, PyAutoFit#1921.
