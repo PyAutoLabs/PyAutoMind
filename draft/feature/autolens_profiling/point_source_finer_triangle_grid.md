@@ -75,7 +75,7 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 - **Models that fit.** Eight two-galaxy lenses for which the triangle solver had lost an image, with new data (images brighter than 0.5, 0.05 arcsec scatter) and models within 15 of the best log likelihood. Wrong by more than 0.1: 1157 of 2205 models at 0.1, and 63 at 0.5, of which 61 belong to one lens. No error is above 0.9, because one extra faint image changes this likelihood by at most 0.9 there.
 - **Time** per model, 100 in a batch, two galaxies: 2.8 ms at both thresholds; certified 7.2 ms at both.
 
-**Applied 2026-12-31 (the human, in chat: "yes apply those settings to the profiling script and workspace examples").** Precision 1e-5 and threshold 0.5, on branch `claude/serene-maxwell-hdbth0` of autolens_profiling and autolens_workspace, no PR yet: the image-plane cell (runtime, solved runtime, breakdown) and the 13 examples which fit a point source. Simulators keep 0.001 and 0.1.
+**Applied 2026-12-31 (the human, in chat: "yes apply those settings to the profiling script and workspace examples").** Precision 1e-5 and threshold 0.5, merged the same day as PyAutoLabs/autolens_profiling#604 and PyAutoLabs/autolens_workspace#779: the image-plane cell (runtime, solved runtime, breakdown) and the 13 examples which fit a point source. Simulators keep 0.001 and 0.1.
 
 - The pinned log likelihoods move from 7.1966 to 7.2227 (plain) and from 7.7432 to 7.7334 (solved). The certified solver gives 7.2228 and 7.7335.
 - Time of the solved likelihood, one cloud CPU core, after PyAutoLens#1002: 1.65 to 2.30 ms for one model, 2.4 to 2.9 ms per model for 3 in a batch.
