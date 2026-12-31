@@ -175,10 +175,14 @@
    "path": "/home/user/shift/wt/PyAutoCTI",
    "minutes": 60,
    "started": "2026-12-31T16:44:13Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T16:57:06Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autofit_workspace/pull/190",
+    "https://github.com/PyAutoLabs/PyAutoReduce/pull/167",
+    "https://github.com/PyAutoLabs/autocti_workspace/pull/54"
+   ],
+   "note": "autocti_workspace: a masked column made 5 of 32 points vanish from a figure, fixed; PyAutoReduce warnings 38 to 0; autofit_workspace keys added; PyAutoCTI findings already fixed on main. Review to come",
    "keys": [
     "config:autofit_workspace:config/output.yaml:model_figure_ep_overlays"
    ]
@@ -196,6 +200,24 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "fit-tests",
+   "process": "homeostasis",
+   "task": "PyAutoFit: slow unit tests",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 75,
+   "started": "2026-12-31T16:57:07Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "slow:unit:PyAutoFit:test_autofit/database/test_resume.py"
+   ]
   }
  ],
  "moves": [],
@@ -253,7 +275,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T16:49:21Z",
+ "last-check": "2026-12-31T16:57:03Z",
  "closed": null,
- "saved": "2026-12-31T16:49:27Z"
+ "saved": "2026-12-31T16:57:07Z"
 }
