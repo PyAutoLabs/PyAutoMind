@@ -629,10 +629,12 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 20,
    "started": "2026-12-31T14:21:11Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T14:34:36Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1921"
+   ],
+   "note": "Lock, body and no-JAX test at 47235890; one unexplained test failure in 1 of 6 no-JAX runs",
    "keys": []
   },
   {
@@ -643,6 +645,20 @@
    "path": "",
    "minutes": 40,
    "started": "2026-12-31T14:21:11Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-blas-3",
+   "process": "growth",
+   "task": "Review of PyAutoFit#1921, the lock commit",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-31T14:34:36Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -698,7 +714,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:21:06Z",
+ "last-check": "2026-12-31T14:34:33Z",
  "closed": null,
- "saved": "2026-12-31T14:21:11Z"
+ "saved": "2026-12-31T14:34:36Z"
 }
