@@ -122,6 +122,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-heart",
+   "process": "homeostasis",
+   "task": "Review of PyAutoHeart#429",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review-heart",
+   "minutes": 30,
+   "started": "2026-12-31T16:34:38Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -129,7 +143,7 @@
  "interventions": [],
  "seen": {},
  "stopped": false,
- "last-check": "2026-12-31T16:34:05Z",
+ "last-check": "2026-12-31T16:34:36Z",
  "closed": null,
- "saved": "2026-12-31T16:34:28Z"
+ "saved": "2026-12-31T16:34:38Z"
 }
