@@ -92,11 +92,6 @@ phase is `local-dev` by construction.
 - ref: draft/feature/autoarray/joint_inversion_epic.md
 - note: Epic queued by the human in chat 2026-12-11 after the phase 0 sign-off; next phase is 1 (PyAutoArray joint inversion, summed case).
 
-## 7. Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
-- kind: prompt
-- ref: draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md
-- note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27, approved by the human in chat 2026-12-30; not started. PyAutoFit claim by parked #1811 (no branch).
-
 ## 8. Likelihood lifecycle epic: optimal setups baked into PyAutoLens, Pulse/Insight day zero, and one repeatable profiling → inference → gradient → sampler sequence per likelihood
 - kind: prompt
 - ref: draft/research/autolens_profiling/likelihood_lifecycle_epic.md
@@ -139,6 +134,10 @@ phase is `local-dev` by construction.
 
 Entries that have left the queue. Kept for the record of what was wanted and
 what replaced it; `batch plan` ignores them.
+
+### Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
+- shipped-as: complete/2026/12/blas-threads-per-worker.md (2026-12-31)
+- note: Library first (PyAutoFit + Nerves marker), then workspace guide + HPC templates. Plan drafted 2026-11-27, approved by the human in chat 2026-12-30; not started. PyAutoFit claim by parked #1811 (no branch). — retired by `lifecycle.py close`
 
 ### An analysis wrapped by with_model loses its fallback likelihood, saved attributes and other hooks
 - shipped-as: complete/2026/12/model-analysis-does-not-forward-every-analysis-hook.md (2026-12-26)

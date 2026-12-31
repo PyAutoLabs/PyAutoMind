@@ -1,3 +1,13 @@
+- completed: 2026-12-31
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/778
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed:** `galaxies_fits.py` takes the tenth highest log likelihood, so a rejected sample can no longer stop it. Five refits in three results guides now include the shear and match the stored log likelihoods. `results/start_here.py` prints the solved intensities, and the multi-plane check uses the cosmology it was made with.
+- **Not done:** `draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md`.
+
+## Original prompt
+
 # The results guide galaxies_fits.py fails at random when row -10…
 
 Type: bug

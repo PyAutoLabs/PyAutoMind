@@ -1,3 +1,17 @@
+- completed: 2026-12-31
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/234
+- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/234
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1921
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1921
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed (phase 1):** each worker process of a search is held to its share of the detected cores, one BLAS thread where the workers fill them. A value the user sets is respected. PyAutoNerves records the variables which `PYAUTO_SETUP=cpu` set, so that they are not taken for the user's.
+- **Known limits:** Nautilus starts all threads in each worker when it trains its neural network, as before. The main process starts its own threads again right after the workers start, so Emcee can fail under a process limit of about 130 where it finished before.
+- **Phase 2, not done:** `draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md`.
+
+## Original prompt
+
 # Guard setup="auto" / number_of_cores="auto" against BLAS/OpenMP thread oversubscription
 
 ## Request (verbatim, 2026-11-27)

@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3119 records across 12 buckets.
+3127 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -160,7 +160,9 @@ markers; everything below GENERATED is rebuilt.
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
 - [basis-convolves-only-unoperated-profiles](2026/12/basis-convolves-only-unoperated-profiles.md)
+- [bijectorlogit-inside-the-box](2026/12/bijectorlogit-inside-the-box.md)
 - [blackjax-nuts-assertions](2026/12/blackjax-nuts-assertions.md)
+- [blas-threads-per-worker](2026/12/blas-threads-per-worker.md)
 - [board-py310](2026/12/board-py310.md)
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
 - [brief-composer-adaptation](2026/12/brief-composer-adaptation.md)
@@ -180,6 +182,7 @@ markers; everything below GENERATED is rebuilt.
 - [certified-solver-profiling](2026/12/certified-solver-profiling.md)
 - [certified-solver-skips-empty-slots](2026/12/certified-solver-skips-empty-slots.md)
 - [certified-tables-artifact-false-positive](2026/12/certified-tables-artifact-false-positive.md)
+- [chaining-helpers-keep-operated-profiles](2026/12/chaining-helpers-keep-operated-profiles.md)
 - [chameleon-clamp-gnfw-potential](2026/12/chameleon-clamp-gnfw-potential.md)
 - [chameleon-precision](2026/12/chameleon-precision.md)
 - [ci-timing-execution-coverage](2026/12/ci-timing-execution-coverage.md) — Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate wi…
@@ -369,6 +372,7 @@ markers; everything below GENERATED is rebuilt.
 - [interferometer-dataset-model](2026/12/interferometer-dataset-model.md) — AnalysisInterferometer applies the grid offset, rotation and linear map of the model's dataset_model, as Analy…
 - [interferometer-dirty-map-noise](2026/12/interferometer-dirty-map-noise.md)
 - [interferometer-log-evidence-large-regularization-coefficient-cholesky](2026/12/interferometer-log-evidence-large-regularization-coefficient-cholesky.md)
+- [interferometer-primary-beam-example](2026/12/interferometer-primary-beam-example.md)
 - [interferometer-primary-beam-persistence-mirror](2026/12/interferometer-primary-beam-persistence-mirror.md)
 - [interferometer-sparse-grad-fd-gap](2026/12/interferometer-sparse-grad-fd-gap.md) — closed as an FD artefact with a posted verdict (PyAutoArray#730); no code change. The 1.3 % gap was round-off …
 - [interferometer-uv-sign-convention](2026/12/interferometer-uv-sign-convention.md)
@@ -473,6 +477,7 @@ markers; everything below GENERATED is rebuilt.
 - [mge-fits-independent-of-units](2026/12/mge-fits-independent-of-units.md)
 - [mge-group-real-satellites](2026/12/mge-group-real-satellites.md)
 - [mge-image-and-weak-shear-jax-speedups](2026/12/mge-image-and-weak-shear-jax-speedups.md)
+- [mind-dashboard-three-bugs](2026/12/mind-dashboard-three-bugs.md)
 - [mind-filed-rows-no-branch-marker](2026/12/mind-filed-rows-no-branch-marker.md)
 - [model-analysis-does-not-forward-every-analysis-hook](2026/12/model-analysis-does-not-forward-every-analysis-hook.md)
 - [model-figure-tuple-relations](2026/12/model-figure-tuple-relations.md)
@@ -549,6 +554,7 @@ markers; everything below GENERATED is rebuilt.
 - [potential-correction-adapt-sources](2026/12/potential-correction-adapt-sources.md)
 - [potential-correction-lens-light](2026/12/potential-correction-lens-light.md)
 - [potential-correction-pseudo-determinant](2026/12/potential-correction-pseudo-determinant.md)
+- [potential-correction-source-behind-lens](2026/12/potential-correction-source-behind-lens.md)
 - [power-law-broken-ell-comps-jax](2026/12/power-law-broken-ell-comps-jax.md)
 - [power-law-broken-high-ellipticity](2026/12/power-law-broken-high-ellipticity.md)
 - [pr-body-cross-task-guard](2026/12/pr-body-cross-task-guard.md)
@@ -615,6 +621,7 @@ markers; everything below GENERATED is rebuilt.
 - [residual-sky-pedestal-noise](2026/12/residual-sky-pedestal-noise.md)
 - [restore-multiple-sources-lensing-of-lens](2026/12/restore-multiple-sources-lensing-of-lens.md)
 - [results-findings-feed](2026/12/results-findings-feed.md)
+- [results-guides-random-crash-and-wrong-refits](2026/12/results-guides-random-crash-and-wrong-refits.md)
 - [results-library-p5c-dr1-census](2026/12/results-library-p5c-dr1-census.md)
 - [results-library-p6d-hosting](2026/12/results-library-p6d-hosting.md)
 - [results-library-stage-status-root](2026/12/results-library-stage-status-root.md)
@@ -624,6 +631,7 @@ markers; everything below GENERATED is rebuilt.
 - [results-site-multilens](2026/12/results-site-multilens.md) — PyAutoFit#1850
 - [results-site-prune](2026/12/results-site-prune.md) — autolens_assistant#211
 - [results-site-stage-fit-gallery](2026/12/results-site-stage-fit-gallery.md)
+- [resume-stopped-nss-multistart-database-fits](2026/12/resume-stopped-nss-multistart-database-fits.md)
 - [retire-unused-mapper-names](2026/12/retire-unused-mapper-names.md)
 - [retire-unused-names](2026/12/retire-unused-names.md)
 - [route-a-star-selection-wfc3-ir](2026/12/route-a-star-selection-wfc3-ir.md)
