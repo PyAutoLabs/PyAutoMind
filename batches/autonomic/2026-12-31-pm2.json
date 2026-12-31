@@ -1,0 +1,57 @@
+{
+ "slot": "2026-12-31-pm2",
+ "started": "2026-12-31T16:21:55Z",
+ "minutes": 240,
+ "last-start": "2026-12-31T19:21:55Z",
+ "review-at": "2026-12-31T20:21:55Z",
+ "words": "Run a 4 hour homestasis shift try to cover a lotttt / Go",
+ "heart": "RED",
+ "heart-ack": "Go",
+ "issue": "",
+ "max-workers": 4,
+ "attention": "on",
+ "attention-why": "",
+ "processes": {
+  "homeostasis": {
+   "share": 100,
+   "minutes": 960,
+   "repos": [
+    "PyAutoHeart",
+    "PyAutoCTI",
+    "PyAutoReduce",
+    "PyAutoFit",
+    "PyAutoArray",
+    "PyAutoGalaxy",
+    "PyAutoLens",
+    "autogalaxy_workspace",
+    "autofit_workspace",
+    "autocti_workspace",
+    "autogalaxy_workspace_test",
+    "autolens_workspace_test",
+    "HowToGalaxy",
+    "HowToLens",
+    "autolens_workspace_developer",
+    "autolens_workspace"
+   ],
+   "paused": false
+  }
+ },
+ "accepted-pulls": [
+  "https://github.com/PyAutoLabs/PyAutoFit/pull/1921",
+  "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/939",
+  "https://github.com/PyAutoLabs/PyAutoLens/pull/1003",
+  "https://github.com/PyAutoLabs/autolens_workspace/pull/778",
+  "https://github.com/PyAutoLabs/autolens_workspace/pull/777",
+  "https://github.com/PyAutoLabs/PyAutoArray/pull/809",
+  "https://github.com/PyAutoLabs/PyAutoArray/pull/811"
+ ],
+ "workers": [],
+ "moves": [],
+ "dropped": [],
+ "interventions": [],
+ "seen": {},
+ "stopped": false,
+ "last-check": "2026-12-31T16:21:55Z",
+ "closed": null,
+ "saved": "2026-12-31T16:21:55Z"
+}
