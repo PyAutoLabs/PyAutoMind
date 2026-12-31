@@ -743,10 +743,24 @@
    "open": false,
    "line": "1 changed file(s) in /home/user/shift/scratch/review-blas/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
+  },
+  "worker-overrun:review-fit-bugs-2": {
+   "first": "2026-12-31T15:46:23Z",
+   "times": 1,
+   "open": true,
+   "line": "review-fit-bugs-2 has run 40 min of 30",
+   "reflex": "worker-overrun"
+  },
+  "state-not-pushed:2026-12-31-pm": {
+   "first": "2026-12-31T15:56:32Z",
+   "times": 1,
+   "open": true,
+   "line": "the shift's state was last pushed 30 min ago: commit and push it",
+   "reflex": "state-not-pushed"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T15:26:21Z",
+ "last-check": "2026-12-31T15:56:36Z",
  "closed": null,
- "saved": "2026-12-31T15:26:21Z"
+ "saved": "2026-12-31T15:56:36Z"
 }
