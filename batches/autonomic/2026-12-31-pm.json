@@ -56,10 +56,13 @@
    "path": "/home/user/shift/wt/PyAutoNerves",
    "minutes": 110,
    "started": "2026-12-31T12:41:08Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T13:22:26Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoNerves/pull/234",
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1921"
+   ],
+   "note": "Phase 1: each worker process capped to its share of cores; merge Nerves first; under independent review",
    "keys": []
   },
   {
@@ -161,6 +164,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-blas",
+   "process": "growth",
+   "task": "Review of PyAutoFit#1921 and PyAutoNerves#234",
+   "repos": [],
+   "path": "",
+   "minutes": 45,
+   "started": "2026-12-31T13:22:26Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -178,19 +195,19 @@
    "first": "2026-12-31T13:07:49Z",
    "times": 1,
    "open": true,
-   "line": "blas-threads has changed nothing in /home/user/shift/wt/PyAutoNerves for 32 min",
+   "line": "blas-threads has changed nothing in /home/user/shift/wt/PyAutoNerves for 34 min",
    "reflex": "worker-silent"
   },
   "worker-silent:lens-behind": {
    "first": "2026-12-31T13:13:35Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "lens-behind has changed nothing in /home/user/shift/wt/PyAutoLens for 26 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:20:06Z",
+ "last-check": "2026-12-31T13:22:09Z",
  "closed": null,
- "saved": "2026-12-31T13:20:09Z"
+ "saved": "2026-12-31T13:22:26Z"
 }
