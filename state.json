@@ -3,8 +3,8 @@
   "organ": "mind",
   "repo": "PyAutoMind",
   "status": "yellow",
-  "headline": "YELLOW \u2014 22 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T18:21:00Z",
+  "headline": "YELLOW \u2014 23 picks \u00b7 12 in flight",
+  "updated": "2026-12-31T18:24:19Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -106,6 +106,12 @@
     },
     {
       "severity": "info",
+      "text": "pick: Heart: the JAX compile cache of CI misses on another CPU\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md",
+      "prompt": "Use the start-dev skill. draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md"
+    },
+    {
+      "severity": "info",
       "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
       "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
@@ -121,12 +127,6 @@
       "text": "pick: Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md",
       "prompt": "Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: euclid_dr1: run the positions gate over DR1 and submit the remodel set",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md",
-      "prompt": "Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md"
     }
   ]
 }
