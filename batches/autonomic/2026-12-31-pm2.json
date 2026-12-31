@@ -252,10 +252,13 @@
    "path": "/home/user/shift/wt/autolens_workspace_developer",
    "minutes": 75,
    "started": "2026-12-31T17:10:41Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:00:29Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autolens_workspace_developer/pull/157",
+    "https://github.com/PyAutoLabs/autocti_workspace/pull/54"
+   ],
+   "note": "16 developer scripts repaired and run, 25 stale references to 0; legacy and dead folders tabled for the human. Seven profiling scripts miss their pinned likelihoods: investigated next",
    "keys": []
   },
   {
@@ -308,6 +311,20 @@
     "slow:gate:autolens_workspace_test:Smoke Tests",
     "slow:gate:autogalaxy_workspace_test:Smoke Tests"
    ]
+  },
+  {
+   "name": "pin-drift",
+   "process": "homeostasis",
+   "task": "Read-only diagnosis: why seven autolens_workspace_developer profiling scripts miss their pinned likelihoods",
+   "repos": [],
+   "path": "/home/user/shift/scratch/pin-drift/autolens_workspace_developer",
+   "minutes": 65,
+   "started": "2026-12-31T18:00:30Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -380,20 +397,20 @@
   "worker-silent:fit-tests": {
    "first": "2026-12-31T17:42:43Z",
    "times": 1,
-   "open": true,
-   "line": "fit-tests has changed nothing in /home/user/shift/wt/PyAutoFit for 24 min",
+   "open": false,
+   "line": "fit-tests has changed nothing in /home/user/shift/wt/PyAutoFit for 32 min",
    "reflex": "worker-silent"
   },
   "worker-silent:review-batch-2": {
    "first": "2026-12-31T17:42:43Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "review-batch-2 has changed nothing in /home/user/shift/scratch/review2/PyAutoGalaxy for 24 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T17:46:55Z",
+ "last-check": "2026-12-31T18:00:23Z",
  "closed": null,
- "saved": "2026-12-31T17:47:15Z"
+ "saved": "2026-12-31T18:00:30Z"
 }
