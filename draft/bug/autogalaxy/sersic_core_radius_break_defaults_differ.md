@@ -1,4 +1,4 @@
-# SersicCore has two default values of radius_break
+# Give every cored light profile one default radius_break, 0.025
 
 Type: bug
 Target: PyAutoGalaxy
@@ -9,16 +9,25 @@ Autonomy: supervised
 Priority: low
 Status: formalised
 Consequence: judge
-Witness: `radius_break` has one default in `lp`, `lp_linear`, `lmp` and the spherical classes, or the docstrings say why it differs.
+Witness: every `SersicCore` and `ExponentialCore` class, in `lp`, `lp_linear`, `lp_snr`, `lmp` and `lmp_linear` and their spherical forms, has a `radius_break` of 0.025 when built with defaults, equal to that of its `af.Model`; a test compares the two for each class.
 Review-minutes: 3
-Unattended: needs-decision
+Unattended: ready
 Lane: any
 Filed: 2026-12-31
 
-The default `radius_break` of `SersicCore` is 0.025 in `lp` and 0.01 in `lp_linear` and `lmp`; `lp.SersicCoreSph` also uses 0.01. Two profiles built with defaults therefore describe different cores.
+**Decided by the human, 2026-12-31:** one default for all. The value was not named. 0.025 is proposed, for the reason below.
 
-The November refactor kept the difference on purpose, so that no result changed.
+Checked on the branch of PyAutoGalaxy#939, for all 13 cored classes:
 
-**A human decides first:** use one value (which changes results of fits that rely on the default), or keep both and document it.
+| | Built by hand | As an `af.Model` |
+|---|---|---|
+| `lp.SersicCore` | 0.025 | 0.025 |
+| the other 12 | 0.01 | 0.025 |
+
+The models take 0.025 from the prior configs. So 0.025 changes no model-fit, and makes a profile built by hand agree with the fitted one. Today a dataset simulated with `lp.SersicCore` and fitted by hand with `lp_linear.SersicCore` uses two different cores.
+
+**What changes:** images and likelihoods of the 12 classes when built by hand without a `radius_break`. autolens_workspace has about 40 such calls, of which few set it, so check the guides which quote values. The November refactor kept the difference on purpose, so that no result changed: say in the PR that this one does.
+
+Do it after PyAutoGalaxy#939 is merged.
 
 Source: cloud shift 2026-12-31-pm, work on PyAutoGalaxy#939.
