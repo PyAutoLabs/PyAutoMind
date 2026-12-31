@@ -266,10 +266,10 @@
    "path": "/home/user/shift/scratch/review2/PyAutoGalaxy",
    "minutes": 55,
    "started": "2026-12-31T17:22:23Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T17:47:15Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "CLEAN: PyAutoGalaxy#940, autocti_workspace#54, PyAutoReduce#167, autofit_workspace#190, CI green. PyAutoHeart#429 at 813a4407: one wording should-fix",
    "keys": []
   },
   {
@@ -287,6 +287,27 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "smoke-time",
+   "process": "homeostasis",
+   "task": "PyAutoHeart#429 wording; then smoke gates of autogalaxy_workspace_test and autolens_workspace_test over budget",
+   "repos": [
+    "PyAutoHeart",
+    "autogalaxy_workspace_test",
+    "autolens_workspace_test"
+   ],
+   "path": "/home/user/shift/wt/autolens_workspace_test",
+   "minutes": 75,
+   "started": "2026-12-31T17:47:15Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "slow:gate:autolens_workspace_test:Smoke Tests",
+    "slow:gate:autogalaxy_workspace_test:Smoke Tests"
+   ]
   }
  ],
  "moves": [],
@@ -360,19 +381,19 @@
    "first": "2026-12-31T17:42:43Z",
    "times": 1,
    "open": true,
-   "line": "fit-tests has changed nothing in /home/user/shift/wt/PyAutoFit for 20 min",
+   "line": "fit-tests has changed nothing in /home/user/shift/wt/PyAutoFit for 24 min",
    "reflex": "worker-silent"
   },
   "worker-silent:review-batch-2": {
    "first": "2026-12-31T17:42:43Z",
    "times": 1,
    "open": true,
-   "line": "review-batch-2 has changed nothing in /home/user/shift/scratch/review2/PyAutoGalaxy for 20 min",
+   "line": "review-batch-2 has changed nothing in /home/user/shift/scratch/review2/PyAutoGalaxy for 24 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T17:42:43Z",
+ "last-check": "2026-12-31T17:46:55Z",
  "closed": null,
- "saved": "2026-12-31T17:42:43Z"
+ "saved": "2026-12-31T17:47:15Z"
 }
