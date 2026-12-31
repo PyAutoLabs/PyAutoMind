@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 3 |
+| [Autopilot](#autopilot) | 4 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 3 in progress_
+_LIVE · 4 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 3 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 3 in progress · 19 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 21 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -115,9 +115,12 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `review-array` — awaiting review — Review of PyAutoArray#812
 - `cti-flaky` — awaiting review — PyAutoCTI: tests which share one FITS folder fail at random under pytes…
 - `prior-sweep-2` — awaiting review — Duplicate prior entries in HowToGalaxy, HowToLens and both workspace_te…
-- `fit-leggauss` — in progress — PyAutoFit#1922: cache the fixed Gauss-Legendre table of truncated_normal
+- `fit-leggauss` — awaiting review — PyAutoFit#1922: cache the fixed Gauss-Legendre table of truncated_normal
 - `review-priors-2` — in progress — Review of HowToGalaxy#113, HowToLens#147, autogalaxy_workspace_test#148…
-- `review-cti` — in progress — Review of PyAutoCTI#140
+- `review-cti` — awaiting review — Review of PyAutoCTI#140
+- `review-fit-2` — in progress — Review of the new commits of PyAutoFit#1922
+- `cti-empty` — in progress — PyAutoCTI#140: tests which check nothing or depend on test order
+- `empty-tests` — in progress — Read-only: triage of about 65 tests without a visible check in Fit, Arr…
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 

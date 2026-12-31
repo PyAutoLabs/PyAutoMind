@@ -414,10 +414,12 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 30,
    "started": "2026-12-31T18:42:56Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T19:01:16Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1922"
+   ],
+   "note": "Quadrature table computed once, bit-identical in 881 cases, one EP test 12-15 s to 0.9 s; thread limit only lowers; the Dynesty resume test is restored, because the PR had dropped its coverage",
    "keys": []
   },
   {
@@ -442,6 +444,50 @@
    "path": "/home/user/shift/scratch/review6/PyAutoCTI",
    "minutes": 30,
    "started": "2026-12-31T18:53:04Z",
+   "ended": "2026-12-31T19:00:37Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "PyAutoCTI#140 CLEAN at 402de18d, CI green. Six aggregator tests pass with no results",
+   "keys": []
+  },
+  {
+   "name": "review-fit-2",
+   "process": "homeostasis",
+   "task": "Review of the new commits of PyAutoFit#1922",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review7/PyAutoFit",
+   "minutes": 35,
+   "started": "2026-12-31T19:01:17Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "cti-empty",
+   "process": "homeostasis",
+   "task": "PyAutoCTI#140: tests which check nothing or depend on test order",
+   "repos": [
+    "PyAutoCTI"
+   ],
+   "path": "/home/user/shift/wt/PyAutoCTI",
+   "minutes": 30,
+   "started": "2026-12-31T19:01:17Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "empty-tests",
+   "process": "homeostasis",
+   "task": "Read-only: triage of about 65 tests without a visible check in Fit, Array, Galaxy, Lens, Nerves",
+   "repos": [],
+   "path": "/home/user/shift/scratch/empty-tests/PyAutoGalaxy",
+   "minutes": 45,
+   "started": "2026-12-31T19:01:17Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -578,10 +624,17 @@
    "open": false,
    "line": "git cannot read /home/user/shift/scratch/review3/PyAutoFit",
    "reflex": "cannot-read"
+  },
+  "two-writers:/home/user/shift/scratch/review6/PyAutoCTI": {
+   "first": "2026-12-31T18:56:37Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/user/shift/scratch/review6/PyAutoCTI and no live worker holds PyAutoCTI",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:54:01Z",
+ "last-check": "2026-12-31T19:01:23Z",
  "closed": null,
- "saved": "2026-12-31T18:54:01Z"
+ "saved": "2026-12-31T19:01:23Z"
 }
