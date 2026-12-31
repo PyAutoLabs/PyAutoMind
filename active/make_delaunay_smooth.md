@@ -712,3 +712,16 @@ the first try stopped at once because my script did not know this arm.
 **Next.** Lens 3 (HST resolution), one run at a time: RTU, two chains, alone on the machine; *signal only* and `distance` + `edge`, two chains each. *As good as RTU* at 0.7 of RTU's mean.
 Predicted: *signal only* passes. The Matern runs on lens 3 are dropped, because Matern + `edge` failed on the other three lenses. CPU times of all arms on lenses 1 and 4 with nothing else running:
 *not much slower* if a gradient takes at most 1.5 times the default's. Predicted: met, close to 1.
+
+**CPU times, nothing else running** (31 December, 1250 points, pipeline settings, no sparse operator; median of 7, seconds, value / gradient):
+
+| | Lens 1 | COSMOS-Web ring |
+|---|---:|---:|
+| RTU | 0.31 / 0.77 | 0.51 / 1.23 |
+| Default | 0.88 / 1.86 | 1.05 / 2.19 |
+| `distance` + `edge` | 0.94 / 2.14 | 1.15 / 3.14 |
+| *Signal only* | 0.96 / 2.40 | 1.21 / 2.91 |
+| *Fixed* | 0.92 / 2.38 | 1.23 / 2.88 |
+
+A gradient of *signal only* takes 1.29 and 1.33 times the default's: *not much slower* (limit 1.5), but not close to 1 as predicted. It takes 3.1 and 2.4 times RTU's.
+Lens 3: RTU runs when it is alone on the machine; 35 of 50 draws kept at 06:54 UTC, not finished.
