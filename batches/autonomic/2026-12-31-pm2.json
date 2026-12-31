@@ -391,10 +391,15 @@
    "path": "/home/user/shift/wt/HowToGalaxy",
    "minutes": 40,
    "started": "2026-12-31T18:33:23Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:47:42Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/HowToGalaxy/pull/113",
+    "https://github.com/PyAutoLabs/HowToLens/pull/147",
+    "https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148",
+    "https://github.com/PyAutoLabs/autolens_workspace_test/pull/413"
+   ],
+   "note": "129 duplicate prior entries became 2, 2, 6 and 2; resolved priors identical. Review to come",
    "keys": []
   },
   {
@@ -407,6 +412,20 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 30,
    "started": "2026-12-31T18:42:56Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-priors-2",
+   "process": "homeostasis",
+   "task": "Review of HowToGalaxy#113, HowToLens#147, autogalaxy_workspace_test#148, autolens_workspace_test#413",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review5/autolens_workspace_test",
+   "minutes": 45,
+   "started": "2026-12-31T18:47:44Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -505,14 +524,14 @@
   "two-writers:/home/user/shift/scratch/review3/PyAutoLens": {
    "first": "2026-12-31T18:16:03Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "6 changed file(s) in /home/user/shift/scratch/review3/PyAutoLens and no live worker holds PyAutoLens",
    "reflex": "two-writers"
   },
   "two-writers:/home/user/shift/scratch/review3/PyAutoFit": {
    "first": "2026-12-31T18:16:11Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "5 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
   },
@@ -534,12 +553,12 @@
    "first": "2026-12-31T18:39:59Z",
    "times": 1,
    "open": true,
-   "line": "review-batch-3 has changed nothing in /home/user/shift/scratch/review3/PyAutoLens for 26 min",
+   "line": "review-batch-3 has changed nothing in /home/user/shift/scratch/review3/PyAutoLens for 37 min",
    "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:42:42Z",
+ "last-check": "2026-12-31T18:47:23Z",
  "closed": null,
- "saved": "2026-12-31T18:42:56Z"
+ "saved": "2026-12-31T18:47:44Z"
 }
