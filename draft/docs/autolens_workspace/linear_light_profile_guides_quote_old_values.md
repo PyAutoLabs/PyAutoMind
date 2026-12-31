@@ -26,7 +26,7 @@ Do this after the PyAutoGalaxy change "Give every cored light profile one defaul
 
 - The multi-galaxy guide says the gap to the truth (~180) "is the price of solving the source's intensity linearly rather than knowing it". That cannot be the reason: the solve picks the intensities which fit best, so with the true shapes it should do about as well as the truth or better. The gap is still 160 with one `radius_break`, so the cause is something else. Find it (compare the fitted tracer with `tracer.json`, for example the extra galaxy, which the fit leaves out), then correct the text.
 - Its sensitivity table (`effective_radius_0 = 0.8`, LL 76.9) must be measured again. `likelihood_function.py` and `source_science.py` beside it repeat the 5.2% and 33% taken from that table.
-- The interferometer simulator uses an intensity of 10. Check that the shape in the fit is that of the simulator.
+- The interferometer guide fits another source than its dataset has: `effective_radius=0.1, sersic_index=1.0`, while `interferometer/simulator.py` uses 1.0 and 2.5 (intensity 10). Give the fit the shape of the simulator, or say that it is wrong on purpose.
 - Check the same guides in `group/`.
 
 Source: cloud session 2026-12-31, while checking which guides the `radius_break` change affects.
