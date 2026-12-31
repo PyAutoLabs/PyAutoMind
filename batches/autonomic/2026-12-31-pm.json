@@ -175,10 +175,10 @@
    "path": "",
    "minutes": 45,
    "started": "2026-12-31T13:22:26Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:34:20Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoNerves#234 clean; PyAutoFit#1921 has one must-fix sent back: capping a forked worker first starts a full set of BLAS threads, which can hit a node's process limit",
    "keys": []
   },
   {
@@ -256,6 +256,22 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "blas-fix",
+   "process": "growth",
+   "task": "PyAutoFit#1921: no burst of threads when workers start, and the review's notes",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 60,
+   "started": "2026-12-31T13:34:20Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -296,10 +312,17 @@
    "open": false,
    "line": "1 changed file(s) in /home/user/shift/scratch/review-workspace/autolens_workspace and no live worker holds autolens_workspace",
    "reflex": "two-writers"
+  },
+  "two-writers:/home/user/shift/scratch/review-blas/PyAutoFit": {
+   "first": "2026-12-31T13:33:36Z",
+   "times": 1,
+   "open": true,
+   "line": "1 changed file(s) in /home/user/shift/scratch/review-blas/PyAutoFit and no live worker holds PyAutoFit",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:28:31Z",
+ "last-check": "2026-12-31T13:33:55Z",
  "closed": null,
- "saved": "2026-12-31T13:28:44Z"
+ "saved": "2026-12-31T13:34:20Z"
 }
