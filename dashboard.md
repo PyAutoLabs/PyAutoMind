@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 301 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 67 |
+| [Pending release](#pending-release) | 68 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -3692,6 +3692,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#989](https://github.com/PyAutoLabs/PyAutoLens/pull/989) — `complete/2026/12/galaxy-model-visibilities-drop-ordinary-light.md`
 - [PyAutoLens#991](https://github.com/PyAutoLabs/PyAutoLens/pull/991) — `complete/2026/12/imaging-fit-without-psf.md`, `complete/2026/12/magnifications-match-image-positions.md`, `complete/2026/12/north-up-twins-unresolved-companions.md`, `complete/2026/12/potential-correction-pseudo-determinant.md`, `complete/2026/12/visualization-warmup-all-analyses.md`
 - [PyAutoLens#996](https://github.com/PyAutoLabs/PyAutoLens/pull/996) — `complete/2026/12/iterative-potential-correction-image-mesh.md`, `complete/2026/12/multi-plane-time-delays.md`, `complete/2026/12/potential-correction-lens-light.md`, `complete/2026/12/two-plane-time-delays-source-mass.md`
+- [PyAutoLens#1002](https://github.com/PyAutoLabs/PyAutoLens/pull/1002) — `complete/2026/12/jax-point-solver-keeps-more-triangles.md`
 - [PyAutoLens#985](https://github.com/PyAutoLabs/PyAutoLens/pull/985) — `complete/2026/12/joint-fit-linear-light-and-mass-profiles.md`
 - [PyAutoLens#993](https://github.com/PyAutoLabs/PyAutoLens/pull/993) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoLens#986](https://github.com/PyAutoLabs/PyAutoLens/pull/986) — `complete/2026/12/one-cosmology-module.md`

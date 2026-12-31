@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3111 records across 12 buckets.
+3112 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -373,6 +373,7 @@ markers; everything below GENERATED is rebuilt.
 - [jax-delaunay-walk-misses-points-on-the-hull-edge](2026/12/jax-delaunay-walk-misses-points-on-the-hull-edge.md)
 - [jax-enable-x64-fp32-leg](2026/12/jax-enable-x64-fp32-leg.md) — the environment override itself was fixed earlier by PyAutoNerves#223. PyAutoFit#1900 adds the test that was s…
 - [jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients](2026/12/jax-log-det-curvature-reg-inaccurate-at-tiny-coefficients.md)
+- [jax-point-solver-keeps-more-triangles](2026/12/jax-point-solver-keeps-more-triangles.md)
 - [jax-profiling-pixelization-pins](2026/12/jax-profiling-pixelization-pins.md) — jax_profiling pixelization scripts hit an OrientationException and then a stale adaptive-mesh pin after PyAuto…
 - [jax-rejects-invalid-ell-comps](2026/12/jax-rejects-invalid-ell-comps.md)
 - [jax-sparse-imaging-several-mappers](2026/12/jax-sparse-imaging-several-mappers.md)

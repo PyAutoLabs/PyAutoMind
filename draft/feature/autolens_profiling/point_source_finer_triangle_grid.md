@@ -77,7 +77,7 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 
 What 0.5 does not repair:
 
-- **JAX drops images without a warning.** In 3 of the 10 failures NumPy finds every image, but JAX keeps 20 triangles per step (`MAX_CONTAINING_SIZE` in PyAutoArray, `structures/triangles/array.py`) and cuts off the rest, here a whole image. With 60, all three are right and the 4000 new models have 7 errors instead of 9. That took 5.0 ms per model, against 2.8 ms.
+- **JAX drops images without a warning.** In 3 of the 10 failures NumPy finds every image, but JAX keeps 20 triangles per step (`MAX_CONTAINING_SIZE` in PyAutoArray, `structures/triangles/array.py`) and cuts off the rest, here a whole image. With 60, all three are right and the 4000 new models have 7 errors instead of 9. That took 5.0 ms per model, against 2.8 ms. **Fixed 2026-12-31 by PyAutoLens#1002** (`complete/2026/12/jax-point-solver-keeps-more-triangles.md`): the first four steps keep more, for 12 to 15 % more time. The times of the triangle solver in this file are from before that fix.
 - **One galaxy:** the 3 failures each lose one very bright image (magnification 140 to 310) beside a critical curve. A starting grid of 0.05 finds them.
 - The other 7 lose an image of magnification 0.50 to 0.82 near the second galaxy.
 
