@@ -700,3 +700,15 @@ the first try stopped at once because my script did not know this arm.
    *fixed* (within 1), a search which starts with RTU and ends with Delaunay succeeds as often as RTU. Predicted: reaches it on all three, in fewer than 80 calls.
 2. *Signal only*, source error on lens 1: *not worse* if at most 0.0749 (10% above the default's 0.0681). Predicted: near 0.066.
 3. *Signal only*, lens 2, two chains: as good as RTU at 0.510. Predicted: 0.45 to 0.6, not sure.
+
+**Results to 05:11 UTC, 31 December.**
+- Hand-over from RTU's best model to *fixed*: lens 1 1944.9 in 56 calls, lens 2 902.8 in 68, COSMOS-Web ring 5454.5 in 49 (its best is 5454.9). Reaches the best score of *fixed* on
+  all three in fewer than 80 calls: passes, as predicted.
+- *Fixed*, random starts, lens 2: 5 of 12. RTU at the same settings: 11 of 12. Fails (8 needed), as predicted.
+- *Signal only*, source error on lens 1: 0.0669: *not worse* (limit 0.0749), as predicted.
+- *Signal only*, lens 2: 0.491 and 0.549, mean 0.520 = 71% of RTU: only just passes 0.510. So it passes on all three lenses: 75%, 71% and 87%.
+- The default + `signal: image`, lens 1: 0.101 and 0.206 so far, with 10 and 30 of 50 draws kept. Not finished, but far below the 0.441 it needs. If it stays so, `distance` + `edge` is needed as well.
+
+**Next.** Lens 3 (HST resolution), one run at a time: RTU, two chains, alone on the machine; *signal only* and `distance` + `edge`, two chains each. *As good as RTU* at 0.7 of RTU's mean.
+Predicted: *signal only* passes. The Matern runs on lens 3 are dropped, because Matern + `edge` failed on the other three lenses. CPU times of all arms on lenses 1 and 4 with nothing else running:
+*not much slower* if a gradient takes at most 1.5 times the default's. Predicted: met, close to 1.
