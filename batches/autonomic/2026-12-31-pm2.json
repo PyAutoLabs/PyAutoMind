@@ -474,10 +474,12 @@
    "path": "/home/user/shift/wt/PyAutoCTI",
    "minutes": 30,
    "started": "2026-12-31T19:01:17Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T19:08:49Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoCTI/pull/140"
+   ],
+   "note": "Six aggregator tests count their results, one no longer depends on order, three check something. Library faults found: noise_seed ignored, flat-field noise formula, arctic add_cti at express = rows - 1",
    "keys": []
   },
   {
@@ -488,6 +490,20 @@
    "path": "/home/user/shift/scratch/empty-tests/PyAutoGalaxy",
    "minutes": 45,
    "started": "2026-12-31T19:01:17Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-cti-2",
+   "process": "homeostasis",
+   "task": "Review of the new commits of PyAutoCTI#140",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review8/PyAutoCTI",
+   "minutes": 30,
+   "started": "2026-12-31T19:08:49Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -641,7 +657,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T19:06:03Z",
+ "last-check": "2026-12-31T19:09:08Z",
  "closed": null,
- "saved": "2026-12-31T19:06:28Z"
+ "saved": "2026-12-31T19:09:08Z"
 }
