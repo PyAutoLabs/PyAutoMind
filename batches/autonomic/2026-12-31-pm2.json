@@ -74,10 +74,12 @@
    "path": "/home/user/shift/wt/PyAutoGalaxy",
    "minutes": 80,
    "started": "2026-12-31T16:24:37Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T17:22:20Z",
+   "outcome": "partial",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/940"
+   ],
+   "note": "The two red tests are an empty JAX cache on another CI machine type, not a slower library; four test modules compile once (55 to 29 s with a full cache). Other slow tests left",
    "keys": [
     "slow:unit:PyAutoGalaxy:test_autogalaxy/operate/test_deflections.py"
    ]
@@ -253,6 +255,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-batch-2",
+   "process": "homeostasis",
+   "task": "Review of PyAutoGalaxy#940, autocti_workspace#54, PyAutoReduce#167, autofit_workspace#190 and the last commits of PyAutoHeart#429",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review2/PyAutoGalaxy",
+   "minutes": 55,
+   "started": "2026-12-31T17:22:23Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -307,10 +323,17 @@
    "open": false,
    "line": "1 commit(s) in /home/user/shift/wt/autolens_workspace_test on no remote branch, the oldest 10 min old: push them",
    "reflex": "work-not-pushed"
+  },
+  "worker-silent:lens-tests": {
+   "first": "2026-12-31T17:16:40Z",
+   "times": 1,
+   "open": true,
+   "line": "lens-tests has changed nothing in /home/user/shift/wt/PyAutoLens for 25 min",
+   "reflex": "worker-silent"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T17:10:29Z",
+ "last-check": "2026-12-31T17:21:57Z",
  "closed": null,
- "saved": "2026-12-31T17:10:41Z"
+ "saved": "2026-12-31T17:22:23Z"
 }
