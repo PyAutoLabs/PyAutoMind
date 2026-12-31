@@ -299,10 +299,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T13:38:39Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:40:49Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "2 findings kept, 6 narrowed, 0 rejected",
    "keys": []
   },
   {
@@ -313,6 +313,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:39:36Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-brain-2",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#985, the six follow-up commits",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-31T13:40:50Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -368,7 +382,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:39:29Z",
+ "last-check": "2026-12-31T13:40:30Z",
  "closed": null,
- "saved": "2026-12-31T13:39:36Z"
+ "saved": "2026-12-31T13:40:50Z"
 }
