@@ -541,10 +541,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T14:01:04Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:03:20Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "10 claims, 7 findings; waits for a second reader",
    "keys": []
   },
   {
@@ -555,6 +555,20 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T14:03:13Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-second-3",
+   "process": "reflection",
+   "task": "Second reading of the cluster-lensing review",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-31T14:03:20Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -610,7 +624,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:02:50Z",
+ "last-check": "2026-12-31T14:03:20Z",
  "closed": null,
- "saved": "2026-12-31T14:03:13Z"
+ "saved": "2026-12-31T14:03:20Z"
 }
