@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 12 |
+| [Autopilot](#autopilot) | 4 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_12 queued · 0 questions_
+_LIVE · 4 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -93,15 +93,21 @@ _12 queued · 0 questions_
 
 _(no open questions)_
 
-**Shift**
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 1 awaiting review)
 
-_(last shift 2026-12-23-am — closed, nothing to review · [shift issue #658](https://github.com/PyAutoLabs/PyAutoMind/issues/658))_
+Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
+
+- `lens-tests` — in progress — PyAutoLens: slow unit tests; retired data_no_ellipse key
+- `galaxy-tests` — in progress — PyAutoGalaxy: two timing regressions, then slow unit tests
+- `heart-checks` — awaiting review — PyAutoHeart: a refused GitHub read counts as 0 open PRs; Workspace Smok…
+- `config-sweep` — in progress — draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md…
+- `review-heart` — in progress — Review of PyAutoHeart#429
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 14
+**Highest priority** (filed as `high`) — showing 12 of 13
 
 <details><summary>📋 <a href="draft/bug/autolens_workspace/the_results_guide_galaxies_fits_py_fails.md">The results guide galaxies_fits.py fails at random when row -10…</a> — autolens_workspace · small · supervised · high</summary>
 
@@ -1701,31 +1707,7 @@ Use the start-dev skill. draft/feature/euclid/euclid_dr1_v2_north_up_conversion.
 
 ## In flight
 
-_6 wait for you (✋)_
-
-<details><summary>📋 <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/759">issue #759</a> — issued 2026-12-21 — ✋ awaiting-input</summary>
-
-```
-Use the start-dev skill. active/adaptive_mesh_degenerate_pixel_pair.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of <code>--use_cpu</code> when the project…</a> — <a href="https://github.com/PyAutoLabs/euclid_detailed/issues/1">issue #1</a> — issued 2026-12-06 — ✋ awaiting-input</summary>
-
-```
-Use the start-dev skill. active/adopt_setup_flag_when_revived.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — ✋ awaiting-input</summary>
-
-```
-Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
-```
-
-</details>
+_3 wait for you (✋)_
 
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — ✋ research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
@@ -1751,10 +1733,26 @@ Use the start-dev skill. active/make_delaunay_smooth.md
 
 </details>
 
+<details><summary>📋 <a href="active/adaptive_mesh_degenerate_pixel_pair.md">Adaptive Delaunay mesh places two mesh pixels 0.001" apart — a degenerate…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/759">issue #759</a> — issued 2026-12-21 — answered 2026-12-21 (Q69), ready to resume</summary>
+
+```
+Use the start-dev skill. active/adaptive_mesh_degenerate_pixel_pair.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md">Rectangular fit arms, prepared not submitted</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/725">issue #725</a> — issued 2026-12-08 — workspace-dev (resumed after Q52: 6 arms; edits are local commits on main of Science/development/adapt_snr_cap, no remote)</summary>
 
 ```
 Use the start-dev skill. active/adaptive_rectangular_meshes_repeat_the_adapt_ima_s2_rectangular_fit_arms_prepared_not.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/adopt_setup_flag_when_revived.md">euclid_detailed: adopt <code>--setup</code> (automatic compute setup) instead of <code>--use_cpu</code> when the project…</a> — <a href="https://github.com/PyAutoLabs/euclid_detailed/issues/1">issue #1</a> — issued 2026-12-06 — answered 2026-12-06 (Q48), ready to resume</summary>
+
+```
+Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 ```
 
 </details>
@@ -1787,6 +1785,14 @@ Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed
 
 ```
 Use the start-dev skill. active/make_the_source_adapt_image_hilbert_image.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/numba_wtilde_validation_legs_stall_nautilus.md">Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer…</a> — <a href="https://github.com/PyAutoLabs/autolens_inference/issues/73">issue #73</a> — issued 2026-11-20 — answered 2026-11-20 (Q20), ready to resume</summary>
+
+```
+Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md
 ```
 
 </details>
@@ -2143,7 +2149,7 @@ Use the start-dev skill. draft/feature/autofit/skip_the_likelihood_for_assertion
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md">Remote-MCP deployment tiers (2 + 3) for the results-inspector server</a> — autofit_assistant · large · human-required · normal</summary>
+<details><summary>📋 <a href="draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md">Remote-MCP deployment tiers (2 + 3) for the results-inspector server</a> — autofit_assistant · large · human-required · normal — ⏸ waits for: (1) demonstrated demand for remote access; (2) MANDATORY security-review skill pass before any PR — never auto-ship…</summary>
 
 ```
 Use the start-dev skill. draft/feature/autofit_assistant/remote_mcp_deployment_tiers.md
@@ -2641,7 +2647,7 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/health_fixes/samples_parameter_paths.md">Fix release result/sample parameter-path regressions</a> — health_fixes · too-large · supervised · high</summary>
+<details><summary>📋 <a href="draft/bug/health_fixes/samples_parameter_paths.md">Fix release result/sample parameter-path regressions</a> — health_fixes · too-large · supervised · high — ⏸ waits for: clean-output CI re-validation (does NOT reproduce on current main)</summary>
 
 ```
 Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
@@ -2761,7 +2767,7 @@ Use the start-dev skill. draft/bug/health_fixes/release_timeout_policy.md
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/priors/12_single_source_density_refactor.md"><code>@PyAutoFit</code> Refactor: each density should live in one place, not three</a> — priors · too-large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/bug/priors/12_single_source_density_refactor.md"><code>@PyAutoFit</code> Refactor: each density should live in one place, not three</a> — priors · too-large · supervised · normal — ⏸ parked since 2026-08-18</summary>
 
 ```
 Use the start-dev skill. draft/bug/priors/12_single_source_density_refactor.md
@@ -2769,7 +2775,7 @@ Use the start-dev skill. draft/bug/priors/12_single_source_density_refactor.md
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/priors/13_collapse_prior_and_message.md"><code>@PyAutoFit</code> Refactor: collapse the <code>Prior</code> / <code>Message</code> two-layer hierarchy</a> — priors · too-large · supervised · normal</summary>
+<details><summary>📋 <a href="draft/bug/priors/13_collapse_prior_and_message.md"><code>@PyAutoFit</code> Refactor: collapse the <code>Prior</code> / <code>Message</code> two-layer hierarchy</a> — priors · too-large · supervised · normal — ⏸ parked since 2026-08-18</summary>
 
 ```
 Use the start-dev skill. draft/bug/priors/13_collapse_prior_and_message.md
