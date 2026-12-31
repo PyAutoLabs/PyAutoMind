@@ -20,7 +20,7 @@ Seen by the reviewer of PyAutoLens#1001 in the one-shot interferometer fit with 
 
 Related, same function: in the imaging fits a galaxy without profiles at 1.2, listed first, does the same to a lens at 0.5 (-342.60 against -344.21).
 
-**For the human to rule on:** place the source behind the lens automatically (one lens plane needs no real source redshift; recommended), make the source redshift an input, or refuse such a lens.
+**Ruled by the human (chat, 2026-12-31): "Always behind".** Place the source behind the lens automatically; one lens plane needs no real source redshift. Do not add a redshift input and do not refuse such a lens.
 
 Two smaller gaps in the imaging refusal added by #1001: a mass profile of zero strength at another redshift is refused although the fit is valid, and a lens galaxy with a pixelization behind the mass passes the one-shot fit silently (true planes -281.54, one plane -283.31).
 
