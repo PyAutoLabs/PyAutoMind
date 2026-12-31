@@ -613,7 +613,7 @@
   "two-writers:/home/user/shift/scratch/pin-drift/autolens_workspace_developer": {
    "first": "2026-12-31T18:01:24Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "12 changed file(s) in /home/user/shift/scratch/pin-drift/autolens_workspace_developer and no live worker holds autolens_workspace_developer",
    "reflex": "two-writers"
   },
@@ -675,7 +675,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T19:13:44Z",
- "closed": null,
- "saved": "2026-12-31T19:13:44Z"
+ "last-check": "2026-12-31T19:25:17Z",
+ "closed": "2026-12-31T19:25:17Z",
+ "saved": "2026-12-31T19:25:17Z"
 }

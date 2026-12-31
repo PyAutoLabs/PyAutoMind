@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 0 |
+| [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 0 in progress_
+_11 queued · 0 questions_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,37 +92,9 @@ _LIVE · 0 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 0 in progress · 27 awaiting review)
+**Shift**
 
-Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
-
-- `lens-tests` — awaiting review — PyAutoLens: slow unit tests; retired data_no_ellipse key
-- `galaxy-tests` — awaiting review — PyAutoGalaxy: two timing regressions, then slow unit tests
-- `heart-checks` — awaiting review — PyAutoHeart: a refused GitHub read counts as 0 open PRs; Workspace Smok…
-- `config-sweep` — awaiting review — draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md…
-- `review-heart` — awaiting review — Review of PyAutoHeart#429
-- `heart-checks-2` — awaiting review — PyAutoHeart#429: review findings; the same fault in repo_state, worktre…
-- `small-repos` — awaiting review — PyAutoReduce warnings, autofit_workspace config key, PyAutoCTI slow tes…
-- `review-config-heart` — awaiting review — Review of the six config PRs and of PyAutoHeart#429, the follow-up comm…
-- `fit-tests` — awaiting review — PyAutoFit: slow unit tests
-- `heart-checks-3` — awaiting review — PyAutoHeart#429: findings of the second review
-- `api-rot` — awaiting review — autocti_workspace#54: fpa_quad_grid; then draft/maintenance/autolens_wo…
-- `review-batch-2` — awaiting review — Review of PyAutoGalaxy#940, autocti_workspace#54, PyAutoReduce#167, aut…
-- `array-tests` — awaiting review — PyAutoArray: import time, slow unit tests, log noise, fit_util 0/0 warn…
-- `smoke-time` — awaiting review — PyAutoHeart#429 wording; then smoke gates of autogalaxy_workspace_test…
-- `pin-drift` — awaiting review — Read-only diagnosis: why seven autolens_workspace_developer profiling s…
-- `review-batch-3` — awaiting review — Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer…
-- `review-array` — awaiting review — Review of PyAutoArray#812
-- `cti-flaky` — awaiting review — PyAutoCTI: tests which share one FITS folder fail at random under pytes…
-- `prior-sweep-2` — awaiting review — Duplicate prior entries in HowToGalaxy, HowToLens and both workspace_te…
-- `fit-leggauss` — awaiting review — PyAutoFit#1922: cache the fixed Gauss-Legendre table of truncated_normal
-- `review-priors-2` — awaiting review — Review of HowToGalaxy#113, HowToLens#147, autogalaxy_workspace_test#148…
-- `review-cti` — awaiting review — Review of PyAutoCTI#140
-- `review-fit-2` — awaiting review — Review of the new commits of PyAutoFit#1922
-- `cti-empty` — awaiting review — PyAutoCTI#140: tests which check nothing or depend on test order
-- `empty-tests` — awaiting review — Read-only: triage of about 65 tests without a visible check in Fit, Arr…
-- `review-cti-2` — awaiting review — Review of the new commits of PyAutoCTI#140
-- `cti-wording` — awaiting review — PyAutoCTI#140: name the ROE condition in the body and two comments
+_(last shift 2026-12-31-pm2 — ended)_
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
