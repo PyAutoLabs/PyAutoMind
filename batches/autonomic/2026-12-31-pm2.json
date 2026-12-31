@@ -504,6 +504,22 @@
    "path": "/home/user/shift/scratch/review8/PyAutoCTI",
    "minutes": 30,
    "started": "2026-12-31T19:08:49Z",
+   "ended": "2026-12-31T19:12:24Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "PyAutoCTI#140 at 73e2561a: no must-fix, one wording should-fix, CI green. arctic add_cti fault reproduced: express = rows - 1 with empty_traps_for_first_transfers=True",
+   "keys": []
+  },
+  {
+   "name": "cti-wording",
+   "process": "homeostasis",
+   "task": "PyAutoCTI#140: name the ROE condition in the body and two comments",
+   "repos": [
+    "PyAutoCTI"
+   ],
+   "path": "/home/user/shift/wt/PyAutoCTI",
+   "minutes": 15,
+   "started": "2026-12-31T19:12:24Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -657,7 +673,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T19:11:11Z",
+ "last-check": "2026-12-31T19:12:12Z",
  "closed": null,
- "saved": "2026-12-31T19:11:11Z"
+ "saved": "2026-12-31T19:12:24Z"
 }
