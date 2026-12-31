@@ -393,10 +393,12 @@
    "path": "/home/user/shift/wt/autolens_workspace",
    "minutes": 45,
    "started": "2026-12-31T13:51:35Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T13:56:28Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autolens_workspace/pull/778"
+   ],
+   "note": "CASA sentences confirmed and corrected; two more guides now show what their text says; head 5f7bd6c7",
    "keys": []
   },
   {
@@ -439,10 +441,10 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:52:59Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:56:15Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "4 papers read; f3 and f7 partly answered, f6 not found; waits for a second reader",
    "keys": []
   },
   {
@@ -453,6 +455,34 @@
    "path": "",
    "minutes": 20,
    "started": "2026-12-31T13:54:10Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-second",
+   "process": "reflection",
+   "task": "Second reading of the lens-statistics lookup",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-31T13:56:15Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-workspace-3",
+   "process": "homeostasis",
+   "task": "Review of autolens_workspace#778, the last three commits",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-31T13:56:28Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -508,7 +538,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:53:44Z",
+ "last-check": "2026-12-31T13:56:15Z",
  "closed": null,
- "saved": "2026-12-31T13:54:10Z"
+ "saved": "2026-12-31T13:56:28Z"
 }
