@@ -27,3 +27,7 @@ Found by the Homeostasis shift 2026-12-31-pm2.
 1. Log the CPU fingerprint in each leg, and put it in the restore and save keys of the JAX cache (check the numba cache for the same fault). Watch the 10 GB cache limit: more keys mean more entries.
 2. `entries_before` and `entries_after` are already recorded (about lines 469-470). Use them to mark a leg as cold, and keep cold legs out of the slow-test and regression medians.
 3. Read the slow-test list again afterwards; many of its roughly 60 entries may go.
+
+**Two more false alarms of the same board.**
+- `import autoarray` was listed at 1.58 s against 0.56 s. The `lib-tests.yml` import step takes one wall-clock sample; 9 recent main runs range from 0.40 to 1.58 s, and the slow commit loads the same 532 modules as the one before. Take the best of several samples, or CPU time.
+- `heart/pytest_cli_noise.py` counts a warning which a test asserts with `caplog` as noise.

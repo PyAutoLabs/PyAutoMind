@@ -480,13 +480,20 @@
   "worker-silent:array-tests": {
    "first": "2026-12-31T18:24:07Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "array-tests has changed nothing in /home/user/shift/wt/PyAutoArray for 23 min",
    "reflex": "worker-silent"
+  },
+  "two-writers:/home/user/shift/scratch/review4/PyAutoArray": {
+   "first": "2026-12-31T18:29:24Z",
+   "times": 1,
+   "open": true,
+   "line": "2 changed file(s) in /home/user/shift/scratch/review4/PyAutoArray and no live worker holds PyAutoArray",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:27:20Z",
+ "last-check": "2026-12-31T18:29:24Z",
  "closed": null,
- "saved": "2026-12-31T18:27:40Z"
+ "saved": "2026-12-31T18:29:24Z"
 }
