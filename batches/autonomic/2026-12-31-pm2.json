@@ -430,10 +430,10 @@
    "path": "/home/user/shift/scratch/review5/autolens_workspace_test",
    "minutes": 45,
    "started": "2026-12-31T18:47:44Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T19:04:02Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "CLEAN with green CI: HowToGalaxy#113, HowToLens#147, autogalaxy_workspace_test#148, autolens_workspace_test#413; PyAutoHeart#429 at fae39c49 CLEAN",
    "keys": []
   },
   {
@@ -631,10 +631,17 @@
    "open": false,
    "line": "1 changed file(s) in /home/user/shift/scratch/review6/PyAutoCTI and no live worker holds PyAutoCTI",
    "reflex": "two-writers"
+  },
+  "two-writers:/home/user/shift/scratch/review7/PyAutoFit": {
+   "first": "2026-12-31T19:03:25Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/user/shift/scratch/review7/PyAutoFit and no live worker holds PyAutoFit",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T19:01:23Z",
+ "last-check": "2026-12-31T19:04:01Z",
  "closed": null,
- "saved": "2026-12-31T19:01:23Z"
+ "saved": "2026-12-31T19:04:02Z"
 }
