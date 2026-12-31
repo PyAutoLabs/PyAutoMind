@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "yellow",
   "headline": "YELLOW \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T18:33:52Z",
+  "updated": "2026-12-31T18:34:38Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -94,6 +94,12 @@
     },
     {
       "severity": "info",
+      "text": "pick: Config loaded by two threads at once: KeyError, or the default\u2026",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md",
+      "prompt": "Use the start-dev skill. draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md"
+    },
+    {
+      "severity": "info",
       "text": "pick: `batch brief --check` judges merge-cap and calibration against the wrong Mind\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md",
       "prompt": "Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"
@@ -121,12 +127,6 @@
       "text": "pick: Physical model check when speeding up smoke tests",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
       "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
-    },
-    {
-      "severity": "info",
-      "text": "pick: Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md",
-      "prompt": "Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md"
     }
   ]
 }
