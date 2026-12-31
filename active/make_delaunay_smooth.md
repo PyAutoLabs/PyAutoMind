@@ -733,3 +733,10 @@ Lens 3: RTU runs when it is alone on the machine; 35 of 50 draws kept at 06:54 U
 **Results to 10:41 UTC, 31 December.** Lens 3, *signal only*: 0.758 and 0.645, mean 0.702 = 78% of RTU's first chain, 0.896: passes 0.627, as predicted. Its lens parameters are within 0.4 of
 the combined sd of RTU's. `distance` + `edge` is at 45 of 50 draws in its second chain. Left: that chain, RTU's second chain, and the source error on lens 3 of `distance` + `edge`, *signal only* and RTU
 (*not worse*: *signal only* at most 10% above `distance` + `edge`; predicted: met).
+
+**Asked by the human, 31 December**: "we often use source lp 1 with mge source and mge lens light for inituialziationn would doing that to delaunay" work? The hand-over from RTU
+did. Test, rules written before it: an MGE source (plus MGE lens light on the COSMOS-Web ring, `real1.py`) with the same mass model, from 12 random starts; then Delaunay by L-BFGS from the mass of
+the best MGE fit, the regularization at the middle of its priors, and the MGE's lensed source as adapt image, as a pipeline has it. For *signal only* and for the default, on lenses 1, 2 and the
+COSMOS-Web ring. *Works* if it ends within 1 of what a climb from the best known model reaches with the same adapt image. Predicted: works for *signal only* on all three, in at most 100 calls; for the
+default on two of three, because of its jumps. MGE from random starts: at least 8 of 12 reach its best score on lenses 1 and 2.
+Also: source error on lens 3: *signal only* 0.0384, `distance` + `edge` 0.0372: *not worse* (3% above), as predicted.
