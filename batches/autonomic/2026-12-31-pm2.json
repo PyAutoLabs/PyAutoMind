@@ -307,10 +307,14 @@
    "path": "/home/user/shift/wt/autolens_workspace_test",
    "minutes": 75,
    "started": "2026-12-31T17:47:15Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:33:20Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoHeart/pull/429",
+    "https://github.com/PyAutoLabs/autolens_workspace_test/pull/413",
+    "https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148"
+   ],
+   "note": "Both gates are within budget on main or lost their time queuing for runners; two jax_assertions scripts compile less; first-party warnings are no script faults",
    "keys": [
     "slow:gate:autolens_workspace_test:Smoke Tests",
     "slow:gate:autogalaxy_workspace_test:Smoke Tests"
@@ -368,6 +372,25 @@
    "path": "/home/user/shift/wt/PyAutoCTI",
    "minutes": 35,
    "started": "2026-12-31T18:27:40Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "prior-sweep-2",
+   "process": "homeostasis",
+   "task": "Duplicate prior entries in HowToGalaxy, HowToLens and both workspace_test repositories",
+   "repos": [
+    "HowToGalaxy",
+    "HowToLens",
+    "autogalaxy_workspace_test",
+    "autolens_workspace_test"
+   ],
+   "path": "/home/user/shift/wt/HowToGalaxy",
+   "minutes": 40,
+   "started": "2026-12-31T18:33:23Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -467,14 +490,14 @@
    "first": "2026-12-31T18:16:03Z",
    "times": 1,
    "open": true,
-   "line": "7 changed file(s) in /home/user/shift/scratch/review3/PyAutoLens and no live worker holds PyAutoLens",
+   "line": "6 changed file(s) in /home/user/shift/scratch/review3/PyAutoLens and no live worker holds PyAutoLens",
    "reflex": "two-writers"
   },
   "two-writers:/home/user/shift/scratch/review3/PyAutoFit": {
    "first": "2026-12-31T18:16:11Z",
    "times": 1,
    "open": true,
-   "line": "5 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
+   "line": "6 changed file(s) in /home/user/shift/scratch/review3/PyAutoFit and no live worker holds PyAutoFit",
    "reflex": "two-writers"
   },
   "worker-silent:array-tests": {
@@ -493,7 +516,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:29:24Z",
+ "last-check": "2026-12-31T18:33:12Z",
  "closed": null,
- "saved": "2026-12-31T18:29:24Z"
+ "saved": "2026-12-31T18:33:23Z"
 }
