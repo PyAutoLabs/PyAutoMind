@@ -458,10 +458,10 @@
    "path": "/home/user/shift/scratch/review7/PyAutoFit",
    "minutes": 35,
    "started": "2026-12-31T19:01:17Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T19:06:28Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1922 CLEAN at 4d8f1503",
    "keys": []
   },
   {
@@ -641,7 +641,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T19:04:01Z",
+ "last-check": "2026-12-31T19:06:03Z",
  "closed": null,
- "saved": "2026-12-31T19:04:02Z"
+ "saved": "2026-12-31T19:06:28Z"
 }
