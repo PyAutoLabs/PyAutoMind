@@ -75,6 +75,13 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 - **Models that fit.** Eight two-galaxy lenses for which the triangle solver had lost an image, with new data (images brighter than 0.5, 0.05 arcsec scatter) and models within 15 of the best log likelihood. Wrong by more than 0.1: 1157 of 2205 models at 0.1, and 63 at 0.5, of which 61 belong to one lens. No error is above 0.9, because one extra faint image changes this likelihood by at most 0.9 there.
 - **Time** per model, 100 in a batch, two galaxies: 2.8 ms at both thresholds; certified 7.2 ms at both.
 
+**Applied 2026-12-31 (the human, in chat: "yes apply those settings to the profiling script and workspace examples").** Precision 1e-5 and threshold 0.5, on branch `claude/serene-maxwell-hdbth0` of autolens_profiling and autolens_workspace, no PR yet: the image-plane cell (runtime, solved runtime, breakdown) and the 13 examples which fit a point source. Simulators keep 0.001 and 0.1.
+
+- The pinned log likelihoods move from 7.1966 to 7.2227 (plain) and from 7.7432 to 7.7334 (solved). The certified solver gives 7.2228 and 7.7335.
+- Time of the solved likelihood, one cloud CPU core, after PyAutoLens#1002: 1.65 to 2.30 ms for one model, 2.4 to 2.9 ms per model for 3 in a batch.
+- The faintest observed image has a magnification of 2.8 in the simulated examples and about 1.2 in RXJ1131 (isothermal ellipse with shear, fitted to the positions).
+- Still to do: the A100 and RAL CPU.
+
 What 0.5 does not repair:
 
 - **JAX drops images without a warning.** In 3 of the 10 failures NumPy finds every image, but JAX keeps 20 triangles per step (`MAX_CONTAINING_SIZE` in PyAutoArray, `structures/triangles/array.py`) and cuts off the rest, here a whole image. With 60, all three are right and the 4000 new models have 7 errors instead of 9. That took 5.0 ms per model, against 2.8 ms. **Fixed 2026-12-31 by PyAutoLens#1002** (`complete/2026/12/jax-point-solver-keeps-more-triangles.md`): the first four steps keep more, for 12 to 15 % more time. The times of the triangle solver in this file are from before that fix.
