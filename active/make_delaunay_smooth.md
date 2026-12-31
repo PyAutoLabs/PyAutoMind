@@ -754,3 +754,9 @@ and Delaunay corrected it. It has to start at the MGE's best model: from random 
 (0.25 relative on `einstein_radius`, 0.2 on `ell_comps`). Not tested: an MGE start for sampling, several lens galaxies.
 The scores are not comparable with earlier ones, which had a better adapt image.
 RTU on lens 3 was stopped for this at 15 of 50 draws of its second chain, and goes on from there.
+
+**Lens 3 finished (31 December, 13:23 UTC).** RTU 0.896 and 1.098, mean 0.997. So *signal only*, 0.702, is at 70.4% of RTU, not the 78% above, which rested on RTU's first chain alone: only just passes 0.698.
+`distance` + `edge` 0.568 and 0.631, mean 0.600 = 60%. Source error: RTU 0.0402, *signal only* 0.0384, `distance` + `edge` 0.0372. Lens parameters within 0.3 of the combined sd of RTU's.
+
+**Phase 4 as far as it goes here.** *Signal only* against RTU: 75%, 71%, 70%, 87% on lenses 1, 2, 3 and the COSMOS-Web ring: passes on all four, on lenses 2 and 3 with no margin. The queue is empty.
+Left: A100 times and Nautilus evidence (RAL), several lens galaxies, SLACS J1430+4105, and the human's decision on a draft PR for the option in PyAutoArray.
