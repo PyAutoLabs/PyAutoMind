@@ -1,0 +1,56 @@
+### batch1.sh
+. ./run.sh; { for a in rtu rtu_free sine22; do for p in 0 1; do echo "starts $a $p"; done; done; for a in rtu rtu@2 rtu@3 rtu_free rtu_free@3 sine22@3; do echo "climb $a"; done; } | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+### batch2.sh
+. ./run.sh; printf '%s\n' "climb hat22" "climb hat22@2" "climb hat22@3" | xargs -P 3 -L 1 bash -c 'run $0 $1 $2'
+{ for a in rtu sine22 hat22; do for p in 0 1; do echo "accept $a $p"; done; done; echo "ref sine22 gp"; for a in sine17 sine22 sine28 hat22 hat28 rtu rtu_free; do echo "ref $a"; done; } | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+### batch3.sh
+. ./run.sh; while pgrep -f "bash batch2.sh" > /dev/null; do sleep 4; done
+{ for n in 0.5 1.5 2.5; do for l in 1 2 3; do echo "climb matern$n@$l"; done; done; for n in 1.5 2.5; do for p in 0 1; do echo "starts matern$n $p"; done; done; } | sed 's/@1$//' | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+### batch4.sh
+. ./run.sh; while pgrep -f "bash batch3.sh" > /dev/null; do sleep 4; done
+printf '%s\n' "starts matern0.5 0" "starts matern0.5 1" "accept matern0.5 0" "accept matern0.5 1" | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+export POINTS=784 SUB=4; printf '%s\n' "climb rtu x" "climb matern0.5 x" "climb rtu@3 x" "climb matern0.5@3 x" "climb rtu@2 x" "climb matern0.5@2 x" | xargs -P 3 -L 1 bash -c 'run $0 $1 $2'
+### batch5.sh
+. ./run.sh; while pgrep -f "bash batch4.sh" > /dev/null; do sleep 4; done
+for a in rtu@2 matern0.5@2 rtu@3 matern0.5@3; do for p in 0 1; do echo "starts $a $p"; done; done | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+### batch6.sh
+. ./run.sh; export POINTS=784 SUB=4
+for s in 2 101 102 103 104 105 106 107 108 109 110 111; do for a in rtu@2 matern0.5@2; do echo "$s $a"; done; done | xargs -P 4 -L 1 bash -c 'export SEED=$0; run lens2 $1 s$0'
+### batch7.sh
+. ./run.sh; while pgrep -f "bash batch6.sh" > /dev/null; do sleep 3; done
+printf '%s\n' "real rtu@4" "real matern0.5@4" | xargs -P 2 -L 1 bash -c 'run $0 $1'
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 h$0'
+for a in rtu@4 matern0.5@4; do for p in 0 1; do echo "starts $a $p"; done; done | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+export POINTS=784 SUB=4; printf '%s\n' "real rtu@4 b" "real matern0.5@4 b" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 b_h$0'
+for c in 0 1; do for a in rtu@2 matern0.5@2; do echo "chain4 $a $c"; done; done | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+### batch8.sh
+. ./run.sh; while pgrep -f "python starts.py" > /dev/null; do sleep 3; done
+export -n HOLD; for L in "" @2 @3; do for a in rtu matern0.5; do for h in 0 1 2; do echo "$h $a$L"; done; done; done | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 h$0'
+printf '%s\n' "real matern0.5@4 a" | xargs -L 1 bash -c 'run $0 $1 $2'
+export ADAPT=adapt_matern0.5_L4; printf '%s\n' "real rtu@4 m" "real matern0.5@4 m" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 m_h$0'
+unset ADAPT; export POINTS=784 SUB=4; printf '%s\n' "real rtu@4 b" "real matern0.5@4 b" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 b_h$0'
+### batch9.sh
+. ./run.sh; export BLOCK=5
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; for L in "" @2; do for a in rtu matern0.5; do for h in 0 1 2; do echo "$h $a$L"; done; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 bl_h$0'
+export NSCALE=0.6; printf '%s\n' "real rtu@4 n" "real matern0.5@4 n" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+{ for a in rtu@4 matern0.5@4; do for h in 0 1 2; do echo "$h $a"; done; done; } | xargs -P 4 -L 1 bash -c 'export HOLD=$0; run real $1 n_bl_h$0'
+### batch10.sh
+. ./run.sh; export BLOCK=5 NSCALE=0.6
+[ -f adapt_matern0.5_L4_x0.6.npy ] || exit 1
+for t in 11 12 13 14 15; do for h in 0 1 2; do for a in rtu@4 matern0.5@4; do echo "$h $t $a"; done; done; done | xargs -P 4 -L 1 bash -c 'export HOLD=$0 TILE=$1; run real $2 n_bl$1_h$0'
+export ADAPT=adapt_matern0.5_L4_x0.6; unset BLOCK; printf '%s\n' "real matern0.5@4 z" "real rtu@4 z" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'; export BLOCK=5
+for t in 6 11 12; do for h in 0 1 2; do for a in rtu@4 matern0.5@4; do echo "$h $t $a"; done; done; done | xargs -P 4 -L 1 bash -c 'export HOLD=$0 TILE=$1; run real $2 z_bl$1_h$0'
+### batch11.sh
+. ./run.sh; while pgrep -f "bash batch10.sh" > /dev/null; do sleep 3; done
+export NSCALE=0.88; printf '%s\n' "real rtu@5 n" "real matern0.5@5 n" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+export BLOCK=5; for t in 6 11; do for h in 0 1 2; do for a in rtu@5 matern0.5@5; do echo "$h $t $a"; done; done; done | xargs -P 4 -L 1 bash -c 'export HOLD=$0 TILE=$1; run real $2 n_bl$1_h$0'
+unset BLOCK; for p in 0 1; do for a in rtu@5 matern0.5@5; do echo "starts $a $p"; done; done | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+unset NSCALE; export POINTS=784 SUB=4; for c in 0 1; do for a in rtu@2 matern0.5@2; do echo "chain4 $a $c"; done; done | xargs -P 4 -L 1 bash -c 'run $0 $1 $2'
+export POINTS=784 SUB=2 NSCALE=0.88; printf '%s\n' "real rtu@5 b" "real matern0.5@5 b" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+export NSCALE=0.6 SUB=4; printf '%s\n' "real rtu@4 b" "real matern0.5@4 b" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+### batch12.sh
+. ./run.sh; printf '%s\n' "real rtu@5 u" "real matern0.5@5 u" | xargs -P 2 -L 1 bash -c 'run $0 $1 $2'
+export BLOCK=5; for h in 0 1 2; do for a in rtu@5 matern0.5@5; do echo "$h $a"; done; done | xargs -P 3 -L 1 bash -c 'export HOLD=$0; run real $1 u_bl_h$0'
