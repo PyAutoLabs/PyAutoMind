@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 4 |
+| [Autopilot](#autopilot) | 3 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 4 in progress_
+_LIVE · 3 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 17 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 3 in progress · 18 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -111,7 +111,7 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `array-tests` — awaiting review — PyAutoArray: import time, slow unit tests, log noise, fit_util 0/0 warn…
 - `smoke-time` — awaiting review — PyAutoHeart#429 wording; then smoke gates of autogalaxy_workspace_test…
 - `pin-drift` — awaiting review — Read-only diagnosis: why seven autolens_workspace_developer profiling s…
-- `review-batch-3` — in progress — Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer…
+- `review-batch-3` — awaiting review — Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer…
 - `review-array` — awaiting review — Review of PyAutoArray#812
 - `cti-flaky` — in progress — PyAutoCTI: tests which share one FITS folder fail at random under pytes…
 - `prior-sweep-2` — awaiting review — Duplicate prior entries in HowToGalaxy, HowToLens and both workspace_te…
