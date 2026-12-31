@@ -117,10 +117,17 @@
    "path": "/home/user/shift/wt/autogalaxy_workspace",
    "minutes": 60,
    "started": "2026-12-31T16:24:37Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T16:44:12Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/302",
+    "https://github.com/PyAutoLabs/autolens_workspace/pull/780",
+    "https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148",
+    "https://github.com/PyAutoLabs/autolens_workspace_test/pull/413",
+    "https://github.com/PyAutoLabs/HowToGalaxy/pull/113",
+    "https://github.com/PyAutoLabs/HowToLens/pull/147"
+   ],
+   "note": "data_no_ellipse gone from six repositories; 129 duplicate prior entries became 2 in each main workspace, resolved priors identical. Review to come",
    "keys": []
   },
   {
@@ -152,6 +159,27 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "small-repos",
+   "process": "homeostasis",
+   "task": "PyAutoReduce warnings, autofit_workspace config key, PyAutoCTI slow tests, autocti_workspace noise",
+   "repos": [
+    "PyAutoReduce",
+    "autofit_workspace",
+    "PyAutoCTI",
+    "autocti_workspace"
+   ],
+   "path": "/home/user/shift/wt/PyAutoCTI",
+   "minutes": 60,
+   "started": "2026-12-31T16:44:13Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "config:autofit_workspace:config/output.yaml:model_figure_ep_overlays"
+   ]
   }
  ],
  "moves": [],
@@ -167,7 +195,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T16:40:23Z",
+ "last-check": "2026-12-31T16:43:56Z",
  "closed": null,
- "saved": "2026-12-31T16:40:23Z"
+ "saved": "2026-12-31T16:44:13Z"
 }
