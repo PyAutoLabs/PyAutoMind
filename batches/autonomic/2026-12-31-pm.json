@@ -375,6 +375,22 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T13:46:37Z",
+   "ended": "2026-12-31T13:51:35Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "autolens_workspace#778 at 579727e2: no must-fix; two sentences of the primary beam example sent back",
+   "keys": []
+  },
+  {
+   "name": "workspace-fix-2",
+   "process": "homeostasis",
+   "task": "autolens_workspace#778: two primary beam sentences, and two guides whose output contradicts their text",
+   "repos": [
+    "autolens_workspace"
+   ],
+   "path": "/home/user/shift/wt/autolens_workspace",
+   "minutes": 45,
+   "started": "2026-12-31T13:51:35Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -430,7 +446,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:46:37Z",
+ "last-check": "2026-12-31T13:51:12Z",
  "closed": null,
- "saved": "2026-12-31T13:46:37Z"
+ "saved": "2026-12-31T13:51:35Z"
 }
