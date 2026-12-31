@@ -513,10 +513,12 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 75,
    "started": "2026-12-31T13:58:47Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T14:21:10Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1921"
+   ],
+   "note": "Two fixes at 6a749d05; suite 6198 passed; a checkpoint resumed with other data is still not noticed in folder fits",
    "keys": []
   },
   {
@@ -616,6 +618,36 @@
    "prs": [],
    "note": "4 lookup answers, all narrowed, none rejected",
    "keys": []
+  },
+  {
+   "name": "blas-lock",
+   "process": "growth",
+   "task": "PyAutoFit#1921: lock around the thread hold, Nautilus sentences in the body",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/shift/wt/PyAutoFit",
+   "minutes": 20,
+   "started": "2026-12-31T14:21:11Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-fit-bugs",
+   "process": "growth",
+   "task": "Review of PyAutoFit#1921, commits 004e5f3f and 6a749d05",
+   "repos": [],
+   "path": "",
+   "minutes": 40,
+   "started": "2026-12-31T14:21:11Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -666,7 +698,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:15:33Z",
+ "last-check": "2026-12-31T14:21:06Z",
  "closed": null,
- "saved": "2026-12-31T14:15:38Z"
+ "saved": "2026-12-31T14:21:11Z"
 }
