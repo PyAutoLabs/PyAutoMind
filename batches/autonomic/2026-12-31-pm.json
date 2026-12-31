@@ -159,10 +159,10 @@
    "path": "",
    "minutes": 35,
    "started": "2026-12-31T13:20:09Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:24:17Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoLens#1003 at c10f53890: code clean; PR body must say that finished searches of a lens at redshift 1 or above are affected too",
    "keys": []
   },
   {
@@ -189,6 +189,20 @@
    "path": "/home/user/shift/wt/PyAutoBrain",
    "minutes": 60,
    "started": "2026-12-31T13:24:06Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-workspace",
+   "process": "homeostasis",
+   "task": "Review of autolens_workspace#778",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-31T13:24:17Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -223,7 +237,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:23:41Z",
+ "last-check": "2026-12-31T13:24:11Z",
  "closed": null,
- "saved": "2026-12-31T13:24:06Z"
+ "saved": "2026-12-31T13:24:17Z"
 }
