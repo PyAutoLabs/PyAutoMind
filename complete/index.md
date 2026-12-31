@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3112 records across 12 buckets.
+3119 records across 12 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -159,6 +159,7 @@ markers; everything below GENERATED is rebuilt.
 - [autonomic-from-the-cloud](2026/12/autonomic-from-the-cloud.md)
 - [autoreduce-assistant](2026/12/autoreduce-assistant.md)
 - [autoreduce-workspace-noise-guides](2026/12/autoreduce-workspace-noise-guides.md) — autoreduce_workspace guides updated for the PyAutoReduce#86 empirical HST noise default (k measured on blank s…
+- [basis-convolves-only-unoperated-profiles](2026/12/basis-convolves-only-unoperated-profiles.md)
 - [blackjax-nuts-assertions](2026/12/blackjax-nuts-assertions.md)
 - [board-py310](2026/12/board-py310.md)
 - [brain-board-deploy-retry](2026/12/brain-board-deploy-retry.md)
@@ -184,6 +185,7 @@ markers; everything below GENERATED is rebuilt.
 - [ci-timing-execution-coverage](2026/12/ci-timing-execution-coverage.md) — Heart times only the runs that did a gate's full work, and compares only days with the same job set. A gate wi…
 - [ci-verdict-followups](2026/12/ci-verdict-followups.md)
 - [ci-verdict-outside-checks-first](2026/12/ci-verdict-outside-checks-first.md)
+- [ci-verdict-waits-for-new-runs](2026/12/ci-verdict-waits-for-new-runs.md)
 - [clock-tick-tests](2026/12/clock-tick-tests.md)
 - [closeout-cleanup-followups](2026/12/closeout-cleanup-followups.md) — items 3-5
 - [cloud-adaptation-shift-20261227](2026/12/cloud-adaptation-shift-20261227.md)
@@ -301,6 +303,7 @@ markers; everything below GENERATED is rebuilt.
 - [factor-graph-fallback](2026/12/factor-graph-fallback.md)
 - [failed-numpy-fit-is-resampled](2026/12/failed-numpy-fit-is-resampled.md)
 - [faint-jwst-injections-added](2026/12/faint-jwst-injections-added.md)
+- [feed-keeps-rows-waiting-on-human](2026/12/feed-keeps-rows-waiting-on-human.md)
 - [filed-rows-hold-nothing](2026/12/filed-rows-hold-nothing.md)
 - [fit-caching-test-speed](2026/12/fit-caching-test-speed.md)
 - [fit-status-clock-test](2026/12/fit-status-clock-test.md)
@@ -412,6 +415,7 @@ markers; everything below GENERATED is rebuilt.
 - [lens-gradient-continuity](2026/12/lens-gradient-continuity.md)
 - [lens-likelihood-properties](2026/12/lens-likelihood-properties.md)
 - [lenscalc-masked-grid-caustic](2026/12/lenscalc-masked-grid-caustic.md) — Grid2DContour uses the origin of its grid, so critical curves and caustics are right for masks not centred on …
+- [light-profile-gradient-on-a-pixel-centre](2026/12/light-profile-gradient-on-a-pixel-centre.md)
 - [live-check-stub-race](2026/12/live-check-stub-race.md)
 - [load-exposures-pixel-scales](2026/12/load-exposures-pixel-scales.md)
 - [local-weight-deficit-detector-angle](2026/12/local-weight-deficit-detector-angle.md)
@@ -656,6 +660,7 @@ markers; everything below GENERATED is rebuilt.
 - [simulate-via-deflections-fails-in-small-datasets-mode](2026/12/simulate-via-deflections-fails-in-small-datasets-mode.md) — both simulators run with `PYAUTO_SMALL_DATASETS=1` and give the same output as with it off.
 - [simulator-lp-operated-not-convolved](2026/12/simulator-lp-operated-not-convolved.md)
 - [single-fit-after-grid-search](2026/12/single-fit-after-grid-search.md)
+- [sizing-merge-mode-one-line-without-mind](2026/12/sizing-merge-mode-one-line-without-mind.md)
 - [sky-orientation-config-ref](2026/12/sky-orientation-config-ref.md)
 - [skymatch-fallback](2026/12/skymatch-fallback.md)
 - [sma-dataset-contains-no-signal](2026/12/sma-dataset-contains-no-signal.md)
@@ -671,6 +676,7 @@ markers; everything below GENERATED is rebuilt.
 - [source-zoom-ignores-imshow-origin-lower](2026/12/source-zoom-ignores-imshow-origin-lower.md)
 - [sparse-inversion-ignores-profile-subtracted-image](2026/12/sparse-inversion-ignores-profile-subtracted-image.md)
 - [sparse-operator-int32-indexes](2026/12/sparse-operator-int32-indexes.md) — SparseLinAlgImagingNumba stores indexes and lengths as int32 behind index_array_int32_from (raises InversionEx…
+- [sparse-potential-correction-primary-beam](2026/12/sparse-potential-correction-primary-beam.md)
 - [sparse-terms-field-test](2026/12/sparse-terms-field-test.md)
 - [sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light](2026/12/sparse-vs-dense-log-likelihood-mismatch-nonlinear-lens-light.md)
 - [split-delaunay-mesh-evidence](2026/12/split-delaunay-mesh-evidence.md)
@@ -693,6 +699,7 @@ markers; everything below GENERATED is rebuilt.
 - [twins-lose-the-north-up-sky-frame](2026/12/twins-lose-the-north-up-sky-frame.md)
 - [twins-provenance-versions](2026/12/twins-provenance-versions.md) — Twin provenance records each library's real __version__, plus a library_sources block with the installed versi…
 - [two-plane-time-delays-source-mass](2026/12/two-plane-time-delays-source-mass.md)
+- [unmasked-galaxy-images-keep-operated-light](2026/12/unmasked-galaxy-images-keep-operated-light.md)
 - [unreadable-resume-file-moved-aside](2026/12/unreadable-resume-file-moved-aside.md)
 - [unresolved-orientation-warnings](2026/12/unresolved-orientation-warnings.md)
 - [via-source-image-lp-operated-lens-light](2026/12/via-source-image-lp-operated-lens-light.md)

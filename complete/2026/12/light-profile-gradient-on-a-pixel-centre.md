@@ -1,3 +1,18 @@
+# The JAX gradient of a light profile is finite on a pixel centre
+
+Shipped 2026-12-31, merged on the human's `/prm`. From the cloud shift 2026-12-30-pm; reviewed independently until no blockers remained. PyAutoLabs/PyAutoGalaxy#938. No issue.
+
+- **Fix.** Under JAX the first derivative at the centre is now what a central finite difference gives, for Gaussian, Moffat, EFF, Chameleon, Sersic and their variants. Moffat could not be traced by JAX at all; it now can.
+- **Unchanged.** NumPy images are bit-identical, JAX images within 5e-16. The second derivative on a pixel centre stays NaN, because a finite number would be wrong.
+
+**Not fixed:** `ShapeletPolar` still has a NaN gradient at its centre; `SersicCore` and `ExponentialCore` images are infinite at the exact centre, in NumPy too; `ShapeletExponential` cannot be differentiated with JAX.
+
+**Not checked:** GPUs, the JAX scripts of `autogalaxy_workspace_test`.
+
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/938
+
+## Original prompt
+
 # The gradient of a light profile is NaN if its centre is exactly on a pixel centre
 
 Type: bug
