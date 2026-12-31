@@ -1,0 +1,124 @@
+{
+ "slot": "2026-12-31-pm",
+ "started": "2026-12-31T12:40:40Z",
+ "minutes": 240,
+ "last-start": "2026-12-31T15:40:40Z",
+ "review-at": "2026-12-31T16:40:40Z",
+ "words": "4 hour autonomic shift / Acknowledged and go / Work beside it (PyAutoLabs/autolens_workspace#777)",
+ "heart": "RED",
+ "heart-ack": "Acknowledged and go",
+ "issue": "",
+ "max-workers": 4,
+ "attention": "on",
+ "attention-why": "",
+ "processes": {
+  "growth": {
+   "share": 75,
+   "minutes": 720,
+   "repos": [
+    "PyAutoFit",
+    "PyAutoNerves",
+    "PyAutoLens",
+    "PyAutoGalaxy",
+    "PyAutoBrain"
+   ],
+   "paused": false
+  },
+  "homeostasis": {
+   "share": 15,
+   "minutes": 144,
+   "repos": [
+    "autolens_workspace"
+   ],
+   "paused": false
+  },
+  "reflection": {
+   "share": 10,
+   "minutes": 96,
+   "repos": [
+    "PyAutoMemory"
+   ],
+   "paused": false
+  }
+ },
+ "accepted-pulls": [
+  "https://github.com/PyAutoLabs/autolens_workspace/pull/777"
+ ],
+ "workers": [
+  {
+   "name": "blas-threads",
+   "process": "growth",
+   "task": "draft/bug/autofit/blas_thread_oversubscription_multiprocess_searches.md",
+   "repos": [
+    "PyAutoFit",
+    "PyAutoNerves"
+   ],
+   "path": "/home/user/shift/wt/PyAutoNerves",
+   "minutes": 110,
+   "started": "2026-12-31T12:41:08Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "lens-behind",
+   "process": "growth",
+   "task": "draft/bug/autolens/potential_correction_fits_place_the_source_at.md",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/user/shift/wt/PyAutoLens",
+   "minutes": 75,
+   "started": "2026-12-31T12:41:08Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "dashboard-bugs",
+   "process": "growth",
+   "task": "Goal 1: find and fix 3 bugs in the PyAutoMind dashboard",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/user/shift/wt/PyAutoBrain",
+   "minutes": 80,
+   "started": "2026-12-31T12:41:08Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "galaxies-fits",
+   "process": "homeostasis",
+   "task": "draft/bug/autolens_workspace/the_results_guide_galaxies_fits_py_fails.md",
+   "repos": [
+    "autolens_workspace"
+   ],
+   "path": "/home/user/shift/wt/autolens_workspace",
+   "minutes": 60,
+   "started": "2026-12-31T12:41:09Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": [
+    "workspace_validation:autolens scripts/guides/results/aggregator/galaxies_fits.py"
+   ]
+  }
+ ],
+ "moves": [],
+ "dropped": [],
+ "interventions": [],
+ "seen": {},
+ "stopped": false,
+ "last-check": "2026-12-31T12:40:40Z",
+ "closed": null,
+ "saved": "2026-12-31T12:41:09Z"
+}
