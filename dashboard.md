@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 1 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 4 in progress · 2 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -100,7 +100,8 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `galaxy-tests` — in progress — PyAutoGalaxy: two timing regressions, then slow unit tests
 - `heart-checks` — awaiting review — PyAutoHeart: a refused GitHub read counts as 0 open PRs; Workspace Smok…
 - `config-sweep` — in progress — draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md…
-- `review-heart` — in progress — Review of PyAutoHeart#429
+- `review-heart` — awaiting review — Review of PyAutoHeart#429
+- `heart-checks-2` — in progress — PyAutoHeart#429: review findings; the same fault in repo_state, worktre…
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
