@@ -24,6 +24,4 @@ The identifier of a fit does not include its data. A completed folder fit which 
 - Say in the warning what to do: give the fit another name or `unique_tag`, or delete the folder.
 - Find out whether a completed fit with a database does the same, and cover it if so.
 
-Do it after PyAutoFit#1921 is merged.
-
 Source: cloud shift 2026-12-31-pm, work on PyAutoFit#1921.

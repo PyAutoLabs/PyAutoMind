@@ -1,3 +1,14 @@
+- completed: 2026-12-31
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/778
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed:** autolens_workspace has a primary beam example (`scripts/interferometer/features/advanced/primary_beam/start_here.py`). It fits a dataset with and without the beam, and says how to export a 2D beam image from CASA and when to leave the beam out. It is in the smoke tests.
+- **Not done:** the copy in autogalaxy_workspace, `draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md`.
+- **Not verified:** a beam file exported by CASA itself.
+
+## Original prompt
+
 # Interferometer primary beam: workspace example and docs
 
 Type: docs

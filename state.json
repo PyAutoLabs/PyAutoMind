@@ -2,29 +2,11 @@
   "schema_version": 1,
   "organ": "mind",
   "repo": "PyAutoMind",
-  "status": "red",
-  "headline": "RED \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2026-12-31T16:09:10Z",
+  "status": "yellow",
+  "headline": "YELLOW \u2014 22 picks \u00b7 12 in flight",
+  "updated": "2026-12-31T16:37:03Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
-    {
-      "severity": "red",
-      "text": "Adaptive Delaunay mesh places two mesh pixels 0.001\" apart \u2014 a degenerate\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/759",
-      "prompt": "Use the start-dev skill. active/adaptive_mesh_degenerate_pixel_pair.md"
-    },
-    {
-      "severity": "red",
-      "text": "euclid_detailed: adopt `--setup` (automatic compute setup) instead of `--use_cpu` when the project\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/euclid_detailed/issues/1",
-      "prompt": "Use the start-dev skill. active/adopt_setup_flag_when_revived.md"
-    },
-    {
-      "severity": "red",
-      "text": "Phase-4 numba W~ validation legs stall Nautilus: datacube (both seeds) and interferometer\u2026 \u2014 awaiting-input",
-      "url": "https://github.com/PyAutoLabs/autolens_inference/issues/73",
-      "prompt": "Use the start-dev skill. active/numba_wtilde_validation_legs_stall_nautilus.md"
-    },
     {
       "severity": "yellow",
       "text": "Promoted from Homeostasis (maintenance orchestrator): 7 prompt(s) need you \u2014 see the dashboard",
@@ -82,26 +64,26 @@
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoFit \u2014 22 pull requests",
+      "text": "pending release: PyAutoFit \u2014 23 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoGalaxy \u2014 14 pull requests",
+      "text": "pending release: PyAutoGalaxy \u2014 15 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoLens \u2014 15 pull requests",
+      "text": "pending release: PyAutoLens \u2014 16 pull requests",
       "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
       "severity": "yellow",
-      "text": "pending release: PyAutoNerves#233 \u2014 retire-unused-names",
-      "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/233",
+      "text": "pending release: PyAutoNerves \u2014 2 pull requests",
+      "url": "https://pyautolabs.github.io/PyAutoMind/#pending-release",
       "prompt": null
     },
     {
@@ -109,12 +91,6 @@
       "text": "pending release: PyAutoReduce#166 \u2014 match-candidates-memory",
       "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/166",
       "prompt": null
-    },
-    {
-      "severity": "info",
-      "text": "pick: The results guide galaxies_fits.py fails at random when row -10\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens_workspace/the_results_guide_galaxies_fits_py_fails.md",
-      "prompt": "Use the start-dev skill. draft/bug/autolens_workspace/the_results_guide_galaxies_fits_py_fails.md"
     },
     {
       "severity": "info",
@@ -127,6 +103,30 @@
       "text": "pick: `@autofit_inference` B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autofit_inference/search_ext_b5c2a_rerun.md",
       "prompt": "Use the start-dev skill. draft/research/autofit_inference/search_ext_b5c2a_rerun.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Physical model check when speeding up smoke tests",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md",
+      "prompt": "Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: Eyes cluster visualization group: render every cluster/point-source figure for PyAutoEyes",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md",
+      "prompt": "Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visualization_group_render_every_cl.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: euclid_dr1: run the positions gate over DR1 and submit the remodel set",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md",
+      "prompt": "Use the start-dev skill. draft/research/euclid/euclid_dr1_positions_gate_remodel_run.md"
     }
   ]
 }
