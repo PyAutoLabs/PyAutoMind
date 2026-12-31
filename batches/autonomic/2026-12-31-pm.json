@@ -145,10 +145,10 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T13:04:00Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:24:05Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoBrain#985: no must-fix; one should-fix sent back (a laptop shift can hide a running cloud shift) and small notes",
    "keys": []
   },
   {
@@ -159,10 +159,10 @@
    "path": "",
    "minutes": 35,
    "started": "2026-12-31T13:20:09Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T13:24:17Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoLens#1003 at c10f53890: code clean; PR body must say that finished searches of a lens at redshift 1 or above are affected too",
    "keys": []
   },
   {
@@ -173,6 +173,36 @@
    "path": "",
    "minutes": 45,
    "started": "2026-12-31T13:22:26Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "brain-fix",
+   "process": "growth",
+   "task": "PyAutoBrain#985: a running cloud shift is never hidden, and the review's notes; then draft/feature/pyautobrain/brain_board_follow_ups.md",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/user/shift/wt/PyAutoBrain",
+   "minutes": 60,
+   "started": "2026-12-31T13:24:06Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-workspace",
+   "process": "homeostasis",
+   "task": "Review of autolens_workspace#778",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2026-12-31T13:24:17Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -194,7 +224,7 @@
   "worker-silent:blas-threads": {
    "first": "2026-12-31T13:07:49Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "blas-threads has changed nothing in /home/user/shift/wt/PyAutoNerves for 34 min",
    "reflex": "worker-silent"
   },
@@ -207,7 +237,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:22:09Z",
+ "last-check": "2026-12-31T13:24:11Z",
  "closed": null,
- "saved": "2026-12-31T13:22:26Z"
+ "saved": "2026-12-31T13:24:17Z"
 }
