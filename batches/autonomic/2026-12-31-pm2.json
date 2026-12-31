@@ -215,10 +215,12 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 75,
    "started": "2026-12-31T16:57:07Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T18:10:01Z",
+   "outcome": "partial",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1922"
+   ],
+   "note": "Four slow test groups do less repeated work, xdist workers share BLAS threads; no key proven cleared. Library finding: truncated_normal recomputes leggauss(100) on each call",
    "keys": [
     "slow:unit:PyAutoFit:test_autofit/database/test_resume.py"
    ]
@@ -325,6 +327,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-batch-3",
+   "process": "homeostasis",
+   "task": "Review of PyAutoLens#1004, PyAutoFit#1922, autolens_workspace_developer#157 and the last commit of PyAutoHeart#429",
+   "repos": [],
+   "path": "/home/user/shift/scratch/review3/PyAutoLens",
+   "minutes": 60,
+   "started": "2026-12-31T18:10:04Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -407,10 +423,17 @@
    "open": false,
    "line": "review-batch-2 has changed nothing in /home/user/shift/scratch/review2/PyAutoGalaxy for 24 min",
    "reflex": "worker-silent"
+  },
+  "two-writers:/home/user/shift/scratch/pin-drift/autolens_workspace_developer": {
+   "first": "2026-12-31T18:01:24Z",
+   "times": 1,
+   "open": true,
+   "line": "8 changed file(s) in /home/user/shift/scratch/pin-drift/autolens_workspace_developer and no live worker holds autolens_workspace_developer",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:00:23Z",
+ "last-check": "2026-12-31T18:09:49Z",
  "closed": null,
- "saved": "2026-12-31T18:00:30Z"
+ "saved": "2026-12-31T18:10:04Z"
 }
