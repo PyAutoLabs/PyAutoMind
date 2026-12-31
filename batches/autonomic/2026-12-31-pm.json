@@ -409,10 +409,10 @@
    "path": "",
    "minutes": 30,
    "started": "2026-12-31T13:52:07Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:02:06Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1921 at db03012: must-fix closed, none new; correct the Nautilus sentences in the body and add a lock around the hold, once fit-bugs has finished",
    "keys": []
   },
   {
@@ -596,7 +596,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:00:48Z",
+ "last-check": "2026-12-31T14:01:49Z",
  "closed": null,
- "saved": "2026-12-31T14:01:04Z"
+ "saved": "2026-12-31T14:02:06Z"
 }
