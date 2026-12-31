@@ -328,12 +328,19 @@
    "first": "2026-12-31T17:16:40Z",
    "times": 1,
    "open": true,
-   "line": "lens-tests has changed nothing in /home/user/shift/wt/PyAutoLens for 25 min",
+   "line": "lens-tests has changed nothing in /home/user/shift/wt/PyAutoLens for 29 min",
    "reflex": "worker-silent"
+  },
+  "two-writers:/home/user/shift/scratch/review2/PyAutoGalaxy": {
+   "first": "2026-12-31T17:26:05Z",
+   "times": 1,
+   "open": true,
+   "line": "4 changed file(s) in /home/user/shift/scratch/review2/PyAutoGalaxy and no live worker holds PyAutoGalaxy",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T17:21:57Z",
+ "last-check": "2026-12-31T17:26:05Z",
  "closed": null,
- "saved": "2026-12-31T17:22:23Z"
+ "saved": "2026-12-31T17:26:05Z"
 }
