@@ -497,10 +497,10 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T13:58:26Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T14:00:49Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "10 claims, 8 findings; waits for a second reader",
    "keys": []
   },
   {
@@ -513,6 +513,20 @@
    "path": "/home/user/shift/wt/PyAutoFit",
    "minutes": 75,
    "started": "2026-12-31T13:58:47Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "reflection-second-2",
+   "process": "reflection",
+   "task": "Second reading of the time-delay-cosmography review",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2026-12-31T14:00:49Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -568,7 +582,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T13:58:17Z",
+ "last-check": "2026-12-31T14:00:48Z",
  "closed": null,
- "saved": "2026-12-31T13:58:47Z"
+ "saved": "2026-12-31T14:00:49Z"
 }
