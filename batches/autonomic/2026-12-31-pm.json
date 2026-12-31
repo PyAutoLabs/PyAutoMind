@@ -569,6 +569,20 @@
    "path": "",
    "minutes": 15,
    "started": "2026-12-31T14:03:20Z",
+   "ended": "2026-12-31T14:05:19Z",
+   "outcome": "done",
+   "prs": [],
+   "note": "7 findings: 3 kept, 4 narrowed, none rejected",
+   "keys": []
+  },
+  {
+   "name": "reflection-lookup-3",
+   "process": "reflection",
+   "task": "Lookup of papers for lensing/cluster-lensing (f1, f2, f4, f6)",
+   "repos": [],
+   "path": "",
+   "minutes": 20,
+   "started": "2026-12-31T14:05:19Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -624,7 +638,7 @@
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T14:03:20Z",
+ "last-check": "2026-12-31T14:04:59Z",
  "closed": null,
- "saved": "2026-12-31T14:03:20Z"
+ "saved": "2026-12-31T14:05:19Z"
 }
