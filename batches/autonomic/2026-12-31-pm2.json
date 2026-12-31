@@ -92,10 +92,12 @@
    "path": "/home/user/shift/wt/PyAutoHeart",
    "minutes": 60,
    "started": "2026-12-31T16:24:37Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2026-12-31T16:34:28Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoHeart/pull/429"
+   ],
+   "note": "A failed read of open PRs is shown as unavailable, never 0; same fault fixed in heart-health.yml and no_run_census. Workspace Smoke: diagnosis only",
    "keys": [
     "slow:gate:PyAutoHeart:Workspace Smoke"
    ]
@@ -127,7 +129,7 @@
  "interventions": [],
  "seen": {},
  "stopped": false,
- "last-check": "2026-12-31T16:21:55Z",
+ "last-check": "2026-12-31T16:34:05Z",
  "closed": null,
- "saved": "2026-12-31T16:24:37Z"
+ "saved": "2026-12-31T16:34:28Z"
 }
