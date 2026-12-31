@@ -342,10 +342,10 @@
    "path": "/home/user/shift/scratch/review3/PyAutoLens",
    "minutes": 60,
    "started": "2026-12-31T18:10:04Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2026-12-31T18:48:50Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "CLEAN: PyAutoLens#1004, autolens_workspace_developer#157, PyAutoHeart#429 last commit. PyAutoFit#1922: one should-fix (conftest thread limit can raise a user's value), sent to its author",
    "keys": []
   },
   {
@@ -552,13 +552,20 @@
   "worker-silent:review-batch-3": {
    "first": "2026-12-31T18:39:59Z",
    "times": 1,
-   "open": true,
-   "line": "review-batch-3 has changed nothing in /home/user/shift/scratch/review3/PyAutoLens for 37 min",
+   "open": false,
+   "line": "review-batch-3 has changed nothing in /home/user/shift/scratch/review3/PyAutoLens for 38 min",
    "reflex": "worker-silent"
+  },
+  "cannot-read:/home/user/shift/scratch/review3/PyAutoFit": {
+   "first": "2026-12-31T18:48:58Z",
+   "times": 1,
+   "open": true,
+   "line": "git cannot read /home/user/shift/scratch/review3/PyAutoFit",
+   "reflex": "cannot-read"
   }
  },
  "stopped": false,
- "last-check": "2026-12-31T18:47:23Z",
+ "last-check": "2026-12-31T18:48:58Z",
  "closed": null,
- "saved": "2026-12-31T18:47:44Z"
+ "saved": "2026-12-31T18:48:58Z"
 }
