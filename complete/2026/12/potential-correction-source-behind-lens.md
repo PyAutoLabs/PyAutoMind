@@ -1,3 +1,14 @@
+- completed: 2026-12-31
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1003
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/1003
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed:** potential correction places the source behind the lens: at redshift 1, or at twice the highest lens redshift where that is not behind it. Results of lenses below redshift 1 are unchanged.
+- **For users:** searches of lenses at redshift 1 or above, finished ones too, must be rerun in a new place. Saved iterative fits are solved again.
+
+## Original prompt
+
 # Potential correction fits place the source at redshift 1, so a lens…
 
 Type: bug

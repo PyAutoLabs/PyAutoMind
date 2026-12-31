@@ -43,6 +43,6 @@ By the Adaptation shift of 2026-12-29 (PyAutoLabs/autolens_profiling#603, `wiki/
 - **The step size** at the wall was below half in one of two chains, so that part is unclear too.
 - **Against a logit default:** with no wall near, one logit chain was 6 to 8 times less efficient.
 
-**Next:** run the missing chain (`shipped`, logit, seed 11; about 10 minutes of one core) with `scripts/imaging/mge/nuts_prior_walls.py`, then `nuts_prior_walls_verdict.py`, and apply the committed rule. If it says yes, the change to consider is an optional `bijector` for `af.BlackJAXNUTS`, off by default. First fix `draft/bug/autofit/bijectorlogit_can_return_a_value_outside_the_box.md`.
+**Next:** run the missing chain (`shipped`, logit, seed 11; about 10 minutes of one core) with `scripts/imaging/mge/nuts_prior_walls.py`, then `nuts_prior_walls_verdict.py`, and apply the committed rule. If it says yes, the change to consider is an optional `bijector` for `af.BlackJAXNUTS`, off by default. The fault in `BijectorLogit` is fixed (`complete/2026/12/bijectorlogit-inside-the-box.md`).
 
 **A second lead, not tested:** blackjax pulls every variance of its metric towards 0.001. Six parameters here have standard deviations of 0.0004 to 0.002, so the metric may be mostly that floor. Rescaling the parameters may help the shipped cell more than any treatment of walls.

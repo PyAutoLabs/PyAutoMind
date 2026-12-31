@@ -1,3 +1,15 @@
+- completed: 2026-12-31
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/939
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/939
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed:** `basis_no_linear_from` keeps operated profiles operated, so the PSF is not applied twice. `mass_light_dark_basis_from` raises a `ProfileException` for them, because no operated light and mass class exists.
+- **Checked before the merge:** `likelihood_runtime_numba_mge_mass.py` in autolens_profiling names the function in its docstring only.
+- **Not done:** `draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md`.
+
+## Original prompt
+
 # basis_no_linear_from and mass_light_dark_basis_from turn operated profiles into ordinary ones, so they…
 
 Type: bug

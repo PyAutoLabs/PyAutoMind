@@ -4,7 +4,7 @@ Type: docs
 Target: autolens_workspace
 Repos:
 - autolens_workspace
-- PyAutoNerves
+- autogalaxy_workspace
 Difficulty: medium
 Autonomy: supervised
 Priority: normal
@@ -16,10 +16,10 @@ Unattended: ready
 Lane: any
 Filed: 2026-12-31
 
-Phase 1 is PyAutoNerves#234 and PyAutoFit#1921: worker processes of a search are held to one BLAS thread each. Do this after both are merged and released.
+Phase 1 is PyAutoNerves#234 and PyAutoFit#1921: worker processes of a search are held to one BLAS thread each. Both were merged on 2026-12-31 (`complete/2026/12/blas-threads-per-worker.md`, which holds the plan the human approved). Do this after they are released.
 
-- The HPC submit templates and their README export `$SLURM_CPUS_PER_TASK` as the number of threads. With a multi-process search that is one full set of threads for each process.
-- The setup guide should say what `PYAUTO_SETUP=cpu` sets, and that a value the user sets is respected.
+- `scripts/guides/hpc/batch_cpu/submit` and `guides/hpc/README.md`, in both workspaces, export `$SLURM_CPUS_PER_TASK` as the number of threads. With a multi-process search that is one full set of threads for each process.
+- `scripts/guides/advanced/auto_setup.py`, "What Auto Decides", should say what `PYAUTO_SETUP=cpu` sets, and that a value the user sets is respected.
 - Say that a node with a tight limit on processes (`ulimit -u`) needs `OPENBLAS_NUM_THREADS=1` before Python starts: the main process and a Nautilus neural network start all threads, as they did before.
 
 Source: cloud shift 2026-12-31-pm, PyAutoFit#1921.

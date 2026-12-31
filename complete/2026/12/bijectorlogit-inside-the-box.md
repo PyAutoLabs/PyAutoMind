@@ -1,3 +1,14 @@
+- completed: 2026-12-31
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1921
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1921
+
+Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's command in chat ("2 prm"). Reviewed by a separate agent.
+
+- **What changed:** `BijectorLogit` returns the upper limit where rounding took it above. The gradient is 0 there. Values and gradients inside the box are identical to before.
+- **It was not rare:** by the same arithmetic about 15% of boxes with limits on a 0.05 grid within ±10 were affected.
+
+## Original prompt
+
 # BijectorLogit can return a value just outside the prior's box
 
 Type: bug
