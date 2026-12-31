@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 1 |
+| [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 1 in progress_
+_LIVE · 0 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 1 in progress_
 
 _(no open questions)_
 
-**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 1 in progress · 26 awaiting review)
+**Shift** (2026-12-31-pm2 · Homeostasis (maintenance orchestrator) 100% — 0 in progress · 27 awaiting review)
 
 Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 
@@ -122,7 +122,7 @@ Live: LIVE · cloud shift · ends 2026-12-31 20:21 UTC
 - `cti-empty` — awaiting review — PyAutoCTI#140: tests which check nothing or depend on test order
 - `empty-tests` — awaiting review — Read-only: triage of about 65 tests without a visible check in Fit, Arr…
 - `review-cti-2` — awaiting review — Review of the new commits of PyAutoCTI#140
-- `cti-wording` — in progress — PyAutoCTI#140: name the ROE condition in the body and two comments
+- `cti-wording` — awaiting review — PyAutoCTI#140: name the ROE condition in the body and two comments
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
