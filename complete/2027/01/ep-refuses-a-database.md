@@ -1,3 +1,15 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1924
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1924
+
+Merged on the human's `/prm`. Reviewed by a separate agent, whose finding about the stated reason was fixed.
+
+- **What changed:** EP refuses a database at the start if a factor is fitted by a search, and says to use an output folder, whose finished searches can be added to a database afterwards. `LaplaceOptimiser` with a database worked and still does.
+- **Why not support:** with only the `id_` lookup corrected, factor searches whose models have the same identifier share one row. The median was 1.680 where the folder run gave 1.645, and the prior median (1.25) when run again.
+- **Not done:** support of a database in EP. A finished database fit which keeps two samples has its own draft, `draft/bug/autofit/database_fit_reloaded_from_two_samples.md`.
+
+## Original prompt
+
 # EP with a database fails: a prior has no `id_`
 
 Type: bug

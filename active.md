@@ -111,9 +111,26 @@
 - next: PyAutoPulse#122 merged 2026-12-23 (65f6adae5); autolens_profiling#582 merged 2026-12-23 (24050efbb); PyAutoPulse#121 stays open until one property and one gradient experiment have run
 - resume: PAUSED 2026-12-23, laptop off. Both code halves are merged. The human approved "Run and merge" for the first two experiments (steps in the epic log). No result exists: the first run was stopped before it wrote anything, and was not looked at.
 - prompt: active/pulse_experiment_cards.md
+- conflict-override: certified-solver-mass-field-shear — live human, 2027-01-01, asked "Can I override the `pulse-experiment-cards` claim on `autolens_profiling`?" and answered "yes to all"
 - conflict-override: make-delaunay-smooth — live human, 2026-12-28, asked "Do you want me to override the `pulse-experiment-cards` claim on `autolens_profiling` for this task, so I can push the scripts and results to `claude/tender-mayer-0qwj5w` there?" and answered "Yes, override the pulse-experiment-cards claim and push the scripts"
 - worktree: ~/Code/PyAutoLabs-wt/pulse-experiment-cards
 - tier: supervised (--auto; plan on the issue, not pre-approved); the human merges
 - repos:
   - PyAutoPulse: feature/laptop-checks-first-results
   - autolens_profiling: feature/laptop-checks-first-results
+
+## certified-solver-mass-field-shear
+- issue: https://github.com/PyAutoLabs/PyAutoLens/issues/1007
+- issued: 2027-01-01
+- session: Claude Code cloud, https://claude.ai/code/session_016nhQ8MSB56tG4zQwCKBnKJ
+- status: library-dev
+- prompt: active/certified_solver_mass_field_shear.md
+- epic: image-count (phase 0B part 2)
+- location: cloud clones, no task worktree
+- note: human rulings 2027-01-01: a flag rate of about 1% is fine for every example but `graphical`, which stays on the triangle solver; the certified profiling cell sits beside the triangle one; ask before opening or merging each PR
+- next: PyAutoLens branch pushed and tested 2027-01-01 (2143 passed, witness held), no PR yet: the human decides. Then autolens_workspace once it merges, then autolens_profiling
+- tier: judge — merge mode: human /prm (effective level supervised)
+- repos:
+  - PyAutoLens: claude/friendly-carson-6raj1c
+  - autolens_workspace: claude/friendly-carson-6raj1c
+  - autolens_profiling: claude/friendly-carson-6raj1c

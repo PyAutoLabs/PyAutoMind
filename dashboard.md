@@ -8,14 +8,14 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 11 |
+| [Autopilot](#autopilot) | 1 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 33 |
-| [In flight](#in-flight) | 11 |
+| [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 314 |
+| [Backlog](#backlog) | 312 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 87 |
+| [Pending release](#pending-release) | 88 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_11 queued · 0 questions_
+_LIVE · 1 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,9 +92,37 @@ _11 queued · 0 questions_
 
 _(no open questions)_
 
-**Shift**
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 1 in progress · 26 awaiting review)
 
-_(last shift 2026-12-31-pm2 — ended)_
+Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
+
+- `fit` — awaiting review — draft/bug/autofit: factor_vjp_true_has_no_gradient, parallel_profile_ne…
+- `galaxy` — awaiting review — draft/bug/autogalaxy: numpy_mge_fit_with_jax_parameters_unhashable, mas…
+- `lens` — awaiting review — draft/bug/autolens: mass_centre_distance_uses_the_shear_centre, potenti…
+- `brain` — awaiting review — draft/maintenance/pyautobrain: checks_that_pass_over_unread_values, min…
+- `cti` — awaiting review — draft/bug/autocti/flat_field_simulator_noise.md
+- `lensws` — awaiting review — draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_valu…
+- `galaxyws` — awaiting review — draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_aut…
+- `review-a` — awaiting review — Review of PyAutoGalaxy#943 and PyAutoCTI#142
+- `small` — awaiting review — draft/feature/autofit_inference/nss_800_live_points_next_wave; draft/te…
+- `review-b` — awaiting review — Review of PyAutoFit#1925
+- `sweep` — awaiting review — draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_e…
+- `galaxy-2` — awaiting review — PyAutoGalaxy#943: finding of its review
+- `review-c` — awaiting review — Review of PyAutoLens#1008, and of PyAutoGalaxy#943 commit c30cb141
+- `review-d` — awaiting review — Review of PyAutoBrain#986
+- `fit-2` — awaiting review — PyAutoFit#1925: findings of its review
+- `lens-2` — awaiting review — PyAutoLens#1008: findings of its review
+- `review-e` — awaiting review — Review of autolens_workspace#783, autogalaxy_workspace#304 and the five…
+- `review-f` — awaiting review — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
+- `brain-2` — awaiting review — PyAutoBrain#986: findings of its review
+- `review-b2` — awaiting review — Second look at PyAutoFit#1925, commits after 1cd36021
+- `ws-2` — awaiting review — autolens_workspace#783 and autogalaxy_workspace#304: findings of their…
+- `review-d2` — awaiting review — Second look at PyAutoBrain#986, commits after f41a604d
+- `lens-3` — awaiting review — PyAutoLens#1008: findings of its second review
+- `small-2` — awaiting review — autofit_inference#30 and autofit_workspace#191: findings of their review
+- `fit-3` — awaiting review — PyAutoFit#1925: findings of its second review
+- `review-f2` — awaiting review — Confirm the last commits of PyAutoLens#1008
+- `brain-3` — in progress — PyAutoBrain#986: finding of its second review
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
@@ -198,7 +226,7 @@ Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 74
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 73
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -681,25 +709,12 @@ Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens
 
 </details>
 
-<details>
-<summary><b>Image counts</b> — 1 queued prompt(s), in order</summary>
-
 <details><summary>📋 <b>Image counts — how point-source and cluster fits handle extra, missing and hidden images: solver settings that keep every observed image, an image-count check, and a bounded cost for an unseen image</b> — ledger: <a href="draft/feature/autolens/image_count_epic.md"><code>draft/feature/autolens/image_count_epic.md</code></a> — FILED 2027-01-01 after a Fable review (<code>draft/feature/autolens/image_count_epic_surveys/00_review.md</code>, which overrides the…</summary>
 
 ```
 draft/feature/autolens/image_count_epic.md
 Continue the 'Image counts — how point-source and cluster fits handle extra, missing and hidden images: solver settings that keep every observed image, an image-count check, and a bounded cost for an unseen image' epic. Its canonical state lives in draft/feature/autolens/image_count_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: seven phases, one at a time, library first: 0 solver threshold, starting grid and two bugs → 1 image-count check before and after a fit → 2 opt-in `PairRepeat` policy `"detection"` → 3 validation → 4 defaults → 5 source-position prior (arXiv:2612.02902; independent) → 6 clusters and spurious positions (research)
 ```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the point-source…</a> — autolens · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens/certified_solver_mass_field_shear.md
-```
-
-</details>
 
 </details>
 
@@ -1764,6 +1779,14 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
+<details><summary>📋 <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the point-source…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/1007">issue #1007</a> — issued 2027-01-01 — library-dev</summary>
+
+```
+Use the start-dev skill. active/certified_solver_mass_field_shear.md
+```
+
+</details>
+
 <details><summary>📋 <a href="active/hilbert_snr_adaptivity_at_high_snr.md">HilbertSNR adaptivity on very bright sources (peak S/N of hundreds and above)</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/732">issue #732</a> — issued 2026-12-11 — research (offline in Science/development/adapt_snr_cap; no claim/worktree)</summary>
 
 ```
@@ -1887,7 +1910,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-194 listed here · 120 under Epics. Lanes: any 230 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
+193 listed here · 119 under Epics. Lanes: any 228 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -2628,7 +2651,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 43</summary>
+<summary><b>bug</b> — 42</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2682,14 +2705,6 @@ Use the start-dev skill. draft/bug/autocti/delta_ellipticity_factor_four.md
 
 ```
 Use the start-dev skill. draft/bug/autocti/flat_field_simulator_noise.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md">EP with a database fails: a prior has no <code>id_</code></a> — autofit · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md
 ```
 
 </details>
@@ -3524,14 +3539,15 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2027-01-01 | filed | <a href="draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md">The smooth Delaunay options: A100 times, Nautilus and more lenses</a> |
 | 2027-01-01 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autoarray/one_colour_regularized_model_still_cannot_be_factorized.md">One colour-regularized model still cannot be factorized</a> |
+| 2027-01-01 | issued | <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autofit/database_fit_reloaded_from_two_samples.md">A finished fit reloaded from the database may have the wrong width</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/arctic_express_equal_to_rows_minus_one.md">arctic: add_cti returns wrong values when express is the number of…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they…</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/libraries/tests_that_check_nothing.md">Tests which run code and check nothing: give them their assertion</a> |
@@ -3541,14 +3557,13 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md">Mind dashboard and cloud shift check: small faults left after…</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/linear_light_profile_guides_quote_old_values.md">Linear light profile guides quote values the scripts no longer print</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md">Heart: the JAX compile cache of CI misses on another CPU…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/factor_vjp_true_has_no_gradient.md">Factor(vjp=True) raises TypeError for its gradient</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md">EP with a database fails: a prior has no <code>id_</code></a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> |
 | 2026-12-31 | filed | <a href="draft/research/autolens_inference/compare_matern_with_adapt_regularization_on_rtu.md">Compare Matern with Adapt regularization on RTU meshes on a GPU</a> |
@@ -3774,6 +3789,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1920](https://github.com/PyAutoLabs/PyAutoFit/pull/1920) — `complete/2026/12/retire-unused-mapper-names.md`
 - [PyAutoFit#1906](https://github.com/PyAutoLabs/PyAutoFit/pull/1906) — `complete/2026/12/scraped-fits-with-the-same-name.md`
 - [PyAutoFit#1907](https://github.com/PyAutoLabs/PyAutoFit/pull/1907) — `complete/2026/12/sensitivity-and-ep-database-rows.md`
+- [PyAutoFit#1924](https://github.com/PyAutoLabs/PyAutoFit/pull/1924) — `complete/2027/01/ep-refuses-a-database.md`
 - [PyAutoFit#1922](https://github.com/PyAutoLabs/PyAutoFit/pull/1922) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 - [PyAutoFit#1923](https://github.com/PyAutoLabs/PyAutoFit/pull/1923) — `complete/2027/01/warn-completed-fit-of-other-data.md`
 

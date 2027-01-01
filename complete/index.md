@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3143 records across 13 buckets.
+3144 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -126,6 +126,7 @@ markers; everything below GENERATED is rebuilt.
 - [colour-regularized-likelihood-rejects-a-third-of-its-prior](2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md)
 - [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
 - [delta-ellipticity-sign](2027/01/delta-ellipticity-sign.md)
+- [ep-refuses-a-database](2027/01/ep-refuses-a-database.md)
 - [extract-attribute-none-if-first-galaxy-lacks-it](2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md)
 - [homeostasis-shift-2026-12-31-pm2](2027/01/homeostasis-shift-2026-12-31-pm2.md)
 - [image-count-p0a-point-source-bugs](2027/01/image-count-p0a-point-source-bugs.md)
