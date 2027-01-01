@@ -229,10 +229,16 @@
    "path": "/home/shift-wt/autogalaxy_visualization",
    "minutes": 60,
    "started": "2027-01-01T21:47:48Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:59:52Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autogalaxy_visualization/pull/9",
+    "https://github.com/PyAutoLabs/autolens_visualization/pull/30",
+    "https://github.com/PyAutoLabs/autogalaxy_assistant/pull/56",
+    "https://github.com/PyAutoLabs/autolens_assistant/pull/220",
+    "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/158"
+   ],
+   "note": "data_no_ellipse gone from five repositories; the re-render was already done in December; both assistants keep 5 Dynesty steps; review to come",
    "keys": []
   },
   {
@@ -261,6 +267,20 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:58:15Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-d",
+   "process": "growth",
+   "task": "Review of PyAutoBrain#986",
+   "repos": [],
+   "path": "",
+   "minutes": 45,
+   "started": "2027-01-01T21:59:53Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -397,10 +417,17 @@
    "open": false,
    "line": "1 commit(s) in /home/user/wt/autogalaxy_workspace on no remote branch, the oldest 10 min old: push them",
    "reflex": "work-not-pushed"
+  },
+  "two-writers:/home/shift-review/review-b-PyAutoFit": {
+   "first": "2027-01-01T21:59:34Z",
+   "times": 1,
+   "open": true,
+   "line": "6 changed file(s) in /home/shift-review/review-b-PyAutoFit and no live worker holds PyAutoFit",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:57:58Z",
+ "last-check": "2027-01-01T21:59:38Z",
  "closed": null,
- "saved": "2027-01-01T21:58:15Z"
+ "saved": "2027-01-01T21:59:53Z"
 }
