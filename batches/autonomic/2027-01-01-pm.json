@@ -195,10 +195,13 @@
    "path": "/home/shift-wt/autofit_inference",
    "minutes": 60,
    "started": "2027-01-01T21:45:33Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:15:23Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autofit_inference/pull/30",
+    "https://github.com/PyAutoLabs/autofit_workspace/pull/191"
+   ],
+   "note": "NSS 800 live points registered with a provisional timeout of 1229 s; autofit_workspace shows the new Dynesty default (merge after PyAutoFit#1925); the smoke test was already seeded on 28 December, so no PR there; review to come",
    "keys": []
   },
   {
@@ -329,6 +332,20 @@
    "path": "",
    "minutes": 50,
    "started": "2027-01-01T22:15:10Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-f",
+   "process": "growth",
+   "task": "Review of autofit_inference#30, autofit_workspace#191 and the new commits of PyAutoLens#1008",
+   "repos": [],
+   "path": "",
+   "minutes": 40,
+   "started": "2027-01-01T22:15:23Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -491,5 +508,5 @@
  "stopped": false,
  "last-check": "2027-01-01T22:14:57Z",
  "closed": null,
- "saved": "2027-01-01T22:15:10Z"
+ "saved": "2027-01-01T22:15:23Z"
 }
