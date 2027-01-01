@@ -143,10 +143,12 @@
    "path": "/home/shift-wt/autolens_workspace",
    "minutes": 90,
    "started": "2027-01-01T21:28:53Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:47:47Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autolens_workspace/pull/783"
+   ],
+   "note": "Two scripts show the fitted model; cluster example checks that every observed image is reproduced; Dynesty examples keep 5 steps; shapelets script un-parked (5 to 9 s in smoke); review to come",
    "keys": []
   },
   {
@@ -207,6 +209,26 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:45:46Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "sweep",
+   "process": "growth",
+   "task": "draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid; walks=5 for Dynesty in the two assistants",
+   "repos": [
+    "autogalaxy_visualization",
+    "autolens_visualization",
+    "autogalaxy_assistant",
+    "autolens_assistant",
+    "euclid_strong_lens_modeling_pipeline"
+   ],
+   "path": "/home/shift-wt/autogalaxy_visualization",
+   "minutes": 60,
+   "started": "2027-01-01T21:47:48Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -334,12 +356,12 @@
    "first": "2027-01-01T21:45:27Z",
    "times": 1,
    "open": true,
-   "line": "3 commit(s) in /home/user/wt/autolens_workspace on no remote branch, the oldest 10 min old: push them",
+   "line": "5 commit(s) in /home/user/wt/autolens_workspace on no remote branch, the oldest 11 min old: push them",
    "reflex": "work-not-pushed"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:45:27Z",
+ "last-check": "2027-01-01T21:47:21Z",
  "closed": null,
- "saved": "2027-01-01T21:45:46Z"
+ "saved": "2027-01-01T21:47:48Z"
 }
