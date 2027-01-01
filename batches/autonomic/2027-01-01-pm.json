@@ -313,6 +313,22 @@
    "path": "/home/shift-wt/PyAutoLens",
    "minutes": 30,
    "started": "2027-01-01T22:09:56Z",
+   "ended": "2027-01-01T22:15:10Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1008"
+   ],
+   "note": "Line-of-sight fields tested; only the lens plane is searched for the mass centre, so a source mass no longer stands for it; head b207dd28, 675 passed; the new commits still need a second look",
+   "keys": []
+  },
+  {
+   "name": "review-e",
+   "process": "growth",
+   "task": "Review of autolens_workspace#783, autogalaxy_workspace#304 and the five data_no_ellipse pull requests",
+   "repos": [],
+   "path": "",
+   "minutes": 50,
+   "started": "2027-01-01T22:15:10Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -473,7 +489,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:09:48Z",
+ "last-check": "2027-01-01T22:14:57Z",
  "closed": null,
- "saved": "2027-01-01T22:09:56Z"
+ "saved": "2027-01-01T22:15:10Z"
 }
