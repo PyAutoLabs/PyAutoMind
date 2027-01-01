@@ -8,6 +8,6 @@ Shipped 2027-01-01 on the human's "1 looks good prm": PyAutoLabs/PyAutoArray#813
 
 **Not tested:** a GPU, and the workspace smoke tests.
 
-**Follow-ups:** `draft/research/autolens_profiling/time_the_certified_jax_solver_on_a.md` (GPU) and `draft/bug/autoarray/colour_regularized_likelihood_rejects_a_third_of_its_prior.md` (the exceptions; cause found).
+**Follow-ups:** `draft/research/autolens_profiling/time_the_certified_jax_solver_on_a.md` (GPU) and `complete/2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md` (the exceptions; fixed).
 
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/813
