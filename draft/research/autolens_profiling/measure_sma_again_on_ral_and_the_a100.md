@@ -22,4 +22,4 @@ Split out of `complete/2026/12/sma-dataset-contains-no-signal.md` (PyAutoLabs/au
 - 29 parity witnesses, 32 runtime rows, 54 breakdowns and 8 `gradient.json` files under `results/interferometer/*/sma` and `results/datacube/*/sma`. Some may be superseded already: measure only the current ones.
 - **Delaunay timings do change:** the numba likelihood is 60% to 75% slower on one CPU core, because the positive-only solve does more work. The rectangular numba likelihood and Gaussian light on JAX are unchanged there. The A100 was not measured.
 
-Delaunay gradients: check what `make_delaunay_smooth` has done first.
+Delaunay gradients: read `complete/2027/01/make-delaunay-smooth.md` first.

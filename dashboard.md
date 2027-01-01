@@ -11,9 +11,9 @@
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 32 |
-| [In flight](#in-flight) | 12 |
+| [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 314 |
+| [Backlog](#backlog) | 315 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 79 |
 
@@ -1766,14 +1766,6 @@ Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed
 
 </details>
 
-<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — library PR merged 2027-01-01, issue closed by it; the PR of the scripts (autolens_profiling#606) is open, and the close-out waits… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/811">PyAutoArray#811</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/606">autolens_profiling#606</a> — ⏳ pending release: PyAutoArray</summary>
-
-```
-Use the start-dev skill. active/make_delaunay_smooth.md
-```
-
-</details>
-
 <details><summary>📋 <a href="active/make_the_source_adapt_image_hilbert_image.md">Make the source adapt image / Hilbert image mesh adapt well…</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/714">issue #714</a> — issued 2026-11-25 — research (phases 1-2 run in the science project Science/development/adapt_snr_cap; no claim/worktree until gate 2)</summary>
 
 ```
@@ -1873,7 +1865,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-195 listed here · 119 under Epics. Lanes: any 231 · ral 29 · local-dev 26 · wsl-data 23 · gpu 3
+196 listed here · 119 under Epics. Lanes: any 232 · ral 29 · local-dev 26 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -2305,7 +2297,7 @@ Use the start-dev skill. draft/feature/pyautomemory/reading-queue-token-manageme
 </details>
 
 <details>
-<summary><b>research</b> — 37</summary>
+<summary><b>research</b> — 38</summary>
 
 <details><summary>📋 <a href="draft/research/autofit_inference/search_ext_b5c2a_rerun.md"><code>@autofit_inference</code> B5c-2a-rerun: re-pilot the 80 Emcee/Zeus rows lost to the harness bug…</a> — autofit_inference · medium · supervised · high</summary>
 
@@ -2415,6 +2407,14 @@ Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_d
 
 ```
 Use the start-dev skill. draft/research/autofit/nautilus_bound_rejection_adaptsplit_interferometer.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md">The smooth Delaunay options: A100 times, Nautilus and more lenses</a> — autolens_profiling · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md
 ```
 
 </details>
@@ -3511,6 +3511,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2027-01-01 | filed | <a href="draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md">The smooth Delaunay options: A100 times, Nautilus and more lenses</a> |
 | 2027-01-01 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens/extract_attribute_none_if_first_galaxy_lacks_it.md">extract_attribute returns None for every galaxy when the first one…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md">delta_ellipticity: the saved error is always negative, and arctic 2.7…</a> |
@@ -3520,12 +3521,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autoarray/colour_regularized_likelihood_rejects_a_third_of_its_prior.md">The colour-regularized joint likelihood raises for about a third of…</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/libraries/tests_that_check_nothing.md">Tests which run code and check nothing: give them their assertion</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/maintenance/libraries/tests_that_check_nothing.md">Tests which run code and check nothing: give them their assertion</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/standard_shapelets_have_no_prior_config.md">Standard shapelets have no prior config: a model of one has nothing…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens/potential_correction_redshift_checks_differ.md">Potential correction refuses some lenses it could fit, and imaging…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/numpy_mge_fit_with_jax_parameters_unhashable.md">NumPy fit of a multi-Gaussian expansion fails when its parameters are…</a> |
@@ -3535,12 +3536,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/sersic_core_radius_break_defaults_differ.md">Give every cored light profile one default radius_break, 0.025</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/factor_vjp_true_has_no_gradient.md">Factor(vjp=True) raises TypeError for its gradient</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md">EP with a database fails: a prior has no <code>id_</code></a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md">EP with a database fails: a prior has no <code>id_</code></a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md">Config loaded by two threads at once: KeyError, or the default…</a> |
@@ -3550,17 +3551,16 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/maintenance/autofit/blackjax_smc_step_not_jitted.md">BlackJAX SMC: the step is not compiled as a whole</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md">BLAS thread guard phase 2: batch templates that ask for one thread…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> |
-| 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
 | 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autoarray/blur_two_gaussian_images_in_each_transform.md">Blur two Gaussian images in each Fourier transform</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md">Measure the committed sma results again, now that the dataset has…</a> |
-| 2026-12-28 | issued | <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> |
 | 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md">Do the large Delaunay jumps with several galaxies disturb a nested…</a> |
 | 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
@@ -3722,7 +3722,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 **PyAutoArray**
 
-- [PyAutoArray#811](https://github.com/PyAutoLabs/PyAutoArray/pull/811) — `active/make_delaunay_smooth.md`
 - [PyAutoArray#792](https://github.com/PyAutoLabs/PyAutoArray/pull/792) — `complete/2026/12/adapt-fixed-jitter-wrong-at-tiny-coefficients.md`
 - [PyAutoArray#799](https://github.com/PyAutoLabs/PyAutoArray/pull/799) — `complete/2026/12/adapt-smooth-ray-counts.md`
 - [PyAutoArray#796](https://github.com/PyAutoLabs/PyAutoArray/pull/796) — `complete/2026/12/cloud-adaptation-shift-20261227.md`
@@ -3741,6 +3740,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#810](https://github.com/PyAutoLabs/PyAutoArray/pull/810) — `complete/2026/12/regularized-mge-evidence-terms.md`, `complete/2026/12/rtu-kernel-table.md`
 - [PyAutoArray#802](https://github.com/PyAutoLabs/PyAutoArray/pull/802) — `complete/2026/12/smooth-ray-counts-default.md`
 - [PyAutoArray#812](https://github.com/PyAutoLabs/PyAutoArray/pull/812) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
+- [PyAutoArray#811](https://github.com/PyAutoLabs/PyAutoArray/pull/811) — `complete/2027/01/make-delaunay-smooth.md`
 
 **PyAutoFit**
 
