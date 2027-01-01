@@ -8,7 +8,7 @@ Shipped 2027-01-01 on the human's "Yes and prm": PyAutoLabs/PyAutoArray#814. Hea
 - **Fits of the simulated dataset were not affected:** the errors start 36,000 below the best log likelihood. Faint sources were not tried.
 - **The jumps of both joint likelihoods are flips of one edge of the Delaunay triangulation**, in all 15 followed. They are not part of this fix. See `draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md`.
 
-**Not done:** draw 122 still fails for a reason in the joint solver which was not studied. Nothing was timed on a GPU, and the workspace smoke tests were not run. The corrected README of the results is on the branch `claude/serene-ritchie-xcte1i` of autolens_profiling, without a pull request yet.
+**Not done:** draw 122 still fails for a reason in the joint solver which was not studied. Nothing was timed on a GPU, and the workspace smoke tests were not run. The README of the results was corrected in PyAutoLabs/autolens_profiling#607.
 
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/814
 
