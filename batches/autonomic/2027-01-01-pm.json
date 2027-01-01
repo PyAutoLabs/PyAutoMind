@@ -105,10 +105,12 @@
    "path": "/home/user/wt/PyAutoBrain",
    "minutes": 75,
    "started": "2027-01-01T21:15:24Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:41:17Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/986"
+   ],
+   "note": "Release check lists unread repos as unknown; three dashboard bugs fixed (goal 1); three false alarms of the shift check fixed; 6914 tests passed; review to come",
    "keys": []
   },
   {
@@ -155,6 +157,20 @@
    "path": "/home/shift-wt/autogalaxy_workspace",
    "minutes": 60,
    "started": "2027-01-01T21:38:02Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-a",
+   "process": "growth",
+   "task": "Review of PyAutoGalaxy#943 and PyAutoCTI#142",
+   "repos": [],
+   "path": "",
+   "minutes": 45,
+   "started": "2027-01-01T21:41:17Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -273,7 +289,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:37:36Z",
+ "last-check": "2027-01-01T21:41:13Z",
  "closed": null,
- "saved": "2027-01-01T21:38:02Z"
+ "saved": "2027-01-01T21:41:17Z"
 }
