@@ -245,6 +245,22 @@
    "path": "/home/shift-wt/PyAutoGalaxy",
    "minutes": 20,
    "started": "2027-01-01T21:56:19Z",
+   "ended": "2027-01-01T21:58:15Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/943"
+   ],
+   "note": "Multipoles zeroed one component at a time convert again; head c30cb141, 508 chaining tests passed",
+   "keys": []
+  },
+  {
+   "name": "review-c",
+   "process": "growth",
+   "task": "Review of PyAutoLens#1008, and of PyAutoGalaxy#943 commit c30cb141",
+   "repos": [],
+   "path": "",
+   "minutes": 45,
+   "started": "2027-01-01T21:58:15Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -384,7 +400,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:55:52Z",
+ "last-check": "2027-01-01T21:57:58Z",
  "closed": null,
- "saved": "2027-01-01T21:56:19Z"
+ "saved": "2027-01-01T21:58:15Z"
 }
