@@ -1,3 +1,15 @@
+# The point-source examples keep observed images down to magnification 0.1 again
+
+Shipped 2027-01-01 on the human's "yes make the settings change, open both PRs and merge once green": PyAutoLabs/autolens_workspace#781 and PyAutoLabs/autolens_profiling#608. Phase 0B part 1 of the `image-count` epic. No issue.
+
+- **Why.** autolens_workspace#779 raised the solver's magnification threshold to 0.5. It then deletes any observed image fainter than that, and the fit rejects the correct lens model (6.9 to -1717 in log likelihood for one double).
+- **Change.** Threshold 0.5 to 0.1 in 13 examples, their notebooks and four profiling scripts; precision stays 1e-5; pinned log likelihoods unchanged.
+- **Not done.** The 0.07" starting grid, approved at "about three times" the time, costs five to six times on a full likelihood and was not applied. Ruling R1 then chose the certified solver: `draft/feature/autolens/certified_solver_mass_field_shear.md`.
+
+Phase 0A, the two bug fixes, is `complete/2027/01/image-count-p0a-point-source-bugs.md`.
+
+## Original prompt
+
 # Image-count phase 0: stop the solver settings losing observed images, and fix two point-source bugs
 
 Type: bug
@@ -32,4 +44,4 @@ Evidence: `image_count_epic_surveys/00_review.md`, findings 1 and 2 and the bug 
 ## 0B — autolens_workspace and autolens_profiling (needs ruling R1)
 
 1. Threshold 0.5 back to 0.1 in the 13 examples of autolens_workspace#779 and the scripts of autolens_profiling#604, keeping precision 1e-5: MERGED 2027-01-01, autolens_workspace#781 and autolens_profiling#608. The pinned log likelihoods do not change.
-2. Still to do, after R1: a solver or grid that finds the faint image of a lopsided double in those examples. The options and their cost are in the ledger. Then the notebooks, the pins if they move, new timings, and a check that every example still returns the observed number of images.
+2. A solver that finds the faint image of a lopsided double: R1 ruled 2027-01-01, its own prompt is `draft/feature/autolens/certified_solver_mass_field_shear.md`.

@@ -693,10 +693,10 @@ Continue the 'Image counts — how point-source and cluster fits handle extra, m
 
 </details>
 
-<details><summary>📋 <a href="draft/feature/autolens/image_count_p0_solver_settings_and_bugs.md">Image-count phase 0: stop the solver settings losing observed images, and fix…</a> — autolens · medium · supervised · high</summary>
+<details><summary>📋 <a href="draft/feature/autolens/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the point-source…</a> — autolens · medium · supervised · high</summary>
 
 ```
-Use the start-dev skill. draft/feature/autolens/image_count_p0_solver_settings_and_bugs.md
+Use the start-dev skill. draft/feature/autolens/certified_solver_mass_field_shear.md
 ```
 
 </details>

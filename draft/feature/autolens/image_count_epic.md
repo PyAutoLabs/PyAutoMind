@@ -35,8 +35,8 @@ One at a time, library first. Later prompts are filed when they are reached.
 
 ### Phase 0 — stop losing observed images; two bugs (PyAutoLens, autolens_workspace, autolens_profiling) — no dependencies
 - 0A PyAutoLens: the `PairAll` overflow and the dropped `plane_redshift`.
-- 0B autolens_workspace and autolens_profiling: (1) solver threshold back from 0.5 to 0.1 in the examples which fit point sources, with the text that explains it; (2) a solver that finds the faint image of a lopsided double. Part 2 needs R1.
-- Prompt: `image_count_p0_solver_settings_and_bugs.md`.
+- 0B autolens_workspace and autolens_profiling: (1) solver threshold back from 0.5 to 0.1 in the examples which fit point sources, with the text that explains it; (2) a solver that finds the faint image of a lopsided double. 
+- Records: `complete/2027/01/image-count-p0a-point-source-bugs.md` and `image-count-p0b-threshold.md` (0A and 0B part 1, merged). Prompt: `certified_solver_mass_field_shear.md` (0B part 2, next).
 - Size: small to medium.
 
 ### Phase 1 — image-count check before and after a fit (PyAutoLens) — depends on 0
@@ -65,7 +65,7 @@ One at a time, library first. Later prompts are filed when they are reached.
 
 | | Question | Recommendation | State |
 |---|---|---|---|
-| R1 | How should the examples find the faint image of a lopsided double? | First approved as a 0.07″ grid at "about three times" the time. Measured on a full likelihood it is five to six times, so it was not applied. Options below | OPEN: grid. Threshold back to 0.1 ruled 2027-01-01 |
+| R1 | How should the examples find the faint image of a lopsided double? | First approved as a 0.07″ grid at "about three times" the time. Measured on a full likelihood it is five to six times, so it was not applied. Options below | RULED 2027-01-01: threshold back to 0.1; teach the certified solver `MassField` shear, then switch the examples to it |
 | R2 | The opt-in form | `PairRepeat` policy rather than a new class | OPEN, before phase 2 |
 | R3 | Changing defaults | Decide on phase 3's results | OPEN, before phase 4 |
 | R4 | Source-position prior | Both classes together, behind a switch, off at first | OPEN, before phase 5 |
@@ -92,6 +92,7 @@ The certified solver is the best of these where it applies. It refuses fields su
 
 - 2027-01-01 — filed after the review. 0A written on PyAutoLens `claude/serene-maxwell-hdbth0`, no PR. R1 to R4 open.
 - 2027-01-01 — 0A MERGED, PyAutoLens#1006 (record `complete/2027/01/image-count-p0a-point-source-bugs.md`). 0B part 1, threshold back to 0.1: autolens_workspace#781 and autolens_profiling#608 MERGED the same day, CI green. The 0.07″ grid was not applied: see R1.
+- 2027-01-01 — R1 ruled ("yes add MassField shear support, then switch the examples"). Filed `certified_solver_mass_field_shear.md` for a new session; a throwaway version agreed with a 0.04″ triangle grid on 40 of 40 sheared lenses.
 
 ## Original request
 
