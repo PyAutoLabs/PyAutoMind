@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 11 |
+| [Autopilot](#autopilot) | 0 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 11 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_11 queued · 0 questions_
+_LIVE · 0 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,9 +92,11 @@ _11 queued · 0 questions_
 
 _(no open questions)_
 
-**Shift**
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 0 in progress · 0 awaiting review)
 
-_(last shift 2026-12-31-pm2 — ended)_
+Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
+
+_(nothing to review yet)_
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
