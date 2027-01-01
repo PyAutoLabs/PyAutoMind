@@ -6,7 +6,7 @@ Cloud shift 2026-12-31-pm (`batches/2026-12-31-pm.md`). Merged on the human's co
 
 - **What changed:** a stopped NSS or MultiStart fit with a database resumes from its checkpoint. Every search now compares its checkpoint with the current data before it resumes, with or without a database, and refuses other data. That costs one or two likelihood calls, or one batch for Nautilus with JAX.
 - **For users:** a stopped fit whose likelihood is not reproducible to 1e-5 (relative) can be refused. It was not tested on a GPU.
-- **Not done:** a completed fit rerun with other data, `draft/bug/autofit/completed_folder_fit_loads_old_result_for_other_data.md`.
+- **Done later:** a completed fit rerun with other data, `complete/2027/01/warn-completed-fit-of-other-data.md`.
 
 ## Original prompt
 

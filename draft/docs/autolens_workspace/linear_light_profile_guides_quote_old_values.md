@@ -15,7 +15,7 @@ Unattended: ready
 Lane: any
 Filed: 2026-12-31
 
-Do this after the PyAutoGalaxy change "Give every cored light profile one default radius_break, 0.025" is merged, because it changes these values. The two intensities were wrong before it too. Measured on 2026-12-31 with both defaults, on datasets simulated that day:
+PyAutoGalaxy#942 (one default `radius_break` of 0.025, merged 2027-01-01) changes these values. Do this after it is released. The two intensities were wrong before it too. Measured on 2026-12-31 with both defaults, on datasets simulated that day:
 
 | Guide (`scripts/...`) | Text says | Prints, 0.01 | Prints, 0.025 |
 |---|---|---|---|

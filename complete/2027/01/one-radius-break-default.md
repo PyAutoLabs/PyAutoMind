@@ -1,3 +1,15 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/942
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/942
+
+Ruled by the human on 2026-12-31 ("yes", one default; 0.025 confirmed with "3 yes that's fine"). Merged on the human's `/prm`. Reviewed by a separate agent.
+
+- **What changed:** all 15 cored profile classes have a default `radius_break` of 0.025, which model fits already used.
+- **For users:** a cored profile made by hand without `radius_break` is brighter as a whole (1.05, 1.36 and 2.12 times at a Sersic index of 1, 2 and 4, for an effective radius of 0.6), and the deflections of the mass versions grow by about the same. Free cored profiles in a model fit are unchanged. A model with a fixed cored profile made by hand gets a new identifier, so its fit starts again.
+- **Not done:** the guides which quote old values, `draft/docs/autolens_workspace/linear_light_profile_guides_quote_old_values.md`.
+
+## Original prompt
+
 # Give every cored light profile one default radius_break, 0.025
 
 Type: bug

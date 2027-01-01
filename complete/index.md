@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3136 records across 13 buckets.
+3138 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -129,6 +129,8 @@ markers; everything below GENERATED is rebuilt.
 - [joint-likelihoods-one-factorization](2027/01/joint-likelihoods-one-factorization.md)
 - [lazy-config-load-is-not-thread-safe](2027/01/lazy-config-load-is-not-thread-safe.md)
 - [make-delaunay-smooth](2027/01/make-delaunay-smooth.md) — the jumps of a Delaunay likelihood can be removed, but RTU stays the better mesh for gradient searches. `Delau…
+- [one-radius-break-default](2027/01/one-radius-break-default.md)
+- [warn-completed-fit-of-other-data](2027/01/warn-completed-fit-of-other-data.md)
 - [workspace-prior-configs-drop-variant-duplicates](2027/01/workspace-prior-configs-drop-variant-duplicates.md)
 
 ## 2026/12
