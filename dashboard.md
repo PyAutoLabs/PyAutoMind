@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 13 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 14 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -104,7 +104,7 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `lensws` — awaiting review — draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_valu…
 - `galaxyws` — awaiting review — draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_aut…
 - `review-a` — awaiting review — Review of PyAutoGalaxy#943 and PyAutoCTI#142
-- `small` — in progress — draft/feature/autofit_inference/nss_800_live_points_next_wave; draft/te…
+- `small` — awaiting review — draft/feature/autofit_inference/nss_800_live_points_next_wave; draft/te…
 - `review-b` — awaiting review — Review of PyAutoFit#1925
 - `sweep` — awaiting review — draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_e…
 - `galaxy-2` — awaiting review — PyAutoGalaxy#943: finding of its review
@@ -113,6 +113,7 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `fit-2` — in progress — PyAutoFit#1925: findings of its review
 - `lens-2` — awaiting review — PyAutoLens#1008: findings of its review
 - `review-e` — in progress — Review of autolens_workspace#783, autogalaxy_workspace#304 and the five…
+- `review-f` — in progress — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
