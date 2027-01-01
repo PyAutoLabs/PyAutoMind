@@ -92,7 +92,7 @@ _LIVE · 3 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 3 in progress · 21 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 3 in progress · 22 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -115,11 +115,12 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `review-e` — awaiting review — Review of autolens_workspace#783, autogalaxy_workspace#304 and the five…
 - `review-f` — awaiting review — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
 - `brain-2` — awaiting review — PyAutoBrain#986: findings of its review
-- `review-b2` — in progress — Second look at PyAutoFit#1925, commits after 1cd36021
+- `review-b2` — awaiting review — Second look at PyAutoFit#1925, commits after 1cd36021
 - `ws-2` — awaiting review — autolens_workspace#783 and autogalaxy_workspace#304: findings of their…
 - `review-d2` — in progress — Second look at PyAutoBrain#986, commits after f41a604d
 - `lens-3` — in progress — PyAutoLens#1008: findings of its second review
 - `small-2` — awaiting review — autofit_inference#30 and autofit_workspace#191: findings of their review
+- `fit-3` — in progress — PyAutoFit#1925: findings of its second review
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
