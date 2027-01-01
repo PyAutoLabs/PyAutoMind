@@ -414,10 +414,10 @@
    "path": "",
    "minutes": 25,
    "started": "2027-01-01T22:32:24Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:44:05Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoBrain#986 at 083425e3: five findings closed, no must-fix; one should-fix sent back (prose directly under a header can be read as a header field; no current draft is hit)",
    "keys": []
   },
   {
@@ -486,6 +486,22 @@
    "outcome": "done",
    "prs": [],
    "note": "PyAutoLens#1008 code CLEAN at 198231da; two incomplete sentences in the body, corrected by the supervisor",
+   "keys": []
+  },
+  {
+   "name": "brain-3",
+   "process": "growth",
+   "task": "PyAutoBrain#986: finding of its second review",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/shift-wt/PyAutoBrain",
+   "minutes": 20,
+   "started": "2027-01-01T22:44:06Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
    "keys": []
   }
  ],
@@ -656,7 +672,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:42:29Z",
+ "last-check": "2027-01-01T22:44:02Z",
  "closed": null,
- "saved": "2027-01-01T22:42:31Z"
+ "saved": "2027-01-01T22:44:06Z"
 }
