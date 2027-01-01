@@ -87,10 +87,12 @@
    "path": "/home/user/wt/PyAutoLens",
    "minutes": 60,
    "started": "2027-01-01T21:15:24Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:38:01Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1008"
+   ],
+   "note": "Shears and sheets no longer count as the mass centre; imaging and interferometer potential correction accept and refuse the same lenses; one test which held the old fault replaced; review to come",
    "keys": []
   },
   {
@@ -137,6 +139,22 @@
    "path": "/home/shift-wt/autolens_workspace",
    "minutes": 90,
    "started": "2027-01-01T21:28:53Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "galaxyws",
+   "process": "growth",
+   "task": "draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy; walks=5 for Dynesty",
+   "repos": [
+    "autogalaxy_workspace"
+   ],
+   "path": "/home/shift-wt/autogalaxy_workspace",
+   "minutes": 60,
+   "started": "2027-01-01T21:38:02Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -255,7 +273,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:28:46Z",
+ "last-check": "2027-01-01T21:37:36Z",
  "closed": null,
- "saved": "2027-01-01T21:28:53Z"
+ "saved": "2027-01-01T21:38:02Z"
 }
