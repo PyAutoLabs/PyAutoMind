@@ -1,3 +1,9 @@
+- completed: 2026-11-08
+
+Retired on the human's command in chat (2027-01-01). The work was already done: autolens_workspace commit 8a5611ae (2026-11-08) rewrote the section to show the adaptive step of PyAutoGalaxy#593. Checked on main: the section says that the adaptive Hessian agrees with both oracles, and no longer says "not fixed".
+
+## Original prompt
+
 # Update the multi_plane guide's Richardson-step warning once the adaptive Hessian ships
 
 Type: docs

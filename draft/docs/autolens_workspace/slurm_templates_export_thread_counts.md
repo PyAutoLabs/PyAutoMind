@@ -23,3 +23,5 @@ Phase 1 is PyAutoNerves#234 and PyAutoFit#1921: worker processes of a search are
 - Say that a node with a tight limit on processes (`ulimit -u`) needs `OPENBLAS_NUM_THREADS=1` before Python starts: the main process and a Nautilus neural network start all threads, as they did before.
 
 Source: cloud shift 2026-12-31-pm, PyAutoFit#1921.
+
+**Built on 2027-01-01, not merged:** branch `claude/quirky-mayer-ohrtpo` of autolens_workspace and autogalaxy_workspace. Do not start it again. The templates set one thread, `NUMBA_NUM_THREADS` too because `setup="auto"` sets every library to it. With this a worker has 1 thread with the released libraries (4 before). `auto_setup.py` describes PyAutoFit#1921, so merge autolens_workspace after the next release.
