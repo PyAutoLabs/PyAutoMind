@@ -1,3 +1,16 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoNerves/pull/235
+- pending-release: PyAutoNerves@https://github.com/PyAutoLabs/PyAutoNerves/pull/235
+
+Fixed from chat, no issue. Merged on the human's command ("Prm and merge once CI is green"). No independent review.
+
+- **What changed:** what `Config` loads is kept with the list of configs it came from, and is added only once it is complete. Four threads on a fresh `Config`: 600 of 600 reads right, before 302 (started together) and 587 (spread over 20 ms).
+- **No lock, on purpose:** a forked search worker could inherit a held one and hang.
+- **Looked at:** `prior_config` had the same pattern and is done the same way. The caches of `RecursiveConfig` and `parse_cache` are assigned complete, so they needed nothing.
+- **Not covered:** two threads which call `push` at the same time can still lose one of the two paths.
+
+## Original prompt
+
 # Config loaded by two threads at once: KeyError, or the default in place of the user's value
 
 Type: bug

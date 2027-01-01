@@ -1,3 +1,17 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/941
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/941
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1005
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/1005
+
+Fixed from chat, no issue. Merged on the human's command ("Prm and merge once CI is green"). No independent review.
+
+- **What changed:** `Galaxy`, `Galaxies`, `MassProfile` and `Tracer` share one function for `extract_attribute`. The order of the galaxies does not matter, and `filter_nones` works, on `Galaxies` too.
+- **Found on the way and fixed:** an integer value gave `None` and hid the values after it; `Galaxy` left out values of 0.0; coordinates raised a `ValueError` if one profile had none.
+- **Not done:** `positions_likelihood_from` takes the shear's centre if it is first, `draft/bug/autolens/mass_centre_distance_uses_the_shear_centre.md`.
+
+## Original prompt
+
 # extract_attribute returns None for every galaxy when the first one lacks the attribute
 
 Type: bug

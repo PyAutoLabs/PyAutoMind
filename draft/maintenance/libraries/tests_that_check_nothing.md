@@ -26,7 +26,7 @@ Such a test hid a sign error in PyAutoCTI (`draft/bug/autocti/delta_ellipticity_
 **Write the expected value from first principles, never from the present output.** A worker did so for the first group and each one passes.
 
 - PyAutoGalaxy: `test_power_law.py:35`, `test_sersic_gradient.py:103` (a comparison without `assert`) and `:222` (Keeton integrals); `test_light_and_mass_profiles.py:261-518`, ten tests which compare `lmp` with itself, should compare with `mp`; `test_transform_rotate_back.py:37` compares a value with itself; `test_galaxy.py:703`, where `sub_size=2` is ignored and 4 used.
-- PyAutoLens: `test_regressions.py:64` (four images), `test_tracer.py:840`.
+- PyAutoLens: `test_regressions.py:64` (four images). `test_tracer.py:840` is done (PyAutoLens#1005).
 - PyAutoNerves: `test_fitsable.py:67` cannot fail; a leak made on purpose passes.
 - PyAutoFit: `test_parallel.py:17`, `test_mle_plotters.py:45`, `test_scrape_name.py:230` and `243`, `test_concise.py:99`, `test_freeze.py:78`, `test_take_attributes.py:255`; `inttest.py` is not collected, and 14 tests are switched off by the name `_test_*`.
 - PyAutoArray: `test_matern_adapt_kernel.py:9` computes a matrix of NaN, because its signals exceed 1; with signals up to 1 it matches an independent formula.
