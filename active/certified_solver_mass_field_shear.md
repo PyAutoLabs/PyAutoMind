@@ -21,6 +21,7 @@ Epic: image-count
 Phase: 0
 Parent: draft/feature/autolens/image_count_epic.md
 Filed: 2027-01-01
+Issued: 2027-01-01
 
 Phase 0B part 2 of the `image-count` epic; settles ruling R1. Library first: part A merges before part B opens.
 
