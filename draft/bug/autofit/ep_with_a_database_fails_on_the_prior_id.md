@@ -25,3 +25,5 @@ from `autofit/database/model/prior.py:104`, which reads each name of a prior's `
 - If it is: when the data of a factor have changed, the error of `check_completed_fit` tells the user to delete an output folder, which has no effect on a database. That text must then differ.
 
 Source: independent review of the completed-fit warning, cloud session 2026-12-31.
+
+**Built on 2027-01-01, not merged:** branch `claude/quirky-mayer-ohrtpo` of PyAutoFit. Do not start it again. EP now refuses a database at the start if a factor is fitted by a search, and says to use an output folder. Correcting `id_` alone is not enough: all factor searches of a run then share one row, which gave a median of 1.680 where the folder run gave 1.645, and the prior (1.25) when run again. `LaplaceOptimiser` with a database worked and still does. The witness above is for support of a database, which is not built.

@@ -65,7 +65,7 @@ code to copy — `gh_json` (`_board.py:136-150`), the overnight scrape
 putting the *measurement* there splits ownership against the doctrine, and the
 Brain "owns no state, no health checks". The Brain board's role is the morning
 headline: "N gates slowed / 1 hang flagged", chip → the Heart page. That row
-can ride `draft/feature/pyautobrain/brain_board_follow_ups.md`.
+can ride `complete/2027/01/brain-board-follow-ups.md`.
 
 ## How the timing information gets calculated and populated
 
@@ -261,7 +261,7 @@ follow. Representative payloads for this section:
 | `draft/test/workspaces/slowest_smoke_gate_scripts.md` | Kept — the "make entries cheaper" lever; becomes a standing chip |
 | `draft/test/pyautoheart/smoke_relevance_gate.md` | Kept — the "run less often" lever; becomes a standing chip |
 | `draft/feature/pyautohands/release_board_run_logs_enrichment.md` | Adjacent, not subsumed — mega-run pass/fail/timeout counts stay on the Hands board; this board links |
-| `draft/feature/pyautobrain/brain_board_follow_ups.md` | The Brain-board consumption row rides it |
+| `complete/2027/01/brain-board-follow-ups.md` | The Brain-board consumption row rides it |
 
 ## Implementation cautions (every board hit these)
 

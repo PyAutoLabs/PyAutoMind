@@ -13,7 +13,7 @@
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 313 |
+| [Backlog](#backlog) | 311 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 87 |
 
@@ -198,7 +198,7 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 72
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 71
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1887,7 +1887,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-193 listed here · 120 under Epics. Lanes: any 229 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
+191 listed here · 120 under Epics. Lanes: any 227 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -1938,7 +1938,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 47</summary>
+<summary><b>feature</b> — 46</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2032,14 +2032,6 @@ Use the start-dev skill. draft/feature/autofit_inference/nss_800_live_points_nex
 
 ```
 Use the start-dev skill. draft/feature/autolens_profiling/point_source_finer_triangle_grid.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/pyautobrain/brain_board_follow_ups.md">Brain board follow-ups: what real mornings surface</a> — pyautobrain · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/pyautobrain/brain_board_follow_ups.md
 ```
 
 </details>
@@ -3182,7 +3174,7 @@ Use the start-dev skill. draft/maintenance/science_projects/hardware_auto_select
 </details>
 
 <details>
-<summary><b>docs</b> — 24</summary>
+<summary><b>docs</b> — 23</summary>
 
 <details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
 
@@ -3212,14 +3204,6 @@ Use the start-dev skill. draft/docs/autogalaxy_workspace/interferometer_primary_
 
 ```
 Use the start-dev skill. draft/docs/autolens_workspace/linear_light_profile_guides_quote_old_values.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autolens_workspace/multi_plane_guide_richardson_warning_update.md">Update the multi_plane guide's Richardson-step warning once the adaptive Hessian ships</a> — autolens_workspace · small · safe · normal — ⏸ waits for: a PyAutoGalaxy release carrying PR#593 reaching the installed stack (workspace follows the released library, not main)</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens_workspace/multi_plane_guide_richardson_warning_update.md
 ```
 
 </details>

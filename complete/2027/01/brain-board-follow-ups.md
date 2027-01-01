@@ -1,3 +1,9 @@
+- completed: 2027-01-01
+
+Retired on the human's command in chat (2027-01-01), with no open work in it. Rounds 1 and 2 shipped on 2026-08-23, and its item 2 was overtaken on 2026-11-05. Not done, because no morning showed the need: hygiene sensors which run in CI (item 1). File a new draft for that, or for a new gap of the board.
+
+## Original prompt
+
 # Brain board follow-ups: what real mornings surface
 
 Type: feature

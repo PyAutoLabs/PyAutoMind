@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3140 records across 13 buckets.
+3142 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -122,6 +122,7 @@ markers; everything below GENERATED is rebuilt.
 ## 2027/01
 
 - [autolens-workspace-developer-stale-api-rot](2027/01/autolens-workspace-developer-stale-api-rot.md)
+- [brain-board-follow-ups](2027/01/brain-board-follow-ups.md)
 - [colour-regularized-likelihood-rejects-a-third-of-its-prior](2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md)
 - [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
 - [extract-attribute-none-if-first-galaxy-lacks-it](2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md)
@@ -1019,6 +1020,7 @@ markers; everything below GENERATED is rebuilt.
 - [model-bullet-parameter-count-drift](2026/11/model-bullet-parameter-count-drift.md)
 - [model-identifier-0d-array](2026/11/model-identifier-0d-array.md)
 - [model-pytree-fixed-attributes](2026/11/model-pytree-fixed-attributes.md)
+- [multi-plane-guide-richardson-warning-update](2026/11/multi-plane-guide-richardson-warning-update.md)
 - [multi_dataset_jax_likelihood_delaunay_wrong_likelihood](2026/11/multi_dataset_jax_likelihood_delaunay_wrong_likelihood.md) — retired, not fixed — the human answered Q29 "retire" (2026-11-26). The September −72070 vs 1995 mismatch never…
 - [multistart-gradient-quick-update](2026/11/multistart-gradient-quick-update.md) — already shipped — PyAutoFit#1556 (merged 2026-09-01) wires iterations_per_quick_update into the MultiStart gra…
 - [multistart-resume-cadence](2026/11/multistart-resume-cadence.md) — 2 → 100
