@@ -430,10 +430,12 @@
    "path": "/home/shift-wt/PyAutoLens",
    "minutes": 25,
    "started": "2027-01-01T22:37:02Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:41:05Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoLens/pull/1008"
+   ],
+   "note": "The first mass with a centre in front of the source gives the centre, whatever is listed before it; head 198231da, 688 passed; confirmation under way",
    "keys": []
   },
   {
@@ -466,6 +468,20 @@
    "path": "/home/shift-wt/PyAutoFit",
    "minutes": 25,
    "started": "2027-01-01T22:40:34Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-f2",
+   "process": "growth",
+   "task": "Confirm the last commits of PyAutoLens#1008",
+   "repos": [],
+   "path": "",
+   "minutes": 15,
+   "started": "2027-01-01T22:41:06Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -640,7 +656,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:40:25Z",
+ "last-check": "2027-01-01T22:40:55Z",
  "closed": null,
- "saved": "2027-01-01T22:40:34Z"
+ "saved": "2027-01-01T22:41:06Z"
 }
