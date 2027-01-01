@@ -100,15 +100,7 @@ _(last shift 2026-12-31-pm2 — ended)_
 
 ## Start here
 
-**Highest priority** (filed as `high`) — showing 12 of 13
-
-<details><summary>📋 <a href="draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md">delta_ellipticity: the saved error is always negative, and arctic 2.7 made…</a> — autocti · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md
-```
-
-</details>
+**Highest priority** (filed as `high`)
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -194,6 +186,14 @@ Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_la
 
 ```
 Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
 ```
 
 </details>
@@ -2638,14 +2638,6 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 <details>
 <summary><b>bug</b> — 40</summary>
 
-<details><summary>📋 <a href="draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md">delta_ellipticity: the saved error is always negative, and arctic 2.7 made…</a> — autocti · small · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
@@ -2674,6 +2666,14 @@ Use the start-dev skill. draft/bug/health_fixes/samples_parameter_paths.md
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/dpie_sph_analytical_hessian_cancels_near_centre.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/bug/autocti/delta_ellipticity_factor_four.md">delta_ellipticity of arctic 2.7 is four times the value the tests held</a> — autocti · small · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/bug/autocti/delta_ellipticity_factor_four.md
 ```
 
 </details>
@@ -3510,10 +3510,10 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2027-01-01 | filed | <a href="draft/bug/autolens/mass_centre_distance_uses_the_shear_centre.md">positions_likelihood_from measures the central image's distance from…</a> |
+| 2027-01-01 | filed | <a href="draft/bug/autocti/delta_ellipticity_factor_four.md">delta_ellipticity of arctic 2.7 is four times the value the tests held</a> |
 | 2027-01-01 | filed | <a href="draft/research/autolens_profiling/time_the_certified_jax_solver_on_a.md">Time the certified JAX solver on a GPU for joint likelihoods</a> |
 | 2027-01-01 | filed | <a href="draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md">The smooth Delaunay options: A100 times, Nautilus and more lenses</a> |
 | 2027-01-01 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md">delta_ellipticity: the saved error is always negative, and arctic 2.7…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/arctic_express_equal_to_rows_minus_one.md">arctic: add_cti returns wrong values when express is the number of…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> |
