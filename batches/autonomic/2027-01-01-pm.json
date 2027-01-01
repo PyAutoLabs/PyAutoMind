@@ -482,10 +482,10 @@
    "path": "",
    "minutes": 15,
    "started": "2027-01-01T22:41:06Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:42:31Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoLens#1008 code CLEAN at 198231da; two incomplete sentences in the body, corrected by the supervisor",
    "keys": []
   }
  ],
@@ -656,7 +656,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:40:55Z",
+ "last-check": "2027-01-01T22:42:29Z",
  "closed": null,
- "saved": "2027-01-01T22:41:06Z"
+ "saved": "2027-01-01T22:42:31Z"
 }
