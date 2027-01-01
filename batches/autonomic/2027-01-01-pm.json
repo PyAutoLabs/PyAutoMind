@@ -69,10 +69,12 @@
    "path": "/home/user/wt/PyAutoGalaxy",
    "minutes": 60,
    "started": "2027-01-01T21:15:23Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:25:06Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/943"
+   ],
+   "note": "NumPy fits with JAX parameters work; the chaining helpers convert or refuse each light profile; a free intensity stays free; review to come",
    "keys": []
   },
   {
@@ -106,14 +108,136 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "cti",
+   "process": "growth",
+   "task": "draft/bug/autocti/flat_field_simulator_noise.md",
+   "repos": [
+    "PyAutoCTI"
+   ],
+   "path": "/home/shift-wt/PyAutoCTI",
+   "minutes": 40,
+   "started": "2027-01-01T21:25:06Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
  "dropped": [],
  "interventions": [],
- "seen": {},
+ "seen": {
+  "cannot-read:PyAutoBrain": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoBrain is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoCTI": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoCTI is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoFit": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoFit is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoGalaxy": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoGalaxy is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:PyAutoLens": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "PyAutoLens is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autofit_inference": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autofit_inference is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autofit_workspace": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autofit_workspace is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autogalaxy_assistant": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autogalaxy_assistant is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autogalaxy_visualization": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autogalaxy_visualization is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autogalaxy_workspace": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autogalaxy_workspace is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autolens_assistant": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autolens_assistant is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autolens_visualization": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autolens_visualization is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autolens_workspace": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autolens_workspace is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:autolens_workspace_test": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "autolens_workspace_test is not checked out here any more",
+   "reflex": "cannot-read"
+  },
+  "cannot-read:euclid_strong_lens_modeling_pipeline": {
+   "first": "2027-01-01T21:15:47Z",
+   "times": 1,
+   "open": false,
+   "line": "euclid_strong_lens_modeling_pipeline is not checked out here any more",
+   "reflex": "cannot-read"
+  }
+ },
  "stopped": false,
- "last-check": "2027-01-01T21:13:23Z",
+ "last-check": "2027-01-01T21:24:39Z",
  "closed": null,
- "saved": "2027-01-01T21:15:24Z"
+ "saved": "2027-01-01T21:25:06Z"
 }
