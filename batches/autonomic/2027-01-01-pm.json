@@ -364,10 +364,12 @@
    "path": "/home/shift-wt/PyAutoBrain",
    "minutes": 45,
    "started": "2027-01-01T22:19:09Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:32:23Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/986"
+   ],
+   "note": "All five review findings fixed; reviewers are now declared with start --reviewer, writers are still watched; head 083425e3, full suite 6924 passed; second look under way",
    "keys": []
   },
   {
@@ -395,6 +397,20 @@
    "path": "/home/shift-wt/autogalaxy_workspace",
    "minutes": 30,
    "started": "2027-01-01T22:31:26Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-d2",
+   "process": "growth",
+   "task": "Second look at PyAutoBrain#986, commits after f41a604d",
+   "repos": [],
+   "path": "",
+   "minutes": 25,
+   "started": "2027-01-01T22:32:24Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -562,7 +578,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:31:22Z",
+ "last-check": "2027-01-01T22:31:54Z",
  "closed": null,
- "saved": "2027-01-01T22:31:26Z"
+ "saved": "2027-01-01T22:32:24Z"
 }
