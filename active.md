@@ -128,7 +128,7 @@
 - epic: image-count (phase 0B part 2)
 - location: cloud clones, no task worktree
 - note: human rulings 2027-01-01: a flag rate of about 1% is fine for every example but `graphical`, which stays on the triangle solver; the certified profiling cell sits beside the triangle one; ask before opening or merging each PR
-- next: PyAutoLens change, then autolens_workspace once it merges, then autolens_profiling
+- next: PyAutoLens branch pushed and tested 2027-01-01 (2143 passed, witness held), no PR yet: the human decides. Then autolens_workspace once it merges, then autolens_profiling
 - tier: judge — merge mode: human /prm (effective level supervised)
 - repos:
   - PyAutoLens: claude/friendly-carson-6raj1c
