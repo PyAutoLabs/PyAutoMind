@@ -53,10 +53,12 @@
    "path": "/home/user/wt/PyAutoFit",
    "minutes": 75,
    "started": "2027-01-01T21:15:23Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:45:45Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1925"
+   ],
+   "note": "Factor(vjp=True) has its gradient; one setting profiles workers; Dynesty takes 30 steps by default (new folders for default fits); a start ball excluded by an assertion is an error, not an endless loop; review to come",
    "keys": []
   },
   {
@@ -196,6 +198,20 @@
    "prs": [],
    "note": "",
    "keys": []
+  },
+  {
+   "name": "review-b",
+   "process": "growth",
+   "task": "Review of PyAutoFit#1925",
+   "repos": [],
+   "path": "",
+   "minutes": 45,
+   "started": "2027-01-01T21:45:46Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
   }
  ],
  "moves": [],
@@ -325,5 +341,5 @@
  "stopped": false,
  "last-check": "2027-01-01T21:45:27Z",
  "closed": null,
- "saved": "2027-01-01T21:45:33Z"
+ "saved": "2027-01-01T21:45:46Z"
 }
