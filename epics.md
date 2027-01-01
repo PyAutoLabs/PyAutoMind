@@ -103,7 +103,7 @@ epic, never picked standalone.
 ## image-count
 - title: Image counts — how point-source and cluster fits handle extra, missing and hidden images: solver settings that keep every observed image, an image-count check, and a bounded cost for an unseen image
 - ledger: draft/feature/autolens/image_count_epic.md
-- status: FILED 2027-01-01 after a Fable review (`draft/feature/autolens/image_count_epic_surveys/00_review.md`, which overrides the report). Phase 0A merged 2027-01-01 (PyAutoLens#1006); 0B threshold back to 0.1 in autolens_workspace#781 and autolens_profiling#608; the finer grid costs 5 to 6 times, so ruling R1 is open again
+- status: FILED 2027-01-01 after a Fable review (`draft/feature/autolens/image_count_epic_surveys/00_review.md`, which overrides the report). Phase 0A merged 2027-01-01 (PyAutoLens#1006); 0B threshold back to 0.1 merged the same day (autolens_workspace#781, autolens_profiling#608); the finer grid costs 5 to 6 times, so ruling R1 is open again
 - notes: seven phases, one at a time, library first: 0 solver threshold, starting grid and two bugs → 1 image-count check before and after a fit → 2 opt-in `PairRepeat` policy `"detection"` → 3 validation → 4 defaults → 5 source-position prior (arXiv:2612.02902; independent) → 6 clusters and spurious positions (research)
 
 ## cluster-usability
