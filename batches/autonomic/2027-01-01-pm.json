@@ -468,10 +468,12 @@
    "path": "/home/shift-wt/PyAutoFit",
    "minutes": 25,
    "started": "2027-01-01T22:40:34Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:44:31Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1925"
+   ],
+   "note": "Corners moved inward by a billionth: 2100 touching bounds, none missed, 1050 tight cases, none refused; jointly impossible assertions named in body and docs; head 965e8d6d, 1313 passed",
    "keys": []
   },
   {
@@ -674,5 +676,5 @@
  "stopped": false,
  "last-check": "2027-01-01T22:44:02Z",
  "closed": null,
- "saved": "2027-01-01T22:44:06Z"
+ "saved": "2027-01-01T22:44:31Z"
 }
