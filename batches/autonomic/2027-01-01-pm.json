@@ -397,10 +397,13 @@
    "path": "/home/shift-wt/autogalaxy_workspace",
    "minutes": 30,
    "started": "2027-01-01T22:31:26Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:35:26Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/304",
+    "https://github.com/PyAutoLabs/autolens_workspace/pull/783"
+   ],
+   "note": "Arguments which Dynesty ignored are corrected with unchanged identifiers in 12 searches; heads 06eadc1d and 6a63b727",
    "keys": []
   },
   {
@@ -578,7 +581,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:31:54Z",
+ "last-check": "2027-01-01T22:35:05Z",
  "closed": null,
- "saved": "2027-01-01T22:32:24Z"
+ "saved": "2027-01-01T22:35:26Z"
 }
