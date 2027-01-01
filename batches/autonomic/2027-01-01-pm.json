@@ -300,10 +300,12 @@
    "path": "/home/shift-wt/PyAutoFit",
    "minutes": 40,
    "started": "2027-01-01T22:09:46Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:24:19Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoFit/pull/1925"
+   ],
+   "note": "A rare assertion now starts as on main; only an impossible one is refused, in under 2 s; head 71c15f25, 1302 passed; second look under way",
    "keys": []
   },
   {
@@ -362,6 +364,20 @@
    "path": "/home/shift-wt/PyAutoBrain",
    "minutes": 45,
    "started": "2027-01-01T22:19:09Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "review-b2",
+   "process": "growth",
+   "task": "Second look at PyAutoFit#1925, commits after 1cd36021",
+   "repos": [],
+   "path": "",
+   "minutes": 30,
+   "started": "2027-01-01T22:24:20Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -519,10 +535,17 @@
    "open": false,
    "line": "1 changed file(s) in /home/shift-review/review-c-main-PyAutoLens and no live worker holds PyAutoLens",
    "reflex": "two-writers"
+  },
+  "two-writers:/home/shift-review/review-e-gen/autolens_workspace": {
+   "first": "2027-01-01T22:20:11Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/shift-review/review-e-gen/autolens_workspace and no live worker holds autolens_workspace",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:18:38Z",
+ "last-check": "2027-01-01T22:23:59Z",
  "closed": null,
- "saved": "2027-01-01T22:19:09Z"
+ "saved": "2027-01-01T22:24:20Z"
 }
