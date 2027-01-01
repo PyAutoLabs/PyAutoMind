@@ -1,3 +1,19 @@
+# The colour-regularized joint likelihood raised for about a third of its prior
+
+Shipped 2027-01-01 on the human's "Yes and prm": PyAutoLabs/PyAutoArray#814. Heart was RED; the same answer approved the development and the merge. Every required GitHub check was green.
+
+- **Cause:** the joint solver always took the first band as its base. Where the second is regularized far more strongly, its rounding errors exceed what the first says about the value the bands share. The bands now enter in the order which loses least at the worst pixel.
+- **Exceptions:** 47 of 256 prior draws instead of 81, and no draw which worked before fails. In 46 of the 47 one band cannot be solved alone either, the known problem of single images which the human ruled to leave (`complete/2026/12/adapt-coefficients-far-apart-fail-or-mislead.md`).
+- **Values:** returned log likelihoods were off by up to 0.89. Five were compared with 32-digit arithmetic and are now right.
+- **Fits of the simulated dataset were not affected:** the errors start 36,000 below the best log likelihood. Faint sources were not tried.
+- **The jumps of both joint likelihoods are flips of one edge of the Delaunay triangulation**, in all 15 followed. They are not part of this fix. See `draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md`.
+
+**Not done:** draw 122 still fails for a reason in the joint solver which was not studied. Nothing was timed on a GPU, and the workspace smoke tests were not run. The corrected README of the results is on the branch `claude/serene-ritchie-xcte1i` of autolens_profiling, without a pull request yet.
+
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/814
+
+## Original prompt
+
 # The colour-regularized joint likelihood raises for about a third of its prior
 
 Type: bug
