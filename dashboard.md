@@ -1700,7 +1700,7 @@ Use the start-dev skill. draft/feature/euclid/euclid_dr1_v2_north_up_conversion.
 
 ## In flight
 
-_3 wait for you (✋)_
+_2 wait for you (✋)_
 
 <details><summary>📋 <a href="active/fable_review_maintenance_orchestrator_scope.md">Fable review: the maintenance orchestrator should pick up all the organism's upkeep…</a> — <a href="https://github.com/PyAutoLabs/PyAutoBrain/issues/769">issue #769</a> — issued 2026-11-29 — ✋ research — plan approved by the human 2026-11-29; slices M1–M8 filed as drafts; awaiting human close</summary>
 
@@ -1714,14 +1714,6 @@ Use the start-dev skill. active/fable_review_maintenance_orchestrator_scope.md
 
 ```
 Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md
-```
-
-</details>
-
-<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — ✋ draft PR open (option <code>pixel_signals</code> of <code>DelaunayNN</code>, off by default); phase 4 done in the cloud session but for the A100 times… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/811">PyAutoArray#811</a> — ⏳ pending release: PyAutoArray</summary>
-
-```
-Use the start-dev skill. active/make_delaunay_smooth.md
 ```
 
 </details>
@@ -1770,6 +1762,14 @@ Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_
 
 ```
 Use the start-dev skill. active/investigate_why_adapt_and_adaptsplit_give_failed.md
+```
+
+</details>
+
+<details><summary>📋 <a href="active/make_delaunay_smooth.md">Make the likelihood of a Delaunay mesh smooth</a> — <a href="https://github.com/PyAutoLabs/PyAutoArray/issues/806">issue #806</a> — issued 2026-12-28 — library PR merged 2027-01-01, issue closed by it; the PR of the scripts (autolens_profiling#606) is open, and the close-out waits… — PRs: <a href="https://github.com/PyAutoLabs/PyAutoArray/pull/811">PyAutoArray#811</a>, <a href="https://github.com/PyAutoLabs/autolens_profiling/pull/606">autolens_profiling#606</a> — ⏳ pending release: PyAutoArray</summary>
+
+```
+Use the start-dev skill. active/make_delaunay_smooth.md
 ```
 
 </details>

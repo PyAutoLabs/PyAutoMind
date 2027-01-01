@@ -123,11 +123,12 @@
 - issued: 2026-12-28
 - session: claude.ai cloud session
 - location: cloud session with clones, no task worktree
-- status: draft PR open (option `pixel_signals` of `DelaunayNN`, off by default); phase 4 done in the cloud session but for the A100 times and the Nautilus evidence, which need RAL
+- status: library PR merged 2027-01-01, issue closed by it; the PR of the scripts (autolens_profiling#606) is open, and the close-out waits for it
 - prompt: active/make_delaunay_smooth.md
 - heart-red-override: live human, 2026-12-28, this session: asked "Do you override Heart RED for `make_delaunay_smooth`, so that I can open the issue, run phases 1–3 and push the scripts, results and notes to `claude/tender-mayer-0qwj5w` in `autolens_profiling` and PyAutoMind, with no library change and no merge?" and answered "Yes, override Heart RED and run phases 1–3". RED reasons: listed on the issue
 - heart-red-override: live human, 2026-12-31, this session: asked "Do you want me to add the fixed-brightness option to PyAutoArray, off by default, on the branch `claude/tender-mayer-0qwj5w`, and open a draft PR for it even if Heart is still RED?" and answered "Yes". RED reasons and branch gates: in the PR body; not posted on the issue, because the human has not asked for a comment there
 - library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/811
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/606
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/811
 - tier: judge — merge mode: human /prm
 - repos:

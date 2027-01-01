@@ -4,7 +4,7 @@
   "repo": "PyAutoMind",
   "status": "yellow",
   "headline": "YELLOW \u2014 23 picks \u00b7 12 in flight",
-  "updated": "2027-01-01T14:35:34Z",
+  "updated": "2027-01-01T14:58:32Z",
   "pages_url": "https://pyautolabs.github.io/PyAutoMind/",
   "items": [
     {
@@ -25,12 +25,6 @@
       "text": "Interferometer fit arms, prepared not submitted \u2014 research (phase 2 in Science/development/adapt_snr_cap; no claim/worktree; offline grid done, awaiting human judgement)",
       "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/731",
       "prompt": "Use the start-dev skill. active/interferometer_adapt_image_get_the_imaging_mesh_s2_interferometer_fit_arms_prepared_not.md"
-    },
-    {
-      "severity": "yellow",
-      "text": "Make the likelihood of a Delaunay mesh smooth \u2014 draft PR open (option `pixel_signals` of `DelaunayNN`, off by default); phase 4 done in the cloud session but for the A100 times\u2026",
-      "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/811",
-      "prompt": "Use the start-dev skill. active/make_delaunay_smooth.md"
     },
     {
       "severity": "yellow",
@@ -127,6 +121,12 @@
       "text": "pick: Heart: the JAX compile cache of CI misses on another CPU\u2026",
       "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md",
       "prompt": "Use the start-dev skill. draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md"
+    },
+    {
+      "severity": "info",
+      "text": "pick: session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block",
+      "url": "https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md",
+      "prompt": "Use the start-dev skill. draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md"
     }
   ]
 }
