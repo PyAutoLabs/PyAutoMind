@@ -35,7 +35,7 @@ One at a time, library first. Later prompts are filed when they are reached.
 
 ### Phase 0 — stop losing observed images; two bugs (PyAutoLens, autolens_workspace, autolens_profiling) — no dependencies
 - 0A PyAutoLens: the `PairAll` overflow and the dropped `plane_redshift`.
-- 0B autolens_workspace and autolens_profiling: solver threshold back from 0.5 to 0.1 and a finer starting grid in the examples which fit point sources, with the text that explains it. Needs R1.
+- 0B autolens_workspace and autolens_profiling: (1) solver threshold back from 0.5 to 0.1 in the examples which fit point sources, with the text that explains it; (2) a solver that finds the faint image of a lopsided double. Part 2 needs R1.
 - Prompt: `image_count_p0_solver_settings_and_bugs.md`.
 - Size: small to medium.
 
@@ -65,10 +65,21 @@ One at a time, library first. Later prompts are filed when they are reached.
 
 | | Question | Recommendation | State |
 |---|---|---|---|
-| R1 | Undo the 0.5 threshold of 2026-12-31, and refine the starting grid? | Threshold 0.1, starting grid 0.07″: misses 1 of 165 faint images instead of 62, at about 3 times the solve time (10.5 against 3.6 ms) | OPEN |
+| R1 | How should the examples find the faint image of a lopsided double? | First approved as a 0.07″ grid at "about three times" the time. Measured on a full likelihood it is five to six times, so it was not applied. Options below | OPEN: grid. Threshold back to 0.1 ruled 2027-01-01 |
 | R2 | The opt-in form | `PairRepeat` policy rather than a new class | OPEN, before phase 2 |
 | R3 | Changing defaults | Decide on phase 3's results | OPEN, before phase 4 |
 | R4 | Source-position prior | Both classes together, behind a switch, off at first | OPEN, before phase 5 |
+
+**R1 options** (one cloud CPU core, solved centre, one isothermal lens; ms per likelihood for one model / per model in a batch of 20; fainter images of |μ| 0.15 to 0.5 missed, threshold 0.1):
+
+| Solver | One model | Batch of 20 | Missed |
+|---|---:|---:|---:|
+| Triangle, 0.2″ grid (now) | 2.2 | 2.6 | 62 of 165 |
+| Triangle, 0.1″ | 5.2 | 7.5 | 9 of 165 |
+| Triangle, 0.07″ | 10.0 | 15.1 | 1 of 165 |
+| Certified | 3.2 | 5.0 | 0 of 165 |
+
+The certified solver is the best of these where it applies. It refuses fields such as external shear in an `al.MassField`, more than one lens plane and profiles outside its list, and needs JAX with 64-bit floats. Alternatives: teach it `MassField` shear; or refine the triangle grid only near the lens centres, where the faint image forms. JAX and NumPy agree on the number of images at 0.07″ in 400 of 400 lenses, nearly circular ones included.
 
 ## Adjacent work
 
@@ -80,6 +91,7 @@ One at a time, library first. Later prompts are filed when they are reached.
 ## Ledger
 
 - 2027-01-01 — filed after the review. 0A written on PyAutoLens `claude/serene-maxwell-hdbth0`, no PR. R1 to R4 open.
+- 2027-01-01 — 0A MERGED, PyAutoLens#1006 (record `complete/2027/01/image-count-p0a-point-source-bugs.md`). 0B part 1, threshold back to 0.1: PRs autolens_workspace#781 and autolens_profiling#608 open, merge authorised once green. The 0.07″ grid was not applied: see R1.
 
 ## Original request
 
