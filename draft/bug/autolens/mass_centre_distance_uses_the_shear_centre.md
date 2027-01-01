@@ -27,3 +27,5 @@ Filed: 2027-01-01
 It matters for a lens which is not at the origin. No script of autolens_workspace or autolens_workspace_test uses the input.
 
 **Fix.** Leave out the profiles which have no centre of their own (`ExternalShear`, `MassSheet`, other sheets), or ask for the distance from every remaining centre. Groups have more than one lens galaxy, so decide which centre counts there.
+
+**Built on 2027-01-01, not merged:** PyAutoLens#1008. Do not start it again. Cloud shift 2027-01-01-pm.

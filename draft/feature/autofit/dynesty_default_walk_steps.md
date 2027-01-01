@@ -53,3 +53,5 @@ dynesty's own rule for a random walk is 20 plus the number of free parameters. O
 The test changed both values, so how much comes from the steps alone is not known. A default fit will also need several times more evaluations.
 
 Source: cloud Adaptation shift, 2026-12-29 (PyAutoLabs/autofit_inference#29). Note: `wiki/research/adaptation_dynesty_settings_blend.md`.
+
+**Built on 2027-01-01, not merged:** PyAutoFit#1925 (the default), autolens_workspace#783, autogalaxy_workspace#304, autolens_assistant#220 and autogalaxy_assistant#56 (`walks=5`), autofit_workspace#191 (after #1925). A default fit gets a new output folder. On one 6-parameter example, six seeds on each of two datasets, 5 steps gave a log evidence about 8 to 9 below 30 steps on average. Do not start it again. Cloud shift 2027-01-01-pm.

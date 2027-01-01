@@ -26,3 +26,5 @@ Filed: 2026-12-27
 Evidence: PyAutoLabs/autofit_inference#27, `wiki/research/adaptation_nss_settings_blend.md`.
 
 Source: cloud Adaptation shift, 2026-12-27.
+
+**Built on 2027-01-01, not merged:** autofit_inference#30. The setting is registered and on no menu, as no next wave is written. Its timeout of 1229 s is provisional: probe again on RAL. Do not start it again. Cloud shift 2027-01-01-pm.
