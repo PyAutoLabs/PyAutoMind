@@ -31,4 +31,4 @@ PyAutoGalaxy#942 (one default `radius_break` of 0.025, merged 2027-01-01) change
 
 Source: cloud session 2026-12-31, while checking which guides the `radius_break` change affects.
 
-**Built on 2027-01-01, not merged:** branch `claude/quirky-mayer-ohrtpo` of autolens_workspace. Do not start it again. The cause of the multi-galaxy gap is the light of the extra galaxy outside its noise-scaled mask: without that galaxy the truth gives 12447.0 and the solve 12449.7, and with it added to the fit the solve gives 12612.7. `interferometer/fit.py` had an intensity of 0.3 instead of 10 and is corrected too. `group/` quotes no values.
+**Built on 2027-01-01, not merged:** branch `claude/quirky-mayer-ohrtpo` of autolens_workspace, autolens_workspace#782. Merge it after the next release. Do not start it again. The cause of the multi-galaxy gap is the light of the extra galaxy outside its noise-scaled mask: without that galaxy the truth gives 12447.0 and the solve 12449.7, and with it added to the fit the solve gives 12612.7. `interferometer/fit.py` had an intensity of 0.3 instead of 10 and is corrected too. `group/` quotes no values.
