@@ -380,10 +380,10 @@
    "path": "",
    "minutes": 30,
    "started": "2027-01-01T22:24:20Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:40:34Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1925 at 71c15f25: no must-fix; tight assertions start with the draws and points of main; sent back: rounding at the corners can miss an impossible assertion, and the body must say that assertions impossible only together still loop",
    "keys": []
   },
   {
@@ -454,6 +454,22 @@
     "https://github.com/PyAutoLabs/autofit_workspace/pull/191"
    ],
    "note": "Timeout called provisional, probe median named; log evidence claim corrected to six seeds with wide scatter; heads aec45354 and 4ff5092",
+   "keys": []
+  },
+  {
+   "name": "fit-3",
+   "process": "growth",
+   "task": "PyAutoFit#1925: findings of its second review",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/shift-wt/PyAutoFit",
+   "minutes": 25,
+   "started": "2027-01-01T22:40:34Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
    "keys": []
   }
  ],
@@ -624,7 +640,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:39:54Z",
+ "last-check": "2027-01-01T22:40:25Z",
  "closed": null,
- "saved": "2027-01-01T22:40:05Z"
+ "saved": "2027-01-01T22:40:34Z"
 }
