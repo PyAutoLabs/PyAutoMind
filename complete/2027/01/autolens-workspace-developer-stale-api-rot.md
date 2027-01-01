@@ -1,3 +1,15 @@
+- completed: 2027-01-01
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_developer/pull/157
+
+Cloud shift 2026-12-31-pm2 (`batches/2026-12-31-pm2.md`). Merged on the human's command in chat ("Prm and merge"). The repairs were reviewed by a separate agent; the deletions, made on the human's word afterwards, were not. The repository has no CI.
+
+- **What changed:** 16 scripts use the current API and each was run. The symbol scan and the signature scan find no stale name in the live folders.
+- **Condemned by the human (2027-01-01) and deleted:** `legacy/quantity/`, `slam_pipeline/dspl.py`, `slam_pipeline/light_dark_mge.py`, `scaling_relation_agg/` and `euclid_bug/`. The last commit which has them is `3279d582`.
+- **Not done:** pinned likelihoods and mirrored uv data, `draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md`. No smoke tier was added, so the scripts can go stale again.
+- **Not verified:** scripts which need `jaxopt`, `numpyro`, `evosax` or `pocomc`, and the later parts of several long scripts.
+
+## Original prompt
+
 # autolens_workspace_developer: broad stale-API rot (56 symbols, no CI)
 
 Type: maintenance

@@ -1,3 +1,22 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1004
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/1004
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/302
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/780
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/413
+- workspace-pr: https://github.com/PyAutoLabs/HowToGalaxy/pull/113
+- workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/147
+
+Cloud shift 2026-12-31-pm2 (`batches/2026-12-31-pm2.md`). Merged on the human's command in chat ("Prm and merge"). Reviewed by separate agents.
+
+**Partial: seven of the twelve repositories.**
+
+- **What changed:** `data_no_ellipse` is gone from autogalaxy_workspace (with the sentence in `scripts/ellipse/plot.py` and its notebook), autolens_workspace, both test workspaces, HowToGalaxy, HowToLens and PyAutoLens. `git grep` on each `main` finds nothing.
+- **Not done:** the two visualization repositories, the two assistants and the Euclid pipeline, with the re-render: `draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md`.
+
+## Original prompt
+
 # Sweep the retired `data_no_ellipse` toggle from configs and prose
 
 Type: maintenance

@@ -1,3 +1,19 @@
+- completed: 2027-01-01
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/302
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/780
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace_test/pull/413
+- workspace-pr: https://github.com/PyAutoLabs/HowToGalaxy/pull/113
+- workspace-pr: https://github.com/PyAutoLabs/HowToLens/pull/147
+
+Cloud shift 2026-12-31-pm2 (`batches/2026-12-31-pm2.md`). Merged on the human's command in chat ("Prm and merge"). Reviewed by a separate agent.
+
+- **What changed:** the duplicate light-profile priors are gone from six repositories, the two named here and the two test workspaces and both HowTo series. In each, 129 parameter entries became 2, 2, 6 or 2. Every (class, parameter) pair resolves to the same raw prior, also with the released libraries back to 2026.7.9.1.
+- **For users:** a prior edited in `standard/` now also changes the linear and operated versions of that profile.
+- **Not done:** 129 duplicates in `scripts/misc/aggregator/config` of autogalaxy_workspace_test, which the scripts there use as their own config.
+
+## Original prompt
+
 # Workspace prior configs: drop the variant entries that resolve identically without them
 
 Type: maintenance
