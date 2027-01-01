@@ -7,7 +7,7 @@ Ruled by the human on 2026-12-31 ("warn"). Merged on the human's `/prm`. Reviewe
 - **What changed:** a completed fit which is run again with other data still loads the old result, and now logs a warning with the folder, both log likelihoods and what to do. It covers fits with and without a database, and grid cells. `check_likelihood_function: false` switches it off.
 - **Also fixed:** the error for an EP factor with changed data gave advice which led to the old posterior without an error. It now names the folder of the whole EP run.
 - **For users:** one likelihood call for each completed fit loaded, with its JAX compilation (0.54/0.16/0.16 s became 3.25/0.59/0.78 s for three lens fits). Loading a completed JAX fit starts JAX, so a later `Sensitivity(number_of_cores=4)` in the same process uses one core. Grid searches give one warning for each cell.
-- **Not done:** EP with a database, `draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md`.
+- **Not done:** EP with a database, `complete/2027/01/ep-refuses-a-database.md`.
 
 ## Original prompt
 
