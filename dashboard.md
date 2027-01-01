@@ -15,7 +15,7 @@
 | [Planned](#planned) | 8 |
 | [Backlog](#backlog) | 313 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 86 |
+| [Pending release](#pending-release) | 87 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -3810,6 +3810,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#1000](https://github.com/PyAutoLabs/PyAutoLens/pull/1000) — `complete/2026/12/via-source-image-lp-operated-lens-light.md`
 - [PyAutoLens#1004](https://github.com/PyAutoLabs/PyAutoLens/pull/1004) — `complete/2027/01/data-no-ellipse-config-and-prose-sweep.md`, `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 - [PyAutoLens#1005](https://github.com/PyAutoLabs/PyAutoLens/pull/1005) — `complete/2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md`
+- [PyAutoLens#1006](https://github.com/PyAutoLabs/PyAutoLens/pull/1006) — `complete/2027/01/image-count-p0a-point-source-bugs.md`
 
 **PyAutoNerves**
 
