@@ -447,10 +447,13 @@
    "path": "/home/shift-wt/autofit_inference",
    "minutes": 15,
    "started": "2027-01-01T22:37:03Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:40:05Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autofit_inference/pull/30",
+    "https://github.com/PyAutoLabs/autofit_workspace/pull/191"
+   ],
+   "note": "Timeout called provisional, probe median named; log evidence claim corrected to six seeds with wide scatter; heads aec45354 and 4ff5092",
    "keys": []
   }
  ],
@@ -611,10 +614,17 @@
    "open": false,
    "line": "1 changed file(s) in /home/shift-review/review-e-gen/autolens_workspace and no live worker holds autolens_workspace",
    "reflex": "two-writers"
+  },
+  "two-writers:/home/shift-review/review-b/new": {
+   "first": "2027-01-01T22:37:42Z",
+   "times": 1,
+   "open": false,
+   "line": "6 changed file(s) in /home/shift-review/review-b/new and no live worker holds PyAutoFit",
+   "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:36:39Z",
+ "last-check": "2027-01-01T22:39:54Z",
  "closed": null,
- "saved": "2027-01-01T22:37:03Z"
+ "saved": "2027-01-01T22:40:05Z"
 }
