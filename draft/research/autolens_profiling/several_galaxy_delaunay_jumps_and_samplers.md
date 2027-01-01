@@ -21,6 +21,15 @@ In the several-galaxy Delaunay likelihood (HST) the log likelihood jumps by 4 to
 
 A jump of 0.1 does not matter to nested sampling. One of 19 may. That was not tested, and why the jumps are larger here is not known.
 
+The joint likelihoods of several datasets jump too (measured 2027-01-01, one lens). All 15 jumps followed are one edge flipping, and holding the triangulation leaves at most 2e-6:
+
+| Largest jump | Colour-regularized, two bands | Same wavelength |
+|---|---:|---:|
+| Anywhere looked | 181 | 7.4 |
+| Near a good model | 3.9 | 0.13 |
+
+So the colour likelihood is the second candidate for step 3. Numbers: `results/misc/likelihood_breakdown/multi_dataset_joint_one_factorization_2026_12_31/README.md` in autolens_profiling.
+
 ## Do
 
 1. Measure them at the exact truth. That run was planned but got no core. If they are small there, the best fit is hardly affected.
