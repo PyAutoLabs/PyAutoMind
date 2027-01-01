@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 4 |
+| [Autopilot](#autopilot) | 3 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 4 in progress_
+_LIVE · 3 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 18 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 3 in progress · 19 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -116,7 +116,7 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `review-f` — in progress — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
 - `brain-2` — awaiting review — PyAutoBrain#986: findings of its review
 - `review-b2` — in progress — Second look at PyAutoFit#1925, commits after 1cd36021
-- `ws-2` — in progress — autolens_workspace#783 and autogalaxy_workspace#304: findings of their…
+- `ws-2` — awaiting review — autolens_workspace#783 and autogalaxy_workspace#304: findings of their…
 - `review-d2` — in progress — Second look at PyAutoBrain#986, commits after f41a604d
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
