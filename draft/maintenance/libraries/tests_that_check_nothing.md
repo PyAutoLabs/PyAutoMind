@@ -33,7 +33,7 @@ Such a test hid a sign error in PyAutoCTI (`draft/bug/autocti/delta_ellipticity_
 - autolens_workspace_test: `scripts/misc/jax_assertions/critical_curves_zero_contour_jit_grad.py:79` lets a 2% error in the critical-curve term pass.
 
 **For the human.**
-- `lmp.Chameleon()` and `ChameleonSph()` give negative light and mass with their defaults, `core_radius_0=0.01` and `core_radius_1=0.005` (measured: -1.9e-06 at 1 arcsec). The worker read that the value was kept on purpose. Is it?
+- Answered 2027-01-01: the negative default of `lmp.Chameleon` was not meant. Fixed in PyAutoGalaxy#940.
 - The commented-out value at `test_mapper_util.py:443` is a sum, while the code divides by a count, as its docstring says. Which is meant? Only tests call it.
 
 A lint in Heart which lists tests without a check would keep this from coming back.
