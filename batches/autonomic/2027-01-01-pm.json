@@ -284,10 +284,10 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:59:53Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:19:09Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoBrain#986 at f41a604d: no must-fix; five should-fixes sent back (two about a match that is too loose, an unread CI leg, a false alarm for quiet reviewers, repeated header fields, held drafts still offered in two lists)",
    "keys": []
   },
   {
@@ -346,6 +346,22 @@
    "path": "",
    "minutes": 40,
    "started": "2027-01-01T22:15:23Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "brain-2",
+   "process": "growth",
+   "task": "PyAutoBrain#986: findings of its review",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/shift-wt/PyAutoBrain",
+   "minutes": 45,
+   "started": "2027-01-01T22:19:09Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -506,7 +522,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:14:57Z",
+ "last-check": "2027-01-01T22:18:38Z",
  "closed": null,
- "saved": "2027-01-01T22:15:23Z"
+ "saved": "2027-01-01T22:19:09Z"
 }
