@@ -29,3 +29,5 @@ Filed: 2026-12-31
 **`intake formalise draft`** stops with `KeyError: 'review-minutes'` in `_intake.py`, when a prompt lacks that header. Run in this shift.
 
 Source: cloud shift 2026-12-31-pm, PyAutoBrain#985 and the shift's health checks.
+
+**Built on 2027-01-01, not merged:** PyAutoBrain#986. Do not start it again. Cloud shift 2027-01-01-pm.

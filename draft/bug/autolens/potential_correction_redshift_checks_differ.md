@@ -21,3 +21,5 @@ Read in the code, not run, while working on PyAutoLens#1003:
 - `fit_interferometer.py` refuses any difference in redshift between the lens galaxies. The imaging fits accept those that do not change the fit, such as a galaxy with only light in front of all mass.
 
 Source: cloud shift 2026-12-31-pm, PyAutoLens#1003.
+
+**Built on 2027-01-01, not merged:** PyAutoLens#1008. Do not start it again. Cloud shift 2027-01-01-pm.

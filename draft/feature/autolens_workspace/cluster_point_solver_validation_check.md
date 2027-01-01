@@ -27,3 +27,5 @@ autolens_profiling#439 measured the workspace cluster example's `PointSolver` gr
 ## Out of scope
 
 Library changes (the spurious-core candidates are SHIPPED, on by default: PyAutoLens#800, record `complete/2026/10/point-solver-spurious-core.md`; this check no longer needs its own residual drop); changing the modelling grid default.
+
+**Built on 2027-01-01, not merged:** autolens_workspace#783. The solve on a finer grid is left out, because the script now uses `CertifiedPointSolver`. Do not start it again. Cloud shift 2027-01-01-pm.

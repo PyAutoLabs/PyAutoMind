@@ -24,3 +24,5 @@ Found while reviewing PyAutoGalaxy#939, and older than it:
 #939 made operated profiles raise a `ProfileException`; the same treatment fits here. Do it after #939 is merged.
 
 Source: cloud shift 2026-12-31-pm, reviews of PyAutoGalaxy#939.
+
+**Built on 2027-01-01, not merged:** PyAutoGalaxy#943. What cannot be converted is refused; no new conversion is added. Do not start it again. Cloud shift 2027-01-01-pm.

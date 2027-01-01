@@ -28,3 +28,5 @@ Found by the Homeostasis shift 2026-12-31-pm2, while giving PyAutoCTI's empty te
 **Reach.** No script in autocti_workspace or autocti_workspace_test uses `flat_field_mode`. The pinned noise 11.11607 in `test__flat_field_mode` holds fault 1 and must move.
 
 **To check, not a claim.** `Dataset1D.from_pixel_line_dict` documents the warm pixel as the first entry of `data`, and the data in `test_parse_pixel_line.py` peaks at entry 12.
+
+**Built on 2027-01-01, not merged:** PyAutoCTI#142. What it leaves is in `simulator_noise_faults_after_flat_field.md`. Do not start it again. Cloud shift 2027-01-01-pm.

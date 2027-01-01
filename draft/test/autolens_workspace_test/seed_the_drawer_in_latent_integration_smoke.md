@@ -23,3 +23,5 @@ Pass `seed=1` to the `af.Drawer` call.
 Source: cloud Growth shift of 2026-12-27 (PyAutoMind#670).
 
 <!-- formalised by the Intake (Conception) Agent on 2026-12-28 from file:/tmp/claude-0/s/430080212897/scratchpad/file2/latent_smoke_seed.md -->
+
+**Already done on 2026-12-28:** autolens_workspace_test commit ff60440 added `seed=1`. Checked on 2027-01-01: two runs pass with identical samples, and no other Drawer in the repository is without a seed. This draft can be retired.

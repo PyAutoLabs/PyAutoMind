@@ -21,3 +21,5 @@ autolens_workspace#778 added `scripts/interferometer/features/advanced/primary_b
 While there, check whether its results guides pick a sample with the `max(-10, …)` row which made `galaxies_fits.py` fail at random in autolens_workspace.
 
 Source: split out of `interferometer-primary-beam-example` at close-out, 2026-12-31.
+
+**Built on 2027-01-01, not merged:** autogalaxy_workspace#304. Do not start it again. Cloud shift 2027-01-01-pm.

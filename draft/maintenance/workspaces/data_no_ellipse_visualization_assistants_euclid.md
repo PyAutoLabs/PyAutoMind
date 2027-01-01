@@ -30,3 +30,5 @@ PyAutoGalaxy#698, released in 2026.11.12.1, removed the `fit_ellipse.data_no_ell
 2. Prose: `autogalaxy_visualization/scripts/ellipse/visualization.py:216` "(+ data_no_ellipse variants)"; `autogalaxy_visualization/AGENTS.md:102-104`, which describes the old filename collision. Check the line numbers, they are of November 2026.
 3. Re-render `autogalaxy_visualization` on the release. `ellipse_fit.png` changes content (it was the log10 image, it is now linear) and `ellipse_fit_log10.png` is new.
 4. The `multipole` and `multipole_scaled` ellipse scenarios render byte-identical figures. Check whether the producer parameters make the two models coincide. If so, file it as an Eyes critique rather than fixing it here.
+
+**Built on 2027-01-01, not merged:** autogalaxy_visualization#9, autolens_visualization#30, autogalaxy_assistant#56, autolens_assistant#220 and euclid_strong_lens_modeling_pipeline#158. The re-render was already done in December: 21 of 21 ellipse figures are identical. The critique of `multipole_scaled` is `ellipse_gallery_multipole_twins_look_the_same.md`. Do not start it again. Cloud shift 2027-01-01-pm.
