@@ -267,10 +267,10 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:58:15Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:09:56Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoGalaxy#943 CLEAN at c30cb141. PyAutoLens#1008 at 66051766: no must-fix; sent back: no test for the line-of-sight profiles, and a lens with only a shear takes the centre of a source mass. No deflection was lost in 6120 random profiles",
    "keys": []
   },
   {
@@ -297,6 +297,22 @@
    "path": "/home/shift-wt/PyAutoFit",
    "minutes": 40,
    "started": "2027-01-01T22:09:46Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "lens-2",
+   "process": "growth",
+   "task": "PyAutoLens#1008: findings of its review",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/shift-wt/PyAutoLens",
+   "minutes": 30,
+   "started": "2027-01-01T22:09:56Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -457,7 +473,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:09:18Z",
+ "last-check": "2027-01-01T22:09:48Z",
  "closed": null,
- "saved": "2027-01-01T22:09:46Z"
+ "saved": "2027-01-01T22:09:56Z"
 }
