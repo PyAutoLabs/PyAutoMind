@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 2 |
+| [Autopilot](#autopilot) | 1 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 2 in progress_
+_LIVE · 1 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 2 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 2 in progress · 25 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 1 in progress · 26 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -120,7 +120,7 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `review-d2` — awaiting review — Second look at PyAutoBrain#986, commits after f41a604d
 - `lens-3` — awaiting review — PyAutoLens#1008: findings of its second review
 - `small-2` — awaiting review — autofit_inference#30 and autofit_workspace#191: findings of their review
-- `fit-3` — in progress — PyAutoFit#1925: findings of its second review
+- `fit-3` — awaiting review — PyAutoFit#1925: findings of its second review
 - `review-f2` — awaiting review — Confirm the last commits of PyAutoLens#1008
 - `brain-3` — in progress — PyAutoBrain#986: finding of its second review
 
