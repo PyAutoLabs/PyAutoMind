@@ -42,7 +42,72 @@
   "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/303",
   "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/155"
  ],
- "workers": [],
+ "workers": [
+  {
+   "name": "fit",
+   "process": "growth",
+   "task": "draft/bug/autofit: factor_vjp_true_has_no_gradient, parallel_profile_needs_two_settings, emcee_with_a_model_assertion_may_not_progress; draft/feature/autofit/dynesty_default_walk_steps (library half)",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/user/wt/PyAutoFit",
+   "minutes": 75,
+   "started": "2027-01-01T21:15:23Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "galaxy",
+   "process": "growth",
+   "task": "draft/bug/autogalaxy: numpy_mge_fit_with_jax_parameters_unhashable, mass_light_dark_basis_loses_what_it_cannot_convert",
+   "repos": [
+    "PyAutoGalaxy"
+   ],
+   "path": "/home/user/wt/PyAutoGalaxy",
+   "minutes": 60,
+   "started": "2027-01-01T21:15:23Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "lens",
+   "process": "growth",
+   "task": "draft/bug/autolens: mass_centre_distance_uses_the_shear_centre, potential_correction_redshift_checks_differ",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/user/wt/PyAutoLens",
+   "minutes": 60,
+   "started": "2027-01-01T21:15:24Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "brain",
+   "process": "growth",
+   "task": "draft/maintenance/pyautobrain: checks_that_pass_over_unread_values, mind_dashboard_and_shift_check_leftovers; goal 1: a third dashboard bug",
+   "repos": [
+    "PyAutoBrain"
+   ],
+   "path": "/home/user/wt/PyAutoBrain",
+   "minutes": 75,
+   "started": "2027-01-01T21:15:24Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  }
+ ],
  "moves": [],
  "dropped": [],
  "interventions": [],
@@ -50,5 +115,5 @@
  "stopped": false,
  "last-check": "2027-01-01T21:13:23Z",
  "closed": null,
- "saved": "2027-01-01T21:13:23Z"
+ "saved": "2027-01-01T21:15:24Z"
 }
