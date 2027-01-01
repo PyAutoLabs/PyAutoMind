@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3133 records across 13 buckets.
+3136 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -122,9 +122,12 @@ markers; everything below GENERATED is rebuilt.
 ## 2027/01
 
 - [autolens-workspace-developer-stale-api-rot](2027/01/autolens-workspace-developer-stale-api-rot.md)
+- [colour-regularized-likelihood-rejects-a-third-of-its-prior](2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md)
 - [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
+- [extract-attribute-none-if-first-galaxy-lacks-it](2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md)
 - [homeostasis-shift-2026-12-31-pm2](2027/01/homeostasis-shift-2026-12-31-pm2.md)
 - [joint-likelihoods-one-factorization](2027/01/joint-likelihoods-one-factorization.md)
+- [lazy-config-load-is-not-thread-safe](2027/01/lazy-config-load-is-not-thread-safe.md)
 - [make-delaunay-smooth](2027/01/make-delaunay-smooth.md) — the jumps of a Delaunay likelihood can be removed, but RTU stays the better mesh for gradient searches. `Delau…
 - [workspace-prior-configs-drop-variant-duplicates](2027/01/workspace-prior-configs-drop-variant-duplicates.md)
 
