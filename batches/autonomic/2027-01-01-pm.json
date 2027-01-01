@@ -500,10 +500,12 @@
    "path": "/home/shift-wt/PyAutoBrain",
    "minutes": 20,
    "started": "2027-01-01T22:44:06Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T22:52:51Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoBrain/pull/986"
+   ],
+   "note": "A header ends at its first line which is no field, list item or continuation; every draft reads as before; head f6de6036, full suite 6931 passed",
    "keys": []
   }
  ],
@@ -674,7 +676,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:44:02Z",
+ "last-check": "2027-01-01T22:52:43Z",
  "closed": null,
- "saved": "2027-01-01T22:44:31Z"
+ "saved": "2027-01-01T22:52:51Z"
 }
