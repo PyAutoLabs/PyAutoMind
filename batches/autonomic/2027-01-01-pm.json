@@ -119,6 +119,24 @@
    "path": "/home/shift-wt/PyAutoCTI",
    "minutes": 40,
    "started": "2027-01-01T21:25:06Z",
+   "ended": "2027-01-01T21:28:53Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/PyAutoCTI/pull/142"
+   ],
+   "note": "Flat-field simulator: read noise, seed and the run without CTI fixed; 300 tests passed; three further simulator faults reported, not fixed; review to come",
+   "keys": []
+  },
+  {
+   "name": "lensws",
+   "process": "growth",
+   "task": "draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values, draft/feature/autolens_workspace/cluster_point_solver_validation_check, draft/maintenance/autolens_workspace/remeasure_shapelets_slow_park; walks=5 for Dynesty",
+   "repos": [
+    "autolens_workspace"
+   ],
+   "path": "/home/shift-wt/autolens_workspace",
+   "minutes": 90,
+   "started": "2027-01-01T21:28:53Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -237,7 +255,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:24:39Z",
+ "last-check": "2027-01-01T21:28:46Z",
  "closed": null,
- "saved": "2027-01-01T21:25:06Z"
+ "saved": "2027-01-01T21:28:53Z"
 }
