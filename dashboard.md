@@ -8,7 +8,7 @@
 
 | Where | Count |
 |-------|------:|
-| [Autopilot](#autopilot) | 3 |
+| [Autopilot](#autopilot) | 4 |
 | [Start here](#start-here) | 23 |
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 12 |
@@ -68,7 +68,7 @@ Report which you did and why.
 
 ## Autopilot
 
-_LIVE · 3 in progress_
+_LIVE · 4 in progress_
 
 **Goals** ([`goals.md`](goals.md))
 
@@ -92,7 +92,7 @@ _LIVE · 3 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 3 in progress · 19 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 20 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -113,11 +113,13 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `fit-2` — awaiting review — PyAutoFit#1925: findings of its review
 - `lens-2` — awaiting review — PyAutoLens#1008: findings of its review
 - `review-e` — awaiting review — Review of autolens_workspace#783, autogalaxy_workspace#304 and the five…
-- `review-f` — in progress — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
+- `review-f` — awaiting review — Review of autofit_inference#30, autofit_workspace#191 and the new commi…
 - `brain-2` — awaiting review — PyAutoBrain#986: findings of its review
 - `review-b2` — in progress — Second look at PyAutoFit#1925, commits after 1cd36021
 - `ws-2` — awaiting review — autolens_workspace#783 and autogalaxy_workspace#304: findings of their…
 - `review-d2` — in progress — Second look at PyAutoBrain#986, commits after f41a604d
+- `lens-3` — in progress — PyAutoLens#1008: findings of its second review
+- `small-2` — in progress — autofit_inference#30 and autofit_workspace#191: findings of their review
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
