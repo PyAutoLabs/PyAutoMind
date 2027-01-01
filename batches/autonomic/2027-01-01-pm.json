@@ -157,10 +157,12 @@
    "path": "/home/shift-wt/autogalaxy_workspace",
    "minutes": 60,
    "started": "2027-01-01T21:38:02Z",
-   "ended": null,
-   "outcome": "",
-   "prs": [],
-   "note": "",
+   "ended": "2027-01-01T21:45:33Z",
+   "outcome": "done",
+   "prs": [
+    "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/304"
+   ],
+   "note": "Primary beam example added; Dynesty fits keep 5 steps; results guide no longer fails on a rejected sample; two ignored nlive arguments found, not fixed; review to come",
    "keys": []
   },
   {
@@ -171,6 +173,24 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:41:17Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "small",
+   "process": "growth",
+   "task": "draft/feature/autofit_inference/nss_800_live_points_next_wave; draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke; autofit_workspace half of draft/feature/autofit/dynesty_default_walk_steps",
+   "repos": [
+    "autofit_inference",
+    "autolens_workspace_test",
+    "autofit_workspace"
+   ],
+   "path": "/home/shift-wt/autofit_inference",
+   "minutes": 60,
+   "started": "2027-01-01T21:45:33Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -286,10 +306,24 @@
    "open": false,
    "line": "euclid_strong_lens_modeling_pipeline is not checked out here any more",
    "reflex": "cannot-read"
+  },
+  "two-writers:/home/shift-review/review-a-PyAutoGalaxy": {
+   "first": "2027-01-01T21:43:50Z",
+   "times": 1,
+   "open": false,
+   "line": "2 changed file(s) in /home/shift-review/review-a-PyAutoGalaxy and no live worker holds PyAutoGalaxy",
+   "reflex": "two-writers"
+  },
+  "work-not-pushed:/home/user/wt/autolens_workspace": {
+   "first": "2027-01-01T21:45:27Z",
+   "times": 1,
+   "open": true,
+   "line": "3 commit(s) in /home/user/wt/autolens_workspace on no remote branch, the oldest 10 min old: push them",
+   "reflex": "work-not-pushed"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:41:13Z",
+ "last-check": "2027-01-01T21:45:27Z",
  "closed": null,
- "saved": "2027-01-01T21:41:17Z"
+ "saved": "2027-01-01T21:45:33Z"
 }
