@@ -334,10 +334,10 @@
    "path": "",
    "minutes": 50,
    "started": "2027-01-01T22:15:10Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:31:25Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "CLEAN: autogalaxy_visualization#9, autolens_visualization#30, autogalaxy_assistant#56, autolens_assistant#220, euclid#158. No must-fix in autolens_workspace#783 and autogalaxy_workspace#304: ignored nlive arguments and one sentence sent back. Beam matches an independent Fourier transform to 3e-14",
    "keys": []
   },
   {
@@ -378,6 +378,23 @@
    "path": "",
    "minutes": 30,
    "started": "2027-01-01T22:24:20Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "ws-2",
+   "process": "growth",
+   "task": "autolens_workspace#783 and autogalaxy_workspace#304: findings of their review",
+   "repos": [
+    "autogalaxy_workspace",
+    "autolens_workspace"
+   ],
+   "path": "/home/shift-wt/autogalaxy_workspace",
+   "minutes": 30,
+   "started": "2027-01-01T22:31:26Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -545,7 +562,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:23:59Z",
+ "last-check": "2027-01-01T22:31:22Z",
  "closed": null,
- "saved": "2027-01-01T22:24:20Z"
+ "saved": "2027-01-01T22:31:26Z"
 }
