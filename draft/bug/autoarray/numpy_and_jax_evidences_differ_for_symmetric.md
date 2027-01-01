@@ -22,6 +22,6 @@ If four mesh points lie on one circle, rounding decides along which diagonal Del
 
 Measured on `main`, centred `IsothermalSph`, theta = 1.2, 16 x 16 overlay, no coincident points: a rounding difference of 2e-16 flips 13 of 398 triangles, and the evidences differ by 1.6 (`ConstantSplit`) and 3.6 (`AdaptSplit`).
 
-The shift of 2026-12-29 fixed the case of coincident points only. No cheap fix was found for this one. It may belong with the research in `active/make_delaunay_smooth.md`. It needs an exactly symmetric lens, so an ordinary search should not meet it.
+The shift of 2026-12-29 fixed the case of coincident points only. No cheap fix was found for this one. It may belong with the research in `complete/2027/01/make-delaunay-smooth.md`. It needs an exactly symmetric lens, so an ordinary search should not meet it.
 
 Source: cloud Growth shift of 2026-12-29.

@@ -1,3 +1,34 @@
+- issue: https://github.com/PyAutoLabs/PyAutoArray/issues/806
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoArray/pull/811
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/606
+- pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/811
+- summary: the jumps of a Delaunay likelihood can be removed, but RTU stays the better mesh for gradient searches. `DelaunayNN` has a third option, off by default, `pixel_signals="image"`: `AdaptSplit` reads the adapt image where each mesh pixel was placed in the image plane, so its signal does not change with the lens model.
+- follow-up: `draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md` has what this task did not do: A100 times, the Nautilus evidence, several lens galaxies and SLACS J1430+4105.
+- heart-red-override: development only, live human 2026-12-28 and 2026-12-31; the merge was asked for separately ("Prm", 2026-12-31, and "Yes do the recommended steps", 2027-01-01). RED reasons: body of PyAutoArray#811.
+
+**Result.** Sampling score as a share of RTU's, settings of the pipelines (`HilbertSNR`, 1250 points), two to four chains each; the pass mark of 70% was set before the runs:
+
+| | Lens 1 | Lens 2 | Lens 3 | COSMOS-Web ring (real) |
+|---|---:|---:|---:|---:|
+| Default | 44% | | | 49% |
+| `distance` + `edge` | 60% | 79% | 60% | 52% |
+| `distance` + `edge` + `pixel_signals="image"` | 75% | 71% | 70% | 87% |
+
+- Lenses 2 and 3 have no margin, and on lens 2 there is no gain. Without `distance` + `edge` the option made sampling worse (26%).
+- One jump of 0.3 to 0.7 is left on two of three lines of lens 1, from the outer edge. A ring of fixed outer points removes it, as trial code only.
+- **Use:** RTU by default. For a Delaunay source, fit a multi-Gaussian source first, start from its best model, then use the three options.
+- **What failed:** holding the triangles fixed, turning or stretching the split crosses, `KNearestNeighbor` (the lens model depends on the number of neighbours), Matern + `edge` (36 to 50% of RTU).
+
+**Traps.**
+- The first runs used `Hilbert` with 400 points and 2 x 2 rays, which is not what the pipelines use. Ask which settings count before the first run.
+- One chain is not a score: RTU's second chain on lens 3 took the option from 78% to 70% of it.
+- A short chain from a poor start looked like a bad lens model (2.4 sd); a better start removed it.
+
+Scripts and results: `scripts/misc/hazards/delaunay_smooth` in `autolens_profiling`.
+
+## Original prompt
+
 # Make the likelihood of a Delaunay mesh smooth
 
 Type: research
