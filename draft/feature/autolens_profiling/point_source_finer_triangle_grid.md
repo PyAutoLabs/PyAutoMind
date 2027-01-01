@@ -82,7 +82,7 @@ A finer triangle grid removes the steps for about 25 % more time per batched cal
 - The faintest observed image has a magnification of 2.8 in the simulated examples and about 1.2 in RXJ1131 (isothermal ellipse with shear, fitted to the positions).
 - Still to do: the A100 and RAL CPU.
 
-**Found unsafe 2027-01-01.** With 0.5 the solver deletes an observed image fainter than that, and the fit then rejects the true lens. For an isothermal lens this is every double with a flux ratio above 5:1. The 0.2 starting grid also misses such images at any threshold (62 of 165). Both are phase 0 of the `image-count` epic (`draft/feature/autolens/image_count_epic.md`, ruling R1); take the A100 and RAL timings with the settings it fixes.
+**Found unsafe 2027-01-01.** With 0.5 the solver deletes an observed image fainter than that, and the fit then rejects the true lens. For an isothermal lens this is every double with a flux ratio above 5:1. The 0.2 starting grid also misses such images at any threshold (62 of 165). The threshold went back to 0.1 the same day (autolens_workspace#781, autolens_profiling#608). The grid is ruling R1 of the `image-count` epic (`draft/feature/autolens/image_count_epic.md`); take the A100 and RAL timings with the settings it fixes.
 
 What 0.5 does not repair:
 

@@ -91,7 +91,7 @@ The certified solver is the best of these where it applies. It refuses fields su
 ## Ledger
 
 - 2027-01-01 — filed after the review. 0A written on PyAutoLens `claude/serene-maxwell-hdbth0`, no PR. R1 to R4 open.
-- 2027-01-01 — 0A MERGED, PyAutoLens#1006 (record `complete/2027/01/image-count-p0a-point-source-bugs.md`). 0B part 1, threshold back to 0.1: PRs autolens_workspace#781 and autolens_profiling#608 open, merge authorised once green. The 0.07″ grid was not applied: see R1.
+- 2027-01-01 — 0A MERGED, PyAutoLens#1006 (record `complete/2027/01/image-count-p0a-point-source-bugs.md`). 0B part 1, threshold back to 0.1: autolens_workspace#781 and autolens_profiling#608 MERGED the same day, CI green. The 0.07″ grid was not applied: see R1.
 
 ## Original request
 

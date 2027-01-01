@@ -31,5 +31,5 @@ Evidence: `image_count_epic_surveys/00_review.md`, findings 1 and 2 and the bug 
 
 ## 0B — autolens_workspace and autolens_profiling (needs ruling R1)
 
-1. Threshold 0.5 back to 0.1 in the 13 examples of autolens_workspace#779 and the scripts of autolens_profiling#604, keeping precision 1e-5: autolens_workspace#781, autolens_profiling#608. The pinned log likelihoods do not change.
+1. Threshold 0.5 back to 0.1 in the 13 examples of autolens_workspace#779 and the scripts of autolens_profiling#604, keeping precision 1e-5: MERGED 2027-01-01, autolens_workspace#781 and autolens_profiling#608. The pinned log likelihoods do not change.
 2. Still to do, after R1: a solver or grid that finds the faint image of a lopsided double in those examples. The options and their cost are in the ledger. Then the notebooks, the pins if they move, new timings, and a check that every example still returns the observed number of images.
