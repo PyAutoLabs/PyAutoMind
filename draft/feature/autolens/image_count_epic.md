@@ -1,0 +1,88 @@
+# Image-count epic: how point-source and cluster fits handle extra, missing and hidden images
+
+Type: feature
+Target: autolens
+Repos:
+- PyAutoLens
+- autolens_workspace
+- autolens_profiling
+Themes:
+- point-source
+- cluster
+Difficulty: too-large
+Autonomy: human-required
+Priority: high
+Status: campaign map — phases route through /start_dev one at a time; this file is never issued itself and nothing here is bulk-issued
+Consequence: judge
+Witness: phase 0 — no observed image of magnification above 0.15 is lost by the workspace's solver settings in more than 1 % of 300 single-galaxy doubles; phase 3 — posterior coverage within its binomial error on truths drawn from the prior, with a detection model the likelihood does not know
+Review-minutes: 30
+Unattended: never
+Lane: any
+Epic: image-count
+Filed: 2027-01-01
+
+Report: `image_count_epic_report.md`. Review, which overrides it: `image_count_epic_surveys/00_review.md`. Notes, experiments and review scripts: `image_count_epic_surveys/`. This file is the ledger: phases, rulings, status.
+
+## Summary
+
+A lens model can predict more images than were observed, or fewer. Today's point-source fits treat this inconsistently: the default (`PairAll`) charges 0.8 to 1.4 in ln L for an extra image however bright, `PairRepeat` charges thousands and rejects the true lens whenever a real image went unseen, and source-plane fits never notice. The epic makes an unseen image cost what it should, −ln(1 − p) with p the chance the data would have shown it, and first makes sure the solver finds the images it is asked about.
+
+Rules for every phase: an observed image must never be deleted by a solver setting; costs for extra images stay bounded; no default changes before phase 3 passes; the same count rule on both sides of any evidence comparison.
+
+## Phases
+
+One at a time, library first. Later prompts are filed when they are reached.
+
+### Phase 0 — stop losing observed images; two bugs (PyAutoLens, autolens_workspace, autolens_profiling) — no dependencies
+- 0A PyAutoLens: the `PairAll` overflow and the dropped `plane_redshift`.
+- 0B autolens_workspace and autolens_profiling: solver threshold back from 0.5 to 0.1 and a finer starting grid in the examples which fit point sources, with the text that explains it. Needs R1.
+- Prompt: `image_count_p0_solver_settings_and_bugs.md`.
+- Size: small to medium.
+
+### Phase 1 — image-count check before and after a fit (PyAutoLens) — depends on 0
+- A check that every observed image has a model counterpart under the chosen solver, at the best fit and on request before a fit, and a per-source report of extra images with their magnification and predicted flux. No likelihood change. Uses `CertifiedPointSolver` where the lens allows it and says so where it does not.
+- Also: the (1, 1) recovery fallback, and a message when fluxes or positions are dropped.
+- Witness: the check flags a deliberately lost image and passes on the workspace examples. Size: medium.
+
+### Phase 2 — `PairRepeat` policy `"detection"`, opt-in (PyAutoLens) — depends on 1; needs R2
+- Unmatched images cost −ln(1 − p); no factor on matched images; the limit is given as a flux or relative to the faintest observed image, never as an unstated default. Refuses data whose separations are below about 6σ. 2D normalisation, per-image noise.
+- Witness: reproduces the `repdet.py` numbers. Size: medium.
+
+### Phase 3 — validation (autolens_profiling) — depends on 2
+- Coverage on truths drawn from the prior, with a detection model the scorer does not know; lopsided doubles, free slope, mismatched profile, σ = 1, 5 and 50 mas. Then Nautilus against `PairAllSolved`: recovery, evidence, calls.
+- Witness: in the header. Size: large. Compute: a cloud session for coverage; RAL for Nautilus, one human go per batch.
+
+### Phase 4 — defaults, guides and examples (PyAutoLens, autolens_workspace) — depends on 3; needs R3
+- Change the `PairRepeat` default policy, and the default class only if phase 3 supports it. Update `guides/point_solver/pairing.py`.
+
+### Phase 5 — source-position prior (PyAutoLens) — independent of 1 to 4; needs R4
+- arXiv:2612.02902: the marginalisation term in `FitPositionsSourceSolved`, its free-centre counterpart, and the related term in `FitFluxesSolved`, treated together behind a switch. Clusters first, where the bias grows with the number of sources.
+
+### Phase 6 — clusters, spurious positions, starting far from the truth (research) — depends on 3
+- The full matching sum where σ approaches the image separations, a visibility mask under cluster members, unknown source flux, a spurious observed position, a no-image value with a slope. Nothing here is ready to build.
+
+## Human rulings
+
+| | Question | Recommendation | State |
+|---|---|---|---|
+| R1 | Undo the 0.5 threshold of 2026-12-31, and refine the starting grid? | Threshold 0.1, starting grid 0.07″: misses 1 of 165 faint images instead of 62, at about 3 times the solve time (10.5 against 3.6 ms) | OPEN |
+| R2 | The opt-in form | `PairRepeat` policy rather than a new class | OPEN, before phase 2 |
+| R3 | Changing defaults | Decide on phase 3's results | OPEN, before phase 4 |
+| R4 | Source-position prior | Both classes together, behind a switch, off at first | OPEN, before phase 5 |
+
+## Adjacent work
+
+- `draft/feature/autolens_profiling/point_source_finer_triangle_grid.md`: its threshold 0.5 is what R1 would undo. Its A100 and RAL timings should use the settings R1 fixes.
+- `draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md`, `draft/bug/autolens/point_solver_error_bisect_health.md`, `draft/research/autolens/point_solver_root_refinement.md`: other ways the solver loses images.
+- `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`: the cluster version of phase 1's check.
+- Epics `cluster-usability` and `cluster-pointsolver-speed`.
+
+## Ledger
+
+- 2027-01-01 — filed after the review. 0A written on PyAutoLens `claude/serene-maxwell-hdbth0`, no PR. R1 to R4 open.
+
+## Original request
+
+> Can you next run a deep research investigation of how modeling and the likelihood function penalty should handle too many and too few images. Big task needs to work for the different types of fit etc.
+
+> This sounds good do an adverserial review with fable on high and then file the epic and well do it

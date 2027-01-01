@@ -1,0 +1,84 @@
+2gal_double_faint_seen
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      7.64  P(more) 0.09 P(fewer) 0.00  RE rms z  0.55  med ESS   1309  best wrong-count minus best right: max    -0.07  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      7.64  P(more) 0.09 P(fewer) 0.00  RE rms z  0.55  med ESS   1309  best wrong-count minus best right: max    -0.07  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected 10/10  max deficit  21754.46  P(more) 1.00 P(fewer) 0.00  RE rms z   inf  med ESS      1  best wrong-count minus best right: max 11740.00  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      7.16  P(more) 0.13 P(fewer) 0.00  RE rms z  0.68  med ESS    854  best wrong-count minus best right: max     0.63
+   PairAll                truth rejected  0/10  max deficit      7.64  P(more) 0.18 P(fewer) 0.00  RE rms z  0.43  med ESS   1361  best wrong-count minus best right: max    -0.07
+   Repeat_ignore          truth rejected  0/10  max deficit      7.64  P(more) 0.32 P(fewer) 0.00  RE rms z  0.50  med ESS   1590  best wrong-count minus best right: max     0.16
+2gal_double_faint_unseen
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      4.68  P(more) 0.01 P(fewer) 0.03  RE rms z  1.84  med ESS   1537  best wrong-count minus best right: max     0.02  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      4.68  P(more) 0.01 P(fewer) 0.03  RE rms z  1.84  med ESS   1537  best wrong-count minus best right: max     0.02  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      4.19  P(more) 0.01 P(fewer) 0.00  RE rms z  1.74  med ESS   1518  best wrong-count minus best right: max    -0.83  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      4.55  P(more) 0.02 P(fewer) 0.02  RE rms z  1.74  med ESS   1525  best wrong-count minus best right: max    -0.58
+   PairAll                truth rejected  0/10  max deficit      5.01  P(more) 0.09 P(fewer) 0.04  RE rms z  1.28  med ESS   1570  best wrong-count minus best right: max     0.02
+   Repeat_ignore          truth rejected  0/10  max deficit      4.20  P(more) 0.20 P(fewer) 0.03  RE rms z  0.76  med ESS   1824  best wrong-count minus best right: max     0.02
+2gal_quad_faint_seen
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      7.48  P(more) 0.02 P(fewer) 0.00  RE rms z  1.36  med ESS   1468  best wrong-count minus best right: max    -0.17  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      7.48  P(more) 0.02 P(fewer) 0.00  RE rms z  1.36  med ESS   1468  best wrong-count minus best right: max    -0.17  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected 10/10  max deficit  25271.10  P(more) 0.80 P(fewer) 0.00  RE rms z 12012298853241452992975606384398793415074165337267599757893328799822237449851984936960.00  med ESS      1  best wrong-count minus best right: max 18107.85  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      7.53  P(more) 0.02 P(fewer) 0.00  RE rms z  1.39  med ESS   1453  best wrong-count minus best right: max    -0.11
+   PairAll                truth rejected  0/10  max deficit      7.48  P(more) 0.02 P(fewer) 0.00  RE rms z  1.36  med ESS   1468  best wrong-count minus best right: max    -0.17
+   Repeat_ignore          truth rejected  0/10  max deficit      7.48  P(more) 0.02 P(fewer) 0.00  RE rms z  1.36  med ESS   1468  best wrong-count minus best right: max    -0.17
+2gal_quad_faint_unseen
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      7.49  P(more) 0.10 P(fewer) 0.00  RE rms z  0.83  med ESS   1372  best wrong-count minus best right: max    -0.77  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      7.49  P(more) 0.10 P(fewer) 0.00  RE rms z  0.83  med ESS   1372  best wrong-count minus best right: max    -0.77  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      7.68  P(more) 0.08 P(fewer) 0.00  RE rms z  0.82  med ESS   1349  best wrong-count minus best right: max    -0.84  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      7.49  P(more) 0.10 P(fewer) 0.00  RE rms z  0.83  med ESS   1372  best wrong-count minus best right: max    -0.78
+   PairAll                truth rejected  0/10  max deficit      7.68  P(more) 0.14 P(fewer) 0.00  RE rms z  0.92  med ESS   1318  best wrong-count minus best right: max    -0.75
+   Repeat_ignore          truth rejected  0/10  max deficit      7.68  P(more) 0.17 P(fewer) 0.00  RE rms z  0.79  med ESS   1430  best wrong-count minus best right: max    -0.12
+caustic_inside_quad
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.87  med ESS   1260  best wrong-count minus best right: max  -682.68  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.87  med ESS   1260  best wrong-count minus best right: max  -682.68  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.87  med ESS   1260  best wrong-count minus best right: max -83323.62  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.88  med ESS   1259  best wrong-count minus best right: max  -683.41
+   PairAll                truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.87  med ESS   1260  best wrong-count minus best right: max  -682.68
+   Repeat_ignore          truth rejected  0/10  max deficit      9.35  P(more) 0.00 P(fewer) 0.00  RE rms z  0.87  med ESS   1260  best wrong-count minus best right: max  -682.68
+caustic_outside_double
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      3.15  P(more) 0.00 P(fewer) 0.00  RE rms z  1.52  med ESS    496  best wrong-count minus best right: max    -2.25  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      3.15  P(more) 0.00 P(fewer) 0.00  RE rms z  1.52  med ESS    496  best wrong-count minus best right: max    -2.25  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      3.15  P(more) 0.00 P(fewer) 0.00  RE rms z  1.52  med ESS    496  best wrong-count minus best right: max    -2.21  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      3.15  P(more) 0.00 P(fewer) 0.00  RE rms z  1.53  med ESS    496  best wrong-count minus best right: max    -2.26
+   PairAll                truth rejected  0/10  max deficit      3.15  P(more) 0.37 P(fewer) 0.00  RE rms z  0.58  med ESS   1196  best wrong-count minus best right: max    -1.22
+   Repeat_ignore          truth rejected  0/10  max deficit      3.16  P(more) 0.68 P(fewer) 0.00  RE rms z  0.75  med ESS   1820  best wrong-count minus best right: max     0.17
+double_clean
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      4.82  P(more) 0.00 P(fewer) 0.01  RE rms z  0.74  med ESS   1468  best wrong-count minus best right: max     0.02  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      4.82  P(more) 0.00 P(fewer) 0.01  RE rms z  0.74  med ESS   1468  best wrong-count minus best right: max     0.02  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      4.82  P(more) 0.00 P(fewer) 0.00  RE rms z  0.74  med ESS   1465  best wrong-count minus best right: max    -3.25  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      4.93  P(more) 0.00 P(fewer) 0.00  RE rms z  0.74  med ESS   1460  best wrong-count minus best right: max    -0.92
+   PairAll                truth rejected  0/10  max deficit      4.82  P(more) 0.09 P(fewer) 0.01  RE rms z  0.52  med ESS   1629  best wrong-count minus best right: max     0.02
+   Repeat_ignore          truth rejected  0/10  max deficit      4.82  P(more) 0.24 P(fewer) 0.01  RE rms z  0.60  med ESS   1811  best wrong-count minus best right: max     0.03
+double_spurious
+   Repeat+(1-p) thr0.02   truth rejected 10/10  max deficit 130840.45  P(more) 0.90 P(fewer) 0.00  RE rms z 23.51  med ESS   1176  best wrong-count minus best right: max 128091.87  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected 10/10  max deficit 130840.45  P(more) 0.90 P(fewer) 0.00  RE rms z 23.51  med ESS   1176  best wrong-count minus best right: max 128091.87  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected 10/10  max deficit 130840.45  P(more) 1.00 P(fewer) 0.00  RE rms z 844423157099056921346137987471430725402624.00  med ESS   1176  best wrong-count minus best right: max 128091.87  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected 10/10  max deficit 130846.65  P(more) 0.90 P(fewer) 0.00  RE rms z 23.12  med ESS   1180  best wrong-count minus best right: max 128098.07
+   PairAll                truth rejected 10/10  max deficit 130842.96  P(more) 0.90 P(fewer) 0.00  RE rms z 23.51  med ESS   1229  best wrong-count minus best right: max 128094.39
+   Repeat_ignore          truth rejected 10/10  max deficit 130845.04  P(more) 0.90 P(fewer) 0.00  RE rms z 23.51  med ESS   1229  best wrong-count minus best right: max 128096.47
+quad_bright_missing
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      5.46  P(more) 0.00 P(fewer) 0.00  RE rms z  0.67  med ESS   1591  best wrong-count minus best right: max  -546.56  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      5.46  P(more) 0.00 P(fewer) 0.00  RE rms z  0.67  med ESS   1591  best wrong-count minus best right: max  -546.56  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      5.46  P(more) 0.00 P(fewer) 0.00  RE rms z  0.67  med ESS   1591  best wrong-count minus best right: max  -546.11  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      5.46  P(more) 0.00 P(fewer) 0.00  RE rms z  0.67  med ESS   1591  best wrong-count minus best right: max  -546.57
+   PairAll                truth rejected  0/10  max deficit      5.44  P(more) 0.00 P(fewer) 0.00  RE rms z  0.63  med ESS   1591  best wrong-count minus best right: max  -550.14
+   Repeat_ignore          truth rejected  0/10  max deficit      5.44  P(more) 0.00 P(fewer) 0.00  RE rms z  0.63  med ESS   1591  best wrong-count minus best right: max  -550.14
+quad_clean
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1538  best wrong-count minus best right: max -2273.36  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1538  best wrong-count minus best right: max -2273.36  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1538  best wrong-count minus best right: max -109310.85  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1537  best wrong-count minus best right: max -2274.04
+   PairAll                truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1538  best wrong-count minus best right: max -2273.36
+   Repeat_ignore          truth rejected  0/10  max deficit      6.22  P(more) 0.00 P(fewer) 0.00  RE rms z  1.26  med ESS   1538  best wrong-count minus best right: max -2273.36
+quad_faint_missing
+   Repeat+(1-p) thr0.02   truth rejected  0/10  max deficit      6.27  P(more) 0.00 P(fewer) 0.00  RE rms z  0.81  med ESS   1261  best wrong-count minus best right: max  -103.58  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected  0/10  max deficit      6.27  P(more) 0.00 P(fewer) 0.00  RE rms z  0.81  med ESS   1261  best wrong-count minus best right: max  -103.58  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected  0/10  max deficit      6.27  P(more) 0.00 P(fewer) 0.00  RE rms z  0.82  med ESS   1232  best wrong-count minus best right: max  -104.06  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected  0/10  max deficit      6.26  P(more) 0.00 P(fewer) 0.00  RE rms z  0.81  med ESS   1264  best wrong-count minus best right: max  -103.61
+   PairAll                truth rejected  0/10  max deficit      5.34  P(more) 0.00 P(fewer) 0.00  RE rms z  0.66  med ESS   1592  best wrong-count minus best right: max  -104.07
+   Repeat_ignore          truth rejected  0/10  max deficit      5.34  P(more) 0.00 P(fewer) 0.00  RE rms z  0.66  med ESS   1592  best wrong-count minus best right: max  -104.07
+quad_spurious
+   Repeat+(1-p) thr0.02   truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.10  RE rms z 56428711645907007581059152240577895869242673385001231372158728060314171714490959908444356525708613381843756838289408.00  med ESS      1  best wrong-count minus best right: max  3248.35  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.1    truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.10  RE rms z 56428711645907007581059152240577895869242673385001231372158728060314171714490959908444356525708613381843756838289408.00  med ESS      1  best wrong-count minus best right: max  3248.35  posterior mass where two data share an image 0.000; at truth 0/10
+   Repeat+(1-p) thr0.5    truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.00  RE rms z 56428711645907007581059152240577895869242673385001231372158728060314171714490959908444356525708613381843756838289408.00  med ESS      1  best wrong-count minus best right: max -42749.30  posterior mass where two data share an image 0.000; at truth 0/10
+   Det                    truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.10  RE rms z 56428711650012739661563839584056007249809702802332972774276994988977714235195210882301489058709934436697271632396288.00  med ESS      1  best wrong-count minus best right: max  3242.19
+   PairAll                truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.10  RE rms z 56428711646112302934087285739799498928279933326353279854942364979597094543608598096949209949862372328639140670210048.00  med ESS      1  best wrong-count minus best right: max  3248.35
+   Repeat_ignore          truth rejected 10/10  max deficit  11881.22  P(more) 0.00 P(fewer) 0.10  RE rms z 56428711645907007581059152240577895869242673385001231372158728060314171714490959908444356525708613381843756838289408.00  med ESS      1  best wrong-count minus best right: max  3248.35
