@@ -92,7 +92,7 @@ _LIVE · 4 in progress_
 
 _(no open questions)_
 
-**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 1 awaiting review)
+**Shift** (2027-01-01-pm · Growth (dev orchestrator) 100% — 4 in progress · 2 awaiting review)
 
 Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 
@@ -100,7 +100,8 @@ Live: LIVE · cloud shift · ends 2027-01-02 01:13 UTC
 - `galaxy` — awaiting review — draft/bug/autogalaxy: numpy_mge_fit_with_jax_parameters_unhashable, mas…
 - `lens` — in progress — draft/bug/autolens: mass_centre_distance_uses_the_shear_centre, potenti…
 - `brain` — in progress — draft/maintenance/pyautobrain: checks_that_pass_over_unread_values, min…
-- `cti` — in progress — draft/bug/autocti/flat_field_simulator_noise.md
+- `cti` — awaiting review — draft/bug/autocti/flat_field_simulator_noise.md
+- `lensws` — in progress — draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_valu…
 
 [What maintenance shifts have been doing](https://pyautolabs.github.io/PyAutoBrain/homeostasis/)
 
