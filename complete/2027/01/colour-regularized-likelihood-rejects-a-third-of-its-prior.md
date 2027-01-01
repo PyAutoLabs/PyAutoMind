@@ -5,10 +5,10 @@ Shipped 2027-01-01 on the human's "Yes and prm": PyAutoLabs/PyAutoArray#814. Hea
 - **Cause:** the joint solver always took the first band as its base. Where the second is regularized far more strongly, its rounding errors exceed what the first says about the value the bands share. The bands now enter in the order which loses least at the worst pixel.
 - **Exceptions:** 47 of 256 prior draws instead of 81, and no draw which worked before fails. In 46 of the 47 one band cannot be solved alone either, the known problem of single images which the human ruled to leave (`complete/2026/12/adapt-coefficients-far-apart-fail-or-mislead.md`).
 - **Values:** returned log likelihoods were off by up to 0.89. Five were compared with 32-digit arithmetic and are now right.
-- **Fits of the simulated dataset were not affected:** the errors start 36,000 below the best log likelihood. Faint sources were not tried.
+- **Fits of the simulated dataset were not affected:** the closest model with an error above 0.001 is 9,900 below the best log likelihood. With the source dimmed to a total signal-to-noise of 15 and of 5 in each band, the closest model with an error above 0.001 is 240 below the best, so fits of faint sources are not affected either. That is one lens in two bands, at the true lens model, with coefficients in steps of ten.
 - **The jumps of both joint likelihoods are flips of one edge of the Delaunay triangulation**, in all 15 followed. They are not part of this fix. See `draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md`.
 
-**Not done:** draw 122 still fails for a reason in the joint solver which was not studied. Nothing was timed on a GPU, and the workspace smoke tests were not run. The README of the results was corrected in PyAutoLabs/autolens_profiling#607.
+**Not done:** draw 122 still fails for a reason in the joint solver which was not studied. It is filed as `draft/bug/autoarray/one_colour_regularized_model_still_cannot_be_factorized.md`. Nothing was timed on a GPU. The workspace smoke tests pass (see `complete/2027/01/joint-likelihoods-one-factorization.md`). The README of the results was corrected in PyAutoLabs/autolens_profiling#607.
 
 - pending-release: PyAutoArray@https://github.com/PyAutoLabs/PyAutoArray/pull/814
 
