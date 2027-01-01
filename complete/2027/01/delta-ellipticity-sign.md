@@ -1,3 +1,16 @@
+- completed: 2027-01-01
+- library-pr: https://github.com/PyAutoLabs/PyAutoCTI/pull/141
+- workspace-pr: https://github.com/PyAutoLabs/autocti_workspace/pull/55
+
+Fixed from chat, no issue. Merged on the human's command ("prm and merge once CI is green"). No independent review.
+
+- **What changed:** `save_results_combined` read `(median, lower, upper)` of `af.marginalize` as `(median, upper, lower)`, so the error in `delta_ellipticity.json` was negative for every fit. It is positive now, with the same size. Three examples of autocti_workspace had the same swap, in four places.
+- **The test** had no assertion. It now compares with the samples and pins no value.
+- **Files saved before** have the right size and the wrong sign; "below the requirement" checks made on them passed whatever the value.
+- **Not done:** the factor of four, `draft/bug/autocti/delta_ellipticity_factor_four.md`.
+
+## Original prompt
+
 # delta_ellipticity: the saved error is always negative, and arctic 2.7 made the value four times larger
 
 Type: bug

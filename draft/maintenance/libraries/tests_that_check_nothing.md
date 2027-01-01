@@ -21,7 +21,7 @@ Filed: 2026-12-31
 
 Found by the Homeostasis shift 2026-12-31-pm2, in a triage of 68 tests which check nothing.
 
-Such a test hid a sign error in PyAutoCTI (`draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md`). A scan of the five libraries found 68; 38 are fine, 26 weak, 4 hid something.
+Such a test hid a sign error in PyAutoCTI (fixed, PyAutoCTI#141). A scan of the five libraries found 68; 38 are fine, 26 weak, 4 hid something.
 
 **Write the expected value from first principles, never from the present output.** A worker did so for the first group and each one passes.
 
