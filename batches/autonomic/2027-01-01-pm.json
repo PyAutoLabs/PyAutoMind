@@ -348,10 +348,10 @@
    "path": "",
    "minutes": 40,
    "started": "2027-01-01T22:15:23Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:37:01Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "No must-fix. PyAutoLens#1008 at b207dd28: a sheet or shear in another plane before the lens still gives the wrong centre, two untrue sentences; autofit_inference#30: one comment; autofit_workspace#191: the log evidence claim is too strong (six seeds: 5 steps about 8 to 9 too low on average, wide scatter). All sent back",
    "keys": []
   },
   {
@@ -414,6 +414,39 @@
    "path": "",
    "minutes": 25,
    "started": "2027-01-01T22:32:24Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "lens-3",
+   "process": "growth",
+   "task": "PyAutoLens#1008: findings of its second review",
+   "repos": [
+    "PyAutoLens"
+   ],
+   "path": "/home/shift-wt/PyAutoLens",
+   "minutes": 25,
+   "started": "2027-01-01T22:37:02Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "small-2",
+   "process": "growth",
+   "task": "autofit_inference#30 and autofit_workspace#191: findings of their review",
+   "repos": [
+    "autofit_inference",
+    "autofit_workspace"
+   ],
+   "path": "/home/shift-wt/autofit_inference",
+   "minutes": 15,
+   "started": "2027-01-01T22:37:03Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -581,7 +614,7 @@
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T22:35:05Z",
+ "last-check": "2027-01-01T22:36:39Z",
  "closed": null,
- "saved": "2027-01-01T22:35:26Z"
+ "saved": "2027-01-01T22:37:03Z"
 }
