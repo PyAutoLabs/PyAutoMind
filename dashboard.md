@@ -10,10 +10,10 @@
 |-------|------:|
 | [Autopilot](#autopilot) | 11 |
 | [Start here](#start-here) | 23 |
-| [Epics](#epics) | 32 |
+| [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 11 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 314 |
+| [Backlog](#backlog) | 315 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 84 |
 
@@ -678,6 +678,28 @@ Continue the 'autolens_inference — inference benchmarking repo, birth to first
 ```
 Continue the 'Linear-solver accuracy/tolerance programme — a standing autolens_profiling package for positive-only solver studies' epic. Its canonical state lives in autolens_profiling/wiki/campaigns/linear_solver_accuracy.md (contract: complete/2026/09/linear-solver-accuracy-study.md) — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: human intent 2026-09-30 — solver tolerance/accuracy keeps recurring (#571/#572/#573, certified solver, 07-09 NNLS ledger, warm-start memo), so it gets one home that accumulates runs and data across releases. Phase 1 = `scripts/lens/solver/` package + corpus + CPU fp64 accuracy/early-stopping study + pre-registered rule + wiki page. Phase 2 = PyAutoArray fix per the verdict (shipped: `complete/2026/09/raw-pdip-forward-polish.md`; library-first, then re-verify the euclid latent test on library main). Phase 3 = GPU/vmap/A100 timing + parity rows (absorbs `https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/mge_nnls_fix_pyautoarray_571_slam_60.md`). Standing: re-run the accuracy cell per release.
 ```
+
+</details>
+
+<details>
+<summary><b>Image counts</b> — 1 queued prompt(s), in order</summary>
+
+<details><summary>📋 <b>Image counts — how point-source and cluster fits handle extra, missing and hidden images: solver settings that keep every observed image, an image-count check, and a bounded cost for an unseen image</b> — ledger: <a href="draft/feature/autolens/image_count_epic.md"><code>draft/feature/autolens/image_count_epic.md</code></a> — FILED 2027-01-01 after a Fable review (<code>draft/feature/autolens/image_count_epic_surveys/00_review.md</code>, which overrides the…</summary>
+
+```
+draft/feature/autolens/image_count_epic.md
+Continue the 'Image counts — how point-source and cluster fits handle extra, missing and hidden images: solver settings that keep every observed image, an image-count check, and a bounded cost for an unseen image' epic. Its canonical state lives in draft/feature/autolens/image_count_epic.md — read that ledger (and any DECISIONS/RESULTS files beside it) first. Cross-check this epic's entry in PyAutoMind/epics.md, any related rows in PyAutoMind/active.md, and the referenced repos' open issues and PRs, to work out the last completed phase and what is currently in flight. Then pick the next logical step and continue it through the normal workflow (Use the start-dev skill — filing the phase's prompt first if none exists), updating the ledger as the work advances. Note: seven phases, one at a time, library first: 0 solver threshold, starting grid and two bugs → 1 image-count check before and after a fit → 2 opt-in `PairRepeat` policy `"detection"` → 3 validation → 4 defaults → 5 source-position prior (arXiv:2612.02902; independent) → 6 clusters and spurious positions (research)
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/image_count_p0_solver_settings_and_bugs.md">Image-count phase 0: stop the solver settings losing observed images, and fix…</a> — autolens · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/image_count_p0_solver_settings_and_bugs.md
+```
+
+</details>
 
 </details>
 
@@ -1865,7 +1887,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-195 listed here · 119 under Epics. Lanes: any 230 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
+195 listed here · 120 under Epics. Lanes: any 231 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
