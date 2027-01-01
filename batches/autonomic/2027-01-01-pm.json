@@ -209,10 +209,10 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:45:46Z",
-   "ended": null,
-   "outcome": "",
+   "ended": "2027-01-01T22:09:46Z",
+   "outcome": "done",
    "prs": [],
-   "note": "",
+   "note": "PyAutoFit#1925 at 1cd36021: no must-fix; sent back: the limit of 10,000 refuses tight assertions which start on main, and two untrue sentences. walks=5 keeps identifier and results",
    "keys": []
   },
   {
@@ -281,6 +281,22 @@
    "path": "",
    "minutes": 45,
    "started": "2027-01-01T21:59:53Z",
+   "ended": null,
+   "outcome": "",
+   "prs": [],
+   "note": "",
+   "keys": []
+  },
+  {
+   "name": "fit-2",
+   "process": "growth",
+   "task": "PyAutoFit#1925: findings of its review",
+   "repos": [
+    "PyAutoFit"
+   ],
+   "path": "/home/shift-wt/PyAutoFit",
+   "minutes": 40,
+   "started": "2027-01-01T22:09:46Z",
    "ended": null,
    "outcome": "",
    "prs": [],
@@ -421,13 +437,27 @@
   "two-writers:/home/shift-review/review-b-PyAutoFit": {
    "first": "2027-01-01T21:59:34Z",
    "times": 1,
-   "open": true,
+   "open": false,
    "line": "6 changed file(s) in /home/shift-review/review-b-PyAutoFit and no live worker holds PyAutoFit",
+   "reflex": "two-writers"
+  },
+  "two-writers:/home/shift-review/review-c-PyAutoLens": {
+   "first": "2027-01-01T22:02:48Z",
+   "times": 2,
+   "open": false,
+   "line": "4 changed file(s) in /home/shift-review/review-c-PyAutoLens and no live worker holds PyAutoLens",
+   "reflex": "two-writers"
+  },
+  "two-writers:/home/shift-review/review-c-main-PyAutoLens": {
+   "first": "2027-01-01T22:02:48Z",
+   "times": 1,
+   "open": false,
+   "line": "1 changed file(s) in /home/shift-review/review-c-main-PyAutoLens and no live worker holds PyAutoLens",
    "reflex": "two-writers"
   }
  },
  "stopped": false,
- "last-check": "2027-01-01T21:59:38Z",
+ "last-check": "2027-01-01T22:09:18Z",
  "closed": null,
- "saved": "2027-01-01T21:59:53Z"
+ "saved": "2027-01-01T22:09:46Z"
 }
