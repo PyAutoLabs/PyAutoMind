@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3127 records across 12 buckets.
+3131 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -118,6 +118,13 @@ markers; everything below GENERATED is rebuilt.
 <!-- CURATED:END -->
 
 <!-- GENERATED:START — edit records, not this block; regenerate with `lifecycle.py index --apply` -->
+
+## 2027/01
+
+- [autolens-workspace-developer-stale-api-rot](2027/01/autolens-workspace-developer-stale-api-rot.md)
+- [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
+- [homeostasis-shift-2026-12-31-pm2](2027/01/homeostasis-shift-2026-12-31-pm2.md)
+- [workspace-prior-configs-drop-variant-duplicates](2027/01/workspace-prior-configs-drop-variant-duplicates.md)
 
 ## 2026/12
 

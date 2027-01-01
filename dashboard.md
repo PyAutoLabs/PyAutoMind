@@ -13,9 +13,9 @@
 | [Epics](#epics) | 32 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 316 |
+| [Backlog](#backlog) | 314 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 75 |
+| [Pending release](#pending-release) | 79 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -198,7 +198,7 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 77
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 76
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1873,7 +1873,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-197 listed here · 119 under Epics. Lanes: any 233 · ral 29 · local-dev 26 · wsl-data 23 · gpu 3
+195 listed here · 119 under Epics. Lanes: any 231 · ral 29 · local-dev 26 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -2963,7 +2963,7 @@ Use the start-dev skill. draft/bug/autolens/point_source_plot_script_residual_sh
 </details>
 
 <details>
-<summary><b>maintenance</b> — 29</summary>
+<summary><b>maintenance</b> — 27</summary>
 
 <details><summary>📋 <a href="draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md">Heart: the JAX compile cache of CI misses on another CPU…</a> — pyautoheart · medium · supervised · high</summary>
 
@@ -3033,14 +3033,6 @@ Use the start-dev skill. draft/maintenance/autolens_profiling/saved_pixelized_ev
 
 ```
 Use the start-dev skill. draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autolens_workspace_developer/stale_api_rot_audit.md">autolens_workspace_developer: broad stale-API rot (56 symbols, no CI)</a> — autolens_workspace_developer · medium · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autolens_workspace_developer/stale_api_rot_audit.md
 ```
 
 </details>
@@ -3125,18 +3117,10 @@ Use the start-dev skill. draft/maintenance/pyautobrain/mind_dashboard_and_shift_
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md">Sweep the retired <code>data_no_ellipse</code> toggle from configs and prose</a> — workspaces · small · safe · low</summary>
+<details><summary>📋 <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid repositories</a> — workspaces · small · safe · low</summary>
 
 ```
-Use the start-dev skill. draft/maintenance/workspaces/data_no_ellipse_config_and_prose_sweep.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md">Workspace prior configs: drop the variant entries that resolve identically without them</a> — workspaces · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/maintenance/workspaces/workspace_prior_configs_drop_variant_duplicates.md
+Use the start-dev skill. draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md
 ```
 
 </details>
@@ -3527,6 +3511,7 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 
 | Date | Event | Task |
 |------|-------|------|
+| 2027-01-01 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens/extract_attribute_none_if_first_galaxy_lacks_it.md">extract_attribute returns None for every galaxy when the first one…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/delta_ellipticity_sign_and_factor_four.md">delta_ellipticity: the saved error is always negative, and arctic 2.7…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/arctic_express_equal_to_rows_minus_one.md">arctic: add_cti returns wrong values when express is the number of…</a> |
@@ -3536,12 +3521,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autoarray/colour_regularized_likelihood_rejects_a_third_of_its_prior.md">The colour-regularized joint likelihood raises for about a third of…</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/libraries/tests_that_check_nothing.md">Tests which run code and check nothing: give them their assertion</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/standard_shapelets_have_no_prior_config.md">Standard shapelets have no prior config: a model of one has nothing…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/standard_shapelets_have_no_prior_config.md">Standard shapelets have no prior config: a model of one has nothing…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autolens/potential_correction_redshift_checks_differ.md">Potential correction refuses some lenses it could fit, and imaging…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/numpy_mge_fit_with_jax_parameters_unhashable.md">NumPy fit of a multi-Gaussian expansion fails when its parameters are…</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md">Mind dashboard and cloud shift check: small faults left after…</a> |
@@ -3551,12 +3536,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/factor_vjp_true_has_no_gradient.md">Factor(vjp=True) raises TypeError for its gradient</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/ep_with_a_database_fails_on_the_prior_id.md">EP with a database fails: a prior has no <code>id_</code></a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
 | 2026-12-31 | filed | <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autonerves/lazy_config_load_is_not_thread_safe.md">Config loaded by two threads at once: KeyError, or the default…</a> |
 | 2026-12-31 | filed | <a href="draft/research/autolens_inference/compare_matern_with_adapt_regularization_on_rtu.md">Compare Matern with Adapt regularization on RTU meshes on a GPU</a> |
@@ -3566,12 +3551,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md">BLAS thread guard phase 2: batch templates that ask for one thread…</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
-| 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> |
 | 2026-12-29 | filed | <a href="draft/feature/autoarray/blur_two_gaussian_images_in_each_transform.md">Blur two Gaussian images in each Fourier transform</a> |
 | 2026-12-28 | filed | <a href="draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md">Measure the committed sma results again, now that the dataset has…</a> |
@@ -3581,12 +3566,12 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
 | 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
-| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
+| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
 | 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
 | 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
@@ -3596,7 +3581,6 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
 | 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
 | 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
-| 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
 
 </details>
 
@@ -3756,6 +3740,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoArray#803](https://github.com/PyAutoLabs/PyAutoArray/pull/803) — `complete/2026/12/mge-fits-independent-of-units.md`
 - [PyAutoArray#810](https://github.com/PyAutoLabs/PyAutoArray/pull/810) — `complete/2026/12/regularized-mge-evidence-terms.md`, `complete/2026/12/rtu-kernel-table.md`
 - [PyAutoArray#802](https://github.com/PyAutoLabs/PyAutoArray/pull/802) — `complete/2026/12/smooth-ray-counts-default.md`
+- [PyAutoArray#812](https://github.com/PyAutoLabs/PyAutoArray/pull/812) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 
 **PyAutoFit**
 
@@ -3782,6 +3767,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1920](https://github.com/PyAutoLabs/PyAutoFit/pull/1920) — `complete/2026/12/retire-unused-mapper-names.md`
 - [PyAutoFit#1906](https://github.com/PyAutoLabs/PyAutoFit/pull/1906) — `complete/2026/12/scraped-fits-with-the-same-name.md`
 - [PyAutoFit#1907](https://github.com/PyAutoLabs/PyAutoFit/pull/1907) — `complete/2026/12/sensitivity-and-ep-database-rows.md`
+- [PyAutoFit#1922](https://github.com/PyAutoLabs/PyAutoFit/pull/1922) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 
 **PyAutoGalaxy**
 
@@ -3800,6 +3786,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#933](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/933) — `complete/2026/12/mge-image-and-weak-shear-jax-speedups.md`
 - [PyAutoGalaxy#926](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/926) — `complete/2026/12/one-cosmology-module.md`
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
+- [PyAutoGalaxy#940](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/940) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 
 **PyAutoLens**
 
@@ -3819,6 +3806,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#999](https://github.com/PyAutoLabs/PyAutoLens/pull/999) — `complete/2026/12/simulator-lp-operated-not-convolved.md`
 - [PyAutoLens#1001](https://github.com/PyAutoLabs/PyAutoLens/pull/1001) — `complete/2026/12/sparse-potential-correction-primary-beam.md`
 - [PyAutoLens#1000](https://github.com/PyAutoLabs/PyAutoLens/pull/1000) — `complete/2026/12/via-source-image-lp-operated-lens-light.md`
+- [PyAutoLens#1004](https://github.com/PyAutoLabs/PyAutoLens/pull/1004) — `complete/2027/01/data-no-ellipse-config-and-prose-sweep.md`, `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 
 **PyAutoNerves**
 

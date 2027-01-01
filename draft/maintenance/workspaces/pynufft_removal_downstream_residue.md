@@ -125,8 +125,8 @@ environment still has `pynufft 2025.1.1` installed at all.
 
 - **Supersedes the close-out of** `draft/bug/autoarray/pynufft_scipy_pinv2_dev_extra.md`
   — that prompt's own acceptance is met; it needs moving to `complete/`, not dev.
-- **Not covered by** `draft/maintenance/autolens_workspace_developer/stale_api_rot_audit.md`
-  (Status: formalised). Its alias-aware scan ran 2026-08-04 and found 56 stale
+- **Not covered by** `complete/2027/01/autolens-workspace-developer-stale-api-rot.md`
+  (closed 2027-01-01, no smoke tier added). Its alias-aware scan ran 2026-08-04 and found 56 stale
   symbols; `TransformerNUFFTPyNUFFT` only became stale on 2026-08-22, so it is
   absent from that inventory. Same repo, same *class* of rot, different
   instance. That prompt's root-cause note applies here: **this repo has no smoke
