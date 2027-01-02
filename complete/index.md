@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3163 records across 13 buckets.
+3164 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -124,6 +124,7 @@ markers; everything below GENERATED is rebuilt.
 - [autolens-workspace-developer-stale-api-rot](2027/01/autolens-workspace-developer-stale-api-rot.md)
 - [brain-board-follow-ups](2027/01/brain-board-follow-ups.md)
 - [checks-that-pass-over-unread-values](2027/01/checks-that-pass-over-unread-values.md)
+- [cloud-shift-2027-01-01-pm-rulings](2027/01/cloud-shift-2027-01-01-pm-rulings.md)
 - [cluster-point-solver-validation-check](2027/01/cluster-point-solver-validation-check.md)
 - [colour-regularized-likelihood-rejects-a-third-of-its-prior](2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md)
 - [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
