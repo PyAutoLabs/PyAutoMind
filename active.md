@@ -123,13 +123,15 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/1007
 - issued: 2027-01-01
 - session: Claude Code cloud, https://claude.ai/code/session_016nhQ8MSB56tG4zQwCKBnKJ
-- status: library-pr-open
-- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1009
+- status: workspace-pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1009 (MERGED 2027-01-02, pending-release)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/785 (merge after the next PyAutoLens release)
+- workspace-pr: https://github.com/PyAutoLabs/autolens_profiling/pull/610
 - prompt: active/certified_solver_mass_field_shear.md
 - epic: image-count (phase 0B part 2)
 - location: cloud clones, no task worktree
 - note: human rulings 2027-01-01: a flag rate of about 1% is fine for every example but `graphical`, which stays on the triangle solver; the certified profiling cell sits beside the triangle one; ask before opening or merging each PR
-- next: PyAutoLens#1009 is open with green CI; the human decides the merge. autolens_workspace (`cde80fcd`) and autolens_profiling (`f2b8000a8`) are pushed and tested against it, no PR yet: open each after #1009 merges and the human says so
+- next: the human merges autolens_profiling#610 once CI is green, and autolens_workspace#785 only after the next release: with 2026.12.25.1, `point_source/start_here` and `imaging_and_point_source` stop with `CertifiedSolverUnsupported`. Then close the issue and phase 0 of the epic
 - tier: judge — merge mode: human /prm (effective level supervised)
 - repos:
   - PyAutoLens: claude/friendly-carson-6raj1c
