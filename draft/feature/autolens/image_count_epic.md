@@ -94,6 +94,7 @@ The certified solver is the best of these where it applies. It refuses fields su
 - 2027-01-01 — 0A MERGED, PyAutoLens#1006 (record `complete/2027/01/image-count-p0a-point-source-bugs.md`). 0B part 1, threshold back to 0.1: autolens_workspace#781 and autolens_profiling#608 MERGED the same day, CI green. The 0.07″ grid was not applied: see R1.
 - 2027-01-01 — R1 ruled ("yes add MassField shear support, then switch the examples"). Filed `certified_solver_mass_field_shear.md` for a new session; a throwaway version agreed with a 0.04″ triangle grid on 40 of 40 sheared lenses.
 - 2027-01-02 — 0B part 2 built: PyAutoLens#1009 open, the workspace and profiling branches pushed, nothing merged. With the certified solver the examples' settings miss 0 of 165 lopsided doubles (triangle 62) and lose no observed image at any of six true lenses. Models drawn from the examples' priors that stay flagged after the fallback: 0.6 to 1.0 %, nearly all with |ell_comps| above 0.75. `graphical` stays on the triangle solver (three lenses, about 4 % never scored) and so does `multiple_sources` (two lens planes). With shear in a `MassField`, one cloud CPU core: 3.0 ms against 2.5 for one model, 5.5 against 3.2 per model in a batch of 20, compile 18 s against 10 (one model) and 24 against 14 (batch).
+- 2027-01-02 — PyAutoLens#1009 MERGED. autolens_workspace#785 (waits for the next release) and autolens_profiling#610 open.
 
 ## Original request
 
