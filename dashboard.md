@@ -1751,7 +1751,7 @@ Use the start-dev skill. active/adopt_setup_flag_when_revived.md
 
 </details>
 
-<details><summary>📋 <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the point-source…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/1007">issue #1007</a> — issued 2027-01-01 — library-dev</summary>
+<details><summary>📋 <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the point-source…</a> — <a href="https://github.com/PyAutoLabs/PyAutoLens/issues/1007">issue #1007</a> — issued 2027-01-01 — library-pr-open — PRs: <a href="https://github.com/PyAutoLabs/PyAutoLens/pull/1009">PyAutoLens#1009</a></summary>
 
 ```
 Use the start-dev skill. active/certified_solver_mass_field_shear.md
