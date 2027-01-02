@@ -6,7 +6,7 @@ Token-light navigation over the finished-work records (schema:
 only then grep a dated bucket. Curators: edit the band between the CURATED
 markers; everything below GENERATED is rebuilt.
 
-3145 records across 13 buckets.
+3163 records across 13 buckets.
 
 <!-- CURATED:START -->
 ## Highlights
@@ -123,19 +123,37 @@ markers; everything below GENERATED is rebuilt.
 
 - [autolens-workspace-developer-stale-api-rot](2027/01/autolens-workspace-developer-stale-api-rot.md)
 - [brain-board-follow-ups](2027/01/brain-board-follow-ups.md)
+- [checks-that-pass-over-unread-values](2027/01/checks-that-pass-over-unread-values.md)
+- [cluster-point-solver-validation-check](2027/01/cluster-point-solver-validation-check.md)
 - [colour-regularized-likelihood-rejects-a-third-of-its-prior](2027/01/colour-regularized-likelihood-rejects-a-third-of-its-prior.md)
 - [data-no-ellipse-config-and-prose-sweep](2027/01/data-no-ellipse-config-and-prose-sweep.md)
+- [data-no-ellipse-visualization-assistants-euclid](2027/01/data-no-ellipse-visualization-assistants-euclid.md)
 - [delta-ellipticity-sign](2027/01/delta-ellipticity-sign.md)
+- [dynesty-default-walk-steps](2027/01/dynesty-default-walk-steps.md)
+- [emcee-with-a-model-assertion-may-not-progress](2027/01/emcee-with-a-model-assertion-may-not-progress.md)
 - [ep-refuses-a-database](2027/01/ep-refuses-a-database.md)
 - [extract-attribute-none-if-first-galaxy-lacks-it](2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md)
+- [factor-vjp-true-has-no-gradient](2027/01/factor-vjp-true-has-no-gradient.md)
+- [flat-field-simulator-noise](2027/01/flat-field-simulator-noise.md)
 - [homeostasis-shift-2026-12-31-pm2](2027/01/homeostasis-shift-2026-12-31-pm2.md)
 - [image-count-p0a-point-source-bugs](2027/01/image-count-p0a-point-source-bugs.md)
 - [image-count-p0b-threshold](2027/01/image-count-p0b-threshold.md)
+- [interferometer-primary-beam-example-autogalaxy](2027/01/interferometer-primary-beam-example-autogalaxy.md)
 - [joint-colour-bands-chain-solver](2027/01/joint-colour-bands-chain-solver.md)
 - [joint-likelihoods-one-factorization](2027/01/joint-likelihoods-one-factorization.md)
 - [lazy-config-load-is-not-thread-safe](2027/01/lazy-config-load-is-not-thread-safe.md)
 - [make-delaunay-smooth](2027/01/make-delaunay-smooth.md) — the jumps of a Delaunay likelihood can be removed, but RTU stays the better mesh for gradient searches. `Delau…
+- [mass-centre-distance-uses-the-shear-centre](2027/01/mass-centre-distance-uses-the-shear-centre.md)
+- [mass-light-dark-basis-loses-what-it-cannot-convert](2027/01/mass-light-dark-basis-loses-what-it-cannot-convert.md)
+- [mind-dashboard-and-shift-check-leftovers](2027/01/mind-dashboard-and-shift-check-leftovers.md)
+- [nss-800-live-points-next-wave](2027/01/nss-800-live-points-next-wave.md)
+- [numpy-mge-fit-with-jax-parameters-unhashable](2027/01/numpy-mge-fit-with-jax-parameters-unhashable.md)
 - [one-radius-break-default](2027/01/one-radius-break-default.md)
+- [parallel-profile-needs-two-settings](2027/01/parallel-profile-needs-two-settings.md)
+- [potential-correction-redshift-checks-differ](2027/01/potential-correction-redshift-checks-differ.md)
+- [remeasure-shapelets-slow-park](2027/01/remeasure-shapelets-slow-park.md)
+- [seed-the-drawer-in-latent-integration-smoke](2027/01/seed-the-drawer-in-latent-integration-smoke.md)
+- [two-scripts-leave-out-solved-or-shear-values](2027/01/two-scripts-leave-out-solved-or-shear-values.md)
 - [warn-completed-fit-of-other-data](2027/01/warn-completed-fit-of-other-data.md)
 - [workspace-prior-configs-drop-variant-duplicates](2027/01/workspace-prior-configs-drop-variant-duplicates.md)
 

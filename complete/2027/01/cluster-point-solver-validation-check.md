@@ -1,3 +1,12 @@
+- completed: 2027-01-02
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/783
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The check is in. The solve on a finer grid is left out, because the script now uses `CertifiedPointSolver`.
+
+## Original prompt
+
 # `@autolens_workspace` cluster example: validate the best-fit PointSolver images against the observed positions
 
 Type: feature
@@ -27,5 +36,3 @@ autolens_profiling#439 measured the workspace cluster example's `PointSolver` gr
 ## Out of scope
 
 Library changes (the spurious-core candidates are SHIPPED, on by default: PyAutoLens#800, record `complete/2026/10/point-solver-spurious-core.md`; this check no longer needs its own residual drop); changing the modelling grid default.
-
-**Built on 2027-01-01, not merged:** autolens_workspace#783. The solve on a finer grid is left out, because the script now uses `CertifiedPointSolver`. Do not start it again. Cloud shift 2027-01-01-pm.

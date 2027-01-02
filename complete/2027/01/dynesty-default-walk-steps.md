@@ -1,3 +1,18 @@
+- completed: 2027-01-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoFit/pull/1925
+- workspace-pr: https://github.com/PyAutoLabs/autofit_workspace/pull/191
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/783
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_workspace/pull/304
+- workspace-pr: https://github.com/PyAutoLabs/autolens_assistant/pull/220
+- workspace-pr: https://github.com/PyAutoLabs/autogalaxy_assistant/pull/56
+- pending-release: PyAutoFit@https://github.com/PyAutoLabs/PyAutoFit/pull/1925
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The default is 30 walks; the lens and galaxy scripts and assistants set `walks=5`. **For users:** a fit which does not set `walks` gets a new output folder and starts again. On one 6-parameter example, six seeds on each of two datasets, 5 steps gave a log evidence about 8 to 9 below 30 steps on average.
+
+## Original prompt
+
 # Dynesty takes 30 walk steps by default, and lensing keeps 5
 
 Type: feature
@@ -53,5 +68,3 @@ dynesty's own rule for a random walk is 20 plus the number of free parameters. O
 The test changed both values, so how much comes from the steps alone is not known. A default fit will also need several times more evaluations.
 
 Source: cloud Adaptation shift, 2026-12-29 (PyAutoLabs/autofit_inference#29). Note: `wiki/research/adaptation_dynesty_settings_blend.md`.
-
-**Built on 2027-01-01, not merged:** PyAutoFit#1925 (the default), autolens_workspace#783, autogalaxy_workspace#304, autolens_assistant#220 and autogalaxy_assistant#56 (`walks=5`), autofit_workspace#191 (after #1925). A default fit gets a new output folder. On one 6-parameter example, six seeds on each of two datasets, 5 steps gave a log evidence about 8 to 9 below 30 steps on average. Do not start it again. Cloud shift 2027-01-01-pm.

@@ -1,3 +1,12 @@
+- completed: 2027-01-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoCTI/pull/142
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The fault described below is fixed, with a pinned value derived independently by the reviewer. What is left is in `draft/bug/autocti/simulator_noise_faults_after_flat_field.md`. The human ruled on 2027-01-02 that a flat field lights only the first region on purpose.
+
+## Original prompt
+
 # Flat-field simulator: wrong read noise, seed ignored, and a crash without CTI
 
 Type: bug
@@ -28,5 +37,3 @@ Found by the Homeostasis shift 2026-12-31-pm2, while giving PyAutoCTI's empty te
 **Reach.** No script in autocti_workspace or autocti_workspace_test uses `flat_field_mode`. The pinned noise 11.11607 in `test__flat_field_mode` holds fault 1 and must move.
 
 **To check, not a claim.** `Dataset1D.from_pixel_line_dict` documents the warm pixel as the first entry of `data`, and the data in `test_parse_pixel_line.py` peaks at entry 12.
-
-**Built on 2027-01-01, not merged:** PyAutoCTI#142. What it leaves is in `simulator_noise_faults_after_flat_field.md`. Do not start it again. Cloud shift 2027-01-01-pm.

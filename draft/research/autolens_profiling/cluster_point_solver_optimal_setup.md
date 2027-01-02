@@ -15,7 +15,7 @@ Priority: high
 Status: formalised
 Consequence: judge
 Epic: cluster-pointsolver-speed
-Related: autolens_workspace#704 (cluster solver grid set to 0.1″), autolens_profiling#439/#440 (record `complete/2026/10/cluster-pointsolver-starting-grid.md`), `draft/research/autolens/point_solver_root_refinement.md`, `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
+Related: autolens_workspace#704 (cluster solver grid set to 0.1″), autolens_profiling#439/#440 (record `complete/2026/10/cluster-pointsolver-starting-grid.md`), `draft/research/autolens/point_solver_root_refinement.md`, `complete/2027/01/cluster-point-solver-validation-check.md`
 Filed: 2026-11-28
 Lane: local-dev
 

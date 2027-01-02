@@ -1,3 +1,13 @@
+- completed: 2027-01-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoGalaxy/pull/943
+- pending-release: PyAutoGalaxy@https://github.com/PyAutoLabs/PyAutoGalaxy/pull/943
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+What the light-to-mass helpers cannot convert is refused. No new conversion is added. What is left is in `draft/bug/autogalaxy/zero_strength_profiles_and_mixed_basis_raise.md`.
+
+## Original prompt
+
 # The light-to-mass chaining helpers drop or refuse profiles they cannot convert
 
 Type: bug
@@ -24,5 +34,3 @@ Found while reviewing PyAutoGalaxy#939, and older than it:
 #939 made operated profiles raise a `ProfileException`; the same treatment fits here. Do it after #939 is merged.
 
 Source: cloud shift 2026-12-31-pm, reviews of PyAutoGalaxy#939.
-
-**Built on 2027-01-01, not merged:** PyAutoGalaxy#943. What cannot be converted is refused; no new conversion is added. Do not start it again. Cloud shift 2027-01-01-pm.
