@@ -34,7 +34,7 @@ Then:
 2. Commit the rows and rebuild the catalogue and dashboard.
 3. Replace the provisional holds in `catalogue/designation_holds.json` (marked `unmeasured`) and add the PyAutoPulse designations from the measured rows.
 
-The rows decide whether to speed up the coupled solve. On a busy laptop with numba and 2,680 parameters it took 35.9 s against 4.3 s for independent bands, of which 32.6 s was the positive-only reconstruction. That points at the solver, not at a block-tridiagonal factorization.
+The rows decide whether to speed up the coupled solve. On a busy laptop with numba and 2,680 parameters it took 35.9 s against 4.3 s for independent bands, of which 32.6 s was the positive-only reconstruction. That points at the solver, not at a block-tridiagonal factorization. Since then PyAutoArray#813 and #815 sped up both for numba (`complete/2027/01/joint-colour-bands-chain-solver.md`), so numba rows need a release which holds them.
 
 CPU pilots on a 4-core cloud machine (`results/misc/likelihood_breakdown/multi_dataset_joint_cloud_cpu_2026_12_26/` in autolens_profiling, not reference timings): numba 8.49 s per call with colour regularization and 2.21 s without; JAX sparse 10.84 s and 2.73 s. The joint solve alone takes 7.72 s against 1.18 s in numba, of which 7.12 s is the positive-only reconstruction.
 
