@@ -13,7 +13,7 @@
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 299 |
+| [Backlog](#backlog) | 302 |
 | [Recent](#recent) | 50 |
 | [Pending release](#pending-release) | 92 |
 
@@ -100,12 +100,20 @@ _(last shift 2027-01-01-pm — ended)_
 
 ## Start here
 
-**Highest priority** (filed as `high`)
+**Highest priority** (filed as `high`) — showing 12 of 14
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
 ```
 Use the start-dev skill. draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/orchestrator_improvements_what_is_left_after_the.md">Orchestrator improvements: what is left after the first batch</a> — pyautobrain · small · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/orchestrator_improvements_what_is_left_after_the.md
 ```
 
 </details>
@@ -166,6 +174,14 @@ Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epi
 
 </details>
 
+<details><summary>📋 <a href="draft/feature/pyautobrain/metabolism_science_orchestrator_first_version_re.md">Metabolism (science orchestrator), first version: read the cluster runs and report</a> — pyautobrain · large · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/metabolism_science_orchestrator_first_version_re.md
+```
+
+</details>
+
 <details><summary>📋 <a href="draft/feature/pyautobrain/shift_claims_gate_release_claims_with_a.md">Shift claims gate: release claims with a merged PR or no diff…</a> — pyautobrain · large · supervised · high</summary>
 
 ```
@@ -178,22 +194,6 @@ Use the start-dev skill. draft/feature/pyautobrain/shift_claims_gate_release_cla
 
 ```
 Use the start-dev skill. draft/bug/autofit/investigate_euclid_einstein_radius_latent_uncert.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
 ```
 
 </details>
@@ -1874,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-181 listed here · 118 under Epics. Lanes: any 214 · ral 30 · local-dev 27 · wsl-data 23 · gpu 3
+184 listed here · 118 under Epics. Lanes: any 216 · ral 31 · local-dev 27 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -1925,7 +1925,15 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 44</summary>
+<summary><b>feature</b> — 47</summary>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/orchestrator_improvements_what_is_left_after_the.md">Orchestrator improvements: what is left after the first batch</a> — pyautobrain · small · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/orchestrator_improvements_what_is_left_after_the.md
+```
+
+</details>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -1947,6 +1955,14 @@ Use the start-dev skill. draft/feature/autolens_visualization/eyes_cluster_visua
 
 ```
 Use the start-dev skill. draft/feature/pyautobrain/homeostasis_effectiveness_epic.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/metabolism_science_orchestrator_first_version_re.md">Metabolism (science orchestrator), first version: read the cluster runs and report</a> — pyautobrain · large · human-required · high</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/metabolism_science_orchestrator_first_version_re.md
 ```
 
 </details>
@@ -2163,6 +2179,14 @@ Use the start-dev skill. draft/feature/autolens_workspace/oversampled_psf_datase
 
 ```
 Use the start-dev skill. draft/feature/autolens_workspace/workspace_examples_simulate_cdm_subhalos_and_lin.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/pyautobrain/an_orchestrator_that_runs_the_workspace_guides.md">An orchestrator that runs the workspace guides and checks what they say</a> — pyautobrain · large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/pyautobrain/an_orchestrator_that_runs_the_workspace_guides.md
 ```
 
 </details>
@@ -3561,7 +3585,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+53 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3578,7 +3602,10 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens_profiling/write_compile_repeats_from_autolens_profiling_s.md` — unknown theme keyword(s): measurement-tools
 - `draft/feature/euclid/euclid_dr1_v2_north_up_conversion.md` — unknown theme keyword(s): euclid, sky-orientation
 - `draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md` — unknown theme keyword(s): euclid, catalogue
+- `draft/feature/pyautobrain/an_orchestrator_that_runs_the_workspace_guides.md` — unknown theme keyword(s): orchestration, docs, examples
 - `draft/feature/pyautobrain/autonomous_orchestrators_epic.md` — unknown theme keyword(s): autonomy, orchestration
+- `draft/feature/pyautobrain/metabolism_science_orchestrator_first_version_re.md` — unknown theme keyword(s): orchestration, science
+- `draft/feature/pyautobrain/orchestrator_improvements_what_is_left_after_the.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/feature/pyautobrain/physiology_life_cap_per_process.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/feature/pyautobrain/physiology_life_epic.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/feature/pyautobrain/physiology_life_p7b_intervention_window_ruling.md` — unknown theme keyword(s): autonomy, orchestration
