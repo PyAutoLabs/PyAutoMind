@@ -1,3 +1,12 @@
+- completed: 2027-01-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoBrain/pull/986
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The leftovers are fixed, with a third dashboard fault found in the same shift.
+
+## Original prompt
+
 # Mind dashboard and cloud shift check: small faults left after PyAutoBrain#985
 
 Type: maintenance
@@ -29,5 +38,3 @@ Filed: 2026-12-31
 **`intake formalise draft`** stops with `KeyError: 'review-minutes'` in `_intake.py`, when a prompt lacks that header. Run in this shift.
 
 Source: cloud shift 2026-12-31-pm, PyAutoBrain#985 and the shift's health checks.
-
-**Built on 2027-01-01, not merged:** PyAutoBrain#986. Do not start it again. Cloud shift 2027-01-01-pm.

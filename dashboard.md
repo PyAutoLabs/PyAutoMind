@@ -13,9 +13,9 @@
 | [Epics](#epics) | 33 |
 | [In flight](#in-flight) | 12 |
 | [Planned](#planned) | 8 |
-| [Backlog](#backlog) | 317 |
+| [Backlog](#backlog) | 299 |
 | [Recent](#recent) | 50 |
-| [Pending release](#pending-release) | 89 |
+| [Pending release](#pending-release) | 92 |
 
 <a id="looks-shipped"></a>
 ## Looks shipped — confirm
@@ -198,7 +198,7 @@ Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood
 
 </details>
 
-**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 78
+**Fits a slot** (ready to run unattended, cheapest to review first) — showing 12 of 62
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -240,42 +240,10 @@ Use the start-dev skill. draft/docs/workspaces/demo_subplot_ellipse_errors.md
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are both…</a> — autofit · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/parallel_profile_needs_two_settings.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> — autolens_workspace · small · safe · low</summary>
 
 ```
 Use the start-dev skill. draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> — autogalaxy_workspace · small · safe · medium</summary>
-
-```
-Use the start-dev skill. draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> — autolens_workspace · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md
 ```
 
 </details>
@@ -292,6 +260,38 @@ Use the start-dev skill. draft/research/autoarray/rectangular_kernel_bandwidth_d
 
 ```
 Use the start-dev skill. draft/feature/autogalaxy/nfwtruncatedsph_constructors_from_physical_param.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md">PointSolver figure: source-plane view of the triangles</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens/pointsolver_figure_source_plane_view_of_the.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/refactor/autolens/one_construction_path_for_plane_bound_lensing.md">One construction path for plane-bound lensing quantities</a> — autolens · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/refactor/autolens/one_construction_path_for_plane_bound_lensing.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/autolens_workspace/joss_cluster_benchmark_tuning.md">Tune cluster-scale JOSS benchmarks toward their 5-minute targets</a> — autolens_workspace · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/autolens_workspace/joss_cluster_benchmark_tuning.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md">Upstream the DR1 final-catalogue tooling to the pipeline, with a vis_lp-only appendix…</a> — euclid · medium · supervised · normal</summary>
+
+```
+Use the start-dev skill. draft/feature/euclid/upstream_dr1_final_catalogue_tooling.md
 ```
 
 </details>
@@ -575,7 +575,7 @@ Use the start-dev skill. draft/maintenance/autolens/point_source_cpu_campaign_ow
 </details>
 
 <details>
-<summary><b>Cluster PointSolver</b> — 5 queued prompt(s), in order</summary>
+<summary><b>Cluster PointSolver</b> — 4 queued prompt(s), in order</summary>
 
 <details><summary>📋 <b>Cluster PointSolver — robustness and performance</b> — ledger: <a href="https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md"><code>https://github.com/PyAutoLabs/PyAutoPulse/blob/main/tasks/cluster_pointsolver_speed.md</code></a> — Phase 1 (cluster-scale robust settings, autolens_profiling#436 → #438 <code>c8c9abb3</code>) MERGED 2026-10-22, record…</summary>
 
@@ -597,14 +597,6 @@ Use the start-dev skill. draft/bug/autolens/point_solver_error_bisect_health.md
 
 ```
 Use the start-dev skill. draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autolens_workspace/cluster_point_solver_validation_check.md"><code>@autolens_workspace</code> cluster example: validate the best-fit PointSolver images against the observed positions</a> — autolens_workspace · small · supervised · medium</summary>
-
-```
-Use the start-dev skill. draft/feature/autolens_workspace/cluster_point_solver_validation_check.md
 ```
 
 </details>
@@ -1882,7 +1874,7 @@ Use the start-dev skill. draft/feature/autolens_profiling/delaunay_nn_numba_opti
 
 ## Backlog
 
-198 listed here · 119 under Epics. Lanes: any 233 · ral 30 · local-dev 26 · wsl-data 23 · gpu 3
+181 listed here · 118 under Epics. Lanes: any 214 · ral 30 · local-dev 27 · wsl-data 23 · gpu 3
 
 <a id="human-review"></a>
 <details>
@@ -1933,7 +1925,7 @@ regenerate the dashboard. If I do not sign it off, file the follow-up with
 </details>
 
 <details>
-<summary><b>feature</b> — 46</summary>
+<summary><b>feature</b> — 44</summary>
 
 <details><summary>📋 <a href="draft/feature/pyautomind/session_hook_propagate_yml_bot_pushes_the.md">session_hook_propagate.yml bot-pushes the end-at-deliverable AGENTS.md block</a> — pyautomind · medium · supervised · high</summary>
 
@@ -2003,22 +1995,6 @@ Use the start-dev skill. draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna
 
 ```
 Use the start-dev skill. draft/feature/autoarray/lower_the_memory_of_pixelized_gradients_with.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> — autofit · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit/dynesty_default_walk_steps.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> — autofit_inference · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/feature/autofit_inference/nss_800_live_points_next_wave.md
 ```
 
 </details>
@@ -2540,10 +2516,24 @@ Use the start-dev skill. draft/research/autolens/cluster_figure_critical_curves_
 
 </details>
 
-<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — autolens_profiling · small · safe · low</summary>
+<details><summary>📋 <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to deserialize…</a> — autolens_profiling · small · safe · low — ✋ looks shipped: confirm it first</summary>
 
 ```
-Use the start-dev skill. draft/research/autolens_profiling/warm_vag_deserialize_cost.md
+`draft/research/autolens_profiling/warm_vag_deserialize_cost.md` looks already shipped — confirm or dismiss it. Work in the PyAutoMind checkout.
+
+Evidence (from `intake looks-shipped`):
+- witness-exists: Witness names `value_and_grad`, defined in autolens_profiling scripts/misc/gradient/rank_order.py:257; added by 1c946f331 2026-12-27 Plan the imaging rectangular gradient experiment (Filed 2026-12-21)
+
+1. Check each cited line: open the commit / definition / record and confirm it
+   really is THIS draft's work, not a neighbour's.
+2. If it shipped, close it (write the record body first; the command is a dry
+   run without --apply):
+   python3 scripts/lifecycle.py close warm-vag-deserialize-cost --date 2027-01-01 --from-file <record-body.md> --prompt draft/research/autolens_profiling/warm_vag_deserialize_cost.md --apply
+3. If it did not, dismiss the flag so the batch planner may pick it again:
+   echo '- draft/research/autolens_profiling/warm_vag_deserialize_cost.md — 2027-01-01 — <why it is not shipped>' >> looks_shipped_dismissed.md
+4. Regenerate the dashboard: `pyauto-brain intake --apply dashboard`.
+
+Report which you did and why.
 ```
 
 </details>
@@ -2623,7 +2613,7 @@ Use the start-dev skill. draft/research/pyautobrain/adaptation_orchestrator_plan
 </details>
 
 <details>
-<summary><b>bug</b> — 45</summary>
+<summary><b>bug</b> — 36</summary>
 
 <details><summary>📋 <a href="draft/bug/pyautobrain/brief_check_merge_cap_ignores_unresolved_tasks.md"><code>batch brief --check</code> judges merge-cap and calibration against the wrong Mind…</a> — pyautobrain · small · supervised · high</summary>
 
@@ -2673,14 +2663,6 @@ Use the start-dev skill. draft/bug/autocti/delta_ellipticity_factor_four.md
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash without CTI</a> — autocti · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autocti/flat_field_simulator_noise.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/bug/autocti/simulator_noise_faults_after_flat_field.md">Three noise faults left in the CTI simulators</a> — autocti · small · supervised · normal</summary>
 
 ```
@@ -2697,42 +2679,10 @@ Use the start-dev skill. draft/bug/autofit/samples_with_paths_shared_prior_facto
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they cannot convert</a> — autogalaxy · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autogalaxy/numpy_mge_fit_with_jax_parameters_unhashable.md">NumPy fit of a multi-Gaussian expansion fails when its parameters are JAX…</a> — autogalaxy · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autogalaxy/numpy_mge_fit_with_jax_parameters_unhashable.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/bug/autogalaxy/zero_strength_profiles_and_mixed_basis_raise.md">Deflections raise for profiles of zero strength and for a basis…</a> — autogalaxy · small · supervised · normal</summary>
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/zero_strength_profiles_and_mixed_basis_raise.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens/mass_centre_distance_uses_the_shear_centre.md">positions_likelihood_from measures the central image's distance from the shear…</a> — autolens · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens/mass_centre_distance_uses_the_shear_centre.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> — autolens_workspace · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md
 ```
 
 </details>
@@ -2857,30 +2807,6 @@ Use the start-dev skill. draft/bug/autoarray/one_colour_regularized_model_still_
 
 </details>
 
-<details><summary>📋 <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> — autofit · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/factor_vjp_true_has_no_gradient.md">Factor(vjp=True) raises TypeError for its gradient</a> — autofit · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/factor_vjp_true_has_no_gradient.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are both…</a> — autofit · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autofit/parallel_profile_needs_two_settings.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/bug/autogalaxy/dpie_ci05f_far_minor_axis_cancellation.md">dPIE _ci05f loses digits far out along the minor axis at high…</a> — autogalaxy · small · supervised · low</summary>
 
 ```
@@ -2909,14 +2835,6 @@ Use the start-dev skill. draft/bug/autogalaxy/nfw_second_order_kappa_s_run_time.
 
 ```
 Use the start-dev skill. draft/bug/autogalaxy/standard_shapelets_have_no_prior_config.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/bug/autolens/potential_correction_redshift_checks_differ.md">Potential correction refuses some lenses it could fit, and imaging and interferometer…</a> — autolens · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/bug/autolens/potential_correction_redshift_checks_differ.md
 ```
 
 </details>
@@ -2988,7 +2906,7 @@ Use the start-dev skill. draft/bug/autolens/point_source_plot_script_residual_sh
 </details>
 
 <details>
-<summary><b>maintenance</b> — 29</summary>
+<summary><b>maintenance</b> — 25</summary>
 
 <details><summary>📋 <a href="draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md">Heart: the JAX compile cache of CI misses on another CPU…</a> — pyautoheart · medium · supervised · high</summary>
 
@@ -3018,14 +2936,6 @@ Use the start-dev skill. draft/maintenance/autocti/speed_up_autocti_smoke_and_re
 
 ```
 Use the start-dev skill. draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/pyautobrain/checks_that_pass_over_unread_values.md">Brain: two checks which pass over what they did not read</a> — pyautobrain · small · supervised · normal</summary>
-
-```
-Use the start-dev skill. draft/maintenance/pyautobrain/checks_that_pass_over_unread_values.md
 ```
 
 </details>
@@ -3150,22 +3060,6 @@ Use the start-dev skill. draft/maintenance/euclid/remove_simulator_poisson_round
 
 </details>
 
-<details><summary>📋 <a href="draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md">Mind dashboard and cloud shift check: small faults left after PyAutoBrain#985</a> — pyautobrain · small · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid repositories</a> — workspaces · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md
-```
-
-</details>
-
 <details><summary>📋 <a href="draft/maintenance/pyautoheart/dashboard_housekeeping_after_release_recovery.md">Deferred Heart dashboard housekeeping after release recovery</a> — pyautoheart · large · human-required · low</summary>
 
 ```
@@ -3186,14 +3080,6 @@ Use the start-dev skill. draft/maintenance/autolens_inference/place_pre_migratio
 
 ```
 Use the start-dev skill. draft/maintenance/autolens_profiling/remove_d12_eigen_flag_after_remeasure.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/maintenance/autolens_workspace/remeasure_shapelets_slow_park.md">Re-measure the shapelets/modeling.py SLOW park (#586) under the harness — likely…</a> — autolens_workspace · easy · supervised · low</summary>
-
-```
-Use the start-dev skill. draft/maintenance/autolens_workspace/remeasure_shapelets_slow_park.md
 ```
 
 </details>
@@ -3225,7 +3111,7 @@ Use the start-dev skill. draft/maintenance/science_projects/hardware_auto_select
 </details>
 
 <details>
-<summary><b>docs</b> — 23</summary>
+<summary><b>docs</b> — 22</summary>
 
 <details><summary>📋 <a href="draft/docs/autolens/split_lensing_regimes.md">Split lensing regimes: multi_galaxy / group / cluster (epic plan)</a> — autolens · too-large · supervised · high</summary>
 
@@ -3239,14 +3125,6 @@ Use the start-dev skill. draft/docs/autolens/split_lensing_regimes.md
 
 ```
 Use the start-dev skill. draft/docs/workspaces/preloads_advanced_workspace_guide.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> — autogalaxy_workspace · small · safe · medium</summary>
-
-```
-Use the start-dev skill. draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md
 ```
 
 </details>
@@ -3414,59 +3292,6 @@ Use the start-dev skill. draft/docs/workspaces/feature_introductions_and_images.
 </details>
 
 <details>
-<summary><b>test</b> — 6</summary>
-
-<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
-
-```
-Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
-```
-
-</details>
-
-<details><summary>📋 <a href="draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md">Seed the Drawer in latent_integration_smoke.py</a> — autolens_workspace_test · small · safe · low</summary>
-
-```
-Use the start-dev skill. draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md
-```
-
-</details>
-
-</details>
-
-<details>
 <summary><b>refactor</b> — 7</summary>
 
 <details><summary>📋 <a href="draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md">Zero-contour critical curves: compile once per run by passing the mass model…</a> — autogalaxy · medium · supervised · medium — ⏸ waits for: human decision on whether zero-contour should draw interferometer/group figures (autolens_profiling#521 verdict, 2026-11-09)</summary>
@@ -3528,6 +3353,51 @@ Use the start-dev skill. draft/refactor/autolens/certified_solver_rename_to_poin
 </details>
 
 <details>
+<summary><b>test</b> — 5</summary>
+
+<details><summary>📋 <a href="draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md">Physical model check when speeding up smoke tests</a> — workspaces · medium · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/physical_model_check_when_speeding_up_smoke.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/restore_workspace_test_likelihood_baselines.md">Restore absolute NumPy likelihood regression baselines in the <code>_workspace_test</code></a> — workspaces · too-large · supervised · high</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/restore_workspace_test_likelihood_baselines.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autofit/workspace_searches_scripts_preexisting_failures.md"><code>@autofit_workspace</code> six <code>searches/</code> scripts fail on main at TEST_MODE 1/2…</a> — autofit · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autofit/workspace_searches_scripts_preexisting_failures.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/autolens_workspace_test/jax_zero_contour.md">Verify jax.jit / jax.grad parity on the critical-curve and caustic calculations</a> — autolens_workspace_test · medium · safe · normal</summary>
+
+```
+Use the start-dev skill. draft/test/autolens_workspace_test/jax_zero_contour.md
+```
+
+</details>
+
+<details><summary>📋 <a href="draft/test/workspaces/smoke_workspace_fixes.md">The new workspace smoke-test GitHub Actions (added via feature/smoke-test-ci) surfaced</a> — workspaces · too-large · human-required · normal</summary>
+
+```
+Use the start-dev skill. draft/test/workspaces/smoke_workspace_fixes.md
+```
+
+</details>
+
+</details>
+
+<details>
 <summary><b>triage</b> — 1</summary>
 
 <details><summary>📋 <a href="draft/triage/autolens/jit_fit_from_is_vacuous.md"><code>jax.jit(analysis.fit_from)</code> is vacuous in the jax_likelihood scripts</a> — autolens · medium · human-required · medium</summary>
@@ -3545,75 +3415,75 @@ Use the start-dev skill. draft/triage/autolens/jit_fit_from_is_vacuous.md
 | Date | Event | Task |
 |------|-------|------|
 | 2027-01-01 | filed | <a href="draft/bug/autoarray/setup_apply_threads_overrides_the_users_blas_threads.md">setup="auto" overrides the linear algebra threads a user has set</a> |
-| 2027-01-01 | filed | <a href="draft/bug/autolens/mass_centre_distance_uses_the_shear_centre.md">positions_likelihood_from measures the central image's distance from…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autocti/delta_ellipticity_factor_four.md">delta_ellipticity of arctic 2.7 is four times the value the tests held</a> |
 | 2027-01-01 | filed | <a href="draft/research/autolens_profiling/time_the_certified_jax_solver_on_a.md">Time the certified JAX solver on a GPU for joint likelihoods</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autocti/simulator_noise_faults_after_flat_field.md">Three noise faults left in the CTI simulators</a> |
 | 2027-01-01 | filed | <a href="draft/research/autolens_profiling/delaunay_smooth_a100_times_nautilus_and_more_lenses.md">The smooth Delaunay options: A100 times, Nautilus and more lenses</a> |
-| 2027-01-01 | filed | <a href="draft/maintenance/workspaces/data_no_ellipse_visualization_assistants_euclid.md">Sweep <code>data_no_ellipse</code> from the visualization, assistant and Euclid…</a> |
 | 2027-01-01 | filed | <a href="draft/maintenance/workspaces/search_guides_ignored_arguments_and_old_text.md">Search guides: an argument that Zeus ignores, old text, and a page…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autoarray/one_colour_regularized_model_still_cannot_be_factorized.md">One colour-regularized model still cannot be factorized</a> |
 | 2027-01-01 | filed | <a href="draft/maintenance/workspaces/ellipse_gallery_multipole_twins_look_the_same.md">Ellipse gallery: the multipole and the scaled multipole figures are…</a> |
+| 2027-01-01 | filed | <a href="draft/bug/autogalaxy/zero_strength_profiles_and_mixed_basis_raise.md">Deflections raise for profiles of zero strength and for a basis…</a> |
+| 2027-01-01 | issued | <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the…</a> |
 
 <details><summary>… 10 more (40 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2027-01-01 | filed | <a href="draft/bug/autogalaxy/zero_strength_profiles_and_mixed_basis_raise.md">Deflections raise for profiles of zero strength and for a basis…</a> |
-| 2027-01-01 | issued | <a href="active/certified_solver_mass_field_shear.md">Certified point solver: support a <code>MassField</code>, then use it in the…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/pyautobrain/shift_tools_ignore_cloud_shifts_and_linked_worktrees.md">Brain tools which do not know a cloud shift, or a worktree…</a> |
 | 2027-01-01 | filed | <a href="draft/bug/autofit/database_fit_reloaded_from_two_samples.md">A finished fit reloaded from the database may have the wrong width</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autocti/arctic_express_equal_to_rows_minus_one.md">arctic: add_cti returns wrong values when express is the number of…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/parallel_profile_needs_two_settings.md">Worker profiling fails unless two settings with the same name are…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/two_scripts_leave_out_solved_or_shear_values.md">Two scripts print or build something other than the fitted model</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/mass_light_dark_basis_loses_what_it_cannot_convert.md">The light-to-mass chaining helpers drop or refuse profiles they…</a> |
 | 2026-12-31 | filed | <a href="draft/maintenance/libraries/tests_that_check_nothing.md">Tests which run code and check nothing: give them their assertion</a> |
 | 2026-12-31 | filed | <a href="draft/bug/autogalaxy/standard_shapelets_have_no_prior_config.md">Standard shapelets have no prior config: a model of one has nothing…</a> |
+| 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/linear_light_profile_guides_quote_old_values.md">Linear light profile guides quote values the scripts no longer print</a> |
+| 2026-12-31 | filed | <a href="draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md">Heart: the JAX compile cache of CI misses on another CPU…</a> |
+| 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
+| 2026-12-31 | filed | <a href="draft/research/autolens_inference/compare_matern_with_adapt_regularization_on_rtu.md">Compare Matern with Adapt regularization on RTU meshes on a GPU</a> |
+| 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/cosmos_web_ring_f277w_and_f444w_noise.md">COSMOS-Web ring F277W and F444W noise maps are too large</a> |
 
 <details><summary>… 10 more (30 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-31 | filed | <a href="draft/bug/autolens/potential_correction_redshift_checks_differ.md">Potential correction refuses some lenses it could fit, and imaging…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autogalaxy/numpy_mge_fit_with_jax_parameters_unhashable.md">NumPy fit of a multi-Gaussian expansion fails when its parameters are…</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/pyautobrain/mind_dashboard_and_shift_check_leftovers.md">Mind dashboard and cloud shift check: small faults left after…</a> |
-| 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/linear_light_profile_guides_quote_old_values.md">Linear light profile guides quote values the scripts no longer print</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/pyautoheart/jax_compile_cache_misses_on_another_cpu.md">Heart: the JAX compile cache of CI misses on another CPU…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autocti/flat_field_simulator_noise.md">Flat-field simulator: wrong read noise, seed ignored, and a crash…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/factor_vjp_true_has_no_gradient.md">Factor(vjp=True) raises TypeError for its gradient</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/autolens_workspace_developer/mirrored_uv_data_and_stale_pins.md">Developer profiling data: uv files are mirrored since the v sign…</a> |
-| 2026-12-31 | filed | <a href="draft/docs/autogalaxy_workspace/interferometer_primary_beam_example_autogalaxy.md">Copy the interferometer primary beam example to autogalaxy_workspace</a> |
-| 2026-12-31 | filed | <a href="draft/research/autolens_inference/compare_matern_with_adapt_regularization_on_rtu.md">Compare Matern with Adapt regularization on RTU meshes on a GPU</a> |
+| 2026-12-31 | filed | <a href="draft/maintenance/autofit/blackjax_smc_step_not_jitted.md">BlackJAX SMC: the step is not compiled as a whole</a> |
+| 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md">BLAS thread guard phase 2: batch templates that ask for one thread…</a> |
+| 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
+| 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
+| 2026-12-29 | filed | <a href="draft/feature/autoarray/blur_two_gaussian_images_in_each_transform.md">Blur two Gaussian images in each Fourier transform</a> |
+| 2026-12-28 | filed | <a href="draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md">Measure the committed sma results again, now that the dataset has…</a> |
+| 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
+| 2026-12-28 | filed | <a href="draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md">Do the large Delaunay jumps with several galaxies disturb a nested…</a> |
+| 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
+| 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
 
 <details><summary>… 10 more (20 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-31 | filed | <a href="draft/bug/autolens_workspace/cosmos_web_ring_f277w_and_f444w_noise.md">COSMOS-Web ring F277W and F444W noise maps are too large</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/pyautobrain/checks_that_pass_over_unread_values.md">Brain: two checks which pass over what they did not read</a> |
-| 2026-12-31 | filed | <a href="draft/maintenance/autofit/blackjax_smc_step_not_jitted.md">BlackJAX SMC: the step is not compiled as a whole</a> |
-| 2026-12-31 | filed | <a href="draft/docs/autolens_workspace/slurm_templates_export_thread_counts.md">BLAS thread guard phase 2: batch templates that ask for one thread…</a> |
-| 2026-12-31 | filed | <a href="draft/bug/autofit/emcee_with_a_model_assertion_may_not_progress.md">An Emcee fit with a model assertion ran 16 minutes…</a> |
-| 2026-12-29 | filed | <a href="draft/feature/autofit/send_cpu_batches_to_jax_in_small_groups.md">On CPU, send the models of a Nautilus batch to JAX…</a> |
-| 2026-12-29 | filed | <a href="draft/bug/autoarray/numpy_and_jax_evidences_differ_for_symmetric.md">NumPy and JAX evidences differ for symmetric Delaunay meshes without…</a> |
-| 2026-12-29 | filed | <a href="draft/feature/autofit/dynesty_default_walk_steps.md">Dynesty takes 30 walk steps by default, and lensing keeps 5</a> |
-| 2026-12-29 | filed | <a href="draft/feature/autoarray/blur_two_gaussian_images_in_each_transform.md">Blur two Gaussian images in each Fourier transform</a> |
-| 2026-12-28 | filed | <a href="draft/research/autolens_profiling/measure_sma_again_on_ral_and_the_a100.md">Measure the committed sma results again, now that the dataset has…</a> |
+| 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
+| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
+| 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
+| 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
+| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> |
+| 2026-12-25 | filed | <a href="draft/feature/howtolens/howtolens_chapter_1_on_jupyterlite.md">Put HowToLens chapter 1 on JupyterLite, beside Colab</a> |
+| 2026-12-24 | filed | <a href="draft/research/autolens_profiling/time_jacobi_against_raw_pdip_on_own.md">Time Jacobi against raw PDIP on own-noise Mapper batches (A100)</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_profiling/saved_pixelized_evidences_out_of_date.md">autolens_profiling: saved pixelized evidences are out of date</a> |
+| 2026-12-23 | issued | <a href="active/pulse_experiment_cards.md">Schedule runtime, property and gradient experiments</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/rerender_multi_dataset_modeling_page.md">Re-render the multi_dataset modeling page after the mask loop fix</a> |
 
 <details><summary>… 10 more (10 left)</summary>
 
 | Date | Event | Task |
 |------|-------|------|
-| 2026-12-28 | filed | <a href="draft/feature/autofit/fit_independent_ep_factors_in_one_vectorised.md">Fit independent EP factors in one vectorised batch</a> |
-| 2026-12-28 | filed | <a href="draft/research/autolens_profiling/several_galaxy_delaunay_jumps_and_samplers.md">Do the large Delaunay jumps with several galaxies disturb a nested…</a> |
-| 2026-12-27 | filed | <a href="draft/bug/autolens_profiling/fixed_light_s0_s3_curvature_log_dets_differ.md">The fixed lens light scripts stop: two systems that should match have…</a> |
-| 2026-12-27 | filed | <a href="draft/feature/autogalaxy/mge_source_gaussians_start_wider.md">Start source Gaussians (MGE) wider than 0.0001 arcsec</a> |
-| 2026-12-27 | filed | <a href="draft/docs/autolens_workspace/show_dpie_mass_sigma0_in_the_cluster_example.md">Show dPIEMassSigma0 in the cluster mass parameterizations example</a> |
-| 2026-12-27 | filed | <a href="draft/research/autolens_profiling/gradient_check_passes_despite_jumps.md">Should the gradient check also fail on jumps in the likelihood?</a> |
-| 2026-12-27 | filed | <a href="draft/feature/autofit_inference/nss_800_live_points_next_wave.md">Run NSS with 800 live points in the next scored wave</a> |
-| 2026-12-27 | filed | <a href="draft/research/autoreduce/reduce_slacs_j0008_0004_again_and_check.md">Reduce SLACS J0008-0004 again and check its PSF stars</a> |
-| 2026-12-27 | filed | <a href="draft/feature/autolens_profiling/point_source_finer_triangle_grid.md">Point source: a finer triangle grid instead of the certified solver?</a> |
-| 2026-12-25 | filed | <a href="draft/research/autoarray/nnls_block_start_wider_tests.md">The CPU block start is merged: check threads and hardware</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autoarray/maint_deps_pyautoarray_pyproject_toml_scikit_learn.md">Maintenance: dependency cap on <code>scikit-learn</code> <code>&lt;=1.8.0</code> in…</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens_workspace/maint_ci_autolens_workspace.md">Maintenance: [yellow] ci_status: autolens_workspace — CI in_progress</a> |
+| 2026-12-23 | filed | <a href="draft/maintenance/autolens/maint_slow_unit_pyautolens_test_autolens_point_solver_certified_te.md">Maintenance: [over budget] 2 unit tests in…</a> — ✋ looks shipped: confirm it first |
+| 2026-12-23 | filed | <a href="draft/maintenance/howtogalaxy/maint_noise_howtogalaxy_syntaxwarning_autogalaxy_operate_lens_calc_3d4802e8.md">Maintenance: [noise] SyntaxWarning from autogalaxy.operate.lens_calc…</a> |
+| 2026-12-22 | filed | <a href="draft/feature/autoarray/positive_only_refinement_better_start_several_mappers.md">Speed up the exact positive-only solution for fits with several…</a> |
+| 2026-12-22 | issued | <a href="active/investigate_why_adapt_and_adaptsplit_give_failed.md">Investigate why Adapt and AdaptSplit give failed or falsely high…</a> |
+| 2026-12-21 | filed | <a href="draft/maintenance/autolens_profiling/rectangular_pinned_drift_after_756.md">autolens_profiling rectangular: refresh pinned values after…</a> |
+| 2026-12-21 | filed | <a href="draft/research/autoarray/adaptive_mesh_magnification_after_guard_ring_fix.md">Why did freeing the live bottom row move adaptive-mesh magnification…</a> |
+| 2026-12-21 | filed | <a href="draft/research/autolens_profiling/warm_vag_deserialize_cost.md">Warm persistent-cache hits of gradient executables take 11–20 s to…</a> — ✋ looks shipped: confirm it first |
+| 2026-12-21 | filed | <a href="draft/maintenance/autogalaxy/maint_timing_unit_pyautogalaxy_test_autogalaxy_profiles_mass_dark.md">Maintenance: [warn] slowed unit test PyAutoGalaxy…</a> |
 
 </details>
 
@@ -3642,7 +3512,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 
 </details>
 
-131 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
+129 prompt(s) with no `Witness:` — the machine-checkable claim that would make the work reviewable in minutes. Absent, a prompt grades `judge` (a PI's quarter-hour) whatever its size, which is the intended default and not a bug. Nothing derives or backfills a witness — an invented one is plausible prose with nothing behind it — so this is a human writing one, a prompt at a time.
 
 <details>
 <summary>Prompts with no witness</summary>
@@ -3663,7 +3533,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/autolens_profiling/gradient_cost_hazard_on_ral_cpu_value.md`
 - `draft/feature/autolens_profiling/joint_inversion_p4b_rows_of_record.md`
 - `draft/feature/autolens_profiling/joint_inversion_p8b_rows_of_record.md`
-- `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`
 - `draft/feature/autolens_workspace/pointsolver_grid_extent_per_package.md`
 - `draft/feature/autoreduce/data_reduction_epic.md`
 - `draft/feature/cortex/output_summary.md`
@@ -3687,11 +3556,12 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/feature/pyautoheart/jax_cpu_hang_guard_writes_dna.md`
 - `draft/feature/pyautomemory/reading-queue-token-management.md`
 - `draft/feature/pyautoscientist/collaborator_led_pyautoscientist_adoption_pilot.md`
-- _… and 91 more_
+- `draft/feature/pyautoscientist/scientist_collaborator_validation.md`
+- _… and 89 more_
 
 </details>
 
-51 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
+50 prompt(s) with unknown theme keyword(s) — not in [`themes.md`](themes.md), so they group loudly rather than silently. Correct the prompt, or add the keyword to the vocabulary.
 
 <details>
 <summary>Unknown theme keywords</summary>
@@ -3728,7 +3598,6 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - `draft/bug/pyautobrain/early_close_without_early_close_held_anomaly.md` — unknown theme keyword(s): autonomy, orchestration
 - `draft/refactor/autogalaxy/zero_contour_pytree_compile_cache.md` — unknown theme keyword(s): critical-curves
 - `draft/refactor/autolens/witt_wynne_solver_library_home.md` — unknown theme keyword(s): euclid
-- `draft/test/autolens_workspace_test/seed_the_drawer_in_latent_integration_smoke.md` — unknown theme keyword(s): latent
 - `draft/release/arcticpy/upstream_packaging_pr.md` — unknown theme keyword(s): install, upstream
 - `draft/maintenance/autocti/cti_upkeep_epic.md` — unknown theme keyword(s): infrastructure
 - `draft/maintenance/euclid/remove_simulator_poisson_round_off_workaround.md` — unknown theme keyword(s): euclid, simulation
@@ -3802,6 +3671,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoFit#1920](https://github.com/PyAutoLabs/PyAutoFit/pull/1920) — `complete/2026/12/retire-unused-mapper-names.md`
 - [PyAutoFit#1906](https://github.com/PyAutoLabs/PyAutoFit/pull/1906) — `complete/2026/12/scraped-fits-with-the-same-name.md`
 - [PyAutoFit#1907](https://github.com/PyAutoLabs/PyAutoFit/pull/1907) — `complete/2026/12/sensitivity-and-ep-database-rows.md`
+- [PyAutoFit#1925](https://github.com/PyAutoLabs/PyAutoFit/pull/1925) — `complete/2027/01/dynesty-default-walk-steps.md`, `complete/2027/01/emcee-with-a-model-assertion-may-not-progress.md`, `complete/2027/01/factor-vjp-true-has-no-gradient.md`, `complete/2027/01/parallel-profile-needs-two-settings.md`
 - [PyAutoFit#1924](https://github.com/PyAutoLabs/PyAutoFit/pull/1924) — `complete/2027/01/ep-refuses-a-database.md`
 - [PyAutoFit#1922](https://github.com/PyAutoLabs/PyAutoFit/pull/1922) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 - [PyAutoFit#1923](https://github.com/PyAutoLabs/PyAutoFit/pull/1923) — `complete/2027/01/warn-completed-fit-of-other-data.md`
@@ -3825,6 +3695,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoGalaxy#899](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/899) — `complete/2026/12/sersic-cse-range.md`
 - [PyAutoGalaxy#941](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/941) — `complete/2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md`
 - [PyAutoGalaxy#940](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/940) — `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
+- [PyAutoGalaxy#943](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/943) — `complete/2027/01/mass-light-dark-basis-loses-what-it-cannot-convert.md`, `complete/2027/01/numpy-mge-fit-with-jax-parameters-unhashable.md`
 - [PyAutoGalaxy#942](https://github.com/PyAutoLabs/PyAutoGalaxy/pull/942) — `complete/2027/01/one-radius-break-default.md`
 
 **PyAutoLens**
@@ -3848,6 +3719,7 @@ _Dates come from each task's registry entry — `lifecycle.py dates` reports any
 - [PyAutoLens#1004](https://github.com/PyAutoLabs/PyAutoLens/pull/1004) — `complete/2027/01/data-no-ellipse-config-and-prose-sweep.md`, `complete/2027/01/homeostasis-shift-2026-12-31-pm2.md`
 - [PyAutoLens#1005](https://github.com/PyAutoLabs/PyAutoLens/pull/1005) — `complete/2027/01/extract-attribute-none-if-first-galaxy-lacks-it.md`
 - [PyAutoLens#1006](https://github.com/PyAutoLabs/PyAutoLens/pull/1006) — `complete/2027/01/image-count-p0a-point-source-bugs.md`
+- [PyAutoLens#1008](https://github.com/PyAutoLabs/PyAutoLens/pull/1008) — `complete/2027/01/mass-centre-distance-uses-the-shear-centre.md`, `complete/2027/01/potential-correction-redshift-checks-differ.md`
 
 **PyAutoNerves**
 

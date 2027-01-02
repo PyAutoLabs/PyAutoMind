@@ -1,3 +1,13 @@
+- completed: 2027-01-02
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1008
+- pending-release: PyAutoLens@https://github.com/PyAutoLabs/PyAutoLens/pull/1008
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The fault described below is fixed, with tests.
+
+## Original prompt
+
 # positions_likelihood_from measures the central image's distance from the shear if it is listed first
 
 Type: bug
@@ -27,5 +37,3 @@ Filed: 2027-01-01
 It matters for a lens which is not at the origin. No script of autolens_workspace or autolens_workspace_test uses the input.
 
 **Fix.** Leave out the profiles which have no centre of their own (`ExternalShear`, `MassSheet`, other sheets), or ask for the distance from every remaining centre. Groups have more than one lens galaxy, so decide which centre counts there.
-
-**Built on 2027-01-01, not merged:** PyAutoLens#1008. Do not start it again. Cloud shift 2027-01-01-pm.

@@ -266,7 +266,7 @@ n=4,  N=32: +inf     n=2, N=63: nan     n=16, N=16: +inf   -> all resampled
 | Draft | Overlap |
 |---|---|
 | [point_source_plot_script_residual_shape_mismatch.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/bug/autolens/point_source_plot_script_residual_shape_mismatch.md) | `residual_map` with unequal counts (B7) |
-| [cluster_point_solver_validation_check.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_workspace/cluster_point_solver_validation_check.md) | report observed images the best model fails to produce, then re-solve locally |
+| [cluster_point_solver_validation_check.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/complete/2027/01/cluster-point-solver-validation-check.md) | report observed images the best model fails to produce, then re-solve locally |
 | [point_solver_root_refinement.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autolens/point_solver_root_refinement.md) | which candidates the solver drops |
 | [cluster_point_solver_optimal_setup.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/research/autolens_profiling/cluster_point_solver_optimal_setup.md) | grids that miss real images |
 | [point_source_finer_triangle_grid.md](https://github.com/PyAutoLabs/PyAutoMind/blob/main/draft/feature/autolens_profiling/point_source_finer_triangle_grid.md) | lost images per solver setting |

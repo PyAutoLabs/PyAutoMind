@@ -1,3 +1,12 @@
+- completed: 2027-01-02
+- workspace-pr: https://github.com/PyAutoLabs/autofit_inference/pull/30
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+The setting is registered and on no menu, as no next wave is written. Its timeout of 1229 s was measured on a cloud machine: probe again on RAL. The human ruled on 2027-01-02 that `correlated_nd@2` stays at 200 live points.
+
+## Original prompt
+
 # Run NSS with 800 live points in the next scored wave
 
 Type: feature
@@ -26,5 +35,3 @@ Filed: 2026-12-27
 Evidence: PyAutoLabs/autofit_inference#27, `wiki/research/adaptation_nss_settings_blend.md`.
 
 Source: cloud Adaptation shift, 2026-12-27.
-
-**Built on 2027-01-01, not merged:** autofit_inference#30. The setting is registered and on no menu, as no next wave is written. Its timeout of 1229 s is provisional: probe again on RAL. Do not start it again. Cloud shift 2027-01-01-pm.

@@ -1,3 +1,12 @@
+- completed: 2027-01-02
+- workspace-pr: https://github.com/PyAutoLabs/autolens_workspace/pull/783
+
+Built by cloud shift 2027-01-01-pm, no issue. Reviewed by a separate agent. Merged on the human's command ("Yes to all fix and prm").
+
+Both scripts use the values of the fitted model.
+
+## Original prompt
+
 # Two scripts print or build something other than the fitted model
 
 Type: bug
@@ -33,5 +42,3 @@ print(f"Intensities of the Source Galaxy's Gaussians: {intensity_list} e- s^-1")
 Regenerate the notebooks.
 
 Source: cloud shift 2026-12-31-pm, final review of autolens_workspace#778.
-
-**Built on 2027-01-01, not merged:** autolens_workspace#783. Do not start it again. Cloud shift 2027-01-01-pm.

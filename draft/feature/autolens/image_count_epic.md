@@ -85,7 +85,7 @@ The certified solver is the best of these where it applies. It refuses fields su
 
 - `draft/feature/autolens_profiling/point_source_finer_triangle_grid.md`: its threshold 0.5 is what R1 would undo. Its A100 and RAL timings should use the settings R1 fixes.
 - `draft/bug/autolens/pointsolver_for_grid_does_not_search_the.md`, `draft/bug/autolens/point_solver_error_bisect_health.md`, `draft/research/autolens/point_solver_root_refinement.md`: other ways the solver loses images.
-- `draft/feature/autolens_workspace/cluster_point_solver_validation_check.md`: the cluster version of phase 1's check.
+- `complete/2027/01/cluster-point-solver-validation-check.md`: the cluster version of phase 1's check, done 2027-01-02.
 - Epics `cluster-usability` and `cluster-pointsolver-speed`.
 
 ## Ledger
