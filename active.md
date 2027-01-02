@@ -123,12 +123,13 @@
 - issue: https://github.com/PyAutoLabs/PyAutoLens/issues/1007
 - issued: 2027-01-01
 - session: Claude Code cloud, https://claude.ai/code/session_016nhQ8MSB56tG4zQwCKBnKJ
-- status: library-dev
+- status: library-pr-open
+- library-pr: https://github.com/PyAutoLabs/PyAutoLens/pull/1009
 - prompt: active/certified_solver_mass_field_shear.md
 - epic: image-count (phase 0B part 2)
 - location: cloud clones, no task worktree
 - note: human rulings 2027-01-01: a flag rate of about 1% is fine for every example but `graphical`, which stays on the triangle solver; the certified profiling cell sits beside the triangle one; ask before opening or merging each PR
-- next: PyAutoLens branch pushed and tested 2027-01-01 (2143 passed, witness held), no PR yet: the human decides. Then autolens_workspace once it merges, then autolens_profiling
+- next: PyAutoLens#1009 is open with green CI; the human decides the merge. autolens_workspace (`cde80fcd`) and autolens_profiling (`f2b8000a8`) are pushed and tested against it, no PR yet: open each after #1009 merges and the human says so
 - tier: judge — merge mode: human /prm (effective level supervised)
 - repos:
   - PyAutoLens: claude/friendly-carson-6raj1c
